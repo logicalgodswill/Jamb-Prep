@@ -65,6 +65,23 @@ function showQuestion(i){activeQuestion=i;answered=false;const c=courses[activeS
 function chooseAnswer(choice){if(answered)return;answered=true;const q=courses[activeSubject].questions[activeQuestion],correct=choice===q.a;data.attempts[activeSubject]=(data.attempts[activeSubject]||0)+1;document.querySelectorAll(".quiz-option").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("correct");if(j===choice&&!correct)b.classList.add("wrong");});$("feedback").innerHTML=`<div class="feedback"><b>${correct?"Correct!":"Not quite."}</b> ${q.e}</div>`;$("nextQuestion").hidden=false;save();}
 function finishQuiz(){if(!data.completed.includes(activeSubject)){data.completed.push(activeSubject);save();}const p=$("learningPanel");p.innerHTML=`<h3>Practice complete</h3><p class="muted">You have finished the starter ${activeSubject} check. Review the explanation for every question, including the ones you answered correctly.</p><div class="lesson-actions"><button class="primary" id="reviewLesson">Review lesson</button><button class="secondary" id="chooseAnother">Choose another subject</button></div>`;$("reviewLesson").onclick=()=>openSubject(activeSubject);$("chooseAnother").onclick=()=>{$("subjects").scrollIntoView({behavior:"smooth"});p.hidden=true;};}
 document.querySelectorAll(".subject").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
+
+// v0.4: timed, navigable mixed-subject CBT using the currently available lesson questions.
+(()=>{
+ const start=$('startCbt'),area=$('cbtArea'); if(!start||!area)return;
+ const bank=Object.entries(courses).flatMap(([subject,c])=>c.questions.map((q,i)=>({subject,q,index:i})));
+ let picks=[],position=0,seconds=720,clock=null,finished=false,flags=[];
+ const fmtClock=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+ function startTest(){picks=bank.map(()=>null);flags=bank.map(()=>false);position=0;seconds=720;finished=false;start.hidden=true;area.hidden=false;draw();clearInterval(clock);clock=setInterval(()=>{seconds--;const el=$('cbtClock');if(el)el.textContent=fmtClock(seconds);if(seconds<=0)submit(true);},1000);}
+ function draw(){if(finished)return;const item=bank[position],q=item.q;area.innerHTML=`<div class="cbt-top"><span class="cbt-badge">${item.subject.toUpperCase()} · ${position+1}/${bank.length}</span><span class="cbt-clock" id="cbtClock">${fmtClock(seconds)}</span></div><div class="cbt-grid">${bank.map((_,i)=>`<button type="button" class="cbt-number ${i===position?'current':''} ${picks[i]!==null?'answered':''} ${flags[i]?'flagged':''}" data-go="${i}" aria-label="Go to question ${i+1}">${i+1}</button>`).join('')}</div><div class="cbt-question">${q.q}</div><div>${q.o.map((option,j)=>`<button type="button" class="quiz-option ${picks[position]===j?'selected':''}" data-choice="${j}">${String.fromCharCode(65+j)}. ${option}</button>`).join('')}</div><div class="cbt-actions"><button class="secondary" id="cbtPrev" ${position===0?'disabled':''}>Previous</button><button class="secondary" id="cbtFlag">${flags[position]?'Unmark review':'Mark for review'}</button><button class="primary" id="cbtNext">${position===bank.length-1?'Review answers':'Next'}</button></div><p class="muted tiny">Green numbers are answered; orange underline means marked for review.</p>`;
+  area.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{position=+b.dataset.go;draw();});
+  area.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{picks[position]=+b.dataset.choice;draw();});
+  $('cbtPrev').onclick=()=>{position--;draw();};$('cbtNext').onclick=()=>position===bank.length-1?confirmSubmit(): (position++,draw());$('cbtFlag').onclick=()=>{flags[position]=!flags[position];draw();};
+ }
+ function confirmSubmit(){const unanswered=picks.filter(v=>v===null).length;if(confirm(`You have ${unanswered} unanswered question(s). Submit this test?`))submit(false);}
+ function submit(auto){if(finished)return;finished=true;clearInterval(clock);clock=null;const score=bank.reduce((n,item,i)=>n+(picks[i]===item.q.a?1:0),0);area.innerHTML=`<div class="lesson-meta">${auto?'TIME EXPIRED':'TEST SUBMITTED'}</div><h3>Test result: ${score}/${bank.length}</h3><p class="muted">${Math.round(score/bank.length*100)}% · ${bank.length-picks.filter(v=>v===null).length} answered · ${picks.filter(v=>v===null).length} unanswered</p><div class="bar"><div style="width:${score/bank.length*100}%"></div></div><h3 style="margin-top:18px">Answer review</h3>${bank.map((item,i)=>`<div class="cbt-review"><b>${i+1}. ${item.subject}: ${item.q.q}</b><span class="${picks[i]===item.q.a?'':'wrong'}">Your answer: ${picks[i]===null?'Not answered':item.q.o[picks[i]]}</span><br><span>Correct answer: ${item.q.o[item.q.a]}</span><p class="muted">${item.q.e}</p></div>`).join('')}<button class="primary" id="retryCbt">Try again</button>`;$('retryCbt').onclick=startTest;}
+ start.onclick=startTest;
+})();
 if("serviceWorker"in navigator&&location.protocol!=="file:")addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.error));
 // v0.3 tab navigation: buttons, horizontal swipes and keyboard arrows.
 (()=>{
@@ -81,7 +98,7 @@ if("serviceWorker"in navigator&&location.protocol!=="file:")addEventListener("lo
   if(updateHash) history.replaceState(null,'','#'+keys[current]);
  }
  document.querySelectorAll('.nav-tab').forEach((b,i)=>b.addEventListener('click',()=>activate(i)));
- viewport.addEventListener('touchstart',e=>{if(e.touches.length!==1)return;startX=e.touches[0].clientX;startY=e.touches[0].clientY;tracking=true;},{passive:true});
+ viewport.addEventListener('touchstart',e=>{if(e.target.closest('button, a, input, select, textarea'))return;if(e.touches.length!==1)return;startX=e.touches[0].clientX;startY=e.touches[0].clientY;tracking=true;},{passive:true});
  viewport.addEventListener('touchend',e=>{
   if(!tracking)return;tracking=false;const t=e.changedTouches[0],dx=t.clientX-startX,dy=t.clientY-startY;
   if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));
@@ -90,7 +107,8 @@ if("serviceWorker"in navigator&&location.protocol!=="file:")addEventListener("lo
   if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
   if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);
  });
- const initial=keys.indexOf(location.hash.slice(1));if(initial>0)activate(initial,false);else activate(0,false);
+ addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));if(i>=0)activate(i,false);});
+ const initial=keys.indexOf(location.hash.slice(1));if(initial>=0)activate(initial,false);else activate(0,false);
  // Keep lesson completion visible in the Progress tab without changing stored data.
  const progressPage=document.querySelector('[data-page="progress"]');
  const summary=document.createElement('section');summary.className='card';summary.innerHTML='<p class="eyebrow">LEARNING RECORD</p><h2>Subject progress</h2><div id="subjectProgress"></div>';

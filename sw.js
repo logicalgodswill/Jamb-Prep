@@ -1,4 +1,4 @@
-const CACHE_NAME = "jamb350-v03-tabs";
+const CACHE_NAME = "jamb350-v04-cbt-clicknav";
 const CORE_FILES = [
   "./",
   "./index.html",
