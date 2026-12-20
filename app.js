@@ -66,6 +66,50 @@ function chooseAnswer(choice){if(answered)return;answered=true;const q=courses[a
 function finishQuiz(){if(!data.completed.includes(activeSubject)){data.completed.push(activeSubject);save();}const p=$("learningPanel");p.innerHTML=`<h3>Practice complete</h3><p class="muted">You have finished the starter ${activeSubject} check. Review the explanation for every question, including the ones you answered correctly.</p><div class="lesson-actions"><button class="primary" id="reviewLesson">Review lesson</button><button class="secondary" id="chooseAnother">Choose another subject</button></div>`;$("reviewLesson").onclick=()=>openSubject(activeSubject);$("chooseAnother").onclick=()=>{$("subjects").scrollIntoView({behavior:"smooth"});p.hidden=true;};}
 document.querySelectorAll(".subject").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
 
+
+// v0.5 syllabus roadmap: a trackable topic structure, clearly marked as a working map.
+(()=>{
+ const map={
+  'English':[
+   ['Comprehension and summary',['Reading comprehension','Summary writing','Inference, tone and attitude']],
+   ['Lexis and structure',['Vocabulary and word meaning','Synonyms and antonyms','Sentence interpretation','Grammar and usage','Sentence completion and error recognition']],
+   ['Oral forms and registers',['Vowels and consonants','Stress and intonation','Rhyme and sound patterns','Registers and specialised vocabulary']]
+  ],
+  'Mathematics':[
+   ['Number and numeration',['Number bases','Fractions, decimals and percentages','Indices, logarithms and surds','Approximation and standard form','Ratio, proportion and rates']],
+   ['Algebra and functions',['Algebraic expressions and factorisation','Linear and quadratic equations','Inequalities and simultaneous equations','Sequences and series','Functions and graphs']],
+   ['Geometry and mensuration',['Angles and polygons','Circle geometry','Perimeter, area and volume','Coordinate geometry','Loci and construction']],
+   ['Trigonometry and calculus',['Trigonometric ratios and identities','Sine and cosine rules','Differentiation','Integration']],
+   ['Statistics and probability',['Data presentation and averages','Measures of dispersion','Probability','Sets and Venn diagrams']]
+  ],
+  'Physics':[
+   ['Measurement and mechanics',['Physical quantities and units','Scalars and vectors','Motion and graphs','Projectile and circular motion','Newton\'s laws and equilibrium','Work, energy and power','Momentum and collisions','Gravitation']],
+   ['Properties of matter and heat',['Density and pressure','Elasticity and surface tension','Temperature and thermal expansion','Heat transfer and gas laws','Change of state']],
+   ['Waves and optics',['Wave motion and properties','Sound waves','Reflection and refraction of light','Optical instruments']],
+   ['Electricity, magnetism and modern physics',['Electrostatics and capacitors','Electric circuits and resistance','Magnetic fields and electromagnetic induction','Alternating current and transformers','Atomic and nuclear physics']]
+  ],
+  'Chemistry':[
+   ['Basic concepts and atomic structure',['Separation of mixtures','Particle theory and states of matter','Atomic structure and isotopes','Periodic table and periodicity','Chemical bonding']],
+   ['Chemical calculations and reactions',['Chemical formulae and equations','Mole concept and stoichiometry','Gas laws','Acids, bases and salts','Oxidation and reduction','Rates of reaction and equilibrium']],
+   ['Inorganic chemistry',['Non-metals and their compounds','Metals and their compounds','Water, air and environmental chemistry']],
+   ['Organic chemistry and practical chemistry',['Introduction to organic chemistry','Hydrocarbons and functional groups','Organic reactions and polymers','Qualitative and quantitative analysis']]
+  ]
+ };
+ const storageKey='jamb350syllabusv1';
+ let done={};
+ try{done=JSON.parse(localStorage.getItem(storageKey)||'{}')||{};}catch(e){done={};}
+ const groups=$('syllabusGroups'),progress=$('syllabusProgress');
+ if(!groups||!progress)return;
+ const flat=Object.entries(map).flatMap(([subject,sections])=>sections.flatMap(([section,topics])=>topics.map(topic=>`${subject}::${section}::${topic}`)));
+ function renderMap(){
+  const count=flat.filter(k=>done[k]).length;
+  progress.innerHTML=`<div><strong>${count}/${flat.length}</strong><small>topics marked studied</small></div><div class="syllabus-track"><span style="width:${flat.length?count/flat.length*100:0}%"></span></div>`;
+  groups.innerHTML=Object.entries(map).map(([subject,sections])=>`<details class="syllabus-subject"><summary><span>${subject}</span><small>${sections.flatMap(s=>s[1]).filter(topic=>done[`${subject}::${sections.find(s=>s[1].includes(topic))[0]}::${topic}`]).length} topics checked</small></summary>${sections.map(([section,topics])=>`<div class="syllabus-section"><h3>${section}</h3>${topics.map(topic=>{const key=`${subject}::${section}::${topic}`;return `<label class="topic-check"><input type="checkbox" data-topic="${encodeURIComponent(key)}" ${done[key]?'checked':''}><span>${topic}</span></label>`;}).join('')}</div>`).join('')}</details>`).join('');
+  groups.querySelectorAll('[data-topic]').forEach(input=>input.addEventListener('change',()=>{const key=decodeURIComponent(input.dataset.topic);if(input.checked)done[key]=true;else delete done[key];localStorage.setItem(storageKey,JSON.stringify(done));renderMap();}));
+ }
+ renderMap();
+})();
+
 // v0.4: timed, navigable mixed-subject CBT using the currently available lesson questions.
 (()=>{
  const start=$('startCbt'),area=$('cbtArea'); if(!start||!area)return;
@@ -83,35 +127,51 @@ document.querySelectorAll(".subject").forEach(b=>b.onclick=()=>openSubject(b.dat
  start.onclick=startTest;
 })();
 if("serviceWorker"in navigator&&location.protocol!=="file:")addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.error));
-// v0.3 tab navigation: buttons, horizontal swipes and keyboard arrows.
+// v0.5 navigation: script now loads after the nav markup; use pixel offsets for each page.
 (()=>{
  const keys=['home','learn','practice','progress'];
  const viewport=$('tabViewport'),track=$('tabTrack');
+ if(!viewport||!track)return;
  let current=0,startX=0,startY=0,tracking=false;
+ function paint(){
+  track.style.transform=`translate3d(${-current*viewport.clientWidth}px,0,0)`;
+  document.querySelectorAll('.nav-tab').forEach((button,index)=>{
+   const active=index===current;
+   button.classList.toggle('active',active);
+   button.setAttribute('aria-current',active?'page':'false');
+  });
+ }
  function activate(index,updateHash=true){
   current=Math.max(0,Math.min(keys.length-1,index));
-  track.style.transform=`translate3d(${-current*100}%,0,0)`;
-  document.querySelectorAll('.nav-tab').forEach((b,i)=>{
-   const active=i===current;b.classList.toggle('active',active);
-   b.setAttribute('aria-current',active?'page':'false');
-  });
-  if(updateHash) history.replaceState(null,'','#'+keys[current]);
+  paint();
+  if(updateHash)history.replaceState(null,'','#'+keys[current]);
  }
- document.querySelectorAll('.nav-tab').forEach((b,i)=>b.addEventListener('click',()=>activate(i)));
- viewport.addEventListener('touchstart',e=>{if(e.target.closest('button, a, input, select, textarea'))return;if(e.touches.length!==1)return;startX=e.touches[0].clientX;startY=e.touches[0].clientY;tracking=true;},{passive:true});
- viewport.addEventListener('touchend',e=>{
-  if(!tracking)return;tracking=false;const t=e.changedTouches[0],dx=t.clientX-startX,dy=t.clientY-startY;
+ // Bind after the navigation buttons have been parsed (app.js is loaded after </nav>).
+ document.querySelectorAll('.nav-tab').forEach(button=>{
+  button.addEventListener('click',()=>activate(keys.indexOf(button.dataset.tab)));
+ });
+ viewport.addEventListener('touchstart',event=>{
+  if(event.target.closest('button,a,input,select,textarea,label'))return;
+  if(event.touches.length!==1)return;
+  startX=event.touches[0].clientX;startY=event.touches[0].clientY;tracking=true;
+ },{passive:true});
+ viewport.addEventListener('touchend',event=>{
+  if(!tracking)return;tracking=false;
+  const touch=event.changedTouches[0],dx=touch.clientX-startX,dy=touch.clientY-startY;
   if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));
  },{passive:true});
- document.addEventListener('keydown',e=>{
+ document.addEventListener('keydown',event=>{
   if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
-  if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);
+  if(event.key==='ArrowRight')activate(current+1);
+  if(event.key==='ArrowLeft')activate(current-1);
  });
- addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));if(i>=0)activate(i,false);});
- const initial=keys.indexOf(location.hash.slice(1));if(initial>=0)activate(initial,false);else activate(0,false);
- // Keep lesson completion visible in the Progress tab without changing stored data.
+ addEventListener('resize',paint);
+ addEventListener('popstate',()=>{const index=keys.indexOf(location.hash.slice(1));if(index>=0)activate(index,false);});
+ const initial=keys.indexOf(location.hash.slice(1));
+ activate(initial>=0?initial:0,false);
  const progressPage=document.querySelector('[data-page="progress"]');
- const summary=document.createElement('section');summary.className='card';summary.innerHTML='<p class="eyebrow">LEARNING RECORD</p><h2>Subject progress</h2><div id="subjectProgress"></div>';
+ const summary=document.createElement('section');summary.className='card';
+ summary.innerHTML='<p class="eyebrow">LEARNING RECORD</p><h2>Subject progress</h2><div id="subjectProgress"></div>';
  progressPage.insertBefore(summary,progressPage.firstChild);
  function updateProgress(){const target=$('subjectProgress');if(!target)return;target.innerHTML=['English','Mathematics','Physics','Chemistry'].map(name=>`<div class="progress-subject"><span>${name}</span><b>${data.completed.includes(name)?'Completed':'Not completed'}</b></div>`).join('');}
  const originalRender=render;window.render=function(){originalRender();updateProgress();};updateProgress();
