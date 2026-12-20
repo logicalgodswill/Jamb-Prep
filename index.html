@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#14213d">
+  <meta name="description" content="Your offline-first JAMB preparation companion.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>JAMB 350+ | Study Companion</title>
+</head>
+<body>
+<header class="topbar">
+  <div><p class="eyebrow">YOUR PERSONAL PREPARATION SYSTEM</p><h1>JAMB <span>350+</span></h1></div>
+  <div class="offline" id="networkStatus">Checking…</div>
+</header>
+<main>
+  <section class="hero card">
+    <div><p class="eyebrow">YOUR TARGET</p><div class="target">350<span>/400</span></div>
+    <p class="muted">Build understanding. Practise deliberately. Improve consistently.</p></div>
+    <div class="ring" aria-label="Daily study progress"><strong id="progressPercent">0%</strong><small>today</small></div>
+  </section>
+
+  <section class="card">
+    <div class="section-head"><div><p class="eyebrow">TODAY'S STUDY</p><h2 id="todayLabel">Your plan</h2></div>
+      <button class="text-btn" id="resetDay">Reset today</button></div>
+    <div class="stats"><div><strong id="studiedTime">0m</strong><small>studied</small></div><div><strong id="goalTime">2h</strong><small>daily goal</small></div><div><strong id="remainingTime">2h</strong><small>remaining</small></div></div>
+    <div class="bar"><div id="progressBar"></div></div>
+    <p class="muted tiny">Start with a sustainable goal. You can increase it as your consistency improves.</p>
+  </section>
+
+  <section class="card">
+    <p class="eyebrow">FOCUS TIMER</p><h2 id="timerDisplay">25:00</h2>
+    <div class="timer-controls"><button class="primary" id="startTimer">Start focus</button><button class="secondary" id="pauseTimer">Pause</button><button class="secondary" id="resetTimer">Reset</button></div>
+    <div class="row"><label for="sessionLength">Session length</label><select id="sessionLength"><option value="25">25 minutes</option><option value="40">40 minutes</option><option value="50">50 minutes</option><option value="60">60 minutes</option></select></div>
+    <p class="muted tiny">Completed focus sessions are added to today's study time.</p>
+  </section>
+
+  <section class="card">
+    <div class="section-head"><div><p class="eyebrow">YOUR FOUR SUBJECTS</p><h2>Study areas</h2></div></div>
+    <div class="subjects">
+      <button class="subject" data-subject="English"><span class="subject-icon">EN</span><span><b>Use of English</b><small>Comprehension, lexis, grammar, oral English</small></span><span>›</span></button>
+      <button class="subject" data-subject="Mathematics"><span class="subject-icon">∑</span><span><b>Mathematics</b><small>Number, algebra, geometry, statistics</small></span><span>›</span></button>
+      <button class="subject" data-subject="Physics"><span class="subject-icon">PHY</span><span><b>Physics</b><small>Mechanics, waves, heat, electricity</small></span><span>›</span></button>
+      <button class="subject" data-subject="Chemistry"><span class="subject-icon">CHEM</span><span><b>Chemistry</b><small>Atoms, bonding, reactions, calculations</small></span><span>›</span></button>
+    </div>
+    <div id="subjectPanel" class="subject-panel" hidden></div>
+  </section>
+
+  <section class="card">
+    <p class="eyebrow">DAILY COMMITMENT</p><h2>Build up to 6 hours</h2>
+    <p class="muted">Since six hours is a big jump from your current routine, this starter plan begins at two hours. Increase only after you can complete the current target consistently.</p>
+    <div class="row"><label for="dailyGoal">Daily study goal</label><select id="dailyGoal"><option value="120">2 hours</option><option value="150">2 hours 30 min</option><option value="180">3 hours</option><option value="240">4 hours</option><option value="300">5 hours</option><option value="360">6 hours</option></select></div>
+    <p class="muted tiny">Suggested progression: 2h → 2h 30m → 3h → 4h → 5h → 6h. Move up when the current target feels manageable for several days.</p>
+  </section>
+
+  <footer><p>Progress is saved on this device. Connect occasionally to sync nothing yet — cloud backup can be added in a later version.</p><p>Version 0.1 · Offline-first foundation</p></footer>
+</main>
+<nav class="bottom-nav"><a class="active" href="#top">Home</a><a href="#subjects" id="subjectsNav">Subjects</a><a href="#study" id="studyNav">Study</a></nav>
+<script src="app.js"></script>
+</body>
+</html>
