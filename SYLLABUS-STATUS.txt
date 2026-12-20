@@ -1,14 +1,17 @@
-SYLLABUS SOURCE AND VERIFICATION STATUS
+SYLLABUS SOURCE AND VERIFICATION STATUS (v2.1.0)
 
-Official source of truth: JAMB Integrated Brochure and Syllabus System (IBASS)
-https://ibass.jamb.gov.ng/e-syllabus
+Official source of truth: JAMB IBASS  https://ibass.jamb.gov.ng/e-syllabus
 
-JAMB official website links candidates to IBASS and to the UTME syllabus. The IBASS e-syllabus interface currently requires JavaScript to render in a text-only web view. The app includes a 171-topic editable roadmap across Use of English, Mathematics, Physics and Chemistry. It is a practical study checklist, not a certified exhaustive copy of the official syllabus.
+The 109-topic roadmap in this release follows the topic structure of the four official
+UTME syllabus documents: Use of English, Mathematics, Physics and Chemistry (the
+Chemistry document lists the current recommended texts, including 2023-2024 editions).
+All four were read for this build, so the earlier "Mathematics and Chemistry not audited" gap is closed.
 
-Official subject documents that were directly discoverable in the current public search results:
-- Use of English: https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf
-- Physics: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+- Use of English: 3 sections (Comprehension, Lexis and Structure, Oral Forms), 60 questions.
+- Mathematics: 5 sections, 23 topics.
+- Physics: 39 topics.
+- Chemistry: 17 official topics, split into 24 study topics (organic chemistry and a few others are subdivided).
 
-The official English document describes Comprehension, Lexis and Structure, and Oral Forms; it specifies a 60-question examination structure. The app allocates 60 English questions and 40 questions each to Mathematics, Physics and Chemistry in its 180-question practice simulation.
-
-The full current official Mathematics and Chemistry documents were not independently retrieved and line-by-line audited in this build process. Use the live IBASS portal to check those subjects and any syllabus revisions. Do not treat this checklist as official JAMB certification.
+Limits: the roadmap lists topics, not every line-by-line objective. The English "approved reading text"
+(10 questions) depends on the JAMB-prescribed novel, which this app does not contain.
+Questions are original practice items, not past or official questions. Recheck IBASS for revisions.

@@ -1,4 +1,14 @@
-JAMB 350+ STUDY COMPANION — VERSION 2.0.1
+JAMB 350+ STUDY COMPANION — VERSION 2.1.0
+
+WHAT CHANGED IN 2.1.0
+- FIXED: icons/ folder was missing, so the service worker install failed and offline mode could not work. Icons are now included and install tolerates a missing file.
+- FIXED: five English comprehension questions referred to "the passage" but never showed it. Passages (comprehension and cloze) now display above the question.
+- Roadmap rebuilt from the four official syllabus documents (109 topics). Old tick marks carry over where topic names match.
+- Question bank rewritten: 180 questions, each tagged to an official topic; multi-step, exam-level maths/physics/chemistry items replace repetitive templated ones. English follows the official structure (5 comprehension, 10 cloze, etc.).
+- CBT: subject sections, automatic saving and resume, accurate clock (survives phone sleep), UTME-style score out of 400, missed-question review.
+- Practice by official topic, "Drill my weakest topics", Practise buttons on the roadmap and progress pages; practice results now feed weak-topic analysis.
+- Focus timer is accurate in the background and credits partial sessions.
+- Score trend chart; stronger backup/import validation.
 
 WHAT IS INCLUDED
 - Installable, offline-first Progressive Web App. After one successful online load, the app shell, lessons, syllabus checklist and question bank are cached for offline use.
@@ -16,7 +26,7 @@ WHAT IS INCLUDED
 IMPORTANT ACCURACY NOTES
 - The questions are original practice items, not official JAMB past questions, leaked questions or guaranteed predictions.
 - Use of English is represented with 60 questions; the three other subject sections contain 40 questions each. The full test contains 180 questions and is timed for 120 minutes.
-- The 171-item checklist is a working preparation roadmap, not a line-by-line verified transcription of all four official syllabuses. The official JAMB IBASS portal is authoritative for the current syllabus, subject objectives and any revisions. The IBASS e-syllabus interface requires JavaScript; this build was checked against the official portal entry point and accessible official English and Physics syllabus documents, but a complete four-document audit was not possible from the public text view.
+- The 109-topic roadmap is a working preparation roadmap, not a line-by-line verified transcription of all four official syllabuses. The official JAMB IBASS portal is authoritative for the current syllabus, subject objectives and any revisions. The IBASS e-syllabus interface requires JavaScript; this build was checked against the official portal entry point and accessible official English and Physics syllabus documents, but a complete four-document audit was not possible from the public text view.
 - JAMB's currently accessible Use of English syllabus identifies three sections: Comprehension, Lexis and Structure, and Oral Forms. The app's English practice includes items across these broad areas.
 - No app can guarantee a 350+ score. A high score depends on complete syllabus study, accurate understanding, repeated practice and performance on exam day.
 - Progress is stored locally in the browser. There is no account, cloud sync or remote data collection. Export backups periodically.
