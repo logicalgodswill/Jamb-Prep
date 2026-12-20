@@ -1,5 +1,3 @@
 JAMB 350+ Study Companion
-Version: 2.1.0
+Version: 2.2.1
 Build date: 20 December 2026
-
-Offline-first, updateable PWA. Roadmap built from the four official UTME syllabus documents.

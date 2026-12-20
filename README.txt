@@ -1,4 +1,8 @@
-JAMB 350+ STUDY COMPANION — VERSION 2.1.0
+JAMB 350+ STUDY COMPANION — VERSION 2.2.1
+
+NEW IN 2.2.0
+- 167 extra practice questions (more.js): every official topic now has at least 3 questions, so every Practise button has something to drill. They are used in topic practice and drills only; the 180-question CBT is unchanged. The approved English reading text still depends on the JAMB-prescribed novel.
+- Built-in calculator (floating button). Study mode is scientific (degrees/radians, trig, logs, powers, roots, factorial, percent, Ans, keyboard input). During a CBT test it switches to a basic calculator (+ − × ÷ √ %) in the Mathematics, Physics and Chemistry sections and is unavailable in English. This follows published reports that JAMB bans physical calculators but embeds a basic on-screen one; those reports are from news and prep sites, not JAMB itself, so confirm in your slip or the JAMB briefing.
 
 WHAT CHANGED IN 2.1.0
 - FIXED: icons/ folder was missing, so the service worker install failed and offline mode could not work. Icons are now included and install tolerates a missing file.

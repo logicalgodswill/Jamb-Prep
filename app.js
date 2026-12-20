@@ -78,7 +78,7 @@ let topicDone=safeRead(SYL_KEY,null);
 const allTopicKeys=Object.entries(syllabus).flatMap(([s,groups])=>groups.flatMap(([g,topics])=>topics.map(t=>`${s}::${g}::${t}`)));
 if(!topicDone){topicDone={};const old=safeRead('jamb350syllabusv1',{});Object.keys(old).forEach(k=>{const p=k.split('::');if(p.length===3)allTopicKeys.filter(n=>{const q=n.split('::');return q[0]===p[0]&&q[2]===p[2];}).forEach(n=>topicDone[n]=true);});localStorage.setItem(SYL_KEY,JSON.stringify(topicDone));}
 const subjectKey=name=>name==='Use of English'?'English':name;
-function topicQuestionCount(subject,topic){return questionBank.filter(q=>q.subject===subjectKey(subject)&&q.topic===topic).length;}
+function topicQuestionCount(subject,topic){return practiceBank.filter(q=>q.subject===subjectKey(subject)&&q.topic===topic).length;}
 function renderSyllabus(filter=''){
  const count=allTopicKeys.filter(k=>topicDone[k]).length;
  $('syllabusProgress').innerHTML=`<div><strong>${count}/${allTopicKeys.length}</strong><small>official topics marked studied</small></div><div class="syllabus-track"><span style="width:${count/allTopicKeys.length*100}%"></span></div>`;
@@ -178,6 +178,9 @@ function buildBank(){
   return out;
 }
 const questionBank=buildBank();
+// Practice-only extras (more.js): never used in the 180-question CBT.
+const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
+const practiceBank=questionBank.concat(EXTRA_BANK);
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
 (function checkBank(){try{
   for(const [s,n] of Object.entries(expectedSplit)){const got=questionBank.filter(q=>q.subject===s).length;if(got!==n)console.warn('Question-bank split mismatch for',s,got,'expected',n);}
@@ -241,11 +244,11 @@ if(savedRun())$('startCbt').textContent='Resume CBT test';
 // Topic practice: subject + official-topic filters, weak-topic drill, results feed the analytics.
 // ---------------------------------------------------------------------------
 let practiceItems=[],practiceIndex=0,practiceScore=0,practiceAnswered=false,practiceLabel='';
-function fillTopicSelect(){const s=$('practiceSubject').value,sel=$('practiceTopic');const topics=[...new Set(questionBank.filter(q=>s==='All'||q.subject===s).map(q=>q.topic))].sort();sel.innerHTML='<option value="All">All topics</option>'+topics.map(t=>`<option value="${encodeURIComponent(t)}">${t}</option>`).join('');sel.disabled=s==='All';}
-function startPractice(){const s=$('practiceSubject').value,t=s==='All'?'All':$('practiceTopic').value==='All'?'All':decodeURIComponent($('practiceTopic').value);practiceItems=shuffle(questionBank.filter(q=>(s==='All'||q.subject===s)&&(t==='All'||q.topic===t)));practiceLabel=t==='All'?(s==='All'?'All subjects':s):t;practiceIndex=0;practiceScore=0;drawPractice();}
+function fillTopicSelect(){const s=$('practiceSubject').value,sel=$('practiceTopic');const topics=[...new Set(practiceBank.filter(q=>s==='All'||q.subject===s).map(q=>q.topic))].sort();sel.innerHTML='<option value="All">All topics</option>'+topics.map(t=>`<option value="${encodeURIComponent(t)}">${t}</option>`).join('');sel.disabled=s==='All';}
+function startPractice(){const s=$('practiceSubject').value,t=s==='All'?'All':$('practiceTopic').value==='All'?'All':decodeURIComponent($('practiceTopic').value);practiceItems=shuffle(practiceBank.filter(q=>(s==='All'||q.subject===s)&&(t==='All'||q.topic===t)));practiceLabel=t==='All'?(s==='All'?'All subjects':s):t;practiceIndex=0;practiceScore=0;drawPractice();}
 function startDrill(subject,topic){$('practiceSubject').value=subject;fillTopicSelect();$('practiceTopic').value=encodeURIComponent(topic);document.querySelector('.nav-tab[data-tab="practice"]')?.click();startPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
 function weakestTopics(n=3){const an=loadAnalytics();return Object.entries(an.topics).filter(([,v])=>v.total>=2&&v.right<v.total).sort((a,b)=>(a[1].right/a[1].total)-(b[1].right/b[1].total)||b[1].total-a[1].total).slice(0,n).map(([k])=>k);}
-function startWeakDrill(){const weak=weakestTopics(3);if(!weak.length){alert('No weak topics yet. Finish a CBT test or some topic practice first, and your weakest topics will appear here.');return;}practiceItems=shuffle(questionBank.filter(q=>weak.includes(q.subject+'::'+q.topic)));practiceLabel='Your weakest topics';practiceIndex=0;practiceScore=0;document.querySelector('.nav-tab[data-tab="practice"]')?.click();drawPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
+function startWeakDrill(){const weak=weakestTopics(3);if(!weak.length){alert('No weak topics yet. Finish a CBT test or some topic practice first, and your weakest topics will appear here.');return;}practiceItems=shuffle(practiceBank.filter(q=>weak.includes(q.subject+'::'+q.topic)));practiceLabel='Your weakest topics';practiceIndex=0;practiceScore=0;document.querySelector('.nav-tab[data-tab="practice"]')?.click();drawPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
 function drawPractice(){const area=$('practiceArea');area.hidden=false;
   if(!practiceItems.length){area.innerHTML='<p class="muted">No questions match this choice yet.</p>';return;}
   if(practiceIndex>=practiceItems.length){const pct=Math.round(practiceScore/practiceItems.length*100);area.innerHTML=`<h3>Practice session complete</h3><p>${practiceLabel}: you scored ${practiceScore}/${practiceItems.length} (${pct}%).</p><button class="primary" id="restartPractice">Practise again</button>`;$('restartPractice').onclick=()=>{practiceItems=shuffle(practiceItems);practiceIndex=0;practiceScore=0;drawPractice();};return;}
@@ -300,3 +303,7 @@ $('exportProgress')?.addEventListener('click',downloadBackup);
 $('importProgress')?.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const backup=JSON.parse(await file.text());if(backup.app!=='JAMB-350+'||!backup.keys||typeof backup.keys!=='object')throw new Error('This is not a JAMB 350+ backup file.');for(const key of BACKUP_KEYS){const v=backup.keys[key];if(typeof v==='string'){JSON.parse(v);localStorage.setItem(key,v);}}alert('Progress restored. The app will reload.');location.reload();}catch(err){alert('Could not restore backup: '+err.message);}finally{e.target.value='';}});
 
 if('serviceWorker' in navigator && location.protocol!=='file:') addEventListener('load',async()=>{try{sessionStorage.removeItem('jamb350-reloaded');const hadController=!!navigator.serviceWorker.controller;const reg=await navigator.serviceWorker.register('./sw.js');reg.update().catch(()=>{});$('updateStatus')&&($('updateStatus').textContent='App updates are checked automatically when you open it online.');$('checkUpdates')?.addEventListener('click',async()=>{if(!navigator.onLine){$('updateStatus').textContent='Connect to the internet to check for an update.';return;}$('updateStatus').textContent='Checking for updates…';try{await reg.update();$('updateStatus').textContent='Update check complete. If a new release is available, it will install automatically.';}catch{$('updateStatus').textContent='Update check failed. Try again when your connection is stable.';}});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!sessionStorage.getItem('jamb350-reloaded')){sessionStorage.setItem('jamb350-reloaded','1');location.reload();}});}catch(err){console.warn('Service worker registration failed',err);}});
+
+// Used by calc.js. Real UTME: no physical calculators, but a basic on-screen one for the calculation subjects.
+// 'full' = study mode, 'basic' = CBT Maths/Physics/Chemistry sections, 'off' = CBT English section.
+function calcContext(){if(run&&!finished&&$('cbtArea')&&!$('cbtArea').hidden){const it=qAt(run.pos);return it&&it.subject!=='English'?'basic':'off';}return 'full';}
