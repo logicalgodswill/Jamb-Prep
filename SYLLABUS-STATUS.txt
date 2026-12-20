@@ -1,0 +1,14 @@
+SYLLABUS SOURCE AND VERIFICATION STATUS
+
+Official source of truth: JAMB Integrated Brochure and Syllabus System (IBASS)
+https://ibass.jamb.gov.ng/e-syllabus
+
+JAMB official website links candidates to IBASS and to the UTME syllabus. The IBASS e-syllabus interface currently requires JavaScript to render in a text-only web view. The app includes a 171-topic editable roadmap across Use of English, Mathematics, Physics and Chemistry. It is a practical study checklist, not a certified exhaustive copy of the official syllabus.
+
+Official subject documents that were directly discoverable in the current public search results:
+- Use of English: https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf
+- Physics: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+
+The official English document describes Comprehension, Lexis and Structure, and Oral Forms; it specifies a 60-question examination structure. The app allocates 60 English questions and 40 questions each to Mathematics, Physics and Chemistry in its 180-question practice simulation.
+
+The full current official Mathematics and Chemistry documents were not independently retrieved and line-by-line audited in this build process. Use the live IBASS portal to check those subjects and any syllabus revisions. Do not treat this checklist as official JAMB certification.

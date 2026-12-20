@@ -1,22 +1,47 @@
-JAMB 350+ PWA — V1.5
+JAMB 350+ STUDY COMPANION — VERSION 2.0.1
 
-Offline-first study companion for Use of English, Mathematics, Physics and Chemistry.
+WHAT IS INCLUDED
+- Installable, offline-first Progressive Web App. After one successful online load, the app shell, lessons, syllabus checklist and question bank are cached for offline use.
+- Four subjects: Use of English, Mathematics, Physics and Chemistry.
+- 24 guided lessons: four foundation lessons plus twenty additional structured lessons. Each lesson has a knowledge check with explanations.
+- Editable syllabus roadmap covering major subject areas and subtopics. It is a practical checklist, not a verbatim or officially certified reproduction of the JAMB syllabus. Check the current subject documents in JAMB IBASS before relying on it as an exhaustive list: https://ibass.jamb.gov.ng/e-syllabus
+- 180 distinct original multiple-choice questions in a 60/40/40/40 split: 60 Use of English, 40 Mathematics, 40 Physics and 40 Chemistry.
+- 120-minute CBT simulation, question navigation, answer selection, review flags, submission confirmation, score and explanations.
+- Subject accuracy and topic-level weak-area analysis after CBT attempts.
+- Revision queue, focus timer, adjustable daily study goal and study-time tracking.
+- Four-tab navigation with swipe gestures.
+- Export/import of progress as a JSON backup file.
+- Update check for hosted PWA releases.
 
-V1.5 changes
-- Expanded topic checklist across all four subjects, with local completion tracking and search.
-- Added 40 original subject practice questions with instant feedback and explanations.
-- Added subject-filtered topic practice mode.
-- Expanded mixed CBT practice to 52 questions (52-minute timer), with navigation, review flags, answer review and local score history.
-- Preserved existing lessons, daily goal, focus timer, navigation and offline PWA architecture.
-- Updated service-worker cache name so installed copies fetch the new release.
+IMPORTANT ACCURACY NOTES
+- The questions are original practice items, not official JAMB past questions, leaked questions or guaranteed predictions.
+- Use of English is represented with 60 questions; the three other subject sections contain 40 questions each. The full test contains 180 questions and is timed for 120 minutes.
+- The 171-item checklist is a working preparation roadmap, not a line-by-line verified transcription of all four official syllabuses. The official JAMB IBASS portal is authoritative for the current syllabus, subject objectives and any revisions. The IBASS e-syllabus interface requires JavaScript; this build was checked against the official portal entry point and accessible official English and Physics syllabus documents, but a complete four-document audit was not possible from the public text view.
+- JAMB's currently accessible Use of English syllabus identifies three sections: Comprehension, Lexis and Structure, and Oral Forms. The app's English practice includes items across these broad areas.
+- No app can guarantee a 350+ score. A high score depends on complete syllabus study, accurate understanding, repeated practice and performance on exam day.
+- Progress is stored locally in the browser. There is no account, cloud sync or remote data collection. Export backups periodically.
 
-Important content note
-This release is a study companion, not a complete replacement for JAMB IBASS or a full 180-question UTME mock. The syllabus checklist is an expanded study roadmap and must be checked against the current official subject syllabuses. The 40 new items are original practice questions, not represented as official past questions. The 2027 syllabus should be checked on JAMB IBASS because a separate 2027 edition may not yet be published.
-
-Official syllabus: https://ibass.jamb.gov.ng/e-syllabus
-
-Install/update
+INSTALL
 1. Extract the ZIP.
-2. Upload the folder to a static HTTPS host (or use an existing local PWA server).
-3. Open it online once so the service worker can cache the app.
-4. Use the same origin to retain local progress. Browser storage is device/browser-specific; clear site data only if you intend to erase progress.
+2. Host the extracted folder on an HTTPS static host. Service workers do not run from a file:// path.
+3. Open the hosted app online and allow the first load to finish.
+4. In the Android browser menu, choose Install app or Add to Home screen.
+5. Open it once more online so the service worker can cache the app files. It can then run offline.
+
+UPDATES
+- Upload the contents of a newer release to the same HTTPS hosting location.
+- The service-worker cache version changes with releases. When the user opens the app online, it checks for an update and activates the new cached files.
+- The in-app Check for updates button requests an update check.
+- Progress remains in browser local storage when the same browser/site origin is retained. Export a backup before changing hosts or browsers.
+
+TESTING PERFORMED FOR THIS BUILD
+- JavaScript syntax check (node --check).
+- Question-bank integrity check: exactly 180 items, 60/40/40/40 subject split, unique question prompts within the bank, four distinct options per item, and valid answer indices.
+- ZIP archive integrity check.
+- Lesson data count check: 24 total lessons, 20 additional lessons.
+
+OFFICIAL REFERENCE
+JAMB website: https://jamb.gov.ng/
+JAMB IBASS e-syllabus: https://ibass.jamb.gov.ng/e-syllabus
+Official Use of English syllabus PDF: https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf
+Official Physics syllabus PDF: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
