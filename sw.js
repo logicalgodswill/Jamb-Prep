@@ -1,10 +1,12 @@
-const CACHE_NAME = "jamb350-v3";
+const CACHE_NAME = "jamb350-v03-tabs";
 const CORE_FILES = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png"
 ];
 
 self.addEventListener("install", event => {
@@ -14,8 +16,8 @@ self.addEventListener("install", event => {
     // prevent the service worker from installing.
     await cache.addAll(CORE_FILES);
     await Promise.all([
-      cache.add("./icon-192.png").catch(() => {}),
-      cache.add("./icon-512.png").catch(() => {})
+      cache.add("./icons/icon-192.png").catch(() => {}),
+      cache.add("./icons/icon-512.png").catch(() => {})
     ]);
     await self.skipWaiting();
   })());

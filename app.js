@@ -66,3 +66,35 @@ function chooseAnswer(choice){if(answered)return;answered=true;const q=courses[a
 function finishQuiz(){if(!data.completed.includes(activeSubject)){data.completed.push(activeSubject);save();}const p=$("learningPanel");p.innerHTML=`<h3>Practice complete</h3><p class="muted">You have finished the starter ${activeSubject} check. Review the explanation for every question, including the ones you answered correctly.</p><div class="lesson-actions"><button class="primary" id="reviewLesson">Review lesson</button><button class="secondary" id="chooseAnother">Choose another subject</button></div>`;$("reviewLesson").onclick=()=>openSubject(activeSubject);$("chooseAnother").onclick=()=>{$("subjects").scrollIntoView({behavior:"smooth"});p.hidden=true;};}
 document.querySelectorAll(".subject").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
 if("serviceWorker"in navigator&&location.protocol!=="file:")addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.error));
+// v0.3 tab navigation: buttons, horizontal swipes and keyboard arrows.
+(()=>{
+ const keys=['home','learn','practice','progress'];
+ const viewport=$('tabViewport'),track=$('tabTrack');
+ let current=0,startX=0,startY=0,tracking=false;
+ function activate(index,updateHash=true){
+  current=Math.max(0,Math.min(keys.length-1,index));
+  track.style.transform=`translate3d(${-current*100}%,0,0)`;
+  document.querySelectorAll('.nav-tab').forEach((b,i)=>{
+   const active=i===current;b.classList.toggle('active',active);
+   b.setAttribute('aria-current',active?'page':'false');
+  });
+  if(updateHash) history.replaceState(null,'','#'+keys[current]);
+ }
+ document.querySelectorAll('.nav-tab').forEach((b,i)=>b.addEventListener('click',()=>activate(i)));
+ viewport.addEventListener('touchstart',e=>{if(e.touches.length!==1)return;startX=e.touches[0].clientX;startY=e.touches[0].clientY;tracking=true;},{passive:true});
+ viewport.addEventListener('touchend',e=>{
+  if(!tracking)return;tracking=false;const t=e.changedTouches[0],dx=t.clientX-startX,dy=t.clientY-startY;
+  if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));
+ },{passive:true});
+ document.addEventListener('keydown',e=>{
+  if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
+  if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);
+ });
+ const initial=keys.indexOf(location.hash.slice(1));if(initial>0)activate(initial,false);else activate(0,false);
+ // Keep lesson completion visible in the Progress tab without changing stored data.
+ const progressPage=document.querySelector('[data-page="progress"]');
+ const summary=document.createElement('section');summary.className='card';summary.innerHTML='<p class="eyebrow">LEARNING RECORD</p><h2>Subject progress</h2><div id="subjectProgress"></div>';
+ progressPage.insertBefore(summary,progressPage.firstChild);
+ function updateProgress(){const target=$('subjectProgress');if(!target)return;target.innerHTML=['English','Mathematics','Physics','Chemistry'].map(name=>`<div class="progress-subject"><span>${name}</span><b>${data.completed.includes(name)?'Completed':'Not completed'}</b></div>`).join('');}
+ const originalRender=render;window.render=function(){originalRender();updateProgress();};updateProgress();
+})();
