@@ -1,31 +1,68 @@
 const $=id=>document.getElementById(id);
 const today=new Date().toISOString().slice(0,10);
-const defaults={date:today,minutes:0,goal:120};
-let data=JSON.parse(localStorage.getItem("jamb350")||"null")||defaults;
-if(data.date!==today)data={...defaults,goal:data.goal||120};
-function save(){localStorage.setItem("jamb350",JSON.stringify(data));render();}
-function fmt(m){const h=Math.floor(m/60),r=m%60;return h?`${h}h ${r}m`:`${r}m`;}
-function render(){const pct=Math.min(100,Math.round(data.minutes/data.goal*100));$("studiedTime").textContent=fmt(data.minutes);$("goalTime").textContent=fmt(data.goal);$("remainingTime").textContent=fmt(Math.max(0,data.goal-data.minutes));$("progressPercent").textContent=pct+"%";$("progressBar").style.width=pct+"%";$("dailyGoal").value=String(data.goal);$("todayLabel").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"});}
+const defaults={date:today,minutes:0,goal:120,completed:[],attempts:{}};
+let data=JSON.parse(localStorage.getItem("jamb350v2")||"null")||defaults;
+if(data.date!==today)data={...data,date:today,minutes:0,goal:data.goal||120};
+data.completed=data.completed||[];data.attempts=data.attempts||{};
+function save(){localStorage.setItem("jamb350v2",JSON.stringify(data));render();}
+function fmt(m){let h=Math.floor(m/60),r=m%60;return h?`${h}h ${r}m`:`${r}m`;}
+function render(){let pct=Math.min(100,Math.round(data.minutes/data.goal*100));$("studiedTime").textContent=fmt(data.minutes);$("goalTime").textContent=fmt(data.goal);$("remainingTime").textContent=fmt(Math.max(0,data.goal-data.minutes));$("progressPercent").textContent=pct+"%";$("progressBar").style.width=pct+"%";$("dailyGoal").value=String(data.goal);$("todayLabel").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"});}
 render();
-function network(){ $("networkStatus").textContent=navigator.onLine?"Online":"Offline mode"; }
-window.addEventListener("online",network);window.addEventListener("offline",network);network();
-$("dailyGoal").addEventListener("change",e=>{data.goal=Number(e.target.value);save();});
-$("resetDay").addEventListener("click",()=>{if(confirm("Reset today's study time?")){data.minutes=0;save();}});
-let remaining=25*60,interval=null,running=false;
+function net(){$("networkStatus").textContent=navigator.onLine?"Online":"Offline mode";}addEventListener("online",net);addEventListener("offline",net);net();
+$("dailyGoal").onchange=e=>{data.goal=+e.target.value;save();};
+$("resetDay").onclick=()=>{if(confirm("Reset today's study time?")){data.minutes=0;save();}};
+let remaining=1500,interval=null,running=false;
 function showTimer(){$("timerDisplay").textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+String(remaining%60).padStart(2,"0");}
-$("sessionLength").addEventListener("change",e=>{pause();remaining=Number(e.target.value)*60;showTimer();});
-function pause(){if(interval)clearInterval(interval);interval=null;running=false;}
-$("startTimer").addEventListener("click",()=>{if(running)return;running=true;interval=setInterval(()=>{remaining--;showTimer();if(remaining<=0){pause();data.minutes+=Number($("sessionLength").value);save();alert("Focus session complete. Take a short break.");remaining=Number($("sessionLength").value)*60;showTimer();}},1000);});
-$("pauseTimer").addEventListener("click",pause);
-$("resetTimer").addEventListener("click",()=>{pause();remaining=Number($("sessionLength").value)*60;showTimer();});
-showTimer();
-const outlines={
-"English":["Comprehension and summary","Lexis and structure","Oral forms","Sentence interpretation","Literary appreciation"],
-"Mathematics":["Number and numeration","Algebra and processes","Geometry and trigonometry","Calculus","Statistics and probability"],
-"Physics":["Measurement and units","Motion and forces","Energy and work","Waves and sound","Electricity and magnetism","Modern physics"],
-"Chemistry":["Atomic structure","Chemical combination and bonding","Stoichiometry","Acids, bases and salts","Organic chemistry","Electrochemistry"]
+function pause(){clearInterval(interval);interval=null;running=false;}
+$("sessionLength").onchange=e=>{pause();remaining=+e.target.value*60;showTimer();};
+$("startTimer").onclick=()=>{if(running)return;running=true;interval=setInterval(()=>{remaining--;showTimer();if(remaining<=0){pause();data.minutes+=+$("sessionLength").value;save();alert("Focus session complete. Take a short break.");remaining=+$("sessionLength").value*60;showTimer();}},1000);};
+$("pauseTimer").onclick=pause;$("resetTimer").onclick=()=>{pause();remaining=+$("sessionLength").value*60;showTimer();};showTimer();
+const courses={
+"Mathematics":{title:"Number foundations: integers and signs",duration:"15–20 min",body:[
+["1. What is an integer?","An integer is a whole number, its negative, or zero. Examples include −5, −1, 0, 3 and 12. Fractions such as ½ and decimals such as 2.5 are not integers."],
+["2. The number line","Numbers farther to the right are greater. Therefore, +3 is greater than −2. A negative number is not automatically greater because its digits look larger: −8 is less than −3."],
+["3. Adding integers","When signs are the same, add the magnitudes and keep the sign: (−4)+(−3)=−7. When signs differ, subtract the smaller magnitude from the larger and keep the sign of the number with the larger magnitude: (−8)+5=−3."],
+["4. Subtracting integers","Subtracting a number is the same as adding its opposite. For example, 6−(−2)=6+2=8. The two minus signs have different roles: the first means subtraction; the second identifies a negative number."]
+],example:"Think of a number line: moving right increases the value; moving left decreases it. This picture helps explain why −2 is greater than −5.",questions:[
+{q:"Which of these is an integer?",o:["2.5","−7","⅓","4.8"],a:1,e:"−7 is an integer because integers include negative whole numbers, zero and positive whole numbers."},
+{q:"Evaluate: (−6) + 9.",o:["−15","−3","3","15"],a:2,e:"The signs differ, so subtract 6 from 9. Keep the positive sign because 9 has the greater magnitude. Answer: 3."},
+{q:"Evaluate: 5 − (−4).",o:["1","−1","9","−9"],a:2,e:"Subtracting a negative is adding its opposite: 5−(−4)=5+4=9."}
+]},
+"Physics":{title:"Physical quantities: scalars and vectors",duration:"15–20 min",body:[
+["1. Physical quantities","A physical quantity is a property that can be measured and expressed with a number and a unit. Examples include length (metre), mass (kilogram) and time (second)."],
+["2. Scalars","A scalar has magnitude only. Magnitude means size or amount. Examples include mass, time, temperature, distance, speed and energy."],
+["3. Vectors","A vector has both magnitude and direction. Examples include displacement, velocity, acceleration and force. Saying '5 metres' gives a distance; saying '5 metres east' gives a directed displacement."],
+["4. Why direction matters","If you walk 3 m east and then 3 m west, your total distance is 6 m, but your displacement is zero because you finish where you started."]
+],example:"Distance tells how much ground you covered. Displacement tells how far and in what direction you are from your starting point.",questions:[
+{q:"Which quantity is a vector?",o:["Mass","Time","Speed","Force"],a:3,e:"Force has magnitude and direction, so it is a vector."},
+{q:"A person walks 4 m east, then 4 m west. What is the displacement?",o:["8 m east","8 m west","0 m","4 m east"],a:2,e:"The person ends at the starting point. The net change in position is zero, so displacement is 0 m."},
+{q:"Which statement describes a scalar?",o:["It has magnitude and direction","It has magnitude only","It must be measured in metres","It is always positive"],a:1,e:"A scalar is described by magnitude only; it does not require a direction."}
+]},
+"Chemistry":{title:"Matter and its particle model",duration:"15–20 min",body:[
+["1. What is matter?","Matter is anything that has mass and occupies space. Air, water, stone and cooking oil are all matter."],
+["2. The particle model","Matter is made of tiny particles. These particles are in constant motion, and there are spaces between them. The arrangement and movement of particles help explain the different states of matter."],
+["3. Solids, liquids and gases","In a solid, particles are close together and mainly vibrate around fixed positions. In a liquid, particles remain close but can move past one another. In a gas, particles are far apart and move freely."],
+["4. Changes of state","Melting changes a solid to a liquid; freezing changes a liquid to a solid; evaporation or boiling changes a liquid to a gas; condensation changes a gas to a liquid. A change of state is a physical change, not automatically a chemical reaction."]
+],example:"Perfume spreading through a room is diffusion: gas particles move and mix through the available space.",questions:[
+{q:"Which statement best defines matter?",o:["Anything that gives off light","Anything that has mass and occupies space","Anything that can be seen","Anything that is solid"],a:1,e:"Matter has mass and occupies space. Gases such as air are matter even though they may be invisible."},
+{q:"What happens during melting?",o:["Liquid changes to gas","Gas changes to liquid","Solid changes to liquid","Liquid changes to solid"],a:2,e:"Melting is the change of state from solid to liquid."},
+{q:"In which state are particles generally farthest apart?",o:["Solid","Liquid","Gas","All are equally spaced"],a:2,e:"Gas particles are generally much farther apart and move freely."}
+]},
+"English":{title:"Parts of speech: nouns, verbs and adjectives",duration:"15–20 min",body:[
+["1. Why word classes matter","Words perform different jobs in sentences. Recognising their functions helps with grammar, comprehension and sentence interpretation."],
+["2. Nouns","A noun names a person, place, thing or idea. Examples: student, Enugu, phone, honesty. In 'The student reads', student is a noun."],
+["3. Verbs","A verb expresses an action or a state. Examples: write, repair, think, is and seem. In 'The student reads', reads is the verb."],
+["4. Adjectives","An adjective describes or gives more information about a noun or pronoun. In 'The careful technician repaired the phone', careful describes technician."]
+],example:"In 'The intelligent student solved the difficult question', intelligent describes student and difficult describes question. Both are adjectives.",questions:[
+{q:"Which word is the verb in: 'The technician repaired the phone'?",o:["technician","repaired","phone","the"],a:1,e:"Repaired expresses the action performed. It is the verb."},
+{q:"Which word is an adjective in: 'She bought a durable phone'?",o:["bought","she","durable","phone"],a:2,e:"Durable describes the noun phone, so it is an adjective."},
+{q:"Which of these is an abstract noun?",o:["Table","Honesty","Lagos","Teacher"],a:1,e:"Honesty names an idea or quality that cannot be physically touched. It is an abstract noun."}
+]}
 };
-document.querySelectorAll(".subject").forEach(btn=>btn.addEventListener("click",()=>{const name=btn.dataset.subject,p=$("subjectPanel");p.hidden=false;p.innerHTML=`<h3>${name}: learning outline</h3><p>We will build each topic from foundations to JAMB-level practice. This is a starter outline; the complete syllabus-aligned lessons and question bank will be added in later versions.</p><ul>${outlines[name].map(x=>`<li>${x}</li>`).join("")}</ul>`;}));
-$("subjectsNav").addEventListener("click",()=>document.querySelector(".subjects").scrollIntoView({behavior:"smooth"}));
-$("studyNav").addEventListener("click",()=>document.getElementById("timerDisplay").scrollIntoView({behavior:"smooth"}));
-if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.error));}
+let activeSubject=null,activeQuestion=0,answered=false;
+function openSubject(name){activeSubject=name;const c=courses[name],panel=$("learningPanel");panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · FOUNDATION LESSON · ${c.duration}</div><h3>${c.title}</h3>${c.body.map(([h,p])=>`<div class="lesson-body"><p><b>${h}</b><br>${p}</p></div>`).join("")}<div class="callout"><b>Remember:</b> ${c.example}</div><div class="lesson-actions"><button class="primary" id="beginQuiz">I understand — practise</button><button class="secondary" id="closeLesson">Close</button></div>`;$("beginQuiz").onclick=()=>showQuestion(0);$("closeLesson").onclick=()=>{panel.hidden=true;};panel.scrollIntoView({behavior:"smooth",block:"start"});}
+function showQuestion(i){activeQuestion=i;answered=false;const c=courses[activeSubject],q=c.questions[i],panel=$("learningPanel");panel.innerHTML=`<div class="lesson-meta">${activeSubject.toUpperCase()} · CHECK YOUR UNDERSTANDING · QUESTION ${i+1} OF ${c.questions.length}</div><h3>${q.q}</h3><div id="options">${q.o.map((o,j)=>`<button class="quiz-option" data-index="${j}">${String.fromCharCode(65+j)}. ${o}</button>`).join("")}</div><div id="feedback"></div><div class="lesson-actions"><button class="secondary" id="backLesson">Back to lesson</button><button class="primary" id="nextQuestion" hidden>${i===c.questions.length-1?"Finish practice":"Next question"}</button></div>`;document.querySelectorAll(".quiz-option").forEach(b=>b.onclick=()=>chooseAnswer(+b.dataset.index));$("backLesson").onclick=()=>openSubject(activeSubject);$("nextQuestion").onclick=()=>i===c.questions.length-1?finishQuiz():showQuestion(i+1);panel.scrollIntoView({behavior:"smooth",block:"start"});}
+function chooseAnswer(choice){if(answered)return;answered=true;const q=courses[activeSubject].questions[activeQuestion],correct=choice===q.a;data.attempts[activeSubject]=(data.attempts[activeSubject]||0)+1;document.querySelectorAll(".quiz-option").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("correct");if(j===choice&&!correct)b.classList.add("wrong");});$("feedback").innerHTML=`<div class="feedback"><b>${correct?"Correct!":"Not quite."}</b> ${q.e}</div>`;$("nextQuestion").hidden=false;save();}
+function finishQuiz(){if(!data.completed.includes(activeSubject)){data.completed.push(activeSubject);save();}const p=$("learningPanel");p.innerHTML=`<h3>Practice complete</h3><p class="muted">You have finished the starter ${activeSubject} check. Review the explanation for every question, including the ones you answered correctly.</p><div class="lesson-actions"><button class="primary" id="reviewLesson">Review lesson</button><button class="secondary" id="chooseAnother">Choose another subject</button></div>`;$("reviewLesson").onclick=()=>openSubject(activeSubject);$("chooseAnother").onclick=()=>{$("subjects").scrollIntoView({behavior:"smooth"});p.hidden=true;};}
+document.querySelectorAll(".subject").forEach(b=>b.onclick=()=>openSubject(b.dataset.subject));
+if("serviceWorker"in navigator&&location.protocol!=="file:")addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(console.error));

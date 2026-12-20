@@ -1,28 +1,24 @@
-# JAMB 350+ PWA — starter version
+# JAMB 350+ PWA — Version 0.2
 
-This is the first working foundation of your personal JAMB preparation app.
+## New in this version
+- Four starter foundation lessons (English, Mathematics, Physics, Chemistry)
+- Interactive one-question-at-a-time practice
+- Correct/incorrect feedback and explanations
+- Daily study timer and goal tracking
+- Local persistence for study minutes, quiz attempts and completed starter checks
+- Offline app-shell caching and installable PWA manifest
 
-## Included
-- Installable PWA structure (manifest + service worker)
-- Offline caching after the first successful load
-- Local study-time tracking
-- Focus timer
-- Daily goal selector (2 to 6 hours)
-- Four subject sections with starter topic outlines
-- Progress saved in the browser on this device
+## Update the existing GitHub Pages project
+1. Download and extract this ZIP on your phone.
+2. Open your existing GitHub repository.
+3. Replace `index.html`, `styles.css`, `app.js`, `sw.js`, and `manifest.webmanifest` with the files in this package. Upload the `icons` folder too if it differs.
+4. Commit the changes to the `main` branch.
+5. Wait for GitHub Pages to deploy.
+6. Open the same app address. If the old version remains, close the installed PWA fully, open the site in Chrome and refresh. The service worker uses a new cache version (`jamb350-v2`).
 
-## Publish free with GitHub Pages
-1. Create a GitHub account and a new **public** repository, e.g. `jamb-350-pwa`.
-2. Upload all files and folders from this ZIP to the repository root. Keep the folder structure.
-3. In the repository, open **Settings → Pages**.
-4. Under Build and deployment, select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
-5. Wait for GitHub Pages to publish. Open the provided HTTPS address in Chrome on Android.
-6. In Chrome, use the three-dot menu → **Install app** or **Add to Home screen**.
-
-## Important
-- This is a starter MVP, not the complete syllabus/question bank yet.
-- Service workers require HTTPS (GitHub Pages provides HTTPS) or localhost.
-- Progress is currently stored only on this browser/device. Clearing site data can erase it.
-- The first load needs internet; after the assets are cached, the app shell opens offline.
-- No personal data is uploaded to a server.
-- Before relying on study content, we will align lessons and practice questions with the current official JAMB syllabus.
+## Important limitations
+- This is an early learning-engine preview, not the complete JAMB syllabus or a full CBT simulator.
+- Starter lesson topics are foundational examples. They must be mapped against the current official JAMB syllabus before being treated as complete coverage.
+- The official syllabus portal is https://ibass.jamb.gov.ng/e-syllabus.
+- Progress is saved in this browser/device only. No cloud backup or sync is implemented.
+- The first updated load requires internet; cached app resources should then work offline.
