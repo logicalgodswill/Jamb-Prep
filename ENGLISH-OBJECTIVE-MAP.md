@@ -2,8 +2,12 @@
 
 **Source of truth:** JAMB IBASS, *Use of English* syllabus PDF, retrieved 21 December 2026.  
 **Official source:** https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf  
-**App build:** 2.4.7  
+**App build:** 2.5.3  
 **Scope note:** This map is a first explicit objective-level mapping for Use of English. The approved reading-text objective is intentionally external self-study; the app does not create novel-based questions at the user's direction.
+
+## Assessment inventory
+
+The 22 English lesson units now contain 88 in-lesson checks (four per unit) in build 2.5.3. One new skill-focused check was added to every English lesson. This is a starter assessment layer, not a 40–100-question mastery bank. Reading-text questions remain intentionally excluded; objective-level academic verification is still in progress.
 
 ## General objectives
 
@@ -16,10 +20,10 @@
 
 | ID | Official objective / content | Lesson mapping | Assessment route |
 |---|---|---|---|
-| ENG-A-01 | Identify main points/topic sentences in passages | Main points and topic sentences; Comprehension: reading for meaning | Three checks in the main-points lesson; passage practice |
-| ENG-A-02 | Determine implied meanings | Implied meaning and inference; Comprehension: inference, tone and main idea | Three checks in the inference lesson; passage practice |
-| ENG-A-03 | Identify grammatical functions of words, phrases, clauses and figurative/idiomatic expressions | Meaning and grammatical function in context; Word classes and grammatical functions; Clauses and sentence patterns; Figurative language and idioms | Three checks in each mapped lesson; contextual English items |
-| ENG-A-04 | Deduce/infer writers' intentions, including mood, attitude and opinion | Writer's intention, mood and attitude; Comprehension: inference, tone and main idea | Three checks in the writer-intention lesson; passage practice |
+| ENG-A-01 | Identify main points/topic sentences in passages | Main points and topic sentences; Comprehension: reading for meaning | Four checks in the main-points lesson; passage practice |
+| ENG-A-02 | Determine implied meanings | Implied meaning and inference; Comprehension: inference, tone and main idea | Four checks in the inference lesson; passage practice |
+| ENG-A-03 | Identify grammatical functions of words, phrases, clauses and figurative/idiomatic expressions | Meaning and grammatical function in context; Word classes and grammatical functions; Clauses and sentence patterns; Figurative language and idioms | Four checks in each mapped lesson; contextual English items |
+| ENG-A-04 | Deduce/infer writers' intentions, including mood, attitude and opinion | Writer's intention, mood and attitude; Comprehension: inference, tone and main idea | Four checks in the writer-intention lesson; passage practice |
 | ENG-A-CONTENT-01 | Description, narration, exposition and argumentation/persuasion | Comprehension: reading for meaning | Passage interpretation checks and passage bank |
 | ENG-A-CONTENT-02 | Synthesis of ideas from passages | Summary and synthesis of ideas | Three in-lesson checks |
 | ENG-A-CONTENT-03 | Cloze passage (one of the three passages in the official structure) | Cloze test: grammar and context | Three in-lesson checks plus 10 cloze items |
@@ -29,8 +33,8 @@
 
 | ID | Official objective | Lesson mapping | Assessment route |
 |---|---|---|---|
-| ENG-B-01 | Identify words/expressions in ordinary, figurative and idiomatic contexts | Figurative language and idioms; Meaning and grammatical function in context | Three checks in each mapped lesson |
-| ENG-B-02 | Determine similar and opposite meanings of words | Synonyms; Antonyms | Three checks in each lesson; topic-tagged practice |
+| ENG-B-01 | Identify words/expressions in ordinary, figurative and idiomatic contexts | Figurative language and idioms; Meaning and grammatical function in context | Four checks in each mapped lesson |
+| ENG-B-02 | Determine similar and opposite meanings of words | Synonyms; Antonyms | Four checks in each lesson; topic-tagged practice |
 | ENG-B-03 | Differentiate between correct and incorrect spellings | Spelling and punctuation mechanics | Three in-lesson checks |
 | ENG-B-04 | Identify grammatical patterns in use | Clauses and sentence patterns; Word classes and grammatical functions; Tense and aspect; Concord; Degree and question tags | Three checks per mapped lesson |
 | ENG-B-05 | Interpret information conveyed in sentences | Sentence interpretation and paraphrase | Three in-lesson checks |
@@ -41,7 +45,7 @@
 |---|---|---|---|
 | ENG-C-01 | Make distinctions among vowel types | English vowel sounds | Three in-lesson checks |
 | ENG-C-02 | Differentiate among consonant types | Consonants and consonant clusters | Three in-lesson checks |
-| ENG-C-03 | Identify correct pronunciation of individual words and articulation of connected speech | Rhymes and homophones; Word stress; Emphatic stress and contrast; English vowel sounds; Consonants and consonant clusters | Three checks in each mapped lesson |
+| ENG-C-03 | Identify correct pronunciation of individual words and articulation of connected speech | Rhymes and homophones; Word stress; Emphatic stress and contrast; English vowel sounds; Consonants and consonant clusters | Four checks in each mapped lesson |
 
 ## Official structure reference
 
