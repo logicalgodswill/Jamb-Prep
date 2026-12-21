@@ -91,3 +91,10 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - New lesson module remains loaded as a core service-worker asset; cache and app/backup version advanced to 2.4.3.
 - Current official IBASS English, Chemistry and Physics PDF sources were confirmed in the latest source review. Mathematics PDF could not be independently verified from the JavaScript-only IBASS portal and remains an explicit verification blocker.
 - The detailed objective map and 40–100 quality-checked questions per topic are still not complete. Lesson checks are not a substitute for the planned mastery bank.
+
+
+## Progress update — build 2.4.4
+- Added four English lessons: synonyms, antonyms, sentence interpretation, and degree/question tags. English topic lessons increased from 11 to 15; total guided lessons increased from 109 to 113.
+- Strengthened the source audit to check authored-bank duplicate stems, blank/repeated answer options, explanations, and lesson question option/key structure across all subjects. These are structural checks only; they cannot establish that a keyed answer is academically correct.
+- The official IBASS English objectives include passage main points, implied meanings, grammatical functions, writer intention/mood/attitude, and synthesis; the app roadmap still needs an explicit objective-level mapping to demonstrate coverage. Prescribed reading-text assessment remains external self-study at the user's request.
+- Current Mathematics syllabus PDF verification and complete objective-level mapping remain blockers. Do not call this a complete release.
