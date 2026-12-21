@@ -348,7 +348,8 @@ L('Measures of dispersion','Measures of dispersion',[
  ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
  ['Variance and standard deviation','Population variance = Σ(x − x̄)²/N (for a frequency table Σf(x − x̄)²/Σf, where N = Σf). Population standard deviation = √(population variance). If a question asks for sample variance, use the sample divisor n − 1 instead; do not mix the two conventions. Equivalent form: variance = Σx²/n − x̄².'],
  ['Interpreting','A larger standard deviation means more spread. Adding a constant to every value does not change the spread; multiplying by k multiplies the standard deviation by k.'],
- ['Steps','1) Find the mean. 2) Find each deviation. 3) Square for population variance or take absolute values for mean deviation. 4) Divide by N (or total frequency) for population variance; divide by n-1 for sample variance. For grouped mean deviation use Σf|x-mean|/Σf with class midpoints. For grouped population standard deviation use the square root of Σf(x-mean)^2/Σf.']
+ ['Steps','1) Find the mean. 2) Find each deviation. 3) Square for population variance or take absolute values for mean deviation. 4) Divide by N (or total frequency) for population variance; divide by n-1 for sample variance. For grouped mean deviation use Σf|x-mean|/Σf with class midpoints. For grouped population standard deviation use the square root of Σf(x-mean)^2/Σf.'],
+ ['Grouped dispersion — worked frequency-table calculation','For values 2, 4, 6 with frequencies 1, 2, 1, total frequency N=4 and mean x̄=(2+8+6)/4=4. The absolute deviations are 2, 0, 2, so Σf|x−x̄|=1(2)+2(0)+1(2)=4 and mean deviation=4/4=1. Squared deviations are 4, 0, 4, so Σf(x−x̄)²=1(4)+2(0)+1(4)=8. Population variance=8/4=2 and population standard deviation=√2≈1.414. This uses class values as exact observations; for grouped intervals, use class midpoints and report estimates.']
 ],'Data 2, 4, 6, 8: x̄ = 5; squared deviations 9, 1, 1, 9; variance = 20/4 = 5. Grouped data: values 2,4,6 with frequencies 1,2,1 have mean 4; mean deviation=(1×2+2×0+1×2)/4=1; population variance=(1×4+2×0+1×4)/4=2 and standard deviation=√2.',[
  ['Range of 12, 5, 19, 8.',['14','7','24','19'],0,'19 − 5.'],
  ['Variance of 1, 3, 5.',['8/3','2','4','3'],0,'Deviations −2, 0, 2: 8/3.'],
@@ -358,7 +359,10 @@ L('Measures of dispersion','Measures of dispersion',[
  ["The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the population variance.",["4","5","6","8"],0,"The weighted mean is 6. The weighted squared-deviation sum is 1(16)+2(4)+3(0)+4(4)=40; divide by total frequency 10 to get variance 4."],
  ["Find the mean deviation about the mean for 2, 4, 6 and 8.",["2","1","√5","5"],0,"The mean is 5. The absolute deviations are 3, 1, 1 and 3; their mean is 8/4=2."],
  ["For a frequency distribution, the population standard deviation is the square root of the ___.",["population variance","range","mean deviation","median"],0,"By definition, standard deviation is the positive square root of variance."],
- ["Values 2, 4 and 6 have frequencies 1, 2 and 1. Find the population variance.",["2","1","4","√2"],0,"Mean=4; weighted squared deviations=4+0+4=8; divide by total frequency 4 to get 2."]]),
+ ["Values 2, 4 and 6 have frequencies 1, 2 and 1. Find the population variance.",["2","1","4","√2"],0,"Mean=4; weighted squared deviations=4+0+4=8; divide by total frequency 4 to get 2."],
+ ["For values 2, 4 and 6 with frequencies 1, 2 and 1, find the grouped mean deviation about the mean.",["1","2","√2","4"],0,"Mean=4; weighted absolute deviations=1(2)+2(0)+1(2)=4; divide by total frequency 4 to get 1."],
+ ["For values 2, 4 and 6 with frequencies 1, 2 and 1, find the population standard deviation.",["√2","2","1","2√2"],0,"Mean=4; weighted squared deviations=1(4)+2(0)+1(4)=8; variance=8/4=2; standard deviation=√2."]
+]),
 
 L('Permutation and combination','Permutation and combination',[
  ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],
