@@ -507,3 +507,14 @@ SESSION 24 — PHYSICS WAVES AND SOUND EXPANSION — 21 DECEMBER 2026
 - Structural audit: 39 lessons and 320 rows parsed; four distinct options, valid answer indices, non-empty explanations, zero exact duplicate stems and zero structural errors.
 - Lesson source commit: 362c5eb872622586b1a6d950b1c8fb9eaf592ae2; objective-map commit: 97d3abe244d9b86ed0f732970fade7aefbba06f8.
 - Independent answer-key review, full objective traceability, visual/practical checks and Android offline/runtime tests remain outstanding.
+
+
+SESSION 25 — GEOMETRICAL OPTICS AND SPECTRUM ASSESSMENT — 21 DECEMBER 2026
+- Reflection of light: +2 checks; now 11. Added concave-mirror virtual-image magnification and convex-mirror image-distance calculations.
+- Refraction of light: +2 checks; now 11. Added a converging-lens image-distance calculation and optical-fibre total-internal-reflection principle.
+- Optical instruments: +3 checks; now 13. Added projector focusing and image-size calculations, plus numerical hypermetropia correction.
+- Dispersion/EM spectrum: +2 checks; now 12. Added frequency-to-wavelength conversion and photoelectric detection of ultraviolet radiation.
+- Added 9 checks. Physics inventory: 39 lessons, 329 checks.
+- Structural validation: 39 lesson objects and 329 question rows; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems or malformed structures.
+- Lesson-source commit: e6b58571007360487b73533d849c16a77c427680.
+- This does not certify academic accuracy or full syllabus coverage. Remaining: complete objective-by-objective mapping, visual ray constructions, practical/apparatus tasks, independent answer-key review and real Android install/offline/runtime tests.
