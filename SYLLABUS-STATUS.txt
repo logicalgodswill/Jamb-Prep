@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.4.5
+App build under audit: 2.4.6
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -33,7 +33,7 @@ The current official Use of English PDF describes 60 questions:
 
 IMPORTANT COVERAGE LIMITATIONS
 - The 109 entries are roadmap headings, not a verified line-by-line transcription of every official syllabus objective.
-- The app currently has 24 foundation/bridge lessons, 23 dedicated Mathematics topic lessons, 39 Physics topic lessons, 15 English topic lessons and 24 Chemistry topic lessons (125 guided lessons total). English and Chemistry coverage remains partial, and all four subjects still require objective-by-objective mapping and review.
+- The app currently has 24 foundation/bridge lessons, 23 dedicated Mathematics topic lessons, 39 Physics topic lessons, 22 English topic lessons and 24 Chemistry topic lessons (132 guided lessons total). English and Chemistry coverage remains partial, and all four subjects still require objective-by-objective mapping and review.
 - A topic heading or a question tag does not prove that all objectives under that topic have been taught or assessed.
 - Per the user's instruction, the app intentionally contains no questions based on the prescribed reading text (the novel). Candidates should study the current JAMB-prescribed novel independently. The CBT's English practice set uses other English skills instead, so its 60-question distribution is a practice allocation, not a claim to reproduce every official component.
 - The app's 180-question CBT is a practice simulation. Its questions are original practice items, not authenticated JAMB past questions or official questions.
@@ -53,7 +53,7 @@ Recheck IBASS for amendments before each examination cycle. This document record
 CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.3)
 - Added six English topic lessons: comprehension passage analysis, synthesis/summary, word classes, spelling and punctuation, consonants/clusters, and word stress.
 - Added seven Chemistry topic lessons: atomic structure/isotopes, nuclear chemistry, air, water, solubility/solutions/colloids, environmental pollution, and acids/bases/salts.
-- Current dedicated topic-lesson counts: Mathematics 23, Physics 39, English 15, Chemistry 24; plus 24 foundation/bridge lessons = 125 guided lessons.
+- Current dedicated topic-lesson counts: Mathematics 23, Physics 39, English 22, Chemistry 24; plus 24 foundation/bridge lessons = 132 guided lessons.
 - The new lessons include worked examples and three in-lesson checks each. These checks are not counted as part of the proposed 40–100 question-per-topic mastery bank.
 - Official source review confirmed the current IBASS English, Chemistry and Physics PDF URLs listed above. The IBASS portal is a JavaScript application and the current Mathematics PDF could not be independently verified in this pass; Mathematics is explicitly still pending rather than assumed current.
 - The official English PDF now located through IBASS identifies comprehension, lexis/structure and oral forms objectives. The prescribed reading-text objective remains deliberately excluded from in-app assessment at the user's request and must be recorded as external self-study.
@@ -70,3 +70,10 @@ CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.5)
 - Added the remaining 12 Chemistry topic lessons: redox, electrolysis, energy changes, reaction rates, equilibrium, non-metals, metals, organic nomenclature/hydrocarbons, oxygen-containing organic compounds, esters/soaps/amines, biomolecules/polymers, and chemistry in industry.
 - Chemistry now has 24 dedicated topic lessons matching the 24 app roadmap entries. This is topic-heading coverage only; each detailed official objective still requires explicit mapping and academic review.
 - Total guided lessons: 125 (24 foundation/bridge, 23 Mathematics, 39 Physics, 15 English, 24 Chemistry).
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.6)
+- Added seven English lessons: main points/topic sentences, implied meaning/inference, words/phrases/clauses/idioms in context, writer intention/mood/attitude, cloze strategy, rhymes/homophones, and emphatic stress.
+- English now has 22 dedicated topic lessons. The approved reading-text/novel item remains deliberately excluded from in-app assessment and is recorded as candidate self-study.
+- The source audit now requires an exact lesson-topic mapping for every roadmap heading, with only the approved reading text exempted. This is topic-heading coverage, not a substitute for the full detailed objective-to-question matrix.
+- Total guided lessons: 132 (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry).
