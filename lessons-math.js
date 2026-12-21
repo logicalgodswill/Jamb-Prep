@@ -280,7 +280,7 @@ L('Differentiation','Differentiation',[
  ["Differentiate y=3x⁴−2x²+5 with respect to x.",["12x³−4x","12x³−2x","3x³−4x","12x⁴−4x"],0,"Apply the power rule term by term; the constant differentiates to zero."],
  ["Differentiate y=sin(3x)+2cos x.",["3cos(3x)−2sin x","cos(3x)−2sin x","3cos(3x)+2sin x","3sin(3x)−2cos x"],0,"Use the chain rule on sin(3x), and d(cos x)/dx=−sin x."],
  ["Differentiate y=tan(2x).",["2sec²(2x)","sec²(2x)","2tan(2x)","−2sec²(2x)"],0,"Chain rule: derivative of 2x is 2, multiplied by sec²(2x)."],
- ["Evaluate lim(x→0) [√(x+1)−1]/x.",["1/2","1","0","2"],0,"Multiply by the conjugate to obtain 1/(√(x+1)+1), then substitute x=0."],
+ ["Evaluate lim(x→0) [√(x+1)−1]/x.",["1/2","1","0","2"],0,"Multiply by the conjugate to obtain 1/(√(x+1)+1), then substitute x=0."]]),
 
 L('Application of differentiation','Application of differentiation',[
  ['Rate of change','If s is displacement, velocity v = ds/dt and acceleration a = dv/dt. For area A = πr², dA/dr = 2πr, so dA/dt = 2πr × dr/dt (chain rule).'],
