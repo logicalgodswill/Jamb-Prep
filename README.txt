@@ -1,4 +1,16 @@
-JAMB 350+ STUDY COMPANION — VERSION 2.2.1
+JAMB 350+ STUDY COMPANION — VERSION 2.4.0
+
+NEW IN 2.4.0 (Physics complete)
+- 39 new Physics lessons, one for every official topic (lessons-phys.js), reachable from Learn or the Learn button in the Syllabus tab.
+- About 1,800 Physics practice questions (gen-phys.js): computed calculation questions plus concept questions. Every Physics topic has at least 25 questions; most have 60. The thinnest are Structure of matter and kinetic theory (25), Dispersion of light and the EM spectrum (39), Refraction (41) and Change of state (43).
+- The CBT pool now covers Mathematics and Physics generated questions.
+- Still to do: Chemistry and English lessons and larger question banks.
+
+NEW IN 2.3.0 (Mathematics complete; other subjects still to come)
+- 23 new Mathematics lessons, one for every official topic (sets, matrices, variation, binary operations, probability, and so on). Each has key ideas, a worked example and check questions. Open them from Learn, or tap Learn beside a topic in the Syllabus tab.
+- 1,380 generated Mathematics practice questions (60 per topic). Answers are computed in code, with wrong options based on common mistakes, so every variant is exact. Every Maths topic now has 60+ questions to drill.
+- The full CBT now draws a fresh paper every time. English keeps the fixed official-structure set; Mathematics, Physics and Chemistry are sampled topic by topic from the whole practice pool (1,700+ questions). An unfinished test resumes with its own questions.
+- Physics, Chemistry and English still have topic lessons only for the original 24 lessons, and 3 to 11 questions per topic for most topics. They are next.
 
 NEW IN 2.2.0
 - 167 extra practice questions (more.js): every official topic now has at least 3 questions, so every Practise button has something to drill. They are used in topic practice and drills only; the 180-question CBT is unchanged. The approved English reading text still depends on the JAMB-prescribed novel.

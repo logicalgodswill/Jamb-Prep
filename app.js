@@ -67,6 +67,10 @@ expandedCourses.English.push(
 );
 
 let activeSubject=null,activeCourse=null;
+if(typeof LESSONS_MATHS!=='undefined')expandedCourses.Mathematics.push(...LESSONS_MATHS);
+if(typeof LESSONS_PHYSICS!=='undefined')expandedCourses.Physics.push(...LESSONS_PHYSICS);
+function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
+function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
 function openSubject(name){activeSubject=name;const list=[courses[name],...(expandedCourses[name]||[])];const panel=$('learningPanel');panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · LEARNING PATH</div><h3>Choose a lesson</h3><p class="muted">Start with the foundation, then continue through the additional topic lessons. Your progress stays on this device.</p><div class="lesson-actions" style="display:grid;grid-template-columns:1fr;">${list.map((c,i)=>`<button class="secondary" data-lesson="${i}" style="text-align:left">${i+1}. ${c.title}<br><small>${c.duration}</small></button>`).join('')}</div><button class="text-btn" id="closeLesson">Close</button>`;panel.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>openCourse(name,Number(b.dataset.lesson)));$('closeLesson').onclick=()=>{panel.hidden=true;};panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function openCourse(name,index){activeSubject=name;activeCourse=[courses[name],...(expandedCourses[name]||[])][index];const c=activeCourse,panel=$('learningPanel');panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · LESSON ${index+1} · ${c.duration}</div><h3>${c.title}</h3>${c.body.map(([h,p])=>`<div class="lesson-body"><p><b>${h}</b><br>${p}</p></div>`).join('')}<div class="callout"><b>Worked example / key idea:</b> ${c.example}</div><div class="lesson-actions"><button class="primary" id="beginQuiz">I understand — practise</button><button class="secondary" id="backCourses">All lessons</button></div>`;$('beginQuiz').onclick=()=>showLessonQuestion(0);$('backCourses').onclick=()=>openSubject(name);panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
 function showLessonQuestion(i){const c=activeCourse,q=c.questions[i],panel=$('learningPanel');panel.dataset.answered='no';panel.innerHTML=`<div class="lesson-meta">${activeSubject.toUpperCase()} · CHECK YOUR UNDERSTANDING · QUESTION ${i+1} OF ${c.questions.length}</div><h3>${q.q}</h3><div id="lessonOptions">${q.o.map((o,j)=>`<button class="quiz-option" data-answer="${j}">${String.fromCharCode(65+j)}. ${o}</button>`).join('')}</div><div id="lessonFeedback"></div><div class="lesson-actions"><button class="secondary" id="backLesson">Back to lesson</button><button class="primary" id="nextLesson" hidden>${i===c.questions.length-1?'Finish practice':'Next question'}</button></div>`;panel.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{if(panel.dataset.answered==='yes')return;panel.dataset.answered='yes';const chosen=Number(b.dataset.answer);panel.querySelectorAll('[data-answer]').forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('correct');if(j===chosen&&chosen!==q.a)x.classList.add('wrong');});$('lessonFeedback').className='feedback';$('lessonFeedback').textContent=(chosen===q.a?'Correct. ':'Not quite. ')+q.e;$('nextLesson').hidden=false;});$('backLesson').onclick=()=>openCourse(activeSubject,[courses[activeSubject],...(expandedCourses[activeSubject]||[])].indexOf(c));$('nextLesson').onclick=()=>{if(i<c.questions.length-1)showLessonQuestion(i+1);else{data.attempts[activeSubject]=(data.attempts[activeSubject]||0)+1;if(!data.completed.includes(activeSubject))data.completed.push(activeSubject);save();panel.innerHTML=`<h3>Lesson practice complete</h3><p class="muted">You completed the ${c.title} knowledge check.</p><button class="primary" id="againLesson">Return to lessons</button>`;$('againLesson').onclick=()=>openSubject(activeSubject);}};}
@@ -88,7 +92,7 @@ function renderSyllabus(filter=''){
   if(!visible.length)return '';
   const all=groups.flatMap(([g,ts])=>ts.map(t=>`${subject}::${g}::${t}`));
   const done=all.filter(k=>topicDone[k]).length;
-  return `<details class="syllabus-subject" ${query?'open':''}><summary><span>${subject}</span><small>${done}/${all.length} topics checked</small></summary>${visible.map(([group,topics])=>`<div class="syllabus-section"><h3>${group}</h3>${topics.map(topic=>{const key=`${subject}::${group}::${topic}`;const n=topicQuestionCount(subject,topic);return `<div class="topic-row"><label class="topic-check"><input type="checkbox" data-topic="${encodeURIComponent(key)}" ${topicDone[key]?'checked':''}><span>${topic}</span></label>${n?`<button type="button" class="mini" data-drill="${encodeURIComponent(subjectKey(subject)+'::'+topic)}">Practise · ${n}</button>`:''}</div>`;}).join('')}</div>`).join('')}</details>`;
+  return `<details class="syllabus-subject" ${query?'open':''}><summary><span>${subject}</span><small>${done}/${all.length} topics checked</small></summary>${visible.map(([group,topics])=>`<div class="syllabus-section"><h3>${group}</h3>${topics.map(topic=>{const key=`${subject}::${group}::${topic}`;const n=topicQuestionCount(subject,topic);return `<div class="topic-row"><label class="topic-check"><input type="checkbox" data-topic="${encodeURIComponent(key)}" ${topicDone[key]?'checked':''}><span>${topic}</span></label>${lessonIndex(subjectKey(subject),topic)>=0?`<button type="button" class="mini" data-learn="${encodeURIComponent(subjectKey(subject)+'::'+topic)}">Learn</button>`:''}${n?`<button type="button" class="mini" data-drill="${encodeURIComponent(subjectKey(subject)+'::'+topic)}">Practise · ${n}</button>`:''}</div>`;}).join('')}</div>`).join('')}</details>`;
  }).join('')||'<p class="muted">No matching topics.</p>';
 }
 $('topicSearch').addEventListener('input',e=>renderSyllabus(e.target.value));
@@ -177,10 +181,12 @@ function buildBank(){
   CHEM_ITEMS.forEach(([t,q,c,w,e])=>add('Chemistry',t,q,c,w,e));
   return out;
 }
-const questionBank=buildBank();
+const CURATED=buildBank();let questionBank=CURATED;
 // Practice-only extras (more.js): never used in the 180-question CBT.
 const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
-const practiceBank=questionBank.concat(EXTRA_BANK);
+const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[]).map((g,i)=>makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i));
+const practiceBank=CURATED.concat(EXTRA_BANK,GENERATED);
+const practiceIndexOf=new Map(practiceBank.map((q,i)=>[q,i]));
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
 (function checkBank(){try{
   for(const [s,n] of Object.entries(expectedSplit)){const got=questionBank.filter(q=>q.subject===s).length;if(got!==n)console.warn('Question-bank split mismatch for',s,got,'expected',n);}
@@ -202,12 +208,20 @@ const clockText=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).p
 let run=null,clock=null,finished=false,showAllReview=false;
 function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;if(q.g){if(!groups[q.g]){groups[q.g]=[];blocks.push(groups[q.g]);}groups[q.g].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
 const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}};
-function savedRun(){const r=safeRead(RUN_KEY,null);return r&&Array.isArray(r.order)&&r.order.length===questionBank.length&&Array.isArray(r.picks)&&typeof r.endAt==='number'?r:null;}
+function savedRun(){const r=safeRead(RUN_KEY,null);return r&&Array.isArray(r.ids)&&Array.isArray(r.order)&&r.order.length===r.ids.length&&r.ids.every(i=>practiceBank[i])&&Array.isArray(r.picks)&&r.picks.length===r.ids.length&&typeof r.endAt==='number'?r:null;}
 const qAt=pos=>questionBank[run.order[pos]];
 const sectionPositions=s=>{const r=[];run.order.forEach((qi,pos)=>{if(questionBank[qi].subject===s)r.push(pos);});return r;};
 function openCbt(){$('startCbt').hidden=true;$('cbtArea').hidden=false;finished=false;clearInterval(clock);clock=setInterval(tick,500);drawTest();$('cbtArea').scrollIntoView({behavior:'smooth',block:'start'});}
-function startNewRun(){const n=questionBank.length;run={order:makeOrder(),picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();}
-function startTest(){const saved=savedRun();if(saved){if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
+// Every CBT draws a fresh paper: English follows the fixed official-structure set; Mathematics, Physics and Chemistry
+// are sampled topic by topic (one from each topic in turn, then repeat) from the whole practice pool.
+function sampleTestIds(){const ids=[];CURATED.forEach(q=>{if(q.subject==='English')ids.push(practiceIndexOf.get(q));});
+  ['Mathematics','Physics','Chemistry'].forEach(s=>{const by={};practiceBank.forEach((q,i)=>{if(q.subject===s)(by[q.topic]=by[q.topic]||[]).push(i);});
+    const queues=shuffle(Object.keys(by)).map(t=>shuffle(by[t].slice())),chosen=[];let guard=0;
+    while(chosen.length<40&&guard++<200){for(const qu of queues){if(chosen.length>=40)break;if(qu.length)chosen.push(qu.shift());}}
+    ids.push(...chosen);});
+  return ids;}
+function startNewRun(){const ids=sampleTestIds();questionBank=ids.map(i=>practiceBank[i]);const n=questionBank.length;run={ids,order:makeOrder(),picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();}
+function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>practiceBank[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}
 function drawTest(){if(finished||!run)return;
   const item=qAt(run.pos),range=sectionPositions(item.subject),local=range.indexOf(run.pos)+1,left=Math.max(0,Math.round((run.endAt-Date.now())/1000));
@@ -257,7 +271,7 @@ function drawPractice(){const area=$('practiceArea');area.hidden=false;
   area.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{if(practiceAnswered)return;practiceAnswered=true;const n=Number(b.dataset.pick),ok=n===q.a;if(ok)practiceScore++;const an=loadAnalytics();recordAnalytics(an,q,ok);localStorage.setItem(AN_KEY,JSON.stringify(an));area.querySelectorAll('[data-pick]').forEach((x,i)=>{x.disabled=true;if(i===q.a)x.classList.add('correct');if(i===n&&!ok)x.classList.add('wrong');});$('practiceFeedback').className='feedback';$('practiceFeedback').textContent=(ok?'Correct. ':'Incorrect. ')+q.e;$('practiceNext').hidden=false;renderProgress();});
   $('practiceNext').onclick=()=>{practiceIndex++;drawPractice();};}
 $('startPractice').onclick=startPractice;$('practiceSubject').onchange=fillTopicSelect;$('drillWeak').onclick=startWeakDrill;fillTopicSelect();
-document.addEventListener('click',e=>{const b=e.target.closest('[data-drill]');if(!b)return;const [sub,topic]=decodeURIComponent(b.dataset.drill).split('::');startDrill(sub,topic);});
+document.addEventListener('click',e=>{const l=e.target.closest('[data-learn]');if(l){const [sub,topic]=decodeURIComponent(l.dataset.learn).split('::');openTopicLesson(sub,topic);return;}const b=e.target.closest('[data-drill]');if(!b)return;const [sub,topic]=decodeURIComponent(b.dataset.drill).split('::');startDrill(sub,topic);});
 renderSyllabus($('topicSearch').value||'');
 
 // ---------------------------------------------------------------------------

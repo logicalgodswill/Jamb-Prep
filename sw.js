@@ -1,5 +1,5 @@
-const CACHE_NAME='jamb350-v2.2.1';
-const CORE=['./','./index.html','./styles.css','./official.js','./more.js','./app.js','./calc.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png'];
+const CACHE_NAME='jamb350-v2.4.0';
+const CORE=['./','./index.html','./styles.css','./official.js','./more.js','./lessons-math.js','./gen-math.js','./lessons-phys.js','./gen-phys.js','./app.js','./calc.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png'];
 // Install is tolerant: one missing file no longer blocks the whole offline cache (cache.addAll fails on a single 404).
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await Promise.allSettled(CORE.map(async url=>{const res=await fetch(url,{cache:'reload'});if(!res.ok)throw new Error(url+' '+res.status);await cache.put(url,res);}));await self.skipWaiting();})());});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim();})());});

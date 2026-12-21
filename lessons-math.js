@@ -1,0 +1,236 @@
+'use strict';
+/* Mathematics lessons, one per official UTME topic (v2.3.0).
+   L(topic, title, sections[[heading, text]], example, checks[[question, options, answerIndex, explanation]]) */
+const L=(topic,title,body,example,qs)=>({topic,title,duration:'15–25 min',body,example,questions:qs.map(([q,o,a,e])=>({q,o,a,e}))});
+
+const LESSONS_MATHS=[
+L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
+ ['Place value in base b','In base b the digits (0 to b−1) have place values 1, b, b², b³… So 1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 11. To convert to base ten, multiply each digit by its place value and add.'],
+ ['Base ten to base b','Divide repeatedly by b and write the remainders from last to first. 29 ÷ 2 gives remainders 1,0,1,1,1, so 29 = 11101₂. For fractional parts, multiply the fraction by b repeatedly and read off the whole parts.'],
+ ['Operations in a base','Add and multiply as usual, but carry when you reach b. In base 5, 4 + 3 = 7 = 1×5 + 2, so write 2 and carry 1. Easiest method: convert to base ten, calculate, convert back, then check.'],
+ ['Modular arithmetic','a ≡ b (mod m) means a and b leave the same remainder when divided by m. Evaluate by finding the remainder: 7 × 5 = 35 and 35 = 4×8 + 3, so 7 × 5 ≡ 3 (mod 8). Think of a clock with m hours.']
+],'321₅ + 43₅: 321₅ = 86 and 43₅ = 23, total 109. 109 ÷ 5 = 21 r 4; 21 ÷ 5 = 4 r 1; 4 ÷ 5 = 0 r 4. So the answer is 414₅.',[
+ ['Convert 1101₂ to base ten.',['11','13','15','9'],1,'8 + 4 + 0 + 1 = 13.'],
+ ['Express 25 in base 2.',['10011₂','11001₂','11010₂','10101₂'],1,'25 = 16 + 8 + 1, which is 11001₂.'],
+ ['Evaluate 9 + 8 (mod 5).',['1','2','3','4'],1,'17 = 3×5 + 2, so the remainder is 2.']]),
+
+L('Fractions, decimals, approximations and percentages','Fractions, decimals, approximations and percentages',[
+ ['Fractions and decimals','Add or subtract fractions with a common denominator. Multiply fractions straight across; divide by multiplying by the reciprocal. Convert a fraction to a decimal by dividing the top by the bottom.'],
+ ['Significant figures and decimal places','Significant figures start at the first non-zero digit. 0.004507 to 2 s.f. is 0.0045. Decimal places count digits after the point: 3.4567 to 2 d.p. is 3.46. Look at the next digit: 5 or more rounds up.'],
+ ['Percentages, profit and loss','Percentage = part ÷ whole × 100. Profit % = profit ÷ cost price × 100; loss % likewise. Selling price after a 10% loss = 90% of cost price. Percentage error = error ÷ true value × 100.'],
+ ['Simple interest, ratio, VAT and shares','Simple interest I = PRT/100. To share in the ratio a : b, divide by (a + b) and multiply by each part. VAT is a percentage of the price added on top. Shares: dividend = number of shares × dividend per share.']
+],'A phone costs ₦80,000 and is sold at a 15% profit. Selling price = 115/100 × 80,000 = ₦92,000.',[
+ ['Express 0.0072458 to 3 significant figures.',['0.00725','0.0072','0.00724','0.007246'],0,'The first 3 s.f. are 7, 2, 4; the next digit 5 rounds the 4 up to give 0.00725.'],
+ ['Find the simple interest on ₦20,000 at 5% for 3 years.',['₦3,000','₦2,000','₦300','₦30,000'],0,'I = 20,000 × 5 × 3 / 100 = ₦3,000.'],
+ ['Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.',['₦3,600','₦2,400','₦1,200','₦4,800'],0,'3/6 × 7,200 = ₦3,600.']]),
+
+L('Indices, logarithms and surds','Indices, logarithms and surds',[
+ ['Laws of indices','aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) is the nth root of a.'],
+ ['Equations with indices','Write both sides with the same base, then equate the powers. 2^(x+1) = 32 = 2⁵, so x + 1 = 5 and x = 4.'],
+ ['Logarithms','log_a N = x means aˣ = N. Laws: log(xy) = log x + log y; log(x/y) = log x − log y; log xⁿ = n log x; log_a a = 1; log 1 = 0. Change of base: log_a N = log N / log a.'],
+ ['Surds','A surd is an irrational root such as √2. Simplify √48 = √(16×3) = 4√3. Rationalise by multiplying by the conjugate: 1/(√3 − 1) = (√3 + 1)/2. Also (a + √b)(a − √b) = a² − b.']
+],'Solve log₂ x + log₂ (x − 2) = 3: x(x − 2) = 8, so x² − 2x − 8 = 0 and x = 4 (reject −2).',[
+ ['Simplify (x³ × x⁵) ÷ x⁴.',['x⁴','x⁶','x¹²','x²'],0,'3 + 5 − 4 = 4.'],
+ ['Evaluate log₃ 27.',['2','3','9','1/3'],1,'3³ = 27.'],
+ ['Simplify √75.',['5√3','3√5','25√3','15√5'],0,'√(25×3) = 5√3.']]),
+
+L('Sets and Venn diagrams','Sets and Venn diagrams',[
+ ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
+ ['Operations','A ∪ B (union): in A or B or both. A ∩ B (intersection): in both. A′ (complement): in ξ but not in A. A \\ B: in A but not in B. A set with n elements has 2ⁿ subsets.'],
+ ['Cardinality rule','n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Neither = n(ξ) − n(A ∪ B). For three sets the overlaps are subtracted once and the triple overlap added back.'],
+ ['Venn diagrams','Start from the innermost region (the triple or double overlap), fill outwards by subtracting, and check that all regions add up to n(ξ). Only use regions of the diagram to answer “only A”, “A but not B”, etc.']
+],'In a class of 40, 25 take Maths, 18 take Physics and 5 take neither. Both = 25 + 18 − (40 − 5) = 8.',[
+ ['If n(A)=12, n(B)=9 and n(A∩B)=4, find n(A∪B).',['17','21','25','13'],0,'12 + 9 − 4 = 17.'],
+ ['How many subsets has {a, b, c, d}?',['8','12','16','4'],2,'2⁴ = 16.'],
+ ['ξ = {1,…,8}, A = {2,4,6,8}. List A′.',['{1,3,5,7}','{2,4,6,8}','{1,2,3,4}','{5,6,7,8}'],0,'A′ contains the elements of ξ not in A.']]),
+
+L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomials, factor/remainder theorems and simultaneous equations',[
+ ['Operations and factorising','Add or subtract like terms; multiply term by term; divide by long division or by factorising. Common factors first, then difference of two squares a² − b² = (a − b)(a + b), then trinomials such as x² + 5x + 6 = (x + 2)(x + 3). Cubes: a³ − b³ = (a − b)(a² + ab + b²).'],
+ ['Remainder and factor theorems','Dividing p(x) by (x − a) leaves remainder p(a). If p(a) = 0 then (x − a) is a factor. To factorise a cubic, test a = ±1, ±2… until p(a) = 0, divide, then factorise the quadratic.'],
+ ['Simultaneous equations','Linear pair: eliminate one variable by adding or subtracting. One linear, one quadratic: make one variable the subject of the linear equation, substitute into the quadratic, solve, then find the second variable for each root.'],
+ ['Change of subject','Treat the formula like an equation: collect the target letter, factorise if it appears twice, then divide. For v = u + at, a = (v − u)/t. If the target is in a root, square both sides.']
+],'x + y = 5 and x² + y² = 13. y = 5 − x, so x² + 25 − 10x + x² = 13, giving x² − 5x + 6 = 0, so x = 2 or 3, y = 3 or 2.',[
+ ['Find the remainder when x³ + 2x − 5 is divided by (x − 1).',['−2','2','0','−5'],0,'p(1) = 1 + 2 − 5 = −2.'],
+ ['Factorise x² − 9.',['(x − 3)(x + 3)','(x − 9)(x + 1)','(x − 3)²','(x + 3)²'],0,'Difference of two squares.'],
+ ['Make a the subject of v = u + at.',['a = (v − u)/t','a = (v + u)/t','a = t(v − u)','a = v − u − t'],0,'Subtract u, then divide by t.']]),
+
+L('Variation','Variation',[
+ ['Direct and inverse','y ∝ x means y = kx (y increases with x). y ∝ 1/x means y = k/x, so xy is constant. y ∝ xⁿ means y = kxⁿ. Always find k first from the given values.'],
+ ['Joint and partial','Joint: y varies as x and z, y = kxz; or y ∝ x/z, y = kx/z. Partial: y is partly constant and partly varies, y = a + bx² or y = ax + b/x. Two sets of values are needed to find two constants.'],
+ ['Percentage change','If y ∝ x², a 10% increase in x multiplies x by 1.1, so y is multiplied by 1.21: a 21% increase.'],
+ ['Method','1) Write the relation with k. 2) Substitute the first values to find k. 3) Write the full law. 4) Substitute the new value.']
+],'y ∝ x² and y = 20 when x = 2, so k = 5. When x = 3, y = 5 × 9 = 45.',[
+ ['y varies inversely as x. y = 4 when x = 6. Find y when x = 3.',['8','2','12','24'],0,'xy = 24 so y = 24/3 = 8.'],
+ ['y varies as √x and y = 6 when x = 4. Find y when x = 9.',['9','6','12','18'],0,'k = 6/2 = 3; y = 3 × 3 = 9.'],
+ ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'1.1² = 1.21.']]),
+
+L('Inequalities','Inequalities',[
+ ['Linear inequalities','Solve like an equation, but when you multiply or divide by a negative number the sign reverses. −2x > 6 gives x < −3. Show the solution on a number line: open circle for < or >, closed circle for ≤ or ≥.'],
+ ['Quadratic inequalities','Factorise and find the roots p < q. For (x − p)(x − q) < 0 the solution is between the roots: p < x < q. For (x − p)(x − q) > 0 the solution is outside: x < p or x > q.'],
+ ['Graphical solutions','Draw each boundary line (dashed for strict inequality, solid otherwise) and shade the region that satisfies the inequality. Test a point such as the origin to choose the side.'],
+ ['Integer solutions','List the integers that satisfy all conditions at once. For −2 < x ≤ 3, the integers are −1, 0, 1, 2, 3.']
+],'x² − x − 6 ≤ 0 → (x − 3)(x + 2) ≤ 0, so −2 ≤ x ≤ 3.',[
+ ['Solve 5 − 2x > 1.',['x < 2','x > 2','x < −2','x > −2'],0,'−2x > −4, dividing by −2 reverses the sign: x < 2.'],
+ ['Solve x² − 4 > 0.',['x < −2 or x > 2','−2 < x < 2','x > 2 only','x < 2 only'],0,'Outside the roots −2 and 2.'],
+ ['How many integers satisfy −2 < x ≤ 3?',['5','6','4','3'],0,'−1, 0, 1, 2, 3.']]),
+
+L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
+ ['Arithmetic progression','Constant difference d. nth term Tₙ = a + (n − 1)d. Sum Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l), where l is the last term.'],
+ ['Geometric progression','Constant ratio r. nth term Tₙ = arⁿ⁻¹. Sum Sₙ = a(rⁿ − 1)/(r − 1) (r > 1) or a(1 − rⁿ)/(1 − r) (r < 1).'],
+ ['Sum to infinity','When |r| < 1 the terms shrink and S∞ = a/(1 − r). Example: 6 + 3 + 1.5 + … has a = 6, r = 1/2, so S∞ = 12.'],
+ ['Finding a, d or r','Use two terms: if T₃ = 10 and T₇ = 22 then 4d = 12, d = 3 and a = 4. For a G.P., divide the terms to find a power of r.']
+],'A.P.: 5, 8, 11, … T₂₀ = 5 + 19 × 3 = 62; S₂₀ = 10 (5 + 62) = 670.',[
+ ['Find the 10th term of 2, 5, 8, …',['29','26','32','27'],0,'2 + 9 × 3 = 29.'],
+ ['Find the sum to infinity of 9 + 3 + 1 + …',['13.5','12','27','9'],0,'9 / (1 − 1/3) = 13.5.'],
+ ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'a × 8 = 24.']]),
+
+L('Binary operations','Binary operations',[
+ ['What a binary operation is','A rule * combining two elements of a set to give another. Evaluate by substituting: if a * b = 2a + b, then 3 * 4 = 10.'],
+ ['Properties','Closed: the result always lies in the set. Commutative: a * b = b * a. Associative: (a * b) * c = a * (b * c). Distributive: a * (b ∘ c) = (a * b) ∘ (a * c).'],
+ ['Identity','e is the identity if a * e = e * a = a for every a. Solve for e from a * e = a, for example a * b = a + b − 3: a + e − 3 = a, so e = 3.'],
+ ['Inverse','a⁻¹ satisfies a * a⁻¹ = e. With e = 3 above: a + x − 3 = 3 gives x = 6 − a. Check the result is in the set.']
+],'a * b = a + b + 2. Identity: a + e + 2 = a, e = −2. Inverse of 5: 5 + x + 2 = −2, so x = −9.',[
+ ['a * b = a + 2b. Evaluate 3 * 2.',['7','8','10','5'],0,'3 + 4 = 7.'],
+ ['a * b = a + b − 1. The identity element is ___.',['1','0','−1','2'],0,'a + e − 1 = a gives e = 1.'],
+ ['Is a * b = a − b commutative on the integers?',['No','Yes','Only for positive numbers','Only for zero'],0,'3 − 2 ≠ 2 − 3.']]),
+
+L('Matrices and determinants','Matrices and determinants',[
+ ['Order and operations','A matrix with m rows and n columns has order m × n. Add or subtract matrices of the same order entry by entry. Multiply by a scalar entry by entry.'],
+ ['Matrix multiplication','AB exists only if columns of A = rows of B. Entry (i, j) = row i of A × column j of B. Generally AB ≠ BA. Example: [[1,2],[3,4]] × [[0,1],[1,0]] = [[2,1],[4,3]].'],
+ ['Determinant','For [[a,b],[c,d]], |A| = ad − bc. For a 3 × 3 matrix expand along the first row: a(ei − fh) − b(di − fg) + c(dh − eg). If |A| = 0 the matrix is singular and has no inverse.'],
+ ['Inverse of a 2 × 2','A⁻¹ = (1/|A|) [[d, −b], [−c, a]]. Swap a and d, change the signs of b and c, divide by the determinant. Check: A A⁻¹ = I.']
+],'A = [[3,1],[5,2]]: |A| = 6 − 5 = 1, so A⁻¹ = [[2,−1],[−5,3]].',[
+ ['Find the determinant of [[4,3],[2,5]].',['14','26','−14','7'],0,'20 − 6 = 14.'],
+ ['Find x if [[x,2],[3,4]] is singular.',['1.5','3','2','0.75'],0,'4x − 6 = 0.'],
+ ['If A is 2 × 3 and B is 3 × 4, the order of AB is ___.',['2 × 4','3 × 3','2 × 3','4 × 2'],0,'Outer dimensions.']]),
+
+L('Euclidean geometry and construction','Euclidean geometry and construction',[
+ ['Angles and lines','Angles on a straight line add to 180°; around a point 360°; vertically opposite angles are equal; with parallel lines, corresponding and alternate angles are equal and co-interior angles add to 180°.'],
+ ['Polygons','Angles of a triangle sum to 180°; exterior angle = sum of the two opposite interior angles. Interior angles of an n-sided polygon sum to (n − 2) × 180°. Exterior angles of any polygon sum to 360°, so each exterior angle of a regular polygon is 360°/n.'],
+ ['Circle theorems','Angle at the centre is twice the angle at the circumference on the same arc. Angles in the same segment are equal. Angle in a semicircle is 90°. Opposite angles of a cyclic quadrilateral add to 180°. A tangent is perpendicular to the radius at the point of contact.'],
+ ['Intersecting chords and constructions','Intersecting chords: AX × XB = CX × XD. Construct 60° with a compass (equilateral triangle), 90° by perpendicular bisector, 30°, 45° and 75° by bisecting, and 120° by two 60° arcs.']
+],'Regular polygon with exterior angle 20°: n = 360/20 = 18 sides; each interior angle 160°.',[
+ ['Each interior angle of a regular hexagon is ___.',['120°','108°','135°','140°'],0,'(6 − 2) × 180 / 6.'],
+ ['An angle at the centre is 80°. The angle at the circumference on the same arc is ___.',['40°','80°','160°','20°'],0,'Half the angle at the centre.'],
+ ['Opposite angles of a cyclic quadrilateral: one is 72°. The other is ___.',['108°','72°','18°','118°'],0,'They add up to 180°.']]),
+
+L('Mensuration','Mensuration',[
+ ['Plane figures','Rectangle lw; triangle ½bh; parallelogram bh; trapezium ½(a + b)h; circle πr², circumference 2πr; use π = 22/7 or 3.14 as the question says.'],
+ ['Arcs, chords and sectors','Arc = θ/360 × 2πr. Sector area = θ/360 × πr². Chord length = 2r sin(θ/2). Segment area = sector area − triangle area.'],
+ ['Solids','Cuboid lwh; cylinder πr²h, curved surface 2πrh; cone ⅓πr²h, curved surface πrl where l = √(r² + h²); sphere 4/3 πr³, surface 4πr²; prism = base area × length; pyramid ⅓ × base × height.'],
+ ['Earth as a sphere','On a great circle, 1° of arc subtends 60 nautical miles. Distance along a longitude (meridian) = θ/360 × 2πR. Distance along a latitude α = θ/360 × 2πR cos α.']
+],'Cone r = 7, h = 24: l = 25; curved surface = (22/7) × 7 × 25 = 550 cm².',[
+ ['Area of a circle of radius 14 cm (π = 22/7).',['616 cm²','88 cm²','196 cm²','308 cm²'],0,'22/7 × 196.'],
+ ['Arc length for θ = 90°, r = 14 cm (π = 22/7).',['22 cm','44 cm','11 cm','88 cm'],0,'¼ × 88.'],
+ ['Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).',['1,540 cm³','154 cm³','440 cm³','3,080 cm³'],0,'22/7 × 49 × 10.']]),
+
+L('Loci','Loci',[
+ ['What a locus is','A locus is the path traced by a point obeying a rule. Draw it by marking several points that satisfy the rule and joining them.'],
+ ['Standard loci','Fixed distance from a point: a circle. Fixed distance from a line: two parallel lines (and semicircular ends for a segment). Equidistant from two points: the perpendicular bisector. Equidistant from two lines: the angle bisector.'],
+ ['Combining conditions','Draw each condition, then shade the region where all are true. “Within 3 cm of A and closer to A than to B” is the inside of a circle on A’s side of the perpendicular bisector.'],
+ ['Constructions you need','Perpendicular bisector (equal arcs from both ends), angle bisector (arc cuts both arms, then equal arcs), perpendicular from a point, and a parallel line at a given distance.']
+],'Points 3 cm from a straight wall form a line parallel to the wall, 3 cm away (on each side if both are allowed).',[
+ ['The locus of points equidistant from two fixed points is ___.',['the perpendicular bisector of the line joining them','a circle','an angle bisector','a parallel line'],0,'Every point on it is equally far from both.'],
+ ['The locus of points 4 cm from a fixed point O is ___.',['a circle of radius 4 cm','a line 4 cm long','a square','two lines'],0,'Constant distance gives a circle.'],
+ ['Points equidistant from two intersecting lines lie on ___.',['their angle bisectors','a circle','a parallel','the lines themselves'],0,'The bisector of the angle between them.']]),
+
+L('Coordinate geometry','Coordinate geometry',[
+ ['Midpoint, distance, gradient','Midpoint of (x₁, y₁) and (x₂, y₂): ((x₁ + x₂)/2, (y₁ + y₂)/2). Distance = √((x₂ − x₁)² + (y₂ − y₁)²). Gradient m = (y₂ − y₁)/(x₂ − x₁).'],
+ ['Equations of a line','Slope-intercept y = mx + c; point-slope y − y₁ = m(x − x₁); two-point (y − y₁)/(y₂ − y₁) = (x − x₁)/(x₂ − x₁); general ax + by + c = 0.'],
+ ['Parallel and perpendicular','Parallel lines have equal gradients. Perpendicular lines have gradients with product −1: m₂ = −1/m₁.'],
+ ['Method for typical questions','Find the gradient, then use the point-slope form, then tidy. To find where lines meet, solve their equations simultaneously. To find an intercept, set x = 0 or y = 0.']
+],'Line through (1, 2) and (3, 8): m = 3, y − 2 = 3(x − 1), so y = 3x − 1.',[
+ ['Gradient of the line through (2, 1) and (6, 9).',['2','4','1/2','8'],0,'8/4.'],
+ ['Distance between (0, 0) and (6, 8).',['10','14','7','2'],0,'√(36 + 64).'],
+ ['A line has gradient 2/3. The gradient of a perpendicular line is ___.',['−3/2','3/2','−2/3','2/3'],0,'Negative reciprocal.']]),
+
+L('Trigonometry','Trigonometry',[
+ ['Ratios','In a right-angled triangle sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH CAH TOA). Exact values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, sin 60° = cos 30° = √3/2, tan 60° = √3, tan 30° = 1/√3.'],
+ ['Elevation, depression and bearings','The angle of elevation is measured up from the horizontal; depression down from the horizontal. Bearings are measured clockwise from north using three digits, such as 045° or 225°.'],
+ ['Sine and cosine rules','a/sin A = b/sin B = c/sin C. a² = b² + c² − 2bc cos A. Area = ½ ab sin C. Use the sine rule when a side and its opposite angle are known; the cosine rule for two sides and the included angle, or three sides.'],
+ ['Angles beyond 90°','Use the quadrant: sin is positive in the 1st and 2nd quadrants, cos in the 1st and 4th, tan in the 1st and 3rd (ASTC). sin(180° − θ) = sin θ; cos(180° − θ) = −cos θ; sin(−θ) = −sin θ.']
+],'A tower casts a 30 m shadow when the elevation of the sun is 60°. Height = 30 tan 60° = 30√3 m.',[
+ ['Find the value of cos 120°.',['−1/2','1/2','√3/2','−√3/2'],0,'cos(180° − 60°) = −cos 60°.'],
+ ['In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.',['5/13','12/13','5/12','13/5'],0,'Opposite over hypotenuse.'],
+ ['Area of a triangle with sides 8 and 10 and included angle 30°.',['20','40','80','10'],0,'½ × 8 × 10 × ½.']]),
+
+L('Differentiation','Differentiation',[
+ ['The idea','The derivative dy/dx is the gradient of the curve and the rate of change of y with respect to x. It comes from the limit of (f(x + h) − f(x))/h as h → 0.'],
+ ['Rules','d/dx (axⁿ) = naxⁿ⁻¹; the derivative of a constant is 0; differentiate sums term by term. d/dx (sin x) = cos x; d/dx (cos x) = −sin x; d/dx (tan x) = sec² x. Chain rule: d/dx (ax + b)ⁿ = na(ax + b)ⁿ⁻¹. Product and quotient rules are also used.'],
+ ['Gradients and tangents','The gradient at x = a is f′(a). The tangent at (a, f(a)) is y − f(a) = f′(a)(x − a). The normal has gradient −1/f′(a).'],
+ ['Limits','To find a limit such as (x² − 4)/(x − 2) as x → 2, factorise and cancel: (x + 2), giving 4.']
+],'y = 3x⁴ − 2x² + 5: dy/dx = 12x³ − 4x. At x = 1 the gradient is 8.',[
+ ['Differentiate y = 4x³ − 5x.',['12x² − 5','12x² − 5x','4x² − 5','12x³ − 5'],0,'Power rule.'],
+ ['Differentiate y = (3x − 1)².',['6(3x − 1)','2(3x − 1)','3(3x − 1)²','6x − 1'],0,'Chain rule: 2 × 3 × (3x − 1).'],
+ ['Find the limit of (x² − 9)/(x − 3) as x → 3.',['6','0','3','9'],0,'x + 3.']]),
+
+L('Application of differentiation','Application of differentiation',[
+ ['Rate of change','If s is displacement, velocity v = ds/dt and acceleration a = dv/dt. For area A = πr², dA/dr = 2πr, so dA/dt = 2πr × dr/dt (chain rule).'],
+ ['Stationary points','Set dy/dx = 0 and solve for x. Then use d²y/dx²: positive means a minimum, negative a maximum. Substitute x into y for the value.'],
+ ['Maximum and minimum problems','Write the quantity as a function of one variable (use the constraint to eliminate the other), differentiate, set to zero and interpret. For a fixed perimeter 40 m, a rectangle’s area is largest when it is a square (10 m × 10 m).'],
+ ['Curve sketching hints','Gradient zero → turning point; sign of the gradient → increasing or decreasing; check second derivative; use the y-intercept for the shape.']
+],'y = x² − 4x + 7: dy/dx = 2x − 4 = 0 → x = 2; y = 3; d²y/dx² = 2 > 0, so a minimum of 3.',[
+ ['Find the x-value of the turning point of y = x² − 6x + 1.',['3','−3','6','1'],0,'2x − 6 = 0.'],
+ ['s = 5t² + 2t. Find the velocity at t = 3.',['32','45','17','30'],0,'v = 10t + 2.'],
+ ['y = −x² + 4x. The turning point is a ___.',['maximum','minimum','point of inflexion','zero'],0,'Second derivative is −2.']]),
+
+L('Integration','Integration',[
+ ['Reverse of differentiation','∫ axⁿ dx = a xⁿ⁺¹/(n + 1) + c (n ≠ −1). ∫ cos x dx = sin x + c; ∫ sin x dx = −cos x + c. Always add + c for an indefinite integral.'],
+ ['Definite integrals','∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative. No constant is needed. Example: ∫₁² 3x² dx = [x³]₁² = 8 − 1 = 7.'],
+ ['Area under a curve','The area between y = f(x), the x-axis, x = a and x = b is ∫ₐᵇ f(x) dx, provided f is above the axis. If the curve is below the axis the integral is negative, so take the absolute value.'],
+ ['Finding the constant','If dy/dx = 2x and the curve passes through (1, 5): y = x² + c, 5 = 1 + c, so c = 4 and y = x² + 4.']
+],'Area under y = x² from 0 to 3: [x³/3]₀³ = 9.',[
+ ['∫ (6x² + 2) dx = ___',['2x³ + 2x + c','12x + c','6x³ + 2x + c','2x³ + c'],0,'Raise each power and divide.'],
+ ['Evaluate ∫₀² (2x + 1) dx.',['6','5','4','2'],0,'[x² + x]₀² = 6.'],
+ ['∫ cos x dx = ___',['sin x + c','−sin x + c','cos x + c','−cos x + c'],0,'Reverse of d/dx sin x.']]),
+
+L('Representation of data','Representation of data',[
+ ['Frequency tables','A frequency distribution lists each value (or class) and how often it occurs. Total frequency Σf = number of observations. Class width = upper boundary − lower boundary.'],
+ ['Bar charts and histograms','Bar charts have gaps and height = frequency. Histograms use continuous classes with no gaps; for unequal widths use frequency density = frequency ÷ class width.'],
+ ['Pie charts','Angle for a category = frequency/total × 360°. To read a pie chart: frequency = angle/360° × total.'],
+ ['Reading graphs','Always read the scale and the labels first. Find totals and fractions from the table, then check that your sector angles add up to 360°.']
+],'Frequencies 10, 20, 30 and 40 total 100: the third sector is 30/100 × 360° = 108°.',[
+ ['In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.',['120','90','360','60'],0,'30 × 360/90.'],
+ ['Frequencies 6, 9, 15 give a pie sector for 9 of ___.',['108°','90°','54°','72°'],0,'9/30 × 360°.'],
+ ['A class has boundaries 10–20 and frequency 30. The frequency density is ___.',['3','30','0.3','300'],0,'30 ÷ 10.']]),
+
+L('Measures of location','Measures of location',[
+ ['Mean, median and mode','Mean = Σx/n (or Σfx/Σf for a frequency table). Median is the middle value of ordered data (average of the two middle values if n is even). Mode is the most frequent value.'],
+ ['Grouped data','Use class mid-points x. Mean = Σfx/Σf. The modal class has the highest frequency; the median class contains the (n/2)th value on the cumulative frequency.'],
+ ['Cumulative frequency and the ogive','Plot cumulative frequency against the upper class boundary and join the points. Median = value at n/2; lower quartile at n/4; upper quartile at 3n/4; the percentile p at p/100 × n.'],
+ ['Using the mean','If the mean of n numbers is m, their total is nm. When a new value is added, the new total = old total + value and the new mean = new total ÷ (n + 1).']
+],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11.',[
+ ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
+ ['The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.',['8','6','10','7'],0,'24 − 16.'],
+ ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.']]),
+
+L('Measures of dispersion','Measures of dispersion',[
+ ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
+ ['Variance and standard deviation','Variance = Σ(x − x̄)²/n (for a frequency table Σf(x − x̄)²/Σf). Standard deviation = √variance. Equivalent form: variance = Σx²/n − x̄².'],
+ ['Interpreting','A larger standard deviation means more spread. Adding a constant to every value does not change the spread; multiplying by k multiplies the standard deviation by k.'],
+ ['Steps','1) Find the mean. 2) Find each deviation. 3) Square (for variance) or take absolute values (for mean deviation). 4) Sum and divide by n (or Σf).']
+],'Data 2, 4, 6, 8: x̄ = 5; squared deviations 9, 1, 1, 9; variance = 20/4 = 5.',[
+ ['Range of 12, 5, 19, 8.',['14','7','24','19'],0,'19 − 5.'],
+ ['Variance of 1, 3, 5.',['8/3','2','4','3'],0,'Deviations −2, 0, 2: 8/3.'],
+ ['Each value in a data set is multiplied by 3. The standard deviation is ___.',['multiplied by 3','unchanged','multiplied by 9','increased by 3'],0,'Spread scales with k.']]),
+
+L('Permutation and combination','Permutation and combination',[
+ ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],
+ ['Permutations','ⁿPᵣ = n!/(n − r)! counts ordered arrangements of r from n. Words with repeated letters: n!/(p! q!…). Circular arrangements of n objects: (n − 1)!.'],
+ ['Combinations','ⁿCᵣ = n!/(r!(n − r)!) counts selections where order does not matter. ⁿCᵣ = ⁿCₙ₋ᵣ. Choose a committee of 3 from 8: 8C3 = 56.'],
+ ['Restrictions','Treat objects that must stay together as one block, then arrange the block inside itself. For “at least one”, subtract the “none” case from the total.']
+],'Arrangements of MATHEMATICS are 11!/(2! 2! 2!), because M, A and T each appear twice.',[
+ ['How many ways can 4 books be arranged on a shelf?',['24','16','12','4'],0,'4!.'],
+ ['Find 6C2.',['15','30','12','8'],0,'6!/(2! 4!).'],
+ ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'5!/(2! 2!).']]),
+
+L('Probability','Probability',[
+ ['Basics','P(event) = favourable outcomes ÷ total outcomes, between 0 and 1. P(not A) = 1 − P(A). Experimental probability = number of successes ÷ number of trials.'],
+ ['Addition rule','Mutually exclusive events: P(A or B) = P(A) + P(B). Otherwise P(A or B) = P(A) + P(B) − P(A and B).'],
+ ['Multiplication rule','Independent events: P(A and B) = P(A) × P(B). Without replacement, the second probability changes: P(two reds) = 4/10 × 3/9 for 4 reds in 10 balls.'],
+ ['Useful tricks','“At least one” = 1 − P(none). Two dice: 36 outcomes; sum 7 occurs in 6 ways. Tree diagrams help with several stages.']
+],'P(at least one head in 3 tosses) = 1 − (1/2)³ = 7/8.',[
+ ['A fair die is thrown. P(a number greater than 4) = ___',['1/3','1/6','2/3','1/2'],0,'5 and 6.'],
+ ['P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___',['0.15','0.8','0.2','0.35'],0,'Multiply.'],
+ ['A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___',['1/10','4/25','1/5','2/5'],0,'2/5 × 1/4.']])
+];
