@@ -221,6 +221,14 @@ for (const [subject, lessons] of Object.entries({
   }
 }
 
+const lessonPracticeRows = [
+  ...data.LESSONS_MATHS,
+  ...data.LESSONS_PHYSICS,
+  ...data.LESSONS_CHEM_ENG.English,
+  ...data.LESSONS_CHEM_ENG.Chemistry
+].reduce((n, lesson) => n + ((lesson.questions || []).length), 0);
+check(app.includes('const LESSON_BANK=[]'), 'Topic lesson checks are not added to the practice bank');
+check(app.includes('practiceBank=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)'), 'Practice bank assembly omits lesson checks');
 const versionText = read('VERSION.txt');
 const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
 const html = read('index.html');
@@ -259,6 +267,7 @@ const report = {
   primaryQuestionRows: primary,
   authoredTopicInventory,
   topicCoverage,
+  lessonPracticeRows,
   englishPassageRows: passage.count,
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
