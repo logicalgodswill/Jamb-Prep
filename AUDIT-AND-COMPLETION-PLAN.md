@@ -176,6 +176,6 @@ CHEMISTRY QUESTION EXPANSION — BUILD 2.5.4
 
 USE OF ENGLISH QUESTION EXPANSION — BUILD 2.5.5
 - Added 44 original English questions: two per each of the 22 topic lessons. English now has six in-lesson checks per unit (132 total).
-- Dedicated lesson checks now total 484: Mathematics 91, Physics 117, English 132, Chemistry 144.
-- Audit gate now requires six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 484 total lesson checks.
+- Dedicated lesson checks now total 523: Mathematics 91, Physics 117, English 132, Chemistry 144.
+- Audit gate now requires six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 523 total lesson checks.
 - Build metadata advanced to 2.5.5. These remain introductory topic checks, not the requested 40–100 distinct questions per topic; objective-level syllabus validation and academic answer review remain outstanding.
