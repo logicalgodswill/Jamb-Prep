@@ -220,3 +220,11 @@ DETAILED USE OF ENGLISH SYLLABUS AUDIT — 21 DECEMBER 2026
 - No audio/listening or spoken-response assessment exists; oral content must be described as text-based preparation, not full pronunciation assessment.
 - Approved reading text remains external self-study by the user's instruction.
 - Coverage audit only: answer-key correctness, distractor quality and full passage/question-bank academic review remain separate tasks.
+
+
+DETAILED MATHEMATICS SYLLABUS AUDIT — 21 DECEMBER 2026
+- Audited all 23 actual Mathematics lesson objects (lesson body, worked example and checks) against the official JAMB IBASS Mathematics PDF, indexed pages 2–5.
+- Result: PARTIAL — not syllabus-complete. Four topics are covered at teaching-route level (Loci, Coordinate Geometry, Application of Differentiation, Probability); 19 are partial. No entire topic is absent, but several sub-objectives are effectively missing.
+- Highest-priority gaps: sine/cosine graphs; polynomial graphs and extrema; 3×3 matrix operations/determinants; actual ogive and chart interpretation; grouped median/mode/mean deviation; standard form; full surd operations; all four operations in non-decimal bases; pyramid/composite mensuration and Earth-distance application; visual construction procedures.
+- Detailed evidence and per-topic verdicts are recorded in MATHEMATICS-OBJECTIVE-MAP.md.
+- This audit does not certify answer-key correctness or question quality. The original PDF still needs final visual page-by-page verification; independent answer-key review remains separate.
