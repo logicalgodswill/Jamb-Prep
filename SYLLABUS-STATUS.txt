@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.5.4
+App build under audit: 2.5.5
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -143,3 +143,10 @@ QUESTION EXPANSION — BUILD 2.5.4
 - Total dedicated lesson checks across all four subjects: 440 (subject to final CI verification).
 - Audit gate now requires at least six checks in each Chemistry lesson and four in each English lesson, plus at least 440 total dedicated lesson checks.
 - These remain starter lesson checks, not the requested 40–100-question-per-topic banks. Objective-level syllabus validation and academic review remain mandatory.
+
+
+USE OF ENGLISH QUESTION EXPANSION — BUILD 2.5.5
+- Added 44 original skill-focused English questions: two to each of 22 English topic lessons. English now has six in-lesson checks per topic (132 total).
+- Across all four subjects, dedicated lesson checks now total 484: Mathematics 91, Physics 117, English 132, Chemistry 144.
+- Automated source audit now requires at least six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 484 overall.
+- This is still below the user's requested 40–100 questions per topic. It is a staged expansion, not a claim of a complete mastery bank. Academic answer-key review and detailed objective verification remain outstanding.
