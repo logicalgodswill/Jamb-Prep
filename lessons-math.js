@@ -258,13 +258,13 @@ L('Trigonometry','Trigonometry',[
  ['In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.',['5/13','12/13','5/12','13/5'],0,'Opposite over hypotenuse.'],
  ['Area of a triangle with sides 8 and 10 and included angle 30°.',['20','40','80','10'],0,'½ × 8 × 10 × ½.'],
  ["In a triangle, two sides are 5 cm and 7 cm and the included angle is 60°. Find the area.",["35√3/4 cm²","35/2 cm²","35√3/2 cm²","12 cm²"],0,"Area=½ab sin C=½×5×7×√3/2=35√3/4 cm²."],
- ["What is the period of y=sin 2x when x is measured in degrees?",["180°","360°","90°","720°"],0,"Period=360°/2=180°.",
+ ["What is the period of y=sin 2x when x is measured in degrees?",["180°","360°","90°","720°"],0,"Period=360°/2=180°."],
  ['In triangle ABC, A=30°, B=45° and a=8 cm. Find b.',['8√2 cm','4√2 cm','16√2 cm','8 cm'],0,'b/sin45°=8/sin30°, so b=8√2 cm.'],
  ['Two sides of a triangle are 7 cm and 8 cm with included angle 60°. Find the opposite side.',['√57 cm','√113 cm','√169 cm','15 cm'],0,'c²=49+64−112×0.5=57, so c=√57 cm.'],
  ['A triangle has sides 5 cm, 6 cm and 7 cm. Find the angle opposite the 7 cm side (nearest degree).',['78°','60°','90°','102°'],0,'cos C=(25+36−49)/(2×5×6)=0.2; C≈78.46°, so 78°.'],
  ['A ship travels 12 km east and then 5 km north. What is its bearing from the starting point, to the nearest degree?',['067°','023°','113°','247°'],0,'Bearing is clockwise from north: tan θ=12/5, so θ≈67.38°, written 067°.'],
  ['For y=2sin(3x), with x in degrees, what are the amplitude and period?',['2 and 120°','3 and 180°','2 and 360°','1 and 120°'],0,'Amplitude=|2|=2; period=360°/3=120°.'],
- ['A vertical tower is observed from a point 20 m away at an angle of elevation 30°. Find its height.',['20/√3 m','20√3 m','10√3 m','40 m'],0,'tan30°=h/20, hence h=20/√3 m.']]]),
+ ['A vertical tower is observed from a point 20 m away at an angle of elevation 30°. Find its height.',['20/√3 m','20√3 m','10√3 m','40 m'],0,'tan30°=h/20, hence h=20/√3 m.']]),
 
 L('Differentiation','Differentiation',[
  ['The idea','The derivative dy/dx is the gradient of the curve and the rate of change of y with respect to x. It comes from the limit of (f(x + h) − f(x))/h as h → 0.'],
