@@ -246,7 +246,11 @@ L('Coordinate geometry','Coordinate geometry',[
  ['A line has gradient 2/3. The gradient of a perpendicular line is ___.',['−3/2','3/2','−2/3','2/3'],0,'Negative reciprocal.'],
  ["Find the line with gradient −2 through (2,3).",["y=−2x+7","y=2x−1","y=−2x−7","y=2x+7"],0,"y−3=−2(x−2), hence y=−2x+7."],
  ["Find the midpoint of (−2,4) and (6,2).",["(2,3)","(4,6)","(−4,2)","(2,2)"],0,"((−2+6)/2,(4+2)/2)=(2,3)."],
- ["Find the equation of the line with gradient 3 passing through (2,−1).",["y=3x−7","y=3x+7","y=−3x+5","y=x−3"],0,"Using y−y₁=m(x−x₁): y+1=3(x−2), so y=3x−7."]]),
+ ["Find the equation of the line with gradient 3 passing through (2,−1).",["y=3x−7","y=3x+7","y=−3x+5","y=x−3"],0,"Using y−y₁=m(x−x₁): y+1=3(x−2), so y=3x−7."],
+ ["A point P divides A(1,2) and B(7,8) internally in the ratio AP:PB=1:2. Find P.",["(3,4)","(5,6)","(4,5)","(2,3)"],0,"Section formula gives ((2×1+1×7)/3,(2×2+1×8)/3)=(3,4)."],
+ ["Find the area of the triangle with vertices (0,0), (4,0) and (1,3).",["6 square units","12 square units","9 square units","3 square units"],0,"The base is 4 and the perpendicular height is 3; area=½×4×3=6."],
+ ["Which condition shows that three distinct points are collinear?",["The area of the triangle they form is zero","Their x-coordinates must all be equal","Their distances from the origin are equal","Their y-coordinates must all be positive"],0,"Collinear points form no triangle with positive area; the determinant/area expression is zero."],
+ ["Find the point that divides A(2,1) and B(8,7) internally in the ratio 1:2.",["(4,3)","(6,5)","(5,4)","(3,2)"],0,"P=((2×2+1×8)/3,(2×1+1×7)/3)=(4,3)."]]),
 
 L('Trigonometry','Trigonometry',[
  ['Ratios','In a right-angled triangle sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH CAH TOA). Exact values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, sin 60° = cos 30° = √3/2, tan 60° = √3, tan 30° = 1/√3.'],
@@ -270,7 +274,11 @@ L('Trigonometry','Trigonometry',[
  ['A triangle has sides 5 cm, 6 cm and 7 cm. Find the angle opposite the 7 cm side (nearest degree).',['78°','60°','90°','102°'],0,'cos C=(25+36−49)/(2×5×6)=0.2; C≈78.46°, so 78°.'],
  ['A ship travels 12 km east and then 5 km north. What is its bearing from the starting point, to the nearest degree?',['067°','023°','113°','247°'],0,'Bearing is clockwise from north: tan θ=12/5, so θ≈67.38°, written 067°.'],
  ['For y=2sin(3x), with x in degrees, what are the amplitude and period?',['2 and 120°','3 and 180°','2 and 360°','1 and 120°'],0,'Amplitude=|2|=2; period=360°/3=120°.'],
- ['A vertical tower is observed from a point 20 m away at an angle of elevation 30°. Find its height.',['20/√3 m','20√3 m','10√3 m','40 m'],0,'tan30°=h/20, hence h=20/√3 m.']]),
+ ['A vertical tower is observed from a point 20 m away at an angle of elevation 30°. Find its height.',['20/√3 m','20√3 m','10√3 m','40 m'],0,'tan30°=h/20, hence h=20/√3 m.'],
+ ["If sin θ=3/5 and θ is acute, find cos θ.",["4/5","3/4","5/4","−4/5"],0,"sin²θ+cos²θ=1; cosθ=√(1−9/25)=4/5 because θ is acute."],
+ ["Solve sin θ=1/2 for 0°≤θ≤360°.",["30° and 150°","30° only","210° and 330°","60° and 120°"],0,"Sine is positive in quadrants I and II; the reference angle is 30°."],
+ ["If tan θ=3/4 and θ is acute, what is sin θ?",["3/5","4/5","3/4","5/3"],0,"Use a 3-4-5 right triangle: opposite=3, adjacent=4, hypotenuse=5."],
+ ["Which identity is equivalent to 1+tan²θ=sec²θ?",["sin²θ+cos²θ=1","1+sin²θ=cos²θ","tan θ=cos θ/sin θ","sin θ+cos θ=1"],0,"It follows by dividing sin²θ+cos²θ=1 by cos²θ, where cosθ≠0."]]),
 
 L('Differentiation','Differentiation',[
  ['The idea','The derivative dy/dx is the gradient of the curve and the rate of change of y with respect to x. It comes from the limit of (f(x + h) − f(x))/h as h → 0.'],
