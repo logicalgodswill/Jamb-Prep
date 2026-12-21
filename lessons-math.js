@@ -63,7 +63,15 @@ L('Fractions, decimals, approximations and percentages','Fractions, decimals, ap
  ['Six workers complete a job in 15 days. How long would 10 equally productive workers take?',['9 days','10 days','25 days','4 days'],0,'For a fixed job, workers×days is constant: 6×15=10×d, so d=9 days.'],
  ['Find the amount on ₦36,000 invested at 7.5% simple interest for 2 years.',['₦41,400','₦5,400','₦40,500','₦42,000'],0,'I=36,000×7.5×2/100=₦5,400; amount=36,000+5,400=₦41,400.'],
  ['A bill of ₦43,000 includes VAT at 7.5%. Find the price before VAT.',['₦40,000','₦39,775','₦46,225','₦40,500'],0,'Inclusive total=1.075×pre-VAT price; 43,000/1.075=₦40,000.'],
- ['A person buys 200 shares at ₦15 each and receives an annual dividend of ₦1.20 per share. Find the dividend yield.',['8%','6%','12%','16%'],0,'Yield=1.20/15×100=8%. The total dividend is 200×₦1.20=₦240.']]),
+ ['A person buys 200 shares at ₦15 each and receives an annual dividend of ₦1.20 per share. Find the dividend yield.',['8%','6%','12%','16%'],0,'Yield=1.20/15×100=8%. The total dividend is 200×₦1.20=₦240.'],
+ ['An article bought for ₦7,500 is sold for ₦8,625. Find the percentage profit.',['15%','12.5%','18%','20%'],0,'Profit=₦1,125; profit percentage=1,125/7,500×100=15%.'],
+ ['After a 12% discount, a radio sells for ₦17,600. Find its marked price.',['₦20,000','₦19,712','₦18,000','₦22,000'],0,'ₙ₦17,600 is 88% of the marked price; marked price=17,600/0.88=₦20,000.'],
+ ['Simplify the ratio 1.5 kg : 600 g.',['5:2','3:6','15:6','2:5'],0,'Convert to the same unit: 1,500 g:600 g=1500:600=5:2.'],
+ ['Evaluate 5/6+7/9. Give the answer in its lowest terms.',['29/18','12/15','19/18','1/18'],0,'The LCM is 18: 15/18+14/18=29/18.'],
+ ['Evaluate 0.804−0.0675.',['0.7365','0.7465','0.7375','0.7315'],0,'Align decimal places: 0.8040−0.0675=0.7365.'],
+ ['A vehicle travels 150 km in 2.5 hours. Find its average speed in m/s.',['16⅔ m/s','60 m/s','15 m/s','25 m/s'],0,'150/2.5=60 km/h; 60×1000/3600=16⅔ m/s.'],
+ ['The simple interest on ₦12,000 for 4 years is ₦2,400. Find the annual rate.',['5%','4%','6%','8%'],0,'R=100I/(PT)=100×2,400/(12,000×4)=5%.'],
+ ['A trader sells an item for ₦9,600 at a loss of 20%. Find the cost price.',['₦12,000','₦11,520','₦10,800','₦8,000'],0,'Selling price is 80% of cost price; cost price=9,600/0.8=₦12,000.']]),
 
 L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Laws of indices','aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) is the nth root of a.'],
