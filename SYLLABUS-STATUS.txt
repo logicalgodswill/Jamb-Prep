@@ -174,3 +174,9 @@ ENGLISH ORAL-FORMS EXPANSION — 21 DECEMBER 2026
 - Expanded the Word stress lesson with connected-speech processes: linking, weak forms, assimilation, elision and intonation.
 - Added two assessment checks (linking and elision). English lesson checks now total 134; Word stress has eight checks and the other 21 English units have six each.
 - This improves explicit teaching of connected pronunciation; detailed syllabus and academic review remains pending.
+
+
+PHYSICS A.C. CIRCUITS EXPANSION — 21 DECEMBER 2026
+- Clarified real/average power and power factor in the Simple a.c. circuits lesson, including a worked impedance/current example.
+- Added two calculation checks for series R-L-C impedance and power factor. Physics lesson checks now total 198; the AC circuits lesson has seven checks.
+- This is a focused improvement, not a claim that every AC objective (including phasor diagrams and all circuit configurations) has been fully audited.

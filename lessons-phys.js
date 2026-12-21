@@ -429,13 +429,15 @@ LP('Simple a.c. circuits','Simple a.c. circuits',[
  ['Peak and r.m.s.','V(rms) = V₀/√2 and I(rms) = I₀/√2. f = 1/T. Mains: 220–240 V r.m.s., 50 Hz.'],
  ['Reactance and impedance','Resistor: current in phase with voltage. Inductor: X_L = 2πfL, current lags by 90°. Capacitor: X_C = 1/(2πfC), current leads by 90°. R–L–C series: Z = √(R² + (X_L − X_C)²); tan φ = (X_L − X_C)/R; power factor = R/Z; average power = V_rms I_rms cos φ.'],
  ['Resonance','At resonance X_L = X_C, so Z = R (minimum) and the current is maximum; f₀ = 1/(2π√(LC)).'],
- ['Method','Find X_L and X_C first, then Z, then the current.']
-],'R = 6 Ω, net X = 8 Ω: Z = 10 Ω; power factor = 0.6.',[
+ ['Method','Find X_L and X_C first, then Z, then the current. Real (average) power is P = VᵣₘₛIᵣₘₛ cos φ; the power factor cos φ is the fraction of apparent power converted to real power in the circuit.']
+],'R = 6 Ω, net X = 8 Ω: Z = 10 Ω; power factor = 0.6. If Vᵣₘₛ = 100 V, current I = 100/10 = 10 A.',[
  ['The r.m.s. value of a voltage with peak 200 V is ___.',['100√2 V','200√2 V','100 V','400 V'],0,'200/√2 = 100√2.'],
  ['At resonance in a series R-L-C circuit, the impedance is ___.',['a minimum','a maximum','zero','infinite'],0,'It equals R.'],
  ["An alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.",["70.7 V","100 V","141.4 V","50 V"],0,"Vᵣₘₛ=V₀/√2=100/√2≈70.7 V."],
  ["An alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.",["141 V","200 V","100 V","283 V"],0,"For a sinusoidal supply, Vᵣₘₛ=V₀/√2=200/1.414≈141 V."],
- ["A sinusoidal alternating current has a peak value of 10 A. Its r.m.s. value is approximately ___.",["7.07 A","10 A","5 A","14.14 A"],0,"Iᵣₘₛ=I₀/√2=10/1.414≈7.07 A."]]),
+ ["A sinusoidal alternating current has a peak value of 10 A. Its r.m.s. value is approximately ___.",["7.07 A","10 A","5 A","14.14 A"],0,"Iᵣₘₛ=I₀/√2=10/1.414≈7.07 A."],
+ ["A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its impedance is ___.",["10 Ω","14 Ω","6 Ω","22 Ω"],0,"Z=√(R²+(X_L−X_C)²)=√(8²+6²)=√100=10 Ω."],
+ ["A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its power factor is ___.",["0.8","0.6","1.0","0.4"],0,"Net reactance=6 Ω and Z=10 Ω; power factor=R/Z=8/10=0.8."]]),
 
 LP('Conduction of electricity through liquids and gases','Conduction of electricity through liquids and gases',[
  ['Electrolysis','Electrolytes conduct by movement of ions; non-electrolytes (sugar, pure water) do not. Faraday’s first law: m = Zit (Z = electrochemical equivalent). Second law: the masses deposited by the same charge are proportional to the chemical equivalents.'],
