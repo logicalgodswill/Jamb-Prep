@@ -221,12 +221,17 @@ for (const [subject, lessons] of Object.entries({
   }
 }
 
-const lessonPracticeRows = [
-  ...data.LESSONS_MATHS,
-  ...data.LESSONS_PHYSICS,
-  ...data.LESSONS_CHEM_ENG.English,
-  ...data.LESSONS_CHEM_ENG.Chemistry
-].reduce((n, lesson) => n + ((lesson.questions || []).length), 0);
+const lessonPracticeBySubject = {
+  Mathematics: data.LESSONS_MATHS.reduce((n, lesson) => n + (lesson.questions || []).length, 0),
+  Physics: data.LESSONS_PHYSICS.reduce((n, lesson) => n + (lesson.questions || []).length, 0),
+  English: data.LESSONS_CHEM_ENG.English.reduce((n, lesson) => n + (lesson.questions || []).length, 0),
+  Chemistry: data.LESSONS_CHEM_ENG.Chemistry.reduce((n, lesson) => n + (lesson.questions || []).length, 0)
+};
+const lessonPracticeRows = Object.values(lessonPracticeBySubject).reduce((a, b) => a + b, 0);
+check(lessonPracticeBySubject.Mathematics >= 91, `Expected at least 91 Mathematics lesson checks; found ${lessonPracticeBySubject.Mathematics}`);
+check(lessonPracticeBySubject.Physics >= 117, `Expected at least 117 Physics lesson checks; found ${lessonPracticeBySubject.Physics}`);
+check(lessonPracticeBySubject.English >= 88, `Expected at least 88 English lesson checks; found ${lessonPracticeBySubject.English}`);
+check(lessonPracticeBySubject.Chemistry >= 144, `Expected at least 144 Chemistry lesson checks; found ${lessonPracticeBySubject.Chemistry}`);
 check(lessonPracticeRows >= 440, `Expected at least 440 dedicated lesson practice checks; found ${lessonPracticeRows}`);
 const versionText = read('VERSION.txt');
 const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
@@ -271,6 +276,7 @@ const report = {
   authoredTopicInventory,
   topicCoverage,
   lessonPracticeRows,
+  lessonPracticeBySubject,
   englishPassageRows: passage.count,
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
