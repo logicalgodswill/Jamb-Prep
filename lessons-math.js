@@ -119,24 +119,31 @@ L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Geometric progression','Constant ratio r. nth term Tₙ = arⁿ⁻¹. For r ≠ 1, sum Sₙ = a(rⁿ − 1)/(r − 1) = a(1 − rⁿ)/(1 − r); for r = 1, Sₙ = na.'],
  ['Sum to infinity','When |r| < 1 the terms shrink and S∞ = a/(1 − r). Example: 6 + 3 + 1.5 + … has a = 6, r = 1/2, so S∞ = 12.'],
  ['Finding a, d or r','Use two terms: if T₃ = 10 and T₇ = 22 then 4d = 12, d = 3 and a = 4. For a G.P., divide the terms to find a power of r.']
+ ['Finite G.P. sum worked method','For a finite G.P., use Sₙ=a(rⁿ−1)/(r−1) when r≠1, or Sₙ=na when r=1. Example: 3+6+12+24+48 has a=3, r=2, n=5; S₅=3(2⁵−1)/(2−1)=93. Always identify a, r and n before substituting.']
 ],'A.P.: 5, 8, 11, … T₂₀ = 5 + 19 × 3 = 62; S₂₀ = 10 (5 + 62) = 670.',[
  ['Find the 10th term of 2, 5, 8, …',['29','26','32','27'],0,'2 + 9 × 3 = 29.'],
  ['Find the sum to infinity of 9 + 3 + 1 + …',['13.5','12','27','9'],0,'9 / (1 − 1/3) = 13.5.'],
  ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'a × 8 = 24.'],
- ["The sum of the first  n terms of an arithmetic progression is 3n²+2n. Find its 10th term.",["59","62","32","92"],0,"T₁₀=S₁₀−S₉=(300+20)−(243+18)=59."]]),
+ ["The sum of the first  n terms of an arithmetic progression is 3n²+2n. Find its 10th term.",["59","62","32","92"],0,"T₁₀=S₁₀−S₉=(300+20)−(243+18)=59."],
+ ['Find the sum of the first 5 terms of 3, 6, 12, …',['93','63','96','48'],0,'S₅=3(2⁵−1)/(2−1)=93.'],
+ ['Find the sum 5+5+5+5.',['20','25','15','10'],0,'Here r=1, so S₄=4×5=20.']]),
 
 L('Binary operations','Binary operations',[
  ['What a binary operation is','A rule * combining two elements of a set to give another. Evaluate by substituting: if a * b = 2a + b, then 3 * 4 = 10.'],
  ['Properties','Closed: the result always lies in the set. Commutative: a * b = b * a. Associative: (a * b) * c = a * (b * c). Distributive: a * (b ∘ c) = (a * b) ∘ (a * c).'],
  ['Identity','e is the identity if a * e = e * a = a for every a. Solve for e from a * e = a, for example a * b = a + b − 3: a + e − 3 = a, so e = 3.'],
  ['Inverse','a⁻¹ satisfies a * a⁻¹ = e. With e = 3 above: a + x − 3 = 3 gives x = 6 − a. Check the result is in the set.']
+ ['Testing the properties','Closure depends on the set: addition is closed on even integers, but subtraction is not closed on positive integers because 2−5=−3. Commutativity: a+b=b+a, but 3−2≠2−3. Associativity: (a+b)+c=a+(b+c), but (8−5)−2=1 while 8−(5−2)=5. Distributivity: multiplication distributes over addition, e.g. 3(4+2)=3×4+3×2=18. State the set before claiming closure.']
 ],'a * b = a + b + 2. Identity: a + e + 2 = a, e = −2. Inverse of 5: 5 + x + 2 = −2, so x = −9.',[
  ['a * b = a + 2b. Evaluate 3 * 2.',['7','8','10','5'],0,'3 + 4 = 7.'],
  ['a * b = a + b − 1. The identity element is ___.',['1','0','−1','2'],0,'a + e − 1 = a gives e = 1.'],
  ['Is a * b = a − b commutative on the integers?',['No','Yes','Only for positive numbers','Only for zero'],0,'3 − 2 ≠ 2 − 3.'],
  ["For a*b=ab+a+b, find 4*3.",["19","17","12","24"],0,"12+4+3=19."],
  ["For a*b=a+b+ab, find the identity element.",["0","1","−1","2"],0,"a*0=a for every a."],
- ["On the set of integers, define a*b=a+b+1. The identity element is:",["−1","0","1","2"],0,"a*e=a requires a+e+1=a, hence e=−1; it also satisfies e*a=a."]]),
+ ["On the set of integers, define a*b=a+b+1. The identity element is:",["−1","0","1","2"],0,"a*e=a requires a+e+1=a, hence e=−1; it also satisfies e*a=a."],
+ ['On positive integers, define a*b=a−b. Is the operation closed?',['No','Yes','Only when a>b','Only when a=b'],0,'2*5=−3, which is not a positive integer.'],
+ ['Which operation is associative on integers?',['a+b','a−b','a÷b','a^b'],0,'Addition satisfies (a+b)+c=a+(b+c).'],
+ ['Which statement demonstrates distributivity?',['3(4+2)=3×4+3×2','3−2=2−3','(8−5)−2=8−(5−2)','3+2=3×2'],0,'Multiplication distributes over addition.']]),
 
 L('Matrices and determinants','Matrices and determinants',[
  ['Order and operations','A matrix with m rows and n columns has order m × n. Add or subtract matrices of the same order entry by entry. Multiply by a scalar entry by entry.'],
