@@ -73,8 +73,8 @@
 
 ## Summary of results
 
-- **Covered at teaching-route level:** 3 topics (Loci; Application of Differentiation; Probability).
-- **Partial:** 20 topics.
+- **Covered at teaching-route level:** 2 topics (Loci; Application of Differentiation).
+- **Partial:** 21 topics.
 - **Missing:** No whole topic is absent, but several sub-objectives remain too thin, lack visual assessment, or need broader question coverage.
 - **Overall Mathematics verdict: PARTIAL — not syllabus-complete.**
 
