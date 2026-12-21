@@ -186,7 +186,20 @@ const CURATED=buildBank();let questionBank=CURATED;
 // Practice-only extras (more.js): never used in the 180-question CBT.
 const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
 const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[]).map((g,i)=>makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i));
-const practiceBank=CURATED.concat(EXTRA_BANK,GENERATED);
+// Reuse the checked lesson questions in topic practice as well as inside
+// lessons. They stay out of the fixed 180-question CBT blueprint.
+const LESSON_BANK=[];let _ls=8000;
+for(const subject of SUBJECTS){
+  for(const lesson of (expandedCourses[subject]||[])){
+    if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
+    for(const q of lesson.questions){
+      if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
+      const correct=q.o[q.a],wrong=q.o.filter((_,i)=>i!==q.a);
+      LESSON_BANK.push(makeItem(subject,lesson.topic,q.q,correct,wrong,q.e,++_ls));
+    }
+  }
+}
+const practiceBank=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK);
 const practiceIndexOf=new Map(practiceBank.map((q,i)=>[q,i]));
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
 (function checkBank(){try{
