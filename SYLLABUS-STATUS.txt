@@ -440,3 +440,12 @@ SESSION 18 — PHYSICS REFLECTION, OPTICAL INSTRUMENTS AND DISPERSION — 21 DEC
 - Updated PHYSICS-OBJECTIVE-MAP.md. All three topic verdicts remain PARTIAL; diagram-based ray tracing, further optical instrument calculations, pure-spectrum apparatus and wider radiation detection remain outstanding.
 - Lesson-source commit: 2c5aa7b69af2a900977230c650d683e6817a3099.
 - This is a targeted assessment expansion, not completion of the Physics syllabus or independent academic certification.
+
+
+SESSION 19 — PHYSICS ELECTROSTATICS, CAPACITORS, CELLS AND SOLAR CELLS — 21 DECEMBER 2026
+- Added 19 checks across four Physics lessons: Electrostatics (+5), Capacitors (+5), Electric cells (+5) and Introductory electronics (+4, including photovoltaic/solar-cell principles).
+- Updated the Physics objective map. This focused addition does not mark any topic fully complete; diagram-based work, remaining detailed syllabus objectives, question-bank expansion and independent answer-key review remain.
+- Physics inventory now contains 260 checks across 39 lesson objects.
+- Whole-file structural validation: zero malformed question rows, duplicate options, invalid answer indices, empty explanations or exact duplicate stems.
+- Lesson-source commit: 5120d3bab6978dda0de265038b5597be59f8fbde; objective-map commit: 98470cc07ef024449298d31d3e3fd51b8b3197ad.
+- Academic correctness has not been independently certified; no Android runtime/offline test was performed in this session.
