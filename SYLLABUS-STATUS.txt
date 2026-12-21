@@ -591,3 +591,14 @@ SESSION 31 — MATHEMATICS: PERCENTAGE, RATIO AND FINANCIAL APPLICATIONS — 21 
 - Lesson-source commit: e91a88e56cb281715a322efc06daff09bb078685.
 - Structural validation is pending a fresh whole-file parse; this session's additions have been checked arithmetically during authoring but are not yet independently certified.
 - Next: run whole-Mathematics structural validation and review topic 2's objective traceability; close any remaining gaps before moving to topic 3.
+
+
+SESSION 32 — MATHEMATICS: TOPIC 2 OBJECTIVE AUDIT AND ASSESSMENT DEEPENING — 21 DECEMBER 2026
+- Re-audited the topic 2 lesson against the mapped JAMB objective groups. The earlier 23 checks represented the major strands but did not adequately assess profit/loss recovery, reverse percentages, ratio simplification with unlike units, fraction addition, decimal subtraction, rate-unit conversion and finding an unknown simple-interest rate.
+- Added eight distinct questions covering: percentage profit; marked price from a discounted selling price; ratio simplification after unit conversion; fraction addition; decimal subtraction; average-speed conversion from km/h to m/s; simple-interest rate; and cost price from a stated percentage loss.
+- Topic 2 inventory: 23 to 31 checks (+8). Mathematics inventory: 23 lesson objects, 238 in-lesson checks (previously 230).
+- Recomputed results: profit 15%; marked price ₦20,000; ratio 5:2; 5/6+7/9=29/18; 0.8040−0.0675=0.7365; 150 km/2.5 h=16⅔ m/s; simple-interest rate 5%; cost price ₦12,000.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 2 remains PARTIAL pending final objective-by-objective syllabus cross-check, any further warranted mixed applications, and independent answer-key verification.
+- Lesson-source commit: c6d5e43a4ad894f913e012cb394ddcc45ad18611. Objective-map commit: 3d8ed8255e7fca898d1e96dcbc85720292448a15.
+- Structural audit and workflow status will be reported only after a fresh whole-file validation.
+- Next: verify the complete Mathematics file structure and new topic 2 question rows; continue with remaining topic 2 objective gaps before advancing.
