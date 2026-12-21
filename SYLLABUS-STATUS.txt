@@ -205,3 +205,9 @@ OFFICIAL MATHEMATICS SOURCE UPDATE — 21 DECEMBER 2026
 - Located the Mathematics syllabus PDF on the official JAMB IBASS domain and confirmed its indexed content: five sections (Number and Numeration; Algebra; Geometry/Trigonometry; Calculus; Statistics) and detailed objectives.
 - Updated the Mathematics objective map to cite the official IBASS PDF URL and record the limits of search-index verification.
 - Detailed visual page-by-page source verification and objective-to-lesson coverage verdicts remain release tasks.
+
+
+MATHEMATICS CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Improved the Measures of dispersion assessment: replaced a misplaced weighted-mean item with a grouped-frequency population-variance calculation and added mean-deviation and standard-deviation concept checks.
+- Mathematics lesson checks: 116. Total dedicated lesson checks: 598 (English 134, Mathematics 116, Physics 204, Chemistry 144).
+- Academic review and objective-by-objective coverage remain outstanding; this is not yet the 40–100 question mastery bank per topic.

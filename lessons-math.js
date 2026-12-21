@@ -253,7 +253,9 @@ L('Measures of dispersion','Measures of dispersion',[
  ['Each value in a data set is multiplied by 3. The standard deviation is ___.',['multiplied by 3','unchanged','multiplied by 9','increased by 3'],0,'Spread scales with k.'],
  ["Find the range of 4, 9, 13, 21 and 16.",["17","12","21","25"],0,"Range=21−4=17."],
  ["Find the population variance of 2, 4, 6 and 8.",["5","4","6","10"],0,"Mean=5; squared deviations sum to 20; divide by 4."],
- ["The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the mean.",["6","5","5.5","6.5"],0,"Weighted mean=(2+8+18+32)/(1+2+3+4)=60/10=6."]]),
+ ["The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the population variance.",["4","5","6","8"],0,"The weighted mean is 6. The weighted squared-deviation sum is 1(16)+2(4)+3(0)+4(4)=40; divide by total frequency 10 to get variance 4."],
+ ["Find the mean deviation about the mean for 2, 4, 6 and 8.",["2","1","√5","5"],0,"The mean is 5. The absolute deviations are 3, 1, 1 and 3; their mean is 8/4=2."],
+ ["For a frequency distribution, the population standard deviation is the square root of the ___.",["population variance","range","mean deviation","median"],0,"By definition, standard deviation is the positive square root of variance."]]),
 
 L('Permutation and combination','Permutation and combination',[
  ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],

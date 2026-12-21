@@ -12,7 +12,7 @@ The current official IBASS Mathematics PDF is discoverable on the JAMB domain at
 
 ## Coverage boundary
 
-The app contains 23 Mathematics lesson objects, with topic labels matching the 23 Mathematics roadmap entries. Lessons now have four checks per topic as a minimum, with 22 earlier additional authored checks across 11 topics; build 2.5.7 adds one new check to each of the 23 Mathematics lessons. This proves topic-level alignment, not that every official subtopic and every “Candidates should be able to” objective is completely taught and assessed. The objective areas below are a validation checklist. Each still needs an individual covered/partial/missing verdict against the actual lesson text, worked example and question bank.
+The app contains 23 Mathematics lesson objects, with topic labels matching the 23 Mathematics roadmap entries. Lessons now have four checks per topic as a minimum, with 22 earlier additional authored checks across 11 topics; build 2.5.7 added one new check to each of the 23 Mathematics lessons; build 2.5.8 adds two further dispersion checks. Mathematics now has 116 dedicated lesson checks. This proves topic-level alignment, not that every official subtopic and every “Candidates should be able to” objective is completely taught and assessed. The objective areas below are a validation checklist. Each still needs an individual covered/partial/missing verdict against the actual lesson text, worked example and question bank.
 
 ## Objective inventory and lesson route
 
