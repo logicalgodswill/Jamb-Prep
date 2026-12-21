@@ -332,3 +332,15 @@ SESSION 7 — MATHEMATICS MENSURATION AND EARTH-DISTANCE APPLICATIONS — 21 DEC
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 177 total Mathematics lesson checks; all questions have four distinct options, valid answer indices and non-empty explanations; zero structural errors.
 - Lesson-source commit: d3a98184a1901e6abf9f2a24b291812aca8e46d9.
 - Scope: targeted Mensuration remediation only. Visual diagrams, objective-level re-audit and independent academic review remain outstanding; the overall Mathematics syllabus verdict remains PARTIAL.
+
+
+SESSION 8 — MATHEMATICS TRIGONOMETRY AND TRIANGLE APPLICATIONS — 21 DECEMBER 2026
+- Targeted gaps: procedural sine-rule and cosine-rule applications, solving for unknown sides and angles, bearings, elevation/depression calculations, and transformed sine/cosine graphs.
+- Expanded the sine-rule explanation to label opposite side-angle pairs and warn about the ambiguous SSA case; clarified when to use sine rule versus cosine rule.
+- Added a worked sine-rule calculation (A=30°, B=45°, a=8 cm; b=8√2 cm) and two cosine-rule calculations: SAS side √57 cm, and the angle opposite side 7 in a 5–6–7 triangle (about 78.46°).
+- Expanded graph transformations to include amplitude, period, midline, range and reflection for y=a sin(bx)+d and y=a cos(bx)+d.
+- Added a bearing method and worked east-then-north displacement example (12 km east, 5 km north; bearing 067°), plus a tower-height elevation example.
+- Added six checks covering sine rule, cosine-rule side, cosine-rule angle, bearing, transformed graph amplitude/period and angle of elevation. Trigonometry now has 11 checks.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 183 total Mathematics lesson checks; all question rows have exactly four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: 6e33860e575d4c5e52ad49f5597284a9c158f122.
+- Scope: focused Trigonometry remediation only. Diagram-based graph/bearing exercises, objective-level syllabus re-audit and independent academic review remain outstanding; the overall Mathematics syllabus verdict remains PARTIAL.
