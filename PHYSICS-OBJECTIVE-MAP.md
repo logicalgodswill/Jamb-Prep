@@ -128,3 +128,12 @@ The distinction matters: matching all 39 syllabus topic titles is not the same a
 - Added 18 checks. Physics now has 278 checks across 39 lesson objects. Topic totals: Current electricity 10; Electrical energy and power 10; Magnets and magnetic fields 9; Force on a current-carrying conductor 8.
 - Structural audit: all 278 question rows parsed; zero malformed rows, duplicate options, invalid answer indices, empty explanations or exact duplicate stems. Source-level check only; academic and Android runtime review remain open.
 - Lesson-source commit: f14667f2c58f4acd1fb3a28f28ad230906bfa523.
+
+
+## Session 21 — induction, transformers, a.c. circuits and conduction (21 December 2026)
+- Electromagnetic induction: added four distinct application checks covering self-induced emf from a changing current, motional emf, ideal-transformer current ratio and transformer efficiency. Topic now has 9 checks.
+- Simple a.c. circuits: added four checks covering period/frequency, inductive reactance, capacitive reactance and series-RLC resonant frequency. Topic now has 11 checks.
+- Conduction through liquids and gases: added five checks covering charge transfer, electrochemical equivalent, anion migration, Faraday charge for a divalent deposit and gas-discharge emission. Topic now has 10 checks.
+- Added 13 checks. Physics now has 291 checks across 39 lesson objects.
+- Source-level validation: all 291 question rows parsed; four distinct options, valid answer index and non-empty explanation per row; zero exact duplicate stems or structural errors. This does not certify independent academic review or full syllabus coverage.
+- Remaining: objective-level syllabus traceability, diagrams/graphs and practical coverage where required, wider gaps in other topics, independent answer-key review and Android runtime tests.
