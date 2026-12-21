@@ -230,9 +230,9 @@ const lessonPracticeBySubject = {
 const lessonPracticeRows = Object.values(lessonPracticeBySubject).reduce((a, b) => a + b, 0);
 check(lessonPracticeBySubject.Mathematics >= 91, `Expected at least 91 Mathematics lesson checks; found ${lessonPracticeBySubject.Mathematics}`);
 check(lessonPracticeBySubject.Physics >= 117, `Expected at least 117 Physics lesson checks; found ${lessonPracticeBySubject.Physics}`);
-check(lessonPracticeBySubject.English >= 88, `Expected at least 88 English lesson checks; found ${lessonPracticeBySubject.English}`);
+check(lessonPracticeBySubject.English >= 132, `Expected at least 132 English lesson checks; found ${lessonPracticeBySubject.English}`);
 check(lessonPracticeBySubject.Chemistry >= 144, `Expected at least 144 Chemistry lesson checks; found ${lessonPracticeBySubject.Chemistry}`);
-check(lessonPracticeRows >= 440, `Expected at least 440 dedicated lesson practice checks; found ${lessonPracticeRows}`);
+check(lessonPracticeRows >= 484, `Expected at least 484 dedicated lesson practice checks; found ${lessonPracticeRows}`);
 const versionText = read('VERSION.txt');
 const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
 const html = read('index.html');
