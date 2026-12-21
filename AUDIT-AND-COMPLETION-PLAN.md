@@ -146,3 +146,9 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 ## Mathematics source and objective inventory — 21 December 2026
 - Located the current Mathematics PDF URL on the official IBASS domain and recorded the limitation that the PDF text reader returned the JavaScript shell.
 - Added `MATHEMATICS-OBJECTIVE-MAP.md` with the 23 syllabus topic areas and matching lesson labels. The detailed objective-to-content assessment is not complete; the official PDF still needs visual verification and each objective needs a covered/partial/missing audit.
+
+
+## Chemistry objective inventory — 21 December 2026
+- Reviewed the current official IBASS Chemistry PDF and added `CHEMISTRY-OBJECTIVE-MAP.md`.
+- The official syllabus has 17 broad numbered topics, represented by 24 smaller app lesson units. The map records the broad topic areas and their lesson routes.
+- This is an inventory, not a completed objective-level content audit. Each detailed objective still needs a covered/partial/missing verdict against lesson text, worked examples and questions, followed by academic answer-key review.
