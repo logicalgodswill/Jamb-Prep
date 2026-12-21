@@ -102,7 +102,8 @@ L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomia
 L('Variation','Variation',[
  ['Direct and inverse','y ∝ x means y = kx (y increases with x). y ∝ 1/x means y = k/x, so xy is constant. y ∝ xⁿ means y = kxⁿ. Always find k first from the given values.'],
  ['Joint and partial','Joint: y varies as x and z, y = kxz; or y ∝ x/z, y = kx/z. Partial: y is partly constant and partly varies, y = a + bx² or y = ax + b/x. Two sets of values are needed to find two constants.'],
- ['Percentage change','If y ∝ x², a 10% increase in x multiplies x by 1.1, so y is multiplied by 1.21: a 21% increase.'],
+ ['Worked partial variation','Suppose y=a+bx². When x=1, y=7; when x=2, y=16. Then a+b=7 and a+4b=16. Subtracting gives 3b=9, so b=3 and a=4. The law is y=4+3x². When x=3, y=4+27=31.'],
+ ['Percentage increase and decrease','A percentage decrease of p% changes x to (1−p/100)x. If y∝x² and x falls by 10%, y is multiplied by 0.9²=0.81, so y decreases by 19%, not 20%. If y∝1/x² and x falls by 10%, y is multiplied by 1/0.9²≈1.2346, an increase of about 23.46%.'],
  ['Method','1) Write the relation with k. 2) Substitute the first values to find k. 3) Write the full law. 4) Substitute the new value.']
 ],'y ∝ x² and y = 20 when x = 2, so k = 5. When x = 3, y = 5 × 9 = 45.',[
  ['y varies inversely as x. y = 4 when x = 6. Find y when x = 3.',['8','2','12','24'],0,'xy = 24 so y = 24/3 = 8.'],
@@ -110,7 +111,9 @@ L('Variation','Variation',[
  ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'1.1² = 1.21.'],
  ["y varies directly as x and inversely as z. If y=12 at x=4,z=2, find y at x=10,z=5.",["12","15","6","24"],0,"y=kx/z; k=6, so y=6×10/5=12."],
  ["y varies as x³ and y=16 when x=2. Find y when x=3.",["54","27","36","24"],0,"k=16/8=2; y=2×27=54."],
- ["y varies directly as x² and inversely as z. If y=12 when x=2,z=2, find y when x=3,z=3.",["18","27","12","9"],0,"y=kx²/z; 12=4k/2 gives k=6; y=6×9/3=18."]]),
+ ["y varies directly as x² and inversely as z. If y=12 when x=2,z=2, find y when x=3,z=3.",["18","27","12","9"],0,"y=kx²/z; 12=4k/2 gives k=6; y=6×9/3=18."],
+ ["y=a+bx². If y=7 when x=1 and y=16 when x=2, find y when x=3.",["31","27","34","19"],0,"a+b=7 and a+4b=16, so b=3 and a=4. Hence y=4+3(9)=31."],
+ ["If y varies as x² and x decreases by 10%, what is the percentage change in y?",["19% decrease","20% decrease","10% decrease","21% decrease"],0,"New y factor=0.9²=0.81, so y falls by 1−0.81=0.19 or 19%."]]),
 
 L('Inequalities','Inequalities',[
  ['Linear inequalities','Solve like an equation, but when you multiply or divide by a negative number the sign reverses. −2x > 6 gives x < −3. Show the solution on a number line: open circle for < or >, closed circle for ≤ or ≥.'],
@@ -336,7 +339,8 @@ L('Measures of location','Measures of location',[
  ['Cumulative frequency and the ogive','Plot cumulative frequency against the upper class boundary and join the points. Median = value at n/2; lower quartile at n/4; upper quartile at 3n/4; the percentile p at p/100 × n.'],
  ['Using the mean','If the mean of n numbers is m, their total is nm. When a new value is added, the new total = old total + value and the new mean = new total ÷ (n + 1).'],
  ['Grouped mean — worked method','For grouped data, use each class midpoint as the representative value. Example: classes 0–10, 10–20, 20–30 with frequencies 2, 3, 5 have midpoints 5, 15, 25. Then Σfx=2(5)+3(15)+5(25)=180 and Σf=10, so estimated mean=18. This is an estimate because individual observations are not known.'],
- ['Ogive reading — quartiles and interquartile range','For total frequency N, read Q1 at cumulative frequency N/4 and Q3 at 3N/4 on a cumulative-frequency curve. The interquartile range is Q3−Q1. If a required cumulative frequency falls between plotted points, interpolate along the relevant straight segment; state that the result is an estimate.']
+ ['Ogive reading — quartiles and interquartile range','For total frequency N, read Q1 at cumulative frequency N/4 and Q3 at 3N/4 on a cumulative-frequency curve. The interquartile range is Q3−Q1. If a required cumulative frequency falls between plotted points, interpolate along the relevant straight segment; state that the result is an estimate.'],
+ ['Grouped mode — worked calculation','For equal-width classes 0–10, 10–20, 20–30 with frequencies 4, 10, 6, the modal class is 10–20. Here L=10, h=10, f1=10, f0=4 and f2=6. Estimated mode =10+[(10−4)/(2×10−4−6)]×10=10+(6/10)×10=16. The result is an estimate because the raw observations are not available.']
 ],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median≈10+[(10-5)/9]×10=15.56. On an ogive, read median at N/2 and quartiles at N/4 and 3N/4.',[
  ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
  ['The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.',['8','6','10','7'],0,'24 − 16.'],
@@ -346,7 +350,8 @@ L('Measures of location','Measures of location',[
  ["In a histogram with unequal class widths, the height of each bar represents the ___.",["frequency density","class midpoint","cumulative frequency","class width"],0,"For unequal class widths, frequency density=frequency÷class width; bar area represents frequency."],
  ["Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 3 and 5. Estimate the mean.",["18","15","20","16"],0,"Midpoints are 5,15,25; Σfx=10+45+125=180 and Σf=10, so mean=18."],
  ["An ogive represents 80 observations. At what cumulative frequency is the upper quartile read?",["60","20","40","80"],0,"Q3 is at 3N/4=3×80/4=60."],
- ["The lower and upper quartiles are 12 and 27. Find the interquartile range.",["15","39","9","2.25"],0,"IQR=Q3−Q1=27−12=15."]
+ ["The lower and upper quartiles are 12 and 27. Find the interquartile range.",["15","39","9","2.25"],0,"IQR=Q3−Q1=27−12=15."],
+ ["Classes 0–10, 10–20 and 20–30 have frequencies 4, 10 and 6. Estimate the mode for equal class widths.",["16","15","20","14"],0,"Modal class 10–20; mode=10+[(10−4)/(20−4−6)]×10=16."]
 ]),
 
 L('Measures of dispersion','Measures of dispersion',[
