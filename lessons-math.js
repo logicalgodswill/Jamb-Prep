@@ -8,7 +8,7 @@ L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
  ['Place value in base b','In base b the digits (0 to b−1) have place values 1, b, b², b³… So 1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 11. To convert to base ten, multiply each digit by its place value and add.'],
  ['Base ten to base b','Divide repeatedly by b and write the remainders from last to first. 29 ÷ 2 gives remainders 1,0,1,1,1, so 29 = 11101₂. For fractional parts, multiply the fraction by b repeatedly and read off the whole parts.'],
  ['Operations in a base','Add and multiply as usual, but carry when you reach b. In base 5, 4 + 3 = 7 = 1×5 + 2, so write 2 and carry 1. Easiest method: convert to base ten, calculate, convert back, then check.'],
- ['Modular arithmetic','a ≡ b (mod m) means a and b leave the same remainder when divided by m. Evaluate by finding the remainder: 7 × 5 = 35 and 35 = 4×8 + 3, so 7 × 5 ≡ 3 (mod 8). Think of a clock with m hours.'],
+ ['Modular arithmetic','a ≡ b (mod m) means a and b leave the same remainder when divided by m. Addition, subtraction and multiplication can be performed first and the result reduced modulo m. For a negative result, add a multiple of m to obtain the least non-negative residue. Modular division is not ordinary division: ax ≡ b (mod m) has a unique solution modulo m only when a has a multiplicative inverse modulo m, which occurs when gcd(a,m)=1. If the gcd is greater than 1, there may be no solution or several residue-class solutions. Example: 7×5=35 and 35=4×8+3, so 7×5≡3 (mod 8). Think of a clock with m hours.'],
  ['Four operations in non-decimal bases','Addition and subtraction require carrying or borrowing at the base. In base 5: 24₅ + 13₅ = 42₅. For subtraction, 324₅ − 143₅ = 131₅. Multiplication: 23₄ × 12₄ = 1002₄. Division: 132₅ ÷ 3₅ = 24₅. Convert to base ten to verify, but practise written base arithmetic as well.'],
  ['Fractional base conversion','For a base-ten fraction, repeatedly multiply the fractional part by b and record each integer part. Example: 0.625×2=1.25 (record 1); 0.25×2=0.5 (record 0); 0.5×2=1.0 (record 1). Hence 0.625₁₀=0.101₂. To convert back, 0.101₂=1/2+1/8=0.625.']
 ],'321₅ + 43₅: 321₅ = 86 and 43₅ = 23, total 109. 109 ÷ 5 = 21 r 4; 21 ÷ 5 = 4 r 1; 4 ÷ 5 = 0 r 4. So the answer is 414₅.',[
@@ -20,7 +20,12 @@ L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
  ['Multiply 23₄ by 12₄.',['1002₄','112₄','302₄','1102₄'],0,'23₄=11 and 12₄=6; 11×6=66=1002₄.'],
  ['Divide 11010₂ by 10₂.',['1101₂','1011₂','1110₂','1001₂'],0,'26÷2=13=1101₂.'],
  ['Convert 0.625₁₀ to base two.',['0.101₂','0.110₂','0.011₂','0.100₂'],0,'Repeated multiplication by 2 gives digits 1,0,1.'],
- ['Evaluate 132₅ ÷ 3₅.',['24₅','34₅','14₅','42₅'],0,'132₅=42₁₀; 42÷3=14=24₅.']]),
+ ['Evaluate 132₅ ÷ 3₅.',['24₅','34₅','14₅','42₅'],0,'132₅=42₁₀; 42÷3=14=24₅.'],
+ ['Evaluate (38+27) modulo 9.',['1','2','3','4'],1,'38+27=65=7×9+2, so the least non-negative residue is 2.'],
+ ['Find the least non-negative residue of 14−23 modulo 6.',['3','−3','4','5'],0,'14−23=−9; adding 12 gives 3, and −9≡3 (mod 6).'],
+ ['Evaluate 7×11 modulo 5.',['1','2','3','4'],1,'7×11=77=15×5+2, so the remainder is 2.'],
+ ['Find the least positive solution of 3x≡6 (mod 9).',['1','2','3','6'],1,'3x≡6 (mod 9) gives x≡2 (mod 3); the least positive solution is 2.'],
+ ['Solve 5x≡3 (mod 7).',['x≡1 (mod 7)','x≡2 (mod 7)','x≡3 (mod 7)','x≡4 (mod 7)'],1,'The inverse of 5 modulo 7 is 3 because 5×3≡1. Thus x≡3×3≡9≡2 (mod 7).']]),
 
 L('Fractions, decimals, approximations and percentages','Fractions, decimals, approximations and percentages',[
  ['Fractions and decimals','Add or subtract fractions with a common denominator. Multiply fractions straight across; divide by multiplying by the reciprocal. Convert a fraction to a decimal by dividing the top by the bottom.'],
