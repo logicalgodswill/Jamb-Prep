@@ -162,3 +162,9 @@ PHYSICS CONTENT UPDATE — BUILD 2.5.8
 - Added one new original question to each of the 39 Physics lessons, increasing Physics lesson checks from 156 to 195 (five per topic).
 - Physics additions cover measurement, vectors, projectiles, gravitation, equilibrium, work graphs, friction, machines, elasticity, pressure, floatation, temperature, expansion, gas laws, calorimetry, phase change, humidity, kinetic theory, heat transfer, waves, echoes, sound intensity, refraction, mirror rotation, total internal reflection, lens magnification/power, dispersion, electrostatics, capacitance, internal resistance, parallel resistance, electrical energy, motor rule, transformers, AC RMS, electrolysis, photoelectric effect and transistor bias.
 - Structural validation confirms four distinct options, valid answer indices and non-empty explanations for all 195 Physics lesson checks. Academic verification of every key and detailed syllabus objective is still required.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Expanded the Physics Motion lesson with forced vibration, resonance, natural frequency, driving frequency, amplitude, damping and practical examples.
+- Added a sixth Motion lesson check assessing resonance; Physics lesson checks now total 196 (one Motion lesson has six; the remaining 38 have five each).
+- This closes the explicitly identified teaching omission for forced vibration/resonance at the topic-lesson level. The rest of the Physics objective-by-objective and academic review remains pending.

@@ -31,13 +31,15 @@ LP('Motion','Motion',[
  ['Linear motion','v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Use g = 10 m/s² downwards for free fall. Gradient of a distance–time graph is velocity; gradient of velocity–time is acceleration; area under velocity–time is distance.'],
  ['Projectiles','Horizontal velocity is constant; vertical motion has acceleration g. Time of flight T = 2u sin θ/g; maximum height H = u² sin²θ/2g; range R = u² sin 2θ/g (greatest at 45°).'],
  ['Newton’s laws, momentum','1) A body stays at rest or in uniform motion unless a net force acts. 2) F = ma, or force = rate of change of momentum. 3) Action and reaction are equal and opposite. Momentum p = mv; impulse = Ft = change in momentum. Momentum is conserved in collisions.'],
- ['Circular motion and SHM','v = ωr; ω = 2π/T; centripetal acceleration a = v²/r; centripetal force F = mv²/r. For SHM the period T = 1/f; acceleration is proportional to displacement and directed to the centre; speed is greatest at the centre.']
+ ['Circular motion and SHM','v = ωr; ω = 2π/T; centripetal acceleration a = v²/r; centripetal force F = mv²/r. For SHM, acceleration is proportional to displacement and directed towards the equilibrium position; speed is greatest at equilibrium and zero at the extreme positions.'],
+ ['Forced vibration and resonance','A forced vibration occurs when an external periodic force makes a system vibrate. The system vibrates at the driving frequency. Resonance occurs when the driving frequency equals (or is very close to) the system’s natural frequency, producing a large amplitude. Examples include a swing pushed at the right rhythm and a tuning fork causing another fork of the same frequency to vibrate. Excessive resonance can damage structures; damping reduces the amplitude.']
 ],'Stone thrown up at 20 m/s: H = u²/2g = 400/20 = 20 m; time to the top = u/g = 2 s; total flight 4 s.',[
  ['A car accelerates from rest at 3 m/s² for 4 s. The distance covered is ___.',['24 m','12 m','48 m','6 m'],0,'½ × 3 × 16.'],
  ['A 2 kg body moves at 5 m/s and hits a 3 kg body at rest; they stick. Their velocity is ___.',['2 m/s','5 m/s','2.5 m/s','1 m/s'],0,'2 × 5 = 5v.'],
  ["A body has initial velocity 5 m/s and accelerates at 2 m/s² for 4 s. Find its final velocity.",["13 m/s","8 m/s","20 m/s","10 m/s"],0,"v=u+at=5+2×4=13 m/s."],
  ["A projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___.",["2 s","1 s","4 s","√3 s"],0,"T=2u sinθ/g=2×20×0.5/10=2 s."],
- ["A body is projected vertically upward at 30 m/s. Taking g=10 m/s², its maximum height is ___.",["45 m","30 m","90 m","15 m"],0,"At the top v=0; v²=u²−2gh, so h=900/20=45 m."]]),
+ ["A body is projected vertically upward at 30 m/s. Taking g=10 m/s², its maximum height is ___.",["45 m","30 m","90 m","15 m"],0,"At the top v=0; v²=u²−2gh, so h=900/20=45 m."],
+ ["A child pushes a swing periodically at its natural frequency. The swing develops a large amplitude because of ___.",["resonance","refraction","diffraction","damping"],0,"At resonance the driving frequency matches the natural frequency, so energy is transferred efficiently and amplitude increases."]]),
 
 LP('Gravitational field','Gravitational field',[
  ['Newton’s law of gravitation','F = Gm₁m₂/r². The force is proportional to each mass and inversely proportional to the square of the distance. Doubling the distance cuts the force to ¼.'],
