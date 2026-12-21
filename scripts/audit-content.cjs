@@ -227,7 +227,7 @@ const lessonPracticeRows = [
   ...data.LESSONS_CHEM_ENG.English,
   ...data.LESSONS_CHEM_ENG.Chemistry
 ].reduce((n, lesson) => n + ((lesson.questions || []).length), 0);
-check(lessonPracticeRows >= 300, `Expected at least 300 dedicated lesson practice checks; found ${lessonPracticeRows}`);
+check(lessonPracticeRows >= 340, `Expected at least 340 dedicated lesson practice checks; found ${lessonPracticeRows}`);
 const versionText = read('VERSION.txt');
 const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
 const html = read('index.html');
