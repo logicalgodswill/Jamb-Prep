@@ -114,7 +114,7 @@ for (const [subject, lessons] of Object.entries({
 }
 
 const versionText = read('VERSION.txt');
-const version = (versionText.match(/Version:\\s*([0-9.]+)/) || [])[1];
+const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
 const html = read('index.html');
 const sw = read('sw.js');
 const app = read('app.js');
@@ -127,14 +127,14 @@ check(app.includes(`version:'${version}'`), 'Progress-backup metadata version do
 for (const icon of manifest.icons || []) {
   check(fs.existsSync(path.join(root, icon.src)), `Manifest icon is missing: ${icon.src}`);
 }
-for (const match of html.matchAll(/<script\\s+src="([^"]+)"/g)) {
+for (const match of html.matchAll(/<script\s+src="([^"]+)"/g)) {
   check(fs.existsSync(path.join(root, match[1])), `HTML script asset is missing: ${match[1]}`);
 }
-const coreMatch = sw.match(/const CORE=\\[([\\s\\S]*?)\\];/);
+const coreMatch = sw.match(/const CORE=\[([\s\S]*?)\\];/);
 if (!coreMatch) errors.push('Service worker CORE asset list could not be parsed');
 else {
   for (const match of coreMatch[1].matchAll(/'([^']+)'/g)) {
-    const asset = match[1].replace(/^\\.\\//, '');
+    const asset = match[1].replace(/^\.\\//, '');
     check(fs.existsSync(path.join(root, asset)), `Service-worker core asset is missing: ${asset}`);
   }
 }
