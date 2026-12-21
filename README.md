@@ -1,24 +1,33 @@
-# JAMB 350+ PWA — Version 0.2
+# JAMB 350+ Study Companion
 
-## New in this version
-- Four starter foundation lessons (English, Mathematics, Physics, Chemistry)
-- Interactive one-question-at-a-time practice
-- Correct/incorrect feedback and explanations
-- Daily study timer and goal tracking
-- Local persistence for study minutes, quiz attempts and completed starter checks
-- Offline app-shell caching and installable PWA manifest
+An offline-first, installable study and practice PWA for the four UTME subjects: Use of English, Mathematics, Physics and Chemistry.
 
-## Update the existing GitHub Pages project
-1. Download and extract this ZIP on your phone.
-2. Open your existing GitHub repository.
-3. Replace `index.html`, `styles.css`, `app.js`, `sw.js`, and `manifest.webmanifest` with the files in this package. Upload the `icons` folder too if it differs.
-4. Commit the changes to the `main` branch.
-5. Wait for GitHub Pages to deploy.
-6. Open the same app address. If the old version remains, close the installed PWA fully, open the site in Chrome and refresh. The service worker uses a new cache version (`jamb350-v2`).
+## Current build
+See VERSION.txt for the release identifier and SYLLABUS-STATUS.txt for the current syllabus-map scope and limitations.
 
-## Important limitations
-- This is an early learning-engine preview, not the complete JAMB syllabus or a full CBT simulator.
-- Starter lesson topics are foundational examples. They must be mapped against the current official JAMB syllabus before being treated as complete coverage.
-- The official syllabus portal is https://ibass.jamb.gov.ng/e-syllabus.
-- Progress is saved in this browser/device only. No cloud backup or sync is implemented.
-- The first updated load requires internet; cached app resources should then work offline.
+The current interface includes:
+- Four main areas: Home, Learn, Practice and Progress.
+- A syllabus topic roadmap and topic-based practice.
+- A 180-question timed CBT simulation (60 English and 40 each in Mathematics, Physics and Chemistry).
+- A 120-minute CBT timer, answer review and local resume support.
+- Focus timer, performance tracking, weak-topic drills and progress backup/restore.
+- Service-worker caching for offline use after a successful online load.
+
+## Important academic limitations
+- The 180-question CBT is a practice simulation, not an official JAMB paper.
+- Questions are original practice items, not authenticated past questions.
+- The roadmap maps syllabus topics; it does not by itself prove that every official objective is taught or assessed.
+- The prescribed Use of English reading text must be studied separately.
+- Confirm the current syllabus and any updates through the official JAMB IBASS e-syllabus: https://ibass.jamb.gov.ng/e-syllabus
+
+## Running and deploying
+This is a static web app. Serve the repository root over HTTPS (GitHub Pages is suitable). Open it online once so the service worker can install and cache the app shell. Then test offline mode by disabling the network and reopening the installed app.
+
+## Progress and privacy
+Study records are stored in the browser's local storage on the current device. There is no account, server-side storage or automatic cloud sync. Export a progress backup before clearing browser storage or changing devices.
+
+## Development notes
+- Keep the app's release number, footer, cache name, backup metadata and this documentation in sync.
+- Do not mark a syllabus objective complete merely because its topic heading exists.
+- Validate generated questions, options, answer keys and explanations before increasing advertised question counts.
+- Preserve existing work by developing on a feature branch and reviewing changes before merging to main.
