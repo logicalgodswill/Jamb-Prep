@@ -152,3 +152,10 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Reviewed the current official IBASS Chemistry PDF and added `CHEMISTRY-OBJECTIVE-MAP.md`.
 - The official syllabus has 17 broad numbered topics, represented by 24 smaller app lesson units. The map records the broad topic areas and their lesson routes.
 - This is an inventory, not a completed objective-level content audit. Each detailed objective still needs a covered/partial/missing verdict against lesson text, worked examples and questions, followed by academic answer-key review.
+
+
+MATHEMATICS QUESTION EXPANSION — BUILD 2.5.0
+- Added 22 original topic-tagged questions across 11 Mathematics topics that previously had only one or very few authored checks: Sets, Variation, Inequalities, Binary Operations, Loci, Coordinate Geometry, Application of Differentiation, Integration, Representation of Data, Measures of Dispersion, and Permutation/Combination.
+- Mathematics lessons now contain 3–5 checks depending on topic; the overall lesson-check inventory rises from 285 to 307, subject to CI verification.
+- These additions are a first targeted expansion, not the planned 40–100 distinct, academically reviewed questions per topic. The new items still require expert content review and full syllabus-objective mapping.
+- App version, visible footer, backup metadata and service-worker cache were advanced to 2.5.0; audit minimum raised to 300 lesson checks.
