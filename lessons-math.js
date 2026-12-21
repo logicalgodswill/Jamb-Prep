@@ -12,7 +12,8 @@ L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
 ],'321₅ + 43₅: 321₅ = 86 and 43₅ = 23, total 109. 109 ÷ 5 = 21 r 4; 21 ÷ 5 = 4 r 1; 4 ÷ 5 = 0 r 4. So the answer is 414₅.',[
  ['Convert 1101₂ to base ten.',['11','13','15','9'],1,'8 + 4 + 0 + 1 = 13.'],
  ['Express 25 in base 2.',['10011₂','11001₂','11010₂','10101₂'],1,'25 = 16 + 8 + 1, which is 11001₂.'],
- ['Evaluate 9 + 8 (mod 5).',['1','2','3','4'],1,'17 = 3×5 + 2, so the remainder is 2.']]),
+ ['Evaluate 9 + 8 (mod 5).',['1','2','3','4'],1,'17 = 3×5 + 2, so the remainder is 2.'],
+ ["Convert 231₄ to base ten.",["45","39","33","27"],0,"2×4²+3×4+1=32+12+1=45."]]),
 
 L('Fractions, decimals, approximations and percentages','Fractions, decimals, approximations and percentages',[
  ['Fractions and decimals','Add or subtract fractions with a common denominator. Multiply fractions straight across; divide by multiplying by the reciprocal. Convert a fraction to a decimal by dividing the top by the bottom.'],
@@ -22,7 +23,8 @@ L('Fractions, decimals, approximations and percentages','Fractions, decimals, ap
 ],'A phone costs ₦80,000 and is sold at a 15% profit. Selling price = 115/100 × 80,000 = ₦92,000.',[
  ['Express 0.0072458 to 3 significant figures.',['0.00725','0.0072','0.00724','0.007246'],0,'The first 3 s.f. are 7, 2, 4; the next digit 5 rounds the 4 up to give 0.00725.'],
  ['Find the simple interest on ₦20,000 at 5% for 3 years.',['₦3,000','₦2,000','₦300','₦30,000'],0,'I = 20,000 × 5 × 3 / 100 = ₦3,000.'],
- ['Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.',['₦3,600','₦2,400','₦1,200','₦4,800'],0,'3/6 × 7,200 = ₦3,600.']]),
+ ['Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.',['₦3,600','₦2,400','₦1,200','₦4,800'],0,'3/6 × 7,200 = ₦3,600.'],
+ ["A price is increased by 20% and then reduced by 20%. The net change is:",["4% decrease","No change","4% increase","8% decrease"],0,"1.2×0.8=0.96, so the final price is 96% of the original."]]),
 
 L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Laws of indices','aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) is the nth root of a.'],
@@ -32,7 +34,8 @@ L('Indices, logarithms and surds','Indices, logarithms and surds',[
 ],'Solve log₂ x + log₂ (x − 2) = 3: x(x − 2) = 8, so x² − 2x − 8 = 0 and x = 4 (reject −2).',[
  ['Simplify (x³ × x⁵) ÷ x⁴.',['x⁴','x⁶','x¹²','x²'],0,'3 + 5 − 4 = 4.'],
  ['Evaluate log₃ 27.',['2','3','9','1/3'],1,'3³ = 27.'],
- ['Simplify √75.',['5√3','3√5','25√3','15√5'],0,'√(25×3) = 5√3.']]),
+ ['Simplify √75.',['5√3','3√5','25√3','15√5'],0,'√(25×3) = 5√3.'],
+ ["If logₐ 81=4 and a is positive, find a.",["3","9","4","2"],0,"a⁴=81=3⁴; since a is positive, a=3."]]),
 
 L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
@@ -44,7 +47,8 @@ L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['How many subsets has {a, b, c, d}?',['8','12','16','4'],2,'2⁴ = 16.'],
  ['ξ = {1,…,8}, A = {2,4,6,8}. List A′.',['{1,3,5,7}','{2,4,6,8}','{1,2,3,4}','{5,6,7,8}'],0,'A′ contains the elements of ξ not in A.'],
  ["In a group of 40, 25 study A, 18 study B and 8 study both. How many study neither?",["5","8","13","15"],0,"n(A∪B)=25+18−8=35; neither=40−35=5."],
- ["If n(ξ)=60 and n(A)=35, find n(A′).",["25","35","60","95"],0,"The complement has 60−35=25 elements."]]),
+ ["If n(ξ)=60 and n(A)=35, find n(A′).",["25","35","60","95"],0,"The complement has 60−35=25 elements."],
+ ["In a class of 50, 28 study Biology, 25 study Chemistry and 10 study neither. How many study both?",["13","3","15","18"],0,"n(B∪C)=50−10=40; intersection=28+25−40=13."]]),
 
 L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomials, factor/remainder theorems and simultaneous equations',[
  ['Operations and factorising','Add or subtract like terms; multiply term by term; divide by long division or by factorising. Common factors first, then difference of two squares a² − b² = (a − b)(a + b), then trinomials such as x² + 5x + 6 = (x + 2)(x + 3). Cubes: a³ − b³ = (a − b)(a² + ab + b²).'],
@@ -54,7 +58,8 @@ L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomia
 ],'x + y = 5 and x² + y² = 13. y = 5 − x, so x² + 25 − 10x + x² = 13, giving x² − 5x + 6 = 0, so x = 2 or 3, y = 3 or 2.',[
  ['Find the remainder when x³ + 2x − 5 is divided by (x − 1).',['−2','2','0','−5'],0,'p(1) = 1 + 2 − 5 = −2.'],
  ['Factorise x² − 9.',['(x − 3)(x + 3)','(x − 9)(x + 1)','(x − 3)²','(x + 3)²'],0,'Difference of two squares.'],
- ['Make a the subject of v = u + at.',['a = (v − u)/t','a = (v + u)/t','a = t(v − u)','a = v − u − t'],0,'Subtract u, then divide by t.']]),
+ ['Make a the subject of v = u + at.',['a = (v − u)/t','a = (v + u)/t','a = t(v − u)','a = v − u − t'],0,'Subtract u, then divide by t.'],
+ ["Given p(x)=x³−4x²+x+6, which is a factor?",["x−2","x+2","x−3","x+1"],0,"p(2)=8−16+2+6=0, so x−2 is a factor."]]),
 
 L('Variation','Variation',[
  ['Direct and inverse','y ∝ x means y = kx (y increases with x). y ∝ 1/x means y = k/x, so xy is constant. y ∝ xⁿ means y = kxⁿ. Always find k first from the given values.'],
@@ -66,7 +71,8 @@ L('Variation','Variation',[
  ['y varies as √x and y = 6 when x = 4. Find y when x = 9.',['9','6','12','18'],0,'k = 6/2 = 3; y = 3 × 3 = 9.'],
  ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'1.1² = 1.21.'],
  ["y varies directly as x and inversely as z. If y=12 at x=4,z=2, find y at x=10,z=5.",["12","15","6","24"],0,"y=kx/z; k=6, so y=6×10/5=12."],
- ["y varies as x³ and y=16 when x=2. Find y when x=3.",["54","27","36","24"],0,"k=16/8=2; y=2×27=54."]]),
+ ["y varies as x³ and y=16 when x=2. Find y when x=3.",["54","27","36","24"],0,"k=16/8=2; y=2×27=54."],
+ ["y varies directly as x² and inversely as z. If y=12 when x=2,z=2, find y when x=3,z=3.",["18","27","12","9"],0,"y=kx²/z; 12=4k/2 gives k=6; y=6×9/3=18."]]),
 
 L('Inequalities','Inequalities',[
  ['Linear inequalities','Solve like an equation, but when you multiply or divide by a negative number the sign reverses. −2x > 6 gives x < −3. Show the solution on a number line: open circle for < or >, closed circle for ≤ or ≥.'],
@@ -78,7 +84,8 @@ L('Inequalities','Inequalities',[
  ['Solve x² − 4 > 0.',['x < −2 or x > 2','−2 < x < 2','x > 2 only','x < 2 only'],0,'Outside the roots −2 and 2.'],
  ['How many integers satisfy −2 < x ≤ 3?',['5','6','4','3'],0,'−1, 0, 1, 2, 3.'],
  ["Solve 3(2x−1)≤9.",["x≤2","x≥2","x<2","x>2"],0,"6x−3≤9 gives x≤2."],
- ["Solve 2−5x>17.",["x<−3","x>−3","x<3","x>3"],0,"−5x>15; divide by −5 and reverse the sign."]]),
+ ["Solve 2−5x>17.",["x<−3","x>−3","x<3","x>3"],0,"−5x>15; divide by −5 and reverse the sign."],
+ ["Solve 2x²−5x−3>0.",["x<−1/2 or x>3","−1/2<x<3","x>−1/2","x<3"],0,"2x²−5x−3=(2x+1)(x−3); the upward-opening quadratic is positive outside its roots."]]),
 
 L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Arithmetic progression','Constant difference d. nth term Tₙ = a + (n − 1)d. Sum Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l), where l is the last term.'],
@@ -88,7 +95,8 @@ L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
 ],'A.P.: 5, 8, 11, … T₂₀ = 5 + 19 × 3 = 62; S₂₀ = 10 (5 + 62) = 670.',[
  ['Find the 10th term of 2, 5, 8, …',['29','26','32','27'],0,'2 + 9 × 3 = 29.'],
  ['Find the sum to infinity of 9 + 3 + 1 + …',['13.5','12','27','9'],0,'9 / (1 − 1/3) = 13.5.'],
- ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'a × 8 = 24.']]),
+ ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'a × 8 = 24.'],
+ ["The sum of the first  n terms of an arithmetic progression is 3n²+2n. Find its 10th term.",["59","62","32","92"],0,"T₁₀=S₁₀−S₉=(300+20)−(243+18)=59."]]),
 
 L('Binary operations','Binary operations',[
  ['What a binary operation is','A rule * combining two elements of a set to give another. Evaluate by substituting: if a * b = 2a + b, then 3 * 4 = 10.'],
@@ -100,7 +108,8 @@ L('Binary operations','Binary operations',[
  ['a * b = a + b − 1. The identity element is ___.',['1','0','−1','2'],0,'a + e − 1 = a gives e = 1.'],
  ['Is a * b = a − b commutative on the integers?',['No','Yes','Only for positive numbers','Only for zero'],0,'3 − 2 ≠ 2 − 3.'],
  ["For a*b=ab+a+b, find 4*3.",["19","17","12","24"],0,"12+4+3=19."],
- ["For a*b=a+b+ab, find the identity element.",["0","1","−1","2"],0,"a*0=a for every a."]]),
+ ["For a*b=a+b+ab, find the identity element.",["0","1","−1","2"],0,"a*0=a for every a."],
+ ["On the set of integers, define a*b=a+b+1. The identity element is:",["−1","0","1","2"],0,"a*e=a requires a+e+1=a, hence e=−1; it also satisfies e*a=a."]]),
 
 L('Matrices and determinants','Matrices and determinants',[
  ['Order and operations','A matrix with m rows and n columns has order m × n. Add or subtract matrices of the same order entry by entry. Multiply by a scalar entry by entry.'],
@@ -110,7 +119,8 @@ L('Matrices and determinants','Matrices and determinants',[
 ],'A = [[3,1],[5,2]]: |A| = 6 − 5 = 1, so A⁻¹ = [[2,−1],[−5,3]].',[
  ['Find the determinant of [[4,3],[2,5]].',['14','26','−14','7'],0,'20 − 6 = 14.'],
  ['Find x if [[x,2],[3,4]] is singular.',['1.5','3','2','0.75'],0,'4x − 6 = 0.'],
- ['If A is 2 × 3 and B is 3 × 4, the order of AB is ___.',['2 × 4','3 × 3','2 × 3','4 × 2'],0,'Outer dimensions.']]),
+ ['If A is 2 × 3 and B is 3 × 4, the order of AB is ___.',['2 × 4','3 × 3','2 × 3','4 × 2'],0,'Outer dimensions.'],
+ ["Find the determinant of [[2,1],[5,3]].",["1","6","11","−1"],0,"Determinant=2×3−1×5=1."]]),
 
 L('Euclidean geometry and construction','Euclidean geometry and construction',[
  ['Angles and lines','Angles on a straight line add to 180°; around a point 360°; vertically opposite angles are equal; with parallel lines, corresponding and alternate angles are equal and co-interior angles add to 180°.'],
@@ -120,7 +130,8 @@ L('Euclidean geometry and construction','Euclidean geometry and construction',[
 ],'Regular polygon with exterior angle 20°: n = 360/20 = 18 sides; each interior angle 160°.',[
  ['Each interior angle of a regular hexagon is ___.',['120°','108°','135°','140°'],0,'(6 − 2) × 180 / 6.'],
  ['An angle at the centre is 80°. The angle at the circumference on the same arc is ___.',['40°','80°','160°','20°'],0,'Half the angle at the centre.'],
- ['Opposite angles of a cyclic quadrilateral: one is 72°. The other is ___.',['108°','72°','18°','118°'],0,'They add up to 180°.']]),
+ ['Opposite angles of a cyclic quadrilateral: one is 72°. The other is ___.',['108°','72°','18°','118°'],0,'They add up to 180°.'],
+ ["The exterior angle of a regular polygon is 24°. How many sides has it?",["15","12","18","10"],0,"Number of sides=360°/24°=15."]]),
 
 L('Mensuration','Mensuration',[
  ['Plane figures','Rectangle lw; triangle ½bh; parallelogram bh; trapezium ½(a + b)h; circle πr², circumference 2πr; use π = 22/7 or 3.14 as the question says.'],
@@ -130,7 +141,8 @@ L('Mensuration','Mensuration',[
 ],'Cone r = 7, h = 24: l = 25; curved surface = (22/7) × 7 × 25 = 550 cm².',[
  ['Area of a circle of radius 14 cm (π = 22/7).',['616 cm²','88 cm²','196 cm²','308 cm²'],0,'22/7 × 196.'],
  ['Arc length for θ = 90°, r = 14 cm (π = 22/7).',['22 cm','44 cm','11 cm','88 cm'],0,'¼ × 88.'],
- ['Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).',['1,540 cm³','154 cm³','440 cm³','3,080 cm³'],0,'22/7 × 49 × 10.']]),
+ ['Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).',['1,540 cm³','154 cm³','440 cm³','3,080 cm³'],0,'22/7 × 49 × 10.'],
+ ["A sector of radius 7 cm subtends 90° at the centre. Find its area (π=22/7).",["38.5 cm²","77 cm²","154 cm²","19.25 cm²"],0,"Area=(90/360)πr²=¼×22/7×49=38.5 cm²."]]),
 
 L('Loci','Loci',[
  ['What a locus is','A locus is the path traced by a point obeying a rule. Draw it by marking several points that satisfy the rule and joining them.'],
@@ -142,7 +154,8 @@ L('Loci','Loci',[
  ['The locus of points 4 cm from a fixed point O is ___.',['a circle of radius 4 cm','a line 4 cm long','a square','two lines'],0,'Constant distance gives a circle.'],
  ['Points equidistant from two intersecting lines lie on ___.',['their angle bisectors','a circle','a parallel','the lines themselves'],0,'The bisector of the angle between them.'],
  ["The locus of points at most 5 cm from O is ___.",["the closed circular region of radius 5 cm centred at O","the circumference only","a straight line","the perpendicular bisector"],0,"A distance not exceeding 5 cm includes the disk."],
- ["Points equidistant from two intersecting lines lie on ___.",["their angle bisectors","a circle","a perpendicular bisector","parallel lines"],0,"The angle bisectors are equidistant from both lines."]]),
+ ["Points equidistant from two intersecting lines lie on ___.",["their angle bisectors","a circle","a perpendicular bisector","parallel lines"],0,"The angle bisectors are equidistant from both lines."],
+ ["The locus of points equidistant from two fixed points A and B is the:",["perpendicular bisector of AB","angle bisector of A","circle with centre A","line parallel to AB"],0,"Every point on the perpendicular bisector has equal distances to A and B."]]),
 
 L('Coordinate geometry','Coordinate geometry',[
  ['Midpoint, distance, gradient','Midpoint of (x₁, y₁) and (x₂, y₂): ((x₁ + x₂)/2, (y₁ + y₂)/2). Distance = √((x₂ − x₁)² + (y₂ − y₁)²). Gradient m = (y₂ − y₁)/(x₂ − x₁).'],
@@ -154,7 +167,8 @@ L('Coordinate geometry','Coordinate geometry',[
  ['Distance between (0, 0) and (6, 8).',['10','14','7','2'],0,'√(36 + 64).'],
  ['A line has gradient 2/3. The gradient of a perpendicular line is ___.',['−3/2','3/2','−2/3','2/3'],0,'Negative reciprocal.'],
  ["Find the line with gradient −2 through (2,3).",["y=−2x+7","y=2x−1","y=−2x−7","y=2x+7"],0,"y−3=−2(x−2), hence y=−2x+7."],
- ["Find the midpoint of (−2,4) and (6,2).",["(2,3)","(4,6)","(−4,2)","(2,2)"],0,"((−2+6)/2,(4+2)/2)=(2,3)."]]),
+ ["Find the midpoint of (−2,4) and (6,2).",["(2,3)","(4,6)","(−4,2)","(2,2)"],0,"((−2+6)/2,(4+2)/2)=(2,3)."],
+ ["Find the equation of the line with gradient 3 passing through (2,−1).",["y=3x−7","y=3x+7","y=−3x+5","y=x−3"],0,"Using y−y₁=m(x−x₁): y+1=3(x−2), so y=3x−7."]]),
 
 L('Trigonometry','Trigonometry',[
  ['Ratios','In a right-angled triangle sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH CAH TOA). Exact values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, sin 60° = cos 30° = √3/2, tan 60° = √3, tan 30° = 1/√3.'],
@@ -164,7 +178,8 @@ L('Trigonometry','Trigonometry',[
 ],'A tower casts a 30 m shadow when the elevation of the sun is 60°. Height = 30 tan 60° = 30√3 m.',[
  ['Find the value of cos 120°.',['−1/2','1/2','√3/2','−√3/2'],0,'cos(180° − 60°) = −cos 60°.'],
  ['In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.',['5/13','12/13','5/12','13/5'],0,'Opposite over hypotenuse.'],
- ['Area of a triangle with sides 8 and 10 and included angle 30°.',['20','40','80','10'],0,'½ × 8 × 10 × ½.']]),
+ ['Area of a triangle with sides 8 and 10 and included angle 30°.',['20','40','80','10'],0,'½ × 8 × 10 × ½.'],
+ ["In a triangle, two sides are 5 cm and 7 cm and the included angle is 60°. Find the area.",["35√3/4 cm²","35/2 cm²","35√3/2 cm²","12 cm²"],0,"Area=½ab sin C=½×5×7×√3/2=35√3/4 cm²."]]),
 
 L('Differentiation','Differentiation',[
  ['The idea','The derivative dy/dx is the gradient of the curve and the rate of change of y with respect to x. It comes from the limit of (f(x + h) − f(x))/h as h → 0.'],
@@ -174,7 +189,8 @@ L('Differentiation','Differentiation',[
 ],'y = 3x⁴ − 2x² + 5: dy/dx = 12x³ − 4x. At x = 1 the gradient is 8.',[
  ['Differentiate y = 4x³ − 5x.',['12x² − 5','12x² − 5x','4x² − 5','12x³ − 5'],0,'Power rule.'],
  ['Differentiate y = (3x − 1)².',['6(3x − 1)','2(3x − 1)','3(3x − 1)²','6x − 1'],0,'Chain rule: 2 × 3 × (3x − 1).'],
- ['Find the limit of (x² − 9)/(x − 3) as x → 3.',['6','0','3','9'],0,'x + 3.']]),
+ ['Find the limit of (x² − 9)/(x − 3) as x → 3.',['6','0','3','9'],0,'x + 3.'],
+ ["Differentiate y=3x⁴−2x²+5 with respect to x.",["12x³−4x","12x³−2x","3x³−4x","12x⁴−4x"],0,"Apply the power rule term by term; the constant differentiates to zero."]]),
 
 L('Application of differentiation','Application of differentiation',[
  ['Rate of change','If s is displacement, velocity v = ds/dt and acceleration a = dv/dt. For area A = πr², dA/dr = 2πr, so dA/dt = 2πr × dr/dt (chain rule).'],
@@ -186,7 +202,8 @@ L('Application of differentiation','Application of differentiation',[
  ['s = 5t² + 2t. Find the velocity at t = 3.',['32','45','17','30'],0,'v = 10t + 2.'],
  ['y = −x² + 4x. The turning point is a ___.',['maximum','minimum','point of inflexion','zero'],0,'Second derivative is −2.'],
  ["For y=x³−3x, which stationary point is a minimum?",["(1,−2)","(−1,2)","(1,2)","(−1,−2)"],0,"y′=0 at ±1; y″=6x is positive at x=1."],
- ["A rectangle has perimeter 40 cm. Which dimensions give the greatest area?",["10 cm by 10 cm","8 cm by 12 cm","5 cm by 15 cm","6 cm by 14 cm"],0,"For fixed perimeter, a square has the greatest area."]]),
+ ["A rectangle has perimeter 40 cm. Which dimensions give the greatest area?",["10 cm by 10 cm","8 cm by 12 cm","5 cm by 15 cm","6 cm by 14 cm"],0,"For fixed perimeter, a square has the greatest area."],
+ ["A rectangle has perimeter 40 cm. What dimensions give its maximum area?",["10 cm by 10 cm","8 cm by 12 cm","5 cm by 15 cm","9 cm by 11 cm"],0,"For a fixed perimeter, a rectangle has maximum area when it is a square; each side is 10 cm."]]),
 
 L('Integration','Integration',[
  ['Reverse of differentiation','∫ axⁿ dx = a xⁿ⁺¹/(n + 1) + c (n ≠ −1). ∫ cos x dx = sin x + c; ∫ sin x dx = −cos x + c. Always add + c for an indefinite integral.'],
@@ -198,7 +215,8 @@ L('Integration','Integration',[
  ['Evaluate ∫₀² (2x + 1) dx.',['6','5','4','2'],0,'[x² + x]₀² = 6.'],
  ['∫ cos x dx = ___',['sin x + c','−sin x + c','cos x + c','−cos x + c'],0,'Reverse of d/dx sin x.'],
  ["Evaluate ∫(4x³−6x)dx.",["x⁴−3x²+C","4x⁴−6x²+C","x⁴−6x²+C","x³−3x+C"],0,"Integrate each term using the reverse power rule."],
- ["Evaluate ∫₀¹ 3x² dx.",["1","3","1/3","0"],0,"Antiderivative is x³; 1³−0³=1."]]),
+ ["Evaluate ∫₀¹ 3x² dx.",["1","3","1/3","0"],0,"Antiderivative is x³; 1³−0³=1."],
+ ["Evaluate ∫(6x²−4x+3) dx.",["2x³−2x²+3x+C","18x−4+C","2x³−4x²+3+C","6x³−2x²+3x+C"],0,"Integrate each term: 6x²→2x³, −4x→−2x², 3→3x."]]),
 
 L('Representation of data','Representation of data',[
  ['Frequency tables','A frequency distribution lists each value (or class) and how often it occurs. Total frequency Σf = number of observations. Class width = upper boundary − lower boundary.'],
@@ -210,7 +228,8 @@ L('Representation of data','Representation of data',[
  ['Frequencies 6, 9, 15 give a pie sector for 9 of ___.',['108°','90°','54°','72°'],0,'9/30 × 360°.'],
  ['A class has boundaries 10–20 and frequency 30. The frequency density is ___.',['3','30','0.3','300'],0,'30 ÷ 10.'],
  ["A histogram class has width 6 and frequency 24. Find its frequency density.",["4","6","18","144"],0,"Frequency density=24/6=4."],
- ["A 72° pie-chart sector represents a category in a group of 250. Find the frequency.",["50","72","100","25"],0,"72/360×250=50."]]),
+ ["A 72° pie-chart sector represents a category in a group of 250. Find the frequency.",["50","72","100","25"],0,"72/360×250=50."],
+ ["The mean of 4, 6, 8, 10 and x is 8. Find x.",["12","10","8","14"],0,"Total required=5×8=40; known sum=28; x=12."]]),
 
 L('Measures of location','Measures of location',[
  ['Mean, median and mode','Mean = Σx/n (or Σfx/Σf for a frequency table). Median is the middle value of ordered data (average of the two middle values if n is even). Mode is the most frequent value.'],
@@ -220,7 +239,8 @@ L('Measures of location','Measures of location',[
 ],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11.',[
  ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
  ['The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.',['8','6','10','7'],0,'24 − 16.'],
- ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.']]),
+ ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.'],
+ ["Find the median of 3, 9, 5, 11, 7, 13.",["8","7","9","10"],0,"Ordered data: 3,5,7,9,11,13; median=(7+9)/2=8."]]),
 
 L('Measures of dispersion','Measures of dispersion',[
  ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
@@ -232,7 +252,8 @@ L('Measures of dispersion','Measures of dispersion',[
  ['Variance of 1, 3, 5.',['8/3','2','4','3'],0,'Deviations −2, 0, 2: 8/3.'],
  ['Each value in a data set is multiplied by 3. The standard deviation is ___.',['multiplied by 3','unchanged','multiplied by 9','increased by 3'],0,'Spread scales with k.'],
  ["Find the range of 4, 9, 13, 21 and 16.",["17","12","21","25"],0,"Range=21−4=17."],
- ["Find the population variance of 2, 4, 6 and 8.",["5","4","6","10"],0,"Mean=5; squared deviations sum to 20; divide by 4."]]),
+ ["Find the population variance of 2, 4, 6 and 8.",["5","4","6","10"],0,"Mean=5; squared deviations sum to 20; divide by 4."],
+ ["The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the mean.",["6","5","5.5","6.5"],0,"Weighted mean=(2+8+18+32)/(1+2+3+4)=60/10=6."]]),
 
 L('Permutation and combination','Permutation and combination',[
  ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],
@@ -244,7 +265,8 @@ L('Permutation and combination','Permutation and combination',[
  ['Find 6C2.',['15','30','12','8'],0,'6!/(2! 4!).'],
  ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'5!/(2! 2!).'],
  ["How many ordered selections of two different objects can be made from seven?",["42","21","14","49"],0,"⁷P₂=7×6=42."],
- ["How many committees of three can be selected from ten people?",["120","720","30","90"],0,"¹⁰C₃=120."]]),
+ ["How many committees of three can be selected from ten people?",["120","720","30","90"],0,"¹⁰C₃=120."],
+ ["How many distinct arrangements can be made from the letters of LEVEL?",["30","60","120","20"],0,"5!/(2!×2!)=30 because L and E each repeat twice."]]),
 
 L('Probability','Probability',[
  ['Basics','P(event) = favourable outcomes ÷ total outcomes, between 0 and 1. P(not A) = 1 − P(A). Experimental probability = number of successes ÷ number of trials.'],
@@ -254,5 +276,6 @@ L('Probability','Probability',[
 ],'P(at least one head in 3 tosses) = 1 − (1/2)³ = 7/8.',[
  ['A fair die is thrown. P(a number greater than 4) = ___',['1/3','1/6','2/3','1/2'],0,'5 and 6.'],
  ['P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___',['0.15','0.8','0.2','0.35'],0,'Multiply.'],
- ['A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___',['1/10','4/25','1/5','2/5'],0,'2/5 × 1/4.']])
+ ['A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___',['1/10','4/25','1/5','2/5'],0,'2/5 × 1/4.'],
+ ["A committee of 3 is selected from 8 people. How many different committees are possible?",["56","336","24","48"],0,"Order does not matter: ⁸C₃=8×7×6/(3×2×1)=56."]])
 ];
