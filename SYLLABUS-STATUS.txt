@@ -363,3 +363,13 @@ SESSION 10 — MATHEMATICS GROUPED DISPERSION — 21 DECEMBER 2026
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 189 total Mathematics lesson questions; Measures of Dispersion now has 11 checks; all questions have exactly four distinct options, valid answer indices and non-empty explanations; zero structural errors.
 - Lesson-source commit: 3d89cc2e8516ae4deebac1ce80d7055814cc2096.
 - Scope: introductory grouped-dispersion teaching gap addressed. Broader interval-grouped practice, visual data interpretation, duplicate-stem cleanup, independent answer-key review and 40–100 questions-per-topic expansion remain outstanding. Overall Mathematics verdict remains PARTIAL.
+
+
+SESSION 11 — MATHEMATICS DIFFERENTIATION AND DUPLICATE-STEM CLEANUP — 21 DECEMBER 2026
+- Expanded Differentiation teaching with factor-cancellation limits, conjugate rationalisation, the derivative limit definition, trigonometric derivatives in radians and chain-rule application to composite sine/tangent functions.
+- Added a worked composite trigonometric derivative and three checks covering composite sine/cosine differentiation, composite tangent differentiation and a radical limit. Differentiation now has seven checks.
+- Removed the duplicated angle-bisector locus stem and a repeated rectangle-maximum question; replaced them with a fixed-distance-from-a-line locus check and a related-rates circle-area calculation.
+- A whole-bank exact-stem scan found a repeated mean-algebra question across Representation of Data and Measures of Location. Replaced the Representation of Data copy with a histogram frequency-density interpretation question.
+- Structural validation: source parsed successfully; 23 Mathematics lesson objects; 192 total Mathematics checks; four distinct options, valid answer index and non-empty explanation for every question; zero exact duplicate stems; zero structural errors.
+- Lesson-source commits: d537f4e72b5f35efcd313f7aaee6ebeabffcac4c (initial edit), 78884e8f210e564b89c05d0c219316929040cc4c (syntax correction), fef03260531b945dc6a5d100679d14d3875d09ce (duplicate replacement).
+- Scope: focused calculus and duplicate-cleanup remediation only. Overall Mathematics remains PARTIAL; full objective re-audit, independent answer-key verification, visual graph/ogive practice and 40–100 questions per topic remain outstanding.
