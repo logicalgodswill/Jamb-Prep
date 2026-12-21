@@ -64,15 +64,18 @@ L('Indices, logarithms and surds','Indices, logarithms and surds',[
 L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
  ['Operations','A ∪ B (union): in A or B or both. A ∩ B (intersection): in both. A′ (complement): in ξ but not in A. A \\ B: in A but not in B. A set with n elements has 2ⁿ subsets.'],
- ['Cardinality rule','n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Neither = n(ξ) − n(A ∪ B). For three sets the overlaps are subtracted once and the triple overlap added back.'],
+ ['Cardinality rule','For two sets: n(A∪B)=n(A)+n(B)−n(A∩B). For three sets: n(A∪B∪C)=n(A)+n(B)+n(C)−n(A∩B)−n(A∩C)−n(B∩C)+n(A∩B∩C). Subtract the three pairwise intersections, then add the triple intersection once because it was subtracted three times but should be counted once. Neither = n(ξ)−n(A∪B∪C).'],
  ['Venn diagrams','Start from the innermost region (the triple or double overlap), fill outwards by subtracting, and check that all regions add up to n(ξ). Only use regions of the diagram to answer “only A”, “A but not B”, etc.']
-],'In a class of 40, 25 take Maths, 18 take Physics and 5 take neither. Both = 25 + 18 − (40 − 5) = 8.',[
+],'Three-set example: in a group of 40, n(A)=20, n(B)=18, n(C)=15, n(A∩B)=8, n(A∩C)=6, n(B∩C)=5 and n(A∩B∩C)=3. Therefore n(A∪B∪C)=20+18+15−8−6−5+3=37, so 3 belong to none. Only A = 20−8−6+3=9. Fill the centre first, then pair-only regions, then single-only regions.',[
  ['If n(A)=12, n(B)=9 and n(A∩B)=4, find n(A∪B).',['17','21','25','13'],0,'12 + 9 − 4 = 17.'],
  ['How many subsets has {a, b, c, d}?',['8','12','16','4'],2,'2⁴ = 16.'],
  ['ξ = {1,…,8}, A = {2,4,6,8}. List A′.',['{1,3,5,7}','{2,4,6,8}','{1,2,3,4}','{5,6,7,8}'],0,'A′ contains the elements of ξ not in A.'],
  ["In a group of 40, 25 study A, 18 study B and 8 study both. How many study neither?",["5","8","13","15"],0,"n(A∪B)=25+18−8=35; neither=40−35=5."],
  ["If n(ξ)=60 and n(A)=35, find n(A′).",["25","35","60","95"],0,"The complement has 60−35=25 elements."],
- ["In a class of 50, 28 study Biology, 25 study Chemistry and 10 study neither. How many study both?",["13","3","15","18"],0,"n(B∪C)=50−10=40; intersection=28+25−40=13."]]),
+ ["In a class of 50, 28 study Biology, 25 study Chemistry and 10 study neither. How many study both?",["13","3","15","18"],0,"n(B∪C)=50−10=40; intersection=28+25−40=13."],
+ ['Find n(A∪B∪C) if the set sizes are 20, 18 and 15; pair intersections are 8, 6 and 5; triple intersection is 3.',['37','44','34','40'],0,'20+18+15−8−6−5+3=37.'],
+ ['If n(A)=24, n(A∩B)=9, n(A∩C)=7 and n(A∩B∩C)=4, how many elements are in A only?',['12','8','16','20'],0,'Only A=24−9−7+4=12.'],
+ ['A class has 40 students and 37 are in at least one of A, B or C. How many are in none?',['3','7','37','40'],0,'Neither=40−37=3.']]),
 
 L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomials, factor/remainder theorems and simultaneous equations',[
  ['Operations and factorising','Add or subtract like terms; multiply term by term; divide by long division or by factorising. Common factors first, then difference of two squares a² − b² = (a − b)(a + b), then trinomials such as x² + 5x + 6 = (x + 2)(x + 3). Cubes: a³ − b³ = (a − b)(a² + ab + b²).'],
