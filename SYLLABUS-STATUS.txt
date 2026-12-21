@@ -109,3 +109,10 @@ PHYSICS OBJECTIVE INVENTORY — 21 DECEMBER 2026
 - Added `PHYSICS-OBJECTIVE-MAP.md` based on the current IBASS Physics PDF. It lists all 39 numbered Physics topics and condenses the official content/objective areas alongside each matching app lesson.
 - All 39 Physics lesson topic labels match the 39 numbered syllabus topics, with two in-lesson checks per lesson. This is topic traceability only; detailed objective-level content validation and academic answer-key review remain outstanding.
 - Physics PDF: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+
+
+MATHEMATICS SOURCE UPDATE — 21 DECEMBER 2026
+- Located the current Mathematics syllabus PDF URL on the official IBASS domain: https://ibass.jamb.gov.ng/static/media/Mathematics.c0621f4b8b674e75fd05.pdf
+- The direct document endpoint returned the IBASS JavaScript shell to the available text reader, so its pages have not yet been visually verified in this workflow. The topic inventory was cross-checked against current independent transcriptions that cite this exact IBASS PDF; these are secondary aids, not official sources.
+- Added `MATHEMATICS-OBJECTIVE-MAP.md` with all 23 roadmap topics, matching lesson labels and a detailed validation checklist. This is topic-level traceability, not proof that each detailed objective has been taught and assessed.
+- Before release, visually inspect the official PDF itself and audit every individual objective against lesson text, worked examples and questions.
