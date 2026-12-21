@@ -57,3 +57,30 @@ This is structural/source validation only. It does not verify that every academi
 
 ## Limitations
 This is a source-level audit. No Android Chrome execution test has been performed in this pass, and this app is not endorsed by JAMB. The official JAMB IBASS e-syllabus remains the authority for current syllabus objectives and revisions: https://ibass.jamb.gov.ng/e-syllabus. Current PDF links and the verification boundary are recorded in SYLLABUS-STATUS.txt.
+
+
+## Expanded completion mandate — requested 21 December 2026
+The next phase is a syllabus-first rebuild, not a cosmetic release. The user's requirement is that no examinable syllabus topic or detailed objective be omitted, with challenging UTME-style practice arranged by increasing difficulty.
+
+### Required curriculum standard
+- Use the current JAMB IBASS syllabus as the source of truth for all four subjects. Record the exact source document, retrieval date and any uncertainty for each subject; do not infer a missing document from a third-party summary.
+- Convert every official topic into a checklist of its subtopics and every "Candidates should be able to" objective into a traceable objective ID.
+- Each objective must map to (1) a teaching explanation, (2) at least one worked example or model analysis where applicable, and (3) assessment questions. A roadmap heading alone is not coverage.
+- Keep the user's English reading-text exclusion: no in-app questions from the prescribed novel. Mark that objective as intentionally self-study/external reading, not silently completed.
+
+### Topic question-bank target
+- Design a per-topic bank with a baseline target of 40 distinct, quality-checked questions per topic; allow 60–100 for broad, calculation-heavy or multi-objective topics where additional genuinely different items improve mastery.
+- Divide questions into progressive tiers: Level 1 (core understanding and direct application), Level 2 (multi-step application and interpretation), Level 3 (challenging UTME-style reasoning, unfamiliar contexts and distractor discrimination).
+- A question counts toward the target only if it is valid, syllabus-aligned, has one defensible best answer, a checked answer key and a useful explanation. Do not pad counts with trivial number substitutions, near-duplicate stems or unreviewed generated variants.
+- Build deterministic generation only where parameter changes preserve validity and yield genuinely distinct problems. For language, conceptual and experimental topics, use curated question sets and passage-based assessment instead of forced numeric generators.
+- Show the learner the topic's bank size and difficulty distribution; let them practise by tier, mixed difficulty, or adaptive review. Keep the 180-question CBT blueprint separate from the larger topic mastery bank.
+- The 40–100 figure is a bank size per topic, not the number of questions a learner must complete in one sitting.
+
+### Work sequence and release gates
+1. Verify the exact current syllabus documents and transcribe the full objective inventory for English, Mathematics, Physics and Chemistry.
+2. Build a machine-readable objective-to-lesson-to-question coverage matrix and fail the audit if any required objective has no lesson or assessment mapping (with explicit exception for the novel self-study item).
+3. Expand English and Chemistry lessons and assessments from their current partial five-topic coverage; audit Mathematics and Physics lessons against every detailed objective rather than relying on their current topic counts.
+4. Expand and quality-review topic banks to the target above, with subject-specific answer validation and difficulty labels.
+5. Add automated coverage, duplicate, answer-index, generator-boundary, and CBT regression tests.
+6. Run source/CI checks, then perform real Android Chrome installation, offline relaunch/navigation, topic practice, CBT save/resume/timer/scoring, and backup/restore tests.
+7. Keep the PR draft and main branch untouched until every release gate is met. Never label generated totals as verified quality questions before review.
