@@ -353,3 +353,13 @@ SESSION 9 — MATHEMATICS STATISTICS AND DATA INTERPRETATION — 21 DECEMBER 202
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 187 total Mathematics lesson checks; Measures of Location now has nine checks; Representation of Data has seven. Every question has exactly four distinct options, a valid answer index and a non-empty explanation; zero structural errors.
 - Lesson-source commit: 85363ee44489f34f3d8fba1e024759d233066b31.
 - Scope: targeted grouped-statistics remediation only. Full objective-level re-audit, independent answer-key review, duplicate-stem cleanup and 40–100 questions-per-topic expansion remain outstanding. Overall Mathematics verdict remains PARTIAL.
+
+SESSION 10 — MATHEMATICS GROUPED DISPERSION — 21 DECEMBER 2026
+- Targeted gaps: grouped mean deviation and grouped standard deviation were named in the audit but lacked a complete worked frequency-table calculation and direct assessment.
+- Added a worked grouped-data calculation for values 2, 4 and 6 with frequencies 1, 2 and 1: mean 4; mean deviation 1; population variance 2; population standard deviation √2.
+- Clarified that interval-grouped data uses class midpoints and therefore produces estimates.
+- Added two direct assessment questions: grouped mean deviation and grouped population standard deviation.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md to reflect the new teaching and assessment while retaining the overall PARTIAL verdict and the remaining limitations.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 189 total Mathematics lesson questions; Measures of Dispersion now has 11 checks; all questions have exactly four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: 3d89cc2e8516ae4deebac1ce80d7055814cc2096.
+- Scope: introductory grouped-dispersion teaching gap addressed. Broader interval-grouped practice, visual data interpretation, duplicate-stem cleanup, independent answer-key review and 40–100 questions-per-topic expansion remain outstanding. Overall Mathematics verdict remains PARTIAL.
