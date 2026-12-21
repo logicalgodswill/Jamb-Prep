@@ -12,7 +12,7 @@
 - The three icon files are at the repository root. The HTML, manifest and service worker all reference the root paths (icon-192.png, icon-512.png and icon-maskable-512.png). The earlier audit note claiming an icons/ path mismatch was incorrect.
 - README.md already describes the current 2.4.x app and does not contain the alleged Version 0.2 preview text. The earlier audit note about README being stale was incorrect.
 - 24 foundation/bridge lessons are defined in app.js (six per subject).
-- 23 Mathematics and 39 Physics topic-specific lessons are supplied by dedicated lesson modules. This gives 86 lessons total, but does not mean every Chemistry and English syllabus topic has a dedicated lesson.
+- Dedicated topic lessons currently include 23 Mathematics, 39 Physics, five English and five Chemistry lessons (72 total). Together with the 24 foundation/bridge lessons, the app has 96 guided lessons. This is a first expansion, not complete coverage of every topic.
 - The syllabus roadmap has 23 English, 23 Mathematics, 39 Physics and 24 Chemistry topic entries (109 total). The roadmap is topic-level, not a complete line-by-line objective map.
 
 ## Question-bank inventory (source-level counts)
@@ -37,13 +37,18 @@ The new Node.js source audit completed successfully on the work branch (GitHub A
 This is structural/source validation only. It does not verify that every academic answer or explanation is correct, and it does not simulate the PWA in Android Chrome.
 
 ## Confirmed consistency defects repaired in v2.4.1
+
+## v2.4.2 curriculum and PWA changes
+- Added five dedicated English lessons and five dedicated Chemistry lessons, each with teaching sections, worked examples and three practice checks.
+- Loaded the new lesson module before app initialization and added it to the service-worker core cache for offline availability.
+- The prescribed novel is deliberately not assessed in-app at the user's direction. The English section retains 60 practice questions using other English skills; the UI tells learners to study the current JAMB-prescribed novel independently and does not claim an exact official English paper distribution.
 1. Progress-backup metadata identified the app as version 2.1.0 while the release was 2.4.0. It now reports 2.4.1.
 2. The service-worker cache name, visible footer and VERSION.txt are now aligned at 2.4.1.
 3. The About text now distinguishes the 24 foundation/bridge lessons from the 62 dedicated Mathematics and Physics topic lessons, rather than advertising only 24 total lessons.
 
 ## Remaining work — priority order
 1. Extend the passing automated checks to validate topic mapping, answer indices, and more of the CBT data flow.
-2. Audit the Chemistry and English teaching paths. They currently have foundation/bridge lessons, but no dedicated lesson modules comparable to Mathematics and Physics. SYLLABUS-STATUS.txt was refreshed with the current English, Chemistry and Physics IBASS PDF sources and records that Mathematics still needs explicit current-document verification.
+2. Audit the Chemistry and English teaching paths. They now have five dedicated topic lessons each, but coverage remains incomplete compared with the 23 Mathematics and 39 Physics topic lessons. SYLLABUS-STATUS.txt was refreshed with the current English, Chemistry and Physics IBASS PDF sources and records that Mathematics still needs explicit current-document verification.
 3. Compare every roadmap topic against the detailed objectives in the current JAMB IBASS syllabus and create an objective-to-lesson-to-question coverage map.
 4. Review mathematical calculations, Physics units/formulae, Chemistry facts, English grammar and all explanations. Review generated question families for repeated templates, ambiguous wording and distractor quality.
 5. Test CBT behaviour: question split, answer persistence, resume, timer expiry, flag/review, submission, score calculation and progress analytics.
