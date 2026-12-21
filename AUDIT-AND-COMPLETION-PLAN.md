@@ -141,3 +141,8 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Added `PHYSICS-OBJECTIVE-MAP.md` from the current official IBASS Physics PDF. It inventories all 39 numbered syllabus topics, their required objective areas, the matching app lesson, and the two current checks per lesson.
 - This is an objective inventory and traceability aid, not a completed content audit. Every detailed objective still requires a covered/partial/missing verdict against the actual lesson body and assessments; two checks per topic are not enough to claim mastery-bank coverage.
 - Physics source: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+
+
+## Mathematics source and objective inventory — 21 December 2026
+- Located the current Mathematics PDF URL on the official IBASS domain and recorded the limitation that the PDF text reader returned the JavaScript shell.
+- Added `MATHEMATICS-OBJECTIVE-MAP.md` with the 23 syllabus topic areas and matching lesson labels. The detailed objective-to-content assessment is not complete; the official PDF still needs visual verification and each objective needs a covered/partial/missing audit.
