@@ -12,7 +12,7 @@
 - The three icon files are at the repository root. The HTML, manifest and service worker all reference the root paths (icon-192.png, icon-512.png and icon-maskable-512.png). The earlier audit note claiming an icons/ path mismatch was incorrect.
 - README.md already describes the current 2.4.x app and does not contain the alleged Version 0.2 preview text. The earlier audit note about README being stale was incorrect.
 - 24 foundation/bridge lessons are defined in app.js (six per subject).
-- Dedicated topic lessons currently include 23 Mathematics, 39 Physics, five English and five Chemistry lessons (72 total). Together with the 24 foundation/bridge lessons, the app has 96 guided lessons. This is a first expansion, not complete coverage of every topic.
+- Dedicated topic lessons currently include 23 Mathematics, 39 Physics, 22 English and 24 Chemistry lessons (108 total). Together with the 24 foundation/bridge lessons, the app has 132 guided lessons. All roadmap topic headings are mapped, but detailed objective coverage and academic validation remain incomplete.
 - The syllabus roadmap has 23 English, 23 Mathematics, 39 Physics and 24 Chemistry topic entries (109 total). The roadmap is topic-level, not a complete line-by-line objective map.
 
 ## Question-bank inventory (source-level counts)
@@ -169,6 +169,6 @@ PHYSICS QUESTION EXPANSION — BUILD 2.5.1
 
 CHEMISTRY QUESTION EXPANSION — BUILD 2.5.4
 - Added 48 original Chemistry questions: two per each of the 24 Chemistry lesson units. Chemistry now has six in-lesson checks per unit (144 total).
-- Total dedicated lesson checks across all subjects are now 440: English 88, Mathematics 68, Physics 117, Chemistry 144.
+- Total dedicated lesson checks across all subjects are now 440: Mathematics 91, Physics 117, English 88, Chemistry 144.
 - Automated audit gate raised to at least 440 total checks, six per Chemistry lesson, and four per English lesson.
 - Build metadata advanced to 2.5.4. The additions remain starter practice, not 40–100 questions per topic; answer-key review and detailed objective mapping are still required.
