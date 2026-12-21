@@ -1,17 +1,50 @@
-SYLLABUS SOURCE AND VERIFICATION STATUS (v2.1.0)
+SYLLABUS SOURCE AND VERIFICATION STATUS
+App build under audit: 2.4.1
+Verification date: 21 December 2026
 
-Official source of truth: JAMB IBASS  https://ibass.jamb.gov.ng/e-syllabus
+OFFICIAL SOURCE OF TRUTH
+JAMB Integrated Brochure and Syllabus System (IBASS):
+https://ibass.jamb.gov.ng/e-syllabus
 
-The 109-topic roadmap in this release follows the topic structure of the four official
-UTME syllabus documents: Use of English, Mathematics, Physics and Chemistry (the
-Chemistry document lists the current recommended texts, including 2023-2024 editions).
-All four were read for this build, so the earlier "Mathematics and Chemistry not audited" gap is closed.
+Current official syllabus documents located during this audit:
+- Use of English:
+  https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf
+- Chemistry:
+  https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf
+- Physics:
+  https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+- Mathematics:
+  Confirm the current document through the IBASS e-syllabus portal before treating this roadmap as fully verified.
 
-- Use of English: 3 sections (Comprehension, Lexis and Structure, Oral Forms), 60 questions.
-- Mathematics: 5 sections, 23 topics.
-- Physics: 39 topics.
-- Chemistry: 17 official topics, split into 24 study topics (organic chemistry and a few others are subdivided).
+ROADMAP INVENTORY IN THE APP
+- Use of English: 3 sections and 23 roadmap entries.
+- Mathematics: 5 sections and 23 roadmap entries.
+- Physics: 5 grouped sections and 39 roadmap entries.
+- Chemistry: 5 grouped sections and 24 study entries. The official Chemistry syllabus is numbered by broader topics; some app entries split a broader topic into smaller study units.
+- Total app roadmap entries: 109.
 
-Limits: the roadmap lists topics, not every line-by-line objective. The English "approved reading text"
-(10 questions) depends on the JAMB-prescribed novel, which this app does not contain.
-Questions are original practice items, not past or official questions. Recheck IBASS for revisions.
+USE OF ENGLISH EXAMINATION STRUCTURE
+The current official Use of English PDF describes 60 questions:
+- One comprehension passage: 5 questions.
+- One cloze passage: 10 questions.
+- Approved reading text: 10 questions.
+- Sentence interpretation: 5; antonyms: 5; synonyms: 5; basic grammar: 10.
+- Oral forms: 10 (2 each on vowels, consonants, rhymes, word stress and emphatic stress).
+
+IMPORTANT COVERAGE LIMITATIONS
+- The 109 entries are roadmap headings, not a verified line-by-line transcription of every official syllabus objective.
+- The app has 24 foundation/bridge lessons, 23 dedicated Mathematics topic lessons and 39 dedicated Physics topic lessons. It does not yet have comparable dedicated topic-lesson modules for English and Chemistry.
+- A topic heading or a question tag does not prove that all objectives under that topic have been taught or assessed.
+- The English approved-reading-text section depends on the current JAMB-prescribed text. Candidates must obtain and study the official text; this app does not replace it.
+- The app's 180-question CBT is a practice simulation. Its questions are original practice items, not authenticated JAMB past questions or official questions.
+- Question-bank structure and generated question counts do not establish academic accuracy. Calculations, answer keys, explanations, distractors and syllabus alignment still require subject-by-subject review.
+- The English question distribution shown in the app should be checked against the current official paper structure before release; do not assume a matching count alone proves that the content matches each objective.
+
+RELEASE GATE
+Do not describe the app as complete or syllabus-comprehensive until:
+1. Every official syllabus objective has been mapped to a lesson and assessment item.
+2. English and Chemistry teaching coverage has been expanded and checked.
+3. Authored and generated question answers and explanations have been academically reviewed.
+4. CBT regression tests and real Android browser/PWA tests have passed.
+
+Recheck IBASS for amendments before each examination cycle. This document records the source review performed on the date above; it is not a JAMB endorsement.
