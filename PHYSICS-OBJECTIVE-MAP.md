@@ -107,3 +107,14 @@ The distinction matters: matching all 39 syllabus topic titles is not the same a
 - Validation: all 39 Physics lesson objects parsed; 214 total checks; every check has four distinct options, a valid answer index and a non-empty explanation; zero exact duplicate stems and zero structural errors.
 - Lesson-source commit: 5a2691c80faa6912e12383df19dc6c93714519ea.
 - Scope: focused remediation only. Physics remains PARTIAL (3 covered, 36 partial); diagrams, practical measurement tasks, remaining objective gaps and independent academic answer-key review remain open.
+
+
+## Session 19 — electrostatics, capacitors, electric cells and solar cells (21 December 2026)
+- Electrostatics: added five checks on unlike-charge Coulomb force, cancellation of equal-charge fields at the midpoint, electric potential energy, charge quantisation and uniform-field potential difference.
+- Capacitors: added five checks on dielectric effect, stored energy, isolated-capacitor charge conservation, parallel charge and capacitance from Q/V.
+- Electric cells: added five checks on loaded-cell current, terminal voltage, parallel-cell e.m.f., internal-resistance calculation and the effect of electrode area.
+- Introductory electronics: added four checks on the photovoltaic effect, charge-controller purpose, illumination/current relationship and semiconductor classification of solar cells.
+- These four lessons gained 19 checks. Current Physics inventory: 260 checks across 39 lesson objects. Topic counts: Electrostatics 10; Capacitors 11; Electric cells 9; Introductory electronics 9.
+- Source-level structural validation: 39 lessons; 260 checks; zero malformed question structures, duplicate options, invalid answer indices, empty explanations or exact duplicate stems. This does not constitute independent academic review or browser testing.
+- Lesson-source commit: 5120d3bab6978dda0de265038b5597be59f8fbde.
+- Remaining: diagrams and circuit/field representations, fuller practical/electronics objective coverage, broader topic-specific question banks and independent answer-key verification.
