@@ -111,3 +111,8 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Added seven English lessons for the remaining roadmap areas. English now has 22 topic lessons; the prescribed reading-text objective remains an explicit external self-study exception.
 - Added an automated exact-label topic coverage gate: every roadmap heading must map to a dedicated lesson, except the approved reading-text item. This gate also checks duplicate topic labels. It is deliberately labelled topic-level coverage, not detailed objective-level completion.
 - Guided lesson inventory is now 132 (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry).
+
+
+## PWA reliability update — build 2.4.7
+- Changed service-worker installation from best-effort partial caching to an all-core-assets install gate. The new worker calls skipWaiting only after cache.addAll(CORE) succeeds, so an incomplete cache cannot be treated as an offline-ready release.
+- Added a source-audit assertion for the atomic cache installation. Real Android Chrome offline testing remains outstanding.
