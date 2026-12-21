@@ -329,13 +329,20 @@ L('Measures of location','Measures of location',[
  ['Mean, median and mode','Mean = Σx/n (or Σfx/Σf for a frequency table). Median is the middle value of ordered data (average of the two middle values if n is even). Mode is the most frequent value.'],
  ['Grouped data','Use class mid-points x. Mean = Σfx/Σf. The modal class has the highest frequency (or frequency density for unequal class widths); the median class contains the (N/2)th value on the cumulative frequency. Estimate grouped median with L+[(N/2-cf)/f]h. For equal-width classes, grouped mode = L+[(f1-f0)/(2f1-f0-f2)]h, where f1 is modal frequency and f0,f2 are adjacent frequencies.'],
  ['Cumulative frequency and the ogive','Plot cumulative frequency against the upper class boundary and join the points. Median = value at n/2; lower quartile at n/4; upper quartile at 3n/4; the percentile p at p/100 × n.'],
- ['Using the mean','If the mean of n numbers is m, their total is nm. When a new value is added, the new total = old total + value and the new mean = new total ÷ (n + 1).']
-],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median≈10+[(10-5)/9]×10=15.56. On an ogive, read median at cumulative frequency N/2 and quartiles at N/4 and 3N/4.',[
+ ['Using the mean','If the mean of n numbers is m, their total is nm. When a new value is added, the new total = old total + value and the new mean = new total ÷ (n + 1).'],
+ ['Grouped mean — worked method','For grouped data, use each class midpoint as the representative value. Example: classes 0–10, 10–20, 20–30 with frequencies 2, 3, 5 have midpoints 5, 15, 25. Then Σfx=2(5)+3(15)+5(25)=180 and Σf=10, so estimated mean=18. This is an estimate because individual observations are not known.'],
+ ['Ogive reading — quartiles and interquartile range','For total frequency N, read Q1 at cumulative frequency N/4 and Q3 at 3N/4 on a cumulative-frequency curve. The interquartile range is Q3−Q1. If a required cumulative frequency falls between plotted points, interpolate along the relevant straight segment; state that the result is an estimate.']
+],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median≈10+[(10-5)/9]×10=15.56. On an ogive, read median at N/2 and quartiles at N/4 and 3N/4.',[
  ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
  ['The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.',['8','6','10','7'],0,'24 − 16.'],
  ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.'],
  ["Find the median of 3, 9, 5, 11, 7, 13.",["8","7","9","10"],0,"Ordered data: 3,5,7,9,11,13; median=(7+9)/2=8."],
- ["Grouped classes 0-10, 10-20, 20-30 have frequencies 5, 9, 6. Estimate the median.",["15.56","10","20","18.5"],0,"N=20; median class 10-20. Median≈10+[(10-5)/9]×10=15.56."]]),
+ ["Grouped classes 0-10, 10-20, 20-30 have frequencies 5, 9, 6. Estimate the median.",["15.56","10","20","18.5"],0,"N=20; median class 10-20. Median≈10+[(10-5)/9]×10=15.56."],
+ ["The mean of 4, 6, 8, 10 and x is 8. Find x.",["12","10","8","14"],0,"Total required=5×8=40; known sum=28; x=12."],
+ ["Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 3 and 5. Estimate the mean.",["18","15","20","16"],0,"Midpoints are 5,15,25; Σfx=10+45+125=180 and Σf=10, so mean=18."],
+ ["An ogive represents 80 observations. At what cumulative frequency is the upper quartile read?",["60","20","40","80"],0,"Q3 is at 3N/4=3×80/4=60."],
+ ["The lower and upper quartiles are 12 and 27. Find the interquartile range.",["15","39","9","2.25"],0,"IQR=Q3−Q1=27−12=15."]
+]),
 
 L('Measures of dispersion','Measures of dispersion',[
  ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
