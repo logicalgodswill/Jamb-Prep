@@ -458,3 +458,13 @@ SESSION 20 — PHYSICS CURRENT ELECTRICITY, POWER AND MAGNETISM — 21 DECEMBER 
 - Updated PHYSICS-OBJECTIVE-MAP.md. This is focused remediation, not completion of the Physics syllabus. Circuit diagrams, field diagrams, practical work, other objective gaps, 40–100 questions per topic and independent academic review remain.
 - Lesson-source commit: f14667f2c58f4acd1fb3a28f28ad230906bfa523; map commit: 799ad935c075ba0b51d0eb42126db08c878c652a.
 - No Android browser or offline runtime test was performed in this session.
+
+
+QUESTION-BANK COMPLETION STANDARD — USER REQUIREMENT UPDATE — 21 DECEMBER 2026
+- Supersedes earlier references to a fixed target of 40–100 questions per topic, including any standard minimum or default count. Do not use a fixed number as the definition of completion.
+- Determine the required assessment volume separately for each topic from the official syllabus scope, number and complexity of its objectives, distinct subskills, conceptual variations, practical/diagram/graph requirements, numerical applications and likely JAMB question forms.
+- A topic is complete only when its objective-to-lesson-to-assessment traceability demonstrates that every in-scope objective is taught and adequately assessed. Questions must be meaningfully distinct, syllabus-aligned, appropriately tiered in difficulty, and have verified answers, plausible distractors and sound explanations.
+- Broad or technically dense topics will naturally require more questions; narrow topics may require fewer. Avoid padding a bank with superficial numerical substitutions or repetitive stems. There is no universal per-topic quota.
+- Completion evidence must report, topic by topic: official objectives covered; teaching/examples; assessment coverage and question count; difficulty/application coverage; diagram/graph/practical coverage where relevant; duplicate and structural checks; and academic answer-key review status.
+- The prescribed English reading text remains excluded from in-app questions by the user's instruction and must remain clearly marked as external self-study.
+- Overall project completion still requires all syllabus objectives to be accounted for, academic review, CBT regression, and real Android installation/offline/runtime validation. Structural checks alone do not certify completeness.
