@@ -227,6 +227,7 @@ const lessonPracticeRows = [
   ...data.LESSONS_CHEM_ENG.English,
   ...data.LESSONS_CHEM_ENG.Chemistry
 ].reduce((n, lesson) => n + ((lesson.questions || []).length), 0);
+check(lessonPracticeRows >= 250, `Expected at least 250 dedicated lesson practice checks; found ${lessonPracticeRows}`);
 check(app.includes('const LESSON_BANK=[]'), 'Topic lesson checks are not added to the practice bank');
 check(app.includes('existingPracticeStems.has(stemKey)'), 'Lesson practice items are not deduplicated against existing practice items');
 check(app.includes('practiceBank=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)'), 'Practice bank assembly omits lesson checks');
