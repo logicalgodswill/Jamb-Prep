@@ -36,7 +36,10 @@ L('Fractions, decimals, approximations and percentages','Fractions, decimals, ap
  ['Simple interest, ratio, VAT and shares','Simple interest I = PRT/100. To share in the ratio a : b, divide by (a + b) and multiply by each part. VAT is a percentage of the price added on top. Shares: dividend = number of shares × dividend per share.'],
  ['Worked fraction and decimal operations','Addition: 2/3+5/6=4/6+5/6=3/2. Multiplication: 3/5×10/9=2/3. Division: 7/8÷14/15=7/8×15/14=15/16. For decimal division, shift both numbers equally: 2.4÷0.06=240÷6=40.'],
  ['Percentage error','Percentage error = |measured−true|/true ×100%. Example: measured 9.8 cm and true 10 cm gives 0.2/10×100=2%.'],
- ['Proportion, rates, VAT and shares','A rate compares different units, e.g. speed=distance/time and unit price=cost/quantity. Direct proportion y=kx; inverse proportion y=k/x. VAT=rate×taxable price; total=price+VAT. Example: 7.5% VAT on ₦50,000 is ₦3,750, total ₦53,750. Dividend=number of shares×dividend per share.']
+ ['Proportion, rates, VAT and shares','A rate compares different units, e.g. speed=distance/time and unit price=cost/quantity. Direct proportion y=kx; inverse proportion y=k/x. VAT=rate×taxable price; total=price+VAT. Example: 7.5% VAT on ₦50,000 is ₦3,750, total ₦53,750. Dividend=number of shares×dividend per share.'],
+ ['Successive percentage changes','For successive increases or decreases, apply each percentage to the current value, not always the original. A 10% decrease followed by a 15% decrease leaves 0.90×0.85=0.765 of the original, a total decrease of 23.5%. A percentage increase followed by an equal percentage decrease does not restore the starting value.'],
+ ['Ratio, direct and inverse proportion','To divide a quantity in a:b:c, add the ratio parts and multiply the total by each part divided by that sum. In direct proportion y=kx, so y₁/x₁=y₂/x₂. In inverse proportion y=k/x, so x₁y₁=x₂y₂. For example, if 6 workers take 15 days, 10 equally productive workers take 6×15/10=9 days.'],
+ ['Rates, interest and financial applications','A rate is a quantity per unit, such as km/h, naira per kilogram or items per minute; convert units before comparing rates. Simple interest I=PRT/100 and amount A=P+I. A discount is subtracted from the marked price before any separately stated VAT is added. If a VAT-inclusive total is given, divide by 1+the VAT rate to recover the pre-VAT price. For shares, dividend income=number of shares×dividend per share; dividend yield=annual dividend per share ÷ purchase price per share ×100%.']
 ],'A phone costs ₦80,000 and is sold at a 15% profit. Selling price = 115/100 × 80,000 = ₦92,000.',[
  ['Express 0.0072458 to 3 significant figures.',['0.00725','0.0072','0.00724','0.007246'],0,'The first 3 s.f. are 7, 2, 4; the next digit 5 rounds the 4 up to give 0.00725.'],
  ['Find the simple interest on ₦20,000 at 5% for 3 years.',['₦3,000','₦2,000','₦300','₦30,000'],0,'I = 20,000 × 5 × 3 / 100 = ₦3,000.'],
@@ -52,7 +55,15 @@ L('Fractions, decimals, approximations and percentages','Fractions, decimals, ap
  ['Express 0.363636… as a fraction in its lowest terms.',['4/11','3/11','36/100','11/3'],0,'Let x=0.363636…; 100x=36.363636…; subtracting gives 99x=36, hence x=36/99=4/11.'],
  ['A length is 4.7 cm when measured to the nearest 0.1 cm. Which interval contains its actual value?',['4.65≤L<4.75','4.6≤L<4.8','4.69≤L<4.71','4.7≤L<4.8'],0,'Half of 0.1 is 0.05, so the lower bound is 4.65 cm inclusive and the upper bound is 4.75 cm exclusive.'],
  ['Round 18.746 to 2 decimal places.',['18.75','18.74','18.70','18.80'],0,'The third decimal digit is 6, so the hundredths digit 4 rounds up to 5.'],
- ['A price of ₦8,000 is reduced by 15%. Find the new price.',['₦6,800','₦7,200','₦6,500','₦7,000'],0,'15% of ₦8,000 is ₦1,200; subtracting gives ₦6,800.']]),
+ ['A price of ₦8,000 is reduced by 15%. Find the new price.',['₦6,800','₦7,200','₦6,500','₦7,000'],0,'15% of ₦8,000 is ₦1,200; subtracting gives ₦6,800.'],
+ ['A marked price of ₦24,000 is reduced by 10% and then by a further 15%. Find the final price.',['₦18,360','₦18,000','₦20,400','₦19,200'],0,'Apply the reductions successively: 24,000×0.90×0.85=₦18,360. The total reduction is 23.5%, not 25%.'],
+ ['A quantity increases from 480 to 540. Find the percentage increase.',['12.5%','10%','60%','112.5%'],0,'Increase=60; percentage increase=60/480×100=12.5%.'],
+ ['Share ₦8,400 in the ratio 2:3:7. Find the largest share.',['₦4,900','₦4,200','₦3,500','₦2,800'],0,'Total parts=12; largest share=7/12×₦8,400=₦4,900.'],
+ ['Five identical notebooks cost ₦750. What is the cost of eight notebooks at the same rate?',['₦1,200','₦1,000','₦1,250','₦900'],0,'Direct proportion: one notebook costs ₦150; eight cost 8×₦150=₦1,200.'],
+ ['Six workers complete a job in 15 days. How long would 10 equally productive workers take?',['9 days','10 days','25 days','4 days'],0,'For a fixed job, workers×days is constant: 6×15=10×d, so d=9 days.'],
+ ['Find the amount on ₦36,000 invested at 7.5% simple interest for 2 years.',['₦41,400','₦5,400','₦40,500','₦42,000'],0,'I=36,000×7.5×2/100=₦5,400; amount=36,000+5,400=₦41,400.'],
+ ['A bill of ₦43,000 includes VAT at 7.5%. Find the price before VAT.',['₦40,000','₦39,775','₦46,225','₦40,500'],0,'Inclusive total=1.075×pre-VAT price; 43,000/1.075=₦40,000.'],
+ ['A person buys 200 shares at ₦15 each and receives an annual dividend of ₦1.20 per share. Find the dividend yield.',['8%','6%','12%','16%'],0,'Yield=1.20/15×100=8%. The total dividend is 200×₦1.20=₦240.']]),
 
 L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Laws of indices','aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) is the nth root of a.'],
