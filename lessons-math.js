@@ -89,7 +89,7 @@ L('Inequalities','Inequalities',[
 
 L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Arithmetic progression','Constant difference d. nth term Tₙ = a + (n − 1)d. Sum Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l), where l is the last term.'],
- ['Geometric progression','Constant ratio r. nth term Tₙ = arⁿ⁻¹. Sum Sₙ = a(rⁿ − 1)/(r − 1) (r > 1) or a(1 − rⁿ)/(1 − r) (r < 1).'],
+ ['Geometric progression','Constant ratio r. nth term Tₙ = arⁿ⁻¹. For r ≠ 1, sum Sₙ = a(rⁿ − 1)/(r − 1) = a(1 − rⁿ)/(1 − r); for r = 1, Sₙ = na.'],
  ['Sum to infinity','When |r| < 1 the terms shrink and S∞ = a/(1 − r). Example: 6 + 3 + 1.5 + … has a = 6, r = 1/2, so S∞ = 12.'],
  ['Finding a, d or r','Use two terms: if T₃ = 10 and T₇ = 22 then 4d = 12, d = 3 and a = 4. For a G.P., divide the terms to find a power of r.']
 ],'A.P.: 5, 8, 11, … T₂₀ = 5 + 19 × 3 = 62; S₂₀ = 10 (5 + 62) = 670.',[
@@ -244,9 +244,9 @@ L('Measures of location','Measures of location',[
 
 L('Measures of dispersion','Measures of dispersion',[
  ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
- ['Variance and standard deviation','Variance = Σ(x − x̄)²/n (for a frequency table Σf(x − x̄)²/Σf). Standard deviation = √variance. Equivalent form: variance = Σx²/n − x̄².'],
+ ['Variance and standard deviation','Population variance = Σ(x − x̄)²/N (for a frequency table Σf(x − x̄)²/Σf, where N = Σf). Population standard deviation = √(population variance). If a question asks for sample variance, use the sample divisor n − 1 instead; do not mix the two conventions. Equivalent form: variance = Σx²/n − x̄².'],
  ['Interpreting','A larger standard deviation means more spread. Adding a constant to every value does not change the spread; multiplying by k multiplies the standard deviation by k.'],
- ['Steps','1) Find the mean. 2) Find each deviation. 3) Square (for variance) or take absolute values (for mean deviation). 4) Sum and divide by n (or Σf).']
+ ['Steps','1) Find the mean. 2) Find each deviation. 3) Square (for population variance) or take absolute values (for mean deviation). 4) Sum and divide by N (or Σf) for population variance; divide by n − 1 for sample variance.']
 ],'Data 2, 4, 6, 8: x̄ = 5; squared deviations 9, 1, 1, 9; variance = 20/4 = 5.',[
  ['Range of 12, 5, 19, 8.',['14','7','24','19'],0,'19 − 5.'],
  ['Variance of 1, 3, 5.',['8/3','2','4','3'],0,'Deviations −2, 0, 2: 8/3.'],

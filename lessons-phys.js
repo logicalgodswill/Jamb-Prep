@@ -33,7 +33,7 @@ LP('Scalars and vectors','Scalars and vectors',[
  ["A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.",["5 m/s","7 m/s","1 m/s","12 m/s"],0,"The velocities are perpendicular: v=√(4²+3²)=5 m/s."]]),
 
 LP('Motion','Motion',[
- ['Linear motion','v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Use g = 10 m/s² downwards for free fall. Gradient of a distance–time graph is velocity; gradient of velocity–time is acceleration; area under velocity–time is distance.'],
+ ['Linear motion','v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Use g = 10 m/s² downwards for free fall. Gradient of a distance–time graph is speed; gradient of a displacement–time (position–time) graph is velocity; gradient of a velocity–time graph is acceleration; signed area under a velocity–time graph is displacement (total area by magnitude gives distance).'],
  ['Projectiles','Horizontal velocity is constant; vertical motion has acceleration g. Time of flight T = 2u sin θ/g; maximum height H = u² sin²θ/2g; range R = u² sin 2θ/g (greatest at 45°).'],
  ['Newton’s laws, momentum','1) A body stays at rest or in uniform motion unless a net force acts. 2) F = ma, or force = rate of change of momentum. 3) Action and reaction are equal and opposite. Momentum p = mv; impulse = Ft = change in momentum. Momentum is conserved in collisions.'],
  ['Circular motion and SHM','v = ωr; ω = 2π/T; centripetal acceleration a = v²/r; centripetal force F = mv²/r. For SHM, acceleration is proportional to displacement and directed towards the equilibrium position; speed is greatest at equilibrium and zero at the extreme positions.'],

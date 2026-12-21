@@ -248,3 +248,12 @@ DETAILED CHEMISTRY SYLLABUS AUDIT — 21 DECEMBER 2026
 - The 144 check count is not evidence of syllabus completion or mastery. Several objectives have no corresponding assessment, and some questions test material not explained in their lesson.
 - Detailed per-topic evidence and gaps are recorded in CHEMISTRY-OBJECTIVE-MAP.md.
 - This is a coverage audit, not independent validation of every answer key/distractor/explanation.
+
+
+
+REMEDIATION START — 21 DECEMBER 2026
+- The four detailed syllabus audits are complete and all four subjects remain PARTIAL. The next work phase is objective-level remediation, not another topic-heading audit.
+- First correction pass: corrected the Physics distance-time/displacement-time graph gradient distinction; corrected the finite-GP sum formula's r = 1 special case; and explicitly distinguished population variance from sample variance in Mathematics.
+- These corrections are targeted factual clarity fixes. They do not change the overall PARTIAL syllabus verdict or establish academic validation of the remaining lesson content and question keys.
+- Next remediation sequence: (1) remove factual errors, duplicated stems and cross-topic misplacements; (2) add missing worked teaching and assessment to foundational Mathematics objectives; (3) expand Physics mechanics, waves, optics and electricity with diagrams/calculations; (4) expand Chemistry quantitative, electrochemical, inorganic and organic objectives; (5) complete English passage, grammar and oral-forms practice, excluding the prescribed novel by user instruction; (6) re-audit all objectives and independently review answer keys.
+- Each objective should have explicit teaching, a worked example where procedural, and assessment that directly tests it. Increasing raw question counts alone is not an acceptable completion criterion.
