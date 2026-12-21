@@ -245,6 +245,7 @@ check(!!version, 'VERSION.txt has no version identifier');
 check(html.includes(`Version ${version}`), 'index.html footer version does not match VERSION.txt');
 check(sw.includes(`jamb350-v${version}`), 'Service-worker cache name does not match VERSION.txt');
 check(sw.includes('cache.addAll(CORE)'), 'Service worker must install the complete core cache atomically');
+check(!sw.includes('Install is tolerant'), 'Service-worker comments must not describe atomic installation as best-effort caching');
 check(app.includes(`version:'${version}'`), 'Progress-backup metadata version does not match VERSION.txt');
 
 for (const icon of manifest.icons || []) {
