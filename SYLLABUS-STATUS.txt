@@ -28,7 +28,7 @@ The current official Use of English PDF describes 60 questions:
 - One comprehension passage: 5 questions.
 - One cloze passage: 10 questions.
 - Approved reading text: 10 questions.
-- Sentence interpretation: 5; antonyms: 5; synonyms: 5; sentence completion: 10.
+- Sentence interpretation: 5; antonyms: 5; synonyms: 5; basic grammar: 10.
 - Oral forms: 10 (2 each on vowels, consonants, rhymes, word stress and emphatic stress).
 
 IMPORTANT COVERAGE LIMITATIONS
