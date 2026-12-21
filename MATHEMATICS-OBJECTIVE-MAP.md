@@ -1,14 +1,14 @@
 # Mathematics syllabus inventory and lesson traceability
 
-**Official IBASS document URL identified:** https://ibass.jamb.gov.ng/static/media/Mathematics.c0621f4b8b674e75fd05.pdf  
+**Official IBASS document URL identified:** https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf  
 **IBASS portal:** https://ibass.jamb.gov.ng/e-syllabus  
 **Review date:** 21 December 2026  
-**App build reviewed:** 2.5.7  
+**App build reviewed:** 2.5.8  
 **Lesson module:** `lessons-math.js`
 
 ## Source-verification note
 
-The direct PDF URL is hosted on the official JAMB IBASS domain and was identified in current search results as the Mathematics syllabus document. However, opening the PDF through the available text reader returned the IBASS JavaScript shell rather than the document text. The syllabus inventory was therefore cross-checked against independent current transcriptions that identify this exact IBASS PDF as their source. Before release, the official PDF itself must still be visually checked page by page. Do not treat the third-party transcriptions as JAMB sources or as a substitute for that final check.
+The current official IBASS Mathematics PDF is discoverable on the JAMB domain at the URL above. The indexed PDF content exposes the five official sections and detailed objectives, including modular arithmetic, fractional-base conversions, three-set Venn diagrams, polynomial graphs, construction, Earth-surface distance, trigonometric graphs, limits, grouped statistics, ogives, dispersion, repeated-object arrangements and probability rules. This confirms the source identity and provides searchable syllabus text. The PDF still requires a final visual page-by-page check before release; this search-index review is not a substitute for inspecting the original document.
 
 ## Coverage boundary
 

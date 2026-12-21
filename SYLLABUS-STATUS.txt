@@ -199,3 +199,9 @@ CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
 - Added two assessment checks on gravitational potential and path independence of conservative-field work.
 - Physics lesson checks: 204. Total dedicated lesson checks: 596 (Mathematics 114, Physics 204, English 134, Chemistry 144).
 - Detailed objective coverage and academic answer-key review remain open; these additions do not meet the 40–100 questions-per-topic target.
+
+
+OFFICIAL MATHEMATICS SOURCE UPDATE — 21 DECEMBER 2026
+- Located the Mathematics syllabus PDF on the official JAMB IBASS domain and confirmed its indexed content: five sections (Number and Numeration; Algebra; Geometry/Trigonometry; Calculus; Statistics) and detailed objectives.
+- Updated the Mathematics objective map to cite the official IBASS PDF URL and record the limits of search-index verification.
+- Detailed visual page-by-page source verification and objective-to-lesson coverage verdicts remain release tasks.
