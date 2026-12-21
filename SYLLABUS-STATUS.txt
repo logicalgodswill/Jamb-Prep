@@ -429,3 +429,14 @@ SESSION 17 — PHYSICS WAVES AND REFRACTION REMEDIATION — 21 DECEMBER 2026
 - Updated PHYSICS-OBJECTIVE-MAP.md. Waves and refraction remain PARTIAL: graphical wave/superposition work, lens ray-diagram breadth and detailed objective-by-objective audit remain.
 - Lesson-source commit: e84916f2d9b73dbe19f51456ce8b9fa80c90dc01.
 - This is targeted assessment remediation, not full Physics syllabus completion or independent academic certification.
+
+SESSION 18 — PHYSICS REFLECTION, OPTICAL INSTRUMENTS AND DISPERSION — 21 DECEMBER 2026
+- Added 13 assessment checks across three Physics lessons.
+- Reflection of light: image at centre of curvature, concave-mirror numerical image distance, magnification and principal-ray focus rule.
+- Optical instruments: compound microscope magnification, telescope magnification, retinal image formation, eye-camera comparison and hypermetropia.
+- Dispersion/electromagnetic spectrum: collimator parallel beam, cyan/yellow subtractive filter result, Geiger–Müller radiation detection and infrared detection by thermopile.
+- Physics inventory now contains 241 checks across 39 lesson objects. Reflection has 9 checks; Optical instruments 10; Dispersion/electromagnetic spectrum 10.
+- Whole-file source parse and structural audit: 39 lessons; 241 questions; zero invalid option arrays, duplicate options, invalid answer indices or empty explanations; zero exact duplicate stems.
+- Updated PHYSICS-OBJECTIVE-MAP.md. All three topic verdicts remain PARTIAL; diagram-based ray tracing, further optical instrument calculations, pure-spectrum apparatus and wider radiation detection remain outstanding.
+- Lesson-source commit: 2c5aa7b69af2a900977230c650d683e6817a3099.
+- This is a targeted assessment expansion, not completion of the Physics syllabus or independent academic certification.
