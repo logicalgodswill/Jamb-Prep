@@ -82,3 +82,9 @@ CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.6)
 PWA CACHE HARDENING — BUILD 2.4.7
 - Service-worker installation now uses cache.addAll(CORE) and activates the new worker only after every core asset has been fetched and cached. A partial offline cache no longer silently activates as a valid release; if installation fails, the previous active worker remains in place.
 - This behaviour is verified structurally in CI. Actual first-install/offline-relaunch testing in Android Chrome is still required.
+
+
+OBJECTIVE-LEVEL TRACEABILITY UPDATE
+- ENGLISH-OBJECTIVE-MAP.md now maps the official Use of English general capabilities and all published section objectives to lessons and assessment routes.
+- Approved reading text is marked external self-study by design. This is the only explicit exception in the English topic coverage gate.
+- Detailed objective-to-lesson-to-question maps for Mathematics, Physics and Chemistry remain outstanding; do not describe the whole app as fully syllabus-complete yet.
