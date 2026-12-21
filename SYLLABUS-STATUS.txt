@@ -568,3 +568,15 @@ SESSION 29 — MATHEMATICS: MODULAR ARITHMETIC REMEDIATION — 21 DECEMBER 2026
 - Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic remains PARTIAL because the full base-2-to-10 coverage and broader fractional conversions still need evidence; five added checks do not close the full official objective.
 - Lesson-source commit: 9d9b6a2e52b37c41c67f232f49fd0062520be935.
 - Remaining in Mathematics: continue objective-by-objective gap closure, including fractional/decimal operations and visual diagram/graph requirements; independently review answer keys and then run whole-subject regression.
+
+
+SESSION 30 — MATHEMATICS: FRACTIONS, DECIMALS AND APPROXIMATIONS — 21 DECEMBER 2026
+- Continued the Mathematics-first sequence; worked specifically on topic 2, Fractions, decimals, approximations and percentages.
+- Expanded teaching on recurring-decimal-to-fraction conversion, decimal addition/subtraction and multiplication, rounding rules, and measurement bounds.
+- Added six distinct assessment checks: mixed decimal addition/subtraction; decimal multiplication; recurring decimal conversion; rounding bounds; rounding to decimal places; percentage price reduction.
+- Topic checks: 9 to 15 (+6). Mathematics inventory: 23 lesson objects, 222 checks (previously 216).
+- Structural validation: all 23 lessons parsed; all 222 questions have four distinct options, valid answer indices and non-empty explanations; zero malformed structures and zero exact duplicate stems.
+- Recomputed new results: 12.48+3.7−0.965=15.215; 2.4×0.35=0.84; 0.363636…=4/11; 4.7 cm to nearest 0.1 cm gives 4.65≤L<4.75; 18.746 to 2 d.p.=18.75; 15% reduction of ₦8,000 gives ₦6,800.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic remains PARTIAL: broader decimal addition/subtraction and multi-step VAT/share applications plus independent answer-key review remain.
+- Lesson-source commit: 547125a0ef305abab863320aff030ef828d7559e.
+- Next: continue Mathematics objective-by-objective; audit and remediate remaining percentage, ratio, proportion, rate, simple-interest, VAT and share subskills before advancing to topic 3.
