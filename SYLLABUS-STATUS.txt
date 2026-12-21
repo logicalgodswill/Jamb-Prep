@@ -373,3 +373,12 @@ SESSION 11 — MATHEMATICS DIFFERENTIATION AND DUPLICATE-STEM CLEANUP — 21 DEC
 - Structural validation: source parsed successfully; 23 Mathematics lesson objects; 192 total Mathematics checks; four distinct options, valid answer index and non-empty explanation for every question; zero exact duplicate stems; zero structural errors.
 - Lesson-source commits: d537f4e72b5f35efcd313f7aaee6ebeabffcac4c (initial edit), 78884e8f210e564b89c05d0c219316929040cc4c (syntax correction), fef03260531b945dc6a5d100679d14d3875d09ce (duplicate replacement).
 - Scope: focused calculus and duplicate-cleanup remediation only. Overall Mathematics remains PARTIAL; full objective re-audit, independent answer-key verification, visual graph/ogive practice and 40–100 questions per topic remain outstanding.
+
+
+SESSION 12 — MATHEMATICS VARIATION AND STATISTICS REMEDIATION — 21 DECEMBER 2026
+- Variation: added a worked partial-variation example y=a+bx² solved from two observations, a direct prediction check, and percentage-decrease teaching/checks for square variation. Explicitly demonstrated that a 10% decrease in x gives a 19% decrease in y when y∝x². Variation now has eight checks.
+- Measures of Location: added a worked grouped-mode calculation and direct check; added ogive coordinate reading and linear interpolation for quartiles/median, with a direct interpolation check. Measures of Location now has 11 checks.
+- Representation of Data: clarified histogram density versus frequency and added a question distinguishing the tallest bar from the greatest class frequency. Representation of Data now has eight checks.
+- Validation: source parsed successfully; 23 Mathematics lesson objects; 197 total Mathematics checks; four distinct options, valid answer index and non-empty explanation for every question; zero exact duplicate stems; zero structural errors.
+- Lesson-source commits: c65c5ca7e06c2240e6638bdab57de498ebc53871 (partial variation and grouped mode); 59c8d1e4e767feb819907a4dab33e7bd5e37c1a9 (ogive interpolation and histogram interpretation).
+- Scope: focused objective remediation only. No embedded plotted chart/ogive graphics have been added. Full Mathematics objective re-audit, independent answer-key review and requested 40–100 questions per topic remain outstanding; Mathematics remains PARTIAL.
