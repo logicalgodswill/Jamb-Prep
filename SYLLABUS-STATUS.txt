@@ -419,3 +419,13 @@ SESSION 16 — PHYSICS MOTION GRAPHS, IMPULSE AND CIRCULAR MOTION — 21 DECEMBE
 - Updated PHYSICS-OBJECTIVE-MAP.md: the new numerical graph/impulse/circular/projectile checks are recorded, while SHM numerical breadth, actual plotted graphs, instantaneous quantities and other motion objectives remain partial.
 - Lesson-source commit: a988daad7ec632f1abaec27bf1af02276461fe23. Objective-map commit: e8e421ea1a43c2b3844161d9f23f0dfee0734058.
 - Scope: this is a targeted Motion assessment expansion, not a complete Motion syllabus certification or independent review of the full Physics bank.
+
+SESSION 17 — PHYSICS WAVES AND REFRACTION REMEDIATION — 21 DECEMBER 2026
+- Added five Waves checks: quarter-wavelength phase difference; progressive-wave speed; constructive interference from path difference; Doppler shift for a receding source; and direction of propagation from y=A sin(ωt−kx).
+- Corrected the progressive-wave expression so the phase argument is dimensionless and grouped correctly: y=A sin[(2π/λ)(vt±x)] = A sin(ωt±kx).
+- Added four Refraction checks: lateral displacement through a parallel-sided slab; prism refractive index at minimum deviation; critical angle for a glass–water boundary; and the image formed when an object is at 2F of a converging lens.
+- Recomputed the new numerical results: wave speed 10 m/s; receding-source frequency about 472 Hz; slab displacement about 2.89 cm; prism refractive index about 1.53; glass–water critical angle about 62.5°.
+- Physics question inventory rises from 219 to 228 across 39 lessons (provisional until whole-file audit). Waves rises from 7 to 12 checks; Refraction of light rises from 5 to 9 checks.
+- Updated PHYSICS-OBJECTIVE-MAP.md. Waves and refraction remain PARTIAL: graphical wave/superposition work, lens ray-diagram breadth and detailed objective-by-objective audit remain.
+- Lesson-source commit: e84916f2d9b73dbe19f51456ce8b9fa80c90dc01.
+- This is targeted assessment remediation, not full Physics syllabus completion or independent academic certification.
