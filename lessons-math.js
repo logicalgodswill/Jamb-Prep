@@ -9,33 +9,57 @@ L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
  ['Base ten to base b','Divide repeatedly by b and write the remainders from last to first. 29 ÷ 2 gives remainders 1,0,1,1,1, so 29 = 11101₂. For fractional parts, multiply the fraction by b repeatedly and read off the whole parts.'],
  ['Operations in a base','Add and multiply as usual, but carry when you reach b. In base 5, 4 + 3 = 7 = 1×5 + 2, so write 2 and carry 1. Easiest method: convert to base ten, calculate, convert back, then check.'],
  ['Modular arithmetic','a ≡ b (mod m) means a and b leave the same remainder when divided by m. Evaluate by finding the remainder: 7 × 5 = 35 and 35 = 4×8 + 3, so 7 × 5 ≡ 3 (mod 8). Think of a clock with m hours.']
+ ['Four operations in non-decimal bases','Addition and subtraction require carrying or borrowing at the base. In base 5: 24₅ + 13₅ = 42₅. For subtraction, 324₅ − 143₅ = 131₅. Multiplication: 23₄ × 12₄ = 1002₄. Division: 132₅ ÷ 3₅ = 24₅. Convert to base ten to verify, but practise written base arithmetic as well.'],
+ ['Fractional base conversion','For a base-ten fraction, repeatedly multiply the fractional part by b and record each integer part. Example: 0.625×2=1.25 (record 1); 0.25×2=0.5 (record 0); 0.5×2=1.0 (record 1). Hence 0.625₁₀=0.101₂. To convert back, 0.101₂=1/2+1/8=0.625.']
 ],'321₅ + 43₅: 321₅ = 86 and 43₅ = 23, total 109. 109 ÷ 5 = 21 r 4; 21 ÷ 5 = 4 r 1; 4 ÷ 5 = 0 r 4. So the answer is 414₅.',[
  ['Convert 1101₂ to base ten.',['11','13','15','9'],1,'8 + 4 + 0 + 1 = 13.'],
  ['Express 25 in base 2.',['10011₂','11001₂','11010₂','10101₂'],1,'25 = 16 + 8 + 1, which is 11001₂.'],
  ['Evaluate 9 + 8 (mod 5).',['1','2','3','4'],1,'17 = 3×5 + 2, so the remainder is 2.'],
- ["Convert 231₄ to base ten.",["45","39","33","27"],0,"2×4²+3×4+1=32+12+1=45."]]),
+ ["Convert 231₄ to base ten.",["45","39","33","27"],0,"2×4²+3×4+1=32+12+1=45."],
+ ['Subtract 143₅ from 324₅.',['131₅','221₅','231₅','141₅'],0,'324₅=89 and 143₅=48; 89−48=41=131₅.'],
+ ['Multiply 23₄ by 12₄.',['1002₄','112₄','302₄','1102₄'],0,'23₄=11 and 12₄=6; 11×6=66=1002₄.'],
+ ['Divide 11010₂ by 10₂.',['1101₂','1011₂','1110₂','1001₂'],0,'26÷2=13=1101₂.'],
+ ['Convert 0.625₁₀ to base two.',['0.101₂','0.110₂','0.011₂','0.100₂'],0,'Repeated multiplication by 2 gives digits 1,0,1.'],
+ ['Evaluate 132₅ ÷ 3₅.',['24₅','34₅','14₅','42₅'],0,'132₅=42₁₀; 42÷3=14=24₅.']]),
 
 L('Fractions, decimals, approximations and percentages','Fractions, decimals, approximations and percentages',[
  ['Fractions and decimals','Add or subtract fractions with a common denominator. Multiply fractions straight across; divide by multiplying by the reciprocal. Convert a fraction to a decimal by dividing the top by the bottom.'],
  ['Significant figures and decimal places','Significant figures start at the first non-zero digit. 0.004507 to 2 s.f. is 0.0045. Decimal places count digits after the point: 3.4567 to 2 d.p. is 3.46. Look at the next digit: 5 or more rounds up.'],
  ['Percentages, profit and loss','Percentage = part ÷ whole × 100. Profit % = profit ÷ cost price × 100; loss % likewise. Selling price after a 10% loss = 90% of cost price. Percentage error = error ÷ true value × 100.'],
  ['Simple interest, ratio, VAT and shares','Simple interest I = PRT/100. To share in the ratio a : b, divide by (a + b) and multiply by each part. VAT is a percentage of the price added on top. Shares: dividend = number of shares × dividend per share.']
+ ['Worked fraction and decimal operations','Addition: 2/3+5/6=4/6+5/6=3/2. Multiplication: 3/5×10/9=2/3. Division: 7/8÷14/15=7/8×15/14=15/16. For decimal division, shift both numbers equally: 2.4÷0.06=240÷6=40.'],
+ ['Percentage error','Percentage error = |measured−true|/true ×100%. Example: measured 9.8 cm and true 10 cm gives 0.2/10×100=2%.'],
+ ['Proportion, rates, VAT and shares','A rate compares different units, e.g. speed=distance/time and unit price=cost/quantity. Direct proportion y=kx; inverse proportion y=k/x. VAT=rate×taxable price; total=price+VAT. Example: 7.5% VAT on ₦50,000 is ₦3,750, total ₦53,750. Dividend=number of shares×dividend per share.']
 ],'A phone costs ₦80,000 and is sold at a 15% profit. Selling price = 115/100 × 80,000 = ₦92,000.',[
  ['Express 0.0072458 to 3 significant figures.',['0.00725','0.0072','0.00724','0.007246'],0,'The first 3 s.f. are 7, 2, 4; the next digit 5 rounds the 4 up to give 0.00725.'],
  ['Find the simple interest on ₦20,000 at 5% for 3 years.',['₦3,000','₦2,000','₦300','₦30,000'],0,'I = 20,000 × 5 × 3 / 100 = ₦3,000.'],
  ['Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.',['₦3,600','₦2,400','₦1,200','₦4,800'],0,'3/6 × 7,200 = ₦3,600.'],
- ["A price is increased by 20% and then reduced by 20%. The net change is:",["4% decrease","No change","4% increase","8% decrease"],0,"1.2×0.8=0.96, so the final price is 96% of the original."]]),
+ ["A price is increased by 20% and then reduced by 20%. The net change is:",["4% decrease","No change","4% increase","8% decrease"],0,"1.2×0.8=0.96, so the final price is 96% of the original."],
+ ['Calculate 3/4−2/5.',['7/20','1/5','5/9','1/20'],0,'15/20−8/20=7/20.'],
+ ['Evaluate 7/8÷14/15.',['15/16','49/120','16/15','7/15'],0,'7/8×15/14=15/16.'],
+ ['Calculate 2.4÷0.06.',['40','4','0.4','400'],0,'240÷6=40.'],
+ ['Measured length is 9.8 cm; true length is 10 cm. Find percentage error.',['2%','0.2%','20%','98%'],0,'|9.8−10|/10×100=2%.'],
+ ['A ₦50,000 item attracts 7.5% VAT. Find the total price.',['₦53,750','₦57,500','₦50,750','₦46,250'],0,'VAT=₦3,750; total=₦53,750.']]),
 
 L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Laws of indices','aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) is the nth root of a.'],
  ['Equations with indices','Write both sides with the same base, then equate the powers. 2^(x+1) = 32 = 2⁵, so x + 1 = 5 and x = 4.'],
  ['Logarithms','log_a N = x means aˣ = N. Laws: log(xy) = log x + log y; log(x/y) = log x − log y; log xⁿ = n log x; log_a a = 1; log 1 = 0. Change of base: log_a N = log N / log a.'],
  ['Surds','A surd is an irrational root such as √2. Simplify √48 = √(16×3) = 4√3. Rationalise by multiplying by the conjugate: 1/(√3 − 1) = (√3 + 1)/2. Also (a + √b)(a − √b) = a² − b.']
+ ['Standard form','Write a number as A×10ⁿ, where 1≤A<10. Thus 72,500=7.25×10⁴ and 0.0000725=7.25×10⁻⁵. For multiplication add exponents; for division subtract exponents.'],
+ ['Logarithms and indices','With a>0, a≠1 and N>0, aˣ=N is equivalent to log_a N=x. For example log₄64=3 because 4³=64. Change of base: log_a N=log N/log a=log_b N/log_b a.'],
+ ['Operations on surds','Simplify first, then combine like surds: 2√3+5√3=7√3. Multiply: √2×√8=4. Divide: 6√12/(3√3)=4. Rationalise using a conjugate: (3+√2)(3−√2)=9−2=7.']
 ],'Solve log₂ x + log₂ (x − 2) = 3: x(x − 2) = 8, so x² − 2x − 8 = 0 and x = 4 (reject −2).',[
  ['Simplify (x³ × x⁵) ÷ x⁴.',['x⁴','x⁶','x¹²','x²'],0,'3 + 5 − 4 = 4.'],
  ['Evaluate log₃ 27.',['2','3','9','1/3'],1,'3³ = 27.'],
  ['Simplify √75.',['5√3','3√5','25√3','15√5'],0,'√(25×3) = 5√3.'],
- ["If logₐ 81=4 and a is positive, find a.",["3","9","4","2"],0,"a⁴=81=3⁴; since a is positive, a=3."]]),
+ ["If logₐ 81=4 and a is positive, find a.",["3","9","4","2"],0,"a⁴=81=3⁴; since a is positive, a=3."],
+ ['Write 0.0000725 in standard form.',['7.25×10⁻⁵','7.25×10⁵','0.725×10⁻⁴','72.5×10⁻⁶'],0,'Move the decimal five places right: exponent −5.'],
+ ['Evaluate log₄64.',['3','2','4','16'],0,'4³=64.'],
+ ['If 3ˣ=81, choose the equivalent logarithmic statement.',['log₃81=x','log₈₁3=x','logₓ3=81','log₃x=81'],0,'aˣ=N is equivalent to log_a N=x.'],
+ ['Simplify 2√3+5√3.',['7√3','7√6','10√3','3√3'],0,'Add coefficients of like surds.'],
+ ['Evaluate √2×√8.',['4','4√2','2√8','16'],0,'√16=4.'],
+ ['Evaluate (3+√2)(3−√2).',['7','11','9−√2','6'],0,'Difference of squares: 9−2=7.']]),
 
 L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
