@@ -172,7 +172,8 @@ const report = {
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
   generatedPracticeRows: generated,
-  topicLessons: lessonCounts,\n  additionalTopicLessons: subjectLessonCounts,
+  topicLessons: lessonCounts,
+  additionalTopicLessons: subjectLessonCounts,
   warnings: warnings.slice(0, 30),
   errors
 };
