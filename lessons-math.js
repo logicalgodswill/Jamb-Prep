@@ -276,6 +276,7 @@ L('Representation of data','Representation of data',[
  ['A class has boundaries 10–20 and frequency 30. The frequency density is ___.',['3','30','0.3','300'],0,'30 ÷ 10.'],
  ["A histogram class has width 6 and frequency 24. Find its frequency density.",["4","6","18","144"],0,"Frequency density=24/6=4."],
  ["A 72° pie-chart sector represents a category in a group of 250. Find the frequency.",["50","72","100","25"],0,"72/360×250=50."],
+ ["A histogram class has frequency 18 and width 6. Find its frequency density.",["3","6","12","108"],0,"Frequency density=18/6=3."],
  ["The mean of 4, 6, 8, 10 and x is 8. Find x.",["12","10","8","14"],0,"Total required=5×8=40; known sum=28; x=12."]]),
 
 L('Measures of location','Measures of location',[
@@ -287,7 +288,8 @@ L('Measures of location','Measures of location',[
  ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
  ['The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.',['8','6','10','7'],0,'24 − 16.'],
  ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.'],
- ["Find the median of 3, 9, 5, 11, 7, 13.",["8","7","9","10"],0,"Ordered data: 3,5,7,9,11,13; median=(7+9)/2=8."]]),
+ ["Find the median of 3, 9, 5, 11, 7, 13.",["8","7","9","10"],0,"Ordered data: 3,5,7,9,11,13; median=(7+9)/2=8."],
+ ["Grouped classes 0-10, 10-20, 20-30 have frequencies 5, 9, 6. Estimate the median.",["15.56","10","20","18.5"],0,"N=20; median class 10-20. Median≈10+[(10-5)/9]×10=15.56."]]),
 
 L('Measures of dispersion','Measures of dispersion',[
  ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
@@ -302,7 +304,8 @@ L('Measures of dispersion','Measures of dispersion',[
  ["Find the population variance of 2, 4, 6 and 8.",["5","4","6","10"],0,"Mean=5; squared deviations sum to 20; divide by 4."],
  ["The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the population variance.",["4","5","6","8"],0,"The weighted mean is 6. The weighted squared-deviation sum is 1(16)+2(4)+3(0)+4(4)=40; divide by total frequency 10 to get variance 4."],
  ["Find the mean deviation about the mean for 2, 4, 6 and 8.",["2","1","√5","5"],0,"The mean is 5. The absolute deviations are 3, 1, 1 and 3; their mean is 8/4=2."],
- ["For a frequency distribution, the population standard deviation is the square root of the ___.",["population variance","range","mean deviation","median"],0,"By definition, standard deviation is the positive square root of variance."]]),
+ ["For a frequency distribution, the population standard deviation is the square root of the ___.",["population variance","range","mean deviation","median"],0,"By definition, standard deviation is the positive square root of variance."],
+ ["Values 2, 4 and 6 have frequencies 1, 2 and 1. Find the population variance.",["2","1","4","√2"],0,"Mean=4; weighted squared deviations=4+0+4=8; divide by total frequency 4 to get 2."]]),
 
 L('Permutation and combination','Permutation and combination',[
  ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],
