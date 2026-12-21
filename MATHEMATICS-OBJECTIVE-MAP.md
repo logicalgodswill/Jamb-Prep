@@ -110,3 +110,13 @@ The app is an independent study aid, not a JAMB product or endorsement.
 - Measures of Dispersion now includes a fully worked frequency-table calculation of mean deviation, population variance and population standard deviation, plus direct grouped-data checks. For interval-grouped data, class midpoints are used and results are estimates.
 - These additions close the specifically identified teaching gaps for grouped mean deviation and grouped standard deviation at introductory worked-example level. The overall topic remains PARTIAL because broader varied practice, visual chart/ogive interpretation, and independent academic validation are still outstanding.
 - The objective map's earlier audit snapshot remains the baseline; use this remediation update alongside it rather than treating every older gap statement as current.
+
+
+## Remediation update — Session 11 (21 December 2026)
+
+- Differentiation now explains removable limits using factor cancellation and conjugates, connects the derivative to the limit definition, and explicitly teaches sine, cosine and tangent derivatives in radians with the chain rule.
+- Added a worked trigonometric derivative example and three direct checks: a composite sine/cosine derivative, a composite tangent derivative, and a radical limit evaluated by conjugate rationalisation. Differentiation now has seven checks.
+- Removed the repeated angle-bisector locus stem and replaced it with a distinct fixed-distance-from-a-line question. Replaced a repeated rectangle-maximum question in Application of Differentiation with a related-rates area calculation.
+- A whole-bank exact-stem scan found one additional cross-topic duplicate: a mean-algebra question appeared in both Representation of Data and Measures of Location. The Representation of Data copy was replaced with a histogram frequency-density interpretation check.
+- Validation after the corrections: JavaScript source parsed; 23 Mathematics lesson objects; 192 total Mathematics checks; every check has four distinct options, a valid answer index and a non-empty explanation; exact duplicate-stem scan returned zero; zero structural errors.
+- Scope: this closes specific teaching and assessment gaps in elementary trigonometric differentiation and selected limit techniques, and removes the duplicate stems found by the exact-text scan. It does not certify all limit techniques, all Mathematics objectives, mathematical correctness of every pre-existing answer key, visual graph interpretation or the requested 40–100 questions per topic. Overall Mathematics remains PARTIAL.
