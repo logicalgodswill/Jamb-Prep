@@ -122,3 +122,10 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Added ENGLISH-OBJECTIVE-MAP.md using the current IBASS English PDF. It maps all four comprehension objectives, the five Lexis and Structure objectives, and the three Oral Forms objectives to named lessons and assessment routes.
 - The approved reading-text objective is explicitly marked external self-study and excluded from in-app questions as instructed.
 - The matrix is a traceability document, not a declaration that every assessment key has been academically validated. Detailed objective matrices for Mathematics, Physics and Chemistry remain outstanding.
+
+
+## Topic coverage gate result — 21 December 2026
+- CI source audit run 123 passed on commit 515e8a39f0f1db20383d0168166f9cf5024fde8d with zero warnings and zero errors.
+- Exact roadmap-heading coverage: Use of English 22/22 in-app headings (approved reading text intentionally excluded), Mathematics 23/23, Physics 39/39 and Chemistry 24/24. Total: 108 mapped headings; one explicit external reading-text exception.
+- This is a meaningful curriculum-structure milestone, not proof that every detailed sub-objective is taught or every question key is correct. The English objective matrix exists; the detailed Mathematics, Physics and Chemistry objective matrices remain to be built.
+- Current bank inventory remains far below the proposed 40–100 quality-reviewed questions per topic. Existing generated Mathematics/Physics variants and small authored sets are not to be marketed as fully reviewed mastery banks.
