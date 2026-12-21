@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.4.7
+App build under audit: 2.4.8
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -95,3 +95,9 @@ TOPIC-HEADING AUDIT RESULT
 - This does not yet prove complete coverage of every detailed IBASS objective or academic validity of every question answer/explanation.
 - English objective mapping is documented in ENGLISH-OBJECTIVE-MAP.md. Mathematics, Physics and Chemistry still need detailed objective matrices.
 - Question-bank target remains incomplete: 40–100 distinct quality-reviewed items per topic with tiered difficulty is not yet achieved.
+
+
+TOPIC PRACTICE EXPANSION — BUILD 2.4.8
+- Added each dedicated topic lesson's in-lesson checks to the broader topic practice bank. These items are not inserted into the fixed 180-question CBT paper.
+- This makes lesson checks available for repeat practice and increases the practice bank's coverage for English and Chemistry topic headings. It does not meet the 40–100 quality-reviewed questions-per-topic target.
+- Automated source audit now checks that the lesson-check bank is assembled into topic practice.
