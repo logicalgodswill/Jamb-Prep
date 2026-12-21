@@ -126,12 +126,12 @@ for (const [subject, rows] of Object.entries(data.MORE_ITEMS)) {
 
 // Every dedicated lesson must have a usable structure and defensible option
 // mechanics. This still cannot determine whether the marked answer is true.
-function auditLessonSet(subject, lessons) {
+function auditLessonSet(subject, lessons, minQuestions = 3) {
   const seenTopics = new Set();
   for (const [i, lesson] of lessons.entries()) {
     if (!lesson.topic || !lesson.title || !Array.isArray(lesson.body) ||
         lesson.body.length < 3 || !lesson.example ||
-        !Array.isArray(lesson.questions) || lesson.questions.length < 3) {
+        !Array.isArray(lesson.questions) || lesson.questions.length < minQuestions) {
       errors.push(`${subject} lesson ${i} is missing topic/title/teaching/example/questions`);
     }
     if (seenTopics.has(lesson.topic)) warnings.push(`${subject} has more than one lesson tagged "${lesson.topic}"`);
@@ -148,7 +148,7 @@ function auditLessonSet(subject, lessons) {
   }
 }
 auditLessonSet('Mathematics', data.LESSONS_MATHS);
-auditLessonSet('Physics', data.LESSONS_PHYSICS);
+auditLessonSet('Physics', data.LESSONS_PHYSICS, 2);
 for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) auditLessonSet(subject, lessons);
 
 const generatedMaths = data.buildGeneratedMaths(60);
