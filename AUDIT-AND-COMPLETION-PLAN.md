@@ -116,3 +116,9 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 ## PWA reliability update — build 2.4.7
 - Changed service-worker installation from best-effort partial caching to an all-core-assets install gate. The new worker calls skipWaiting only after cache.addAll(CORE) succeeds, so an incomplete cache cannot be treated as an offline-ready release.
 - Added a source-audit assertion for the atomic cache installation. Real Android Chrome offline testing remains outstanding.
+
+
+## First detailed objective matrix — Use of English
+- Added ENGLISH-OBJECTIVE-MAP.md using the current IBASS English PDF. It maps all four comprehension objectives, the five Lexis and Structure objectives, and the three Oral Forms objectives to named lessons and assessment routes.
+- The approved reading-text objective is explicitly marked external self-study and excluded from in-app questions as instructed.
+- The matrix is a traceability document, not a declaration that every assessment key has been academically validated. Detailed objective matrices for Mathematics, Physics and Chemistry remain outstanding.
