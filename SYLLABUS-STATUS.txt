@@ -390,3 +390,5 @@ SESSION 13 — MATHEMATICS COORDINATE GEOMETRY AND TRIGONOMETRY — 21 DECEMBER 
 - Validation: 23 Mathematics lessons; 205 checks; four distinct options, valid answer index and non-empty explanation for every check; zero duplicate stems; zero structural errors.
 - Lesson-source commit: d2af19f1d16bfeb46fb68fabb59050a6f6774da6. Objective-map commit: baa220835664becaa9436776ea0d342ab7709ebb.
 - Scope: focused remediation only. Mathematics remains PARTIAL; actual plotted graph/diagram tasks, complete objective re-audit, independent mathematical review and the requested 40–100 questions per topic remain outstanding.
+
+- Session 13 persistence correction: the first source commit contained the new teaching text but did not serialize the four new coordinate-geometry checks and four new trigonometry checks. These eight checks have now been inserted into the lesson source itself and revalidated. Correct persisted lesson-source commit: 81fcf65950e1ec70935d79c16d154274b73dd248. The current 205-check count includes these eight checks. The earlier d2af19f1 commit should be treated as the teaching-text commit, not the complete assessment commit.
