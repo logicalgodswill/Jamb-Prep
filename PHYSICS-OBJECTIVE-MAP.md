@@ -118,3 +118,13 @@ The distinction matters: matching all 39 syllabus topic titles is not the same a
 - Source-level structural validation: 39 lessons; 260 checks; zero malformed question structures, duplicate options, invalid answer indices, empty explanations or exact duplicate stems. This does not constitute independent academic review or browser testing.
 - Lesson-source commit: 5120d3bab6978dda0de265038b5597be59f8fbde.
 - Remaining: diagrams and circuit/field representations, fuller practical/electronics objective coverage, broader topic-specific question banks and independent answer-key verification.
+
+
+## Session 20 — current electricity, electrical power and magnetic fields (21 December 2026)
+- Current electricity: five checks added for mixed series/parallel networks, Kirchhoff junction calculation, resistivity scaling and metre-bridge balance.
+- Electrical energy and power: five checks added for tariff calculation, appliance resistance/current, fuse selection and high-voltage transmission losses.
+- Magnets and magnetic fields: five checks added for right-hand grip direction, flux, flux linkage, parallel-wire interaction and electromagnet strength.
+- Force on a current-carrying conductor: three checks added for perpendicular and angled conductor force and galvanometer-to-voltmeter conversion.
+- Added 18 checks. Physics now has 278 checks across 39 lesson objects. Topic totals: Current electricity 10; Electrical energy and power 10; Magnets and magnetic fields 9; Force on a current-carrying conductor 8.
+- Structural audit: all 278 question rows parsed; zero malformed rows, duplicate options, invalid answer indices, empty explanations or exact duplicate stems. Source-level check only; academic and Android runtime review remain open.
+- Lesson-source commit: f14667f2c58f4acd1fb3a28f28ad230906bfa523.
