@@ -142,11 +142,12 @@ L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Find the 10th term of 2, 5, 8, …',['29','26','32','27'],0,'2 + 9 × 3 = 29.'],
  ['Find the sum to infinity of 9 + 3 + 1 + …',['13.5','12','27','9'],0,'9 / (1 − 1/3) = 13.5.'],
  ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'a × 8 = 24.'],
- ["The sum of the first  n terms of an arithmetic progression is 3n²+2n. Find its 10th term.",["59","62","32","92"],0,"T₁₀=S₁₀−S₉=(300+20)−(243+18)=59."],
+ ['The sum of the first n terms of an arithmetic progression is 3n²+2n. Find its 10th term.',['59','62','32','92'],0,'T₁₀=S₁₀−S₉=(300+20)−(243+18)=59.'],
  ['Find the sum of the first 5 terms of 3, 6, 12, …',['93','63','96','48'],0,'S₅=3(2⁵−1)/(2−1)=93.'],
- ['Find the sum 5+5+5+5.',['20','25','15','10'],0,'Here r=1, so S₄=4×5=20.',
- ["Find the sum of the first 12 terms of the A.P. 4, 7, 10, …",["246","240","252","264"],0,"a=4, d=3, n=12. Sₙ=n/2[2a+(n−1)d]=6[8+33]=246."],
- ["An A.P. has first term 8 and common difference −2. Find the sum of its first 6 terms.",["18","12","24","6"],0,"The six terms are 8,6,4,2,0,−2; their sum is 18."]]]),
+ ['Find the sum 5+5+5+5.',['20','25','15','10'],0,'Here r=1, so S₄=4×5=20.'],
+ ['Find the sum of the first 12 terms of the A.P. 4, 7, 10, …',['246','240','252','264'],0,'a=4, d=3, n=12. Sₙ=n/2[2a+(n−1)d]=6[8+33]=246.'],
+ ['An A.P. has first term 8 and common difference −2. Find the sum of its first 6 terms.',['18','12','24','6'],0,'The six terms are 8,6,4,2,0,−2; their sum is 18.']
+]),
 
 L('Binary operations','Binary operations',[
  ['What a binary operation is','A rule * combining two elements of a set to give another. Evaluate by substituting: if a * b = 2a + b, then 3 * 4 = 10.'],
@@ -417,9 +418,10 @@ L('Probability','Probability',[
  ['A fair die is thrown. P(a number greater than 4) = ___',['1/3','1/6','2/3','1/2'],0,'5 and 6.'],
  ['P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___',['0.15','0.8','0.2','0.35'],0,'Multiply.'],
  ['A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___',['1/10','4/25','1/5','2/5'],0,'2/5 × 1/4.'],
- ["A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?",["0.58","0.42","0.50","58"],0,"Experimental probability=number of observed successes/number of trials=58/100=0.58.",
- ["Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B).",["0.60","0.0875","0.10","0.75"],0,"For mutually exclusive events, P(A∪B)=P(A)+P(B)=0.35+0.25=0.60."],
- ["P(A)=0.6, P(B)=0.5 and P(A∩B)=0.2. Find P(A or B).",["0.9","1.1","0.3","0.8"],0,"Use the general addition rule: 0.6+0.5−0.2=0.9."],
- ["If P(A)=0.27, find the probability that A does not occur.",["0.73","0.27","1.27","0.37"],0,"P(A′)=1−P(A)=1−0.27=0.73."],
- ["A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.",["2/3","1/2","1/3","5/6"],0,"Even outcomes are {2,4,6}; outcomes greater than 4 are {5,6}. Their union is {2,4,5,6}, so P=4/6=2/3."]]])
+ ['A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?',['0.58','0.42','0.50','58'],0,'Experimental probability=58/100=0.58.'],
+ ['Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B).',['0.60','0.0875','0.10','0.75'],0,'For mutually exclusive events, P(A∪B)=P(A)+P(B)=0.35+0.25=0.60.'],
+ ['P(A)=0.6, P(B)=0.5 and P(A∩B)=0.2. Find P(A or B).',['0.9','1.1','0.3','0.8'],0,'Use the general addition rule: 0.6+0.5−0.2=0.9.'],
+ ['If P(A)=0.27, find the probability that A does not occur.',['0.73','0.27','1.27','0.37'],0,'P(A′)=1−P(A)=1−0.27=0.73.'],
+ ['A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.',['2/3','1/2','1/3','5/6'],0,'Even outcomes are {2,4,6}; outcomes greater than 4 are {5,6}. Their union is {2,4,5,6}, so P=4/6=2/3.']
+])
 ];
