@@ -411,3 +411,11 @@ SESSION 15 — PHYSICS MEASUREMENT, VECTOR AND EQUILIBRIUM REMEDIATION — 21 DE
 - Physics now contains 39 lessons and 214 in-lesson checks. Validation: all checks have four distinct options, valid answer indices and non-empty explanations; zero exact duplicate stems and zero structural errors.
 - Lesson-source commit: 5a2691c80faa6912e12383df19dc6c93714519ea. Physics objective-map commit: 4d283a2a3121396e01527de02032866e2a88a988.
 - Physics verdict remains PARTIAL (3 covered, 36 partial). This remediation does not close the practical measurement or graphical vector/equilibrium objectives and is not an independent academic answer-key certification.
+
+SESSION 16 — PHYSICS MOTION GRAPHS, IMPULSE AND CIRCULAR MOTION — 21 DECEMBER 2026
+- Added five Motion assessment checks: displacement from a velocity–time trapezium; impulse from a triangular force–time graph; numerical centripetal force; angular speed from period; and a projectile launched from a cliff with both horizontal and upward vertical velocity.
+- Recomputed the numerical answers: 40 m displacement; 20 N s impulse; 40 N centripetal force; π/2 rad/s angular speed; and 36 m horizontal projectile range (3 s flight).
+- Motion now has 13 checks; Physics lesson inventory is 39 lessons and 219 checks, pending whole-file structural revalidation.
+- Updated PHYSICS-OBJECTIVE-MAP.md: the new numerical graph/impulse/circular/projectile checks are recorded, while SHM numerical breadth, actual plotted graphs, instantaneous quantities and other motion objectives remain partial.
+- Lesson-source commit: a988daad7ec632f1abaec27bf1af02276461fe23. Objective-map commit: e8e421ea1a43c2b3844161d9f23f0dfee0734058.
+- Scope: this is a targeted Motion assessment expansion, not a complete Motion syllabus certification or independent review of the full Physics bank.
