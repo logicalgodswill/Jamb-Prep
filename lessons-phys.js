@@ -45,7 +45,9 @@ LP('Motion','Motion',[
  ["A body has initial velocity 5 m/s and accelerates at 2 m/s² for 4 s. Find its final velocity.",["13 m/s","8 m/s","20 m/s","10 m/s"],0,"v=u+at=5+2×4=13 m/s."],
  ["A projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___.",["2 s","1 s","4 s","√3 s"],0,"T=2u sinθ/g=2×20×0.5/10=2 s."],
  ["A body is projected vertically upward at 30 m/s. Taking g=10 m/s², its maximum height is ___.",["45 m","30 m","90 m","15 m"],0,"At the top v=0; v²=u²−2gh, so h=900/20=45 m."],
- ["A child pushes a swing periodically at its natural frequency. The swing develops a large amplitude because of ___.",["resonance","refraction","diffraction","damping"],0,"At resonance the driving frequency matches the natural frequency, so energy is transferred efficiently and amplitude increases."]]),
+ ["A child pushes a swing periodically at its natural frequency. The swing develops a large amplitude because of ___.",["resonance","refraction","diffraction","damping"],0,"At resonance the driving frequency matches the natural frequency, so energy is transferred efficiently and amplitude increases."],
+ ["A ball is projected horizontally at 15 m/s from a 20 m cliff. Take g=10 m/s². How far from the foot of the cliff does it land?",["30 m","15 m","20 m","60 m"],0,"Vertical fall: 20=½(10)t², so t=2 s. Horizontal distance=15×2=30 m."],
+ ["A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.",["3 N s west","1 N s east","3 N s east","15 N s west"],0,"Take east positive: Δp=0.2(−5−10)=−3 kg m/s, so impulse is 3 N s west."]]),
 
 LP('Gravitational field','Gravitational field',[
  ['Newton’s law of gravitation','F = Gm₁m₂/r². The force is proportional to each mass and inversely proportional to the square of the distance. Doubling the distance cuts the force to ¼.'],
@@ -254,7 +256,9 @@ LP('Waves','Waves',[
  ['Which is a transverse wave?',['light','sound in air','a compression wave in a spring','ultrasound'],0,'Light vibrates perpendicular to its direction of travel.'],
  ["A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.",["20 m/s","125 m/s","50.4 m/s","0.008 m/s"],0,"v=fλ=50×0.4=20 m/s."],
  ["A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.",["40 m/s","62.5 m/s","0.016 m/s","25 m/s"],0,"v=fλ=50×0.8=40 m/s."],
- ["A wave completes 20 oscillations in 5 s. Its frequency is ___.",["4 Hz","5 Hz","0.25 Hz","100 Hz"],0,"Frequency=number of oscillations/time=20/5=4 Hz."]]),
+ ["A wave completes 20 oscillations in 5 s. Its frequency is ___.",["4 Hz","5 Hz","0.25 Hz","100 Hz"],0,"Frequency=number of oscillations/time=20/5=4 Hz."],
+ ["Two tuning forks have frequencies 256 Hz and 260 Hz. The beat frequency is ___.",["4 Hz","516 Hz","2 Hz","64 Hz"],0,"Beat frequency=|260−256|=4 Hz."],
+ ["A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",["531 Hz","471 Hz","500 Hz","520 Hz"],0,"f′=fv/(v−vs)=500×340/(340−20)=531.25 Hz."]]),
 
 LP('Propagation of sound waves','Propagation of sound waves',[
  ['Medium and speed','Sound needs a medium. Its speed is about 330–340 m/s in air, 1,500 m/s in water and 5,000 m/s in steel. It increases with temperature and is almost unaffected by pressure alone.'],
