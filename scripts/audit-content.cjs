@@ -12,7 +12,7 @@ const check = (ok, message) => { if (!ok) errors.push(message); };
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const files = [
   'official.js', 'more.js', 'gen-math.js', 'gen-phys.js',
-  'lessons-math.js', 'lessons-phys.js'
+  'lessons-math.js', 'lessons-phys.js', 'lessons-chem-eng.js'
 ];
 const context = vm.createContext({});
 for (const file of files) vm.runInContext(read(file), context, { filename: file });
@@ -20,7 +20,7 @@ for (const file of files) vm.runInContext(read(file), context, { filename: file 
 const data = vm.runInContext(`({
   OFFICIAL_SYLLABUS, ENGLISH_STRUCTURE, ENGLISH_PASSAGE_ITEMS, CLOZE_ITEMS,
   ENGLISH_ITEMS, MATH_ITEMS, PHYSICS_ITEMS, CHEM_ITEMS, MORE_ITEMS,
-  LESSONS_MATHS, LESSONS_PHYSICS, buildGeneratedMaths, buildGeneratedPhysics
+  LESSONS_MATHS, LESSONS_PHYSICS, LESSONS_CHEM_ENG, buildGeneratedMaths, buildGeneratedPhysics
 })`, context);
 
 const syllabusTopics = new Set();
@@ -105,6 +105,26 @@ const lessonCounts = {
 };
 check(lessonCounts.Mathematics === 23, `Expected 23 Mathematics topic lessons; found ${lessonCounts.Mathematics}`);
 check(lessonCounts.Physics === 39, `Expected 39 Physics topic lessons; found ${lessonCounts.Physics}`);
+const subjectLessonCounts = {
+  English: data.LESSONS_CHEM_ENG.English.length,
+  Chemistry: data.LESSONS_CHEM_ENG.Chemistry.length
+};
+check(subjectLessonCounts.English >= 5, 'Expected at least five dedicated English topic lessons');
+check(subjectLessonCounts.Chemistry >= 5, 'Expected at least five dedicated Chemistry topic lessons');
+for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) {
+  for (const lesson of lessons) {
+    if (!syllabusTopics.has(lesson.topic)) errors.push(`${subject} lesson topic not found in syllabus roadmap: ${lesson.topic}`);
+    if (!Array.isArray(lesson.body) || lesson.body.length < 3 || !Array.isArray(lesson.questions) || lesson.questions.length < 3) {
+      errors.push(`${subject} lesson "${lesson.title}" is missing teaching sections or practice questions`);
+    }
+    for (const q of lesson.questions || []) {
+      if (!q.q || !Array.isArray(q.o) || q.o.length !== 4 || new Set(q.o).size !== 4 ||
+          !Number.isInteger(q.a) || q.a < 0 || q.a > 3 || !q.e) {
+        errors.push(`${subject} lesson "${lesson.title}" has a malformed lesson question`);
+      }
+    }
+  }
+}
 for (const [subject, lessons] of Object.entries({
   Mathematics: data.LESSONS_MATHS, Physics: data.LESSONS_PHYSICS
 })) {
@@ -152,7 +172,7 @@ const report = {
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
   generatedPracticeRows: generated,
-  topicLessons: lessonCounts,
+  topicLessons: lessonCounts,\n  additionalTopicLessons: subjectLessonCounts,
   warnings: warnings.slice(0, 30),
   errors
 };
