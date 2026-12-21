@@ -27,7 +27,7 @@ LP('Motion','Motion',[
  ["A force-time graph is triangular, with a base of 4 s and a peak force of 10 N. What impulse does it represent?",["20 N s","40 N s","10 N s","5 N s"],0,"Impulse is the area under the force-time graph: ½×4×10=20 N s."],
  ["A 2 kg object moves at 10 m/s in a circle of radius 5 m. What centripetal force is required?",["40 N","20 N","10 N","100 N"],0,"F=mv²/r=2×10²/5=40 N."],
  ["An object completes one revolution in 4 s. Its angular speed is ___.",["π/2 rad/s","2π rad/s","4π rad/s","π/4 rad/s"],0,"ω=2π/T=2π/4=π/2 rad/s."],
- ["A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",["24 m","12 m","36 m","18 m"],0,"Taking upward as positive, vertical displacement is −15=10t−5t²; t=3 s (positive root), so horizontal distance=12×3=36 m."]]),
+ ["A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",["36 m","12 m","24 m","18 m"],0,"Taking upward as positive, vertical displacement is −15=10t−5t²; the positive root is t=3 s, so horizontal distance=12×3=36 m."]]),
 
 LP('Gravitational field','Gravitational field',[
  ['Newton’s law of gravitation','F = Gm₁m₂/r². The force is proportional to each mass and inversely proportional to the square of the distance. Doubling the distance cuts the force to ¼.'],
