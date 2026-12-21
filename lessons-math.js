@@ -343,7 +343,7 @@ L('Measures of location','Measures of location',[
  ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.'],
  ["Find the median of 3, 9, 5, 11, 7, 13.",["8","7","9","10"],0,"Ordered data: 3,5,7,9,11,13; median=(7+9)/2=8."],
  ["Grouped classes 0-10, 10-20, 20-30 have frequencies 5, 9, 6. Estimate the median.",["15.56","10","20","18.5"],0,"N=20; median class 10-20. Median≈10+[(10-5)/9]×10=15.56."],
- ["The mean of 4, 6, 8, 10 and x is 8. Find x.",["12","10","8","14"],0,"Total required=5×8=40; known sum=28; x=12."],
+ ["In a histogram with unequal class widths, the height of each bar represents the ___.",["frequency density","class midpoint","cumulative frequency","class width"],0,"For unequal class widths, frequency density=frequency÷class width; bar area represents frequency."],
  ["Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 3 and 5. Estimate the mean.",["18","15","20","16"],0,"Midpoints are 5,15,25; Σfx=10+45+125=180 and Σf=10, so mean=18."],
  ["An ogive represents 80 observations. At what cumulative frequency is the upper quartile read?",["60","20","40","80"],0,"Q3 is at 3N/4=3×80/4=60."],
  ["The lower and upper quartiles are 12 and 27. Find the interquartile range.",["15","39","9","2.25"],0,"IQR=Q3−Q1=27−12=15."]
