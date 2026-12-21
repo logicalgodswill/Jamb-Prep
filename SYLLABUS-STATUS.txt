@@ -489,3 +489,11 @@ SESSION 22 — PHYSICS SHM AND EQUILIBRIUM EXPANSION — 21 DECEMBER 2026
 - Numerical answer checks were recalculated during authoring; a full independent answer-key review remains outstanding. No Android/browser runtime test in this session.
 - Lesson source commit: a5fcdc85b34278a3e71511ef88e0768461e2cb12; objective map commit: a1fabe08cd78bd8bb9df6b0eaca88664faebb012.
 - Physics remains in progress; question count alone does not establish syllabus completion. Complete objective traceability and practical/diagram coverage remain required.
+
+
+SESSION 23 — PHYSICS THERMAL PHYSICS EXPANSION — 21 DECEMBER 2026
+- Expanded teaching notes and added 12 checks across six topics: Thermal expansion, Gas laws, Quantity of heat, Change of state, Vapours and Heat transfer (+2 each).
+- Physics inventory: 39 lesson objects, 312 in-lesson checks. Each of these six topics now has seven checks.
+- Structural audit: 39 lessons and 312 rows parsed; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems or structural errors.
+- Lesson source commit: 72be570c1b6bb0e57f043f5c6cf2ee9f0e285809; objective-map commit: 7766bf0627254b92e6bb3af660182dd393d6e491.
+- Academic answer-key audit, full official-objective traceability, remaining diagram/graph/practical coverage and Android install/offline/runtime tests are not yet complete.
