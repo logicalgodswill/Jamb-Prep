@@ -135,3 +135,9 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Integrated the questions from dedicated topic lessons into the larger topic practice bank. This allows learners to revisit lesson checks through the Practice tab; it does not alter the fixed 180-question CBT blueprint.
 - Added a source-audit guard to prevent future changes from accidentally dropping lesson checks from topic practice.
 - The question-bank quality target remains unmet: lesson checks are useful reinforcement, not a replacement for 40–100 distinct, academically reviewed questions per topic.
+
+
+## Physics objective inventory — 21 December 2026
+- Added `PHYSICS-OBJECTIVE-MAP.md` from the current official IBASS Physics PDF. It inventories all 39 numbered syllabus topics, their required objective areas, the matching app lesson, and the two current checks per lesson.
+- This is an objective inventory and traceability aid, not a completed content audit. Every detailed objective still requires a covered/partial/missing verdict against the actual lesson body and assessments; two checks per topic are not enough to claim mastery-bank coverage.
+- Physics source: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
