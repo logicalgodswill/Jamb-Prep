@@ -107,7 +107,7 @@ L('Variation','Variation',[
 L('Inequalities','Inequalities',[
  ['Linear inequalities','Solve like an equation, but when you multiply or divide by a negative number the sign reverses. −2x > 6 gives x < −3. Show the solution on a number line: open circle for < or >, closed circle for ≤ or ≥.'],
  ['Quadratic inequalities','Factorise and find the roots p < q. For (x − p)(x − q) < 0 the solution is between the roots: p < x < q. For (x − p)(x − q) > 0 the solution is outside: x < p or x > q.'],
- ['Graphical solutions','For a system such as y ≥ 2x−1 and y < −x+5, draw y=2x−1 as a solid line (equality included) and y=−x+5 as a dashed line (strict inequality). For each inequality, test (0,0): it satisfies 0≥−1 but does not satisfy 0<5, so shade the half-plane containing the origin for both; the solution is their overlap. Label boundary lines and indicate whether each is included. For ax+by≤c, first draw ax+by=c, then test a point not on the line.'],
+ ['Graphical solutions','For a system such as y ≥ 2x−1 and y < −x+5, draw y=2x−1 as a solid line (equality included) and y=−x+5 as a dashed line (strict inequality). Plot each boundary using two points: y=2x−1 passes through (0,−1) and (1,1); y=−x+5 passes through (0,5) and (5,0). Test (0,0): it satisfies both inequalities, so shade the half-plane containing the origin for each; the solution is the overlap. The boundaries meet at 2x−1=−x+5, hence x=2 and y=3. The overlap lies between the two lines on the side containing the origin; the dashed boundary is excluded while the solid boundary is included. For ax+by≤c, first draw ax+by=c, then test a point not on the line. If the test point lies on the boundary, choose another point.'],
  ['Integer solutions','List the integers that satisfy all conditions at once. For −2 < x ≤ 3, the integers are −1, 0, 1, 2, 3.']
 ],'x² − x − 6 ≤ 0 → (x − 3)(x + 2) ≤ 0, so −2 ≤ x ≤ 3.',[
  ['Solve 5 − 2x > 1.',['x < 2','x > 2','x < −2','x > −2'],0,'−2x > −4, dividing by −2 reverses the sign: x < 2.'],
@@ -115,7 +115,11 @@ L('Inequalities','Inequalities',[
  ['How many integers satisfy −2 < x ≤ 3?',['5','6','4','3'],0,'−1, 0, 1, 2, 3.'],
  ["Solve 3(2x−1)≤9.",["x≤2","x≥2","x<2","x>2"],0,"6x−3≤9 gives x≤2."],
  ["Solve 2−5x>17.",["x<−3","x>−3","x<3","x>3"],0,"−5x>15; divide by −5 and reverse the sign."],
- ["Solve 2x²−5x−3>0.",["x<−1/2 or x>3","−1/2<x<3","x>−1/2","x<3"],0,"2x²−5x−3=(2x+1)(x−3); the upward-opening quadratic is positive outside its roots."]]),
+ ["Solve 2x²−5x−3>0.",["x<−1/2 or x>3","−1/2<x<3","x>−1/2","x<3"],0,"2x²−5x−3=(2x+1)(x−3); the upward-opening quadratic is positive outside its roots."],
+ ["For y≥2x−1, which boundary line should be drawn?",["A solid line y=2x−1","A dashed line y=2x−1","A vertical line x=2","No boundary line"],0,"The equality is included in ≥, so the boundary is solid."],
+ ["The boundaries y=2x−1 and y=−x+5 intersect at which point?",["(2,3)","(3,2)","(0,5)","(2,−1)"],0,"Set 2x−1=−x+5: 3x=6, x=2 and y=3."],
+ ["Which point satisfies both y≥2x−1 and y<−x+5?",["(0,0)","(0,6)","(3,3)","(−2,−6)"],0,"At (0,0), 0≥−1 and 0<5; both conditions hold."],
+ ["For y<−x+5, which point is on the boundary and therefore not part of the solution?",["(0,5)","(0,0)","(1,3)","(5,−1)"],0,"At (0,5), y=−x+5; strict < excludes points on the boundary."]]),
 
 L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Arithmetic progression','Constant difference d. nth term Tₙ = a + (n − 1)d. Sum Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l), where l is the last term.'],
