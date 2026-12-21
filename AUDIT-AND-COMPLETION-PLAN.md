@@ -24,13 +24,25 @@
 - The source architecture therefore exposes a much larger practice bank than the 180-question CBT, but generated variants still require quality review and should not be described as independently authored questions.
 - A static source inventory is not proof that every answer, distractor, explanation or generated variant is academically correct.
 
+## Automated source-audit result
+The new Node.js source audit completed successfully on the work branch (GitHub Actions run 7):
+- 109 roadmap topic entries detected.
+- All primary question rows, passage rows and cloze rows passed structural checks.
+- 167 supplementary practice items detected.
+- 1,380 generated Mathematics items and 2,173 generated Physics items passed option-structure and duplicate-stem checks.
+- 23 Mathematics and 39 Physics topic lessons detected.
+- Version metadata, HTML script assets, manifest icons and service-worker core assets passed consistency checks.
+- Result: zero errors and zero warnings.
+
+This is structural/source validation only. It does not verify that every academic answer or explanation is correct, and it does not simulate the PWA in Android Chrome.
+
 ## Confirmed consistency defects repaired in v2.4.1
 1. Progress-backup metadata identified the app as version 2.1.0 while the release was 2.4.0. It now reports 2.4.1.
 2. The service-worker cache name, visible footer and VERSION.txt are now aligned at 2.4.1.
 3. The About text now distinguishes the 24 foundation/bridge lessons from the 62 dedicated Mathematics and Physics topic lessons, rather than advertising only 24 total lessons.
 
 ## Remaining work — priority order
-1. Build repeatable automated checks for question structure, answer indices, option uniqueness, duplicate stems, syllabus-topic mapping and generator output.
+1. Extend the passing automated checks to validate topic mapping, answer indices, and more of the CBT data flow.
 2. Audit the Chemistry and English teaching paths. They currently have foundation/bridge lessons, but no dedicated lesson modules comparable to Mathematics and Physics.
 3. Compare every roadmap topic against the detailed objectives in the current JAMB IBASS syllabus and create an objective-to-lesson-to-question coverage map.
 4. Review mathematical calculations, Physics units/formulae, Chemistry facts, English grammar and all explanations. Review generated question families for repeated templates, ambiguous wording and distractor quality.
