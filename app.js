@@ -208,7 +208,21 @@ const clockText=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).p
 let run=null,clock=null,finished=false,showAllReview=false;
 function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;if(q.g){if(!groups[q.g]){groups[q.g]=[];blocks.push(groups[q.g]);}groups[q.g].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
 const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}};
-function savedRun(){const r=safeRead(RUN_KEY,null);return r&&Array.isArray(r.ids)&&Array.isArray(r.order)&&r.order.length===r.ids.length&&r.ids.every(i=>practiceBank[i])&&Array.isArray(r.picks)&&r.picks.length===r.ids.length&&typeof r.endAt==='number'?r:null;}
+function savedRun(){
+ const r=safeRead(RUN_KEY,null);
+ if(!r||!Array.isArray(r.ids)||!Array.isArray(r.order)||!Array.isArray(r.picks)||!Array.isArray(r.flags))return null;
+ const n=r.ids.length;
+ if(n!==180||r.order.length!==n||r.picks.length!==n||r.flags.length!==n||
+    !Number.isInteger(r.pos)||r.pos<0||r.pos>=n||!Number.isFinite(r.endAt))return null;
+ if(!r.ids.every(i=>Number.isInteger(i)&&i>=0&&i<practiceBank.length))return null;
+ if(new Set(r.ids).size!==n||!r.order.every(i=>Number.isInteger(i)&&i>=0&&i<n)||
+    new Set(r.order).size!==n)return null;
+ if(!r.picks.every(x=>x===null||(Number.isInteger(x)&&x>=0&&x<4))||
+    !r.flags.every(x=>typeof x==='boolean'))return null;
+ const split={};r.ids.forEach(i=>{const s=practiceBank[i].subject;split[s]=(split[s]||0)+1;});
+ if(split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40)return null;
+ return r;
+}
 const qAt=pos=>questionBank[run.order[pos]];
 const sectionPositions=s=>{const r=[];run.order.forEach((qi,pos)=>{if(questionBank[qi].subject===s)r.push(pos);});return r;};
 function openCbt(){$('startCbt').hidden=true;$('cbtArea').hidden=false;finished=false;clearInterval(clock);clock=setInterval(tick,500);drawTest();$('cbtArea').scrollIntoView({behavior:'smooth',block:'start'});}
@@ -220,7 +234,18 @@ function sampleTestIds(){const ids=[];CURATED.forEach(q=>{if(q.subject==='Englis
     while(chosen.length<40&&guard++<200){for(const qu of queues){if(chosen.length>=40)break;if(qu.length)chosen.push(qu.shift());}}
     ids.push(...chosen);});
   return ids;}
-function startNewRun(){const ids=sampleTestIds();questionBank=ids.map(i=>practiceBank[i]);const n=questionBank.length;run={ids,order:makeOrder(),picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();}
+function startNewRun(){
+ const ids=sampleTestIds();
+ const counts={};ids.forEach(i=>{const q=practiceBank[i];if(q)counts[q.subject]=(counts[q.subject]||0)+1;});
+ if(ids.length!==180||counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40||new Set(ids).size!==180){
+  alert('The question bank could not produce a complete 180-question paper. Please update the app online and try again.');return;
+ }
+ questionBank=ids.map(i=>practiceBank[i]);const n=questionBank.length,order=makeOrder();
+ if(order.length!==n||new Set(order).size!==n||!order.every(i=>Number.isInteger(i)&&i>=0&&i<n)){
+  alert('The test order could not be prepared safely. Please reload the app and try again.');return;
+ }
+ run={ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
+}
 function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>practiceBank[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}
 function drawTest(){if(finished||!run)return;
