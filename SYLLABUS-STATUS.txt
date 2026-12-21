@@ -277,3 +277,13 @@ SESSION 2 — MATHEMATICS PERMUTATION & COMBINATION — 21 DECEMBER 2026
 - Duplicate-stem scan still detects one repeated loci stem across the Mathematics bank; this is recorded as a separate cleanup item and was not silently counted as resolved.
 - Commit: f9dd39d9cf0ce85124a3f9c7982d4ac20395f78b. CI verification pending.
 - Scope: this closes the identified circular-arrangement worked-example and assessment gap only; it does not certify the entire Permutation and Combination syllabus objective or Mathematics as complete.
+
+
+SESSION 3 — MATHEMATICS MATRICES AND DETERMINANTS — 21 DECEMBER 2026
+- Targeted gap: the earlier lesson introduced 3×3 determinant expansion and a 3×3 product, but the worked determinant example was too compressed and 3×3 addition was not demonstrated; assessment was limited to one 3×3 determinant and one 3×3 product.
+- Replaced the compressed determinant example with a fully expanded first-row cofactor calculation for [[1,2,3],[0,1,4],[5,6,0]], showing the +, −, + sign pattern and obtaining determinant 1.
+- Expanded the 3×3 operations section with a worked 3×3 addition example and the dimension-compatibility rule for matrix multiplication.
+- Added four checks: a 3×3 determinant calculation, 3×3 matrix addition, determinant-zero/singularity interpretation, and the order of a compatible 2×3 by 3×2 product.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 160 total Mathematics lesson questions; 10 Matrix lesson questions; all question rows have four options, valid answer indices and non-empty explanations; zero structural errors.
+- Commit: bd61d27c960e608c02bcbbb5d59d3f53d6fd0444 (lesson source).
+- Scope: this improves identified 3×3 matrix teaching and assessment only. It does not certify all matrix syllabus objectives, the complete Mathematics syllabus, or academic review of every existing answer key.
