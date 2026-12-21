@@ -116,3 +116,10 @@ MATHEMATICS SOURCE UPDATE — 21 DECEMBER 2026
 - The direct document endpoint returned the IBASS JavaScript shell to the available text reader, so its pages have not yet been visually verified in this workflow. The topic inventory was cross-checked against current independent transcriptions that cite this exact IBASS PDF; these are secondary aids, not official sources.
 - Added `MATHEMATICS-OBJECTIVE-MAP.md` with all 23 roadmap topics, matching lesson labels and a detailed validation checklist. This is topic-level traceability, not proof that each detailed objective has been taught and assessed.
 - Before release, visually inspect the official PDF itself and audit every individual objective against lesson text, worked examples and questions.
+
+
+CHEMISTRY OBJECTIVE INVENTORY — 21 DECEMBER 2026
+- Reviewed the current official IBASS Chemistry PDF and added `CHEMISTRY-OBJECTIVE-MAP.md`.
+- The official syllabus has 17 broad numbered topics; the app uses 24 smaller Chemistry lesson units, including deliberate subdivisions. The map records the 17 official areas and their app lesson routes.
+- This is an inventory/traceability aid, not completed detailed objective validation. Every individual objective still requires a covered/partial/missing verdict against lesson content, worked examples and assessment items, plus answer-key review.
+- Official PDF: https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf
