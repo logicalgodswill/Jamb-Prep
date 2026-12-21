@@ -80,7 +80,11 @@ L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Surds','A surd is an irrational root such as √2. Simplify √48 = √(16×3) = 4√3. Rationalise by multiplying by the conjugate: 1/(√3 − 1) = (√3 + 1)/2. Also (a + √b)(a − √b) = a² − b.'],
  ['Standard form','Write a number as A×10ⁿ, where 1≤A<10. Thus 72,500=7.25×10⁴ and 0.0000725=7.25×10⁻⁵. For multiplication add exponents; for division subtract exponents.'],
  ['Logarithms and indices','With a>0, a≠1 and N>0, aˣ=N is equivalent to log_a N=x. For example log₄64=3 because 4³=64. Change of base: log_a N=log N/log a=log_b N/log_b a.'],
- ['Operations on surds','Simplify first, then combine like surds: 2√3+5√3=7√3. Multiply: √2×√8=4. Divide: 6√12/(3√3)=4. Rationalise using a conjugate: (3+√2)(3−√2)=9−2=7.']
+ ['Operations on surds','Simplify first, then combine like surds: 2√3+5√3=7√3. Multiply: √2×√8=4. Divide: 6√12/(3√3)=4. Rationalise using a conjugate: (3+√2)(3−√2)=9−2=7.'],
+ ['Solving index equations','Express both sides using a common base, including fractional or negative powers. For example, 4^(x−1)=8 gives 2^(2x−2)=2³, hence x=5/2. Check that the bases are valid and non-zero where required.'],
+ ['Logarithmic equations and domain','Use log laws to combine or separate terms, then convert to an exponential equation. Always check the original domain: every logarithm argument must be positive and its base must be positive and not equal to 1. For example, log₃(x−1)=2 gives x−1=9 and x=10, which is valid.'],
+ ['Change of base and surd rationalisation','For a>0, a≠1 and N>0, log_a N=log_c N/log_c a for any valid base c. To rationalise a denominator containing two unlike surds, multiply numerator and denominator by its conjugate; (√5+√2)(√5−√2)=3.'],
+ ['Standard-form calculations','When multiplying numbers in standard form, multiply the coefficients and add the powers of ten; when dividing, divide the coefficients and subtract the powers. Renormalise the coefficient so that 1≤A<10.']
 ],'Solve log₂ x + log₂ (x − 2) = 3: x(x − 2) = 8, so x² − 2x − 8 = 0 and x = 4 (reject −2).',[
  ['Simplify (x³ × x⁵) ÷ x⁴.',['x⁴','x⁶','x¹²','x²'],0,'3 + 5 − 4 = 4.'],
  ['Evaluate log₃ 27.',['2','3','9','1/3'],1,'3³ = 27.'],
@@ -91,7 +95,14 @@ L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['If 3ˣ=81, choose the equivalent logarithmic statement.',['log₃81=x','log₈₁3=x','logₓ3=81','log₃x=81'],0,'aˣ=N is equivalent to log_a N=x.'],
  ['Simplify 2√3+5√3.',['7√3','7√6','10√3','3√3'],0,'Add coefficients of like surds.'],
  ['Evaluate √2×√8.',['4','4√2','2√8','16'],0,'√16=4.'],
- ['Evaluate (3+√2)(3−√2).',['7','11','9−√2','6'],0,'Difference of squares: 9−2=7.']]),
+ ['Evaluate (3+√2)(3−√2).',['7','11','9−√2','6'],0,'Difference of squares: 9−2=7.'],
+ ['Solve 2^(2x−1)=1/8.',['−1','1','−2','2'],0,'1/8=2⁻³, so 2x−1=−3 and x=−1.'],
+ ['Solve 9^(x+1)=27.',['1/2','1','3/2','2'],0,'Write both sides in base 3: 3^(2x+2)=3³, so 2x+2=3 and x=1/2.'],
+ ['Evaluate log₂12−log₂3.',['2','3','4','1'],0,'The quotient law gives log₂(12/3)=log₂4=2.'],
+ ['Solve log₃(x−1)=2.',['10','8','9','4'],0,'x−1=3²=9, hence x=10; this satisfies x>1.'],
+ ['Rationalise 5/(√5+√2).',['5(√5−√2)/3','5(√5+√2)/3','(√5−√2)/3','5√7/3'],0,'Multiply by the conjugate: denominator 5−2=3, giving 5(√5−√2)/3.'],
+ ['Simplify (3√8−√18)/√2.',['3','√2','3√2','6'],0,'√8=2√2 and √18=3√2; the numerator is 3√2, and division by √2 gives 3.'],
+ ['Evaluate (3×10⁵)(4×10⁻³) in standard form.',['1.2×10³','1.2×10²','12×10³','7×10²'],0,'Multiply coefficients and add exponents: 12×10²=1.2×10³.']]),
 
 L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
