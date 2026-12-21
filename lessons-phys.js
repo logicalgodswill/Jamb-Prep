@@ -366,7 +366,11 @@ LP('Electromagnetic induction','Electromagnetic induction',[
  ['Lenz’s law is an example of conservation of ___.',['energy','charge','mass','volume'],0,'The induced current opposes the change.'],
  ["According to Lenz’s law, an induced current flows in a direction that ___.",["opposes the change producing it","supports the change producing it","is always clockwise","is independent of magnetic flux"],0,"The induced effect opposes the change in magnetic flux that causes it."],
  ["A coil of 100 turns experiences a flux change of 0.02 Wb in 0.1 s. The magnitude of induced emf is ___.",["20 V","2 V","0.2 V","200 V"],0,"Faraday's law: |E|=NΔΦ/Δt=100×0.02/0.1=20 V."],
- ["A transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",["48 V","120 V","240 V","1200 V"],0,"Vs/Vp=Ns/Np=100/500; Vs=240×0.2=48 V."]]),
+ ["A transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",["48 V","120 V","240 V","1200 V"],0,"Vs/Vp=Ns/Np=100/500; Vs=240×0.2=48 V."],
+ ["A 0.5 H inductor carries a current that increases uniformly from 2 A to 6 A in 0.2 s. The magnitude of its induced emf is ___.",["10 V","5 V","2 V","20 V"],0,"|ε|=L|ΔI/Δt|=0.5×(6−2)/0.2=10 V."],
+ ["A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___.",["0.3 V","0.75 V","1.5 V","3.0 V"],0,"ε=BLv=0.5×0.2×3=0.3 V."],
+ ["An ideal transformer has 400 primary turns and 100 secondary turns. If the primary current is 0.5 A, the secondary current is ___.",["2.0 A","0.125 A","0.5 A","4.0 A"],0,"For an ideal transformer VpIp=VsIs and Vs/Vp=Ns/Np=1/4, so Is=4Ip=2.0 A."],
+ ["A transformer has an efficiency of 80% and receives 500 W of electrical power. Its output power is ___.",["400 W","500 W","625 W","100 W"],0,"Efficiency=Pout/Pin; Pout=0.80×500=400 W."]]),
 
 LP('Simple a.c. circuits','Simple a.c. circuits',[
  ['Peak, r.m.s. and phase','For a sinusoidal supply, Vᵣₘₛ=V₀/√2 and Iᵣₘₛ=I₀/√2; f=1/T and ω=2πf. Mains supply is nominally about 230 V r.m.s. at 50 Hz in Nigeria. In a pure resistor, current and voltage are in phase. In a pure inductor, current lags voltage by 90°; in a pure capacitor, current leads voltage by 90°.'],
@@ -380,7 +384,11 @@ LP('Simple a.c. circuits','Simple a.c. circuits',[
  ["An alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.",["141 V","200 V","100 V","283 V"],0,"For a sinusoidal supply, Vᵣₘₛ=V₀/√2=200/1.414≈141 V."],
  ["A sinusoidal alternating current has a peak value of 10 A. Its r.m.s. value is approximately ___.",["7.07 A","10 A","5 A","14.14 A"],0,"Iᵣₘₛ=I₀/√2=10/1.414≈7.07 A."],
  ["A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its impedance is ___.",["10 Ω","14 Ω","6 Ω","22 Ω"],0,"Z=√(R²+(X_L−X_C)²)=√(8²+6²)=√100=10 Ω."],
- ["A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its power factor is ___.",["0.8","0.6","1.0","0.4"],0,"Net reactance=6 Ω and Z=10 Ω; power factor=R/Z=8/10=0.8."]]),
+ ["A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its power factor is ___.",["0.8","0.6","1.0","0.4"],0,"Net reactance=6 Ω and Z=10 Ω; power factor=R/Z=8/10=0.8."],
+ ["An a.c. supply has a frequency of 50 Hz. Its period is ___.",["0.02 s","0.2 s","2 s","50 s"],0,"T=1/f=1/50=0.02 s."],
+ ["An inductor of 0.1 H is connected to a 50 Hz a.c. supply. Its inductive reactance is approximately ___.",["31.4 Ω","3.14 Ω","314 Ω","15.7 Ω"],0,"X_L=2πfL=2π×50×0.1≈31.4 Ω."],
+ ["A 100 μF capacitor is connected to a 50 Hz a.c. supply. Its capacitive reactance is approximately ___.",["31.8 Ω","3.18 Ω","318 Ω","6.28 Ω"],0,"X_C=1/(2πfC)=1/[2π×50×100×10⁻⁶]≈31.8 Ω."],
+ ["A series RLC circuit has L=0.2 H and C=50 μF. Its resonant frequency is approximately ___.",["50.3 Hz","5.03 Hz","159 Hz","503 Hz"],0,"f₀=1/(2π√LC)=1/[2π√(0.2×50×10⁻⁶)]≈50.3 Hz."]]),
 
 LP('Conduction of electricity through liquids and gases','Conduction of electricity through liquids and gases',[
  ['Electrolysis','Electrolytes conduct by movement of ions; non-electrolytes (sugar, pure water) do not. Faraday’s first law: m = Zit (Z = electrochemical equivalent). Second law: the masses deposited by the same charge are proportional to the chemical equivalents.'],
@@ -392,7 +400,12 @@ LP('Conduction of electricity through liquids and gases','Conduction of electric
  ['Which device uses a gas discharge?',['fluorescent tube','kettle','transformer','electroplating bath'],0,'It glows when ions recombine.'],
  ["During electrolysis, reduction takes place at the ___.",["cathode","anode","electrolyte surface only","salt bridge"],0,"Cations gain electrons at the cathode; reduction is electron gain."],
  ["During electrolysis of molten lead(II) bromide, the product at the cathode is ___.",["lead","bromine","hydrogen","oxygen"],0,"Pb²⁺ ions gain electrons at the cathode: Pb²⁺+2e⁻→Pb."],
- ["During electrolysis of concentrated aqueous sodium chloride using inert electrodes, the gas commonly released at the anode is ___.",["chlorine","hydrogen","oxygen","nitrogen"],0,"Chloride ions are discharged at the anode in concentrated brine, producing chlorine."]]),
+ ["During electrolysis of concentrated aqueous sodium chloride using inert electrodes, the gas commonly released at the anode is ___.",["chlorine","hydrogen","oxygen","nitrogen"],0,"Chloride ions are discharged at the anode in concentrated brine, producing chlorine."],
+ ["A current of 2 A passes through an electrolyte for 10 minutes. The charge transferred is ___.",["1200 C","20 C","200 C","600 C"],0,"Q=It=2×(10×60)=1200 C."],
+ ["A charge of 2400 C deposits 0.72 g of a metal. The electrochemical equivalent of the metal is ___.",["3.0×10⁻⁴ g/C","3.0×10⁻³ g/C","0.30 g/C","1.8×10⁻³ g/C"],0,"Z=m/Q=0.72/2400=0.0003 g/C=3.0×10⁻⁴ g/C."],
+ ["In an electrolytic cell, anions move towards the ___.",["anode","cathode","positive ions","electrolyte centre"],0,"Anions are negatively charged and migrate to the positive anode."],
+ ["The charge needed to deposit one mole of a divalent metal from its ions is ___.",["2F","F/2","F","4F"],0,"M²⁺+2e⁻→M; two moles of electrons are required per mole of metal, so the charge is 2F."],
+ ["In a gas-discharge tube, the glow is mainly associated with ___.",["excited atoms or ions emitting light","electrons becoming protons","neutral gas becoming a metal","the gas freezing"],0,"Collisions excite gas atoms; light is emitted when excited states return to lower energy."]]),
 
 LP('Elementary modern physics','Elementary modern physics',[
  ['Atom and quanta','Models: Thomson (plum pudding), Rutherford (nucleus), Bohr (energy levels). Photon energy E = hf (h = 6.6 × 10⁻³⁴ J s). Photoelectric effect: hf = φ + ½mv²_max; threshold frequency f₀ = φ/h; stopping potential eV_s = ½mv²_max. Thermionic emission releases electrons from a hot metal.'],
