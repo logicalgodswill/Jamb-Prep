@@ -147,6 +147,6 @@ QUESTION EXPANSION — BUILD 2.5.4
 
 USE OF ENGLISH QUESTION EXPANSION — BUILD 2.5.5
 - Added 44 original skill-focused English questions: two to each of 22 English topic lessons. English now has six in-lesson checks per topic (132 total).
-- Across all four subjects, dedicated lesson checks now total 484: Mathematics 91, Physics 117, English 132, Chemistry 144.
-- Automated source audit now requires at least six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 484 overall.
+- Across all four subjects, dedicated lesson checks now total 523: Mathematics 91, Physics 117, English 132, Chemistry 144.
+- Automated source audit now requires at least six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 523 overall.
 - This is still below the user's requested 40–100 questions per topic. It is a staged expansion, not a claim of a complete mastery bank. Academic answer-key review and detailed objective verification remain outstanding.
