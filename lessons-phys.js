@@ -349,6 +349,7 @@ LP('Electrostatics','Electrostatics',[
  ['Work to move 5 C through 20 V ___.',['100 J','4 J','25 J','15 J'],0,'W = qV.'],
  ["If the distance between two point charges is doubled, the electrostatic force becomes ___.",["one-quarter","one-half","twice","four times"],0,"Coulomb force varies inversely as the square of separation."],
  ["Two point charges are separated by distance r. If each charge is doubled and the separation is also doubled, the electrostatic force becomes ___.",["the same","twice as large","four times as large","one quarter"],0,"F∝q₁q₂/r²; numerator ×4 and denominator ×4, so F is unchanged."],
+]),
 
 LP('Capacitors','Capacitors',[
  ['Capacitance','C = Q/V (farad). For parallel plates C = εA/d. Larger area, smaller separation or a dielectric increases C.'],
@@ -373,6 +374,7 @@ LP('Electric cells','Electric cells',[
  ['Four identical cells (r = 2 Ω each) in parallel have internal resistance ___.',['0.5 Ω','8 Ω','2 Ω','6 Ω'],0,'r/n.'],
  ["When identical cells are connected in series aiding, their total e.m.f. is ___.",["the sum of their e.m.f.s","the average e.m.f.","zero","the product of their e.m.f.s"],0,"Series-aiding cell e.m.f.s add."],
  ["Three identical cells each of emf 1.5 V are connected in series aiding. Their total emf is ___.",["4.5 V","1.5 V","3.0 V","0.5 V"],0,"Series-aiding emfs add: 1.5+1.5+1.5=4.5 V."],
+]),
 
 LP('Current electricity','Current electricity',[
  ['Ohm’s law','V = IR. e.m.f. is the energy per unit charge supplied by a cell; p.d. is the energy per unit charge used. Lost volts = Ir. Resistance R = ρL/A, where ρ is the resistivity.'],
@@ -397,6 +399,7 @@ LP('Electrical energy and power','Electrical energy and power',[
  ["A 100 W lamp operates for 2 hours. Energy used is ___.",["0.2 kWh","2 kWh","200 kWh","0.05 kWh"],0,"Energy=0.1 kW×2 h=0.2 kWh."],
  ["A 2 kW heater is used for 3 hours. The electrical energy consumed is ___.",["6 kWh","5 kWh","1.5 kWh","6000 kWh"],0,"Energy=P×t=2 kW×3 h=6 kWh."],
  ["A 100 W lamp operates for 5 hours. Energy consumed is ___.",["0.5 kWh","5 kWh","20 kWh","500 kWh"],0,"100 W=0.1 kW; energy=0.1×5=0.5 kWh."],
+]),
 
 LP('Magnets and magnetic fields','Magnets and magnetic fields',[
  ['Magnets','Natural magnets (lodestone) and artificial magnets (iron, steel, nickel, cobalt). Soft iron is easily magnetised and demagnetised (electromagnet cores); steel retains magnetism (permanent magnets). Methods: stroking, electrical (solenoid); demagnetise by heating, hammering or an a.c. solenoid.'],
@@ -408,6 +411,7 @@ LP('Magnets and magnetic fields','Magnets and magnetic fields',[
  ['The angle between the geographic and magnetic meridians is the angle of ___.',['declination','dip','incidence','deviation'],0,'Declination.'],
  ["Outside a bar magnet, magnetic field lines run from the ___.",["north pole to the south pole","south pole to the north pole","centre to both poles","equator to the poles"],0,"By convention, external field lines emerge from north and enter south."],
  ["A material commonly used for making a permanent magnet should have ___.",["high retentivity and high coercivity","low retentivity and low coercivity","high permeability only","zero coercivity"],0,"A permanent magnet must retain magnetisation and resist demagnetisation."],
+]),
 
 LP('Force on a current-carrying conductor','Force on a current-carrying conductor',[
  ['The force','F = BIL sin θ on a conductor; F = qvB on a moving charge. Direction by Fleming’s left-hand rule: first finger = field, second finger = current, thumb = motion.'],
