@@ -335,7 +335,8 @@ LP('Dispersion of light and electromagnetic spectrum','Dispersion of light and e
  ['Which radiation has the shortest wavelength?',['gamma rays','X-rays','infrared','radio waves'],0,'It has the highest frequency.'],
  ['The primary colours of light are ___.',['red, green, blue','red, yellow, blue','cyan, magenta, yellow','red, green, yellow'],0,'Adding them gives white.'],
  ["Which visible colour has the longest wavelength?",["Red","Violet","Blue","Green"],0,"Red light has the longest wavelength in the visible spectrum."],
- ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."]
+ ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."],
+ ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."],
  ["A prism separates white light into colours because the refractive index of glass ___.",["depends on wavelength","is the same for every wavelength","depends only on intensity","is zero for red light"],0,"Dispersion occurs because different wavelengths travel at different speeds in glass and refract by different amounts."],
  ["A converging lens has focal length 20 cm. Its power is ___.",["+5 D","−5 D","+0.05 D","−0.05 D"],0,"P=1/f in metres=1/0.20=+5 dioptres."]]),
 
@@ -349,7 +350,6 @@ LP('Electrostatics','Electrostatics',[
  ['Work to move 5 C through 20 V ___.',['100 J','4 J','25 J','15 J'],0,'W = qV.'],
  ["If the distance between two point charges is doubled, the electrostatic force becomes ___.",["one-quarter","one-half","twice","four times"],0,"Coulomb force varies inversely as the square of separation."],
  ["Two point charges are separated by distance r. If each charge is doubled and the separation is also doubled, the electrostatic force becomes ___.",["the same","twice as large","four times as large","one quarter"],0,"F∝q₁q₂/r²; numerator ×4 and denominator ×4, so F is unchanged."],
- ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."]]),
 
 LP('Capacitors','Capacitors',[
  ['Capacitance','C = Q/V (farad). For parallel plates C = εA/d. Larger area, smaller separation or a dielectric increases C.'],
@@ -360,7 +360,8 @@ LP('Capacitors','Capacitors',[
  ['2 μF and 3 μF in parallel give ___.',['5 μF','1.2 μF','6 μF','0.83 μF'],0,'They add.'],
  ['The energy stored in 100 μF at 10 V is ___.',['5 × 10⁻³ J','0.1 J','0.5 J','1 J'],0,'½CV².'],
  ["A capacitor stores 6 μC at a potential difference of 3 V. Its capacitance is ___.",["2 μF","18 μF","0.5 μF","9 μF"],0,"C=Q/V=6/3=2 μF."],
- ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."]
+ ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."],
+ ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."],
  ["Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.",["2 μF","9 μF","3 μF","18 μF"],0,"1/C=1/6+1/3=1/2, hence C=2 μF."],
  ["Two charges exert 18 N on each other. If their separation is tripled with charges unchanged, the new force is ___.",["2 N","6 N","54 N","162 N"],0,"Coulomb force varies as 1/r²; 18/3²=2 N."]]),
 
@@ -374,7 +375,6 @@ LP('Electric cells','Electric cells',[
  ['Four identical cells (r = 2 Ω each) in parallel have internal resistance ___.',['0.5 Ω','8 Ω','2 Ω','6 Ω'],0,'r/n.'],
  ["When identical cells are connected in series aiding, their total e.m.f. is ___.",["the sum of their e.m.f.s","the average e.m.f.","zero","the product of their e.m.f.s"],0,"Series-aiding cell e.m.f.s add."],
  ["Three identical cells each of emf 1.5 V are connected in series aiding. Their total emf is ___.",["4.5 V","1.5 V","3.0 V","0.5 V"],0,"Series-aiding emfs add: 1.5+1.5+1.5=4.5 V."],
- ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."]]),
 
 LP('Current electricity','Current electricity',[
  ['Ohm’s law','V = IR. e.m.f. is the energy per unit charge supplied by a cell; p.d. is the energy per unit charge used. Lost volts = Ir. Resistance R = ρL/A, where ρ is the resistivity.'],
@@ -386,6 +386,7 @@ LP('Current electricity','Current electricity',[
  ['A wire is doubled in length with the same area. Its resistance is ___.',['doubled','halved','the same','quadrupled'],0,'R ∝ L.'],
  ["A 12 V battery is connected across a 4 Ω resistor. The current is ___.",["3 A","48 A","0.33 A","8 A"],0,"I=V/R=12/4=3 A."],
  ["A cell has emf 2 V and internal resistance 0.5 Ω. When it supplies 2 A, terminal voltage is ___.",["1 V","2 V","3 V","0.5 V"],0,"V=E−Ir=2−(2×0.5)=1 V."]]),
+ ["A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is ___.",["2 Ω","9 Ω","4.5 Ω","3 Ω"],0,"1/R=1/6+1/3=1/2, so R=2 Ω."],
 
 LP('Electrical energy and power','Electrical energy and power',[
  ['Formulas','Energy W = VIt = I²Rt = V²t/R. Power P = VI = I²R = V²/R. 1 kWh = 3.6 × 10⁶ J. Cost = kWh × price.'],
@@ -397,7 +398,7 @@ LP('Electrical energy and power','Electrical energy and power',[
  ['The fuse is placed in the ___ wire.',['live','neutral','earth','any'],0,'It must cut off the live supply.'],
  ["A 100 W lamp operates for 2 hours. Energy used is ___.",["0.2 kWh","2 kWh","200 kWh","0.05 kWh"],0,"Energy=0.1 kW×2 h=0.2 kWh."],
  ["A 2 kW heater is used for 3 hours. The electrical energy consumed is ___.",["6 kWh","5 kWh","1.5 kWh","6000 kWh"],0,"Energy=P×t=2 kW×3 h=6 kWh."],
- ["A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is ___.",["2 Ω","9 Ω","4.5 Ω","3 Ω"],0,"1/R=1/6+1/3=1/2, so R=2 Ω."]]),
+ ["A 100 W lamp operates for 5 hours. Energy consumed is ___.",["0.5 kWh","5 kWh","20 kWh","500 kWh"],0,"100 W=0.1 kW; energy=0.1×5=0.5 kWh."],
 
 LP('Magnets and magnetic fields','Magnets and magnetic fields',[
  ['Magnets','Natural magnets (lodestone) and artificial magnets (iron, steel, nickel, cobalt). Soft iron is easily magnetised and demagnetised (electromagnet cores); steel retains magnetism (permanent magnets). Methods: stroking, electrical (solenoid); demagnetise by heating, hammering or an a.c. solenoid.'],
@@ -409,7 +410,6 @@ LP('Magnets and magnetic fields','Magnets and magnetic fields',[
  ['The angle between the geographic and magnetic meridians is the angle of ___.',['declination','dip','incidence','deviation'],0,'Declination.'],
  ["Outside a bar magnet, magnetic field lines run from the ___.",["north pole to the south pole","south pole to the north pole","centre to both poles","equator to the poles"],0,"By convention, external field lines emerge from north and enter south."],
  ["A material commonly used for making a permanent magnet should have ___.",["high retentivity and high coercivity","low retentivity and low coercivity","high permeability only","zero coercivity"],0,"A permanent magnet must retain magnetisation and resist demagnetisation."],
- ["A 100 W lamp operates for 5 hours. Energy consumed is ___.",["0.5 kWh","5 kWh","20 kWh","500 kWh"],0,"100 W=0.1 kW; energy=0.1×5=0.5 kWh."]]),
 
 LP('Force on a current-carrying conductor','Force on a current-carrying conductor',[
  ['The force','F = BIL sin θ on a conductor; F = qvB on a moving charge. Direction by Fleming’s left-hand rule: first finger = field, second finger = current, thumb = motion.'],
