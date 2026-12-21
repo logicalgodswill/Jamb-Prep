@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.4.9
+App build under audit: 2.5.4
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -136,3 +136,10 @@ PHYSICS QUESTION EXPANSION — BUILD 2.5.1
 - Added one new original application question to each of the 39 Physics topic lessons, taking Physics lesson checks from 78 to 117.
 - Across all four subjects, dedicated lesson checks rise from 307 to 346. The audit threshold is raised to 340.
 - These are additional reinforcement questions, not 40–100-question mastery banks. Correct-answer review, full objective-level mapping and more questions per topic remain outstanding.
+
+
+QUESTION EXPANSION — BUILD 2.5.4
+- Chemistry: added two original practice checks to each of 24 Chemistry topic lessons; each now has six checks (144 total across Chemistry lessons).
+- Total dedicated lesson checks across all four subjects: 440 (subject to final CI verification).
+- Audit gate now requires at least six checks in each Chemistry lesson and four in each English lesson, plus at least 440 total dedicated lesson checks.
+- These remain starter lesson checks, not the requested 40–100-question-per-topic banks. Objective-level syllabus validation and academic review remain mandatory.
