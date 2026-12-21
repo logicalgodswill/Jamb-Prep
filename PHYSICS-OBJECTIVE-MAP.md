@@ -137,3 +137,11 @@ The distinction matters: matching all 39 syllabus topic titles is not the same a
 - Added 13 checks. Physics now has 291 checks across 39 lesson objects.
 - Source-level validation: all 291 question rows parsed; four distinct options, valid answer index and non-empty explanation per row; zero exact duplicate stems or structural errors. This does not certify independent academic review or full syllabus coverage.
 - Remaining: objective-level syllabus traceability, diagrams/graphs and practical coverage where required, wider gaps in other topics, independent answer-key review and Android runtime tests.
+
+
+## Session 22 — simple harmonic motion and force equilibrium (21 December 2026)
+- Motion: expanded teaching on SHM displacement/acceleration, angular frequency, maximum speed and acceleration, energy, simple-pendulum period and mass-spring period; clarified angular motion and contact versus field forces. Added five checks spanning spring-period calculation, pendulum period, maximum SHM speed, acceleration at the extremes and force classification. Motion now has 18 checks.
+- Equilibrium of forces: expanded three-force equilibrium, Lami's theorem conditions, closed force triangles/polygons, couples/torque and stability. Added four checks on couple moment, a 5-12-13 force triangle, polygon closure and stability. Topic now has 11 checks.
+- Added nine checks. Physics now has 300 checks across 39 lesson objects.
+- Structural validation: all 300 rows parse; each has four distinct options, a valid answer index and a non-empty explanation; zero exact duplicate stems or structural errors. This is not independent academic certification or complete objective traceability.
+- Remaining: objective-by-objective syllabus mapping, diagrams/graphs/practical tasks where needed, remaining topic gaps, independent answer-key audit and Android runtime validation.
