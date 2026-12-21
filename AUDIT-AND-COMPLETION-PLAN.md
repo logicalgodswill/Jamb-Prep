@@ -159,3 +159,9 @@ MATHEMATICS QUESTION EXPANSION — BUILD 2.5.0
 - Mathematics lessons now contain 3–5 checks depending on topic; the overall lesson-check inventory rises from 285 to 307, subject to CI verification.
 - These additions are a first targeted expansion, not the planned 40–100 distinct, academically reviewed questions per topic. The new items still require expert content review and full syllabus-objective mapping.
 - App version, visible footer, backup metadata and service-worker cache were advanced to 2.5.0; audit minimum raised to 300 lesson checks.
+
+
+PHYSICS QUESTION EXPANSION — BUILD 2.5.1
+- Added one new original application question to each of the 39 Physics topic lessons, taking Physics lesson checks from 78 to 117.
+- Across all four subjects, dedicated lesson checks rise from 307 to 346. The audit threshold is raised to 340.
+- These are additional reinforcement questions, not 40–100-question mastery banks. Correct-answer review, full objective-level mapping and more questions per topic remain outstanding.
