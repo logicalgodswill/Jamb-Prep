@@ -228,6 +228,7 @@ const lessonPracticeRows = [
   ...data.LESSONS_CHEM_ENG.Chemistry
 ].reduce((n, lesson) => n + ((lesson.questions || []).length), 0);
 check(app.includes('const LESSON_BANK=[]'), 'Topic lesson checks are not added to the practice bank');
+check(app.includes('existingPracticeStems.has(stemKey)'), 'Lesson practice items are not deduplicated against existing practice items');
 check(app.includes('practiceBank=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)'), 'Practice bank assembly omits lesson checks');
 const versionText = read('VERSION.txt');
 const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
