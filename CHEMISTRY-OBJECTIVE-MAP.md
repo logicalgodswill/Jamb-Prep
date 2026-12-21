@@ -3,14 +3,14 @@
 **Official source:** JAMB IBASS, *Chemistry* syllabus PDF  
 https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf  
 **Retrieved:** 21 December 2026  
-**App build reviewed:** 2.4.9  
+**App build reviewed:** 2.5.2  
 **Lesson module:** `lessons-chem-eng.js`
 
 ## Verification status
 
 The official IBASS PDF is indexed by the web reader and its extracted pages were reviewed for this inventory. The official Chemistry syllabus is organised into 17 broad numbered topics. The app has 24 Chemistry lesson units: some broad official topics are intentionally split into smaller teaching units (for example, atomic structure, periodicity and bonding are separate lessons).
 
-The existence of a mapped lesson is not proof that every detailed official objective is taught or assessed. The objective areas below are a checklist for the next academic review. Each item must be individually marked **covered**, **partial** or **missing** against the lesson body, worked example and assessment. Chemistry currently has three in-lesson checks per lesson, but these are not a 40–100-question mastery bank.
+The existence of a mapped lesson is not proof that every detailed official objective is taught or assessed. The objective areas below are a checklist for the next academic review. Each item must be individually marked **covered**, **partial** or **missing** against the lesson body, worked example and assessment. Chemistry now has four in-lesson checks per lesson (96 checks across 24 lesson units). One new syllabus-focused check was added to every Chemistry lesson in build 2.5.2. These checks are a starter assessment layer, not a 40–100-question mastery bank; detailed objective-by-objective teaching and assessment verification remains outstanding.
 
 ## Official objective inventory and app route
 
