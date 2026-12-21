@@ -227,7 +227,7 @@ L('Loci','Loci',[
  ['The locus of points 4 cm from a fixed point O is ___.',['a circle of radius 4 cm','a line 4 cm long','a square','two lines'],0,'Constant distance gives a circle.'],
  ['Points equidistant from two intersecting lines lie on ___.',['their angle bisectors','a circle','a parallel','the lines themselves'],0,'The bisector of the angle between them.'],
  ["The locus of points at most 5 cm from O is ___.",["the closed circular region of radius 5 cm centred at O","the circumference only","a straight line","the perpendicular bisector"],0,"A distance not exceeding 5 cm includes the disk."],
- ["Points equidistant from two intersecting lines lie on ___.",["their angle bisectors","a circle","a perpendicular bisector","parallel lines"],0,"The angle bisectors are equidistant from both lines."],
+ ["The locus of points exactly 3 cm from a long straight line consists of ___.",["two parallel lines, each 3 cm from the given line","one circle","the perpendicular bisector of the line","the given line only"],0,"At a fixed perpendicular distance from a straight line, the locus is a parallel line on each side."],
  ["The locus of points equidistant from two fixed points A and B is the:",["perpendicular bisector of AB","angle bisector of A","circle with centre A","line parallel to AB"],0,"Every point on the perpendicular bisector has equal distances to A and B."]]),
 
 L('Coordinate geometry','Coordinate geometry',[
@@ -270,12 +270,17 @@ L('Differentiation','Differentiation',[
  ['The idea','The derivative dy/dx is the gradient of the curve and the rate of change of y with respect to x. It comes from the limit of (f(x + h) − f(x))/h as h → 0.'],
  ['Rules','d/dx (axⁿ) = naxⁿ⁻¹; the derivative of a constant is 0; differentiate sums term by term. d/dx (sin x) = cos x; d/dx (cos x) = −sin x; d/dx (tan x) = sec² x. Chain rule: d/dx (ax + b)ⁿ = na(ax + b)ⁿ⁻¹. Product and quotient rules are also used.'],
  ['Gradients and tangents','The gradient at x = a is f′(a). The tangent at (a, f(a)) is y − f(a) = f′(a)(x − a). The normal has gradient −1/f′(a).'],
- ['Limits','To find a limit such as (x² − 4)/(x − 2) as x → 2, factorise and cancel: (x + 2), giving 4.']
-],'y = 3x⁴ − 2x² + 5: dy/dx = 12x³ − 4x. At x = 1 the gradient is 8.',[
+ ['Limits','A limit describes the value approached, not necessarily the value at the point. For a removable 0/0 form, factorise and cancel a common factor before substituting. Example: (x²−4)/(x−2)=(x+2) for x≠2, so the limit as x→2 is 4. If a difference of roots appears, multiply by the conjugate: (√(x+1)−1)/x × (√(x+1)+1)/(√(x+1)+1)=1/(√(x+1)+1), so the limit as x→0 is 1/2.'],
+ ['Trigonometric differentiation','Angles are measured in radians in these derivative rules: d(sin x)/dx=cos x; d(cos x)/dx=−sin x; d(tan x)/dx=sec²x. Apply the chain rule to an inner function: d[sin(g(x))]/dx=g′(x)cos(g(x)); d[tan(g(x))]/dx=g′(x)sec²(g(x)).'],
+ ['Limit and derivative connection','The derivative at x=a is f′(a)=lim(h→0)[f(a+h)−f(a)]/h, when the limit exists. This is the gradient of the tangent and the instantaneous rate of change.']
+],'For y=3x⁴−2x²+5, dy/dx=12x³−4x. At x=1 the gradient is 8. For y=sin(3x)+2cos x, dy/dx=3cos(3x)−2sin x.',[
  ['Differentiate y = 4x³ − 5x.',['12x² − 5','12x² − 5x','4x² − 5','12x³ − 5'],0,'Power rule.'],
  ['Differentiate y = (3x − 1)².',['6(3x − 1)','2(3x − 1)','3(3x − 1)²','6x − 1'],0,'Chain rule: 2 × 3 × (3x − 1).'],
- ['Find the limit of (x² − 9)/(x − 3) as x → 3.',['6','0','3','9'],0,'x + 3.'],
- ["Differentiate y=3x⁴−2x²+5 with respect to x.",["12x³−4x","12x³−2x","3x³−4x","12x⁴−4x"],0,"Apply the power rule term by term; the constant differentiates to zero."]]),
+ ['Find the limit of (x² − 9)/(x − 3) as x → 3.',['6','0','3','9'],0,'Factorise to (x−3)(x+3), cancel x−3, then substitute x=3.'],
+ ["Differentiate y=3x⁴−2x²+5 with respect to x.",["12x³−4x","12x³−2x","3x³−4x","12x⁴−4x"],0,"Apply the power rule term by term; the constant differentiates to zero."],
+ ["Differentiate y=sin(3x)+2cos x.",["3cos(3x)−2sin x","cos(3x)−2sin x","3cos(3x)+2sin x","3sin(3x)−2cos x"],0,"Use the chain rule on sin(3x), and d(cos x)/dx=−sin x."],
+ ["Differentiate y=tan(2x).",["2sec²(2x)","sec²(2x)","2tan(2x)","−2sec²(2x)"],0,"Chain rule: derivative of 2x is 2, multiplied by sec²(2x)."],
+ ["Evaluate lim(x→0) [√(x+1)−1]/x.",["1/2","1","0","2"],0,"Multiply by the conjugate to obtain 1/(√(x+1)+1), then substitute x=0."],
 
 L('Application of differentiation','Application of differentiation',[
  ['Rate of change','If s is displacement, velocity v = ds/dt and acceleration a = dv/dt. For area A = πr², dA/dr = 2πr, so dA/dt = 2πr × dr/dt (chain rule).'],
@@ -288,7 +293,7 @@ L('Application of differentiation','Application of differentiation',[
  ['y = −x² + 4x. The turning point is a ___.',['maximum','minimum','point of inflexion','zero'],0,'Second derivative is −2.'],
  ["For y=x³−3x, which stationary point is a minimum?",["(1,−2)","(−1,2)","(1,2)","(−1,−2)"],0,"y′=0 at ±1; y″=6x is positive at x=1."],
  ["A rectangle has perimeter 40 cm. Which dimensions give the greatest area?",["10 cm by 10 cm","8 cm by 12 cm","5 cm by 15 cm","6 cm by 14 cm"],0,"For fixed perimeter, a square has the greatest area."],
- ["A rectangle has perimeter 40 cm. What dimensions give its maximum area?",["10 cm by 10 cm","8 cm by 12 cm","5 cm by 15 cm","9 cm by 11 cm"],0,"For a fixed perimeter, a rectangle has maximum area when it is a square; each side is 10 cm."]]),
+ ["The radius of a circle increases at 2 cm/s. Find dA/dt when r=5 cm.",["20π cm²/s","10π cm²/s","5π cm²/s","40π cm²/s"],0,"A=πr², so dA/dt=2πr(dr/dt)=2π×5×2=20π cm²/s."]]),
 
 L('Integration','Integration',[
  ['Reverse of differentiation','∫ axⁿ dx = a xⁿ⁺¹/(n + 1) + c (n ≠ −1). ∫ cos x dx = sin x + c; ∫ sin x dx = −cos x + c. Always add + c for an indefinite integral.'],
