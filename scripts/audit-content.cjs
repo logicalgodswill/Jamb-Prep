@@ -1,0 +1,157 @@
+#!/usr/bin/env node
+'use strict';
+// Dependency-free source audit for the JAMB 350+ PWA.
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const root = path.resolve(__dirname, '..');
+const errors = [];
+const warnings = [];
+const check = (ok, message) => { if (!ok) errors.push(message); };
+const read = file => fs.readFileSync(path.join(root, file), 'utf8');
+const files = [
+  'official.js', 'more.js', 'gen-math.js', 'gen-phys.js',
+  'lessons-math.js', 'lessons-phys.js'
+];
+const context = vm.createContext({});
+for (const file of files) vm.runInContext(read(file), context, { filename: file });
+
+const data = vm.runInContext(`({
+  OFFICIAL_SYLLABUS, ENGLISH_STRUCTURE, ENGLISH_PASSAGE_ITEMS, CLOZE_ITEMS,
+  ENGLISH_ITEMS, MATH_ITEMS, PHYSICS_ITEMS, CHEM_ITEMS, MORE_ITEMS,
+  LESSONS_MATHS, LESSONS_PHYSICS, buildGeneratedMaths, buildGeneratedPhysics
+})`, context);
+
+const syllabusTopics = new Set();
+let syllabusTopicCount = 0;
+for (const [subject, sections] of Object.entries(data.OFFICIAL_SYLLABUS)) {
+  for (const [section, topics] of sections) {
+    for (const topic of topics) {
+      syllabusTopicCount++;
+      syllabusTopics.add(topic);
+    }
+  }
+}
+check(syllabusTopicCount === 109, `Expected 109 roadmap topics; found ${syllabusTopicCount}`);
+
+function validateRows(name, rows, shape = 'standard') {
+  let bad = 0;
+  rows.forEach((row, index) => {
+    let valid = Array.isArray(row);
+    if (shape === 'standard') {
+      valid = valid && row.length >= 5 &&
+        typeof row[0] === 'string' && typeof row[1] === 'string' &&
+        typeof row[2] === 'string' && Array.isArray(row[3]) &&
+        row[3].length === 3 && typeof row[4] === 'string' &&
+        new Set([row[2], ...row[3]].map(String)).size === 4 &&
+        row[1].trim().length > 0 && row[4].trim().length > 0;
+    } else if (shape === 'passage') {
+      valid = valid && row.length === 6 && row.every(x => typeof x === 'string') &&
+        Array.isArray(row[4]) === false;
+      // Passage rows: topic, passage, question, answer, three distractors, explanation.
+      valid = valid && typeof row[4] === 'object' && Array.isArray(row[4]) &&
+        row[4].length === 3 && new Set([row[3], ...row[4]]).size === 4;
+    } else if (shape === 'cloze') {
+      valid = valid && row.length === 3 && typeof row[0] === 'string' &&
+        Array.isArray(row[1]) && row[1].length === 3 && typeof row[2] === 'string' &&
+        new Set([row[0], ...row[1]]).size === 4;
+    }
+    if (!valid) { bad++; errors.push(`${name}[${index}] has invalid structure/options`); }
+  });
+  return { count: rows.length, invalid: bad };
+}
+
+const primary = {
+  English: validateRows('ENGLISH_ITEMS', data.ENGLISH_ITEMS),
+  Mathematics: validateRows('MATH_ITEMS', data.MATH_ITEMS),
+  Physics: validateRows('PHYSICS_ITEMS', data.PHYSICS_ITEMS),
+  Chemistry: validateRows('CHEM_ITEMS', data.CHEM_ITEMS)
+};
+const passage = validateRows('ENGLISH_PASSAGE_ITEMS', data.ENGLISH_PASSAGE_ITEMS, 'passage');
+const cloze = validateRows('CLOZE_ITEMS', data.CLOZE_ITEMS, 'cloze');
+const supplementary = {};
+for (const [subject, rows] of Object.entries(data.MORE_ITEMS)) {
+  supplementary[subject] = validateRows(`MORE_ITEMS.${subject}`, rows);
+}
+
+function validateGenerated(name, rows) {
+  const seen = new Set();
+  rows.forEach((item, i) => {
+    const options = [item.c, ...(item.w || [])].map(String);
+    if (!item.q || !item.topic || typeof item.e !== 'string' ||
+        options.length !== 4 || new Set(options).size !== 4) {
+      errors.push(`${name} generated item ${i} has invalid question/options/explanation`);
+    }
+    const key = item.topic + '|' + item.q;
+    if (seen.has(key)) errors.push(`${name} contains duplicate stem: ${item.q}`);
+    seen.add(key);
+    if (!syllabusTopics.has(item.topic)) warnings.push(`${name} topic not found in roadmap: ${item.topic}`);
+  });
+  return rows.length;
+}
+
+const generatedMaths = data.buildGeneratedMaths(60);
+const generatedPhysics = data.buildGeneratedPhysics(60);
+const generated = {
+  Mathematics: validateGenerated('Mathematics', generatedMaths),
+  Physics: validateGenerated('Physics', generatedPhysics)
+};
+check(generated.Mathematics === 1380, `Expected 1,380 generated Mathematics items; found ${generated.Mathematics}`);
+check(generated.Physics >= 2000, `Expected at least 2,000 generated Physics items; found ${generated.Physics}`);
+
+const lessonCounts = {
+  Mathematics: data.LESSONS_MATHS.length,
+  Physics: data.LESSONS_PHYSICS.length
+};
+check(lessonCounts.Mathematics === 23, `Expected 23 Mathematics topic lessons; found ${lessonCounts.Mathematics}`);
+check(lessonCounts.Physics === 39, `Expected 39 Physics topic lessons; found ${lessonCounts.Physics}`);
+for (const [subject, lessons] of Object.entries({
+  Mathematics: data.LESSONS_MATHS, Physics: data.LESSONS_PHYSICS
+})) {
+  for (const lesson of lessons) {
+    if (!syllabusTopics.has(lesson.topic)) warnings.push(`${subject} lesson topic not in roadmap: ${lesson.topic}`);
+  }
+}
+
+const versionText = read('VERSION.txt');
+const version = (versionText.match(/Version:\\s*([0-9.]+)/) || [])[1];
+const html = read('index.html');
+const sw = read('sw.js');
+const app = read('app.js');
+const manifest = JSON.parse(read('manifest.webmanifest'));
+check(!!version, 'VERSION.txt has no version identifier');
+check(html.includes(`Version ${version}`), 'index.html footer version does not match VERSION.txt');
+check(sw.includes(`jamb350-v${version}`), 'Service-worker cache name does not match VERSION.txt');
+check(app.includes(`version:'${version}'`), 'Progress-backup metadata version does not match VERSION.txt');
+
+for (const icon of manifest.icons || []) {
+  check(fs.existsSync(path.join(root, icon.src)), `Manifest icon is missing: ${icon.src}`);
+}
+for (const match of html.matchAll(/<script\\s+src="([^"]+)"/g)) {
+  check(fs.existsSync(path.join(root, match[1])), `HTML script asset is missing: ${match[1]}`);
+}
+const coreMatch = sw.match(/const CORE=\\[([\\s\\S]*?)\\];/);
+if (!coreMatch) errors.push('Service worker CORE asset list could not be parsed');
+else {
+  for (const match of coreMatch[1].matchAll(/'([^']+)'/g)) {
+    const asset = match[1].replace(/^\\.\\//, '');
+    check(fs.existsSync(path.join(root, asset)), `Service-worker core asset is missing: ${asset}`);
+  }
+}
+
+const totalSupplementary = Object.values(supplementary).reduce((n, x) => n + x.count, 0);
+const report = {
+  version,
+  roadmapTopics: syllabusTopicCount,
+  primaryQuestionRows: primary,
+  englishPassageRows: passage.count,
+  clozeRows: cloze.count,
+  supplementaryPracticeRows: totalSupplementary,
+  generatedPracticeRows: generated,
+  topicLessons: lessonCounts,
+  warnings: warnings.slice(0, 30),
+  errors
+};
+console.log(JSON.stringify(report, null, 2));
+if (errors.length) process.exit(1);
