@@ -402,3 +402,12 @@ SESSION 14 — MATHEMATICS IBASS RECONCILIATION AND ASSESSMENT REMEDIATION — 2
 - Lesson-source commit: 7d8db472ebc16c5defab03c8df7d9c3d6f6516e1. Objective-map commits: ed89a442ed9e3960342fd74a82f17c0c33609804 and the coverage-total correction recorded in the following commit.
 - Current Mathematics audit verdict: PARTIAL. Two topics are covered at teaching-route level (Loci; Application of Differentiation); 21 remain partial. The 40–100 independently reviewed questions-per-topic target, plotted graph/diagram assessment and full academic answer-key review remain outstanding.
 - Official Mathematics syllabus PDF: https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf
+
+
+SESSION 15 — PHYSICS MEASUREMENT, VECTOR AND EQUILIBRIUM REMEDIATION — 21 DECEMBER 2026
+- Added two Measurement checks: positive micrometer zero-error correction and percentage uncertainty.
+- Added two Scalars and vectors checks: vertical component resolution and direction from perpendicular components.
+- Added two Equilibrium checks: a 6–8–10 force-triangle application and Lami’s-theorem angle interpretation. A full numerical Lami problem and graphical force construction remain open.
+- Physics now contains 39 lessons and 214 in-lesson checks. Validation: all checks have four distinct options, valid answer indices and non-empty explanations; zero exact duplicate stems and zero structural errors.
+- Lesson-source commit: 5a2691c80faa6912e12383df19dc6c93714519ea. Physics objective-map commit: 4d283a2a3121396e01527de02032866e2a88a988.
+- Physics verdict remains PARTIAL (3 covered, 36 partial). This remediation does not close the practical measurement or graphical vector/equilibrium objectives and is not an independent academic answer-key certification.
