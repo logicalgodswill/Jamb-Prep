@@ -1,4 +1,4 @@
-const CACHE_NAME='jamb350-v2.4.7';
+const CACHE_NAME='jamb350-v2.4.8';
 const CORE=['./','./index.html','./styles.css','./official.js','./more.js','./lessons-math.js','./gen-math.js','./lessons-phys.js','./gen-phys.js','./lessons-chem-eng.js','./app.js','./calc.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 // Install is tolerant: one missing file no longer blocks the whole offline cache (cache.addAll fails on a single 404).
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);
