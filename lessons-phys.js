@@ -16,7 +16,9 @@ LP('Measurements and units','Measurements and units',[
  ["A vernier reading is 2.36 cm and its zero error is +0.04 cm. The corrected reading is ___.",["2.32 cm","2.40 cm","2.36 cm","2.30 cm"],0,"A positive zero error is subtracted: 2.36 − 0.04 = 2.32 cm."],
  ["A car travels 150 m in 10 s. Its average speed is ___.",["15 m/s","10 m/s","1500 m/s","0.067 m/s"],0,"Average speed=distance/time=150/10=15 m/s."],
  ["A student walks 3 m east and then 4 m west. The magnitude of the displacement is ___.",["1 m","7 m","4 m","3 m"],0,"Taking east as positive, displacement=+3−4=−1 m; magnitude=1 m."],
- ["A position-time graph is a straight line rising uniformly with time. Its gradient represents ___.",["constant velocity","constant acceleration","distance travelled","momentum"],0,"The gradient of a position-time graph is velocity; a constant gradient means constant velocity."]]),
+ ["A position-time graph is a straight line rising uniformly with time. Its gradient represents ___.",["constant velocity","constant acceleration","distance travelled","momentum"],0,"The gradient of a position-time graph is velocity; a constant gradient means constant velocity.",
+ ['A micrometer screw gauge has a positive zero error of 0.03 mm. It reads 5.68 mm for a wire. What is the corrected diameter?',['5.65 mm','5.71 mm','5.68 mm','5.03 mm'],0,'For a positive zero error, subtract the error: 5.68−0.03=5.65 mm.'],
+ ['A length is measured as (20.0 ± 0.2) cm. What is the percentage uncertainty?',['1%','0.1%','2%','10%'],0,'Percentage uncertainty=(0.2/20.0)×100=1%.']]]),
 
 LP('Scalars and vectors','Scalars and vectors',[
  ['Definitions','A scalar has magnitude only (mass, speed, time, energy, work). A vector has magnitude and direction (displacement, velocity, acceleration, force, momentum).'],
@@ -30,7 +32,9 @@ LP('Scalars and vectors','Scalars and vectors',[
  ["Two forces of 10 N and 10 N act at 120° to each other. Their resultant magnitude is ___.",["10 N","17.3 N","20 N","0 N"],0,"R²=10²+10²+2(10)(10)cos120°=100, so R=10 N."],
  ["A vector of magnitude 10 N makes 30° with the horizontal. Its vertical component is ___.",["5 N","8.66 N","10 N","20 N"],0,"Vertical component=10 sin30°=5 N."],
  ["Two forces of 12 N east and 5 N west act on an object. The resultant is ___.",["7 N east","17 N east","7 N west","17 N west"],0,"Choose east as positive: 12−5=7 N east."],
- ["A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.",["5 m/s","7 m/s","1 m/s","12 m/s"],0,"The velocities are perpendicular: v=√(4²+3²)=5 m/s."]]),
+ ["A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.",["5 m/s","7 m/s","1 m/s","12 m/s"],0,"The velocities are perpendicular: v=√(4²+3²)=5 m/s.",
+ ['A 10 N force acts at 30° above the horizontal. What is its vertical component?',['5 N','5√3 N','10√3 N','8.66 N'],0,'Vertical component=10 sin30°=5 N.'],
+ ['A vector has components 6 units east and 8 units north. What is its direction north of east?',['53.1°','36.9°','45°','60°'],0,'tanθ=8/6, so θ≈53.1° north of east.']]]),
 
 LP('Motion','Motion',[
  ['Linear motion','v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Use g = 10 m/s² downwards for free fall. Gradient of a distance–time graph is speed; gradient of a displacement–time (position–time) graph is velocity; gradient of a velocity–time graph is acceleration; signed area under a velocity–time graph is displacement (total area by magnitude gives distance).'],
@@ -75,7 +79,9 @@ LP('Equilibrium of forces','Equilibrium of forces',[
  ['A cone standing on its point is in ___ equilibrium.',['unstable','stable','neutral','no'],0,'Any tilt lowers the centre of gravity.'],
  ["Two perpendicular forces of 3 N and 4 N act at a point. Their resultant is ___.",["5 N","7 N","12 N","1 N"],0,"R=√(3²+4²)=5 N."],
  ["A uniform beam is in equilibrium under three vertical forces. If 40 N acts upward and 15 N downward, the other downward force is ___.",["25 N","55 N","15 N","40 N"],0,"For zero resultant force, total upward force equals downward force: 40=15+F."],
- ["Three coplanar forces keep a particle in equilibrium. Their vector sum is ___.",["zero","equal to the largest force","always vertical","always horizontal"],0,"Equilibrium requires zero resultant force."]]),
+ ["Three coplanar forces keep a particle in equilibrium. Their vector sum is ___.",["zero","equal to the largest force","always vertical","always horizontal"],0,"Equilibrium requires zero resultant force.",
+ ['Three forces of 6 N, 8 N and 10 N keep a particle in equilibrium. The angle opposite the 10 N force in the force triangle is ___.',['90°','60°','45°','120°'],0,'The 6-8-10 force triangle is right-angled because 6²+8²=10².'],
+ ['In Lami’s theorem, each force is divided by the sine of the angle ___.',['between the other two forces','between that force and the horizontal','between that force and the vertical','between that force and the resultant'],0,'Each force is opposite the angle between the other two forces: F₁/sinα=F₂/sinβ=F₃/sinγ.']]]),
 
 LP('Work, energy and power','Work, energy and power',[
  ['Definitions','Work = force × distance in the direction of the force (joule). Energy is the capacity to do work. Power = work ÷ time (watt); also P = Fv. 1 kWh = 3.6 × 10⁶ J.'],
