@@ -98,3 +98,10 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Strengthened the source audit to check authored-bank duplicate stems, blank/repeated answer options, explanations, and lesson question option/key structure across all subjects. These are structural checks only; they cannot establish that a keyed answer is academically correct.
 - The official IBASS English objectives include passage main points, implied meanings, grammatical functions, writer intention/mood/attitude, and synthesis; the app roadmap still needs an explicit objective-level mapping to demonstrate coverage. Prescribed reading-text assessment remains external self-study at the user's request.
 - Current Mathematics syllabus PDF verification and complete objective-level mapping remain blockers. Do not call this a complete release.
+
+
+## Progress update — build 2.4.5
+- Expanded Chemistry from 12 to 24 dedicated topic lessons, covering all 24 roadmap entries. Each new lesson includes explanatory sections, a worked example and three practice checks.
+- Chemistry's 24 roadmap entries now have matching dedicated lessons by topic label; this does not yet prove every detailed IBASS objective is taught or assessed.
+- Total guided lessons are now 125: 24 foundation/bridge, 23 Mathematics, 39 Physics, 15 English and 24 Chemistry.
+- Remaining high-priority work: verify Mathematics against the current official IBASS PDF; complete the detailed objective-to-lesson-to-question matrix for all subjects; audit all answer keys; expand quality-reviewed topic mastery banks; and run CBT/PWA browser regression tests.
