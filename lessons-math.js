@@ -322,7 +322,7 @@ L('Representation of data','Representation of data',[
  ['Bar charts and histograms','Bar charts have gaps and height = frequency. Histograms use continuous classes with no gaps; for unequal widths use frequency density = frequency ÷ class width.'],
  ['Pie charts','Angle for a category = frequency/total × 360°. To read a pie chart: frequency = angle/360° × total.'],
  ['Reading graphs','Always read the scale and labels first; check units and scales. In a histogram with unequal class widths, compare frequency densities (frequency divided by class width), not raw frequencies. Bar area represents frequency.'],
- ['Worked histogram interpretation','Classes 0-10, 10-20 and 20-40 have frequencies 12, 18 and 20. Widths are 10, 10 and 20, so frequency densities are 1.2, 1.8 and 1.0. The second class has the tallest bar, but the last class has the greatest frequency.'],
+ ['Worked histogram interpretation','Classes 0-10, 10-20 and 20-40 have frequencies 12, 18 and 20. Widths are 10, 10 and 20, so frequency densities are 1.2, 1.8 and 1.0. The second class has the tallest bar, but the last class has the greatest frequency. This distinction matters because bar height is density while bar area represents frequency.'],
  ['Grouped median and modal class','For grouped data, estimate median = L + [(N/2 - cf)/f]h, where L is the lower class boundary of the median class, cf is cumulative frequency before it, f is its frequency and h is class width. The modal class has the greatest frequency (or greatest frequency density for unequal widths). For equal-width classes, estimated mode = L + [(f1-f0)/(2f1-f0-f2)]h.']
 ],'Frequencies 10, 20, 30 and 40 total 100: the third sector is 30/100 × 360° = 108°. Histogram: classes 0-10, 10-20, 20-40 with frequencies 12,18,20 have densities 1.2,1.8,1.0. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median class 10-20; estimate =10+[(10-5)/9]×10=15.56.',[
  ['In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.',['120','90','360','60'],0,'30 × 360/90.'],
@@ -331,6 +331,7 @@ L('Representation of data','Representation of data',[
  ["A histogram class has width 6 and frequency 24. Find its frequency density.",["4","6","18","144"],0,"Frequency density=24/6=4."],
  ["A 72° pie-chart sector represents a category in a group of 250. Find the frequency.",["50","72","100","25"],0,"72/360×250=50."],
  ["A histogram class has frequency 18 and width 6. Find its frequency density.",["3","6","12","108"],0,"Frequency density=18/6=3."],
+ ["Histogram classes 0–10, 10–20 and 20–40 have frequencies 12, 18 and 20. Which class has the greatest frequency?",["20–40","10–20","0–10","All are equal"],0,"The last class has frequency 20, the greatest, although the 10–20 class has the greatest frequency density and tallest bar."],
  ["The mean of 4, 6, 8, 10 and x is 8. Find x.",["12","10","8","14"],0,"Total required=5×8=40; known sum=28; x=12."]]),
 
 L('Measures of location','Measures of location',[
@@ -340,6 +341,7 @@ L('Measures of location','Measures of location',[
  ['Using the mean','If the mean of n numbers is m, their total is nm. When a new value is added, the new total = old total + value and the new mean = new total ÷ (n + 1).'],
  ['Grouped mean — worked method','For grouped data, use each class midpoint as the representative value. Example: classes 0–10, 10–20, 20–30 with frequencies 2, 3, 5 have midpoints 5, 15, 25. Then Σfx=2(5)+3(15)+5(25)=180 and Σf=10, so estimated mean=18. This is an estimate because individual observations are not known.'],
  ['Ogive reading — quartiles and interquartile range','For total frequency N, read Q1 at cumulative frequency N/4 and Q3 at 3N/4 on a cumulative-frequency curve. The interquartile range is Q3−Q1. If a required cumulative frequency falls between plotted points, interpolate along the relevant straight segment; state that the result is an estimate.'],
+ ['Ogive coordinate-reading example','Suppose an ogive passes through (0,0), (10,5), (20,14) and (30,20), where each pair is (upper class boundary, cumulative frequency). There are N=20 observations. Q1 is read at CF=5, giving about 10; the median is read at CF=10. Interpolating between (10,5) and (20,14): x=10+[(10−5)/(14−5)]×10≈15.56. Q3 is read at CF=15, between (20,14) and (30,20): x≈21.67. These are graphical estimates; actual plotted curves may require reading from the scale.'],
  ['Grouped mode — worked calculation','For equal-width classes 0–10, 10–20, 20–30 with frequencies 4, 10, 6, the modal class is 10–20. Here L=10, h=10, f1=10, f0=4 and f2=6. Estimated mode =10+[(10−4)/(2×10−4−6)]×10=10+(6/10)×10=16. The result is an estimate because the raw observations are not available.']
 ],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median≈10+[(10-5)/9]×10=15.56. On an ogive, read median at N/2 and quartiles at N/4 and 3N/4.',[
  ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
@@ -351,7 +353,8 @@ L('Measures of location','Measures of location',[
  ["Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 3 and 5. Estimate the mean.",["18","15","20","16"],0,"Midpoints are 5,15,25; Σfx=10+45+125=180 and Σf=10, so mean=18."],
  ["An ogive represents 80 observations. At what cumulative frequency is the upper quartile read?",["60","20","40","80"],0,"Q3 is at 3N/4=3×80/4=60."],
  ["The lower and upper quartiles are 12 and 27. Find the interquartile range.",["15","39","9","2.25"],0,"IQR=Q3−Q1=27−12=15."],
- ["Classes 0–10, 10–20 and 20–30 have frequencies 4, 10 and 6. Estimate the mode for equal class widths.",["16","15","20","14"],0,"Modal class 10–20; mode=10+[(10−4)/(20−4−6)]×10=16."]
+ ["Classes 0–10, 10–20 and 20–30 have frequencies 4, 10 and 6. Estimate the mode for equal class widths.",["16","15","20","14"],0,"Modal class 10–20; mode=10+[(10−4)/(20−4−6)]×10=16."],
+ ["An ogive passes through (10,5) and (20,14). Estimate the data value at cumulative frequency 10 by linear interpolation.",["15.56","16.67","14.44","20"],0,"x=10+[(10−5)/(14−5)]×10=15.56 approximately."]
 ]),
 
 L('Measures of dispersion','Measures of dispersion',[
