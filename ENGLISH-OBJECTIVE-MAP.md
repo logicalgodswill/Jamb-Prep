@@ -2,7 +2,7 @@
 
 **Source of truth:** JAMB IBASS, *Use of English* syllabus PDF, retrieved 21 December 2026.  
 **Official source:** https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf  
-**App build:** 2.5.5  
+**App build:** 2.5.7  
 **Scope note:** This map is a first explicit objective-level mapping for Use of English. The approved reading-text objective is intentionally external self-study; the app does not create novel-based questions at the user's direction.
 
 ## Assessment inventory
