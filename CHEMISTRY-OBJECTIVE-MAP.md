@@ -3,14 +3,14 @@
 **Official source:** JAMB IBASS, *Chemistry* syllabus PDF  
 https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf  
 **Retrieved:** 21 December 2026  
-**App build reviewed:** 2.5.3  
+**App build reviewed:** 2.5.4  
 **Lesson module:** `lessons-chem-eng.js`
 
 ## Verification status
 
 The official IBASS PDF is indexed by the web reader and its extracted pages were reviewed for this inventory. The official Chemistry syllabus is organised into 17 broad numbered topics. The app has 24 Chemistry lesson units: some broad official topics are intentionally split into smaller teaching units (for example, atomic structure, periodicity and bonding are separate lessons).
 
-The existence of a mapped lesson is not proof that every detailed official objective is taught or assessed. The objective areas below are a checklist for the next academic review. Each item must be individually marked **covered**, **partial** or **missing** against the lesson body, worked example and assessment. Chemistry now has four in-lesson checks per lesson (96 checks across 24 lesson units). One new syllabus-focused check was added to every Chemistry lesson in build 2.5.2. These checks are a starter assessment layer, not a 40–100-question mastery bank; detailed objective-by-objective teaching and assessment verification remains outstanding.
+The existence of a mapped lesson is not proof that every detailed official objective is taught or assessed. The objective areas below are a checklist for the next academic review. Each item must be individually marked **covered**, **partial** or **missing** against the lesson body, worked example and assessment. Chemistry now has six in-lesson checks per lesson (144 checks across 24 lesson units). Three additional questions per lesson were added in builds 2.5.2 and 2.5.4; the latest build added two further checks to every Chemistry unit. These remain a starter assessment layer, not a 40–100-question mastery bank; detailed objective-by-objective teaching and assessment verification remains outstanding.
 
 ## Official objective inventory and app route
 
@@ -44,7 +44,7 @@ The app also contains **Chemistry and industry**, a dedicated lesson route assoc
 2. For each objective, inspect the exact lesson paragraphs and worked example; record **covered**, **partial** or **missing**.
 3. Check the assessment item(s) for alignment, one defensible answer, correct key, sound distractors and a useful explanation.
 4. Expand missing areas with original teaching material and reviewed questions.
-5. Build the planned 40–100 distinct, quality-reviewed questions per topic in progressive difficulty tiers. The current three lesson checks are reinforcement only.
+5. Build the planned 40–100 distinct, quality-reviewed questions per topic in progressive difficulty tiers. The current six lesson checks per unit are reinforcement only.
 
 ## Source caution
 
