@@ -42,7 +42,9 @@ L('Sets and Venn diagrams','Sets and Venn diagrams',[
 ],'In a class of 40, 25 take Maths, 18 take Physics and 5 take neither. Both = 25 + 18 − (40 − 5) = 8.',[
  ['If n(A)=12, n(B)=9 and n(A∩B)=4, find n(A∪B).',['17','21','25','13'],0,'12 + 9 − 4 = 17.'],
  ['How many subsets has {a, b, c, d}?',['8','12','16','4'],2,'2⁴ = 16.'],
- ['ξ = {1,…,8}, A = {2,4,6,8}. List A′.',['{1,3,5,7}','{2,4,6,8}','{1,2,3,4}','{5,6,7,8}'],0,'A′ contains the elements of ξ not in A.']]),
+ ['ξ = {1,…,8}, A = {2,4,6,8}. List A′.',['{1,3,5,7}','{2,4,6,8}','{1,2,3,4}','{5,6,7,8}'],0,'A′ contains the elements of ξ not in A.'],
+ ["In a group of 40, 25 study A, 18 study B and 8 study both. How many study neither?",["5","8","13","15"],0,"n(A∪B)=25+18−8=35; neither=40−35=5."],
+ ["If n(ξ)=60 and n(A)=35, find n(A′).",["25","35","60","95"],0,"The complement has 60−35=25 elements."]]),
 
 L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomials, factor/remainder theorems and simultaneous equations',[
  ['Operations and factorising','Add or subtract like terms; multiply term by term; divide by long division or by factorising. Common factors first, then difference of two squares a² − b² = (a − b)(a + b), then trinomials such as x² + 5x + 6 = (x + 2)(x + 3). Cubes: a³ − b³ = (a − b)(a² + ab + b²).'],
@@ -62,7 +64,9 @@ L('Variation','Variation',[
 ],'y ∝ x² and y = 20 when x = 2, so k = 5. When x = 3, y = 5 × 9 = 45.',[
  ['y varies inversely as x. y = 4 when x = 6. Find y when x = 3.',['8','2','12','24'],0,'xy = 24 so y = 24/3 = 8.'],
  ['y varies as √x and y = 6 when x = 4. Find y when x = 9.',['9','6','12','18'],0,'k = 6/2 = 3; y = 3 × 3 = 9.'],
- ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'1.1² = 1.21.']]),
+ ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'1.1² = 1.21.'],
+ ["y varies directly as x and inversely as z. If y=12 at x=4,z=2, find y at x=10,z=5.",["12","15","6","24"],0,"y=kx/z; k=6, so y=6×10/5=12."],
+ ["y varies as x³ and y=16 when x=2. Find y when x=3.",["54","27","36","24"],0,"k=16/8=2; y=2×27=54."]]),
 
 L('Inequalities','Inequalities',[
  ['Linear inequalities','Solve like an equation, but when you multiply or divide by a negative number the sign reverses. −2x > 6 gives x < −3. Show the solution on a number line: open circle for < or >, closed circle for ≤ or ≥.'],
@@ -72,7 +76,9 @@ L('Inequalities','Inequalities',[
 ],'x² − x − 6 ≤ 0 → (x − 3)(x + 2) ≤ 0, so −2 ≤ x ≤ 3.',[
  ['Solve 5 − 2x > 1.',['x < 2','x > 2','x < −2','x > −2'],0,'−2x > −4, dividing by −2 reverses the sign: x < 2.'],
  ['Solve x² − 4 > 0.',['x < −2 or x > 2','−2 < x < 2','x > 2 only','x < 2 only'],0,'Outside the roots −2 and 2.'],
- ['How many integers satisfy −2 < x ≤ 3?',['5','6','4','3'],0,'−1, 0, 1, 2, 3.']]),
+ ['How many integers satisfy −2 < x ≤ 3?',['5','6','4','3'],0,'−1, 0, 1, 2, 3.'],
+ ["Solve 3(2x−1)≤9.",["x≤2","x≥2","x<2","x>2"],0,"6x−3≤9 gives x≤2."],
+ ["Solve 2−5x>17.",["x<−3","x>−3","x<3","x>3"],0,"−5x>15; divide by −5 and reverse the sign."]]),
 
 L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Arithmetic progression','Constant difference d. nth term Tₙ = a + (n − 1)d. Sum Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l), where l is the last term.'],
@@ -92,7 +98,9 @@ L('Binary operations','Binary operations',[
 ],'a * b = a + b + 2. Identity: a + e + 2 = a, e = −2. Inverse of 5: 5 + x + 2 = −2, so x = −9.',[
  ['a * b = a + 2b. Evaluate 3 * 2.',['7','8','10','5'],0,'3 + 4 = 7.'],
  ['a * b = a + b − 1. The identity element is ___.',['1','0','−1','2'],0,'a + e − 1 = a gives e = 1.'],
- ['Is a * b = a − b commutative on the integers?',['No','Yes','Only for positive numbers','Only for zero'],0,'3 − 2 ≠ 2 − 3.']]),
+ ['Is a * b = a − b commutative on the integers?',['No','Yes','Only for positive numbers','Only for zero'],0,'3 − 2 ≠ 2 − 3.'],
+ ["For a*b=ab+a+b, find 4*3.",["19","17","12","24"],0,"12+4+3=19."],
+ ["For a*b=a+b+ab, find the identity element.",["0","1","−1","2"],0,"a*0=a for every a."]]),
 
 L('Matrices and determinants','Matrices and determinants',[
  ['Order and operations','A matrix with m rows and n columns has order m × n. Add or subtract matrices of the same order entry by entry. Multiply by a scalar entry by entry.'],
@@ -132,7 +140,9 @@ L('Loci','Loci',[
 ],'Points 3 cm from a straight wall form a line parallel to the wall, 3 cm away (on each side if both are allowed).',[
  ['The locus of points equidistant from two fixed points is ___.',['the perpendicular bisector of the line joining them','a circle','an angle bisector','a parallel line'],0,'Every point on it is equally far from both.'],
  ['The locus of points 4 cm from a fixed point O is ___.',['a circle of radius 4 cm','a line 4 cm long','a square','two lines'],0,'Constant distance gives a circle.'],
- ['Points equidistant from two intersecting lines lie on ___.',['their angle bisectors','a circle','a parallel','the lines themselves'],0,'The bisector of the angle between them.']]),
+ ['Points equidistant from two intersecting lines lie on ___.',['their angle bisectors','a circle','a parallel','the lines themselves'],0,'The bisector of the angle between them.'],
+ ["The locus of points at most 5 cm from O is ___.",["the closed circular region of radius 5 cm centred at O","the circumference only","a straight line","the perpendicular bisector"],0,"A distance not exceeding 5 cm includes the disk."],
+ ["Points equidistant from two intersecting lines lie on ___.",["their angle bisectors","a circle","a perpendicular bisector","parallel lines"],0,"The angle bisectors are equidistant from both lines."]]),
 
 L('Coordinate geometry','Coordinate geometry',[
  ['Midpoint, distance, gradient','Midpoint of (x₁, y₁) and (x₂, y₂): ((x₁ + x₂)/2, (y₁ + y₂)/2). Distance = √((x₂ − x₁)² + (y₂ − y₁)²). Gradient m = (y₂ − y₁)/(x₂ − x₁).'],
@@ -142,7 +152,9 @@ L('Coordinate geometry','Coordinate geometry',[
 ],'Line through (1, 2) and (3, 8): m = 3, y − 2 = 3(x − 1), so y = 3x − 1.',[
  ['Gradient of the line through (2, 1) and (6, 9).',['2','4','1/2','8'],0,'8/4.'],
  ['Distance between (0, 0) and (6, 8).',['10','14','7','2'],0,'√(36 + 64).'],
- ['A line has gradient 2/3. The gradient of a perpendicular line is ___.',['−3/2','3/2','−2/3','2/3'],0,'Negative reciprocal.']]),
+ ['A line has gradient 2/3. The gradient of a perpendicular line is ___.',['−3/2','3/2','−2/3','2/3'],0,'Negative reciprocal.'],
+ ["Find the line with gradient −2 through (2,3).",["y=−2x+7","y=2x−1","y=−2x−7","y=2x+7"],0,"y−3=−2(x−2), hence y=−2x+7."],
+ ["Find the midpoint of (−2,4) and (6,2).",["(2,3)","(4,6)","(−4,2)","(2,2)"],0,"((−2+6)/2,(4+2)/2)=(2,3)."]]),
 
 L('Trigonometry','Trigonometry',[
  ['Ratios','In a right-angled triangle sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH CAH TOA). Exact values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, sin 60° = cos 30° = √3/2, tan 60° = √3, tan 30° = 1/√3.'],
@@ -172,7 +184,9 @@ L('Application of differentiation','Application of differentiation',[
 ],'y = x² − 4x + 7: dy/dx = 2x − 4 = 0 → x = 2; y = 3; d²y/dx² = 2 > 0, so a minimum of 3.',[
  ['Find the x-value of the turning point of y = x² − 6x + 1.',['3','−3','6','1'],0,'2x − 6 = 0.'],
  ['s = 5t² + 2t. Find the velocity at t = 3.',['32','45','17','30'],0,'v = 10t + 2.'],
- ['y = −x² + 4x. The turning point is a ___.',['maximum','minimum','point of inflexion','zero'],0,'Second derivative is −2.']]),
+ ['y = −x² + 4x. The turning point is a ___.',['maximum','minimum','point of inflexion','zero'],0,'Second derivative is −2.'],
+ ["For y=x³−3x, which stationary point is a minimum?",["(1,−2)","(−1,2)","(1,2)","(−1,−2)"],0,"y′=0 at ±1; y″=6x is positive at x=1."],
+ ["A rectangle has perimeter 40 cm. Which dimensions give the greatest area?",["10 cm by 10 cm","8 cm by 12 cm","5 cm by 15 cm","6 cm by 14 cm"],0,"For fixed perimeter, a square has the greatest area."]]),
 
 L('Integration','Integration',[
  ['Reverse of differentiation','∫ axⁿ dx = a xⁿ⁺¹/(n + 1) + c (n ≠ −1). ∫ cos x dx = sin x + c; ∫ sin x dx = −cos x + c. Always add + c for an indefinite integral.'],
@@ -182,7 +196,9 @@ L('Integration','Integration',[
 ],'Area under y = x² from 0 to 3: [x³/3]₀³ = 9.',[
  ['∫ (6x² + 2) dx = ___',['2x³ + 2x + c','12x + c','6x³ + 2x + c','2x³ + c'],0,'Raise each power and divide.'],
  ['Evaluate ∫₀² (2x + 1) dx.',['6','5','4','2'],0,'[x² + x]₀² = 6.'],
- ['∫ cos x dx = ___',['sin x + c','−sin x + c','cos x + c','−cos x + c'],0,'Reverse of d/dx sin x.']]),
+ ['∫ cos x dx = ___',['sin x + c','−sin x + c','cos x + c','−cos x + c'],0,'Reverse of d/dx sin x.'],
+ ["Evaluate ∫(4x³−6x)dx.",["x⁴−3x²+C","4x⁴−6x²+C","x⁴−6x²+C","x³−3x+C"],0,"Integrate each term using the reverse power rule."],
+ ["Evaluate ∫₀¹ 3x² dx.",["1","3","1/3","0"],0,"Antiderivative is x³; 1³−0³=1."]]),
 
 L('Representation of data','Representation of data',[
  ['Frequency tables','A frequency distribution lists each value (or class) and how often it occurs. Total frequency Σf = number of observations. Class width = upper boundary − lower boundary.'],
@@ -192,7 +208,9 @@ L('Representation of data','Representation of data',[
 ],'Frequencies 10, 20, 30 and 40 total 100: the third sector is 30/100 × 360° = 108°.',[
  ['In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.',['120','90','360','60'],0,'30 × 360/90.'],
  ['Frequencies 6, 9, 15 give a pie sector for 9 of ___.',['108°','90°','54°','72°'],0,'9/30 × 360°.'],
- ['A class has boundaries 10–20 and frequency 30. The frequency density is ___.',['3','30','0.3','300'],0,'30 ÷ 10.']]),
+ ['A class has boundaries 10–20 and frequency 30. The frequency density is ___.',['3','30','0.3','300'],0,'30 ÷ 10.'],
+ ["A histogram class has width 6 and frequency 24. Find its frequency density.",["4","6","18","144"],0,"Frequency density=24/6=4."],
+ ["A 72° pie-chart sector represents a category in a group of 250. Find the frequency.",["50","72","100","25"],0,"72/360×250=50."]]),
 
 L('Measures of location','Measures of location',[
  ['Mean, median and mode','Mean = Σx/n (or Σfx/Σf for a frequency table). Median is the middle value of ordered data (average of the two middle values if n is even). Mode is the most frequent value.'],
@@ -212,7 +230,9 @@ L('Measures of dispersion','Measures of dispersion',[
 ],'Data 2, 4, 6, 8: x̄ = 5; squared deviations 9, 1, 1, 9; variance = 20/4 = 5.',[
  ['Range of 12, 5, 19, 8.',['14','7','24','19'],0,'19 − 5.'],
  ['Variance of 1, 3, 5.',['8/3','2','4','3'],0,'Deviations −2, 0, 2: 8/3.'],
- ['Each value in a data set is multiplied by 3. The standard deviation is ___.',['multiplied by 3','unchanged','multiplied by 9','increased by 3'],0,'Spread scales with k.']]),
+ ['Each value in a data set is multiplied by 3. The standard deviation is ___.',['multiplied by 3','unchanged','multiplied by 9','increased by 3'],0,'Spread scales with k.'],
+ ["Find the range of 4, 9, 13, 21 and 16.",["17","12","21","25"],0,"Range=21−4=17."],
+ ["Find the population variance of 2, 4, 6 and 8.",["5","4","6","10"],0,"Mean=5; squared deviations sum to 20; divide by 4."]]),
 
 L('Permutation and combination','Permutation and combination',[
  ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],
@@ -222,7 +242,9 @@ L('Permutation and combination','Permutation and combination',[
 ],'Arrangements of MATHEMATICS are 11!/(2! 2! 2!), because M, A and T each appear twice.',[
  ['How many ways can 4 books be arranged on a shelf?',['24','16','12','4'],0,'4!.'],
  ['Find 6C2.',['15','30','12','8'],0,'6!/(2! 4!).'],
- ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'5!/(2! 2!).']]),
+ ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'5!/(2! 2!).'],
+ ["How many ordered selections of two different objects can be made from seven?",["42","21","14","49"],0,"⁷P₂=7×6=42."],
+ ["How many committees of three can be selected from ten people?",["120","720","30","90"],0,"¹⁰C₃=120."]]),
 
 L('Probability','Probability',[
  ['Basics','P(event) = favourable outcomes ÷ total outcomes, between 0 and 1. P(not A) = 1 − P(A). Experimental probability = number of successes ÷ number of trials.'],
