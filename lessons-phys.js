@@ -383,8 +383,8 @@ LP('Current electricity','Current electricity',[
  ['Three 6 Ω resistors in parallel give ___.',['2 Ω','18 Ω','6 Ω','0.5 Ω'],0,'6/3.'],
  ['A wire is doubled in length with the same area. Its resistance is ___.',['doubled','halved','the same','quadrupled'],0,'R ∝ L.'],
  ["A 12 V battery is connected across a 4 Ω resistor. The current is ___.",["3 A","48 A","0.33 A","8 A"],0,"I=V/R=12/4=3 A."],
- ["A cell has emf 2 V and internal resistance 0.5 Ω. When it supplies 2 A, terminal voltage is ___.",["1 V","2 V","3 V","0.5 V"],0,"V=E−Ir=2−(2×0.5)=1 V."]]),
- ["A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is ___.",["2 Ω","9 Ω","4.5 Ω","3 Ω"],0,"1/R=1/6+1/3=1/2, so R=2 Ω."],
+ ["A cell has emf 2 V and internal resistance 0.5 Ω. When it supplies 2 A, terminal voltage is ___.",["1 V","2 V","3 V","0.5 V"],0,"V=E−Ir=2−(2×0.5)=1 V."],
+ ["A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is ___.",["2 Ω","9 Ω","4.5 Ω","3 Ω"],0,"1/R=1/6+1/3=1/2, so R=2 Ω."]]),
 
 LP('Electrical energy and power','Electrical energy and power',[
  ['Formulas','Energy W = VIt = I²Rt = V²t/R. Power P = VI = I²R = V²/R. 1 kWh = 3.6 × 10⁶ J. Cost = kWh × price.'],
