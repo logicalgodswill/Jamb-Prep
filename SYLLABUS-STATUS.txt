@@ -266,3 +266,14 @@ SESSION 1 — MATHEMATICS INTEGRATION REMEDIATION — 21 DECEMBER 2026
 - Added four topic-specific checks covering the new antiderivatives and definite integration.
 - Commit: b2eee3143f05c9a1260541108fbc8f08cc33abb1 (lesson source). Structural verification and CI verification are pending.
 - Scope: this addresses the identified reciprocal-trigonometric integration gap only; it does not certify the full Integration syllabus objective or Mathematics as complete.
+
+
+SESSION 2 — MATHEMATICS PERMUTATION & COMBINATION — 21 DECEMBER 2026
+- Targeted gap: the lesson stated the circular-arrangement formula but had no worked circular-arrangement example or direct circular-arrangement assessment.
+- Added a worked round-table example for six distinct people (5! = 120).
+- Added a worked restriction example where two specified people must sit together (4! × 2 = 48), and clarified that round-table rotations are equivalent while necklace reflections require separate treatment.
+- Added four assessment questions: six-person round table, five-person round table, specified pair together, and specified pair not together.
+- Structural validation: JavaScript parsed successfully; 23 lesson objects; 156 total Mathematics questions; 10 questions in Permutation and Combination; all questions have four options, valid answer indices and explanations; zero structure errors.
+- Duplicate-stem scan still detects one repeated loci stem across the Mathematics bank; this is recorded as a separate cleanup item and was not silently counted as resolved.
+- Commit: f9dd39d9cf0ce85124a3f9c7982d4ac20395f78b. CI verification pending.
+- Scope: this closes the identified circular-arrangement worked-example and assessment gap only; it does not certify the entire Permutation and Combination syllabus objective or Mathematics as complete.
