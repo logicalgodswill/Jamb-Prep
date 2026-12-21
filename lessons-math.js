@@ -254,14 +254,20 @@ L('Integration','Integration',[
  ['Reverse of differentiation','∫ axⁿ dx = a xⁿ⁺¹/(n + 1) + c (n ≠ −1). ∫ cos x dx = sin x + c; ∫ sin x dx = −cos x + c. Always add + c for an indefinite integral.'],
  ['Definite integrals','∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative. No constant is needed. Example: ∫₁² 3x² dx = [x³]₁² = 8 − 1 = 7.'],
  ['Area under a curve','The area between y = f(x), the x-axis, x = a and x = b is ∫ₐᵇ f(x) dx, provided f is above the axis. If the curve is below the axis the integral is negative, so take the absolute value.'],
+ ['Trigonometric integrals','Use the reverse-derivative pairs: ∫sec²x dx = tan x + C; ∫cosec²x dx = −cot x + C; ∫sec x tan x dx = sec x + C; ∫cosec x cot x dx = −cosec x + C. These follow by differentiating tan x, −cot x, sec x and −cosec x respectively. Angles are in radians when using calculus.'],
+ ['Worked trigonometric examples','∫(3sec²x − 2cos x)dx = 3tan x − 2sin x + C. Also, ∫₀^(π/4) sec²x dx = [tan x]₀^(π/4) = 1 − 0 = 1. For a definite integral, evaluate the antiderivative at the upper limit and subtract its value at the lower limit.'],
  ['Finding the constant','If dy/dx = 2x and the curve passes through (1, 5): y = x² + c, 5 = 1 + c, so c = 4 and y = x² + 4.']
-],'Area under y = x² from 0 to 3: [x³/3]₀³ = 9.',[
+],'Area under y = x² from 0 to 3: [x³/3]₀³ = 9. Trigonometric example: ∫(2sec²x + 3cosec²x)dx = 2tan x − 3cot x + C.',[
  ['∫ (6x² + 2) dx = ___',['2x³ + 2x + c','12x + c','6x³ + 2x + c','2x³ + c'],0,'Raise each power and divide.'],
  ['Evaluate ∫₀² (2x + 1) dx.',['6','5','4','2'],0,'[x² + x]₀² = 6.'],
  ['∫ cos x dx = ___',['sin x + c','−sin x + c','cos x + c','−cos x + c'],0,'Reverse of d/dx sin x.'],
  ["Evaluate ∫(4x³−6x)dx.",["x⁴−3x²+C","4x⁴−6x²+C","x⁴−6x²+C","x³−3x+C"],0,"Integrate each term using the reverse power rule."],
  ["Evaluate ∫₀¹ 3x² dx.",["1","3","1/3","0"],0,"Antiderivative is x³; 1³−0³=1."],
- ["Evaluate ∫(6x²−4x+3) dx.",["2x³−2x²+3x+C","18x−4+C","2x³−4x²+3+C","6x³−2x²+3x+C"],0,"Integrate each term: 6x²→2x³, −4x→−2x², 3→3x."]]),
+ ["Evaluate ∫(6x²−4x+3) dx.",["2x³−2x²+3x+C","18x−4+C","2x³−4x²+3+C","6x³−2x²+3x+C"],0,"Integrate each term: 6x²→2x³, −4x→−2x², 3→3x."],
+ ["Evaluate ∫(4sec²x−3cos x)dx.",["4tan x−3sin x+C","4tan x+3sin x+C","4sec x−3sin x+C","4cot x−3cos x+C"],0,"∫sec²x dx=tan x and ∫cos x dx=sin x."],
+ ["Evaluate ∫₀^(π/4) sec²x dx.",["1","0","π/4","√2"],0,"The antiderivative is tan x; tan(π/4)−tan(0)=1."],
+ ["Which is an antiderivative of cosec²x?",["−cot x+C","cot x+C","cosec x+C","−sec x+C"],0,"d(cot x)/dx=−cosec²x, so the antiderivative is −cot x+C."],
+ ["Evaluate ∫(sec x tan x + 2cosec²x)dx.",["sec x−2cot x+C","tan x+2cot x+C","sec x+2cot x+C","−sec x−2cot x+C"],0,"∫sec x tan x dx=sec x and ∫cosec²x dx=−cot x."]]),
 
 L('Representation of data','Representation of data',[
  ['Frequency tables','A frequency distribution lists each value (or class) and how often it occurs. Total frequency Σf = number of observations. Class width = upper boundary − lower boundary.'],
