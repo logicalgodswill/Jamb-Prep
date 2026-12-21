@@ -216,7 +216,7 @@ LP('Heat transfer','Heat transfer',[
  ["Heat transfer through a vacuum flask's vacuum space is reduced mainly by limiting ___.",["conduction and convection","radiation only","evaporation only","all forms equally"],0,"A vacuum contains no material medium for conduction or convection; reflective surfaces reduce radiation."]]),
 
 LP('Waves','Waves',[
- ['Basics','A wave transfers energy without transferring matter. v = fλ; f = 1/T. Amplitude is the maximum displacement; phase difference compares two points of a wave; wave number k = 2π/λ. Progressive wave: y = A sin(2π/λ)(vt ± x).'],
+ ['Basics','A wave transfers energy without transferring matter. v = fλ; f = 1/T. Amplitude is the maximum displacement; phase difference compares two points of a wave; wave number k = 2π/λ. Progressive wave: y = A sin[(2π/λ)(vt ± x)] = A sin(ωt ± kx), where ω=2πf and k=2π/λ.'],
  ['Types','Transverse: vibration perpendicular to travel (light, water, waves on a rope). Longitudinal: parallel (sound, a compressed spring). Mechanical waves need a medium; electromagnetic waves do not. Stationary waves have nodes and antinodes.'],
  ['Properties','Reflection, refraction, diffraction (spreading around obstacles and through gaps), polarisation (transverse waves only), interference by superposition, beats (frequency = f₁ − f₂), and the Doppler effect (apparent change of frequency with relative motion).'],
  ['Interference, beats and Doppler effect','Constructive interference occurs when waves arrive in phase; destructive interference when they arrive in antiphase. Beats arise from close frequencies: fbeat=|f1−f2|. For a stationary observer and moving source, f′=f v/(v±vs), using + when the source moves away and − when it approaches. For a moving observer and stationary source, f′=f(v±vo)/v, using + when the observer approaches.'],
@@ -228,7 +228,12 @@ LP('Waves','Waves',[
  ["A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.",["40 m/s","62.5 m/s","0.016 m/s","25 m/s"],0,"v=fλ=50×0.8=40 m/s."],
  ["A wave completes 20 oscillations in 5 s. Its frequency is ___.",["4 Hz","5 Hz","0.25 Hz","100 Hz"],0,"Frequency=number of oscillations/time=20/5=4 Hz."],
  ["Two tuning forks have frequencies 256 Hz and 260 Hz. The beat frequency is ___.",["4 Hz","516 Hz","2 Hz","64 Hz"],0,"Beat frequency=|260−256|=4 Hz."],
- ["A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",["531 Hz","471 Hz","500 Hz","520 Hz"],0,"f′=fv/(v−vs)=500×340/(340−20)=531.25 Hz."]]),
+ ["A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",["531 Hz","471 Hz","500 Hz","520 Hz"],0,"f′=fv/(v−vs)=500×340/(340−20)=531.25 Hz."],
+ ["A wave has a path difference of one-quarter wavelength between two points. Their phase difference is ___.",["π/2 rad (90°)","π rad (180°)","2π rad (360°)","π/4 rad (45°)"],0,"Phase difference=2π(path difference/λ)=2π(1/4)=π/2 rad, or 90°." ],
+ ["A progressive wave has frequency 5 Hz and wavelength 2 m. Its speed is ___.",["10 m/s","2.5 m/s","7 m/s","0.4 m/s"],0,"v=fλ=5×2=10 m/s." ],
+ ["Two coherent waves meet with a path difference of 2λ. The interference is ___.",["constructive","destructive","zero amplitude at every point","unrelated to phase"],0,"An integral number of wavelengths gives a phase difference of 2πn, so the waves arrive in phase." ],
+ ["A 500 Hz sound source moves away from a stationary listener at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",["472 Hz","531 Hz","500 Hz","559 Hz"],0,"For a receding source f′=fv/(v+vs)=500×340/(340+20)=472.2 Hz." ],
+ ["For a progressive wave y=A sin(ωt−kx), the wave travels in the ___.",["positive x-direction","negative x-direction","positive y-direction","negative y-direction"],0,"A constant phase has ωt−kx=constant, so x increases as t increases: propagation is in +x." ]]),
 
 LP('Propagation of sound waves','Propagation of sound waves',[
  ['Medium and speed','Sound needs a medium. Its speed is about 330–340 m/s in air, 1,500 m/s in water and 5,000 m/s in steel. It increases with temperature and is almost unaffected by pressure alone.'],
@@ -290,7 +295,11 @@ LP('Refraction of light','Refraction of light',[
  ['Real depth 6 m, n = 1.5. Apparent depth ___.',['4 m','9 m','3 m','6 m'],0,'6/1.5.'],
  ["The refractive index of glass is 1.5. Its critical angle in air is approximately ___.",["41.8°","30.0°","48.2°","60.0°"],0,"sin C=1/1.5=2/3, so C≈41.8°."],
  ["Light passes from air into glass. Which quantity remains unchanged?",["frequency","speed","wavelength","direction in every case"],0,"Frequency is fixed by the source; speed and wavelength change at the boundary."],
- ["The critical angle for a glass-air boundary is 42°. Total internal reflection occurs when light in glass strikes the boundary at ___.",["50°","30°","42°","20°"],0,"Total internal reflection requires incidence greater than the critical angle and travel from denser to rarer medium."]]),
+ ["The critical angle for a glass-air boundary is 42°. Total internal reflection occurs when light in glass strikes the boundary at ___.",["50°","30°","42°","20°"],0,"Total internal reflection requires incidence greater than the critical angle and travel from denser to rarer medium."],
+ ["A glass slab is 5 cm thick. A ray enters at 60° and refracts at 30°. Its lateral displacement is approximately ___.",["2.89 cm","5.00 cm","4.33 cm","1.44 cm"],0,"d=t sin(i−r)/cos r=5 sin30°/cos30°≈2.89 cm." ],
+ ["A prism has angle 60° and minimum deviation 40°. Its refractive index is approximately ___.",["1.53","1.00","1.73","2.00"],0,"n=sin[(A+Dm)/2]/sin(A/2)=sin50°/sin30°≈1.53." ],
+ ["An object is placed at twice the focal length of a converging thin lens. The image is ___.",["real, inverted and the same size","virtual, erect and enlarged","real, erect and diminished","virtual, inverted and the same size"],0,"For an object at 2F, a converging lens forms a real, inverted image at 2F on the other side, equal in size." ],
+ ["Light travels from glass (n=1.50) into water (n=1.33). The critical angle is approximately ___.",["62.5°","41.8°","48.6°","70.0°"],0,"sin C=n₂/n₁=1.33/1.50=0.8867, so C≈62.5°." ]]),
 
 LP('Optical instruments','Optical instruments',[
  ['Power, lens combinations and image formation','Power P=1/f with f in metres; unit is dioptre (D). A convex lens has positive power and a concave lens negative power. For thin lenses in contact, Ptotal=P₁+P₂. Use 1/f=1/u+1/v (real-is-positive) and signed m=−v/u. The eye forms a real, inverted image on the retina; the near point of a normal eye is about 25 cm.'],
