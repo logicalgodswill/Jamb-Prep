@@ -335,6 +335,7 @@ LP('Dispersion of light and electromagnetic spectrum','Dispersion of light and e
  ['Which radiation has the shortest wavelength?',['gamma rays','X-rays','infrared','radio waves'],0,'It has the highest frequency.'],
  ['The primary colours of light are ___.',['red, green, blue','red, yellow, blue','cyan, magenta, yellow','red, green, yellow'],0,'Adding them gives white.'],
  ["Which visible colour has the longest wavelength?",["Red","Violet","Blue","Green"],0,"Red light has the longest wavelength in the visible spectrum."],
+ ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."]
  ["A prism separates white light into colours because the refractive index of glass ___.",["depends on wavelength","is the same for every wavelength","depends only on intensity","is zero for red light"],0,"Dispersion occurs because different wavelengths travel at different speeds in glass and refract by different amounts."],
  ["A converging lens has focal length 20 cm. Its power is ___.",["+5 D","−5 D","+0.05 D","−0.05 D"],0,"P=1/f in metres=1/0.20=+5 dioptres."]]),
 
@@ -359,6 +360,7 @@ LP('Capacitors','Capacitors',[
  ['2 μF and 3 μF in parallel give ___.',['5 μF','1.2 μF','6 μF','0.83 μF'],0,'They add.'],
  ['The energy stored in 100 μF at 10 V is ___.',['5 × 10⁻³ J','0.1 J','0.5 J','1 J'],0,'½CV².'],
  ["A capacitor stores 6 μC at a potential difference of 3 V. Its capacitance is ___.",["2 μF","18 μF","0.5 μF","9 μF"],0,"C=Q/V=6/3=2 μF."],
+ ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."]
  ["Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.",["2 μF","9 μF","3 μF","18 μF"],0,"1/C=1/6+1/3=1/2, hence C=2 μF."],
  ["Two charges exert 18 N on each other. If their separation is tripled with charges unchanged, the new force is ___.",["2 N","6 N","54 N","162 N"],0,"Coulomb force varies as 1/r²; 18/3²=2 N."]]),
 
@@ -383,7 +385,6 @@ LP('Current electricity','Current electricity',[
  ['Three 6 Ω resistors in parallel give ___.',['2 Ω','18 Ω','6 Ω','0.5 Ω'],0,'6/3.'],
  ['A wire is doubled in length with the same area. Its resistance is ___.',['doubled','halved','the same','quadrupled'],0,'R ∝ L.'],
  ["A 12 V battery is connected across a 4 Ω resistor. The current is ___.",["3 A","48 A","0.33 A","8 A"],0,"I=V/R=12/4=3 A."],
- ["A 12 V battery is connected across a 4 Ω resistor. The current is ___.",["3 A","48 A","0.33 A","8 A"],0,"Ohm's law: I=V/R=12/4=3 A."],
  ["A cell has emf 2 V and internal resistance 0.5 Ω. When it supplies 2 A, terminal voltage is ___.",["1 V","2 V","3 V","0.5 V"],0,"V=E−Ir=2−(2×0.5)=1 V."]]),
 
 LP('Electrical energy and power','Electrical energy and power',[
