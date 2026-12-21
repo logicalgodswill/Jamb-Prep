@@ -145,3 +145,12 @@ The distinction matters: matching all 39 syllabus topic titles is not the same a
 - Added nine checks. Physics now has 300 checks across 39 lesson objects.
 - Structural validation: all 300 rows parse; each has four distinct options, a valid answer index and a non-empty explanation; zero exact duplicate stems or structural errors. This is not independent academic certification or complete objective traceability.
 - Remaining: objective-by-objective syllabus mapping, diagrams/graphs/practical tasks where needed, remaining topic gaps, independent answer-key audit and Android runtime validation.
+
+
+## Session 23 — thermal physics expansion (21 December 2026)
+- Expanded teaching notes and added two topic-specific assessment checks each for Thermal expansion, Gas laws, Quantity of heat, Change of state, Vapours and Heat transfer.
+- New coverage includes experimental linear-expansion gradients and hole expansion; molecular interpretation and constant-pressure/constant-volume gas-law applications; specific heat capacity and electrical energy; latent heat calculations; dew-point/relative-humidity interpretation; and conduction-rate scaling.
+- Added 12 checks. All six topics now have seven checks each; Physics inventory is 312 checks across 39 lesson objects.
+- Structural validation parsed all 39 lessons and 312 question rows: four distinct options, valid answer indices, non-empty explanations, zero exact duplicate stems and zero structural errors.
+- This is structural validation, not independent academic review. Full answer-key audit, official-objective traceability, visual/practical coverage and Android runtime testing remain outstanding.
+- Lesson source commit: 72be570c1b6bb0e57f043f5c6cf2ee9f0e285809.
