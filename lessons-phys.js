@@ -281,7 +281,11 @@ LP('Reflection of light','Reflection of light',[
  ['A convex mirror always forms an image that is ___.',['virtual, erect and diminished','real and inverted','virtual and magnified','real and magnified'],0,'It is a diverging mirror.'],
  ["An object is 4 cm in front of a plane mirror. Its image is formed ___.",["4 cm behind the mirror","2 cm behind the mirror","8 cm behind the mirror","4 cm in front of the mirror"],0,"A plane mirror forms an image as far behind it as the object is in front."],
  ["An object is 3 m in front of a plane mirror. The distance between the object and its image is ___.",["6 m","3 m","1.5 m","9 m"],0,"The image is 3 m behind the mirror, so separation is 3+3=6 m."],
- ["A plane mirror is rotated through 10° while the incident ray remains fixed. The reflected ray turns through ___.",["20°","10°","5°","40°"],0,"A mirror rotation by θ rotates the reflected ray by 2θ."]]),
+ ["A plane mirror is rotated through 10° while the incident ray remains fixed. The reflected ray turns through ___.",["20°","10°","5°","40°"],0,"A mirror rotation by θ rotates the reflected ray by 2θ."],
+ ["For a concave mirror, an object placed at the centre of curvature forms an image that is ___.",["real, inverted and the same size","virtual, erect and enlarged","real, erect and diminished","virtual, inverted and diminished"],0,"At C=2F, the reflected rays meet at C; the image is real, inverted and equal in size." ],
+ ["An object is 20 cm in front of a concave mirror of focal length 10 cm. The image is formed ___.",["20 cm in front of the mirror","10 cm behind the mirror","20 cm behind the mirror","at infinity"],0,"1/f=1/u+1/v gives 1/10=1/20+1/v, so v=20 cm; the image is real and in front." ],
+ ["A concave mirror forms an image 30 cm in front of it from an object 15 cm in front. The magnitude of linear magnification is ___.",["2","0.5","1","3"],0,"|m|=v/u=30/15=2." ],
+ ["A ray parallel to the principal axis strikes a concave mirror. After reflection it passes through the ___.",["principal focus","centre of curvature","pole only","centre of the mirror surface"],0,"A principal ray parallel to the axis is reflected through the principal focus." ]]),
 
 LP('Refraction of light','Refraction of light',[
  ['Snell’s law and refractive index','n₂₁=sin i/sin r=v₁/v₂. For air to a medium, n≈sin i/sin r=c/v. Frequency remains constant at a boundary while speed and wavelength change. Light bends towards the normal on entering a medium of higher refractive index. For near-normal viewing across a plane boundary, n≈real depth/apparent depth.'],
@@ -312,7 +316,12 @@ LP('Optical instruments','Optical instruments',[
  ['Short sight is corrected with a ___ lens.',['concave','convex','plane','cylindrical'],0,'It diverges the rays.'],
  ["A lens has power +2 dioptres. Its focal length is ___.",["0.5 m","2 m","4 m","0.2 m"],0,"P=1/f, so f=1/2=0.5 m."],
  ["An object is placed 30 cm from a converging lens of focal length 15 cm. The image distance is ___.",["30 cm","15 cm","45 cm","60 cm"],0,"1/f=1/u+1/v; 1/15=1/30+1/v, hence v=30 cm."],
- ["A convex lens forms a real image twice the object's height. If the object is 15 cm from the lens, the image distance magnitude is ___.",["30 cm","7.5 cm","15 cm","45 cm"],0,"Linear magnification magnitude=v/u=2; v=2×15=30 cm."]]),
+ ["A convex lens forms a real image twice the object's height. If the object is 15 cm from the lens, the image distance magnitude is ___.",["30 cm","7.5 cm","15 cm","45 cm"],0,"Linear magnification magnitude=v/u=2; v=2×15=30 cm."],
+ ["A compound microscope has tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___.",["166.7","20","41.7","250"],0,"M=(L/fₒ)(D/fₑ)=(12/0.6)(25/3)=20×8.333≈166.7." ],
+ ["An astronomical telescope has objective focal length 120 cm and eyepiece focal length 4 cm. Its angular magnification magnitude in normal adjustment is ___.",["30","124","0.033","480"],0,"M=fₒ/fₑ=120/4=30." ],
+ ["A normal eye viewing a distant object forms its image on the ___.",["retina","cornea","iris","pupil"],0,"The eye lens focuses light onto the light-sensitive retina." ],
+ ["A camera and the human eye both form images that are ___.",["real and inverted","virtual and erect","virtual and inverted","real and erect"],0,"The camera lens and eye lens form real, inverted images on the sensor and retina respectively." ],
+ ["A person has a near point farther than the normal 25 cm and has difficulty seeing nearby objects. The defect is ___.",["hypermetropia","myopia","colour blindness","astigmatism only"],0,"Long-sightedness (hypermetropia) makes near objects difficult to focus; it is corrected with a converging lens." ]]),
 
 LP('Dispersion of light and electromagnetic spectrum','Dispersion of light and electromagnetic spectrum',[
  ['Dispersion and colour','A prism splits white light into the spectrum because different colours have different refractive indices (violet bends most, red least). Primary colours of light: red, green, blue; their sum is white. A coloured object reflects its own colour and absorbs the rest; filters transmit only their colour. A rainbow is formed by refraction, internal reflection and dispersion in raindrops.'],
@@ -325,7 +334,11 @@ LP('Dispersion of light and electromagnetic spectrum','Dispersion of light and e
  ["Which visible colour has the longest wavelength?",["Red","Violet","Blue","Green"],0,"Red light has the longest wavelength in the visible spectrum."],
  ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."],
  ["A prism separates white light into colours because the refractive index of glass ___.",["depends on wavelength","is the same for every wavelength","depends only on intensity","is zero for red light"],0,"Dispersion occurs because different wavelengths travel at different speeds in glass and refract by different amounts."],
- ["A converging lens has focal length 20 cm. Its power is ___.",["+5 D","−5 D","+0.05 D","−0.05 D"],0,"P=1/f in metres=1/0.20=+5 dioptres."]]),
+ ["A converging lens has focal length 20 cm. Its power is ___.",["+5 D","−5 D","+0.05 D","−0.05 D"],0,"P=1/f in metres=1/0.20=+5 dioptres."],
+ ["In a simple spectrometer, the narrow slit is placed at the focus of the collimator lens so that the light reaching the prism is ___.",["a parallel beam","a converging beam","a diverging beam from a point","completely absorbed"],0,"The collimator produces a parallel beam from the illuminated slit." ],
+ ["A cyan filter and a yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___.",["green","red","blue","white"],0,"Cyan transmits green and blue; yellow transmits red and green. Their common transmitted component is green." ],
+ ["Which instrument is commonly used to detect ionising radiation such as gamma rays?",["Geiger–Müller counter","thermometer","barometer","ammeter"],0,"A Geiger–Müller tube detects ionising radiation through the electrical pulses it produces." ],
+ ["Which electromagnetic radiation is commonly detected using a thermopile because of its heating effect?",["infrared","ultraviolet","radio waves","gamma rays"],0,"Infrared radiation produces a measurable heating effect in a thermopile." ]]),
 
 LP('Electrostatics','Electrostatics',[
  ['Charges','Like charges repel, unlike attract. Charging by friction, contact and induction. An electroscope detects and tests charge. Charge is conserved and quantised (e = 1.6 × 10⁻¹⁹ C).'],
