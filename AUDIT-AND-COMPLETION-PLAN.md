@@ -1,33 +1,42 @@
-# Repository audit — 21 December 2026
+# Repository audit and completion plan — 21 December 2026
 
-## Scope
-Initial static audit of the `audit-and-completion` branch, using the repository's current source files. No production code has been changed in this audit commit.
+## Repository and safety
+- Repository: logicalgodswill/Jamb-Prep
+- Work branch: audit-and-completion
+- Default branch: main (left untouched)
+- The connected GitHub account has push/admin permissions. Changes in this phase are committed only to the work branch.
 
-## Verified repository state
-- The app is a four-tab PWA: Home, Learn, Practice and Progress.
-- The page loads `official.js`, `more.js`, Mathematics and Physics lesson/generator files, `app.js` and `calc.js`.
-- The UI advertises a 180-question timed CBT (60 English + 40 per other subject), topic practice, weak-topic drills, a 120-minute timer, local progress, backup/restore and offline support.
-- Dedicated structured lesson files exist for Mathematics and Physics. There are no separate `lessons-chem.js` or `lessons-english.js` files in the repository tree; any such teaching content must therefore be in `app.js` or be absent.
-- `SYLLABUS-STATUS.txt` explicitly says its roadmap is a topic-level map, not line-by-line objective coverage, and that the prescribed English reading text is not included.
-- `README.md` still describes Version 0.2 and calls the project an early preview, while `VERSION.txt` and the UI identify Version 2.4.0.
-- The manifest and service worker request icons under `icons/`, but the repository tree lists the three PNG icons at the repository root. This is a confirmed path mismatch.
-- The service worker's install routine tolerates missing assets with `Promise.allSettled`; consequently missing icon files can fail silently rather than prevent installation. The rest of the app shell may still cache.
+## Verified application structure
+- Four main tabs: Home, Learn, Practice and Progress.
+- PWA manifest and service worker are present.
+- The three icon files are at the repository root. The HTML, manifest and service worker all reference the root paths (icon-192.png, icon-512.png and icon-maskable-512.png). The earlier audit note claiming an icons/ path mismatch was incorrect.
+- README.md already describes the current 2.4.x app and does not contain the alleged Version 0.2 preview text. The earlier audit note about README being stale was incorrect.
+- 24 foundation/bridge lessons are defined in app.js (six per subject).
+- 23 Mathematics and 39 Physics topic-specific lessons are supplied by dedicated lesson modules. This gives 86 lessons total, but does not mean every Chemistry and English syllabus topic has a dedicated lesson.
+- The syllabus roadmap has 23 English, 23 Mathematics, 39 Physics and 24 Chemistry topic entries (109 total). The roadmap is topic-level, not a complete line-by-line objective map.
 
-## Risks requiring tests or repair
-1. **PWA icon paths:** fix manifest, HTML and service-worker paths to match the actual icon locations, or move icons into the expected directory. Verify installability after the change.
-2. **Syllabus coverage:** compare every roadmap topic against each detailed syllabus objective, not just section headings. Keep a traceable objective-to-lesson-to-question mapping.
-3. **Chemistry and English instruction:** verify depth and coverage in the existing `app.js` content. Mathematics and Physics have dedicated lesson files; the repository has no separate Chemistry or English lesson modules.
-4. **Question bank quality:** calculate real counts by subject/topic, detect exact and near-duplicate stems, validate four distinct options and answer indices, and review calculations and explanations. Do not treat generated variants as independently authored questions without quality checks.
-5. **CBT reliability:** test resume, timer expiry, subject split, answer persistence, scoring, review flags, and result analytics.
-6. **Offline reliability:** test first online load, repeat offline launch, navigation, lessons, practice, CBT and calculator with network disabled. Confirm every required asset is cached.
-7. **Documentation/versioning:** reconcile README, VERSION.txt, UI footer, cache name and backup metadata.
+## Question-bank inventory (source-level counts)
+- The CBT builder targets 180 questions: 60 English and 40 each in Mathematics, Physics and Chemistry.
+- The four primary authored arrays contain 156 rows before the English passage/cloze and legacy-fill logic (36 English, 40 each in Mathematics, Physics and Chemistry).
+- Practice-only supplementary arrays contain 167 items (26 English, 30 Mathematics, 77 Physics and 34 Chemistry). These are not included in the 180-question CBT.
+- The deterministic Mathematics generator produces 1,380 items at 60 per syllabus topic (23 × 60).
+- The Physics generator produces 2,173 valid items at the current 60-per-topic request; some generated candidates are rejected by its validity filters.
+- The source architecture therefore exposes a much larger practice bank than the 180-question CBT, but generated variants still require quality review and should not be described as independently authored questions.
+- A static source inventory is not proof that every answer, distractor, explanation or generated variant is academically correct.
 
-## Immediate implementation order
-- Establish automated static checks for question structure, topic mapping, duplicate stems, option validity and syllabus key coverage.
-- Repair icon paths and documentation/version inconsistencies.
-- Expand Chemistry and English teaching content to the same standard as Mathematics and Physics.
-- Close syllabus-objective gaps, then expand the practice bank with reviewed questions and controlled generated variants.
-- Run browser-level PWA/CBT regression tests before proposing a merge to `main`.
+## Confirmed consistency defects repaired in v2.4.1
+1. Progress-backup metadata identified the app as version 2.1.0 while the release was 2.4.0. It now reports 2.4.1.
+2. The service-worker cache name, visible footer and VERSION.txt are now aligned at 2.4.1.
+3. The About text now distinguishes the 24 foundation/bridge lessons from the 62 dedicated Mathematics and Physics topic lessons, rather than advertising only 24 total lessons.
 
-## Important limitation
-This is a source-level audit, not yet a full execution test in Android Chrome or a JAMB endorsement. No claim is made that the app covers every current UTME objective or matches official JAMB questions. The official IBASS syllabus remains the authority and must be checked for revisions.
+## Remaining work — priority order
+1. Build repeatable automated checks for question structure, answer indices, option uniqueness, duplicate stems, syllabus-topic mapping and generator output.
+2. Audit the Chemistry and English teaching paths. They currently have foundation/bridge lessons, but no dedicated lesson modules comparable to Mathematics and Physics.
+3. Compare every roadmap topic against the detailed objectives in the current JAMB IBASS syllabus and create an objective-to-lesson-to-question coverage map.
+4. Review mathematical calculations, Physics units/formulae, Chemistry facts, English grammar and all explanations. Review generated question families for repeated templates, ambiguous wording and distractor quality.
+5. Test CBT behaviour: question split, answer persistence, resume, timer expiry, flag/review, submission, score calculation and progress analytics.
+6. Test PWA behaviour in a real browser: installability, first online cache, offline relaunch, offline navigation, cache update and backup/restore. Source inspection alone cannot verify browser behaviour.
+7. After all checks pass, prepare a release candidate and review it before merging to main.
+
+## Limitations
+This is a source-level audit. No Android Chrome execution test has been performed in this pass, and this app is not endorsed by JAMB. The official JAMB IBASS e-syllabus remains the authority for current syllabus objectives and revisions: https://ibass.jamb.gov.ng/e-syllabus.
