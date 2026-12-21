@@ -129,3 +129,9 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Exact roadmap-heading coverage: Use of English 22/22 in-app headings (approved reading text intentionally excluded), Mathematics 23/23, Physics 39/39 and Chemistry 24/24. Total: 108 mapped headings; one explicit external reading-text exception.
 - This is a meaningful curriculum-structure milestone, not proof that every detailed sub-objective is taught or every question key is correct. The English objective matrix exists; the detailed Mathematics, Physics and Chemistry objective matrices remain to be built.
 - Current bank inventory remains far below the proposed 40–100 quality-reviewed questions per topic. Existing generated Mathematics/Physics variants and small authored sets are not to be marketed as fully reviewed mastery banks.
+
+
+## Topic practice integration — build 2.4.8
+- Integrated the questions from dedicated topic lessons into the larger topic practice bank. This allows learners to revisit lesson checks through the Practice tab; it does not alter the fixed 180-question CBT blueprint.
+- Added a source-audit guard to prevent future changes from accidentally dropping lesson checks from topic practice.
+- The question-bank quality target remains unmet: lesson checks are useful reinforcement, not a replacement for 40–100 distinct, academically reviewed questions per topic.
