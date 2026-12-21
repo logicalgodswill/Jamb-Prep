@@ -88,7 +88,8 @@ L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomia
  ['Find the remainder when x³ + 2x − 5 is divided by (x − 1).',['−2','2','0','−5'],0,'p(1) = 1 + 2 − 5 = −2.'],
  ['Factorise x² − 9.',['(x − 3)(x + 3)','(x − 9)(x + 1)','(x − 3)²','(x + 3)²'],0,'Difference of two squares.'],
  ['Make a the subject of v = u + at.',['a = (v − u)/t','a = (v + u)/t','a = t(v − u)','a = v − u − t'],0,'Subtract u, then divide by t.'],
- ["Given p(x)=x³−4x²+x+6, which is a factor?",["x−2","x+2","x−3","x+1"],0,"p(2)=8−16+2+6=0, so x−2 is a factor."]]),
+ ["Given p(x)=x³−4x²+x+6, which is a factor?",["x−2","x+2","x−3","x+1"],0,"p(2)=8−16+2+6=0, so x−2 is a factor."],
+ ["Divide x³−2x²−5x+6 by x−1.",["x²−x−6","x²+x−6","x²−2x−5","x²−x+6"],0,"Long division gives quotient x²−x−6 and remainder 0."]]),
 
 L('Variation','Variation',[
  ['Direct and inverse','y ∝ x means y = kx (y increases with x). y ∝ 1/x means y = k/x, so xy is constant. y ∝ xⁿ means y = kxⁿ. Always find k first from the given values.'],
@@ -157,7 +158,9 @@ L('Matrices and determinants','Matrices and determinants',[
  ['Find the determinant of [[4,3],[2,5]].',['14','26','−14','7'],0,'20 − 6 = 14.'],
  ['Find x if [[x,2],[3,4]] is singular.',['1.5','3','2','0.75'],0,'4x − 6 = 0.'],
  ['If A is 2 × 3 and B is 3 × 4, the order of AB is ___.',['2 × 4','3 × 3','2 × 3','4 × 2'],0,'Outer dimensions.'],
- ["Find the determinant of [[2,1],[5,3]].",["1","6","11","−1"],0,"Determinant=2×3−1×5=1."]]),
+ ["Find the determinant of [[2,1],[5,3]].",["1","6","11","−1"],0,"Determinant=2×3−1×5=1."],
+ ["Find det[[1,2,0],[3,1,4],[2,0,1]].",["11","1","−9","5"],0,"Expand along row one: 1(1−0)−2(3−8)+0=11."],
+ ["Multiply [[1,0,2],[0,1,1],[2,1,0]] by [[1],[2],[3]].",["[[7],[5],[4]]","[[3],[3],[3]]","[[7],[4],[5]]","[[1],[2],[3]]"],0,"Take each row dot the column: 7, 5 and 4."]]),
 
 L('Euclidean geometry and construction','Euclidean geometry and construction',[
  ['Angles and lines','Angles on a straight line add to 180°; around a point 360°; vertically opposite angles are equal; with parallel lines, corresponding and alternate angles are equal and co-interior angles add to 180°.'],
