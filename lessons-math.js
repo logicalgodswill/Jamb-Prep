@@ -151,8 +151,8 @@ L('Binary operations','Binary operations',[
 L('Matrices and determinants','Matrices and determinants',[
  ['Order and operations','A matrix with m rows and n columns has order m × n. Add or subtract matrices of the same order entry by entry. Multiply by a scalar entry by entry.'],
  ['Matrix multiplication','AB exists only if columns of A = rows of B. Entry (i, j) = row i of A × column j of B. Generally AB ≠ BA. Example: [[1,2],[3,4]] × [[0,1],[1,0]] = [[2,1],[4,3]].'],
- ['Determinant','For [[a,b],[c,d]], |A| = ad − bc. For a 3 × 3 matrix expand along the first row: a(ei − fh) − b(di − fg) + c(dh − eg). Example: det[[1,2,0],[3,1,4],[2,0,1]]=1(1−0)−2(3−8)+0=11. If |A| = 0 the matrix is singular and has no inverse.'],
- ['Three-by-three operations','Addition and subtraction are entry-by-entry for matrices of equal order. For multiplication, take row-by-column products. Example: [[1,0,2],[0,1,1],[2,1,0]] × [[1],[2],[3]] = [[7],[5],[4]]. The result is a 3×1 matrix.'],
+ ['Determinant','For [[a,b],[c,d]], |A| = ad − bc. For a 3 × 3 matrix expand along the first row: a(ei − fh) − b(di − fg) + c(dh − eg). Worked example: det[[1,2,3],[0,1,4],[5,6,0]] = 1(1×0−4×6) − 2(0×0−4×5) + 3(0×6−1×5) = −24 + 40 − 15 = 1. A non-zero determinant means the matrix is non-singular and has an inverse; determinant zero means singular and no inverse.'],
+ ['Three-by-three operations','Addition and subtraction are entry-by-entry for matrices of equal order. For multiplication, take row-by-column products; the number of columns in the first matrix must equal the number of rows in the second. Example: [[1,0,2],[0,1,1],[2,1,0]] × [[1],[2],[3]] = [[7],[5],[4]], a 3×1 matrix. For addition, [[1,2,0],[0,1,3],[2,0,1]] + [[2,0,1],[1,2,0],[0,1,2]] = [[3,2,1],[1,3,3],[2,1,3]].'],
  ['Inverse of a 2 × 2','A⁻¹ = (1/|A|) [[d, −b], [−c, a]]. Swap a and d, change the signs of b and c, divide by the determinant. Check: A A⁻¹ = I.']
 ],'A = [[3,1],[5,2]]: |A| = 6 − 5 = 1, so A⁻¹ = [[2,−1],[−5,3]].',[
  ['Find the determinant of [[4,3],[2,5]].',['14','26','−14','7'],0,'20 − 6 = 14.'],
@@ -160,7 +160,11 @@ L('Matrices and determinants','Matrices and determinants',[
  ['If A is 2 × 3 and B is 3 × 4, the order of AB is ___.',['2 × 4','3 × 3','2 × 3','4 × 2'],0,'Outer dimensions.'],
  ["Find the determinant of [[2,1],[5,3]].",["1","6","11","−1"],0,"Determinant=2×3−1×5=1."],
  ["Find det[[1,2,0],[3,1,4],[2,0,1]].",["11","1","−9","5"],0,"Expand along row one: 1(1−0)−2(3−8)+0=11."],
- ["Multiply [[1,0,2],[0,1,1],[2,1,0]] by [[1],[2],[3]].",["[[7],[5],[4]]","[[3],[3],[3]]","[[7],[4],[5]]","[[1],[2],[3]]"],0,"Take each row dot the column: 7, 5 and 4."]]),
+ ["Multiply [[1,0,2],[0,1,1],[2,1,0]] by [[1],[2],[3]].",["[[7],[5],[4]]","[[3],[3],[3]]","[[7],[4],[5]]","[[1],[2],[3]]"],0,"Take each row dot the column: 7, 5 and 4."],
+ ["Find the determinant of [[1,2,3],[0,1,4],[5,6,0]].",["1","−1","11","0"],0,"Expand along row one: 1(−24)−2(−20)+3(−5)=−24+40−15=1."],
+ ["Add [[1,2,0],[0,1,3],[2,0,1]] and [[2,0,1],[1,2,0],[0,1,2]].",["[[3,2,1],[1,3,3],[2,1,3]]","[[3,2,1],[1,1,3],[2,1,2]]","[[2,2,1],[1,3,3],[2,0,3]]","[[3,0,1],[1,3,0],[2,1,3]]"],0,"Add corresponding entries: rows are (3,2,1), (1,3,3), and (2,1,3)."],
+ ["A 3×3 matrix has determinant zero. Which statement is true?",["It is singular and has no inverse.","It must be the identity matrix.","It is necessarily a zero matrix.","It must have three equal rows."],0,"A square matrix is invertible exactly when its determinant is non-zero."],
+ ["If A is 2×3 and B is 3×2, what is the order of AB?",["2×2","3×3","2×3","3×2"],0,"The inner dimensions (3 and 3) match; the product has the outer dimensions 2×2."]]),
 
 L('Euclidean geometry and construction','Euclidean geometry and construction',[
  ['Angles and lines','Angles on a straight line add to 180°; around a point 360°; vertically opposite angles are equal; with parallel lines, corresponding and alternate angles are equal and co-interior angles add to 180°.'],
