@@ -43,7 +43,7 @@ This is structural/source validation only. It does not verify that every academi
 
 ## Remaining work — priority order
 1. Extend the passing automated checks to validate topic mapping, answer indices, and more of the CBT data flow.
-2. Audit the Chemistry and English teaching paths. They currently have foundation/bridge lessons, but no dedicated lesson modules comparable to Mathematics and Physics.
+2. Audit the Chemistry and English teaching paths. They currently have foundation/bridge lessons, but no dedicated lesson modules comparable to Mathematics and Physics. SYLLABUS-STATUS.txt was refreshed with the current English, Chemistry and Physics IBASS PDF sources and records that Mathematics still needs explicit current-document verification.
 3. Compare every roadmap topic against the detailed objectives in the current JAMB IBASS syllabus and create an objective-to-lesson-to-question coverage map.
 4. Review mathematical calculations, Physics units/formulae, Chemistry facts, English grammar and all explanations. Review generated question families for repeated templates, ambiguous wording and distractor quality.
 5. Test CBT behaviour: question split, answer persistence, resume, timer expiry, flag/review, submission, score calculation and progress analytics.
@@ -51,4 +51,4 @@ This is structural/source validation only. It does not verify that every academi
 7. After all checks pass, prepare a release candidate and review it before merging to main.
 
 ## Limitations
-This is a source-level audit. No Android Chrome execution test has been performed in this pass, and this app is not endorsed by JAMB. The official JAMB IBASS e-syllabus remains the authority for current syllabus objectives and revisions: https://ibass.jamb.gov.ng/e-syllabus.
+This is a source-level audit. No Android Chrome execution test has been performed in this pass, and this app is not endorsed by JAMB. The official JAMB IBASS e-syllabus remains the authority for current syllabus objectives and revisions: https://ibass.jamb.gov.ng/e-syllabus. Current PDF links and the verification boundary are recorded in SYLLABUS-STATUS.txt.
