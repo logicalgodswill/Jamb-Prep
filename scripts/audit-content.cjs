@@ -228,7 +228,8 @@ const totalSupplementary = Object.values(supplementary).reduce((n, x) => n + x.c
 const report = {
   version,
   roadmapTopics: syllabusTopicCount,
-  primaryQuestionRows: primary,\n  authoredTopicInventory,
+  primaryQuestionRows: primary,
+  authoredTopicInventory,
   englishPassageRows: passage.count,
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
