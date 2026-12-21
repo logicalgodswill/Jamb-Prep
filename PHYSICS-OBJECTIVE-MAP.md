@@ -154,3 +154,12 @@ The distinction matters: matching all 39 syllabus topic titles is not the same a
 - Structural validation parsed all 39 lessons and 312 question rows: four distinct options, valid answer indices, non-empty explanations, zero exact duplicate stems and zero structural errors.
 - This is structural validation, not independent academic review. Full answer-key audit, official-objective traceability, visual/practical coverage and Android runtime testing remain outstanding.
 - Lesson source commit: 72be570c1b6bb0e57f043f5c6cf2ee9f0e285809.
+
+
+## Session 24 — waves and sound expansion (21 December 2026)
+- Expanded Waves teaching on stationary-wave nodes/antinodes, coherent-source interference conditions and the absence of progressive energy transfer in a stationary wave. Added three checks on node–antinode spacing, destructive interference and wavelength from node spacing.
+- Expanded Propagation of sound waves on temperature dependence, sonar round-trip timing and reverberation. Added two checks on sonar depth and sound speed at 20 °C.
+- Expanded Characteristics of sound waves on pipe harmonics, string tension and decibel changes. Added three checks on a closed-pipe first overtone, string-frequency scaling and sound-level difference.
+- Added eight checks. Topic totals: Waves 15; Propagation of sound waves 7; Characteristics of sound waves 8. Physics inventory: 320 checks across 39 lesson objects.
+- Structural validation: 39 lessons, 320 questions; four distinct options, valid answer indices, non-empty explanations; zero exact duplicate stems and zero structural errors. Academic review and real-device testing remain outstanding.
+- Lesson-source commit: 362c5eb872622586b1a6d950b1c8fb9eaf592ae2.
