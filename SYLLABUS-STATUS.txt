@@ -287,3 +287,12 @@ SESSION 3 — MATHEMATICS MATRICES AND DETERMINANTS — 21 DECEMBER 2026
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 160 total Mathematics lesson questions; 10 Matrix lesson questions; all question rows have four options, valid answer indices and non-empty explanations; zero structural errors.
 - Commit: bd61d27c960e608c02bcbbb5d59d3f53d6fd0444 (lesson source).
 - Scope: this improves identified 3×3 matrix teaching and assessment only. It does not certify all matrix syllabus objectives, the complete Mathematics syllabus, or academic review of every existing answer key.
+
+
+SESSION 4 — MATHEMATICS GRAPHICAL INEQUALITIES — 21 DECEMBER 2026
+- Targeted gap: the prior graphical-solution note described boundary styles and test-point shading, but lacked a fully explicit coordinate-plotting example and adequate checks of the intersection and strict-boundary rules.
+- Expanded the worked system y ≥ 2x−1 and y < −x+5 with two plotting points for each boundary, correct solid/dashed line treatment, origin test, intersection calculation (2,3), overlap interpretation, and a reminder to choose a test point not on the boundary.
+- Added four assessment checks: solid versus dashed boundary, intersection of two boundary lines, identifying a point satisfying both inequalities, and recognizing a boundary point excluded by a strict inequality.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 164 total Mathematics lesson questions; 10 Inequalities questions; all questions have four options, valid answer indices and non-empty explanations; zero structural errors.
+- Commit: eed1254e2c88edcf95d9fae4ce9a4fcbbce38989 (lesson source).
+- Scope: targeted graphical-inequality remediation only; no claim that all Mathematics syllabus objectives or the full PWA have passed release QA.
