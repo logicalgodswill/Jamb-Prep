@@ -183,7 +183,8 @@ L('Mensuration','Mensuration',[
  ['Area of a circle of radius 14 cm (π = 22/7).',['616 cm²','88 cm²','196 cm²','308 cm²'],0,'22/7 × 196.'],
  ['Arc length for θ = 90°, r = 14 cm (π = 22/7).',['22 cm','44 cm','11 cm','88 cm'],0,'¼ × 88.'],
  ['Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).',['1,540 cm³','154 cm³','440 cm³','3,080 cm³'],0,'22/7 × 49 × 10.'],
- ["A sector of radius 7 cm subtends 90° at the centre. Find its area (π=22/7).",["38.5 cm²","77 cm²","154 cm²","19.25 cm²"],0,"Area=(90/360)πr²=¼×22/7×49=38.5 cm²."]]),
+ ["A sector of radius 7 cm subtends 90° at the centre. Find its area (π=22/7).",["38.5 cm²","77 cm²","154 cm²","19.25 cm²"],0,"Area=(90/360)πr²=¼×22/7×49=38.5 cm²."],
+ ["A square-based pyramid has base side 6 cm and perpendicular height 4 cm. Find its volume.",["48 cm³","72 cm³","24 cm³","144 cm³"],0,"V=1/3×36×4=48 cm³."]]),
 
 L('Loci','Loci',[
  ['What a locus is','A locus is the path traced by a point obeying a rule. Draw it by marking several points that satisfy the rule and joining them.'],
@@ -222,7 +223,8 @@ L('Trigonometry','Trigonometry',[
  ['Find the value of cos 120°.',['−1/2','1/2','√3/2','−√3/2'],0,'cos(180° − 60°) = −cos 60°.'],
  ['In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.',['5/13','12/13','5/12','13/5'],0,'Opposite over hypotenuse.'],
  ['Area of a triangle with sides 8 and 10 and included angle 30°.',['20','40','80','10'],0,'½ × 8 × 10 × ½.'],
- ["In a triangle, two sides are 5 cm and 7 cm and the included angle is 60°. Find the area.",["35√3/4 cm²","35/2 cm²","35√3/2 cm²","12 cm²"],0,"Area=½ab sin C=½×5×7×√3/2=35√3/4 cm²."]]),
+ ["In a triangle, two sides are 5 cm and 7 cm and the included angle is 60°. Find the area.",["35√3/4 cm²","35/2 cm²","35√3/2 cm²","12 cm²"],0,"Area=½ab sin C=½×5×7×√3/2=35√3/4 cm²."],
+ ["What is the period of y=sin 2x when x is measured in degrees?",["180°","360°","90°","720°"],0,"Period=360°/2=180°."]]),
 
 L('Differentiation','Differentiation',[
  ['The idea','The derivative dy/dx is the gradient of the curve and the rate of change of y with respect to x. It comes from the limit of (f(x + h) − f(x))/h as h → 0.'],
