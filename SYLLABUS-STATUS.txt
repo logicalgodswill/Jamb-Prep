@@ -186,3 +186,9 @@ PHYSICS MEASUREMENTS AND GRAPH INTERPRETATION EXPANSION — 21 DECEMBER 2026
 - Added explicit teaching on position, origin/reference frames, coordinates, distance versus displacement, and position–time graph gradients.
 - Added two checks on displacement and interpreting a position–time graph. Measurements lesson now has seven checks; Physics has 200 lesson checks in total.
 - This closes only these identified teaching gaps; measurement instrument uncertainty, graphical analysis and all remaining objectives still require a detailed check against the IBASS wording.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Expanded the Physics Scalars and vectors lesson with two additional application checks: opposite-direction force resultants and perpendicular relative velocity.
+- Physics topic lesson checks: 202. Total dedicated lesson checks across all four subjects: 594 (Mathematics 114, Physics 202, English 134, Chemistry 144).
+- This is a focused content increment, not completion of the 40–100 questions-per-topic target or the detailed syllabus and academic review gates.

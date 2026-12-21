@@ -8,7 +8,7 @@ https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
 
 ## Verification status
 
-The current IBASS PDF contains 39 numbered syllabus topics. The app has 39 Physics lesson objects, and their topic labels match the official numbered topics. The 39 lessons currently contain 200 in-lesson questions in total: Measurements has seven, Motion has six, and the other 37 lessons have five each. This establishes topic-level traceability only. It does **not** establish that every subtopic and every individual “Candidates should be able to” objective is fully explained, worked, and assessed. The lesson text and answer keys still require a detailed academic audit.
+The current IBASS PDF contains 39 numbered syllabus topics. The app has 39 Physics lesson objects, and their topic labels match the official numbered topics. The 39 lessons currently contain 202 in-lesson questions in total: Measurements has seven, Scalars and vectors has six, Motion has six, and the other 36 lessons have five each. This establishes topic-level traceability only. It does **not** establish that every subtopic and every individual “Candidates should be able to” objective is fully explained, worked, and assessed. The lesson text and answer keys still require a detailed academic audit.
 
 The objective summaries below are an inventory of the official syllabus requirements, not a claim that all have passed content review. Any topic with a matching lesson still remains **pending objective-by-objective validation** until the actual lesson body and assessment are checked against each listed requirement.
 

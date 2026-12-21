@@ -28,7 +28,9 @@ LP('Scalars and vectors','Scalars and vectors',[
  ['A 20 N force acts at 60° to the horizontal. Its horizontal component is ___.',['10 N','17.3 N','20 N','40 N'],0,'20 cos 60° = 10 N.'],
  ["A displacement of 6 m east and 8 m north has magnitude ___.",["10 m","14 m","2 m","48 m"],0,"Resultant magnitude=√(6²+8²)=10 m."],
  ["Two forces of 10 N and 10 N act at 120° to each other. Their resultant magnitude is ___.",["10 N","17.3 N","20 N","0 N"],0,"R²=10²+10²+2(10)(10)cos120°=100, so R=10 N."],
- ["A vector of magnitude 10 N makes 30° with the horizontal. Its vertical component is ___.",["5 N","8.66 N","10 N","20 N"],0,"Vertical component=10 sin30°=5 N."]]),
+ ["A vector of magnitude 10 N makes 30° with the horizontal. Its vertical component is ___.",["5 N","8.66 N","10 N","20 N"],0,"Vertical component=10 sin30°=5 N."],
+ ["Two forces of 12 N east and 5 N west act on an object. The resultant is ___.",["7 N east","17 N east","7 N west","17 N west"],0,"Choose east as positive: 12−5=7 N east."],
+ ["A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.",["5 m/s","7 m/s","1 m/s","12 m/s"],0,"The velocities are perpendicular: v=√(4²+3²)=5 m/s."]]),
 
 LP('Motion','Motion',[
  ['Linear motion','v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Use g = 10 m/s² downwards for free fall. Gradient of a distance–time graph is velocity; gradient of velocity–time is acceleration; area under velocity–time is distance.'],
