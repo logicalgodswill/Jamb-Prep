@@ -336,7 +336,6 @@ LP('Dispersion of light and electromagnetic spectrum','Dispersion of light and e
  ['The primary colours of light are ___.',['red, green, blue','red, yellow, blue','cyan, magenta, yellow','red, green, yellow'],0,'Adding them gives white.'],
  ["Which visible colour has the longest wavelength?",["Red","Violet","Blue","Green"],0,"Red light has the longest wavelength in the visible spectrum."],
  ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."],
- ["Which colour is deviated least by an ordinary glass prism?",["red","violet","blue","green"],0,"Red light has the longest visible wavelength and generally the lowest refractive index in glass."],
  ["A prism separates white light into colours because the refractive index of glass ___.",["depends on wavelength","is the same for every wavelength","depends only on intensity","is zero for red light"],0,"Dispersion occurs because different wavelengths travel at different speeds in glass and refract by different amounts."],
  ["A converging lens has focal length 20 cm. Its power is ___.",["+5 D","−5 D","+0.05 D","−0.05 D"],0,"P=1/f in metres=1/0.20=+5 dioptres."]]),
 
@@ -360,7 +359,6 @@ LP('Capacitors','Capacitors',[
  ['2 μF and 3 μF in parallel give ___.',['5 μF','1.2 μF','6 μF','0.83 μF'],0,'They add.'],
  ['The energy stored in 100 μF at 10 V is ___.',['5 × 10⁻³ J','0.1 J','0.5 J','1 J'],0,'½CV².'],
  ["A capacitor stores 6 μC at a potential difference of 3 V. Its capacitance is ___.",["2 μF","18 μF","0.5 μF","9 μF"],0,"C=Q/V=6/3=2 μF."],
- ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."],
  ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."],
  ["Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.",["2 μF","9 μF","3 μF","18 μF"],0,"1/C=1/6+1/3=1/2, hence C=2 μF."],
  ["Two charges exert 18 N on each other. If their separation is tripled with charges unchanged, the new force is ___.",["2 N","6 N","54 N","162 N"],0,"Coulomb force varies as 1/r²; 18/3²=2 N."]]),
