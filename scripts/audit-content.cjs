@@ -253,6 +253,24 @@ check(sw.includes('cache.addAll(CORE)'), 'Service worker must install the comple
 check(!sw.includes('Install is tolerant'), 'Service-worker comments must not describe atomic installation as best-effort caching');
 check(app.includes(`version:'${version}'`), 'Progress-backup metadata version does not match VERSION.txt');
 
+// Static CBT workflow contracts. These guards catch accidental removal of
+// core behaviours; browser-level interaction testing is still a release gate.
+const cbtContracts = {
+  persistsRun: app.includes("const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}}"),
+  createsTimedPaper: app.includes("endAt:Date.now()+120*60*1000"),
+  enforcesPaperSplit: app.includes("counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40"),
+  validatesQuestionOrder: app.includes("order.length!==n||new Set(order).size!==n"),
+  savesAnswerAndFlag: app.includes("run.picks[run.pos]=Number(b.dataset.choice);saveRun();drawTest();") && app.includes("run.flags[run.pos]=!run.flags[run.pos];saveRun();drawTest();"),
+  supportsNavigation: app.includes("area.querySelectorAll('[data-go]')") && app.includes("area.querySelectorAll('[data-sub]')"),
+  resumesSavedRun: app.includes("function startTest(){const saved=savedRun();"),
+  autoSubmitsOnExpiry: app.includes("if(left<=0)submitTest(true)"),
+  recordsResults: app.includes("localStorage.setItem(AN_KEY,JSON.stringify(an))") && app.includes("localStorage.setItem('jamb350cbt-v15',JSON.stringify(cbtRecord))"),
+  clearsCompletedRun: app.includes("localStorage.removeItem(RUN_KEY)"),
+  supportsBackupRestore: app.includes("function downloadBackup()") && app.includes("localStorage.setItem(key,v);") && app.includes("location.reload();")
+};
+for (const [name, ok] of Object.entries(cbtContracts)) check(ok, `CBT workflow contract missing: ${name}`);
+
+
 for (const icon of manifest.icons || []) {
   check(fs.existsSync(path.join(root, icon.src)), `Manifest icon is missing: ${icon.src}`);
 }
@@ -277,6 +295,7 @@ const report = {
   topicCoverage,
   lessonPracticeRows,
   lessonPracticeBySubject,
+  cbtContracts,
   englishPassageRows: passage.count,
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
