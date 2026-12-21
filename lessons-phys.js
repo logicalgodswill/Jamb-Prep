@@ -298,10 +298,10 @@ LP('Light energy','Light energy',[
 
 LP('Reflection of light','Reflection of light',[
  ['Laws','The incident ray, reflected ray and normal lie in one plane, and the angle of incidence equals the angle of reflection. A plane mirror forms a virtual image as far behind the mirror as the object is in front. If a mirror turns through θ, the reflected ray turns through 2θ.'],
- ['Curved mirrors and sign convention','For spherical mirrors use 1/f = 1/u + 1/v with the real-is-positive convention: u is positive for a real object in front; v is positive for a real image in front and negative for a virtual image behind; f is positive for concave and negative for convex mirrors. Radius R=2f. Signed magnification m=−v/u; a negative value means inverted and a positive value means erect. Concave mirrors form real, inverted images for objects beyond the focal point and virtual, erect, magnified images inside it. Convex mirrors form virtual, erect, diminished images.'],
- ['Principal-ray construction','Draw the principal axis and mirror, mark the pole P, focus F and centre C. From the top of the object draw (1) a ray parallel to the axis, reflected through F for a concave mirror (or appearing to come from F for a convex mirror); (2) a ray through C, which retraces its path; or (3) a ray through F, reflected parallel to the axis. The intersection of reflected rays gives the image; extend diverging rays backwards with dashed lines to locate a virtual image.'],
- ['Applications','Periscopes and kaleidoscopes use plane mirrors; car headlamps use concave reflectors and driving mirrors use convex mirrors. Two plane mirrors inclined at θ give N=360°/θ−1 images when 360°/θ is an integer; otherwise use the appropriate integer-count rule for the arrangement.']
-],'Object 30 cm from a concave mirror of focal length 10 cm: 1/10=1/30+1/v, so v=15 cm. Signed magnification m=−15/30=−0.5: the image is real, inverted and half the object height.',[
+ ['Curved mirrors','1/f = 1/u + 1/v (real-is-positive); f = R/2; magnification m = v/u. Concave mirror: real inverted image when the object is beyond f, virtual erect magnified image when it is inside f. Convex mirror: always virtual, erect and diminished.'],
+ ['Applications','Periscopes, kaleidoscopes, sextants, car headlamps (concave) and driving mirrors (convex). Two mirrors at angle θ give 360°/θ − 1 images.'],
+ ['Method','Use ray diagrams with the principal rays and check the sign convention.']
+],'Object 30 cm from a concave mirror of f = 10 cm: 1/v = 1/10 − 1/30 = 1/15, so v = 15 cm and m = 0.5.',[
  ['Mirrors inclined at 60° form ___ images.',['5','6','3','4'],0,'360/60 − 1.'],
  ['A convex mirror always forms an image that is ___.',['virtual, erect and diminished','real and inverted','virtual and magnified','real and magnified'],0,'It is a diverging mirror.'],
  ["An object is 4 cm in front of a plane mirror. Its image is formed ___.",["4 cm behind the mirror","2 cm behind the mirror","8 cm behind the mirror","4 cm in front of the mirror"],0,"A plane mirror forms an image as far behind it as the object is in front."],
@@ -309,13 +309,11 @@ LP('Reflection of light','Reflection of light',[
  ["A plane mirror is rotated through 10° while the incident ray remains fixed. The reflected ray turns through ___.",["20°","10°","5°","40°"],0,"A mirror rotation by θ rotates the reflected ray by 2θ."]]),
 
 LP('Refraction of light','Refraction of light',[
- ['Snell’s law and refractive index','n₂₁=sin i/sin r=v₁/v₂. For air to a medium, n≈sin i/sin r=c/v. Frequency remains constant at a boundary while speed and wavelength change. Light bends towards the normal on entering a medium of higher refractive index. For near-normal viewing across a plane boundary, n≈real depth/apparent depth.'],
- ['Critical angle and total internal reflection','For light travelling from refractive index n₁ to a lower index n₂, sin C=n₂/n₁; for glass to air, sin C=1/n. Total internal reflection requires travel from optically denser to rarer medium and i>C. Uses include optical fibres and reflecting prisms.'],
- ['Prism: deviation and minimum deviation','The angle of deviation D is the angle between the direction of the incident ray produced and the emergent ray. At minimum deviation Dm, the path is symmetric: i=e and r₁=r₂=A/2. Refractive index n=sin[(A+Dm)/2]/sin(A/2), where A is the prism angle. Rearrange to find Dm or n; use degrees consistently.'],
- ['Lateral displacement through a parallel-sided slab','A ray entering a parallel-sided glass slab bends towards the normal and emerges parallel to the incident ray, but shifted sideways. Lateral displacement d=t sin(i−r)/cos r, where t is slab thickness, i is incidence angle and r is refraction angle. It increases with slab thickness and incidence angle (for a fixed material and wavelength); it is zero at normal incidence.'],
- ['Ray diagrams and lenses','For a converging lens, draw a ray parallel to the principal axis (refracts through the far focus) and a ray through the optical centre (continues undeviated); their intersection locates the image. A ray through the near focus emerges parallel to the axis. A diverging lens sends a parallel ray as if from its near focus; extend refracted rays backwards to locate a virtual image. For thin lenses use 1/f=1/u+1/v with real-is-positive distances (real object u>0; real image v>0; virtual image v<0; convex f>0; concave f<0). Signed magnification m=−v/u. Newton’s formula f²=xy, where x and y are the object and image distances measured from the respective focal points.'],
- ['Method','Draw the normal at the point of incidence, label i and r from the normal (not the surface), and show the ray bending correctly. For a slab, show parallel incident and emergent rays with the sideways shift. For a prism, mark A, i, e and D before substituting.']
-],'For a prism with A=60° and minimum deviation Dm=40°, n=sin50°/sin30°≈1.532. For a slab with t=4 cm, i=60° and r=35°, d=4 sin25°/cos35°≈2.07 cm. For n=2, sin C=1/2 so C=30°.',[
+ ['Laws and refractive index','Snell’s law: n = sin i/sin r = c/v. Light bends towards the normal when entering a denser medium. Real depth/apparent depth = n.'],
+ ['Critical angle and total internal reflection','sin C = 1/n. Total internal reflection requires light to travel from a denser to a less dense medium with an incidence angle greater than C. It is used in optical fibres, prisms, binoculars and explains mirages.'],
+ ['Prisms and lenses','Minimum deviation: n = sin[(A + D)/2]/sin(A/2). Lens formula 1/f = 1/u + 1/v; m = v/u; Newton’s formula f² = ab. Converging (convex) lenses have positive f.'],
+ ['Method','Draw the ray, mark the normal, use Snell’s law, and check for total internal reflection.']
+],'sin 60°/sin 30° = 0.866/0.5 = 1.73 = √3. Critical angle for n = 2: sin C = 1/2, C = 30°.',[
  ['Find the critical angle for n = 2.',['30°','60°','45°','90°'],0,'sin C = 1/2.'],
  ['Real depth 6 m, n = 1.5. Apparent depth ___.',['4 m','9 m','3 m','6 m'],0,'6/1.5.'],
  ["The refractive index of glass is 1.5. Its critical angle in air is approximately ___.",["41.8°","30.0°","48.2°","60.0°"],0,"sin C=1/1.5=2/3, so C≈41.8°."],
@@ -323,12 +321,11 @@ LP('Refraction of light','Refraction of light',[
  ["The critical angle for a glass-air boundary is 42°. Total internal reflection occurs when light in glass strikes the boundary at ___.",["50°","30°","42°","20°"],0,"Total internal reflection requires incidence greater than the critical angle and travel from denser to rarer medium."]]),
 
 LP('Optical instruments','Optical instruments',[
- ['Power, lens combinations and image formation','Power P=1/f with f in metres; unit is dioptre (D). A convex lens has positive power and a concave lens negative power. For thin lenses in contact, Ptotal=P₁+P₂. Use 1/f=1/u+1/v (real-is-positive) and signed m=−v/u. The eye forms a real, inverted image on the retina; the near point of a normal eye is about 25 cm.'],
- ['Sight defects and corrections','Myopia (short sight): distant objects are blurred because the image would form in front of the retina; a diverging (concave) lens moves the focus back. Hypermetropia (long sight): near objects are blurred because the image would form behind the retina; a converging (convex) lens brings the focus forward.'],
- ['Magnifier and microscope','A simple magnifier is a convex lens with the object inside its focal length, producing a virtual, erect, magnified image. A compound microscope uses a short-focal-length objective to form a real enlarged intermediate image, then an eyepiece magnifies it. In normal adjustment, approximate angular magnification is M=(L/fₒ)(D/fₑ) for a compound microscope (final image at infinity), where L is tube length and D is the least distance of distinct vision.'],
- ['Astronomical telescope, camera and projector','For an astronomical telescope in normal adjustment, angular magnification magnitude M=fₒ/fₑ and tube length≈fₒ+fₑ. A camera uses a converging lens to form a real, inverted image on its sensor; focusing changes the lens-sensor distance. A projector forms a real, enlarged image on a screen with the object just beyond the focal point.'],
- ['Worked instrument calculations','A telescope with fₒ=100 cm and fₑ=5 cm has M=100/5=20. A compound microscope with L=16 cm, fₒ=0.8 cm, fₑ=4 cm and D=25 cm has M≈(16/0.8)(25/4)=125.']
-],'Telescope fₒ=100 cm, fₑ=5 cm: M=20. Microscope example: (16/0.8)×(25/4)=125.',[
+ ['Power and lenses','Power P = 1/f (f in metres), in dioptres. Lenses in contact: powers add. The eye forms a real, inverted, diminished image on the retina; near point about 25 cm.'],
+ ['Sight defects','Short sight (myopia): far objects blurred, corrected by a concave lens. Long sight (hypermetropia): near objects blurred, corrected by a convex lens.'],
+ ['Instruments','Simple magnifier: object inside f. Compound microscope: objective forms a real magnified image that the eyepiece magnifies further. Astronomical telescope in normal adjustment: M = fₒ/fₑ. Camera and projector: converging lens with a real image.'],
+ ['Method','Use the lens formula and 1/f, then angular magnification formulas.']
+],'Telescope fₒ = 100 cm, fₑ = 5 cm: M = 20.',[
  ['A lens of focal length 25 cm has power ___.',['+4 D','+0.25 D','+25 D','+0.04 D'],0,'1/0.25.'],
  ['Short sight is corrected with a ___ lens.',['concave','convex','plane','cylindrical'],0,'It diverges the rays.'],
  ["A lens has power +2 dioptres. Its focal length is ___.",["0.5 m","2 m","4 m","0.2 m"],0,"P=1/f, so f=1/2=0.5 m."],
@@ -388,11 +385,10 @@ LP('Electric cells','Electric cells',[
 
 LP('Current electricity','Current electricity',[
  ['Ohm’s law','V = IR. e.m.f. is the energy per unit charge supplied by a cell; p.d. is the energy per unit charge used. Lost volts = Ir. Resistance R = ρL/A, where ρ is the resistivity.'],
- ['Series/parallel networks and Kirchhoff laws','Series: Rₜ=R₁+R₂+…; the same current flows through each component and supply voltage is shared. Parallel: 1/Rₜ=1/R₁+1/R₂+…; the same p.d. is across each branch and branch currents add. Kirchhoff junction rule: algebraic sum of currents at a junction is zero (current in=current out). Loop rule: algebraic sum of potential changes around a closed loop is zero. Choose a current direction; a negative answer means the actual direction is opposite.'],
- ['Worked Kirchhoff loop method','For a single loop with a 12 V source and 2 Ω and 4 Ω series resistors, I=12/(2+4)=2 A. Voltage drops are 4 V and 8 V, summing to 12 V. In a two-branch parallel network, write the junction equation I=I₁+I₂ and use V=I₁R₁=I₂R₂ for the common branch voltage.'],
- ['Meter bridge and potentiometer','A metre bridge is a practical Wheatstone bridge. At balance, if unknown resistance X is in the left gap and known S in the right gap, X/S=l/(100−l), where l is the balance length in cm measured from the left end. A potentiometer compares emfs by balancing potential drops: E₁/E₂=l₁/l₂ for the same uniform wire current. It measures a cell’s emf without drawing current at balance. To find internal resistance r, compare open-circuit emf E and terminal p.d. V with a known external resistance R: r=R(E/V−1).'],
- ['Method','Draw the circuit, mark assumed current directions and polarities, then apply junction and loop equations consistently. For a metre bridge, state which gap contains X before using the length ratio.']
-],'30 Ω and 60 Ω in parallel: Rₜ=30×60/(30+60)=20 Ω. For a metre bridge with X in the left gap, S=5 Ω and l=40 cm: X/5=40/60, so X=3.33 Ω. For a potentiometer, l₁=60 cm and l₂=45 cm: E₁/E₂=60/45=4/3.',[
+ ['Combinations','Series: R = R₁ + R₂ + …; parallel: 1/R = 1/R₁ + 1/R₂ + …, or R₁R₂/(R₁ + R₂) for two. Kirchhoff’s laws: currents into a junction sum to zero; around a loop the e.m.f.s equal the sum of the p.d.s.'],
+ ['Measurement','Meter bridge: R/S = l/(100 − l). Potentiometer: compares e.m.f.s accurately without drawing current from the cells and measures internal resistance.'],
+ ['Method','Simplify the circuit step by step, find the total resistance and the current, then the p.d.s.']
+],'30 Ω and 60 Ω in parallel: 1800/90 = 20 Ω.',[
  ['Three 6 Ω resistors in parallel give ___.',['2 Ω','18 Ω','6 Ω','0.5 Ω'],0,'6/3.'],
  ['A wire is doubled in length with the same area. Its resistance is ___.',['doubled','halved','the same','quadrupled'],0,'R ∝ L.'],
  ["A 12 V battery is connected across a 4 Ω resistor. The current is ___.",["3 A","48 A","0.33 A","8 A"],0,"I=V/R=12/4=3 A."],
@@ -439,11 +435,9 @@ LP('Force on a current-carrying conductor','Force on a current-carrying conducto
 LP('Electromagnetic induction','Electromagnetic induction',[
  ['Faraday and Lenz','Faraday’s law: induced e.m.f. = −NΔΦ/Δt. Lenz’s law: the induced current opposes the change that produces it (conservation of energy). For a moving conductor E = BLv.'],
  ['Generators and transformers','a.c. generator: coil rotating in a field with slip rings; d.c. generator uses a commutator. Transformer: Vs/Vp = Ns/Np; ideal VpIp = VsIs; efficiency = output/input. Step-up: more secondary turns. The induction coil produces high voltages from a d.c. supply.'],
- ['Faraday’s laws, flux linkage and Lenz’s law','Magnetic flux Φ=BA cosθ through one turn; flux linkage=NΦ. The magnitude of induced emf is |ε|=N|ΔΦ|/Δt (or N|dΦ/dt|); the minus sign in ε=−N dΦ/dt represents Lenz’s law. The induced current opposes the change in flux linkage that produces it. A larger number of turns or faster flux change gives a larger induced emf. For a straight conductor moving perpendicular to a uniform field, ε=BLv.'],
- ['Self and mutual inductance','Self-induced emf ε=−L(ΔI/Δt); L is measured in henry. Energy stored in an inductor is U=½LI². Mutual induction occurs when changing current in one coil changes flux linkage in a neighbouring coil and induces emf there. Inductors in series (uncoupled): Lₜ=L₁+L₂+…; in parallel (uncoupled): 1/Lₜ=1/L₁+1/L₂+…. Eddy currents in solid cores cause heating; laminated cores reduce them.'],
- ['Generators and transformers','An a.c. generator uses a rotating coil and slip rings; a simple d.c. generator uses a split-ring commutator. For an ideal transformer Vs/Vp=Ns/Np and VpIp=VsIs. A step-up transformer has Ns>Np and lower secondary current; a step-down has Ns<Np. Transformers require changing magnetic flux and therefore operate with a.c., not steady d.c.'],
- ['Worked induction calculations','A 200-turn coil has flux per turn change from 0.03 Wb to 0.01 Wb in 0.20 s: |ε|=200×0.02/0.20=20 V. A 0.4 m rod moves at 5 m/s perpendicular to a 0.3 T field: ε=BLv=0.3×0.4×5=0.6 V. An inductor of 0.5 H carries 2 A: U=½×0.5×2²=1 J.']
-],'200 primary turns, 50 secondary, 240 V: Vs=240×50/200=60 V. For the 200-turn coil above, induced emf magnitude=20 V.',[
+ ['Inductance and eddy currents','Self-inductance L is measured in henry; energy stored = ½LI². Eddy currents in iron cores waste energy as heat; reduce them by laminating the core; use them in induction heating and braking.'],
+ ['Method','Identify the changing flux, find the rate, and apply Lenz’s law for direction.']
+],'200 primary turns, 50 secondary, 240 V: Vs = 240 × 50/200 = 60 V.',[
  ['A step-up transformer has ___.',['more turns on the secondary','more turns on the primary','equal turns','no core'],0,'Vs/Vp = Ns/Np.'],
  ['Lenz’s law is an example of conservation of ___.',['energy','charge','mass','volume'],0,'The induced current opposes the change.'],
  ["According to Lenz’s law, an induced current flows in a direction that ___.",["opposes the change producing it","supports the change producing it","is always clockwise","is independent of magnetic flux"],0,"The induced effect opposes the change in magnetic flux that causes it."],
@@ -451,11 +445,11 @@ LP('Electromagnetic induction','Electromagnetic induction',[
  ["A transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",["48 V","120 V","240 V","1200 V"],0,"Vs/Vp=Ns/Np=100/500; Vs=240×0.2=48 V."]]),
 
 LP('Simple a.c. circuits','Simple a.c. circuits',[
- ['Peak, r.m.s. and phase','For a sinusoidal supply, Vᵣₘₛ=V₀/√2 and Iᵣₘₛ=I₀/√2; f=1/T and ω=2πf. Mains supply is nominally about 230 V r.m.s. at 50 Hz in Nigeria. In a pure resistor, current and voltage are in phase. In a pure inductor, current lags voltage by 90°; in a pure capacitor, current leads voltage by 90°.'],
- ['Reactance and impedance','Inductive reactance X_L=2πfL; capacitive reactance X_C=1/(2πfC). For a series RLC circuit, net reactance X=X_L−X_C and impedance Z=√[R²+(X_L−X_C)²]. Current Iᵣₘₛ=Vᵣₘₛ/Z; tanφ=(X_L−X_C)/R; power factor cosφ=R/Z. Average power P=VᵣₘₛIᵣₘₛcosφ=Iᵣₘₛ²R.'],
- ['Phasor interpretation and resonance','Represent sinusoidal voltages or currents as rotating vectors (phasors). In a series RLC circuit, take current as the reference: V_R is in phase with I, V_L leads I by 90° and V_C lags I by 90°. The supply-voltage phasor is the vector sum, so V=√[V_R²+(V_L−V_C)²]. At resonance X_L=X_C, the reactive voltages cancel, Z=R (minimum) and current is maximum; f₀=1/(2π√LC). Below resonance the circuit is capacitive; above resonance it is inductive.'],
- ['Method','Calculate X_L and X_C separately before subtracting. Do not add their magnitudes. Draw V_R horizontally and V_L−V_C vertically to construct the supply-voltage phasor triangle. Use r.m.s. values in power calculations.']
-],'For R=6 Ω and net reactance X=8 Ω, Z=√(6²+8²)=10 Ω and power factor=6/10=0.6. At Vᵣₘₛ=100 V, Iᵣₘₛ=10 A. If L=0.20 H and f=50 Hz, X_L=2π×50×0.20≈62.8 Ω.',[
+ ['Peak and r.m.s.','V(rms) = V₀/√2 and I(rms) = I₀/√2. f = 1/T. Mains: 220–240 V r.m.s., 50 Hz.'],
+ ['Reactance and impedance','Resistor: current in phase with voltage. Inductor: X_L = 2πfL, current lags by 90°. Capacitor: X_C = 1/(2πfC), current leads by 90°. R–L–C series: Z = √(R² + (X_L − X_C)²); tan φ = (X_L − X_C)/R; power factor = R/Z; average power = V_rms I_rms cos φ.'],
+ ['Resonance','At resonance X_L = X_C, so Z = R (minimum) and the current is maximum; f₀ = 1/(2π√(LC)).'],
+ ['Method','Find X_L and X_C first, then Z, then the current. Real (average) power is P = VᵣₘₛIᵣₘₛ cos φ; the power factor cos φ is the fraction of apparent power converted to real power in the circuit.']
+],'R = 6 Ω, net X = 8 Ω: Z = 10 Ω; power factor = 0.6. If Vᵣₘₛ = 100 V, current I = 100/10 = 10 A.',[
  ['The r.m.s. value of a voltage with peak 200 V is ___.',['100√2 V','200√2 V','100 V','400 V'],0,'200/√2 = 100√2.'],
  ['At resonance in a series R-L-C circuit, the impedance is ___.',['a minimum','a maximum','zero','infinite'],0,'It equals R.'],
  ["An alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.",["70.7 V","100 V","141.4 V","50 V"],0,"Vᵣₘₛ=V₀/√2=100/√2≈70.7 V."],
