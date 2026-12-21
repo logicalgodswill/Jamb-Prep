@@ -3,7 +3,7 @@
 **Official source:** JAMB IBASS, *Chemistry* syllabus PDF  
 https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf  
 **Retrieved:** 21 December 2026  
-**App build reviewed:** 2.5.5  
+**App build reviewed:** 2.5.7  
 **Lesson module:** `lessons-chem-eng.js`
 
 ## Verification status
