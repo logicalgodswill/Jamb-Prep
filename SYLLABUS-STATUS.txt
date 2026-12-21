@@ -33,7 +33,7 @@ The current official Use of English PDF describes 60 questions:
 
 IMPORTANT COVERAGE LIMITATIONS
 - The 109 entries are roadmap headings, not a verified line-by-line transcription of every official syllabus objective.
-- The app has 24 foundation/bridge lessons, 23 dedicated Mathematics topic lessons and 39 dedicated Physics topic lessons. It does not yet have comparable dedicated topic-lesson modules for English and Chemistry.
+- The app has 24 foundation/bridge lessons, 23 dedicated Mathematics topic lessons, 39 Physics topic lessons, five English topic lessons and five Chemistry topic lessons. English and Chemistry topic coverage is still partial.
 - A topic heading or a question tag does not prove that all objectives under that topic have been taught or assessed.
 - Per the user's instruction, the app intentionally contains no questions based on the prescribed reading text (the novel). Candidates should study the current JAMB-prescribed novel independently. The CBT's English practice set uses other English skills instead, so its 60-question distribution is a practice allocation, not a claim to reproduce every official component.
 - The app's 180-question CBT is a practice simulation. Its questions are original practice items, not authenticated JAMB past questions or official questions.
