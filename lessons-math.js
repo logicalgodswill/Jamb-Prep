@@ -176,9 +176,10 @@ L('Euclidean geometry and construction','Euclidean geometry and construction',[
 L('Mensuration','Mensuration',[
  ['Plane figures','Rectangle lw; triangle ½bh; parallelogram bh; trapezium ½(a + b)h; circle πr², circumference 2πr; use π = 22/7 or 3.14 as the question says.'],
  ['Arcs, chords and sectors','Arc = θ/360 × 2πr. Sector area = θ/360 × πr². Chord length = 2r sin(θ/2). Segment area = sector area − triangle area.'],
- ['Solids','Cuboid lwh; cylinder πr²h, curved surface 2πrh; cone ⅓πr²h, curved surface πrl where l = √(r² + h²); sphere 4/3 πr³, surface 4πr²; prism = base area × length; pyramid ⅓ × base × height.'],
+ ['Solids','Cuboid lwh; cylinder πr²h, curved surface 2πrh; cone ⅓πr²h, curved surface πrl where l = √(r² + h²); sphere 4/3 πr³, surface 4πr²; prism = base area × length; pyramid ⅓ × base × perpendicular height. For a square pyramid, total surface area is base area plus four triangular faces; distinguish slant height from perpendicular height.'],
+ ['Composite solids and exposed surface area','Split a composite solid into familiar shapes and add their volumes, subtracting any hollow or removed part. For surface area, count only exposed outer faces; do not count joined internal faces. A cylinder with a hemisphere on top has volume πr²h + 2πr³/3.']
  ['Earth as a sphere','On a great circle, 1° of arc subtends 60 nautical miles. Distance along a longitude (meridian) = θ/360 × 2πR. Distance along a latitude α = θ/360 × 2πR cos α.']
-],'Cone r = 7, h = 24: l = 25; curved surface = (22/7) × 7 × 25 = 550 cm².',[
+],'Cone r = 7, h = 24: l = 25; curved surface = (22/7) × 7 × 25 = 550 cm². A square pyramid with base side 6 cm and perpendicular height 4 cm has volume = 1/3 × 36 × 4 = 48 cm³. If its slant height is 5 cm, total surface area = 36 + 4(1/2 × 6 × 5) = 96 cm². A cylinder of radius 3 cm and height 10 cm with a hemisphere on top has volume = 90π + 18π = 108π cm³.',[
  ['Area of a circle of radius 14 cm (π = 22/7).',['616 cm²','88 cm²','196 cm²','308 cm²'],0,'22/7 × 196.'],
  ['Arc length for θ = 90°, r = 14 cm (π = 22/7).',['22 cm','44 cm','11 cm','88 cm'],0,'¼ × 88.'],
  ['Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).',['1,540 cm³','154 cm³','440 cm³','3,080 cm³'],0,'22/7 × 49 × 10.'],
@@ -214,7 +215,9 @@ L('Trigonometry','Trigonometry',[
  ['Ratios','In a right-angled triangle sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent (SOH CAH TOA). Exact values: sin 30° = ½, cos 60° = ½, sin 45° = cos 45° = 1/√2, tan 45° = 1, sin 60° = cos 30° = √3/2, tan 60° = √3, tan 30° = 1/√3.'],
  ['Elevation, depression and bearings','The angle of elevation is measured up from the horizontal; depression down from the horizontal. Bearings are measured clockwise from north using three digits, such as 045° or 225°.'],
  ['Sine and cosine rules','a/sin A = b/sin B = c/sin C. a² = b² + c² − 2bc cos A. Area = ½ ab sin C. Use the sine rule when a side and its opposite angle are known; the cosine rule for two sides and the included angle, or three sides.'],
- ['Angles beyond 90°','Use the quadrant: sin is positive in the 1st and 2nd quadrants, cos in the 1st and 4th, tan in the 1st and 3rd (ASTC). sin(180° − θ) = sin θ; cos(180° − θ) = −cos θ; sin(−θ) = −sin θ.']
+ ['Angles beyond 90°','Use the quadrant: sin is positive in the 1st and 2nd quadrants, cos in the 1st and 4th, tan in the 1st and 3rd (ASTC). sin(180° − θ) = sin θ; cos(180° − θ) = −cos θ; sin(−θ) = −sin θ.'],
+ ['Sine and cosine graphs','For y=sin x and y=cos x, period 360 degrees, range -1 to 1 and amplitude 1. Sine points: (0,0), (90,1), (180,0), (270,-1), (360,0). Cosine points: (0,1), (90,0), (180,-1), (270,0), (360,1). Plot and join smoothly. For y=a sin bx, amplitude=|a| and period=360/|b| degrees.'],
+ ['Special angles and non-right triangles','Know exact values for 0, 30, 45, 60 and 90 degrees; use symmetry for 75, 105 and 135 degrees. For a non-right triangle, identify opposite side-angle pairs before applying the sine rule; check that the angle sum is 180 degrees.']
 ],'A tower casts a 30 m shadow when the elevation of the sun is 60°. Height = 30 tan 60° = 30√3 m.',[
  ['Find the value of cos 120°.',['−1/2','1/2','√3/2','−√3/2'],0,'cos(180° − 60°) = −cos 60°.'],
  ['In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.',['5/13','12/13','5/12','13/5'],0,'Opposite over hypotenuse.'],
@@ -262,8 +265,10 @@ L('Representation of data','Representation of data',[
  ['Frequency tables','A frequency distribution lists each value (or class) and how often it occurs. Total frequency Σf = number of observations. Class width = upper boundary − lower boundary.'],
  ['Bar charts and histograms','Bar charts have gaps and height = frequency. Histograms use continuous classes with no gaps; for unequal widths use frequency density = frequency ÷ class width.'],
  ['Pie charts','Angle for a category = frequency/total × 360°. To read a pie chart: frequency = angle/360° × total.'],
- ['Reading graphs','Always read the scale and the labels first. Find totals and fractions from the table, then check that your sector angles add up to 360°.']
-],'Frequencies 10, 20, 30 and 40 total 100: the third sector is 30/100 × 360° = 108°.',[
+ ['Reading graphs','Always read the scale and labels first; check units and scales. In a histogram with unequal class widths, compare frequency densities (frequency divided by class width), not raw frequencies. Bar area represents frequency.'],
+ ['Worked histogram interpretation','Classes 0-10, 10-20 and 20-40 have frequencies 12, 18 and 20. Widths are 10, 10 and 20, so frequency densities are 1.2, 1.8 and 1.0. The second class has the tallest bar, but the last class has the greatest frequency.'],
+ ['Grouped median and modal class','For grouped data, estimate median = L + [(N/2 - cf)/f]h, where L is the lower class boundary of the median class, cf is cumulative frequency before it, f is its frequency and h is class width. The modal class has the greatest frequency (or greatest frequency density for unequal widths). For equal-width classes, estimated mode = L + [(f1-f0)/(2f1-f0-f2)]h.']
+],'Frequencies 10, 20, 30 and 40 total 100: the third sector is 30/100 × 360° = 108°. Histogram: classes 0-10, 10-20, 20-40 with frequencies 12,18,20 have densities 1.2,1.8,1.0. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median class 10-20; estimate =10+[(10-5)/9]×10=15.56.',[
  ['In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.',['120','90','360','60'],0,'30 × 360/90.'],
  ['Frequencies 6, 9, 15 give a pie sector for 9 of ___.',['108°','90°','54°','72°'],0,'9/30 × 360°.'],
  ['A class has boundaries 10–20 and frequency 30. The frequency density is ___.',['3','30','0.3','300'],0,'30 ÷ 10.'],
@@ -273,10 +278,10 @@ L('Representation of data','Representation of data',[
 
 L('Measures of location','Measures of location',[
  ['Mean, median and mode','Mean = Σx/n (or Σfx/Σf for a frequency table). Median is the middle value of ordered data (average of the two middle values if n is even). Mode is the most frequent value.'],
- ['Grouped data','Use class mid-points x. Mean = Σfx/Σf. The modal class has the highest frequency; the median class contains the (n/2)th value on the cumulative frequency.'],
+ ['Grouped data','Use class mid-points x. Mean = Σfx/Σf. The modal class has the highest frequency (or frequency density for unequal class widths); the median class contains the (N/2)th value on the cumulative frequency. Estimate grouped median with L+[(N/2-cf)/f]h. For equal-width classes, grouped mode = L+[(f1-f0)/(2f1-f0-f2)]h, where f1 is modal frequency and f0,f2 are adjacent frequencies.'],
  ['Cumulative frequency and the ogive','Plot cumulative frequency against the upper class boundary and join the points. Median = value at n/2; lower quartile at n/4; upper quartile at 3n/4; the percentile p at p/100 × n.'],
  ['Using the mean','If the mean of n numbers is m, their total is nm. When a new value is added, the new total = old total + value and the new mean = new total ÷ (n + 1).']
-],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11.',[
+],'Mean of 5, 7, 9, x is 8, so x = 32 − 21 = 11. Grouped median: frequencies 5,9,6 in classes 0-10,10-20,20-30 give N=20 and median≈10+[(10-5)/9]×10=15.56. On an ogive, read median at cumulative frequency N/2 and quartiles at N/4 and 3N/4.',[
  ['Median of 2, 9, 4, 7, 5.',['5','4','7','9'],0,'Ordered: 2, 4, 5, 7, 9.'],
  ['The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.',['8','6','10','7'],0,'24 − 16.'],
  ['The mode of 2, 3, 3, 4, 4, 4, 5 is ___.',['4','3','5','2'],0,'Most frequent.'],
@@ -286,8 +291,8 @@ L('Measures of dispersion','Measures of dispersion',[
  ['Range and mean deviation','Range = largest − smallest. Mean deviation = Σ|x − x̄| / n; use |x − x̄| for each value.'],
  ['Variance and standard deviation','Population variance = Σ(x − x̄)²/N (for a frequency table Σf(x − x̄)²/Σf, where N = Σf). Population standard deviation = √(population variance). If a question asks for sample variance, use the sample divisor n − 1 instead; do not mix the two conventions. Equivalent form: variance = Σx²/n − x̄².'],
  ['Interpreting','A larger standard deviation means more spread. Adding a constant to every value does not change the spread; multiplying by k multiplies the standard deviation by k.'],
- ['Steps','1) Find the mean. 2) Find each deviation. 3) Square (for population variance) or take absolute values (for mean deviation). 4) Sum and divide by N (or Σf) for population variance; divide by n − 1 for sample variance.']
-],'Data 2, 4, 6, 8: x̄ = 5; squared deviations 9, 1, 1, 9; variance = 20/4 = 5.',[
+ ['Steps','1) Find the mean. 2) Find each deviation. 3) Square for population variance or take absolute values for mean deviation. 4) Divide by N (or total frequency) for population variance; divide by n-1 for sample variance. For grouped mean deviation use Σf|x-mean|/Σf with class midpoints. For grouped population standard deviation use the square root of Σf(x-mean)^2/Σf.']
+],'Data 2, 4, 6, 8: x̄ = 5; squared deviations 9, 1, 1, 9; variance = 20/4 = 5. Grouped data: values 2,4,6 with frequencies 1,2,1 have mean 4; mean deviation=(1×2+2×0+1×2)/4=1; population variance=(1×4+2×0+1×4)/4=2 and standard deviation=√2.',[
  ['Range of 12, 5, 19, 8.',['14','7','24','19'],0,'19 − 5.'],
  ['Variance of 1, 3, 5.',['8/3','2','4','3'],0,'Deviations −2, 0, 2: 8/3.'],
  ['Each value in a data set is multiplied by 3. The standard deviation is ___.',['multiplied by 3','unchanged','multiplied by 9','increased by 3'],0,'Spread scales with k.'],
