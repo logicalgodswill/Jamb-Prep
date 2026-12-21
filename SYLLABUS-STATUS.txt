@@ -602,3 +602,15 @@ SESSION 32 — MATHEMATICS: TOPIC 2 OBJECTIVE AUDIT AND ASSESSMENT DEEPENING —
 - Lesson-source commit: c6d5e43a4ad894f913e012cb394ddcc45ad18611. Objective-map commit: 3d8ed8255e7fca898d1e96dcbc85720292448a15.
 - Structural audit and workflow status will be reported only after a fresh whole-file validation.
 - Next: verify the complete Mathematics file structure and new topic 2 question rows; continue with remaining topic 2 objective gaps before advancing.
+
+
+SESSION 33 — MATHEMATICS: INDICES, LOGARITHMS AND SURDS — 21 DECEMBER 2026
+- Continued the Mathematics-first sequence after checking the existing topic 3 lesson and objective map.
+- Identified thin assessment for solving index equations beyond simple positive integer powers, logarithmic equation domain restrictions, quotient-law applications, rationalising unlike-surd binomial denominators, surd division and standard-form calculations.
+- Expanded teaching with worked guidance on fractional/negative index equations, logarithmic-domain checks, change of base/conjugate rationalisation and standard-form multiplication/division.
+- Added eight distinct questions: two common-base index equations; logarithmic quotient simplification; a logarithmic equation with domain validation; rationalisation using a conjugate; surd division; and multiplication in standard form.
+- Topic 3 assessment: 10 to 18 checks (+8). Mathematics inventory: 23 lesson objects, 246 in-lesson checks (238 previously).
+- Recomputed answers: x=−1; x=1/2; log₂12−log₂3=2; log₃(x−1)=2 gives x=10; 5/(√5+√2)=5(√5−√2)/3; (3√8−√18)/√2=3; (3×10⁵)(4×10⁻³)=1.2×10³.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 3 remains PARTIAL pending full objective traceability, broader mixed equation forms and independent answer-key review.
+- Source commit: db4560fad3376a7f61a74c49448cff381c8b3f47; objective-map commit: 47abf70dadaf3e9f2bca1a7bbe6acbbf28ec087c.
+- This session has not independently certified the whole Mathematics answer key, nor performed browser/offline testing.
