@@ -349,6 +349,7 @@ LP('Electrostatics','Electrostatics',[
  ['Work to move 5 C through 20 V ___.',['100 J','4 J','25 J','15 J'],0,'W = qV.'],
  ["If the distance between two point charges is doubled, the electrostatic force becomes ___.",["one-quarter","one-half","twice","four times"],0,"Coulomb force varies inversely as the square of separation."],
  ["Two point charges are separated by distance r. If each charge is doubled and the separation is also doubled, the electrostatic force becomes ___.",["the same","twice as large","four times as large","one quarter"],0,"F∝q₁q₂/r²; numerator ×4 and denominator ×4, so F is unchanged."],
+ ["Two charges exert 18 N on each other. If their separation is tripled with charges unchanged, the new force is ___.",["2 N","6 N","54 N","162 N"],0,"Coulomb force varies as 1/r²; 18/3²=2 N."]
 ]),
 
 LP('Capacitors','Capacitors',[
