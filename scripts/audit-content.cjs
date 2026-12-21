@@ -186,11 +186,12 @@ const topicCoverage = {};
 for (const subject of Object.keys(data.OFFICIAL_SYLLABUS)) {
   const required = data.OFFICIAL_SYLLABUS[subject].flatMap(section => section[1])
     .filter(topic => !(subject === 'English' && topic === 'Approved reading text'));
-  const available = new Set(lessonTopicsBySubject[subject]);
+  const lessonSubject = subject === 'Use of English' ? 'English' : subject;
+  const available = new Set(lessonTopicsBySubject[lessonSubject]);
   const missing = required.filter(topic => !available.has(topic));
   topicCoverage[subject] = { required: required.length, mapped: required.length - missing.length, missing };
   check(missing.length === 0, `${subject} roadmap topics without an exact lesson mapping: ${missing.join('; ')}`);
-  const duplicates = lessonTopicsBySubject[subject].filter((topic, i, all) => all.indexOf(topic) !== i);
+  const duplicates = lessonTopicsBySubject[lessonSubject].filter((topic, i, all) => all.indexOf(topic) !== i);
   check(duplicates.length === 0, `${subject} has duplicate lesson topic labels: ${duplicates.join('; ')}`);
 }
 for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) {
