@@ -189,11 +189,15 @@ const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGenerated
 // Reuse the checked lesson questions in topic practice as well as inside
 // lessons. They stay out of the fixed 180-question CBT blueprint.
 const LESSON_BANK=[];let _ls=8000;
+const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
 for(const subject of SUBJECTS){
   for(const lesson of (expandedCourses[subject]||[])){
     if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
     for(const q of lesson.questions){
       if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
+      const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
+      if(existingPracticeStems.has(stemKey))continue;
+      existingPracticeStems.add(stemKey);
       const correct=q.o[q.a],wrong=q.o.filter((_,i)=>i!==q.a);
       LESSON_BANK.push(makeItem(subject,lesson.topic,q.q,correct,wrong,q.e,++_ls));
     }
