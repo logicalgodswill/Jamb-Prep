@@ -171,7 +171,7 @@ const subjectLessonCounts = {
   Chemistry: data.LESSONS_CHEM_ENG.Chemistry.length
 };
 check(subjectLessonCounts.English >= 15, 'Expected at least fifteen dedicated English topic lessons');
-check(subjectLessonCounts.Chemistry >= 12, 'Expected at least twelve dedicated Chemistry topic lessons');
+check(subjectLessonCounts.Chemistry >= 24, 'Expected all 24 dedicated Chemistry topic lessons');
 for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) {
   for (const lesson of lessons) {
     if (!syllabusTopics.has(lesson.topic)) errors.push(`${subject} lesson topic not found in syllabus roadmap: ${lesson.topic}`);
