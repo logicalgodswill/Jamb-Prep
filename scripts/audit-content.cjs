@@ -47,10 +47,9 @@ function validateRows(name, rows, shape = 'standard') {
         new Set([row[2], ...row[3]].map(String)).size === 4 &&
         row[1].trim().length > 0 && row[4].trim().length > 0;
     } else if (shape === 'passage') {
-      valid = valid && row.length === 6 && row.every(x => typeof x === 'string') &&
-        Array.isArray(row[4]) === false;
-      // Passage rows: topic, passage, question, answer, three distractors, explanation.
-      valid = valid && typeof row[4] === 'object' && Array.isArray(row[4]) &&
+      valid = valid && row.length === 6 && typeof row[0] === 'string' &&
+        typeof row[1] === 'string' && typeof row[2] === 'string' && typeof row[3] === 'string' &&
+        typeof row[5] === 'string' && Array.isArray(row[4]) &&
         row[4].length === 3 && new Set([row[3], ...row[4]]).size === 4;
     } else if (shape === 'cloze') {
       valid = valid && row.length === 3 && typeof row[0] === 'string' &&
