@@ -344,3 +344,12 @@ SESSION 8 — MATHEMATICS TRIGONOMETRY AND TRIANGLE APPLICATIONS — 21 DECEMBER
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 183 total Mathematics lesson checks; all question rows have exactly four distinct options, valid answer indices and non-empty explanations; zero structural errors.
 - Lesson-source commit: 6e33860e575d4c5e52ad49f5597284a9c158f122.
 - Scope: focused Trigonometry remediation only. Diagram-based graph/bearing exercises, objective-level syllabus re-audit and independent academic review remain outstanding; the overall Mathematics syllabus verdict remains PARTIAL.
+
+SESSION 9 — MATHEMATICS STATISTICS AND DATA INTERPRETATION — 21 DECEMBER 2026
+- Targeted gaps: the grouped-mean method was not demonstrated with a worked frequency-table calculation; ogive quartile reading and interquartile range were not directly assessed; one mean-algebra question was incorrectly placed in the Representation of Data lesson.
+- Added a grouped-mean worked example using class midpoints 5, 15 and 25 with frequencies 2, 3 and 5, giving estimated mean 18. Explicitly stated why grouped mean is an estimate.
+- Added an ogive section explaining Q1 at N/4, median at N/2, Q3 at 3N/4, interquartile range Q3−Q1, and interpolation as an estimate.
+- Added four checks to Measures of Location: restored the misplaced mean question to its proper lesson, grouped mean calculation, upper-quartile ogive reading, and interquartile range.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 187 total Mathematics lesson checks; Measures of Location now has nine checks; Representation of Data has seven. Every question has exactly four distinct options, a valid answer index and a non-empty explanation; zero structural errors.
+- Lesson-source commit: 85363ee44489f34f3d8fba1e024759d233066b31.
+- Scope: targeted grouped-statistics remediation only. Full objective-level re-audit, independent answer-key review, duplicate-stem cleanup and 40–100 questions-per-topic expansion remain outstanding. Overall Mathematics verdict remains PARTIAL.
