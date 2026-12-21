@@ -28,7 +28,9 @@ L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
  ['Solve 5x≡3 (mod 7).',['x≡1 (mod 7)','x≡2 (mod 7)','x≡3 (mod 7)','x≡4 (mod 7)'],1,'The inverse of 5 modulo 7 is 3 because 5×3≡1. Thus x≡3×3≡9≡2 (mod 7).']]),
 
 L('Fractions, decimals, approximations and percentages','Fractions, decimals, approximations and percentages',[
- ['Fractions and decimals','Add or subtract fractions with a common denominator. Multiply fractions straight across; divide by multiplying by the reciprocal. Convert a fraction to a decimal by dividing the top by the bottom.'],
+ ['Fractions and decimals','Add or subtract fractions with a common denominator. Multiply fractions straight across; divide by multiplying by the reciprocal. Convert a fraction to a decimal by dividing the top by the bottom. For terminating decimals, write the digits over 10, 100, 1,000, etc., then simplify. For recurring decimals, let x equal the recurring decimal, multiply by a power of 10 to align the repeating parts, subtract, and solve. Example: x=0.272727…; 100x=27.272727…; 99x=27, so x=3/11.'],
+ ['Decimal operations and order','For addition and subtraction, align decimal points before operating. For multiplication, multiply as whole numbers then place the decimal point using the total number of decimal places in the factors. For division by a decimal, multiply both dividend and divisor by the same power of ten to make the divisor a whole number. Follow brackets and the normal order of operations.'],
+ ['Rounding and bounds','To round to a given decimal place or significant figure, inspect the next digit: 0–4 leaves the last retained digit unchanged; 5–9 increases it by one. If a measurement is rounded to the nearest unit u, the original value lies from the rounded value minus u/2 (inclusive) to the rounded value plus u/2 (exclusive). For example, 4.7 cm to the nearest 0.1 cm means 4.65≤length<4.75 cm.'],
  ['Significant figures and decimal places','Significant figures start at the first non-zero digit. 0.004507 to 2 s.f. is 0.0045. Decimal places count digits after the point: 3.4567 to 2 d.p. is 3.46. Look at the next digit: 5 or more rounds up.'],
  ['Percentages, profit and loss','Percentage = part ÷ whole × 100. Profit % = profit ÷ cost price × 100; loss % likewise. Selling price after a 10% loss = 90% of cost price. Percentage error = error ÷ true value × 100.'],
  ['Simple interest, ratio, VAT and shares','Simple interest I = PRT/100. To share in the ratio a : b, divide by (a + b) and multiply by each part. VAT is a percentage of the price added on top. Shares: dividend = number of shares × dividend per share.'],
@@ -44,7 +46,13 @@ L('Fractions, decimals, approximations and percentages','Fractions, decimals, ap
  ['Evaluate 7/8÷14/15.',['15/16','49/120','16/15','7/15'],0,'7/8×15/14=15/16.'],
  ['Calculate 2.4÷0.06.',['40','4','0.4','400'],0,'240÷6=40.'],
  ['Measured length is 9.8 cm; true length is 10 cm. Find percentage error.',['2%','0.2%','20%','98%'],0,'|9.8−10|/10×100=2%.'],
- ['A ₦50,000 item attracts 7.5% VAT. Find the total price.',['₦53,750','₦57,500','₦50,750','₦46,250'],0,'VAT=₦3,750; total=₦53,750.']]),
+ ['A ₦50,000 item attracts 7.5% VAT. Find the total price.',['₦53,750','₦57,500','₦50,750','₦46,250'],0,'VAT=₦3,750; total=₦53,750.'],
+ ['Evaluate 12.48 + 3.7 − 0.965.',['15.215','15.315','16.215','14.215'],0,'Align decimal points: 12.480+3.700−0.965=15.215.'],
+ ['Evaluate 2.4 × 0.35.',['0.84','8.4','0.084','84'],0,'24×35=840; there are three decimal places in the factors, so the product is 0.840=0.84.'],
+ ['Express 0.363636… as a fraction in its lowest terms.',['4/11','3/11','36/100','11/3'],0,'Let x=0.363636…; 100x=36.363636…; subtracting gives 99x=36, hence x=36/99=4/11.'],
+ ['A length is 4.7 cm when measured to the nearest 0.1 cm. Which interval contains its actual value?',['4.65≤L<4.75','4.6≤L<4.8','4.69≤L<4.71','4.7≤L<4.8'],0,'Half of 0.1 is 0.05, so the lower bound is 4.65 cm inclusive and the upper bound is 4.75 cm exclusive.'],
+ ['Round 18.746 to 2 decimal places.',['18.75','18.74','18.70','18.80'],0,'The third decimal digit is 6, so the hundredths digit 4 rounds up to 5.'],
+ ['A price of ₦8,000 is reduced by 15%. Find the new price.',['₦6,800','₦7,200','₦6,500','₦7,000'],0,'15% of ₦8,000 is ₦1,200; subtracting gives ₦6,800.']]),
 
 L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Laws of indices','aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) is the nth root of a.'],
