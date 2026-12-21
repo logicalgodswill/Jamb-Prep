@@ -479,3 +479,13 @@ SESSION 21 — PHYSICS ASSESSMENT EXPANSION — 21 DECEMBER 2026
 - This is a source-structure and duplicate check, not independent academic validation. Numerical working was checked during authoring; a separate full answer-key review is still required.
 - Session commits: lesson source 437f25c0bf5fdcf1cf811f0bde8b6319e6789579; objective map d88becd086fb0e559d133e5ad73c1fa2dbb8cae1.
 - Physics remains incomplete pending full official-objective traceability, topic-specific breadth decisions, diagram/graph/practical coverage, independent academic review and real Android testing.
+
+
+SESSION 22 — PHYSICS SHM AND EQUILIBRIUM EXPANSION — 21 DECEMBER 2026
+- Motion: +5 checks; now 18. Teaching now explicitly covers SHM equations and energy, pendulum and spring periods, maximum speed/acceleration, angular motion and contact/field forces.
+- Equilibrium of forces: +4 checks; now 11. Teaching now explicitly covers three-force equilibrium, Lami's theorem conditions, force triangles/polygons, couple moment and stability.
+- Total added: 9. Physics inventory: 300 checks across 39 lesson objects.
+- Validation parsed all 39 lessons and 300 question rows: four distinct options, valid answer index, non-empty explanation, zero exact duplicate stems and zero structural errors.
+- Numerical answer checks were recalculated during authoring; a full independent answer-key review remains outstanding. No Android/browser runtime test in this session.
+- Lesson source commit: a5fcdc85b34278a3e71511ef88e0768461e2cb12; objective map commit: a1fabe08cd78bd8bb9df6b0eaca88664faebb012.
+- Physics remains in progress; question count alone does not establish syllabus completion. Complete objective traceability and practical/diagram coverage remain required.
