@@ -518,3 +518,14 @@ SESSION 25 — GEOMETRICAL OPTICS AND SPECTRUM ASSESSMENT — 21 DECEMBER 2026
 - Structural validation: 39 lesson objects and 329 question rows; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems or malformed structures.
 - Lesson-source commit: e6b58571007360487b73533d849c16a77c427680.
 - This does not certify academic accuracy or full syllabus coverage. Remaining: complete objective-by-objective mapping, visual ray constructions, practical/apparatus tasks, independent answer-key review and real Android install/offline/runtime tests.
+
+
+SESSION 26 — ELECTRICITY, INDUCTION AND AC ASSESSMENT — 21 DECEMBER 2026
+- Current electricity: +4 checks; now 14. Added potentiometer e.m.f. comparison, cell internal-resistance calculation, simultaneous two-mesh Kirchhoff solution and metre-bridge balance calculation.
+- Electromagnetic induction: +3 checks; now 12. Added self-induced e.m.f., energy stored in an inductor and mutual-induction assessment.
+- Simple a.c. circuits: +2 checks; now 13. Added capacitor phase relation and series-RLC resonance condition.
+- Added 9 checks. Physics inventory: 39 lesson objects, 338 in-lesson checks.
+- Structural validation: all 39 lessons parsed; all 338 questions have four distinct options, valid answer indices and non-empty explanations; zero exact duplicate stems and zero malformed structures.
+- Numerical checks independently recomputed during authoring: potentiometer ratio, internal resistance, mesh-current simultaneous equations, metre-bridge ratio, induced e.m.f. and inductor energy.
+- Lesson-source commit: 7ecb6ee43578e8a65f5ac3d84b88682f168f6b5e.
+- Remaining: circuit diagrams/phasor visuals, broader network configurations, equivalent inductance assessment, practical/apparatus coverage, full objective traceability, independent answer-key audit and Android runtime/offline tests.
