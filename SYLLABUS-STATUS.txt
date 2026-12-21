@@ -555,3 +555,16 @@ SESSION 28 — PHYSICS PRACTICAL MEASUREMENT, MOTION GRAPHS AND THERMAL APPLICAT
 - Updated PHYSICS-OBJECTIVE-MAP.md for topics 1, 3, 10, 15 and 17. These remain PARTIAL; a written question does not replace actual apparatus/graph diagrams or complete practical coverage.
 - Lesson-source commit: bbd196ce1c7b1e9c12cabb99ea8d9fcbff9dcdd5. Objective-map commit: 21da2a8015f2f2671c0e39c5cfad6242348040ff.
 - Remaining: actual plotted graphs and apparatus diagrams, wider objective coverage, independent academic answer-key audit, CBT integration/regression and real Android install/offline/runtime tests.
+
+
+SESSION 29 — MATHEMATICS: MODULAR ARITHMETIC REMEDIATION — 21 DECEMBER 2026
+- Began the Mathematics-first completion sequence, following the subject order agreed with the user.
+- Audited the Number bases and modular arithmetic lesson against the official objective map. Existing teaching included base conversion, four base operations, fractional conversion and an introductory modular example; the mapped gap was insufficient modular-operation assessment.
+- Expanded the teaching section to explain modular addition, subtraction, multiplication, least non-negative residues, multiplicative inverses and why modular division depends on gcd(a,m).
+- Added five distinct JAMB-style checks: modular addition, negative-residue subtraction, modular multiplication, a congruence with a non-invertible coefficient, and solving a congruence using a modular inverse.
+- Number bases and modular arithmetic: 9 to 14 checks (+5). Mathematics inventory: 23 lesson objects, 216 checks (previously 211).
+- Structural validation: all 23 lessons parsed; all 216 questions have four distinct options, valid answer indices and non-empty explanations; zero malformed structures and zero exact duplicate stems.
+- Recomputed new results: (38+27) mod 9 = 2; (14−23) mod 6 = 3; 7×11 mod 5 = 2; least positive solution of 3x≡6 (mod 9) is 2; solution of 5x≡3 (mod 7) is x≡2 (mod 7).
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic remains PARTIAL because the full base-2-to-10 coverage and broader fractional conversions still need evidence; five added checks do not close the full official objective.
+- Lesson-source commit: 9d9b6a2e52b37c41c67f232f49fd0062520be935.
+- Remaining in Mathematics: continue objective-by-objective gap closure, including fractional/decimal operations and visual diagram/graph requirements; independently review answer keys and then run whole-subject regression.
