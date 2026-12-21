@@ -25,13 +25,13 @@
 - A static source inventory is not proof that every answer, distractor, explanation or generated variant is academically correct.
 
 ## Automated source-audit result
-The new Node.js source audit completed successfully on the work branch (GitHub Actions run 7):
+The Node.js source audit completed successfully on the v2.4.2 work-branch commit (GitHub Actions run 48):
 - 109 roadmap topic entries detected.
 - All primary question rows, passage rows and cloze rows passed structural checks.
 - 167 supplementary practice items detected.
 - 1,380 generated Mathematics items and 2,173 generated Physics items passed option-structure and duplicate-stem checks.
-- 23 Mathematics and 39 Physics topic lessons detected.
-- Version metadata, HTML script assets, manifest icons and service-worker core assets passed consistency checks.
+- 23 Mathematics, 39 Physics, five English and five Chemistry topic lessons detected; the ten new English/Chemistry lessons passed structure, roadmap-topic and lesson-question checks.
+- Version metadata, HTML script assets, manifest icons and service-worker core assets passed consistency checks, including the new English/Chemistry lesson module.
 - Result: zero errors and zero warnings.
 
 This is structural/source validation only. It does not verify that every academic answer or explanation is correct, and it does not simulate the PWA in Android Chrome.
