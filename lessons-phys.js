@@ -22,7 +22,12 @@ LP('Motion','Motion',[
  ["A body is projected vertically upward at 30 m/s. Taking g=10 m/s², its maximum height is ___.",["45 m","30 m","90 m","15 m"],0,"At the top v=0; v²=u²−2gh, so h=900/20=45 m."],
  ["A child pushes a swing periodically at its natural frequency. The swing develops a large amplitude because of ___.",["resonance","refraction","diffraction","damping"],0,"At resonance the driving frequency matches the natural frequency, so energy is transferred efficiently and amplitude increases."],
  ["A ball is projected horizontally at 15 m/s from a 20 m cliff. Take g=10 m/s². How far from the foot of the cliff does it land?",["30 m","15 m","20 m","60 m"],0,"Vertical fall: 20=½(10)t², so t=2 s. Horizontal distance=15×2=30 m."],
- ["A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.",["3 N s west","1 N s east","3 N s east","15 N s west"],0,"Take east positive: Δp=0.2(−5−10)=−3 kg m/s, so impulse is 3 N s west."]]),
+ ["A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.",["3 N s west","1 N s east","3 N s east","15 N s west"],0,"Take east positive: Δp=0.2(−5−10)=−3 kg m/s, so impulse is 3 N s west."],
+ ["A velocity-time graph rises uniformly from 4 m/s to 12 m/s in 5 s. What displacement is represented?",["40 m","20 m","60 m","80 m"],0,"Displacement is the trapezium area: ½(4+12)×5=40 m."],
+ ["A force-time graph is triangular, with a base of 4 s and a peak force of 10 N. What impulse does it represent?",["20 N s","40 N s","10 N s","5 N s"],0,"Impulse is the area under the force-time graph: ½×4×10=20 N s."],
+ ["A 2 kg object moves at 10 m/s in a circle of radius 5 m. What centripetal force is required?",["40 N","20 N","10 N","100 N"],0,"F=mv²/r=2×10²/5=40 N."],
+ ["An object completes one revolution in 4 s. Its angular speed is ___.",["π/2 rad/s","2π rad/s","4π rad/s","π/4 rad/s"],0,"ω=2π/T=2π/4=π/2 rad/s."],
+ ["A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",["24 m","12 m","36 m","18 m"],0,"Taking upward as positive, vertical displacement is −15=10t−5t²; t=3 s (positive root), so horizontal distance=12×3=36 m."]]),
 
 LP('Gravitational field','Gravitational field',[
  ['Newton’s law of gravitation','F = Gm₁m₂/r². The force is proportional to each mass and inversely proportional to the square of the distance. Doubling the distance cuts the force to ¼.'],
