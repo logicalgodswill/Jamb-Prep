@@ -105,3 +105,9 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 - Chemistry's 24 roadmap entries now have matching dedicated lessons by topic label; this does not yet prove every detailed IBASS objective is taught or assessed.
 - Total guided lessons are now 125: 24 foundation/bridge, 23 Mathematics, 39 Physics, 15 English and 24 Chemistry.
 - Remaining high-priority work: verify Mathematics against the current official IBASS PDF; complete the detailed objective-to-lesson-to-question matrix for all subjects; audit all answer keys; expand quality-reviewed topic mastery banks; and run CBT/PWA browser regression tests.
+
+
+## Progress update — build 2.4.6
+- Added seven English lessons for the remaining roadmap areas. English now has 22 topic lessons; the prescribed reading-text objective remains an explicit external self-study exception.
+- Added an automated exact-label topic coverage gate: every roadmap heading must map to a dedicated lesson, except the approved reading-text item. This gate also checks duplicate topic labels. It is deliberately labelled topic-level coverage, not detailed objective-level completion.
+- Guided lesson inventory is now 132 (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry).
