@@ -316,15 +316,20 @@ L('Measures of dispersion','Measures of dispersion',[
 L('Permutation and combination','Permutation and combination',[
  ['Counting principles','If one task can be done in m ways and another in n ways, both can be done in m × n ways. n! = n(n − 1)…1 and 0! = 1.'],
  ['Permutations','ⁿPᵣ = n!/(n − r)! counts ordered arrangements of r from n. Words with repeated letters: n!/(p! q!…). Circular arrangements of n objects: (n − 1)!.'],
+ ['Circular arrangements — worked examples','For n distinct people seated around a round table, rotations are considered the same, so the number of arrangements is (n−1)!. Six people can therefore sit in 5! = 120 ways. If two named people must sit together, treat them as one block: the block plus the other four people gives five units around the table, arranged in 4! ways; the pair can swap places in 2 ways. Total = 4!×2 = 48. This round-table rule does not automatically apply to a necklace where turning the object over may also count as the same arrangement.'],
  ['Combinations','ⁿCᵣ = n!/(r!(n − r)!) counts selections where order does not matter. ⁿCᵣ = ⁿCₙ₋ᵣ. Choose a committee of 3 from 8: 8C3 = 56.'],
- ['Restrictions','Treat objects that must stay together as one block, then arrange the block inside itself. For “at least one”, subtract the “none” case from the total.']
+ ['Restrictions','Treat objects that must stay together as one block, then arrange the block inside itself. For a circular restriction, arrange the resulting units around the table using (units−1)!, then multiply by the internal arrangements of the block. For “at least one”, subtract the “none” case from the total.']
 ],'Arrangements of MATHEMATICS are 11!/(2! 2! 2!), because M, A and T each appear twice.',[
  ['How many ways can 4 books be arranged on a shelf?',['24','16','12','4'],0,'4!.'],
  ['Find 6C2.',['15','30','12','8'],0,'6!/(2! 4!).'],
  ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'5!/(2! 2!).'],
  ["How many ordered selections of two different objects can be made from seven?",["42","21","14","49"],0,"⁷P₂=7×6=42."],
  ["How many committees of three can be selected from ten people?",["120","720","30","90"],0,"¹⁰C₃=120."],
- ["How many distinct arrangements can be made from the letters of LEVEL?",["30","60","120","20"],0,"5!/(2!×2!)=30 because L and E each repeat twice."]]),
+ ["How many distinct arrangements can be made from the letters of LEVEL?",["30","60","120","20"],0,"5!/(2!×2!)=30 because L and E each repeat twice."],
+ ["In how many ways can 6 distinct people sit around a round table?",["120","720","24","60"],0,"Circular rotations are identical, so (6−1)!=5!=120."],
+ ["Five people sit around a round table. In how many arrangements can they sit?",["24","120","20","60"],0,"The number of circular arrangements is (5−1)!=24."],
+ ["Six people sit around a round table. In how many arrangements can two specified people sit together?",["48","24","120","240"],0,"Treat the pair as one block with four others: 4! circular arrangements, multiplied by 2 internal orders, giving 48."],
+ ["Seven people sit around a round table. How many arrangements have two specified people NOT together?",["480","240","360","720"],0,"Total is 6!=720. Together: treat the pair as a block, giving 5!×2=240. Not together=720−240=480."]]),
 
 L('Probability','Probability',[
  ['Basics','P(event) = favourable outcomes ÷ total outcomes, between 0 and 1. P(not A) = 1 − P(A). Experimental probability = number of successes ÷ number of trials.'],
