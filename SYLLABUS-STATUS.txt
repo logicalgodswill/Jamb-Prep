@@ -529,3 +529,15 @@ SESSION 26 — ELECTRICITY, INDUCTION AND AC ASSESSMENT — 21 DECEMBER 2026
 - Numerical checks independently recomputed during authoring: potentiometer ratio, internal resistance, mesh-current simultaneous equations, metre-bridge ratio, induced e.m.f. and inductor energy.
 - Lesson-source commit: 7ecb6ee43578e8a65f5ac3d84b88682f168f6b5e.
 - Remaining: circuit diagrams/phasor visuals, broader network configurations, equivalent inductance assessment, practical/apparatus coverage, full objective traceability, independent answer-key audit and Android runtime/offline tests.
+
+
+SESSION 27 — PHYSICS MAGNETIC FIELDS AND ELECTRICAL APPLICATIONS — 21 DECEMBER 2026
+- Electrical energy and power: +2 checks; now 12. Added a transmission-line I²R loss calculation and a fixed-power comparison showing current reduction when transmission voltage is increased tenfold.
+- Magnets and magnetic fields: +2 checks; now 11. Added opposite-direction parallel-current repulsion and solenoid pole identification using the right-hand grip rule.
+- Force on a current-carrying conductor: +2 checks; now 10. Added force per unit length between parallel wires and an oblique-conductor force calculation.
+- Added 6 checks. Physics inventory: 39 lesson objects, 344 in-lesson checks.
+- Whole-file structural validation: 39 lessons and 344 question rows parsed; four distinct options, valid answer indices and non-empty explanations for every question; zero exact duplicate stems and zero malformed structures.
+- Numerical checks recomputed: transmission loss 200 W; current 50 A to 5 A at tenfold voltage; parallel-wire force per length 4.0×10⁻⁵ N/m; oblique conductor force 0.15 N.
+- Updated PHYSICS-OBJECTIVE-MAP.md for topics 32–34. All remain PARTIAL: diagrams, practical work and remaining detailed objectives are not closed by these additions.
+- Lesson-source commit: 09b0df4ece9933854c6adc43f66a1c464ba27484. Objective-map commit: dfe315a471c93164eb5f716f70c7d62c089b528f.
+- Academic answer-key review, full objective traceability, diagram/practical coverage, and real Android installation/offline/runtime testing remain outstanding. This structural audit does not certify the whole Physics syllabus or app release.
