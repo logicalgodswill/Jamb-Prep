@@ -580,3 +580,14 @@ SESSION 30 — MATHEMATICS: FRACTIONS, DECIMALS AND APPROXIMATIONS — 21 DECEMB
 - Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic remains PARTIAL: broader decimal addition/subtraction and multi-step VAT/share applications plus independent answer-key review remain.
 - Lesson-source commit: 547125a0ef305abab863320aff030ef828d7559e.
 - Next: continue Mathematics objective-by-objective; audit and remediate remaining percentage, ratio, proportion, rate, simple-interest, VAT and share subskills before advancing to topic 3.
+
+
+SESSION 31 — MATHEMATICS: PERCENTAGE, RATIO AND FINANCIAL APPLICATIONS — 21 DECEMBER 2026
+- Continued topic 2, Fractions, decimals, approximations and percentages; expanded teaching on successive percentage changes, ratio division, direct/inverse proportion, rates, simple-interest amount, VAT-inclusive totals, discounts and dividend yield.
+- Added eight distinct checks: successive discounts; percentage increase; three-part ratio; direct proportion/unit pricing; inverse proportion/work rate; simple-interest amount; reversing VAT-inclusive price; and dividend yield.
+- Topic 2 assessment inventory: 15 to 23 checks (+8). Mathematics inventory: 23 lesson objects, 230 in-lesson checks (previously 222).
+- Recomputed results: ₦24,000 after 10% then 15% reductions = ₦18,360; increase 480 to 540 = 12.5%; largest 2:3:7 share of ₦8,400 = ₦4,900; eight notebooks = ₦1,200; 10 workers complete the job in 9 days; simple-interest amount = ₦41,400; ₦43,000 VAT-inclusive at 7.5% gives pre-VAT price ₦40,000; dividend yield = 8%.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 2 remains PARTIAL; further varied decimal and financial applications, full objective-level verification and independent answer-key review remain.
+- Lesson-source commit: e91a88e56cb281715a322efc06daff09bb078685.
+- Structural validation is pending a fresh whole-file parse; this session's additions have been checked arithmetically during authoring but are not yet independently certified.
+- Next: run whole-Mathematics structural validation and review topic 2's objective traceability; close any remaining gaps before moving to topic 3.
