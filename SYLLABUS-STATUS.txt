@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.4.8
+App build under audit: 2.4.9
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -101,3 +101,5 @@ TOPIC PRACTICE EXPANSION — BUILD 2.4.8
 - Added each dedicated topic lesson's in-lesson checks to the broader topic practice bank. These items are not inserted into the fixed 180-question CBT paper.
 - This makes lesson checks available for repeat practice and increases the practice bank's coverage for English and Chemistry topic headings. It does not meet the 40–100 quality-reviewed questions-per-topic target.
 - Automated source audit now checks that the lesson-check bank is assembled into topic practice.
+
+- Topic lesson checks are deduplicated against existing practice questions by subject, topic and normalized stem before they are added.
