@@ -296,3 +296,15 @@ SESSION 4 — MATHEMATICS GRAPHICAL INEQUALITIES — 21 DECEMBER 2026
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 164 total Mathematics lesson questions; 10 Inequalities questions; all questions have four options, valid answer indices and non-empty explanations; zero structural errors.
 - Commit: eed1254e2c88edcf95d9fae4ce9a4fcbbce38989 (lesson source).
 - Scope: targeted graphical-inequality remediation only; no claim that all Mathematics syllabus objectives or the full PWA have passed release QA.
+
+
+SESSION 5 — MATHEMATICS POLYNOMIALS AND CUBIC GRAPHS — 21 DECEMBER 2026
+- Targeted gaps: polynomial division using missing terms; systematic cubic factorisation and roots; cubic graph end behaviour and sketching; and maximum/minimum turning-point calculations.
+- Added synthetic division with a zero coefficient for a missing x² term, including a non-zero remainder example and a direct remainder-theorem check.
+- Added a fully worked cubic factorisation: x³−2x²−5x+6=(x−1)(x−3)(x+2), giving roots −2, 1 and 3 and y-intercept 6.
+- Added cubic end-behaviour and sketching guidance, including the distinction between simple and repeated roots.
+- Added a worked stationary-point calculation for f(x)=x³−3x²−9x+5: stationary x-values −1 and 3; local maximum (−1,10); local minimum (3,−22), classified with the second derivative.
+- Added four checks covering synthetic-division remainder, all three cubic roots, stationary-point x-values and local-maximum classification. Polynomial lesson now has nine checks.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 168 total Mathematics lesson checks; all question rows have four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: f50ec929ae81bc7cc86ae56045e9483ebca679e8.
+- Scope: this is targeted polynomial remediation. It does not establish full Mathematics syllabus coverage or independent academic validation of the complete question bank. The overall Mathematics audit verdict remains PARTIAL pending objective-by-objective re-audit and remaining gaps.
