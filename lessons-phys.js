@@ -7,13 +7,16 @@ LP('Measurements and units','Measurements and units',[
  ['Instruments','Length: metre rule (±0.5 mm), vernier calipers (±0.1 mm), micrometer screw gauge (±0.01 mm). Mass: beam or chemical balance. Time: stop-watch, pendulum. Volume: measuring cylinder, displacement for irregular solids.'],
  ['Base and derived units','Base SI units: metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole, candela. Derived: newton N = kg m s⁻², joule J = N m, watt W = J/s, pascal Pa = N/m², hertz Hz = s⁻¹.'],
  ['Dimensions','Write quantities with M, L, T: velocity LT⁻¹, acceleration LT⁻², force MLT⁻², energy ML²T⁻², pressure ML⁻¹T⁻². An equation is homogeneous only if both sides have the same dimensions.'],
- ['Errors, significant figures, standard form','Percentage error = (uncertainty ÷ measured value) × 100. Write numbers as A × 10ⁿ with 1 ≤ A < 10: 0.00045 = 4.5 × 10⁻⁴. Final answers should not have more significant figures than the data.']
+ ['Errors, significant figures, standard form','Percentage error = (uncertainty ÷ measured value) × 100. Write numbers as A × 10ⁿ with 1 ≤ A < 10: 0.00045 = 4.5 × 10⁻⁴. Final answers should not have more significant figures than the data.'],
+ ['Position, reference frames and graphs','Position is specified relative to an origin and reference direction; coordinates locate a point. Distance is the total path length (scalar), while displacement is the straight-line change in position with direction (vector). A position–time graph has gradient equal to velocity; a curved graph indicates changing velocity. Read scales and units carefully.']
 ],'Check v = u + at: dimensions LT⁻¹ = LT⁻¹ + (LT⁻²)(T) = LT⁻¹ + LT⁻¹. The equation is homogeneous.',[
  ['The dimensions of pressure are ___.',['ML⁻¹T⁻²','MLT⁻²','ML²T⁻²','ML⁻²T⁻¹'],0,'Force (MLT⁻²) ÷ area (L²).'],
  ['0.0072 in standard form is ___.',['7.2 × 10⁻³','7.2 × 10³','72 × 10⁻⁴','0.72 × 10⁻²'],0,'Move the point three places.'],
  ["The dimensions of force are ___.",["MLT⁻²","ML²T⁻²","ML⁻¹T⁻²","MT⁻¹"],0,"Force = mass × acceleration, so dimensions are MLT⁻²."],
  ["A vernier reading is 2.36 cm and its zero error is +0.04 cm. The corrected reading is ___.",["2.32 cm","2.40 cm","2.36 cm","2.30 cm"],0,"A positive zero error is subtracted: 2.36 − 0.04 = 2.32 cm."],
- ["A car travels 150 m in 10 s. Its average speed is ___.",["15 m/s","10 m/s","1500 m/s","0.067 m/s"],0,"Average speed=distance/time=150/10=15 m/s."]]),
+ ["A car travels 150 m in 10 s. Its average speed is ___.",["15 m/s","10 m/s","1500 m/s","0.067 m/s"],0,"Average speed=distance/time=150/10=15 m/s."],
+ ["A student walks 3 m east and then 4 m west. The magnitude of the displacement is ___.",["1 m","7 m","4 m","3 m"],0,"Taking east as positive, displacement=+3−4=−1 m; magnitude=1 m."],
+ ["A position-time graph is a straight line rising uniformly with time. Its gradient represents ___.",["constant velocity","constant acceleration","distance travelled","momentum"],0,"The gradient of a position-time graph is velocity; a constant gradient means constant velocity."]]),
 
 LP('Scalars and vectors','Scalars and vectors',[
  ['Definitions','A scalar has magnitude only (mass, speed, time, energy, work). A vector has magnitude and direction (displacement, velocity, acceleration, force, momentum).'],

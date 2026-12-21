@@ -180,3 +180,9 @@ PHYSICS A.C. CIRCUITS EXPANSION — 21 DECEMBER 2026
 - Clarified real/average power and power factor in the Simple a.c. circuits lesson, including a worked impedance/current example.
 - Added two calculation checks for series R-L-C impedance and power factor. Physics lesson checks now total 198; the AC circuits lesson has seven checks.
 - This is a focused improvement, not a claim that every AC objective (including phasor diagrams and all circuit configurations) has been fully audited.
+
+
+PHYSICS MEASUREMENTS AND GRAPH INTERPRETATION EXPANSION — 21 DECEMBER 2026
+- Added explicit teaching on position, origin/reference frames, coordinates, distance versus displacement, and position–time graph gradients.
+- Added two checks on displacement and interpreting a position–time graph. Measurements lesson now has seven checks; Physics has 200 lesson checks in total.
+- This closes only these identified teaching gaps; measurement instrument uncertainty, graphical analysis and all remaining objectives still require a detailed check against the IBASS wording.
