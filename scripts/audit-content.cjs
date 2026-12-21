@@ -14,6 +14,11 @@ const files = [
   'official.js', 'more.js', 'gen-math.js', 'gen-phys.js',
   'lessons-math.js', 'lessons-phys.js', 'lessons-chem-eng.js'
 ];
+// Parse every runtime JavaScript entry point before evaluating data modules.
+for (const file of [...files, 'app.js', 'calc.js', 'sw.js']) {
+  try { new vm.Script(read(file), { filename: file }); }
+  catch (error) { errors.push(`${file} has a JavaScript syntax error: ${error.message}`); }
+}
 const context = vm.createContext({});
 for (const file of files) vm.runInContext(read(file), context, { filename: file });
 
