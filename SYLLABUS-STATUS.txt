@@ -541,3 +541,17 @@ SESSION 27 — PHYSICS MAGNETIC FIELDS AND ELECTRICAL APPLICATIONS — 21 DECEMB
 - Updated PHYSICS-OBJECTIVE-MAP.md for topics 32–34. All remain PARTIAL: diagrams, practical work and remaining detailed objectives are not closed by these additions.
 - Lesson-source commit: 09b0df4ece9933854c6adc43f66a1c464ba27484. Objective-map commit: dfe315a471c93164eb5f716f70c7d62c089b528f.
 - Academic answer-key review, full objective traceability, diagram/practical coverage, and real Android installation/offline/runtime testing remain outstanding. This structural audit does not certify the whole Physics syllabus or app release.
+
+
+SESSION 28 — PHYSICS PRACTICAL MEASUREMENT, MOTION GRAPHS AND THERMAL APPLICATIONS — 21 DECEMBER 2026
+- Measurements and units: +1 check; now 10. Added irregular-solid volume determination by water displacement.
+- Motion: +1 check; now 19. Added total distance from a piecewise speed–time graph using rectangle and triangle areas.
+- Pressure: +2 checks; now 7. Added atmospheric pressure from a mercury-barometer column and pressure difference from a U-tube manometer.
+- Quantity of heat: +2 checks; now 9. Added electrical-heating temperature-rise calculation and Newton’s-law-of-cooling temperature-excess application.
+- Vapours: +2 checks; now 9. Added wet-bulb depression interpretation and the barometer-tube principle for saturated vapour pressure.
+- Added 8 checks. Physics inventory: 39 lesson objects, 352 in-lesson checks.
+- Whole-file structural validation: all 39 lesson objects and 352 question rows parsed; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems and zero malformed structures.
+- Numerical checks recomputed: displaced volume 23 cm³; piecewise graph distance 33 m; barometer pressure 1.02×10⁵ Pa; manometer pressure difference 1.632×10⁴ Pa; electrical-heating temperature rise approximately 28.6 K.
+- Updated PHYSICS-OBJECTIVE-MAP.md for topics 1, 3, 10, 15 and 17. These remain PARTIAL; a written question does not replace actual apparatus/graph diagrams or complete practical coverage.
+- Lesson-source commit: bbd196ce1c7b1e9c12cabb99ea8d9fcbff9dcdd5. Objective-map commit: 21da2a8015f2f2671c0e39c5cfad6242348040ff.
+- Remaining: actual plotted graphs and apparatus diagrams, wider objective coverage, independent academic answer-key audit, CBT integration/regression and real Android install/offline/runtime tests.
