@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.4.6
+App build under audit: 2.4.7
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -77,3 +77,8 @@ CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.6)
 - English now has 22 dedicated topic lessons. The approved reading-text/novel item remains deliberately excluded from in-app assessment and is recorded as candidate self-study.
 - The source audit now requires an exact lesson-topic mapping for every roadmap heading, with only the approved reading text exempted. This is topic-heading coverage, not a substitute for the full detailed objective-to-question matrix.
 - Total guided lessons: 132 (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry).
+
+
+PWA CACHE HARDENING — BUILD 2.4.7
+- Service-worker installation now uses cache.addAll(CORE) and activates the new worker only after every core asset has been fetched and cached. A partial offline cache no longer silently activates as a valid release; if installation fails, the previous active worker remains in place.
+- This behaviour is verified structurally in CI. Actual first-install/offline-relaunch testing in Android Chrome is still required.
