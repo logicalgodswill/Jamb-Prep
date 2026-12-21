@@ -168,3 +168,9 @@ CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
 - Expanded the Physics Motion lesson with forced vibration, resonance, natural frequency, driving frequency, amplitude, damping and practical examples.
 - Added a sixth Motion lesson check assessing resonance; Physics lesson checks now total 196 (one Motion lesson has six; the remaining 38 have five each).
 - This closes the explicitly identified teaching omission for forced vibration/resonance at the topic-lesson level. The rest of the Physics objective-by-objective and academic review remains pending.
+
+
+ENGLISH ORAL-FORMS EXPANSION — 21 DECEMBER 2026
+- Expanded the Word stress lesson with connected-speech processes: linking, weak forms, assimilation, elision and intonation.
+- Added two assessment checks (linking and elision). English lesson checks now total 134; Word stress has eight checks and the other 21 English units have six each.
+- This improves explicit teaching of connected pronunciation; detailed syllabus and academic review remains pending.

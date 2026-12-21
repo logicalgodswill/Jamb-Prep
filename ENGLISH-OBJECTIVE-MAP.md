@@ -7,7 +7,7 @@
 
 ## Assessment inventory
 
-The 22 English lesson units now contain 132 in-lesson checks (six per unit) in build 2.5.3. Three new skill-focused checks were added to every English lesson across the recent expansion batches. This is a starter assessment layer, not a 40–100-question mastery bank. Reading-text questions remain intentionally excluded; objective-level academic verification is still in progress.
+The 22 English lesson units now contain 134 in-lesson checks: the Word stress lesson has eight, and the other 21 units have six each. Three new skill-focused checks were added to every English lesson across the recent expansion batches. This is a starter assessment layer, not a 40–100-question mastery bank. Reading-text questions remain intentionally excluded; objective-level academic verification is still in progress.
 
 ## General objectives
 
@@ -45,7 +45,7 @@ The 22 English lesson units now contain 132 in-lesson checks (six per unit) in b
 |---|---|---|---|
 | ENG-C-01 | Make distinctions among vowel types | English vowel sounds | Six in-lesson checks |
 | ENG-C-02 | Differentiate among consonant types | Consonants and consonant clusters | Six in-lesson checks |
-| ENG-C-03 | Identify correct pronunciation of individual words and articulation of connected speech | Rhymes and homophones; Word stress; Emphatic stress and contrast; English vowel sounds; Consonants and consonant clusters | Six checks in each mapped lesson |
+| ENG-C-03 | Identify correct pronunciation of individual words and articulation of connected speech | Rhymes and homophones; Word stress (including linking, weak forms, assimilation, elision and intonation); Emphatic stress and contrast; English vowel sounds; Consonants and consonant clusters | Eight checks in Word stress; six in each other mapped lesson |
 
 ## Official structure reference
 
