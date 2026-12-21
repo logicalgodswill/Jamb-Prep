@@ -192,3 +192,10 @@ CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
 - Expanded the Physics Scalars and vectors lesson with two additional application checks: opposite-direction force resultants and perpendicular relative velocity.
 - Physics topic lesson checks: 202. Total dedicated lesson checks across all four subjects: 594 (Mathematics 114, Physics 202, English 134, Chemistry 144).
 - This is a focused content increment, not completion of the 40–100 questions-per-topic target or the detailed syllabus and academic review gates.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Expanded Physics Gravitational field with gravitational potential, potential energy, conservative-field work, variation of field strength with altitude, and geostationary-orbit conditions.
+- Added two assessment checks on gravitational potential and path independence of conservative-field work.
+- Physics lesson checks: 204. Total dedicated lesson checks: 596 (Mathematics 114, Physics 204, English 134, Chemistry 144).
+- Detailed objective coverage and academic answer-key review remain open; these additions do not meet the 40–100 questions-per-topic target.

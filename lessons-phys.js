@@ -50,13 +50,17 @@ LP('Gravitational field','Gravitational field',[
  ['Newton’s law of gravitation','F = Gm₁m₂/r². The force is proportional to each mass and inversely proportional to the square of the distance. Doubling the distance cuts the force to ¼.'],
  ['g and weight','g = GM/R² and varies with height and latitude (greater at the poles). Mass (kg) is constant; weight W = mg (N) changes with g. On the Moon g ≈ 1.6 m/s².'],
  ['Escape velocity','The speed needed to escape a planet is v = √(2GM/R) = √(2gR), independent of the mass of the body. A parking (geostationary) orbit has a period of 24 h and stays above one point on the equator.'],
+ ['Gravitational potential and conservative fields','Gravitational potential V is the work done per unit mass in bringing a small test mass from infinity to a point: V = −GM/r (J kg⁻¹). Gravitational potential energy U = mV = −GMm/r. Gravity is a conservative field: work done depends only on initial and final positions, not the path; the work around a closed path is zero. The field strength is related to the rate of change of potential with distance.'],
+ ['Variation of g and synchronous orbit','At height h above a spherical planet, g_h = GM/(R+h)² = g[R/(R+h)]². A geostationary satellite must move in a circular orbit above the equator, in the same direction as Earth’s rotation, with a period equal to one sidereal day; it then appears fixed above one point.'],
  ['Weightlessness','Astronauts feel weightless in orbit because they and the spacecraft are in free fall together, not because gravity is zero.']
 ],'A planet with 4 times Earth’s mass and 2 times its radius: g′ = 4/2² g = g.',[
  ['If the distance between two masses doubles, the force becomes ___ of the original.',['1/4','1/2','2 times','4 times'],0,'Inverse square law.'],
  ['The escape velocity of a planet depends on ___.',['its mass and radius','the mass of the body','the angle of launch','the shape of the body'],0,'v = √(2GM/R).'],
  ["An object weighs 60 N where g=10 m/s². Its mass is ___.",["6 kg","600 kg","50 kg","10 kg"],0,"m=W/g=60/10=6 kg."],
  ["A planet has the same mass as Earth but twice Earth's radius. Its surface gravitational field strength is ___.",["g/4","g/2","2g","4g"],0,"g=GM/R²; doubling R reduces surface g to one quarter."],
- ["At a height equal to Earth's radius above its surface, gravitational field strength is ___.",["g/4","g/2","g/8","2g"],0,"Distance from Earth's centre is 2R; g'∝1/(2R)²=g/4."]]),
+ ["At a height equal to Earth's radius above its surface, gravitational field strength is ___.",["g/4","g/2","g/8","2g"],0,"Distance from Earth's centre is 2R; g'∝1/(2R)²=g/4."],
+ ["The gravitational potential at distance r from a mass M is ___.",["−GM/r","GM/r²","−GMr","GMm/r"],0,"Gravitational potential is potential energy per unit mass: V=−GM/r."],
+ ["A gravitational field is conservative because the work done by gravity between two points ___.",["is independent of the path","depends on the route taken","is always zero","increases with path length"],0,"For a conservative field, work depends only on the endpoints; work around a closed path is zero."]]),
 
 LP('Equilibrium of forces','Equilibrium of forces',[
  ['Conditions','A body is in equilibrium if the resultant force is zero (translational) and the resultant moment about any point is zero (rotational). For three forces use the triangle of forces or Lami’s theorem: F₁/sin α = F₂/sin β = F₃/sin γ.'],
