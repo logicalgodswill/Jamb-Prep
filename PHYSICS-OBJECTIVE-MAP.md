@@ -3,12 +3,12 @@
 **Official source:** JAMB IBASS, *Physics* syllabus PDF  
 https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf  
 **Retrieved:** 21 December 2026  
-**App build reviewed:** 2.5.7  
+**App build reviewed:** 2.5.8  
 **Lesson module:** `lessons-phys.js`
 
 ## Verification status
 
-The current IBASS PDF contains 39 numbered syllabus topics. The app has 39 Physics lesson objects, and their topic labels match the official numbered topics. Each lesson currently contains four in-lesson questions (156 total across 39 lessons, up from 117). This establishes topic-level traceability only. It does **not** establish that every subtopic and every individual “Candidates should be able to” objective is fully explained, worked, and assessed. The lesson text and answer keys still require a detailed academic audit.
+The current IBASS PDF contains 39 numbered syllabus topics. The app has 39 Physics lesson objects, and their topic labels match the official numbered topics. Each lesson currently contains five in-lesson questions (195 total across 39 lessons, up from 156). This establishes topic-level traceability only. It does **not** establish that every subtopic and every individual “Candidates should be able to” objective is fully explained, worked, and assessed. The lesson text and answer keys still require a detailed academic audit.
 
 The objective summaries below are an inventory of the official syllabus requirements, not a claim that all have passed content review. Any topic with a matching lesson still remains **pending objective-by-objective validation** until the actual lesson body and assessment are checked against each listed requirement.
 
@@ -16,7 +16,7 @@ The objective summaries below are an inventory of the official syllabus requirem
 
 | Official topic | Required content/objective areas (condensed from IBASS) | App lesson | Current checks | Status |
 |---|---|---|---:|---|
-| 1. Measurements and units | Length, area, volume; measuring instruments; mass and balances; time and devices; SI base and derived quantities; dimensions; dimensional homogeneity; accuracy, errors, significant figures, standard form; position, coordinates, distance, displacement, reference frames and graph interpretation. | Measurements and units | 4 | Topic mapped; detailed audit pending |
+| 1. Measurements and units | Length, area, volume; measuring instruments; mass and balances; time and devices; SI base and derived quantities; dimensions; dimensional homogeneity; accuracy, errors, significant figures, standard form; position, coordinates, distance, displacement, reference frames and graph interpretation. | Measurements and units | 5 | Topic mapped; detailed audit pending |
 | 2. Scalars and vectors | Scalar/vector definitions and examples; resultant vectors; relative velocity; resolution into perpendicular components; graphical vector methods. | Scalars and vectors | 4 | Topic mapped; detailed audit pending |
 | 3. Motion | Types and causes of motion; contact and field forces; collinear motion; speed, velocity, acceleration; equations of uniformly accelerated motion; gravity; motion graphs; instantaneous quantities; projectile range, height and time; impulse, momentum, force-time graph, conservation of momentum; Newton’s laws; circular motion; SHM, energy changes, forced vibration and resonance. | Motion | 4 | Topic mapped; detailed audit pending |
 | 4. Gravitational field | Universal gravitation; gravitational field and potential; conservative/non-conservative fields; acceleration due to gravity and its variation; mass versus weight; escape velocity; parking orbit and weightlessness in the content outline. | Gravitational field | 4 | Topic mapped; detailed audit pending |
