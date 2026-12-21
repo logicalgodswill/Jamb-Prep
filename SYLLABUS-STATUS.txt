@@ -455,7 +455,7 @@ SESSION 20 — PHYSICS CURRENT ELECTRICITY, POWER AND MAGNETISM — 21 DECEMBER 
 - Added 18 checks: Current electricity (+5), Electrical energy and power (+5), Magnets and magnetic fields (+5), Force on a current-carrying conductor (+3).
 - Physics inventory now contains 278 checks across 39 lessons.
 - Structural validation: zero malformed question rows, duplicate options, invalid answer indices, empty explanations or exact duplicate stems.
-- Updated PHYSICS-OBJECTIVE-MAP.md. This is focused remediation, not completion of the Physics syllabus. Circuit diagrams, field diagrams, practical work, other objective gaps, 40–100 questions per topic and independent academic review remain.
+- Updated PHYSICS-OBJECTIVE-MAP.md. This is focused remediation, not completion of the Physics syllabus. Circuit diagrams, field diagrams, practical work, other objective gaps, topic-sized assessment coverage based on complete objective mapping, plus independent academic review, remain.
 - Lesson-source commit: f14667f2c58f4acd1fb3a28f28ad230906bfa523; map commit: 799ad935c075ba0b51d0eb42126db08c878c652a.
 - No Android browser or offline runtime test was performed in this session.
 
@@ -468,3 +468,14 @@ QUESTION-BANK COMPLETION STANDARD — USER REQUIREMENT UPDATE — 21 DECEMBER 20
 - Completion evidence must report, topic by topic: official objectives covered; teaching/examples; assessment coverage and question count; difficulty/application coverage; diagram/graph/practical coverage where relevant; duplicate and structural checks; and academic answer-key review status.
 - The prescribed English reading text remains excluded from in-app questions by the user's instruction and must remain clearly marked as external self-study.
 - Overall project completion still requires all syllabus objectives to be accounted for, academic review, CBT regression, and real Android installation/offline/runtime validation. Structural checks alone do not certify completeness.
+
+
+SESSION 21 — PHYSICS ASSESSMENT EXPANSION — 21 DECEMBER 2026
+- Electromagnetic induction: +4 checks; now 9.
+- Simple a.c. circuits: +4 checks; now 11.
+- Conduction of electricity through liquids and gases: +5 checks; now 10.
+- Total added: 13. Physics inventory: 291 checks across 39 lesson objects.
+- Validation executed by parsing the complete JavaScript lesson array: 39 lessons, 291 checks, four distinct options per question, valid answer indices, non-empty explanations, zero exact duplicate stems and zero structural errors.
+- This is a source-structure and duplicate check, not independent academic validation. Numerical working was checked during authoring; a separate full answer-key review is still required.
+- Session commits: lesson source 437f25c0bf5fdcf1cf811f0bde8b6319e6789579; objective map d88becd086fb0e559d133e5ad73c1fa2dbb8cae1.
+- Physics remains incomplete pending full official-objective traceability, topic-specific breadth decisions, diagram/graph/practical coverage, independent academic review and real Android testing.
