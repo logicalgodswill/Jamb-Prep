@@ -165,3 +165,10 @@ PHYSICS QUESTION EXPANSION — BUILD 2.5.1
 - Added one new original application question to each of the 39 Physics topic lessons, taking Physics lesson checks from 78 to 117.
 - Across all four subjects, dedicated lesson checks rise from 307 to 346. The audit threshold is raised to 340.
 - These are additional reinforcement questions, not 40–100-question mastery banks. Correct-answer review, full objective-level mapping and more questions per topic remain outstanding.
+
+
+CHEMISTRY QUESTION EXPANSION — BUILD 2.5.4
+- Added 48 original Chemistry questions: two per each of the 24 Chemistry lesson units. Chemistry now has six in-lesson checks per unit (144 total).
+- Total dedicated lesson checks across all subjects are now 440: English 88, Mathematics 68, Physics 117, Chemistry 144.
+- Automated audit gate raised to at least 440 total checks, six per Chemistry lesson, and four per English lesson.
+- Build metadata advanced to 2.5.4. The additions remain starter practice, not 40–100 questions per topic; answer-key review and detailed objective mapping are still required.
