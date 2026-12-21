@@ -90,6 +90,67 @@ function validateGenerated(name, rows) {
   return rows.length;
 }
 
+
+// Stronger authored-bank checks: valid answer shape, exact duplicate stems and
+// per-subject/topic inventory. These checks are structural, not a substitute
+// for a subject expert verifying the key and explanation.
+function auditAuthoredBank(name, rows) {
+  const seen = new Set();
+  const byTopic = {};
+  rows.forEach((row, i) => {
+    if (!Array.isArray(row) || row.length < 5) return;
+    const [topic, stem, answer, distractors, explanation] = row;
+    const options = [answer, ...(Array.isArray(distractors) ? distractors : [])]
+      .map(x => String(x).trim().toLowerCase());
+    if (!topic.trim() || !stem.trim()) errors.push(`${name}[${i}] has an empty topic or stem`);
+    if (options.length !== 4 || options.some(x => !x) || new Set(options).size !== 4) {
+      errors.push(`${name}[${i}] has blank or repeated answer options`);
+    }
+    if (!String(explanation).trim()) errors.push(`${name}[${i}] has no explanation`);
+    const key = topic.trim().toLowerCase() + '|' + stem.trim().toLowerCase();
+    if (seen.has(key)) errors.push(`${name} has duplicate stem under topic "${topic}": ${stem}`);
+    seen.add(key);
+    byTopic[topic] = (byTopic[topic] || 0) + 1;
+  });
+  return byTopic;
+}
+const authoredTopicInventory = {
+  English: auditAuthoredBank('ENGLISH_ITEMS', data.ENGLISH_ITEMS),
+  Mathematics: auditAuthoredBank('MATH_ITEMS', data.MATH_ITEMS),
+  Physics: auditAuthoredBank('PHYSICS_ITEMS', data.PHYSICS_ITEMS),
+  Chemistry: auditAuthoredBank('CHEM_ITEMS', data.CHEM_ITEMS)
+};
+for (const [subject, rows] of Object.entries(data.MORE_ITEMS)) {
+  auditAuthoredBank(`MORE_ITEMS.${subject}`, rows);
+}
+
+// Every dedicated lesson must have a usable structure and defensible option
+// mechanics. This still cannot determine whether the marked answer is true.
+function auditLessonSet(subject, lessons) {
+  const seenTopics = new Set();
+  for (const [i, lesson] of lessons.entries()) {
+    if (!lesson.topic || !lesson.title || !Array.isArray(lesson.body) ||
+        lesson.body.length < 3 || !lesson.example ||
+        !Array.isArray(lesson.questions) || lesson.questions.length < 3) {
+      errors.push(`${subject} lesson ${i} is missing topic/title/teaching/example/questions`);
+    }
+    if (seenTopics.has(lesson.topic)) warnings.push(`${subject} has more than one lesson tagged "${lesson.topic}"`);
+    seenTopics.add(lesson.topic);
+    for (const [j, q] of (lesson.questions || []).entries()) {
+      if (!q.q || !Array.isArray(q.o) || q.o.length !== 4 ||
+          q.o.some(x => typeof x !== 'string' || !x.trim()) ||
+          new Set(q.o.map(x => x.trim().toLowerCase())).size !== 4 ||
+          !Number.isInteger(q.a) || q.a < 0 || q.a > 3 ||
+          typeof q.e !== 'string' || !q.e.trim()) {
+        errors.push(`${subject} lesson "${lesson.title}" question ${j} has invalid options/key/explanation`);
+      }
+    }
+  }
+}
+auditLessonSet('Mathematics', data.LESSONS_MATHS);
+auditLessonSet('Physics', data.LESSONS_PHYSICS);
+for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) auditLessonSet(subject, lessons);
+
 const generatedMaths = data.buildGeneratedMaths(60);
 const generatedPhysics = data.buildGeneratedPhysics(60);
 const generated = {
@@ -167,7 +228,7 @@ const totalSupplementary = Object.values(supplementary).reduce((n, x) => n + x.c
 const report = {
   version,
   roadmapTopics: syllabusTopicCount,
-  primaryQuestionRows: primary,
+  primaryQuestionRows: primary,\n  authoredTopicInventory,
   englishPassageRows: passage.count,
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
