@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.5.7
+App build under audit: 2.5.8
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -154,6 +154,11 @@ USE OF ENGLISH QUESTION EXPANSION — BUILD 2.5.5
 
 CONTENT UPDATE — BUILD 2.5.6
 - Added one additional original Physics practice question to each of the 39 Physics topic lessons. Physics lesson checks increased from 117 to 156 (four per topic).
-- Dedicated lesson-check total increased from 484 to 523 across Mathematics (114), Physics (156), English (132) and Chemistry (144).
+- Dedicated lesson-check total increased from 484 to 523 across Mathematics (114), Physics (195), English (132) and Chemistry (144).
 - Structural validation confirms four distinct options, valid answer indices and non-empty explanations for all 156 Physics lesson checks. This is not a full academic review of every key or explanation.
 - The 40–100-question-per-topic mastery-bank target remains outstanding; current checks are a starter layer, not completion of that target.
+
+PHYSICS CONTENT UPDATE — BUILD 2.5.8
+- Added one new original question to each of the 39 Physics lessons, increasing Physics lesson checks from 156 to 195 (five per topic).
+- Physics additions cover measurement, vectors, projectiles, gravitation, equilibrium, work graphs, friction, machines, elasticity, pressure, floatation, temperature, expansion, gas laws, calorimetry, phase change, humidity, kinetic theory, heat transfer, waves, echoes, sound intensity, refraction, mirror rotation, total internal reflection, lens magnification/power, dispersion, electrostatics, capacitance, internal resistance, parallel resistance, electrical energy, motor rule, transformers, AC RMS, electrolysis, photoelectric effect and transistor bias.
+- Structural validation confirms four distinct options, valid answer indices and non-empty explanations for all 195 Physics lesson checks. Academic verification of every key and detailed syllabus objective is still required.
