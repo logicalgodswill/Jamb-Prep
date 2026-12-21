@@ -84,3 +84,10 @@ The next phase is a syllabus-first rebuild, not a cosmetic release. The user's r
 5. Add automated coverage, duplicate, answer-index, generator-boundary, and CBT regression tests.
 6. Run source/CI checks, then perform real Android Chrome installation, offline relaunch/navigation, topic practice, CBT save/resume/timer/scoring, and backup/restore tests.
 7. Keep the PR draft and main branch untouched until every release gate is met. Never label generated totals as verified quality questions before review.
+
+
+## Progress update — build 2.4.3
+- Added six more English and seven more Chemistry topic lessons (11 English and 12 Chemistry topic lessons now exist). With the existing Mathematics, Physics and foundation lessons, the app now contains 109 guided lessons.
+- New lesson module remains loaded as a core service-worker asset; cache and app/backup version advanced to 2.4.3.
+- Current official IBASS English, Chemistry and Physics PDF sources were confirmed in the latest source review. Mathematics PDF could not be independently verified from the JavaScript-only IBASS portal and remains an explicit verification blocker.
+- The detailed objective map and 40–100 quality-checked questions per topic are still not complete. Lesson checks are not a substitute for the planned mastery bank.
