@@ -145,7 +145,7 @@ const OFFICIAL_SYLLABUS = {
 /* Official UTME paper structure for Use of English (60 questions). */
 const ENGLISH_STRUCTURE = [
  ['Comprehension passage', 5], ['Cloze passage', 10], ['Approved reading text', 10],
- ['Sentence interpretation', 5], ['Antonyms', 5], ['Synonyms', 5], ['Basic grammar', 10],
+ ['Sentence interpretation', 5], ['Antonyms', 5], ['Synonyms', 5], ['Sentence completion', 10],
  ['Oral forms (vowels, consonants, rhymes, word stress, emphatic stress)', 10]
 ];
 
