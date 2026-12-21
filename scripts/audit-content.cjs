@@ -170,8 +170,29 @@ const subjectLessonCounts = {
   English: data.LESSONS_CHEM_ENG.English.length,
   Chemistry: data.LESSONS_CHEM_ENG.Chemistry.length
 };
-check(subjectLessonCounts.English >= 15, 'Expected at least fifteen dedicated English topic lessons');
+check(subjectLessonCounts.English >= 22, 'Expected 22 English topic lessons (approved reading text is external self-study)');
 check(subjectLessonCounts.Chemistry >= 24, 'Expected all 24 dedicated Chemistry topic lessons');
+
+// Topic-heading coverage gate. The official reading-text item is an explicit
+// external self-study exception; all other roadmap headings must have a
+// dedicated lesson with an exact topic label. This is not objective-level proof.
+const lessonTopicsBySubject = {
+  English: data.LESSONS_CHEM_ENG.English.map(x => x.topic),
+  Mathematics: data.LESSONS_MATHS.map(x => x.topic),
+  Physics: data.LESSONS_PHYSICS.map(x => x.topic),
+  Chemistry: data.LESSONS_CHEM_ENG.Chemistry.map(x => x.topic)
+};
+const topicCoverage = {};
+for (const subject of Object.keys(data.OFFICIAL_SYLLABUS)) {
+  const required = data.OFFICIAL_SYLLABUS[subject].flatMap(section => section[1])
+    .filter(topic => !(subject === 'English' && topic === 'Approved reading text'));
+  const available = new Set(lessonTopicsBySubject[subject]);
+  const missing = required.filter(topic => !available.has(topic));
+  topicCoverage[subject] = { required: required.length, mapped: required.length - missing.length, missing };
+  check(missing.length === 0, `${subject} roadmap topics without an exact lesson mapping: ${missing.join('; ')}`);
+  const duplicates = lessonTopicsBySubject[subject].filter((topic, i, all) => all.indexOf(topic) !== i);
+  check(duplicates.length === 0, `${subject} has duplicate lesson topic labels: ${duplicates.join('; ')}`);
+}
 for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) {
   for (const lesson of lessons) {
     if (!syllabusTopics.has(lesson.topic)) errors.push(`${subject} lesson topic not found in syllabus roadmap: ${lesson.topic}`);
@@ -230,6 +251,7 @@ const report = {
   roadmapTopics: syllabusTopicCount,
   primaryQuestionRows: primary,
   authoredTopicInventory,
+  topicCoverage,
   englishPassageRows: passage.count,
   clozeRows: cloze.count,
   supplementaryPracticeRows: totalSupplementary,
