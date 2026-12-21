@@ -3,7 +3,7 @@
 **Official source:** JAMB IBASS, *Physics* syllabus PDF  
 https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf  
 **Retrieved:** 21 December 2026  
-**App build reviewed:** 2.5.6  
+**App build reviewed:** 2.5.7  
 **Lesson module:** `lessons-phys.js`
 
 ## Verification status
