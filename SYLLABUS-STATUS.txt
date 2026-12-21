@@ -392,3 +392,13 @@ SESSION 13 — MATHEMATICS COORDINATE GEOMETRY AND TRIGONOMETRY — 21 DECEMBER 
 - Scope: focused remediation only. Mathematics remains PARTIAL; actual plotted graph/diagram tasks, complete objective re-audit, independent mathematical review and the requested 40–100 questions per topic remain outstanding.
 
 - Session 13 persistence correction: the first source commit contained the new teaching text but did not serialize the four new coordinate-geometry checks and four new trigonometry checks. These eight checks have now been inserted into the lesson source itself and revalidated. Correct persisted lesson-source commit: 81fcf65950e1ec70935d79c16d154274b73dd248. The current 205-check count includes these eight checks. The earlier d2af19f1 commit should be treated as the teaching-text commit, not the complete assessment commit.
+
+
+SESSION 14 — MATHEMATICS IBASS RECONCILIATION AND ASSESSMENT REMEDIATION — 21 DECEMBER 2026
+- Rechecked the official JAMB IBASS Mathematics PDF against the current 23 lesson objects. Corrected stale audit statements so the objective map now describes the actual current content rather than gaps already remediated in prior sessions.
+- Added two finite arithmetic-progression sum checks. Replaced an unrelated committee-count item in Probability with experimental probability; added mutually exclusive addition, general addition for overlapping events, complement and combined-event checks.
+- Probability now has eight checks; Progression now has eight checks. Total Mathematics lesson bank: 23 lessons and 211 checks.
+- Structural validation: JavaScript source parsed; every question has four distinct options, a valid answer index and a non-empty explanation; zero exact duplicate stems and zero structural errors. The six new numerical answers were manually recomputed.
+- Lesson-source commit: 7d8db472ebc16c5defab03c8df7d9c3d6f6516e1. Objective-map commits: ed89a442ed9e3960342fd74a82f17c0c33609804 and the coverage-total correction recorded in the following commit.
+- Current Mathematics audit verdict: PARTIAL. Two topics are covered at teaching-route level (Loci; Application of Differentiation); 21 remain partial. The 40–100 independently reviewed questions-per-topic target, plotted graph/diagram assessment and full academic answer-key review remain outstanding.
+- Official Mathematics syllabus PDF: https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf
