@@ -362,6 +362,7 @@ LP('Capacitors','Capacitors',[
  ["A capacitor stores 6 μC at a potential difference of 3 V. Its capacitance is ___.",["2 μF","18 μF","0.5 μF","9 μF"],0,"C=Q/V=6/3=2 μF."],
  ["A 4 μF capacitor is charged to 12 V. The charge stored is ___.",["48 μC","3 μC","16 μC","0.33 μC"],0,"Q=CV=4 μF×12 V=48 μC."],
  ["Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.",["2 μF","9 μF","3 μF","18 μF"],0,"1/C=1/6+1/3=1/2, hence C=2 μF."],
+ ["A 2 μF capacitor is charged to 100 V. The energy stored is ___.",["0.01 J","0.1 J","0.001 J","1 J"],0,"E=½CV²=½×2×10⁻⁶×100²=0.01 J."],
  ["Two charges exert 18 N on each other. If their separation is tripled with charges unchanged, the new force is ___.",["2 N","6 N","54 N","162 N"],0,"Coulomb force varies as 1/r²; 18/3²=2 N."]]),
 
 LP('Electric cells','Electric cells',[
