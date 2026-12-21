@@ -257,3 +257,12 @@ REMEDIATION START — 21 DECEMBER 2026
 - These corrections are targeted factual clarity fixes. They do not change the overall PARTIAL syllabus verdict or establish academic validation of the remaining lesson content and question keys.
 - Next remediation sequence: (1) remove factual errors, duplicated stems and cross-topic misplacements; (2) add missing worked teaching and assessment to foundational Mathematics objectives; (3) expand Physics mechanics, waves, optics and electricity with diagrams/calculations; (4) expand Chemistry quantitative, electrochemical, inorganic and organic objectives; (5) complete English passage, grammar and oral-forms practice, excluding the prescribed novel by user instruction; (6) re-audit all objectives and independently review answer keys.
 - Each objective should have explicit teaching, a worked example where procedural, and assessment that directly tests it. Increasing raw question counts alone is not an acceptable completion criterion.
+
+
+SESSION 1 — MATHEMATICS INTEGRATION REMEDIATION — 21 DECEMBER 2026
+- Targeted gap: the Integration lesson covered algebraic, sine and cosine antiderivatives but omitted standard reciprocal-trigonometric derivative pairs.
+- Added antiderivative rules for sec²x, cosec²x, sec x tan x and cosec x cot x, with sign conventions explained through reverse differentiation.
+- Added a worked indefinite-integral example and a definite-integral example using upper-limit minus lower-limit evaluation.
+- Added four topic-specific checks covering the new antiderivatives and definite integration.
+- Commit: b2eee3143f05c9a1260541108fbc8f08cc33abb1 (lesson source). Structural verification and CI verification are pending.
+- Scope: this addresses the identified reciprocal-trigonometric integration gap only; it does not certify the full Integration syllabus objective or Mathematics as complete.
