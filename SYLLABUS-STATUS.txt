@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.5.5
+App build under audit: 2.5.6
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -150,3 +150,10 @@ USE OF ENGLISH QUESTION EXPANSION — BUILD 2.5.5
 - Across all four subjects, dedicated lesson checks now total 523: Mathematics 91, Physics 117, English 132, Chemistry 144.
 - Automated source audit now requires at least six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 523 overall.
 - This is still below the user's requested 40–100 questions per topic. It is a staged expansion, not a claim of a complete mastery bank. Academic answer-key review and detailed objective verification remain outstanding.
+
+
+CONTENT UPDATE — BUILD 2.5.6
+- Added one additional original Physics practice question to each of the 39 Physics topic lessons. Physics lesson checks increased from 117 to 156 (four per topic).
+- Dedicated lesson-check total increased from 484 to 523 across Mathematics (91), Physics (156), English (132) and Chemistry (144).
+- Structural validation confirms four distinct options, valid answer indices and non-empty explanations for all 156 Physics lesson checks. This is not a full academic review of every key or explanation.
+- The 40–100-question-per-topic mastery-bank target remains outstanding; current checks are a starter layer, not completion of that target.
