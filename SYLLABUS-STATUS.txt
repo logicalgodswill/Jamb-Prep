@@ -237,3 +237,14 @@ DETAILED PHYSICS SYLLABUS AUDIT — 21 DECEMBER 2026
 - Cross-topic/duplicate check issues were found, including prism colour in Electrostatics, capacitor charge in Electric Cells, capacitor/resistance in Current Electricity, electrical energy in Magnets, and a duplicated Current Electricity stem. The Measurements lesson incorrectly says a distance-time graph gradient is velocity; it should say speed.
 - Detailed objective evidence and per-topic verdicts are recorded in PHYSICS-OBJECTIVE-MAP.md.
 - This is a coverage audit, not full academic validation of every answer key/distractor/explanation. The 204 check count is not evidence of mastery or syllabus completeness.
+
+
+DETAILED CHEMISTRY SYLLABUS AUDIT — 21 DECEMBER 2026
+- Inspected all 24 Chemistry lesson objects in lessons-chem-eng.js, including lesson body sections, worked examples and all 144 in-lesson checks.
+- Compared the content against the full extracted official JAMB IBASS Chemistry syllabus (printed pages 40–52; 17 broad official topic areas).
+- Result: PARTIAL — none of the 17 broad official areas meets the strict Covered criterion; all 17 are partial. The 24 app lesson units split and regroup the 17 official areas.
+- Major gaps include chemical laws and graphical deductions; Graham/Dalton gas laws and vapour density; atomic-structure scientists, orbitals, hydrogen bonding and van der Waals forces; water crystallisation phenomena; solubility curves; acid/base conductance, titration curves and salt classes; redox balancing and tests; full electrolysis/electrochemical-cell calculations; entropy/Gibbs free energy; rate curves/Arrhenius/light effects; equilibrium constant; detailed non-metal preparations/tests; named metal extraction processes, ion tests and alloys; and extensive organic chemistry (isomerism, petroleum, benzene, alkanols classes/tests, carbohydrate/protein tests, polymerisation/vulcanisation).
+- Non-metals, metals and organic chemistry have the largest syllabus breadth deficits. Practical/qualitative analysis is also substantially underdeveloped.
+- The 144 check count is not evidence of syllabus completion or mastery. Several objectives have no corresponding assessment, and some questions test material not explained in their lesson.
+- Detailed per-topic evidence and gaps are recorded in CHEMISTRY-OBJECTIVE-MAP.md.
+- This is a coverage audit, not independent validation of every answer key/distractor/explanation.
