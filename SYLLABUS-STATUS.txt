@@ -327,7 +327,7 @@ SESSION 7 — MATHEMATICS MENSURATION AND EARTH-DISTANCE APPLICATIONS — 21 DEC
 - Expanded composite-solid guidance to distinguish joined internal faces from exposed outer surfaces and to account for inner surfaces in hollow solids.
 - Added a fully worked cylinder-plus-hemisphere example: volume 108π cm³ and exposed surface area 87π cm², counting the cylinder bottom but excluding the joined circular face.
 - Clarified that meridians and the equator are great-circle paths, while other parallels of latitude are smaller circles with radius R cos α.
-- Added two worked Earth-distance calculations using R = 6,400 km: 45° along a meridian = 1,600π km (about 5,028.6 km); 30° longitude separation at latitude 60° = 1,600π/3 km (about 1,675.5 km).
+- Added two worked Earth-distance calculations using R = 6,400 km: 45° along a meridian = 1,600π km (about 5,026.5 km using π ≈ 3.1416); 30° longitude separation at latitude 60° = 1,600π/3 km (about 1,675.5 km).
 - Added four checks covering composite exposed area, meridian distance, distance along a latitude parallel and identification of a great circle. Mensuration now has nine checks.
 - Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 177 total Mathematics lesson checks; all questions have four distinct options, valid answer indices and non-empty explanations; zero structural errors.
 - Lesson-source commit: d3a98184a1901e6abf9f2a24b291812aca8e46d9.
