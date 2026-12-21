@@ -351,7 +351,7 @@ renderProgress();
 
 // Export/import keeps progress portable when changing browser or device.
 const BACKUP_KEYS=['jamb350v2','jamb350cbt-v15','jamb350syllabusv2','jamb350analytics-v3','jamb350syllabusv1','jamb350analytics-v2'];
-function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.4.7',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.4.8',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $('exportProgress')?.addEventListener('click',downloadBackup);
 $('importProgress')?.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const backup=JSON.parse(await file.text());if(backup.app!=='JAMB-350+'||!backup.keys||typeof backup.keys!=='object')throw new Error('This is not a JAMB 350+ backup file.');for(const key of BACKUP_KEYS){const v=backup.keys[key];if(typeof v==='string'){JSON.parse(v);localStorage.setItem(key,v);}}alert('Progress restored. The app will reload.');location.reload();}catch(err){alert('Could not restore backup: '+err.message);}finally{e.target.value='';}});
 
