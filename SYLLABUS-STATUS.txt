@@ -1,5 +1,5 @@
 SYLLABUS SOURCE AND VERIFICATION STATUS
-App build under audit: 2.5.8
+App build under audit: 2.6.1
 Verification date: 21 December 2026
 
 OFFICIAL SOURCE OF TRUTH
@@ -616,3 +616,9 @@ SESSION 33 — MATHEMATICS: INDICES, LOGARITHMS AND SURDS — 21 DECEMBER 2026
 - This session has not independently certified the whole Mathematics answer key, nor performed browser/offline testing.
 
 - Verification correction: the whole-file parser counted seven new topic 3 questions, not eight. The map and session record have been corrected to 17 topic 3 checks and 245 Mathematics checks; the structural audit remains zero malformed rows and zero duplicate stems.
+
+
+MAIN-BRANCH INTEGRATION — 22 DECEMBER 2026 (BUILD 2.6.1)
+- Integrated the Chemistry and English generated-practice modules from main v2.6.0 into the audited development branch.
+- Retained the existing expanded English/Chemistry lesson source and CBT validation safeguards rather than replacing them with the less-audited main app.js implementation.
+- The new generator output is subject to the same structural audit; generated practice is not independently authored or academically certified solely by passing that audit.
