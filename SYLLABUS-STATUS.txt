@@ -640,3 +640,12 @@ MATHEMATICS SYLLABUS SOURCE VERIFICATION — 22 DECEMBER 2026
 - Added three further Topic 3 assessment checks: fractional-index evaluation (81^(3/4)); a change-of-base logarithm calculation using supplied common logarithms; and an exact logarithm in a non-integer base (log₄8).
 - Topic 3 now contains 29 checks; Mathematics now contains 257 in-lesson checks. Topic 3 remains PARTIAL pending final question-to-objective traceability and independent answer-key review.
 - Source confirmation is not a claim that all Mathematics topics or all Topic 3 questions have been academically certified.
+
+
+SESSION 36 — MATHEMATICS: TOPIC 3 OBJECTIVE TRACEABILITY AND ANSWER-KEY AUDIT — 22 DECEMBER 2026
+- Completed the final Topic 3 cross-check against the six official IBASS objective groups: index laws; the index–log relationship; index equations; logarithms in different bases; surd simplification/rationalisation; and basic surd operations. Standard-form representation and calculations were also checked against the lesson's mapped content.
+- Added explicit objective-to-question traceability for all 29 Topic 3 checks in MATHEMATICS-OBJECTIVE-MAP.md.
+- Recomputed all 29 answer keys against their stems, options and explanations. Checked common-base index equations, logarithm domains and arbitrary bases, change-of-base arithmetic, surd operations/conjugates and standard-form calculations. No answer-key mismatch was found in this pass.
+- Topic 3 now passes the current teaching-route and assessment audit and is marked Covered (teaching + assessment). This is not external examiner certification or a claim that all Mathematics topics are complete.
+- Mathematics remains 23 topic lessons and 257 in-lesson checks; no question count changed in this session.
+- Next: begin Topic 4, Sets and Venn diagrams, by mapping the official objectives and adding labelled diagram-reading/region-filling practice rather than relying only on prose examples.
