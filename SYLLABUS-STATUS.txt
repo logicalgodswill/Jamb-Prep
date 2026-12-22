@@ -677,3 +677,12 @@ SESSION 39 — MATHEMATICS: POLYNOMIALS AND CUBIC GRAPHS — 22 DECEMBER 2026
 - Polynomials assessment: 9 to 20 checks (+11). Mathematics inventory: 23 topic lessons, 277 in-lesson checks (266 previously).
 - Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 5 remains PARTIAL pending objective-to-question traceability, broader graph-reading assessment and independent answer-key review.
 - Source and map edits are committed. Structural audit and workflow validation are pending; Android rendering of the new graph remains untested.
+
+
+STUDY-FIRST CHECKPOINT — 22 DECEMBER 2026 (BUILD 2.6.1)
+- Reprioritised immediate work: establish usable study access and perform real Android smoke testing before continuing low-impact content expansion.
+- Latest GitHub Actions source audit: run #593 completed successfully on the current development head. It reported 109 mapped roadmap headings (with prescribed reading text intentionally external), 907 lesson checks, 5,179 generated practice variants, all configured CBT source-level contracts present, zero structural errors and zero warnings.
+- Inventory: 132 guided lessons (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry); lesson checks: Mathematics 277, Physics 352, English 134, Chemistry 144; generated variants: Mathematics 1,380, Physics 2,173, Chemistry 991, English 635.
+- This automated pass checks source structure and selected implementation contracts. It does not certify academic answer accuracy, full detailed-objective coverage or Android browser behaviour.
+- Immediate release gate: confirm a reachable deployment, open/install on Android, verify offline relaunch, topic practice persistence and CBT smoke test. Export a backup before clearing browser data.
+- See STUDY-FIRST-CHECKPOINT.md for the user-facing study-first plan. `main` remains unchanged; no final release or merge is claimed.
