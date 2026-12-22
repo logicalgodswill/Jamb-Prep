@@ -658,3 +658,13 @@ SESSION 37 — MATHEMATICS: SETS AND VENN DIAGRAMS — 22 DECEMBER 2026
 - Topic 4 assessment: 9 to 14 checks (+5). Mathematics inventory: 23 topic lessons, 262 in-lesson checks (257 previously).
 - Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 4 remains PARTIAL pending official objective wording verification, broader diagram-reading practice and independent answer-key review.
 - Structural and browser-render validation are pending; no claim is made that the SVG has been tested on Android yet.
+
+
+SESSION 38 — MATHEMATICS: SETS AND VENN DIAGRAMS OBJECTIVE AUDIT — 22 DECEMBER 2026
+- Verified the exact four official IBASS Topic 4 objective groups: identify empty/universal/complement/subset/finite/infinite/disjoint sets; solve cardinality problems; use set symbols; and solve Venn problems involving up to three sets.
+- Added four distinct checks covering disjoint-set intersection, the absorption law A∪(A∩B)=A, a three-set none-region calculation and a three-set C-only region calculation.
+- Topic 4 assessment: 14 to 18 checks (+4). Mathematics inventory: 23 topic lessons, 266 in-lesson checks (262 previously).
+- Rechecked all 18 Topic 4 answer indices, calculations and explanations against their question stems and options; no answer-key mismatch found in this pass.
+- Corrected the SVG diagram layout: increased the viewBox height and separated the C label from the outside-all region caption.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 4 now passes the current teaching-route and assessment audit; this is not external examiner certification or a claim that all Mathematics topics are complete.
+- Structural and browser-render validation are pending a fresh run; Android visual testing remains outstanding.
