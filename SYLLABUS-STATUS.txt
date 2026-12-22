@@ -668,3 +668,12 @@ SESSION 38 — MATHEMATICS: SETS AND VENN DIAGRAMS OBJECTIVE AUDIT — 22 DECEMB
 - Corrected the SVG diagram layout: increased the viewBox height and separated the C label from the outside-all region caption.
 - Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 4 now passes the current teaching-route and assessment audit; this is not external examiner certification or a claim that all Mathematics topics are complete.
 - Structural and browser-render validation are pending a fresh run; Android visual testing remains outstanding.
+
+
+SESSION 39 — MATHEMATICS: POLYNOMIALS AND CUBIC GRAPHS — 22 DECEMBER 2026
+- Checked the official IBASS Section II Polynomials content and six objective groups: change of subject; polynomial multiplication/division and defined/undefined expressions; factor/remainder theorems; factorisation and roots through degree 3; simultaneous linear–quadratic equations; and interpretation of cubic graphs including local maximum/minimum values.
+- Added four teaching sections on polynomial operations, domain restrictions in rational expressions, graph interpretation and cubic turning points; added a plotted SVG of y=x³−3x with labelled local maximum/minimum points.
+- Added 11 distinct checks covering polynomial addition, multiplication, division, undefined quotient values, remainder theorem, cubic roots/factorisation, simultaneous equations, cubic graph extrema and changing the subject of a formula.
+- Polynomials assessment: 9 to 20 checks (+11). Mathematics inventory: 23 topic lessons, 277 in-lesson checks (266 previously).
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 5 remains PARTIAL pending objective-to-question traceability, broader graph-reading assessment and independent answer-key review.
+- Source and map edits are committed. Structural audit and workflow validation are pending; Android rendering of the new graph remains untested.
