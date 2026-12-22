@@ -622,3 +622,13 @@ MAIN-BRANCH INTEGRATION — 22 DECEMBER 2026 (BUILD 2.6.1)
 - Integrated the Chemistry and English generated-practice modules from main v2.6.0 into the audited development branch.
 - Retained the existing expanded English/Chemistry lesson source and CBT validation safeguards rather than replacing them with the less-audited main app.js implementation.
 - The new generator output is subject to the same structural audit; generated practice is not independently authored or academically certified solely by passing that audit.
+
+
+SESSION 35 — MATHEMATICS: INDICES, LOGARITHMS AND SURDS — 22 DECEMBER 2026
+- Continued the Mathematics-first syllabus audit, focusing on topic 3 rather than moving to a new topic prematurely.
+- Reviewed the existing topic 3 teaching and 17 checks against the mapped objective groups. The remaining assessment weakness was breadth across mixed index equations, logarithms with non-integer bases and domain restrictions, combined log laws, surd operations and standard-form division.
+- Added nine distinct checks: fractional-power index equation; negative-power index equation; logarithm with a fractional base; a two-log equation requiring a domain check; combined logarithms; addition/subtraction of unlike surds; rationalisation of a binomial denominator; multiplication of surds; and standard-form division.
+- Topic 3 checks: 17 to 26 (+9). Mathematics inventory: 23 lesson objects, 254 in-lesson checks (245 previously).
+- Recomputed results: x=3/2; x=1/3; log_(1/3)27=−3; log₂x+log₂(x−2)=3 gives x=4 after rejecting the out-of-domain root; combined log result 1; surd sum 4√2; rationalised result 6+3√3; surd product 18√2; standard-form quotient 2×10⁹.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 3 remains PARTIAL: the additions improve assessment breadth but do not replace the final objective-by-objective official syllabus traceability or independent answer-key review.
+- Structural audit and workflow validation are pending; no claim of academic certification is made.
