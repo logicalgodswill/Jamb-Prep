@@ -88,8 +88,10 @@ function validateGenerated(name, rows) {
         options.length !== 4 || new Set(options).size !== 4) {
       errors.push(`${name} generated item ${i} has invalid question/options/explanation`);
     }
-    const key = item.topic + '|' + item.q;
-    if (seen.has(key)) errors.push(`${name} contains duplicate stem: ${item.q}`);
+    // Generated English items intentionally reuse stems such as spelling and stress prompts.
+    // Treat an item as a duplicate only when topic, stem, passage and all four options match.
+    const key = item.topic + '|' + item.q + '|' + String(item.p || '') + '|' + options.slice().sort().join('\u001f');
+    if (seen.has(key)) errors.push(`${name} contains an exact duplicate item: ${item.q}`);
     seen.add(key);
     if (!syllabusTopics.has(item.topic)) warnings.push(`${name} topic not found in roadmap: ${item.topic}`);
   });
