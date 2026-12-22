@@ -686,3 +686,8 @@ STUDY-FIRST CHECKPOINT — 22 DECEMBER 2026 (BUILD 2.6.1)
 - This automated pass checks source structure and selected implementation contracts. It does not certify academic answer accuracy, full detailed-objective coverage or Android browser behaviour.
 - Immediate release gate: confirm a reachable deployment, open/install on Android, verify offline relaunch, topic practice persistence and CBT smoke test. Export a backup before clearing browser data.
 - See STUDY-FIRST-CHECKPOINT.md for the user-facing study-first plan. `main` remains unchanged; no final release or merge is claimed.
+
+STUDY ACCESS GATE UPDATE — 22 DECEMBER 2026
+- Latest confirmed source-audit run is GitHub Actions run #596 (push to audit-and-completion), completed successfully. The run reports 907 lesson checks, generated practice inventory of 5,179, and zero source-audit errors/warnings.
+- Deployment status is NOT VERIFIED. The checked-in workflow only runs scripts/audit-content.cjs; it does not publish the site. README describes how to deploy but no live deployment URL is recorded. An attempted Pages API lookup was not available through the connected GitHub interface, so do not infer that Pages is enabled or disabled.
+- Next gate requires repository-owner action: provide an existing live HTTPS URL or configure GitHub Pages for the intended branch/build. Once reachable, the user must open it on Android and run the smoke test. Do not claim study-ready release until this succeeds.
