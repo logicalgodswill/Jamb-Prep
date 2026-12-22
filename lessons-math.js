@@ -111,7 +111,10 @@ L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Simplify √50 + √8 − √18.',['4√2','6√2','10√2','4√5'],0,'√50=5√2, √8=2√2 and √18=3√2; 5√2+2√2−3√2=4√2.'],
  ['Rationalise 3/(2−√3).',['6+3√3','6−3√3','3(2−√3)','2+3√3'],0,'Multiply by (2+√3)/(2+√3); the denominator is 4−3=1, giving 3(2+√3)=6+3√3.'],
  ['Evaluate (2√3)(3√6).',['18√2','6√18','9√2','18√3'],0,'Multiply coefficients and roots: 6√18=6×3√2=18√2.'],
- ['Evaluate (6×10⁷)/(3×10⁻²) in standard form.',['2×10⁹','2×10⁵','2×10⁻⁹','18×10⁹'],0,'Divide coefficients and subtract exponents: (6/3)×10^[7−(−2)]=2×10⁹.']]),
+ ['Evaluate (6×10⁷)/(3×10⁻²) in standard form.',['2×10⁹','2×10⁵','2×10⁻⁹','18×10⁹'],0,'Divide coefficients and subtract exponents: (6/3)×10^[7−(−2)]=2×10⁹.']],
+ ['Evaluate 81^(3/4).',['27','9','3','243'],0,'The fourth root of 81 is 3; 3³=27.'],
+ ['Given log₁₀2=0.3010 and log₁₀7=0.8451, find log₂7 to 3 significant figures.',['2.81','0.356','1.81','2.54'],0,'By change of base, log₂7=log₁₀7/log₁₀2=0.8451/0.3010≈2.807, which is 2.81 to 3 s.f.'],
+ ['Evaluate log₄8.',['3/2','2/3','4','2'],0,'Let 4ˣ=8. Since 2^(2x)=2³, x=3/2; therefore log₄8=3/2.']]),
 
 L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
