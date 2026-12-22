@@ -14,7 +14,7 @@ Purpose: make the existing study material usable as early as safely possible, wi
 
 ## What the latest automated check proves
 
-GitHub Actions run #593 completed successfully on the current development head. It reported:
+GitHub Actions run #596 completed successfully on the latest recorded development-branch commit (22 December 2026). It reported:
 - 109 roadmap topic headings mapped to lessons (22 English in-app headings plus the intentionally external prescribed reading text; 23 Mathematics; 39 Physics; 24 Chemistry).
 - 907 lesson checks and the generated practice counts above.
 - All configured CBT source-level contracts present.
@@ -39,4 +39,4 @@ This is a source and structure audit. It does **not** prove that every answer is
 
 ## Development priority change
 
-The immediate next gate is **usable study access and real Android smoke testing**, not another broad question-count expansion. After that, work should focus on high-impact academic gaps and answer-key corrections. Cosmetic changes and low-value numerical variants must not delay study access.
+The repository does not currently provide a verified live deployment URL, and the audit workflow only runs source checks; it does not deploy the PWA. The immediate next gate is **publish the development build to a reachable HTTPS URL, then perform real Android smoke testing**, not another broad question-count expansion. Repository-owner action may be required to enable GitHub Pages or provide an existing deployment URL. After that, work should focus on high-impact academic gaps and answer-key corrections. Cosmetic changes and low-value numerical variants must not delay study access.
