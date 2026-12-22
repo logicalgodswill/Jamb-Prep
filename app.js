@@ -69,6 +69,8 @@ expandedCourses.English.push(
 let activeSubject=null,activeCourse=null;
 if(typeof LESSONS_MATHS!=='undefined')expandedCourses.Mathematics.push(...LESSONS_MATHS);
 if(typeof LESSONS_PHYSICS!=='undefined')expandedCourses.Physics.push(...LESSONS_PHYSICS);
+if(typeof LESSONS_CHEMISTRY!=='undefined')expandedCourses.Chemistry.push(...LESSONS_CHEMISTRY);
+if(typeof LESSONS_ENGLISH!=='undefined')expandedCourses.English.push(...LESSONS_ENGLISH);
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
 function openSubject(name){activeSubject=name;const list=[courses[name],...(expandedCourses[name]||[])];const panel=$('learningPanel');panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · LEARNING PATH</div><h3>Choose a lesson</h3><p class="muted">Start with the foundation, then continue through the additional topic lessons. Your progress stays on this device.</p><div class="lesson-actions" style="display:grid;grid-template-columns:1fr;">${list.map((c,i)=>`<button class="secondary" data-lesson="${i}" style="text-align:left">${i+1}. ${c.title}<br><small>${c.duration}</small></button>`).join('')}</div><button class="text-btn" id="closeLesson">Close</button>`;panel.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>openCourse(name,Number(b.dataset.lesson)));$('closeLesson').onclick=()=>{panel.hidden=true;};panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
@@ -184,7 +186,7 @@ function buildBank(){
 const CURATED=buildBank();let questionBank=CURATED;
 // Practice-only extras (more.js): never used in the 180-question CBT.
 const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
-const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[]).map((g,i)=>makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i));
+const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[],typeof buildGeneratedChemistry==='function'?buildGeneratedChemistry(60):[],typeof buildGeneratedEnglish==='function'?buildGeneratedEnglish(60):[]).map((g,i)=>{const it=makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i);if(g.p)it.p=g.p;return it;});
 const practiceBank=CURATED.concat(EXTRA_BANK,GENERATED);
 const practiceIndexOf=new Map(practiceBank.map((q,i)=>[q,i]));
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
@@ -206,7 +208,7 @@ function passageHTML(item){if(!item.p)return '';let p=esc(item.p);const m=/gap \
 // ---------------------------------------------------------------------------
 const clockText=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`;
 let run=null,clock=null,finished=false,showAllReview=false;
-function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;if(q.g){if(!groups[q.g]){groups[q.g]=[];blocks.push(groups[q.g]);}groups[q.g].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
+function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;const gk=q.g||q.p;if(gk){if(!groups[gk]){groups[gk]=[];blocks.push(groups[gk]);}groups[gk].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
 const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}};
 function savedRun(){const r=safeRead(RUN_KEY,null);return r&&Array.isArray(r.ids)&&Array.isArray(r.order)&&r.order.length===r.ids.length&&r.ids.every(i=>practiceBank[i])&&Array.isArray(r.picks)&&r.picks.length===r.ids.length&&typeof r.endAt==='number'?r:null;}
 const qAt=pos=>questionBank[run.order[pos]];
@@ -214,7 +216,23 @@ const sectionPositions=s=>{const r=[];run.order.forEach((qi,pos)=>{if(questionBa
 function openCbt(){$('startCbt').hidden=true;$('cbtArea').hidden=false;finished=false;clearInterval(clock);clock=setInterval(tick,500);drawTest();$('cbtArea').scrollIntoView({behavior:'smooth',block:'start'});}
 // Every CBT draws a fresh paper: English follows the fixed official-structure set; Mathematics, Physics and Chemistry
 // are sampled topic by topic (one from each topic in turn, then repeat) from the whole practice pool.
-function sampleTestIds(){const ids=[];CURATED.forEach(q=>{if(q.subject==='English')ids.push(practiceIndexOf.get(q));});
+function sampleEnglishIds(){
+  const eng=[];practiceBank.forEach((q,i)=>{if(q.subject==='English')eng.push(i);});
+  const used=new Set(),out=[];
+  const byTopic=t=>eng.filter(i=>practiceBank[i].topic===t&&!practiceBank[i].p&&!used.has(i));
+  const add=list=>list.forEach(i=>{if(!used.has(i)){used.add(i);out.push(i);}});
+  const take=(topics,n)=>{const pool=[].concat(...[].concat(topics).map(byTopic));add(shuffle(pool).slice(0,n));};
+  const groups={};eng.forEach(i=>{const q=practiceBank[i];if(q.p){const k=(q.topic==='Cloze test'?'C|':'P|')+q.p;(groups[k]=groups[k]||[]).push(i);}});
+  const pick=(pre,min,n)=>{const ks=Object.keys(groups).filter(k=>k.startsWith(pre)&&groups[k].length>=min);if(ks.length)add(groups[shuffle(ks)[0]].slice(0,n));};
+  pick('P|',5,5);pick('C|',10,10);
+  take('Synonyms',5);take('Antonyms',5);take('Sentence interpretation',5);
+  take('Concord (agreement)',3);take('Mood, tense, aspect and number',2);take('Degree and question tags',2);take('Word classes and their functions',1);take('Clause and sentence patterns',1);take('Mechanics: spelling and punctuation',1);
+  ['Vowels (monophthongs, diphthongs, triphthongs)','Consonants and consonant clusters','Rhymes and homophones','Word stress','Emphatic stress'].forEach(t=>take(t,2));
+  take('Ordinary, figurative and idiomatic usage',6);take('Sentence interpretation',4);
+  if(out.length<60)add(shuffle(eng.filter(i=>!used.has(i)&&!practiceBank[i].p)).slice(0,60-out.length));
+  return out.slice(0,60);
+}
+function sampleTestIds(){const ids=sampleEnglishIds();
   ['Mathematics','Physics','Chemistry'].forEach(s=>{const by={};practiceBank.forEach((q,i)=>{if(q.subject===s)(by[q.topic]=by[q.topic]||[]).push(i);});
     const queues=shuffle(Object.keys(by)).map(t=>shuffle(by[t].slice())),chosen=[];let guard=0;
     while(chosen.length<40&&guard++<200){for(const qu of queues){if(chosen.length>=40)break;if(qu.length)chosen.push(qu.shift());}}

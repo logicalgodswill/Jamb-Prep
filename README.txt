@@ -1,4 +1,11 @@
-JAMB 350+ STUDY COMPANION — VERSION 2.4.0
+JAMB 350+ STUDY COMPANION — VERSION 2.6.0
+
+NEW IN 2.5.0 AND 2.6.0 (Chemistry and English complete)
+- Every one of the 109 official syllabus topics now has its own lesson (Mathematics 23, Physics 39, Chemistry 24, Use of English 23). Open them from Learn or the Learn button in the Syllabus tab.
+- The practice pool holds about 5,500 questions. Calculation topics use computed answers; descriptive topics use fact tables with distractors taken from the same table, so wrong options are plausible. Practice questions are aimed at the usual JAMB level (recall plus one or two calculation steps).
+- Chemistry: about 1,000 practice questions (17 to 60 per topic). English: about 635 generated questions (word lists, rules, oral English, passages) on top of the earlier ones.
+- The full CBT draws a fresh paper each time. English now follows the official paper structure: one reading passage with 5 questions, a 10-question cloze passage, 5 synonyms, 5 antonyms, 5 sentence-interpretation, 10 grammar, 10 oral and 10 further vocabulary/idiom questions. The 10 approved-reading-text questions are replaced by vocabulary and idiom questions because the prescribed novel is not included.
+- Topics with fewer than 50 questions are mostly conceptual ones: the reading-comprehension topics (7 to 10 each), Chemistry Air, Water, Pollution and Industry (17 to 21), and a few Physics topics (25 to 47).
 
 NEW IN 2.4.0 (Physics complete)
 - 39 new Physics lessons, one for every official topic (lessons-phys.js), reachable from Learn or the Learn button in the Syllabus tab.

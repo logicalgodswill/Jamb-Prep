@@ -15,3 +15,5 @@ All four were read for this build, so the earlier "Mathematics and Chemistry not
 Limits: the roadmap lists topics, not every line-by-line objective. The English "approved reading text"
 (10 questions) depends on the JAMB-prescribed novel, which this app does not contain.
 Questions are original practice items, not past or official questions. Recheck IBASS for revisions.
+
+Coverage (v2.6.0): all 109 roadmap topics have a lesson. The English Approved Reading Text has a study-method lesson but no novel-specific questions.
