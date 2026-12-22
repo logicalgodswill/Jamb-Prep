@@ -11,7 +11,7 @@ const warnings = [];
 const check = (ok, message) => { if (!ok) errors.push(message); };
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const files = [
-  'official.js', 'more.js', 'gen-math.js', 'gen-phys.js',
+  'official.js', 'more.js', 'gen-math.js', 'gen-phys.js', 'gen-chem.js', 'gen-eng.js',
   'lessons-math.js', 'lessons-phys.js', 'lessons-chem-eng.js'
 ];
 // Parse every runtime JavaScript entry point before evaluating data modules.
@@ -25,7 +25,8 @@ for (const file of files) vm.runInContext(read(file), context, { filename: file 
 const data = vm.runInContext(`({
   OFFICIAL_SYLLABUS, ENGLISH_STRUCTURE, ENGLISH_PASSAGE_ITEMS, CLOZE_ITEMS,
   ENGLISH_ITEMS, MATH_ITEMS, PHYSICS_ITEMS, CHEM_ITEMS, MORE_ITEMS,
-  LESSONS_MATHS, LESSONS_PHYSICS, LESSONS_CHEM_ENG, buildGeneratedMaths, buildGeneratedPhysics
+  LESSONS_MATHS, LESSONS_PHYSICS, LESSONS_CHEM_ENG, buildGeneratedMaths, buildGeneratedPhysics,
+  buildGeneratedChemistry, buildGeneratedEnglish
 })`, context);
 
 const syllabusTopics = new Set();
@@ -158,12 +159,18 @@ for (const [subject, lessons] of Object.entries(data.LESSONS_CHEM_ENG)) auditLes
 
 const generatedMaths = data.buildGeneratedMaths(60);
 const generatedPhysics = data.buildGeneratedPhysics(60);
+const generatedChemistry = data.buildGeneratedChemistry(60);
+const generatedEnglish = data.buildGeneratedEnglish(60);
 const generated = {
   Mathematics: validateGenerated('Mathematics', generatedMaths),
-  Physics: validateGenerated('Physics', generatedPhysics)
+  Physics: validateGenerated('Physics', generatedPhysics),
+  Chemistry: validateGenerated('Chemistry', generatedChemistry),
+  English: validateGenerated('English', generatedEnglish)
 };
 check(generated.Mathematics === 1380, `Expected 1,380 generated Mathematics items; found ${generated.Mathematics}`);
 check(generated.Physics >= 2000, `Expected at least 2,000 generated Physics items; found ${generated.Physics}`);
+check(generated.Chemistry >= 500, `Expected at least 500 generated Chemistry items; found ${generated.Chemistry}`);
+check(generated.English >= 500, `Expected at least 500 generated English items; found ${generated.English}`);
 
 const lessonCounts = {
   Mathematics: data.LESSONS_MATHS.length,
@@ -241,6 +248,7 @@ const app = read('app.js');
 check(app.includes('const LESSON_BANK=[]'), 'Topic lesson checks are not added to the practice bank');
 check(app.includes('existingPracticeStems.has(stemKey)'), 'Lesson practice items are not deduplicated against existing practice items');
 check(app.includes('practiceBank=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)'), 'Practice bank assembly omits lesson checks');
+check(app.includes('buildGeneratedChemistry(60)') && app.includes('buildGeneratedEnglish(60)'), 'Practice bank does not include the Chemistry and English generators');
 const manifest = JSON.parse(read('manifest.webmanifest'));
 check(app.includes("function savedRun(){") && app.includes("!r.flags.every(x=>typeof x==='boolean')"), 'Saved CBT run validation is missing its flags/type guard');
 check(app.includes("split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40"), 'Saved CBT run validation does not enforce the 60/40/40/40 subject split');
