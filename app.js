@@ -185,7 +185,7 @@ function buildBank(){
 const CURATED=buildBank();let questionBank=CURATED;
 // Practice-only extras (more.js): never used in the 180-question CBT.
 const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
-const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[]).map((g,i)=>makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i));
+const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[],typeof buildGeneratedChemistry==='function'?buildGeneratedChemistry(60):[],typeof buildGeneratedEnglish==='function'?buildGeneratedEnglish(60):[]).map((g,i)=>{const it=makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i);if(g.p)it.p=g.p;return it;});
 // Reuse the checked lesson questions in topic practice as well as inside
 // lessons. They stay out of the fixed 180-question CBT blueprint.
 const LESSON_BANK=[];let _ls=8000;
@@ -355,7 +355,7 @@ renderProgress();
 
 // Export/import keeps progress portable when changing browser or device.
 const BACKUP_KEYS=['jamb350v2','jamb350cbt-v15','jamb350syllabusv2','jamb350analytics-v3','jamb350syllabusv1','jamb350analytics-v2'];
-function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.5.8',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.6.1',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $('exportProgress')?.addEventListener('click',downloadBackup);
 $('importProgress')?.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const backup=JSON.parse(await file.text());if(backup.app!=='JAMB-350+'||!backup.keys||typeof backup.keys!=='object')throw new Error('This is not a JAMB 350+ backup file.');for(const key of BACKUP_KEYS){const v=backup.keys[key];if(typeof v==='string'){JSON.parse(v);localStorage.setItem(key,v);}}alert('Progress restored. The app will reload.');location.reload();}catch(err){alert('Could not restore backup: '+err.message);}finally{e.target.value='';}});
 
