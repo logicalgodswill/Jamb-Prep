@@ -102,7 +102,16 @@ L('Indices, logarithms and surds','Indices, logarithms and surds',[
  ['Solve log₃(x−1)=2.',['10','8','9','4'],0,'x−1=3²=9, hence x=10; this satisfies x>1.'],
  ['Rationalise 5/(√5+√2).',['5(√5−√2)/3','5(√5+√2)/3','(√5−√2)/3','5√7/3'],0,'Multiply by the conjugate: denominator 5−2=3, giving 5(√5−√2)/3.'],
  ['Simplify (3√8−√18)/√2.',['3','√2','3√2','6'],0,'√8=2√2 and √18=3√2; the numerator is 3√2, and division by √2 gives 3.'],
- ['Evaluate (3×10⁵)(4×10⁻³) in standard form.',['1.2×10³','1.2×10²','12×10³','7×10²'],0,'Multiply coefficients and add exponents: 12×10²=1.2×10³.']]),
+ ['Evaluate (3×10⁵)(4×10⁻³) in standard form.',['1.2×10³','1.2×10²','12×10³','7×10²'],0,'Multiply coefficients and add exponents: 12×10²=1.2×10³.']],
+ ['Solve 16^(x/2)=8.',['3/2','2','1','3'],0,'Write 16=2⁴ and 8=2³: 2^(2x)=2³, so 2x=3 and x=3/2.'],
+ ['Solve 27^(x−1)=1/9.',['1/3','−1/3','2/3','1'],0,'Write both sides in base 3: 3^(3x−3)=3⁻², so 3x−3=−2 and x=1/3.'],
+ ['Evaluate log_(1/3) 27.',['−3','3','−1/3','1/3'],0,'(1/3)⁻³=27, so log_(1/3)27=−3.'],
+ ['Solve log₂x + log₂(x−2)=3.',['4','−2','2','8'],0,'Combine logs: log₂[x(x−2)]=3, so x²−2x=8. The roots are 4 and −2; the domain x>2 leaves x=4.'],
+ ['Evaluate log₅125 + log₅(1/25).',['1','5','−1','0'],0,'log₅125=3 and log₅(1/25)=−2; their sum is 1.'],
+ ['Simplify √50 + √8 − √18.',['4√2','6√2','10√2','4√5'],0,'√50=5√2, √8=2√2 and √18=3√2; 5√2+2√2−3√2=4√2.'],
+ ['Rationalise 3/(2−√3).',['6+3√3','6−3√3','3(2−√3)','2+3√3'],0,'Multiply by (2+√3)/(2+√3); the denominator is 4−3=1, giving 3(2+√3)=6+3√3.'],
+ ['Evaluate (2√3)(3√6).',['18√2','6√18','9√2','18√3'],0,'Multiply coefficients and roots: 6√18=6×3√2=18√2.'],
+ ['Evaluate (6×10⁷)/(3×10⁻²) in standard form.',['2×10⁹','2×10⁵','2×10⁻⁹','18×10⁹'],0,'Divide coefficients and subtract exponents: (6/3)×10^[7−(−2)]=2×10⁹.']]),
 
 L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['Types of set and notation','A set is a collection of distinct objects. The empty set ∅ has no elements; the universal set ξ contains everything being discussed. A ⊂ B means A is a subset of B. Sets can be finite or infinite; disjoint sets have no common element. n(A) is the number of elements.'],
