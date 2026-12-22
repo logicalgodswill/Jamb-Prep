@@ -13,6 +13,10 @@ The current interface includes:
 - Focus timer, performance tracking, weak-topic drills and progress backup/restore.
 - Service-worker caching for offline use after a successful online load.
 
+## Study-first checkpoint
+
+The current development build has an automated source-audit pass and an existing set of lessons, practice questions and CBT tools. See [STUDY-FIRST-CHECKPOINT.md](STUDY-FIRST-CHECKPOINT.md) for the verified inventory, limitations and the next Android smoke-test steps. Study access and real-device verification take priority over further low-impact expansion.
+
 ## Important academic limitations
 - The 180-question CBT is a practice simulation, not an official JAMB paper.
 - Questions are original practice items, not authenticated past questions.
