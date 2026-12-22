@@ -632,3 +632,11 @@ SESSION 35 — MATHEMATICS: INDICES, LOGARITHMS AND SURDS — 22 DECEMBER 2026
 - Recomputed results: x=3/2; x=1/3; log_(1/3)27=−3; log₂x+log₂(x−2)=3 gives x=4 after rejecting the out-of-domain root; combined log result 1; surd sum 4√2; rationalised result 6+3√3; surd product 18√2; standard-form quotient 2×10⁹.
 - Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 3 remains PARTIAL: the additions improve assessment breadth but do not replace the final objective-by-objective official syllabus traceability or independent answer-key review.
 - Structural audit and workflow validation are pending; no claim of academic certification is made.
+
+
+MATHEMATICS SYLLABUS SOURCE VERIFICATION — 22 DECEMBER 2026
+- Verified the current Mathematics syllabus directly from JAMB's official IBASS-hosted PDF: https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf
+- The official Topic 3 objectives explicitly require application of index laws; the relationship between indices and logarithms; solving index equations; logarithms in different bases; simplifying/rationalising surds; and basic surd operations. The current lesson and map were checked against these six objective statements and the listed content strands.
+- Added three further Topic 3 assessment checks: fractional-index evaluation (81^(3/4)); a change-of-base logarithm calculation using supplied common logarithms; and an exact logarithm in a non-integer base (log₄8).
+- Topic 3 now contains 29 checks; Mathematics now contains 257 in-lesson checks. Topic 3 remains PARTIAL pending final question-to-objective traceability and independent answer-key review.
+- Source confirmation is not a claim that all Mathematics topics or all Topic 3 questions have been academically certified.
