@@ -318,9 +318,9 @@ q1q47hsp-1sq9539,Chemistry,Periodic table and periodicity,True,pending,,Which of
 qk07abq-1uq9oa4,Chemistry,Periodic table and periodicity,True,pending,,The Group I elements are called the ___.,alkali metals
 qmjvz0g-1wlsvhy,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Which of these molecules is linear?,carbon(IV) oxide
 qmkupto-1bd6ctu,Chemistry,Nuclear chemistry,True,pending,,Which radiation is the most penetrating?,gamma rays
-q1kskj33-pq54qz,Chemistry,Air,True,pending,,The approximate percentage of oxygen in dry air by volume is ___.,21%
-qd4kzcl-1a56s0v,Chemistry,Air,True,pending,,Which noble gas is used to fill electric bulbs?,argon
-q9rs5c5-1b1ef7b,Chemistry,Air,True,pending,,The components of air are separated industrially by ___.,fractional distillation of liquid air
+q1kskj33-pq54qz,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage of oxygen in dry air by volume is ___.,21%
+qd4kzcl-1a56s0v,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which noble gas is used to fill electric bulbs?,argon
+q9rs5c5-1b1ef7b,Chemistry,Air,True,chemistry desk review,C05-O02.2,The components of air are separated industrially by ___.,fractional distillation of liquid air
 qnadyz7-8je9q3,Chemistry,Water,True,pending,,Permanent hardness of water can be removed by adding ___.,sodium trioxocarbonate(IV) (washing soda)
 q1lchjmm-1jw73ja,Chemistry,"Solubility, solutions and colloids",True,pending,,A solution that has dissolved all the solute it can at a given temperature is ___.,saturated
 q1oeqyqs-7ecc64,Chemistry,Environmental pollution,True,pending,,Which of these is a non-biodegradable pollutant?,plastic
@@ -4214,22 +4214,22 @@ q4aokxk-uk5lsc,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 24 g",A r
 qvanpcu-ax26hg,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 4 hours",A sample of 96 g of a radioactive isotope decays to 12 g in 12 hours. Find its half-life.,4 hours
 q1tx3acu-i836o4,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 232 and atomic number 90 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.,224 and 86
 qmbv345-13m7k3x,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 2 g",A radioactive element has a half-life of 4 days. What mass of a 64 g sample remains after 20 days?,2 g
-q5nlpmo-3qex4c,Chemistry,Air,True,pending,,The approximate percentage by volume of nitrogen in dry air is ___.,about 78%
-q1ks14pi-sfyt1o,Chemistry,Air,True,pending,,The approximate percentage by volume of oxygen in dry air is ___.,about 21%
-qfmkweb-90vn3v,Chemistry,Air,True,pending,,The approximate percentage by volume of argon in dry air is ___.,about 0.9%
-q19aurh8-ihwzwc,Chemistry,Air,True,pending,,The approximate percentage by volume of carbon(IV) oxide in dry air is ___.,about 0.03–0.04%
-q9bootx-z9qt5,Chemistry,Air,True,pending,,Which gas is used for filling electric bulbs?,argon
-qzs7iis-1se6zx0,Chemistry,Air,True,pending,,Which gas is used for advertising signs (red glow)?,neon
-q1uq8yca-rxpzpy,Chemistry,Air,True,pending,,Which gas is used for filling weather balloons?,helium
-q1oahvvj-16y3l47,Chemistry,Air,True,pending,,Which gas is used for an inert atmosphere in welding?,argon
-q3smgqv-3q8i93,Chemistry,Air,True,pending,,Which gas is used for liquid refrigerant in cryogenics?,nitrogen
-qdh5xy4-8no74o,Chemistry,Air,True,pending,,Air is regarded as a mixture because ___.,its components can be separated by physical means and keep their properties
-q1m23m3j-16th4y3,Chemistry,Air,True,pending,,Air is separated into its components by ___.,fractional distillation of liquid air
-q5pu6s1-7b9m5j,Chemistry,Air,True,pending,,Which component of air is removed when air is passed through potassium hydroxide solution?,carbon(IV) oxide
-qs6h7y6-wpb7c,Chemistry,Air,True,pending,,The gas in air that supports burning is ___.,oxygen
-q181hbvh-1ybdr0j,Chemistry,Air,True,pending,,The variation in the composition of air in the environment is largely due to ___.,water vapour and pollutants
-q1h47tug-1xlub2c,Chemistry,Air,True,pending,,Nitrogen is removed from the air in nature by ___.,nitrogen-fixing bacteria and lightning
-q1jiaafm-7vuu,Chemistry,Air,True,pending,,The noble gas used to fill weather balloons because it is light and non-flammable is ___.,helium
+q5nlpmo-3qex4c,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of nitrogen in dry air is ___.,about 78%
+q1ks14pi-sfyt1o,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of oxygen in dry air is ___.,about 21%
+qfmkweb-90vn3v,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of argon in dry air is ___.,about 0.9%
+q19aurh8-ihwzwc,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of carbon(IV) oxide in dry air is ___.,about 0.04%
+q9bootx-z9qt5,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which gas is used for filling tungsten filament lamps as the main noble gas in a common mixture with nitrogen?,argon
+qzs7iis-1se6zx0,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which gas is used for advertising signs (red glow)?,neon
+q1uq8yca-rxpzpy,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which gas is used for filling weather balloons?,helium
+q1oahvvj-16y3l47,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which gas is used for shielding a weld when the inert gas must be denser than air?,argon
+q3smgqv-3q8i93,Chemistry,Air,True,chemistry desk review,C05-O04.1,Which gas is used for a cryogenic bath boiling near 77 K at atmospheric pressure?,nitrogen
+qdh5xy4-8no74o,Chemistry,Air,True,chemistry desk review,C05-O01.1,Air is regarded as a mixture because ___.,its components can be separated by physical means and keep their properties
+q1m23m3j-16th4y3,Chemistry,Air,True,chemistry desk review,C05-O02.2,Air is separated into its components by ___.,fractional distillation of liquid air
+q5pu6s1-7b9m5j,Chemistry,Air,True,chemistry desk review,C05-O03.2,Which component of air is removed when air is passed through potassium hydroxide solution?,carbon(IV) oxide
+qs6h7y6-wpb7c,Chemistry,Air,True,chemistry desk review,C05-O04.1,The gas in air that supports burning is ___.,oxygen
+q181hbvh-1ybdr0j,Chemistry,Air,True,chemistry desk review,C05-O03.1,The variation in the composition of air in the environment is largely due to ___.,water vapour and pollutants
+q1h47tug-1xlub2c,Chemistry,Air,True,chemistry desk review,C05-O03.2,Nitrogen is removed from the air in nature by ___.,nitrogen-fixing bacteria and lightning
+q1jiaafm-7vuu,Chemistry,Air,True,chemistry desk review,C05-O04.2,The noble gas used to fill weather balloons because it is light and non-flammable is ___.,helium
 q1qoub81-124az31,Chemistry,Water,True,pending,,Water containing dissolved calcium hydrogen trioxocarbonate(IV) shows ___.,temporary hardness
 qcmna5a-um01oy,Chemistry,Water,True,pending,,Water containing dissolved calcium tetraoxosulphate(VI) shows ___.,permanent hardness
 qvfut8i-1bwd86k,Chemistry,Water,True,pending,,Water containing dissolved magnesium chloride shows ___.,permanent hardness
@@ -6305,12 +6305,12 @@ q1kwqcbn-58oj07,Chemistry,Nuclear chemistry,True,pending,,"In beta-minus emissio
 q1yl9oaf-ygtg1,Chemistry,Nuclear chemistry,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?,1/8
 q1sy6lps-8tfrtc,Chemistry,Nuclear chemistry,True,pending,,Which emission decreases the mass number of a nucleus by four and its atomic number by two?,Alpha
 qnh01zl-u1m27b,Chemistry,Nuclear chemistry,True,pending,,A nucleus emits a beta-minus particle. Its atomic number:,increases by one
-q1ww3ipe-w63l5s,Chemistry,Air,True,pending,,The most abundant gas in dry air is ___.,nitrogen
-qllw57c-1tyu3b2,Chemistry,Air,True,pending,,Carbon dioxide turns limewater milky because it forms ___.,calcium carbonate
-q1x9pt76-15go07c,Chemistry,Air,True,pending,,Which pollutant combines strongly with haemoglobin?,carbon monoxide
-q1id4pi9-1y2te57,Chemistry,Air,True,pending,,"Which component of clean, dry air has the greatest volume percentage?",Nitrogen
-qfi9kob-ncs5p,Chemistry,Air,True,pending,,Which method is used industrially to obtain oxygen and nitrogen from air?,fractional distillation of liquid air
-q15r0cxq-6upu78,Chemistry,Air,True,pending,,Why is carbon dioxide removed before air is liquefied for industrial separation?,It can freeze and block equipment
+q1ww3ipe-w63l5s,Chemistry,Air,True,chemistry desk review,C05-O01.2,The most abundant gas in dry air is ___.,nitrogen
+qllw57c-1tyu3b2,Chemistry,Air,True,chemistry desk review,C05-O03.2,Carbon dioxide turns limewater milky because it forms ___.,calcium carbonate
+q1x9pt76-15go07c,Chemistry,Air,True,chemistry desk review,C05-O03.2,Which pollutant combines strongly with haemoglobin?,carbon monoxide
+q1id4pi9-1y2te57,Chemistry,Air,True,chemistry desk review,C05-O01.2,"Which component of clean, dry air has the greatest volume percentage?",Nitrogen
+qfi9kob-ncs5p,Chemistry,Air,True,chemistry desk review,C05-O02.2,Which method is used industrially to obtain oxygen and nitrogen from air?,fractional distillation of liquid air
+q15r0cxq-6upu78,Chemistry,Air,True,chemistry desk review,C05-O02.1,Why is carbon dioxide removed before air is liquefied for industrial separation?,It can freeze and block equipment
 q1lfomqc-js4gwy,Chemistry,Water,True,pending,,Temporary hardness of water can be removed by ___.,boiling
 q1r8cnnc-u6h2vw,Chemistry,Water,True,pending,,Potable water is water that is ___.,safe for drinking
 q1wv1t5f-yu1mbr,Chemistry,Water,True,pending,,Which process is commonly used to kill microorganisms during water treatment?,chlorination
@@ -6461,6 +6461,11 @@ qj5etol-qe1snx,English,Mechanics: spelling and punctuation,True,"new, author che
 q1sc88mp-ci050p,English,Mechanics: spelling and punctuation,True,"new, author checked",,Which pair correctly completes “The school ___ asked us to follow a sound moral ___”?,principal … principle
 q1rkowr8-it0x8g,English,Mechanics: spelling and punctuation,True,"new, author checked",,Which revision joins two complete clauses without a comma splice?,"The bell rang, so we left."
 q1tvsm3l-1ui63ff,English,Mechanics: spelling and punctuation,True,"new, author checked",,Several pupils each have a locker. Which phrase shows that the lockers belong to those pupils?,the pupils’ lockers
+q11qnw7n-folecb,Chemistry,Air,True,"new, author checked",,A sample has nearly the same nitrogen to oxygen ratio as another sample. Which further observation best supports classifying air as a mixture?,The gases can be separated physically and retain their properties
+quqt6pe-1nyimsc,Chemistry,Air,True,"new, author checked",,A humid 200 cm³ air sample contains 10 cm³ of water vapour at the same temperature and pressure. Estimate the oxygen volume if dry air is 21% oxygen.,39.9 cm³
+q19w7kbg-1823dim,Chemistry,Air,True,"new, author checked",,Air drawn from a crowded closed classroom produces cloudiness in fresh limewater sooner than equal volumes of outdoor air at the same flow rate. Which explanation is most plausible?,Respiration raised carbon dioxide concentration
+qtoo0ou-1jjr168,Chemistry,Air,True,"new, author checked",,"At one atmosphere, liquid air is gently warmed after water and carbon dioxide removal. Why is the early vapour rich in nitrogen?",Nitrogen has the lowest boiling point of the three major gases
+q8946rh-u47s39,Chemistry,Air,True,"new, author checked",,A factory needs a feedstock for the Haber process and a gas giving an orange-red discharge. Which pair supplies them in order?,Nitrogen and neon
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

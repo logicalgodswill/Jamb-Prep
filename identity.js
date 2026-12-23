@@ -12,6 +12,13 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q1utk0j8-1ranr42','q5nlpmo-3qex4c'],
+  ['qjoetxe-ci1js2','q1ks14pi-sfyt1o'],
+  ['q11p14qx-o37t11','qfmkweb-90vn3v'],
+  ['qwao01s-417pn6','q19aurh8-ihwzwc'],
+  ['qs3rdsb-d9t4e1','q9bootx-z9qt5'],
+  ['q1q8x28x-1e4kivx','q1oahvvj-16y3l47'],
+  ['qmjb80c-eg9t56','q3smgqv-3q8i93'],
   ['q1u4sy56-jnor52','q5d23qa-8fbd5w'],
   ['q1u8go8j-6yhif','q155dmvj-vhenp9'],
   ['qsuzudu-108sote','qvf4j00-1t2lu98'],
@@ -123,7 +130,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:2, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:3, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -165,6 +172,14 @@ function decodeRun(record, slots, index) {
     }
     // "Withheld" is also correctly spelt in pre-revision-2 papers.
     if(item.id==='q5d23qa-8fbd5w' && (legacy?p===1:(record.revision===undefined||record.revision===1)&&p==='c1')){
+      answers.push(item.a);continue;
+    }
+    // Older gas-use prompts admitted more than one real application.
+    const code=legacy?'c'+codes[j][1][p]:p;
+    if((legacy||record.revision===undefined||[1,2].includes(record.revision)) &&
+       ((item.id==='q9bootx-z9qt5' && code==='c3') ||
+        (item.id==='q1oahvvj-16y3l47' && code==='c1') ||
+        (item.id==='q3smgqv-3q8i93' && item.choices.includes(code)))){
       answers.push(item.a);continue;
     }
     const choice=item.choices.indexOf(legacy?'c'+codes[j][1][p]:p);

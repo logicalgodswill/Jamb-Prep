@@ -5,6 +5,10 @@ base=Path(__file__).resolve().parents[1]/'curriculum'
 source={r['ID']:r for r in csv.DictReader((base/'objectives.csv').open())}
 content={r['ID']:r for r in csv.DictReader((base/'requirements.csv').open())}
 groups={
+'C05-O01':'03:evidence for a mixture|02:identify dry volume proportions',
+'C05-O02':'02:remove condensable impurities|03:separate fractions by volatility',
+'C05-O03':'02:humidity and wet basis|02:biological and pollution sources',
+'C05-O04':'02:industrial oxygen and nitrogen|03:noble gases and their properties',
 'P36-O01':'01:left hand direction and reversal|01:normal field force|01:inclined wire force|01:infer flux density from slope',
 'P36-O02':'02:parallel current diagrams and reversal|02:force per length',
 'P36-O03':'03:transverse velocity and charge force|03:parallel entry',
@@ -37,4 +41,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith(('M01','M13','P36','E02-O03')) or (parent=='E02-O04' and n==11) else 'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith(('M01','M13','P36','E02-O03','C05')) or (parent=='E02-O04' and n==11) else 'review pending'])

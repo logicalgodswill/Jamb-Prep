@@ -165,6 +165,17 @@ if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSON
  ['E02-O04','Which revision joins two complete clauses without a comma splice?',['The bell rang, we left.','The bell rang we left.','The bell rang, so we left.','The bell, rang so we left.'],2,'The bell rang and we left each have a subject and a finite verb. The comma and so connect them and express a result. A bare comma cannot do this.'],
  ['E02-O04','Several pupils each have a locker. Which phrase shows that the lockers belong to those pupils?',['the pupil’s lockers','the pupils locker’s','the pupils’ lockers','the pupils’s lockers'],2,'Form the plural pupils first. Its final s is followed by an apostrophe to mark possession. The lockers are plural and need no apostrophe.']
  ]);
+ extend('Chemistry','Air','Use evidence to identify a mixture',
+ 'In 100 L of clean dry air expect about 78 L nitrogen, 21 L oxygen, 0.93 L argon, roughly 0.04 L carbon dioxide and traces including neon. These are rounded volume fractions. Water vapour is deliberately excluded. At equal temperature and pressure a moist 100 L sample containing 3 L of water vapour has 97 L of dry gases, so oxygen occupies about 0.21 × 97 = 20.37 L. Evaporation increases humidity, photosynthesis removes carbon dioxide and nearby engines can increase carbon monoxide through incomplete combustion. The gases retain their properties and can be separated physically. A nearly constant nitrogen to oxygen ratio alone does not prove chemical combination.',[
+ ['C05-O01','A sample has nearly the same nitrogen to oxygen ratio as another sample. Which further observation best supports classifying air as a mixture?',['Both samples are colourless','The gases can be separated physically and retain their properties','Both samples exert pressure','Each sample fills its container'],1,'Colour and pressure are general gas properties. Physical separation into gases with their original properties is the evidence that no chemical decomposition is needed.'],
+ ['C05-O03','A humid 200 cm³ air sample contains 10 cm³ of water vapour at the same temperature and pressure. Estimate the oxygen volume if dry air is 21% oxygen.',['42 cm³','2.1 cm³','39.9 cm³','44.1 cm³'],2,'Subtract 10 from 200 to obtain 190 cm³ of dry gases. Then 0.21 × 190 = 39.9 cm³. Applying 21% to the wet sample would overestimate oxygen.'],
+ ['C05-O03','Air drawn from a crowded closed classroom produces cloudiness in fresh limewater sooner than equal volumes of outdoor air at the same flow rate. Which explanation is most plausible?',['Respiration raised carbon dioxide concentration','Respiration released nitrogen','The room lost all its argon','Water vapour produced calcium carbonate'],0,'Exhaled air adds carbon dioxide. Its reaction with limewater forms a white suspension of calcium carbonate. Equal flow rates help compare the onset of cloudiness.']
+ ]);
+ extend('Chemistry','Air','Separate and use the fractions',
+ 'Industrial sequence: filter dust → remove water and CO₂ → compress and cool the air → allow expansion and repeat cooling until liquefied → fractionally distil. Water and carbon dioxide would form solids and obstruct the low-temperature equipment. Near one atmosphere the boiling points are nitrogen −196 °C, argon −186 °C and oxygen −183 °C. Nitrogen is most volatile. Repeated vaporisation and condensation enrich the top vapour in nitrogen and the bottom liquid in oxygen. The close oxygen and argon boiling points demand efficient fractionation. Use nitrogen for ammonia manufacture, oxygen for medical breathing support, argon for shielding hot metal and neon for red-orange discharge signs.',[
+ ['C05-O02','At one atmosphere, liquid air is gently warmed after water and carbon dioxide removal. Why is the early vapour rich in nitrogen?',['Nitrogen is the densest gas','Nitrogen has the highest boiling point','Oxygen reacts with argon','Nitrogen has the lowest boiling point of the three major gases'],3,'At −196 °C nitrogen boils more readily than argon at −186 °C or oxygen at −183 °C. Volatility controls enrichment. The first vapour need not be pure.'],
+ ['C05-O04','A factory needs a feedstock for the Haber process and a gas giving an orange-red discharge. Which pair supplies them in order?',['Oxygen and argon','Nitrogen and neon','Neon and nitrogen','Argon and oxygen'],1,'Nitrogen reacts with hydrogen to form ammonia in the Haber process. Electrically excited neon produces the characteristic orange-red light. Reversing the order assigns the gases to the wrong processes.']
+ ]);
 }
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
@@ -288,11 +299,11 @@ frozenRows.length=0;
 // lessons. Append reconciled questions after every original slot.
 const LESSON_BANK=[];let _ls=8000;
 const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
-for(const batch of [0,1,2,3,4,5,6]) for(const subject of SUBJECTS){
+for(const batch of [0,1,2,3,4,5,6,7]) for(const subject of SUBJECTS){
   for(const lesson of (expandedCourses[subject]||[])){
     if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
     for(const q of lesson.questions){
-      if((q?.phase3?(q.objective.startsWith('E02-')?6:q.objective.startsWith('P36-')?5:q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
+      if((q?.phase3?(q.objective.startsWith('C05-')?7:q.objective.startsWith('E02-')?6:q.objective.startsWith('P36-')?5:q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
       if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
       const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
       if(existingPracticeStems.has(stemKey))continue;
@@ -801,8 +812,56 @@ const forceSkills=[
     "qrgoof5-1mkmpwl"
   ]
 ];
+const airSkills=[
+  [
+    "q1kskj33-pq54qz",
+    "q5nlpmo-3qex4c",
+    "q1ks14pi-sfyt1o",
+    "qfmkweb-90vn3v",
+    "q19aurh8-ihwzwc",
+    "q1ww3ipe-w63l5s",
+    "q1id4pi9-1y2te57"
+  ],
+  [
+    "qd4kzcl-1a56s0v",
+    "q9bootx-z9qt5",
+    "qzs7iis-1se6zx0",
+    "q1uq8yca-rxpzpy",
+    "q1oahvvj-16y3l47",
+    "q1jiaafm-7vuu"
+  ],
+  [
+    "q9rs5c5-1b1ef7b",
+    "q1m23m3j-16th4y3",
+    "qfi9kob-ncs5p",
+    "qtoo0ou-1jjr168"
+  ],
+  [
+    "q3smgqv-3q8i93",
+    "qs6h7y6-wpb7c",
+    "q8946rh-u47s39"
+  ],
+  [
+    "qdh5xy4-8no74o",
+    "q11qnw7n-folecb"
+  ],
+  [
+    "q5pu6s1-7b9m5j",
+    "q1h47tug-1xlub2c",
+    "qllw57c-1tyu3b2",
+    "q1x9pt76-15go07c",
+    "q19w7kbg-1823dim"
+  ],
+  [
+    "q181hbvh-1ybdr0j",
+    "quqt6pe-1nyimsc"
+  ],
+  [
+    "q15r0cxq-6upu78"
+  ]
+];
 function skillQueue(topic,indices){
-  const groups=topic==='Force on a current-carrying conductor'?forceSkills:topic==='Loci'?locusSkills:topic==='Number bases and modular arithmetic'?baseSkills:null;
+  const groups=topic==='Air'?airSkills:topic==='Force on a current-carrying conductor'?forceSkills:topic==='Loci'?locusSkills:topic==='Number bases and modular arithmetic'?baseSkills:null;
   if(!groups)return shuffle(indices.slice());
   const first=shuffle(groups.map(group=>slotIndex.get(group[Math.floor(Math.random()*group.length)])));
   const used=new Set(first);

@@ -65,3 +65,15 @@ console.log('PASS 6425 legacy IDs, frozen generated choices, reversed bank and c
   assert.equal(decodeRun(current,slots,indexFor(slots)).picks[179],1);
   assert.notEqual(slots[ids2[0]].a,1);
 }
+for (const [slot,option] of [[4226,0],[4229,3],[4230,0],[4230,2],[4230,3]]) {
+  const trial={...run,ids:ids.slice(),picks:run.picks.slice()};
+  trial.ids[140]=slot-347;
+  trial.picks[39]=option;
+  const current=encodeRun(trial,slots);
+  for(const raw of [{...current,revision:2},{...trial,ids:trial.ids.map(i=>i+347),bankVersion:'2.6.2'}]){
+    const restored=decodeRun(raw,reversed,indexFor(reversed));
+    assert.equal(restored.picks[39],reversed[restored.ids[140]].a);
+  }
+  assert.equal(decodeRun(current,slots,indexFor(slots)).picks[39],option);
+  assert.notEqual(slots[trial.ids[140]].a,option);
+}

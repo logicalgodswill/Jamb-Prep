@@ -1,4 +1,12 @@
 ID,Parent,Objective page,Requirement IDs,Content pages,Skill,State
+C05-O01.1,C05-O01,3,C05-C03,3,evidence for a mixture,local rubric met
+C05-O01.2,C05-O01,3,C05-C02,3,identify dry volume proportions,local rubric met
+C05-O02.1,C05-O02,3,C05-C02,3,remove condensable impurities,local rubric met
+C05-O02.2,C05-O02,3,C05-C03,3,separate fractions by volatility,local rubric met
+C05-O03.1,C05-O03,3,C05-C02,3,humidity and wet basis,local rubric met
+C05-O03.2,C05-O03,3,C05-C02,3,biological and pollution sources,local rubric met
+C05-O04.1,C05-O04,3,C05-C02,3,industrial oxygen and nitrogen,local rubric met
+C05-O04.2,C05-O04,3,C05-C03,3,noble gases and their properties,local rubric met
 P36-O01.1,P36-O01,16,P36-C01,16,left hand direction and reversal,local rubric met
 P36-O01.2,P36-O01,16,P36-C01,16,normal field force,local rubric met
 P36-O01.3,P36-O01,16,P36-C01,16,inclined wire force,local rubric met

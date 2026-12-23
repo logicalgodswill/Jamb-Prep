@@ -29,6 +29,12 @@ def check_bank(page):
     slots[1072][3]='The locus of points equidistant from the two arms of an angle is ___.'
     assert slots[5576][3]=='Which sentence correctly uses an apostrophe to show that the screen belongs to one phone?'
     slots[5576][3]='Choose the sentence with correct apostrophe use.'
+    assert slots[4226][3]=="Which gas is used for filling tungsten filament lamps as the main noble gas in a common mixture with nitrogen?"
+    slots[4226][3]="Which gas is used for filling electric bulbs?"
+    assert slots[4229][3]=="Which gas is used for shielding a weld when the inert gas must be denser than air?"
+    slots[4229][3]="Which gas is used for an inert atmosphere in welding?"
+    assert slots[4230][3]=="Which gas is used for a cryogenic bath boiling near 77 K at atmospheric pressure?"
+    slots[4230][3]="Which gas is used for liquid refrigerant in cryogenics?"
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
     assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
     page.evaluate("""() => {
@@ -41,7 +47,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,167,865], Mathematics:[29,309,1737],
-        Physics:[45,385,2641], Chemistry:[30,173,1219]
+        Physics:[45,385,2641], Chemistry:[30,178,1224]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -49,7 +55,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,943','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,948','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -69,7 +75,7 @@ def check_bank(page):
           const ids=sampleTestIds();
           check(ids.length===180 && new Set(ids).size===180,'paper size');
           check(ids.every(i=>!retiredSlots.has(i)),'retired slot sampled');
-          for(const groups of [baseSkills,locusSkills,forceSkills]){
+          for(const groups of [baseSkills,locusSkills,forceSkills,airSkills]){
             for(const group of groups)check(group.filter(id=>ids.includes(slotIndex.get(id))).length<=1,'same skill repeated');
           }
           questionBank=ids.map(i=>examSlots[i]);

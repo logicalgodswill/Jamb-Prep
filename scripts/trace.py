@@ -62,7 +62,7 @@ for s,l in d['expandedCourses'].items():
         for q in x['questions']:
             pool.setdefault(q['id'],dict(q,topic=t))
             if q.get('objective'):direct[q['id']]=q['objective']
-assert len(direct)==44 and direct.keys()<=bank.keys()
+assert len(direct)==49 and direct.keys()<=bank.keys()
 manual={d['examSlots'][i]['id'] for i in [*range(15),*range(5221,5236),*range(5486,5526)]}
 assert len(manual)==70 and manual<=bank.keys()
 templates=json.loads((base/'calculation-rules.json').read_text())
@@ -71,7 +71,7 @@ assert set(templates.values())==set(RULES)
 def digest(q):
     fields=[q.get(k) for k in ('q','p','o','a','e')]
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()
-fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if not direct[i].startswith(('P36-','E02-')) and direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
+fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if not direct[i].startswith(('P36-','E02-','C05-')) and direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
 from bases import assess
@@ -192,6 +192,10 @@ for r in read('objectives.csv')+read('general.csv'):
         exact=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
         ids=list(dict.fromkeys(exact+(ids if key=='E02-O04' else [])))
         status='full reviewed' if key=='E02-O03' else 'partial reviewed'
+    if key.startswith('C05-'):
+        ids=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
+        assert ids
+        status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key

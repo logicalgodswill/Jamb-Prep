@@ -122,16 +122,16 @@ const GEN_CHEM={
  Q1('Carbon-14 dating is based on ___.','the decay of a radioactive isotope with a known half-life',['the colour of carbon','the density of carbon','the melting point of carbon'],'The remaining ¹⁴C measures the age of organic remains.')
 ],
 'Air':[].concat(tbl([
- ['nitrogen','about 78%'],['oxygen','about 21%'],['argon','about 0.9%'],['carbon(IV) oxide','about 0.03–0.04%']
+ ['nitrogen','about 78%'],['oxygen','about 21%'],['argon','about 0.9%'],['carbon(IV) oxide','about 0.04%']
  ],k=>`The approximate percentage by volume of ${k} in dry air is ___.`,null),tbl([
- ['filling electric bulbs','argon'],['advertising signs (red glow)','neon'],['filling weather balloons','helium'],['an inert atmosphere in welding','argon'],['liquid refrigerant in cryogenics','nitrogen']
+ ['filling tungsten filament lamps as the main noble gas in a common mixture with nitrogen','argon'],['advertising signs (red glow)','neon'],['filling weather balloons','helium'],['shielding a weld when the inert gas must be denser than air','argon'],['a cryogenic bath boiling near 77 K at atmospheric pressure','nitrogen']
  ],k=>`Which gas is used for ${k}?`,null),[
  Q1('Air is regarded as a mixture because ___.','its components can be separated by physical means and keep their properties',['it has a fixed composition','its components are chemically combined','heat is evolved when they are mixed'],'The composition of air varies.'),
  Q1('Air is separated into its components by ___.','fractional distillation of liquid air',['filtration','electrolysis','crystallisation'],'The components have different boiling points.'),
  Q1('Which component of air is removed when air is passed through potassium hydroxide solution?','carbon(IV) oxide',['oxygen','nitrogen','argon'],'CO₂ is acidic and is absorbed by alkali.'),
  Q1('The gas in air that supports burning is ___.','oxygen',['nitrogen','argon','neon'],'Combustion needs oxygen.'),
  Q1('The variation in the composition of air in the environment is largely due to ___.','water vapour and pollutants',['nitrogen','argon','neon'],'Humidity and pollution vary widely.'),
- Q1('Nitrogen is removed from the air in nature by ___.','nitrogen-fixing bacteria and lightning',['photosynthesis','respiration','fermentation'],'These convert it to nitrates.'),
+ Q1('Nitrogen is removed from the air in nature by ___.','nitrogen-fixing bacteria and lightning',['photosynthesis','respiration','fermentation'],'Fixation converts atmospheric nitrogen into compounds. Some bacteria form ammonia, while lightning produces nitrogen oxides that can ultimately form nitrates.'),
  Q1('The noble gas used to fill weather balloons because it is light and non-flammable is ___.','helium',['argon','neon','krypton'],'It has a very low density.')
 ]),
 'Water':[].concat(tbl([
