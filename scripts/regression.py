@@ -19,6 +19,9 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def check_bank(page):
+    # dc8af5b includes the first 18 Phase 3 additions.
+    frozen = page.evaluate('examSlots.slice(0,6443).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(frozen,separators=(',',':')).encode()).hexdigest() == '6be11e5623c02511b4f9f736a198e7c802c5fd56e84131dca1c5a096aa013840'
     # d2a2cc8 slot identities, including every answer index and passage.
     slots = page.evaluate('''legacySlots.slice(0,6414).map(code=>{
         const [id,order]=code.split(':'), q=examSlots[slotIndex.get(id)];

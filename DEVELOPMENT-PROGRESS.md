@@ -1,4 +1,31 @@
 # JAMB Prep development progress
+
+## Phase 3 · first topic batch · isolated branch phase3-curriculum
+
+Working baseline dc8af5b, version 2.8.0. This branch retains that version string and uses the asset digest to distinguish builds. The previous milestones below are historical. Public release remains on hold. The original recovery bundle is unchanged. The new bundle phase3-topic-batch.bundle contains the full branch history.
+
+**Exact next task** — start English oral forms with consonants and clusters, E03-O02 and E03-C04 on page 2. Establish an explicit pronunciation reference and accent policy. Review all option sets including alternative pronunciations, expand the 63 flagged consonant explanations where warranted, teach voicing, articulation and cluster contrasts, add contextual transfer checks and test offline. Keep E03-O03 and vowel distinctions separate. Continue through the remaining 566 provisional objective links and nine partial statements. The English blueprint, 2027 edition, external academic moderation and physical itel A06 checks remain open.
+
+| Milestone | Scope | Cumulative local topics | Full printed objectives | Local skills met | Pending keys | Hosted run |
+|---|---|---:|---:|---:|---:|---|
+| 6d73677 | CI isolation | 0 | 3 | — | 4,758 | 51413326599 |
+| 652b4f8 and 27dbcb6 | 28 distractor sets and source checks | 0 | 3 | 0 | 4,758 | included in next run |
+| e781cb5 | Number bases and modular arithmetic | 1 | 5 | 14 | 4,714 | 51414286463 |
+| f9eab78 | Loci | 2 | 6 | 24 | 4,645 | 51415168077 |
+| 9b7b85d | Force on a current-carrying conductor | 3 | 14 | 39 | 4,628 | 51415939447 |
+| 2bdbd3c | English mechanics | 4 | 15 | 42 | 4,558 | 51416521658 |
+| 92579be | Air | 5 | 19 | 50 | 4,533 | 51416967616 |
+
+All listed hosted runs passed. No production branch or repository settings changes. Owner-confirmed Pages configuration and unchanged deployment history supported the isolated push. The Pages settings API was unavailable. Recheck workflow activity before subsequent pushes.
+
+[Topic evidence](curriculum/topic-progress.md) includes local criteria, reference principles and unresolved qualifications. 19/594 printed objectives (3.20%) meet the local coverage rubric. The 50/97 subskills (51.55%) refer only to the currently decomposed subset, including 50 English subskills. No denominator yet exists for all curriculum skills. The scan checked normalized token presence on the cited PDF pages, not completeness of transcription or mathematical symbols. All supplied PDFs remain the working baseline.
+
+The [batch change list](curriculum/batch-changes.csv) records 31 new and 160 revised identities. The q, o and e fields denote stem, options and explanation. No IDs retired. A fresh browser export of dc8af5b independently matched all 6,443 original slot IDs, answer indices and choice ranks. The regression suite now pins their checksum. Corrected four ambiguous key sets (spelling and three gas uses), two imprecise prompts (angle arms and singular possession), the incomplete moving-charge formula and the misleading carbon microphone comparison. Parameter permutations and similar keys remain available for ordinary practice. New CBT selection rotates across mapped skills for four topics. No full mock is certified.
+
+Of 6,554 distinct identities, 1,749 have independent numerical key calculations, 231 have conceptual or language desk reviews, 41 remain author-only and 4,533 are pending. Desk checks do not imply third-party validation. The full app includes 6,467 practice questions, 1,039 lesson appearances and 87 lesson-only identities. The [review queue](curriculum/review-queue.csv) groups overlapping flags for 4,100 IDs. Remaining flags include 2,236 short explanation appearances, 2,603 numerical pattern appearances and 138 similar stem/key appearances. These are triage indicators.
+
+Local checks passed for the source and cache manifest, historical answer migration, all 1,000 seeded papers, skill diversity, passage integrity, scoring, offline startup, tabs, touch navigation, backup, progress, exam recovery and upgrades from 34d113e, d2a2cc8, bc1762d, 9026072 and dc8af5b. A simulated incomplete update recovered. Mobile testing used Chromium touch emulation, not physical hardware.
+
 ## Phase 3 · local 2.8.0 · academic review in progress
 
 Publication remains on hold. Owner confirmed branch-root Pages on audit-and-completion, no webhooks or external hosting apps. Phase 2 recovery bundle preserves 9026072 and ancestors. Only phase2-reliability was pushed at f9408cb. Both [hosted jobs](https://github.com/logicalgodswill/Jamb-Prep/actions/runs/51406211897) passed. Latest Pages run 51390873124 remained at 21164b6. Main stayed at 34d113e. No Phase 3 push or hosted test.

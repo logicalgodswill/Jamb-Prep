@@ -1,4 +1,5 @@
 # UTME 2027 working evidence
+Current evidence is in [topic progress](topic-progress.md). The initial snapshot below is retained for context. Run scripts/source-check.py with the PDF directory after extraction. Regenerate subskills with scripts/skills-map.py, then run scripts/trace.py, scripts/integrity.py and scripts/review-queue.py. Content changes require a fresh review of affected snapshots. The later topic checks supersede the original family counts and review scope.
 
 The four supplied PDFs are primary references. Their 44 physical pages include reference lists and a header-only Maths page 6. No explicit 2027 edition was established. The IBASS endpoint returned HTTP 403. Preserve the editions by SHA-256 in sources.csv. Obtain a dated official listing or circular and compare changes before claiming year alignment. Do not infer an examination year from creation metadata.
 
