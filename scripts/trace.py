@@ -122,6 +122,7 @@ for r in read('objectives.csv')+read('general.csv'):
     if key in direct.values():status='partial reviewed'
     if key in ('M01-O02','P40-O12','C15-O27'):status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
+    if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key
     matrix.append([key,s,r.get('First page',r.get('Page')),r.get('Last page',r.get('Page')),obj,status,
                    *[' | '.join(v) for v in [refs,scope,bodies,examples,images,ids]]])

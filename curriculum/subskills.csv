@@ -1,0 +1,65 @@
+ID,Parent,Objective page,Requirement IDs,Content pages,Skill,State
+M01-O01.1,M01-O01,2,M01-C02,2,add with carries,review pending
+M01-O01.2,M01-O01,2,M01-C02,2,subtract across a zero,review pending
+M01-O01.3,M01-O01,2,M01-C02,2,multiply with carries,review pending
+M01-O01.4,M01-O01,2,M01-C02,2,divide and check the quotient,review pending
+M01-O02.1,M01-O02,2,M01-C03,2,expand place values,review pending
+M01-O02.2,M01-O02,2,M01-C03,2,convert decimal integers,review pending
+M01-O02.3,M01-O02,2,M01-C03,2,convert across two nondecimal bases,review pending
+M01-O02.4,M01-O02,2,M01-C03,2,convert terminating fractions,review pending
+M01-O02.5,M01-O02,2,M01-C03,2,recognise a recurring fraction,review pending
+M01-O03.1,M01-O03,2,M01-C04,2,sum residues,review pending
+M01-O03.2,M01-O03,2,M01-C04,2,reduce a negative difference,review pending
+M01-O03.3,M01-O03,2,M01-C04,2,multiply residues,review pending
+M01-O03.4,M01-O03,2,M01-C04,2,solve linear congruences,review pending
+M01-O03.5,M01-O03,2,M01-C04,2,interpret a periodic event,review pending
+E01-O01.1,E01-O01,1,E01-C02,1,locate descriptive focus,review pending
+E01-O01.2,E01-O01,1,E01-C03,1,sequence narrative events,review pending
+E01-O01.3,E01-O01,1,E01-C04,1,extract an expository thesis,review pending
+E01-O01.4,E01-O01,1,E01-C05,1,identify a persuasive claim,review pending
+E01-O01.5,E01-O01,1,E01-C08,1,separate main point from supporting detail,review pending
+E01-O01.6,E01-O01,1,E01-C08,1,locate a topic sentence,review pending
+E01-O01.7,E01-O01,1,E01-C12 E01-C13 E01-C14,1 2,synthesise ideas into a summary,review pending
+E01-O02.1,E01-O02,1,E01-C09,1,infer word meaning from context,review pending
+E01-O02.2,E01-O02,1,E01-C10,1,deduce an unstated conclusion,review pending
+E01-O02.3,E01-O02,1,E01-C10,1,resolve a reference,review pending
+E01-O02.4,E01-O02,1,E01-C06 E01-C10,1,restore logical cloze connections,review pending
+E01-O03.1,E01-O03,1,E01-C09,1,identify word function,review pending
+E01-O03.2,E01-O03,1,E01-C09,1,identify phrase function,review pending
+E01-O03.3,E01-O03,1,E01-C09,1,identify clause function,review pending
+E01-O03.4,E01-O03,1,E01-C09,1,interpret a figure of speech,review pending
+E01-O03.5,E01-O03,1,E01-C09,1,interpret an idiom,review pending
+E01-O04.1,E01-O04,1,E01-C05,1,infer intention,review pending
+E01-O04.2,E01-O04,1,E01-C08,1,recognise mood,review pending
+E01-O04.3,E01-O04,1,E01-C08,1,infer attitude,review pending
+E01-O04.4,E01-O04,1,E01-C08,1,separate opinion from evidence,review pending
+E02-O01.1,E02-O01,2,E02-C08,2,ordinary usage,review pending
+E02-O01.2,E02-O01,2,E02-C08,2,figurative usage,review pending
+E02-O01.3,E02-O01,2,E02-C08 E02-C09,2,formal idioms,review pending
+E02-O02.1,E02-O02,2,E02-C02,2,contextual synonyms,review pending
+E02-O02.2,E02-O02,2,E02-C03,2,contextual antonyms,review pending
+E02-O03.1,E02-O03,2,E02-C07,2,recognise correct spelling,review pending
+E02-O03.2,E02-O03,2,E02-C07,2,correct misspellings,review pending
+E02-O04.1,E02-O04,2,E02-C04,2,clause structure,review pending
+E02-O04.2,E02-O04,2,E02-C04,2,sentence patterns,review pending
+E02-O04.3,E02-O04,2,E02-C05,2,word classes and functions,review pending
+E02-O04.4,E02-O04,2,E02-C06,2,mood,review pending
+E02-O04.5,E02-O04,2,E02-C06,2,tense,review pending
+E02-O04.6,E02-O04,2,E02-C06,2,aspect,review pending
+E02-O04.7,E02-O04,2,E02-C06,2,number,review pending
+E02-O04.8,E02-O04,2,E02-C06,2,agreement,review pending
+E02-O04.9,E02-O04,2,E02-C06,2,degrees of comparison,review pending
+E02-O04.10,E02-O04,2,E02-C06,2,question tags,review pending
+E02-O04.11,E02-O04,2,E02-C07,2,punctuation,review pending
+E02-O05.1,E02-O05,2,E02-C04,2,preserve meaning in paraphrase,review pending
+E02-O05.2,E02-O05,2,E02-C08,2,interpret implied sentence meaning,review pending
+E03-O01.1,E03-O01,2,E03-C02 E03-C03,2,monophthongs,review pending
+E03-O01.2,E03-O01,2,E03-C02 E03-C03,2,diphthongs,review pending
+E03-O01.3,E03-O01,2,E03-C02 E03-C03,2,triphthongs,review pending
+E03-O02.1,E03-O02,2,E03-C04,2,contrast consonants,review pending
+E03-O02.2,E03-O02,2,E03-C04,2,recognise consonant clusters,review pending
+E03-O03.1,E03-O03,2,E03-C05,2,identify rhyme,review pending
+E03-O03.2,E03-O03,2,E03-C05,2,distinguish homophones,review pending
+E03-O03.3,E03-O03,2,E03-C06,2,monosyllabic stress,review pending
+E03-O03.4,E03-O03,2,E03-C06,2,polysyllabic stress,review pending
+E03-O03.5,E03-O03,2,E03-C07 E03-C08,2,contrastive emphasis in connected speech,review pending
