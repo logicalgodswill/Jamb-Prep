@@ -1,0 +1,131 @@
+"""Rebuild objective evidence and independent checks from the served application."""
+import hashlib,csv,json,re,os,collections
+from regression import ROOT,Handler,ThreadingHTTPServer,partial,threading,sync_playwright,which
+from integrity import independent,polynomial
+from recompute import check,RULES,value
+
+base=ROOT/'curriculum'
+def read(file):
+    with (base/file).open() as f:return list(csv.DictReader(f))
+def write(file,header,rows):
+    with (base/file).open('w') as f:
+        writer=csv.writer(f,lineterminator='\n')
+        writer.writerow(header.split('|'))
+        writer.writerows(rows)
+
+def topics(key):
+    s=key[0]
+    if '-G' in key:return []
+    g,n=map(int,key[1:].split('-O'))
+    if s=='M':return [g]
+    if key in ('P29-O04','P29-O05'):return [4]
+    if s=='P':return [1 if g<=2 else g-1 if g<8 else g-2]
+    if s=='C':
+        if g==4:return [4 if n<=9 else 5 if n<=12 else 6 if n<=16 else 7]
+        if g==17:return [20 if n<=19 else 21 if n<=25 else 22 if n<=29 else 23]
+        return [g if g<4 else g+3 if g<17 else 24]
+    return [[[1,2,6],[1,3],[1,4,18],[1,5]],[[18],[9,10],[17],[12,13,14,15,16],[11]],[[19],[20],[21,22,23]]][g-1][n-1]
+
+stop=set('identify determine calculate distinguish explain solve apply problems using simple their relevant different examples types give between interpret relation state relate following demonstrate understand perform basic illustrate explain problems involving various describe deduce concepts these other from with which uses write terms importance classify compare differences correctly account discuss define'.split())
+# Explicit curriculum terms for short labels, symbolic notation and anaphora.
+hints={
+'M04-O03':'sets union intersection complement cardinality','M08-O02':'progression arithmetic geometric finite',
+'P02-O02':'instruments errors precision','P17-O03':'heater specific heat',
+'P18-O04':'latent fusion vaporization','P19-O06':'humidity vapour',
+'P33-O02':'voltage resistance resistor','P40-O12':'isotope neutron',
+'C03-O02':'melting boiling vaporization','C05-O04':'oxygen nitrogen argon',
+'C06-O07':'efflorescence deliquescence hygroscopic','C09-O01':'acid base alkali indicator',
+'C09-O02':'weak strong acid base','C09-O09':'hydroxide hydrogen',
+'C12-O03':'entropy disorder','C12-O06':'Gibbs spontaneous',
+'C15-O15':'ammonia','C15-O21':'dioxide','C15-O23':'monoxide','C15-O25':'coal',
+'C16-O23':'copper sulphate','M-G1':'calculate arithmetic'}
+def words(text):
+    return set(re.findall(r'\b(?:ph|poh|tin)\b',str(text).lower())) | {w[:5] for w in re.findall('[a-z]{4,}',str(text).lower()) if w not in stop}
+
+with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) as server:
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(executable_path=os.getenv('CHROMIUM') or which('chromium'))
+        page=browser.new_page()
+        page.goto('http://127.0.0.1:%s/'%server.server_port)
+        d=page.evaluate('({courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
+        browser.close()
+    server.shutdown()
+bank={q['id']:q for q in d['practiceBank']}
+pool=dict(bank)
+direct={}
+lessons={}
+for s,l in d['expandedCourses'].items():
+    for x in [d['courses'][s]]+l:
+        t=x.get('topic',x['title'])
+        lessons[s,t]=x
+        for q in x['questions']:
+            pool.setdefault(q['id'],dict(q,topic=t))
+            if q.get('objective'):direct[q['id']]=q['objective']
+assert len(direct)==18 and direct.keys()<=bank.keys()
+manual={d['examSlots'][i]['id'] for i in [*range(15),*range(5221,5236),*range(5486,5526)]}
+assert len(manual)==70 and manual<=bank.keys()
+templates=json.loads((base/'calculation-rules.json').read_text())
+assert set(templates.values())==set(RULES)
+# Invalidate review status when any reviewed text, key or distractor changes.
+def digest(q):
+    fields=[q.get(k) for k in ('q','p','o','a','e')]
+    return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()
+fingerprints={id:digest(pool[id]) for id in sorted(manual|direct.keys())}
+snapshot=base/'desk-review.json'
+assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
+ledger=[]
+for id,q in pool.items():
+    a=q['a']
+    status='pending'
+    result=check(q,templates)
+    detail=''
+    if result:
+        slot,unit,target,matches=result
+        detail=f'rule {slot}, {target:.10g} {unit}'.strip()
+        if matches==[a] and all(value(o,unit)!=None for o in q['o']):status='calculated'
+        elif matches!=[a]:status='inspect units or rounding'
+    want=independent(q)
+    if want is not None:
+        assert want==(polynomial(q['o'][a]) if isinstance(want,tuple) else q['o'][a])
+        status='calculated'
+        detail='integrity.py independent arithmetic'
+    if id in manual:status='English desk review'
+    if id in direct:status='new, author checked'
+    ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
+assert sum(r[4]=='calculated' for r in ledger)>=1644
+assert not any(r[4]=='inspect units or rounding' for r in ledger)
+write('verification.csv','ID|Subject|Topic|Practice|Review|Calculation|Stem|Key',ledger)
+print(len(pool),collections.Counter(r[4] for r in ledger))
+matrix=[]
+requirements=read('requirements.csv')
+for r in read('objectives.csv')+read('general.csv'):
+    key,s=r['ID'],r['Subject']
+    obj=r.get('Objective',r.get('General objective'))
+    vocab=words(obj+' '+hints.get(key,''))
+    if key=='C09-O09':vocab={'ph','poh'}
+    names=[t for _,group in d['OFFICIAL_SYLLABUS']['Use of English' if s=='English' else s] for t in group]
+    indexes=topics(key)
+    scope=[names[i-1] for i in indexes] if indexes else [t for sub,t in lessons if sub==s]
+    bodies,examples,images,ids=[],[],[],[]
+    for t in scope:
+        x=lessons[s,t]
+        for h,p in x['body']:
+            if words(p+' '+h)&vocab:bodies.append(t+' / '+h)
+            if '<svg' in p:images.append(t+' / '+h)
+        if words(x['example'])&vocab:examples.append(t)
+    for id,q in pool.items():
+        if id in direct:
+            if key==direct[id]:ids.append(id)
+        elif q['subject']==s and q['topic'] in scope and words(q['q'])&vocab:ids.append(id)
+    status='partial candidate' if bodies or examples or ids else 'uncovered by scan'
+    if key in direct.values():status='partial reviewed'
+    if key in ('M01-O02','P40-O12','C15-O27'):status='full reviewed'
+    refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
+    if indexes:assert refs,key
+    matrix.append([key,s,r.get('First page',r.get('Page')),r.get('Last page',r.get('Page')),obj,status,
+                   *[' | '.join(v) for v in [refs,scope,bodies,examples,images,ids]]])
+assert len(set(r[0] for r in matrix))==len(matrix)==608
+write('coverage.csv','ID|Subject|From|To|Objective|Evidence status|Source group requirements|Lesson scope|Body candidates|Example candidates|SVG in scope|Question candidates',matrix)
+for s in d['courses']:
+    print(s,collections.Counter(r[5] for r in matrix if r[1]==s and '-G' not in r[0]))
