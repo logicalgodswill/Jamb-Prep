@@ -249,7 +249,7 @@ const sw = read('sw.js');
 const app = read('app.js');
 check(app.includes('const LESSON_BANK=[]'), 'Topic lesson checks are not added to the practice bank');
 check(app.includes('existingPracticeStems.has(stemKey)'), 'Lesson practice items are not deduplicated against existing practice items');
-check(app.includes('practiceBank=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)'), 'Practice bank assembly omits lesson checks');
+check(app.includes('examSlots=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)') && app.includes('practiceBank=examSlots.filter'), 'Practice bank assembly omits lesson checks');
 check(app.includes('buildGeneratedChemistry(60)') && app.includes('buildGeneratedEnglish(60)'), 'Practice bank does not include the Chemistry and English generators');
 const manifest = JSON.parse(read('manifest.webmanifest'));
 check(app.includes("function savedRun(){") && app.includes("!r.flags.every(x=>typeof x==='boolean')"), 'Saved CBT run validation is missing its flags/type guard');

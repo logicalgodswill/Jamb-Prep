@@ -61,3 +61,21 @@ const LESSONS_CHEM_ENG = {
 
   ]
 };
+
+// Append reviewed checks to lessons. The runtime appends their practice IDs last.
+const reconciledChecks = [
+  ["Chemistry", "Atomic structure and isotopes", {"q": "The number of neutrons in ²³₁₁Na is ___.", "o": ["34", "12", "11", "23"], "a": 1, "e": "The upper number counts protons and neutrons. Subtract the 11 protons from 23 nucleons to obtain 12 neutrons.", "reconciled": true}],
+  ["Chemistry", "Chemical bonding and shapes of molecules", {"q": "Which species forms when ammonia donates a lone pair to a proton?", "o": ["NH₄⁺", "NaCl", "CH₄", "HCl"], "a": 0, "e": "Nitrogen in NH₃ supplies both electrons for the bond to H⁺, giving NH₄⁺. All four N–H bonds in the resulting ion are equivalent.", "reconciled": true}],
+  ["Chemistry", "Rates of chemical reaction", {"q": "With equal masses of marble and identical excess acid, why does powdered marble react faster than lumps?", "o": ["a greater exposed surface area", "a higher molar mass", "a lower activation energy", "a higher acid concentration"], "a": 0, "e": "More exposed surface lets acid particles collide with more calcium carbonate per second. Grinding does not lower the activation energy.", "reconciled": true}],
+  ["Chemistry", "Alkanoates, soaps and amines", {"q": "(CH₃)₂NH is a ___ amine.", "o": ["secondary", "primary", "tertiary", "quaternary"], "a": 0, "e": "Two methyl groups and one hydrogen are bonded to nitrogen. Two carbon groups make this a secondary amine.", "reconciled": true}],
+  ["Chemistry", "Carbohydrates, proteins and polymers", {"q": "Nylon-6,6 is made from a diamine and a dicarboxylic acid by ___ polymerisation.", "o": ["hydrolysis", "fermentation", "condensation", "addition"], "a": 2, "e": "Each amide link forms when an amino group reacts with a carboxyl group and water is eliminated. Loss of this small molecule identifies condensation.", "reconciled": true}],
+  ["English", "Main points and topic sentences", {"q": "A detail that provides evidence for the main idea of a paragraph is ___.", "o": ["a supporting fact", "the title", "a digression", "an unrelated opinion"], "a": 0, "e": "The main idea is the central claim. A supporting fact gives specific evidence that makes the claim more convincing.", "reconciled": true}],
+  ["English", "Implied meaning and inference", {"q": "“He hardly ever visits us” implies that he ___.", "o": ["visits daily", "never knows us", "lives with us", "rarely visits"], "a": 3, "e": "“Hardly ever” describes very low frequency. It allows occasional visits, unlike “never”.", "reconciled": true}],
+  ["English", "Words, phrases, clauses and idioms in context", {"q": "In “The boy who won is my cousin”, “who won” is a ___.", "o": ["relative (adjectival) clause", "noun clause", "adverbial clause", "main clause"], "a": 0, "e": "The clause begins with the relative pronoun “who” and identifies which boy the speaker means. It modifies “boy”, so it is adjectival.", "reconciled": true}],
+  ["English", "Cloze test", {"q": "After “will” in “They will arrive soon”, the verb “arrive” is in the ___ form.", "o": ["past", "-ing", "third-person", "base"], "a": 3, "e": "A modal auxiliary takes the base form without “to”. Even with a singular subject, we say “she will arrive”, not “she will arrives”.", "reconciled": true}],
+  ["English", "Mechanics: spelling and punctuation", {"q": "“___ clear that the dog has lost ___ collar.”", "o": ["Its … it’s", "It’s … it’s", "Its … its", "It’s … its"], "a": 3, "e": "Expand the first blank to “It is clear”. The second expresses possession, so the dog loses “its collar” without an apostrophe.", "reconciled": true}],
+  ["English", "Word stress", {"q": "Which pronunciation marks the main stress correctly in “decide”?", "o": ["equal stress on both syllables", "neither syllable stressed", "first syllable (DE-cide)", "second syllable (de-CIDE)"], "a": 3, "e": "The stress is on the second syllable, /dɪˈsaɪd/. The first vowel is weak and the second syllable carries the prominent beat.", "reconciled": true}],
+];
+for (const [subject, topic, check] of reconciledChecks) {
+  LESSONS_CHEM_ENG[subject].find(lesson => lesson.topic === topic).questions.push(check);
+}
