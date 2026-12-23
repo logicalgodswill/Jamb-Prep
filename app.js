@@ -115,6 +115,17 @@ if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSON
  ['C15-O25','Which pairing best suits a power station beside a brown-coal mine and a plant producing metallurgical coke, respectively?',['Anthracite and lignite','Lignite and coking bituminous coal','Coking bituminous coal and peat','Lignite and anthracite'],1,'Brown coal is lignite. Using it locally limits the cost of moving its moisture. Selected bituminous grades soften and fuse during carbonisation to form strong coke. High carbon alone does not confer coking properties.'],
  ['C15-O27','A steelworks needs a porous blast-furnace fuel and a nearby factory needs a gas feed for methanol. Which pair meets these needs in order?',['Synthesis gas and coke','Coal tar and oxygen','Coke and synthesis gas','Coke and pure nitrogen'],2,'Coke supports the furnace charge and generates heat and CO. Methanol requires carbon and hydrogen, supplied by CO and H₂ in synthesis gas. Nitrogen supplies neither.']
  ]);
+ extend('Mathematics','Number bases','Work with the digits first',
+ 'Check every digit is smaller than the base. In 100₃ − 12₃, exchange one nine for three threes and one of those threes for three units. The top row now has two threes and three units. Subtract one three and two units to leave 11₃. Check by adding back. For multiplication, 23₄ × 12₄ has partial products 112₄ (twice 23₄) and 230₄ (one place left). Adding them gives 1002₄. For 132₅ ÷ 3₅, the first two digits give 13₅, or eight. Take two groups of three, leaving two. Bring down the final 2 to make 22₅, or twelve. Four more groups finish the division. Check 24₅ × 3₅ = 132₅.',[
+ ['M01-O01','A counter in base nine reads 1000₉. After subtracting 28₉, what does it display?',['871₉','861₉','872₉','881₉'],1,'Borrow across the zeros. The three working places contain 8, 8 and 9 units of their respective sizes. Subtract 0, 2 and 8 to obtain 861₉. Check in decimal: 729 − 26 = 703 = 8×81 + 6×9 + 1.'],
+ ['M01-O01','Each of 12₃ boxes holds 21₃ counters. How many counters are there in base three?',['1002₃','1022₃','1102₃','220₃'],1,'12₃ = 5 and 21₃ = 7. The product is 35. After one 27 there are only eight left, so the nines digit must be zero. Two threes and two units give 1022₃.'],
+ ['M01-O01','A roll of length 204₇ m is cut into equal pieces of 3₇ m. How many complete pieces result?',['34₇','46₇','44₇','52₇'],1,'The length is 2×49 + 4 = 102 m. Dividing by three gives 34 pieces in decimal. Four sevens and six units make 46₇. Writing 34₇ would mean only 25 pieces.']
+ ]);
+ extend('Mathematics','Number bases','Cycles and cancellation',
+ 'Number the days Monday = 0 through Sunday = 6. To advance 17 days from Friday use (4 + 17) mod 7 = 0, Monday. Count the start as day zero. To solve 3x ≡ 6 (mod 9), write 3x = 6 + 9k. Dividing every term gives x = 2 + 3k. The possible residues modulo 9 are 2, 5 and 8. Keeping modulus 9 after division loses solutions. In contrast 3x ≡ 5 (mod 9) is impossible because 5 + 9k is never divisible by 3.',[
+ ['M01-O03','A duty roster repeats every 6 days. Ada works today, a Wednesday. On which weekday is her tenth subsequent duty?',['Saturday','Wednesday','Sunday','Monday'],2,'Ten full intervals take 60 days. Remove eight complete weeks to leave four days. Thursday is day one and Sunday is day four. Counting today as the first duty would use only nine intervals.'],
+ ['M01-O03','Which congruence has no integer solution?',['4x ≡ 6 (mod 8)','3x ≡ 6 (mod 9)','5x ≡ 3 (mod 7)','2x ≡ 4 (mod 6)'],0,'Every multiple of four leaves 0 or 4 modulo eight. It cannot leave 6. For each other option x = 2 works. A shared factor alone does not rule out solutions.']
+ ]);
 }
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
@@ -238,11 +249,11 @@ frozenRows.length=0;
 // lessons. Append reconciled questions after every original slot.
 const LESSON_BANK=[];let _ls=8000;
 const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
-for(const batch of [0,1,2]) for(const subject of SUBJECTS){
+for(const batch of [0,1,2,3]) for(const subject of SUBJECTS){
   for(const lesson of (expandedCourses[subject]||[])){
     if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
     for(const q of lesson.questions){
-      if((q?.phase3?2:q?.reconciled?1:0)!==batch)continue;
+      if((q?.phase3?(q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
       if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
       const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
       if(existingPracticeStems.has(stemKey))continue;
@@ -422,6 +433,130 @@ if(savedRun())$('startCbt').textContent='Resume CBT test';
 // ---------------------------------------------------------------------------
 let practiceItems=[],practiceIndex=0,practiceScore=0,practiceAnswered=false,practiceLabel='';
 function fillTopicSelect(){const s=$('practiceSubject').value,sel=$('practiceTopic');const topics=[...new Set((practicePools.get(s)||[]).map(q=>q.topic))].sort();sel.innerHTML='<option value="All">All topics</option>'+topics.map(t=>`<option value="${encodeURIComponent(t)}">${t}</option>`).join('');sel.disabled=s==='All';}
+// One checked key per skill. Use stable IDs so reordering cannot change membership.
+const baseSkills = [
+  [
+    "q19jy0qw-hqqedy",
+    "q16a7xk0-14acdge",
+    "qxixqvv-1ei0gp5",
+    "q1qzbe7w-dqtkxw",
+    "qxolfu3-1uzjipb",
+    "qapgtaw-1nkvy36",
+    "qbzbmb1-n8h25l",
+    "ql7c2pp-1lxc48d",
+    "qoaaqff-1e80qq1",
+    "q195hrbp-ev1qz9",
+    "q1oy1ofs-b4h1au",
+    "q1obbtqo-jyilk6",
+    "q1o2pa57-13d2umd",
+    "qpxs4b1-vhcxdv"
+  ],
+  [
+    "qskje4p-7wynjb",
+    "q11nywjx-xe04v3",
+    "q1oxcjdj-17vfpvz",
+    "q54th40-1xb6rtc",
+    "qva7qut-1bk62lt",
+    "qvpz2zv-1852pjl",
+    "q1eyjfq1-tzq8o7",
+    "qpucgnt-h9x8vl",
+    "q9wro18-71hyxo",
+    "qxub4ux-19serqx",
+    "qege6o2-1re8obm"
+  ],
+  [
+    "q52bs88-1b3tymi",
+    "q1q699gn-1c2evwf",
+    "q1trf67g-1j0hwpw",
+    "q1o6zets-1xmn6d6",
+    "qj38xky-ulof1q",
+    "ql6142y-zj7114",
+    "q1k4yrgo-m4672m",
+    "qe0nruy-11uf9a0",
+    "q513c94-138ryng",
+    "qnm1zrd-4a2cbv",
+    "qaug9x7-z884bh"
+  ],
+  [
+    "q1t0asz2-1togc6o",
+    "q195vt9w-7xx8v4",
+    "q1lxqtfn-1cpzjfl",
+    "q1s0um8z-28njmp",
+    "q1crj3t7-1jtnvmd",
+    "q7trl7r-dw83y7",
+    "q1nemb62-l9vwzg",
+    "qi1e4f8-1x39us0",
+    "q15y3jzt-1pvacn9",
+    "q2sx9zg-13cyn34",
+    "q2dsxbw-cswiu0",
+    "q1xfbyey-1b87xa8"
+  ],
+  [
+    "qi5snpm-s20heg",
+    "q1cth1w1-1rspokt"
+  ],
+  [
+    "q97v815-1rfkoyb",
+    "qupjigf-s62n71",
+    "qydmggy-yoaaqe",
+    "q1ych5d3-7fg5f",
+    "q1c6wtiu-d51ck2",
+    "q1wd9j30-1an1dk8",
+    "q185d4dg-13qlfzg",
+    "qjlkp9v-1ur681r",
+    "q6p74p1-7aiefh",
+    "qf1pm14-8ubxem"
+  ],
+  [
+    "q1nd16h2-1x2ogw",
+    "q1xydzh2-wnldiu",
+    "qswiwsv-18joh4t",
+    "q190txnv-1u1t2gl",
+    "q1yjn2o1-v90yx3",
+    "q14yvzxj-1l9qlhz",
+    "q7ohlvt-1dc5tqt",
+    "q1kt7729-14w4dst",
+    "q1qe8wdp-1pl5qwj",
+    "qoiqajy-1uanzcc",
+    "q1tz4s18-3n3j5c",
+    "qtws7ux-hk1lt1"
+  ],
+  [
+    "qogewz2-1wyzp0o",
+    "q126qrpc-11ws9wm"
+  ],
+  [
+    "q1wj2cls-das0xy",
+    "q1up3tzo-gmrswi",
+    "q1dsa5c6-1r1hohw"
+  ],
+  [
+    "q4dqwaq-z2zqcc"
+  ],
+  [
+    "q1e28t51-19hbujp",
+    "qijq395-1srb023"
+  ],
+  [
+    "qv219en-1wmlko3"
+  ],
+  [
+    "q1qakp7z-vq90ur",
+    "qhkb83b-gm0yqf",
+    "qoa2bgb-6t5vdr"
+  ],
+  [
+    "qdzv8xs-fh6o44"
+  ]
+];
+function startBaseReview(){
+  practiceItems=baseSkills.map(ids=>examSlots[slotIndex.get(ids[Math.floor(Math.random()*ids.length)])]);
+  practiceLabel='Number bases · checked keys';
+  practiceIndex=0;
+  practiceScore=0;
+  drawPractice();
+}
+$('baseReview').onclick=startBaseReview;
 function startPractice(){const s=$('practiceSubject').value,t=s==='All'?'All':$('practiceTopic').value==='All'?'All':decodeURIComponent($('practiceTopic').value);practiceItems=(practicePools.get(t==='All'?s:s+'::'+t)||[]).slice();practiceLabel=t==='All'?(s==='All'?'All subjects':s):t;practiceIndex=0;practiceScore=0;drawPractice();}
 function startDrill(subject,topic){$('practiceSubject').value=subject;fillTopicSelect();$('practiceTopic').value=encodeURIComponent(topic);document.querySelector('.nav-tab[data-tab="practice"]')?.click();startPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
 function weakestTopics(n=3){const an=loadAnalytics();return Object.entries(an.topics).filter(([,v])=>v.total>=2&&v.right<v.total).sort((a,b)=>(a[1].right/a[1].total)-(b[1].right/b[1].total)||b[1].total-a[1].total).slice(0,n).map(([k])=>k);}
@@ -430,7 +565,7 @@ function drawPractice(){const area=$('practiceArea');area.hidden=false;
   if(!practiceItems.length){area.innerHTML='<p class="muted">No questions match this choice yet.</p>';return;}
   if(practiceIndex>=practiceItems.length){const pct=Math.round(practiceScore/practiceItems.length*100);area.innerHTML=`<h3>Practice session complete</h3><p>${practiceLabel}: you scored ${practiceScore}/${practiceItems.length} (${pct}%).</p><button class="primary" id="restartPractice">Practise again</button>`;$('restartPractice').onclick=()=>{practiceItems=shuffle(practiceItems);practiceIndex=0;practiceScore=0;drawPractice();};return;}
   // Draw one step of a Fisher–Yates permutation only as the learner advances.
-  const next=practiceIndex+Math.floor(Math.random()*(practiceItems.length-practiceIndex));
+  const next=practiceLabel==='Number bases · checked keys'?practiceIndex:practiceIndex+Math.floor(Math.random()*(practiceItems.length-practiceIndex));
   [practiceItems[practiceIndex],practiceItems[next]]=[practiceItems[next],practiceItems[practiceIndex]];
   const q=practiceItems[practiceIndex];practiceAnswered=false;
   area.innerHTML=`<div class="lesson-meta">${q.subject.toUpperCase()} · ${q.topic.toUpperCase()} · QUESTION ${practiceIndex+1} OF ${practiceItems.length}</div>${passageHTML(q)}<h3>${q.q}</h3>${q.o.map((o,i)=>`<button class="quiz-option" data-pick="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join('')}<div id="practiceFeedback"></div><div class="lesson-actions"><button class="primary" id="practiceNext" hidden>Next question</button></div>`;

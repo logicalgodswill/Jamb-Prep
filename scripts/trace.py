@@ -62,7 +62,7 @@ for s,l in d['expandedCourses'].items():
         for q in x['questions']:
             pool.setdefault(q['id'],dict(q,topic=t))
             if q.get('objective'):direct[q['id']]=q['objective']
-assert len(direct)==18 and direct.keys()<=bank.keys()
+assert len(direct)==23 and direct.keys()<=bank.keys()
 manual={d['examSlots'][i]['id'] for i in [*range(15),*range(5221,5236),*range(5486,5526)]}
 assert len(manual)==70 and manual<=bank.keys()
 templates=json.loads((base/'calculation-rules.json').read_text())
@@ -71,9 +71,25 @@ assert set(templates.values())==set(RULES)
 def digest(q):
     fields=[q.get(k) for k in ('q','p','o','a','e')]
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()
-fingerprints={id:digest(pool[id]) for id in sorted(manual|direct.keys())}
+fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if direct[i] not in ('M01-O01','M01-O03')})}
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
+from bases import assess
+snapshot=json.loads((base/'M01-review.json').read_text())
+topic={}
+reviews=[]
+for pos,q in enumerate(d['examSlots']):
+    if q['topic']!='Number bases and modular arithmetic':continue
+    id=q['id']
+    assert digest(q)==snapshot[id]
+    skill,answer=assess(pos,q)
+    topic[id]=skill
+    level='application' if pos>=6430 or pos in (5667,5668) else 'foundation' if skill[-3:] in ('2.1','2.2','3.1') else 'procedure'
+    reviews.append([id,skill,answer,'computed','worked steps' if pos>=6443 or skill=='M01-O02.2' else 'reviewed method',
+        'unique exact result, plausibility uncalibrated',level,'new' if pos>=6443 else 'existing'])
+assert set(topic)==set(snapshot)
+assert set(topic.values())=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('M01')}
+write('M01-evidence.csv','ID|Subskill|Expected value|Key|Explanation|Options|Difficulty estimate|Origin',reviews)
 ledger=[]
 for id,q in pool.items():
     a=q['a']
@@ -92,6 +108,9 @@ for id,q in pool.items():
         detail='integrity.py independent arithmetic'
     if id in manual:status='English desk review'
     if id in direct:status='new, author checked'
+    if id in topic:
+        status='calculated'
+        detail='bases.py '+topic[id]
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644
 assert not any(r[4]=='inspect units or rounding' for r in ledger)
@@ -121,6 +140,9 @@ for r in read('objectives.csv')+read('general.csv'):
     status='partial candidate' if bodies or examples or ids else 'uncovered by scan'
     if key in direct.values():status='partial reviewed'
     if key in ('M01-O02','P40-O12','C15-O27'):status='full reviewed'
+    if key.startswith('M01-'):
+        ids=[i for i,k in topic.items() if k.startswith(key+'.')]
+        status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key

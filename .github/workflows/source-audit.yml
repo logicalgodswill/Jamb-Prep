@@ -42,4 +42,7 @@ jobs:
           python scripts/regression.py
           python scripts/upgrades.py
           python scripts/integrity.py
+          python scripts/skills-map.py
+          python scripts/trace.py
+          git diff --exit-code curriculum
           git diff --exit-code QUESTION-INTEGRITY.csv

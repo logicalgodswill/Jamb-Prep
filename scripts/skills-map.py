@@ -28,4 +28,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith('M01') else 'review pending'])

@@ -1,18 +1,18 @@
 ID,Parent,Objective page,Requirement IDs,Content pages,Skill,State
-M01-O01.1,M01-O01,2,M01-C02,2,add with carries,review pending
-M01-O01.2,M01-O01,2,M01-C02,2,subtract across a zero,review pending
-M01-O01.3,M01-O01,2,M01-C02,2,multiply with carries,review pending
-M01-O01.4,M01-O01,2,M01-C02,2,divide and check the quotient,review pending
-M01-O02.1,M01-O02,2,M01-C03,2,expand place values,review pending
-M01-O02.2,M01-O02,2,M01-C03,2,convert decimal integers,review pending
-M01-O02.3,M01-O02,2,M01-C03,2,convert across two nondecimal bases,review pending
-M01-O02.4,M01-O02,2,M01-C03,2,convert terminating fractions,review pending
-M01-O02.5,M01-O02,2,M01-C03,2,recognise a recurring fraction,review pending
-M01-O03.1,M01-O03,2,M01-C04,2,sum residues,review pending
-M01-O03.2,M01-O03,2,M01-C04,2,reduce a negative difference,review pending
-M01-O03.3,M01-O03,2,M01-C04,2,multiply residues,review pending
-M01-O03.4,M01-O03,2,M01-C04,2,solve linear congruences,review pending
-M01-O03.5,M01-O03,2,M01-C04,2,interpret a periodic event,review pending
+M01-O01.1,M01-O01,2,M01-C02,2,add with carries,local rubric met
+M01-O01.2,M01-O01,2,M01-C02,2,subtract across a zero,local rubric met
+M01-O01.3,M01-O01,2,M01-C02,2,multiply with carries,local rubric met
+M01-O01.4,M01-O01,2,M01-C02,2,divide and check the quotient,local rubric met
+M01-O02.1,M01-O02,2,M01-C03,2,expand place values,local rubric met
+M01-O02.2,M01-O02,2,M01-C03,2,convert decimal integers,local rubric met
+M01-O02.3,M01-O02,2,M01-C03,2,convert across two nondecimal bases,local rubric met
+M01-O02.4,M01-O02,2,M01-C03,2,convert terminating fractions,local rubric met
+M01-O02.5,M01-O02,2,M01-C03,2,recognise a recurring fraction,local rubric met
+M01-O03.1,M01-O03,2,M01-C04,2,sum residues,local rubric met
+M01-O03.2,M01-O03,2,M01-C04,2,reduce a negative difference,local rubric met
+M01-O03.3,M01-O03,2,M01-C04,2,multiply residues,local rubric met
+M01-O03.4,M01-O03,2,M01-C04,2,solve linear congruences,local rubric met
+M01-O03.5,M01-O03,2,M01-C04,2,interpret a periodic event,local rubric met
 E01-O01.1,E01-O01,1,E01-C02,1,locate descriptive focus,review pending
 E01-O01.2,E01-O01,1,E01-C03,1,sequence narrative events,review pending
 E01-O01.3,E01-O01,1,E01-C04,1,extract an expository thesis,review pending

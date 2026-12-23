@@ -59,9 +59,9 @@ q1og0n1n-lw1s0l,English,Synonyms,True,pending,,Choose the word nearest in meanin
 qe2u5am-yz96m0,English,Concord (agreement),True,pending,,Every one of the candidates ___ a number.,has
 qc0q71g-14ktj32,English,Antonyms,True,pending,,Choose the opposite of “expand”.,contract
 q89b4a8-k386su,English,"Mood, tense, aspect and number",True,pending,,"Choose the correct completion: If he had studied, he ___ the test.",would have passed
-q52bs88-1b3tymi,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 321₅ + 43₅, giving your answer in base five.",414₅
-q1nd16h2-1x2ogw,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 6 × 5 (mod 7).,2
-q19jy0qw-hqqedy,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 110101₂ to a number in base ten.,53
+q52bs88-1b3tymi,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 321₅ + 43₅, giving your answer in base five.",414₅
+q1nd16h2-1x2ogw,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 6 × 5 (mod 7).,2
+q19jy0qw-hqqedy,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 110101₂ to a number in base ten.,53
 q1ji4rlb-wtfmr1,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader sold a phone for ₦72,000 at a loss of 10%. Find the cost price.","₦80,000"
 q1e8k91g-gat4g8,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 yield ₦2,880 simple interest in 4 years?",6%
 q13k3m4h-1xs12dt,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦9,600 among A, B and C in the ratio 2 : 3 : 7. How much does C receive?","₦5,600"
@@ -346,66 +346,66 @@ qyib00z-1e7s0if,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,P
 q8s25tl-iqol21,Chemistry,Chemistry and industry,True,pending,,Which micro-organism is used in baking and brewing?,yeast
 qjuq269-1rkgc89,Chemistry,Chemistry and industry,True,pending,,Which of these is a heavy chemical?,tetraoxosulphate(VI) acid
 qlvw7tp-1j5k4wj,Chemistry,Chemistry and industry,True,pending,,A raw material for making soap is ___.,palm oil (fats and oils)
-q16a7xk0-14acdge,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 153₆ to a number in base ten.,69
-qskje4p-7wynjb,Mathematics,Number bases and modular arithmetic,True,pending,,Express 73 in base 6.,201₆
-q1q699gn-1c2evwf,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 132₆ + 112₆, giving the answer in base 6.",244₆
-q1t0asz2-1togc6o,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 1022₄ − 11₄ in base 4.,1011₄
-q1xydzh2-wnldiu,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 25 × 7 (mod 5).,0
-q97v815-1rfkoyb,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 2 − 15 (mod 7).,1
-qxixqvv-1ei0gp5,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 563₇ to a number in base ten.,290
-q11nywjx-xe04v3,Mathematics,Number bases and modular arithmetic,True,pending,,Express 179 in base 5.,1204₅
-q1trf67g-1j0hwpw,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 37₈ + 33₈, giving the answer in base 8.",72₈
-q195vt9w-7xx8v4,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 1010₄ − 20₄ in base 4.,330₄
-qswiwsv-18joh4t,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 6 × 12 (mod 8).,0
-qupjigf-s62n71,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 9 − 10 (mod 12).,11
-q1qzbe7w-dqtkxw,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 5303₆ to a number in base ten.,1191
-q1oxcjdj-17vfpvz,Mathematics,Number bases and modular arithmetic,True,pending,,Express 93 in base 2.,1011101₂
-q1o6zets-1xmn6d6,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 231₄ + 120₄, giving the answer in base 4.",1011₄
-q1lxqtfn-1cpzjfl,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 140₆ − 25₆ in base 6.,111₆
-q190txnv-1u1t2gl,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 26 × 10 (mod 10).,0
-qydmggy-yoaaqe,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 7 − 15 (mod 9).,1
-qxolfu3-1uzjipb,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 324₆ to a number in base ten.,124
-q54th40-1xb6rtc,Mathematics,Number bases and modular arithmetic,True,pending,,Express 143 in base 7.,263₇
-qj38xky-ulof1q,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 1011₃ + 221₃, giving the answer in base 3.",2002₃
-q1s0um8z-28njmp,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 155₇ − 24₇ in base 7.,131₇
-q1yjn2o1-v90yx3,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 24 × 17 (mod 5).,3
-q1ych5d3-7fg5f,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 2 − 18 (mod 11).,6
-qapgtaw-1nkvy36,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 410₇ to a number in base ten.,203
-qva7qut-1bk62lt,Mathematics,Number bases and modular arithmetic,True,pending,,Express 100 in base 4.,1210₄
-ql6142y-zj7114,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 112₆ + 122₆, giving the answer in base 6.",234₆
-q1crj3t7-1jtnvmd,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 63₇ − 22₇ in base 7.,41₇
-q14yvzxj-1l9qlhz,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 22 × 6 (mod 7).,6
-q1c6wtiu-d51ck2,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 3 − 4 (mod 12).,11
-qbzbmb1-n8h25l,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 101₂ to a number in base ten.,5
-qvpz2zv-1852pjl,Mathematics,Number bases and modular arithmetic,True,pending,,Express 160 in base 7.,316₇
-q1k4yrgo-m4672m,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 22₅ + 220₅, giving the answer in base 5.",242₅
-q7trl7r-dw83y7,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 74₈ − 12₈ in base 8.,62₈
-q7ohlvt-1dc5tqt,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 9 × 28 (mod 9).,0
-ql7c2pp-1lxc48d,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 1004₇ to a number in base ten.,347
-q1eyjfq1-tzq8o7,Mathematics,Number bases and modular arithmetic,True,pending,,Express 67 in base 3.,2111₃
-qe0nruy-11uf9a0,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 33₇ + 55₇, giving the answer in base 7.",121₇
-q1nemb62-l9vwzg,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 42₈ − 25₈ in base 8.,15₈
-q1kt7729-14w4dst,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 24 × 19 (mod 12).,0
-q1wd9j30-1an1dk8,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 2 − 9 (mod 7).,0
-qoaaqff-1e80qq1,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 1006₇ to a number in base ten.,349
-qpucgnt-h9x8vl,Mathematics,Number bases and modular arithmetic,True,pending,,Express 120 in base 7.,231₇
-q513c94-138ryng,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 110₅ + 13₅, giving the answer in base 5.",123₅
-qi1e4f8-1x39us0,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 230₄ − 131₄ in base 4.,33₄
-q1qe8wdp-1pl5qwj,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 13 × 7 (mod 7).,0
-q185d4dg-13qlfzg,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 8 − 9 (mod 9).,8
-q195hrbp-ev1qz9,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 3143₅ to a number in base ten.,423
-q9wro18-71hyxo,Mathematics,Number bases and modular arithmetic,True,pending,,Express 119 in base 2.,1110111₂
-qnm1zrd-4a2cbv,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 102₇ + 13₇, giving the answer in base 7.",115₇
-q15y3jzt-1pvacn9,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 1212₃ − 111₃ in base 3.,1101₃
-qoiqajy-1uanzcc,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 9 × 4 (mod 5).,1
-qjlkp9v-1ur681r,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 6 − 13 (mod 8).,1
-q1oy1ofs-b4h1au,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 5342₈ to a number in base ten.,2786
-qaug9x7-z884bh,Mathematics,Number bases and modular arithmetic,True,pending,,"Evaluate 43₅ + 42₅, giving the answer in base 5.",140₅
-q2sx9zg-13cyn34,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 223₅ − 12₅ in base 5.,211₅
-q1tz4s18-3n3j5c,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 15 × 25 (mod 11).,1
-q6p74p1-7aiefh,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Find the value of 8 − 9 (mod 10).,9
-q1obbtqo-jyilk6,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Convert 1507₈ to a number in base ten.,839
-qxub4ux-19serqx,Mathematics,Number bases and modular arithmetic,True,pending,,Express 194 in base 3.,21012₃
+q16a7xk0-14acdge,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 153₆ to a number in base ten.,69
+qskje4p-7wynjb,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 73 in base 6.,201₆
+q1q699gn-1c2evwf,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 132₆ + 112₆, giving the answer in base 6.",244₆
+q1t0asz2-1togc6o,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 1022₄ − 11₄ in base 4.,1011₄
+q1xydzh2-wnldiu,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 25 × 7 (mod 5).,0
+q97v815-1rfkoyb,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 2 − 15 (mod 7).,1
+qxixqvv-1ei0gp5,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 563₇ to a number in base ten.,290
+q11nywjx-xe04v3,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 179 in base 5.,1204₅
+q1trf67g-1j0hwpw,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 37₈ + 33₈, giving the answer in base 8.",72₈
+q195vt9w-7xx8v4,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 1010₄ − 20₄ in base 4.,330₄
+qswiwsv-18joh4t,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 6 × 12 (mod 8).,0
+qupjigf-s62n71,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 9 − 10 (mod 12).,11
+q1qzbe7w-dqtkxw,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 5303₆ to a number in base ten.,1191
+q1oxcjdj-17vfpvz,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 93 in base 2.,1011101₂
+q1o6zets-1xmn6d6,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 231₄ + 120₄, giving the answer in base 4.",1011₄
+q1lxqtfn-1cpzjfl,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 140₆ − 25₆ in base 6.,111₆
+q190txnv-1u1t2gl,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 26 × 10 (mod 10).,0
+qydmggy-yoaaqe,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 7 − 15 (mod 9).,1
+qxolfu3-1uzjipb,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 324₆ to a number in base ten.,124
+q54th40-1xb6rtc,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 143 in base 7.,263₇
+qj38xky-ulof1q,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 1011₃ + 221₃, giving the answer in base 3.",2002₃
+q1s0um8z-28njmp,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 155₇ − 24₇ in base 7.,131₇
+q1yjn2o1-v90yx3,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 24 × 17 (mod 5).,3
+q1ych5d3-7fg5f,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 2 − 18 (mod 11).,6
+qapgtaw-1nkvy36,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 410₇ to a number in base ten.,203
+qva7qut-1bk62lt,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 100 in base 4.,1210₄
+ql6142y-zj7114,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 112₆ + 122₆, giving the answer in base 6.",234₆
+q1crj3t7-1jtnvmd,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 63₇ − 22₇ in base 7.,41₇
+q14yvzxj-1l9qlhz,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 22 × 6 (mod 7).,6
+q1c6wtiu-d51ck2,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 3 − 4 (mod 12).,11
+qbzbmb1-n8h25l,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 101₂ to a number in base ten.,5
+qvpz2zv-1852pjl,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 160 in base 7.,316₇
+q1k4yrgo-m4672m,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 22₅ + 220₅, giving the answer in base 5.",242₅
+q7trl7r-dw83y7,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 74₈ − 12₈ in base 8.,62₈
+q7ohlvt-1dc5tqt,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 9 × 28 (mod 9).,0
+ql7c2pp-1lxc48d,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 1004₇ to a number in base ten.,347
+q1eyjfq1-tzq8o7,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 67 in base 3.,2111₃
+qe0nruy-11uf9a0,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 33₇ + 55₇, giving the answer in base 7.",121₇
+q1nemb62-l9vwzg,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 42₈ − 25₈ in base 8.,15₈
+q1kt7729-14w4dst,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 24 × 19 (mod 12).,0
+q1wd9j30-1an1dk8,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 2 − 9 (mod 7).,0
+qoaaqff-1e80qq1,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 1006₇ to a number in base ten.,349
+qpucgnt-h9x8vl,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 120 in base 7.,231₇
+q513c94-138ryng,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 110₅ + 13₅, giving the answer in base 5.",123₅
+qi1e4f8-1x39us0,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 230₄ − 131₄ in base 4.,33₄
+q1qe8wdp-1pl5qwj,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 13 × 7 (mod 7).,0
+q185d4dg-13qlfzg,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 8 − 9 (mod 9).,8
+q195hrbp-ev1qz9,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 3143₅ to a number in base ten.,423
+q9wro18-71hyxo,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 119 in base 2.,1110111₂
+qnm1zrd-4a2cbv,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 102₇ + 13₇, giving the answer in base 7.",115₇
+q15y3jzt-1pvacn9,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 1212₃ − 111₃ in base 3.,1101₃
+qoiqajy-1uanzcc,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 9 × 4 (mod 5).,1
+qjlkp9v-1ur681r,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 6 − 13 (mod 8).,1
+q1oy1ofs-b4h1au,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 5342₈ to a number in base ten.,2786
+qaug9x7-z884bh,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 43₅ + 42₅, giving the answer in base 5.",140₅
+q2sx9zg-13cyn34,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Evaluate 223₅ − 12₅ in base 5.,211₅
+q1tz4s18-3n3j5c,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 15 × 25 (mod 11).,1
+q6p74p1-7aiefh,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 8 − 9 (mod 10).,9
+q1obbtqo-jyilk6,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 1507₈ to a number in base ten.,839
+qxub4ux-19serqx,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 194 in base 3.,21012₃
 q1mtgsf8-oed3x8,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Find 25% of ₦200.,₦50
 q4ykthp-yi1z89,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦50,000 and sells it at a profit of 30%. Find the selling price.","₦65,000"
 q1jhv4ha-1f8q726,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦27,000 at a loss of 50%. Find its cost price.","₦54,000"
@@ -5647,20 +5647,20 @@ qf4qwa6-1r2yije,English,Emphatic stress,True,pending,,Stress on “YESTERDAY” 
 q11nsscz-1e706k7,English,Emphatic stress,True,pending,,"In “MUSA borrowed my calculator”, stress on MUSA indicates that:","Musa, rather than another person, borrowed it"
 qwcuytm-1fgmrjs,English,Emphatic stress,True,pending,,"In “I asked for the BLUE file”, stressing BLUE implies that:",a different colour was not intended
 q193p413-178kfcl,English,Emphatic stress,True,pending,,"In “SHE completed the assignment”, the stress emphasises that:","she, not someone else, completed it"
-q1o2pa57-13d2umd,Mathematics,Number bases and modular arithmetic,True,pending,,Convert 1101₂ to base ten.,13
-qege6o2-1re8obm,Mathematics,Number bases and modular arithmetic,True,pending,,Express 25 in base 2.,11001₂
-qi5snpm-s20heg,Mathematics,Number bases and modular arithmetic,True,calculated,integrity.py independent arithmetic,Evaluate 9 + 8 (mod 5).,2
-qpxs4b1-vhcxdv,Mathematics,Number bases and modular arithmetic,True,pending,,Convert 231₄ to base ten.,45
-q2dsxbw-cswiu0,Mathematics,Number bases and modular arithmetic,True,pending,,Subtract 143₅ from 324₅.,131₅
-qogewz2-1wyzp0o,Mathematics,Number bases and modular arithmetic,True,pending,,Multiply 23₄ by 12₄.,1002₄
-q1wj2cls-das0xy,Mathematics,Number bases and modular arithmetic,True,pending,,Divide 11010₂ by 10₂.,1101₂
-q1e28t51-19hbujp,Mathematics,Number bases and modular arithmetic,True,pending,,Convert 0.625₁₀ to base two.,0.101₂
-q1up3tzo-gmrswi,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 132₅ ÷ 3₅.,24₅
-q1cth1w1-1rspokt,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate (38+27) modulo 9.,2
-qf1pm14-8ubxem,Mathematics,Number bases and modular arithmetic,True,pending,,Find the least non-negative residue of 14−23 modulo 6.,3
-qtws7ux-hk1lt1,Mathematics,Number bases and modular arithmetic,True,pending,,Evaluate 7×11 modulo 5.,2
-q1qakp7z-vq90ur,Mathematics,Number bases and modular arithmetic,True,pending,,Find the least positive solution of 3x≡6 (mod 9).,2
-qhkb83b-gm0yqf,Mathematics,Number bases and modular arithmetic,True,pending,,Solve 5x≡3 (mod 7).,x≡2 (mod 7)
+q1o2pa57-13d2umd,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 1101₂ to base ten.,13
+qege6o2-1re8obm,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 25 in base 2.,11001₂
+qi5snpm-s20heg,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.1,Evaluate 9 + 8 (mod 5).,2
+qpxs4b1-vhcxdv,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 231₄ to base ten.,45
+q2dsxbw-cswiu0,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,Subtract 143₅ from 324₅.,131₅
+qogewz2-1wyzp0o,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.3,Multiply 23₄ by 12₄.,1002₄
+q1wj2cls-das0xy,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.4,Divide 11010₂ by 10₂.,1101₂
+q1e28t51-19hbujp,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.4,Convert 0.625₁₀ to base two.,0.101₂
+q1up3tzo-gmrswi,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.4,Evaluate 132₅ ÷ 3₅.,24₅
+q1cth1w1-1rspokt,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.1,Evaluate (38+27) modulo 9.,2
+qf1pm14-8ubxem,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the least non-negative residue of 14−23 modulo 6.,3
+qtws7ux-hk1lt1,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 7×11 modulo 5.,2
+q1qakp7z-vq90ur,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.4,Find the least positive solution of 3x≡6 (mod 9).,2
+qhkb83b-gm0yqf,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.4,Solve 5x≡3 (mod 7).,x≡2 (mod 7)
 qflbuyu-1u3jivs,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 0.0072458 to 3 significant figures.,0.00725
 q1u59g9q-xw6l9q,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦20,000 at 5% for 3 years.","₦3,000"
 q1k2vr8p-bz7nvf,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.","₦3,600"
@@ -6422,9 +6422,9 @@ q1quwejb-1hl2517,English,"Comprehension passages (description, narration, exposi
 q8uhv8w-1hff4m,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,What does “Before she placed an order” do in its sentence?,It gives the time of the investigation
 qqniz7u-bxivke,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,Which phrase best describes the librarian’s attitude to the trial?,Encouraged but cautious
 qjvstk6-7gewfu,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,What is the main reason to repeat the trial outside the examination period?,To see whether revision needs influenced borrowing
-q4dqwaq-z2zqcc,Mathematics,Number bases and modular arithmetic,True,"new, author checked",,Express 32₅ in base three.,122₃
-qijq395-1srb023,Mathematics,Number bases and modular arithmetic,True,"new, author checked",,Which base-four numeral equals 1101.011₂?,31.12₄
-qv219en-1wmlko3,Mathematics,Number bases and modular arithmetic,True,"new, author checked",,Convert 12.3₆ to base five.,13.222…₅
+q4dqwaq-z2zqcc,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.3,Express 32₅ in base three.,122₃
+qijq395-1srb023,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.4,Which base-four numeral equals 1101.011₂?,31.12₄
+qv219en-1wmlko3,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.5,Convert 12.3₆ to base five.,13.222…₅
 qpnx1u4-l24n7e,Physics,Measurements and units,True,"new, author checked",,"A plot of position against time joins (0 s, 3 m), (2 s, 9 m) and (5 s, 9 m) by straight lines. What is the mean velocity over all five seconds?",1.2 m/s
 q1ek0g9h-2rnncj,Physics,Measurements and units,True,"new, author checked",,On a position–time plot each horizontal square is 0.5 s and each vertical square is 2 m. A line falls three squares over four horizontal squares. What is its velocity?,−3 m/s
 qb42dqz-1o4kp6d,Physics,Elementary modern physics,True,"new, author checked",,"P has 12 protons, 12 neutrons and 10 electrons. Which particle is a different isotope of the same element?","12 protons, 13 neutrons, 12 electrons"
@@ -6435,6 +6435,11 @@ q1icfk4v-1ynznv7,Chemistry,Kinetic theory of matter and gas laws,True,"new, auth
 qo7zfwx-1hc4d4r,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",,A warm liquid suddenly boils when the pressure above it is reduced. What explains the observation?,Vapour bubbles can now persist against the lower external pressure
 qm4dip0-1gq6csk,Chemistry,Non-metals and their compounds,True,"new, author checked",,"Which pairing best suits a power station beside a brown-coal mine and a plant producing metallurgical coke, respectively?",Lignite and coking bituminous coal
 qv2ij0a-1euxpok,Chemistry,Non-metals and their compounds,True,"new, author checked",,A steelworks needs a porous blast-furnace fuel and a nearby factory needs a gas feed for methanol. Which pair meets these needs in order?,Coke and synthesis gas
+q1xfbyey-1b87xa8,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,"A counter in base nine reads 1000₉. After subtracting 28₉, what does it display?",861₉
+q126qrpc-11ws9wm,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.3,Each of 12₃ boxes holds 21₃ counters. How many counters are there in base three?,1022₃
+q1dsa5c6-1r1hohw,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.4,A roll of length 204₇ m is cut into equal pieces of 3₇ m. How many complete pieces result?,46₇
+qdzv8xs-fh6o44,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.5,"A duty roster repeats every 6 days. Ada works today, a Wednesday. On which weekday is her tenth subsequent duty?",Sunday
+qoa2bgb-6t5vdr,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.4,Which congruence has no integer solution?,4x ≡ 6 (mod 8)
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
