@@ -12,6 +12,34 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['quxqlyx-1bvhbe1','qqdhqoh-lszljf'],
+  ['q7wklfv-jj76ud','q115azy5-n4zn5x'],
+  ['q404sgi-n5i296','q18fwd2f-628env'],
+  ['q1x11lx0-151988','qcpg8kw-5sw04e'],
+  ['qx1yqsl-1n0atv9','q1bfzui9-1yu64oh'],
+  ['q1tss7gc-1evmste','q2idfyq-1gnh2q'],
+  ['qytirt6-1k09yty','q1vvfio7-19i5id3'],
+  ['q1ansb6g-v72lbu','q1c4oopw-qq1w2w'],
+  ['q1gkxszb-1inukqh','q1ejdnwp-hs78sr'],
+  ['qil3egm-1vfutw','qqk2l14-oponiq'],
+  ['q18wlo5d-1coxp4n','qs2nahc-tizevq'],
+  ['q18ts05u-1si2922','q14w5tnl-es024h'],
+  ['q1cpajlq-eajbjg','q1nkd9kq-1w2lhcs'],
+  ['q66ojz4-1qho67q','qswqtrf-unmzk7'],
+  ['q95c0e8-o2lop0','q1rm9z09-1ictut'],
+  ['q1286lt0-147mz78','q3w8w7u-11hqrp2'],
+  ['q9su43x-vikmc3','qzst1i4-7m1ema'],
+  ['q1jnta09-1tc8uyz','qnoh104-14glin6'],
+  ['qv50kyx-ac8vs3','qhdssby-1n07wk2'],
+  ['q12bnekg-13zsexs','q1mvpdzt-10pyo51'],
+  ['qw4o6cj-er2upx','qxsl4lp-1k4ca6x'],
+  ['q1gru1fa-2qzsa','q16l35w8-nn7x1q'],
+  ['q1fuwkbu-1vtf212','q19kvest-10skf7b'],
+  ['q1qax0hk-11s2y5w','q1t8j2pl-17iphk5'],
+  ['qdhe89y-1ozbs3e','q107j854-1mmrlu'],
+  ['q1c2de0c-55g7ky','q1khkpc0-1qa7126'],
+  ['q1facxmy-kn8s1q','q15v7apg-sy1u4c'],
+  ['q2k6xta-t731f8','qpobs3l-s2dao5'],
   ['qk0357-7oae0b','q1luy2z9-13etf0j'],
   ['q4obrw6-13mw68m','q1hvkpds-s7t7ru'],
   ['qu6hu8g-10mdxuy','qi4kh5u-3orp0m'],
@@ -29,11 +57,34 @@ const revisedIDs = new Map([
   ['qqoff7i-2tjrpo','qllqvjc-1889wau'],
   ['q1co9afo-6rr73i','q1rv0y8z-npje5x']
 ]);
+// Preserve saved choice IDs when revised distractors change lexical rank.
+const priorRanks=new Map([
+  ['q1bfzui9-1yu64oh','1023'],
+  ['q2idfyq-1gnh2q','3012'],
+  ['q1vvfio7-19i5id3','1023'],
+  ['q1c4oopw-qq1w2w','0132'],
+  ['q1ejdnwp-hs78sr','3012'],
+  ['qqk2l14-oponiq','0132'],
+  ['q14w5tnl-es024h','3120'],
+  ['q1nkd9kq-1w2lhcs','1032'],
+  ['q1rm9z09-1ictut','0132'],
+  ['q3w8w7u-11hqrp2','0132'],
+  ['q1mvpdzt-10pyo51','0231'],
+  ['qxsl4lp-1k4ca6x','1230'],
+  ['q16l35w8-nn7x1q','2013'],
+  ['q19kvest-10skf7b','0312'],
+  ['q1t8j2pl-17iphk5','0312'],
+  ['q107j854-1mmrlu','0312'],
+  ['q1khkpc0-1qa7126','0231'],
+  ['q15v7apg-sy1u4c','0132'],
+  ['qpobs3l-s2dao5','0213'],
+]);
 function identify(item) {
   const sorted=item.o.slice().sort();
   const id=itemID(item);
   item.id=revisedIDs.get(id)||id;
-  item.choices=item.o.map(text=>'c'+sorted.indexOf(text));
+  const ranks=priorRanks.get(item.id)||'0123';
+  item.choices=item.o.map(text=>'c'+ranks[sorted.indexOf(text)]);
   if(new Set(item.choices).size!==4) throw Error('Invalid choices '+item.id);
 }
 
