@@ -1,27 +1,57 @@
-const CACHE_NAME='jamb350-v2.7.0';
 const CORE=['./','./index.html','./styles.css','./official.js','./more.js','./lessons-math.js','./lessons-phys.js','./lessons-chem-eng.js','./generated-2.6.js','./legacy-slots.js','./identity.js','./progress.js','./app.js','./calc.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
-// Installation is atomic: a missing or failed core asset prevents activation of this worker.
-self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);
-  // Install only when every core asset is cached. A partial cache must not be
-  // activated as an offline-ready release; the previous worker remains active.
-  await cache.addAll(CORE);
-  await self.skipWaiting();
-})());});
-self.addEventListener('activate',event=>{event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim();})());});
+const REVISION='7564193b2e60812e';
+const INTEGRITY={"./":"sha256-LowIzfwE8Nm+A8OzweCUVUeEJWhoitXiKG6ykSrHVYA=","./index.html":"sha256-LowIzfwE8Nm+A8OzweCUVUeEJWhoitXiKG6ykSrHVYA=","./styles.css":"sha256-mlLY+6zxlBf5K0XIsQuvD1VV5NMR83IKEjfP5LXLvRw=","./official.js":"sha256-LwnwveY4t1Y5vPwSWvW3Ydbmu7U4aIk0jw0pbeH7D9I=","./more.js":"sha256-+JT4Zi0f/Wi+PR9FZCZHj/sX2O+ku3Fj494ksZFQJzY=","./lessons-math.js":"sha256-pngc5PTISRw6FGzUx+2GlAnaA24LC+T+vP7Viz2+3CQ=","./lessons-phys.js":"sha256-K50sUDqfkMzQZsm4OIg3xqZHoDPE5J33x1t9CLQghRU=","./lessons-chem-eng.js":"sha256-v0C2LEm/K7PnldDD9fk9+K2ig9uX2UVBFcdk5Ed1RuI=","./generated-2.6.js":"sha256-d7MYLrWbY/zSIGxfksC0eDz0iw2zNtqt18ie3pvaLOA=","./legacy-slots.js":"sha256-eYdxZU0wJK6pn53644GAlcvSJwKboypVodQQLDPmHZc=","./identity.js":"sha256-+/HiH3yXxMxXBphfO3FVYM4rdFMqqZqgyjzxKAYRgYI=","./progress.js":"sha256-u2JCOutlEP+JmGOaE5DWUF76NC9rykpHjA5MJyS9Lcw=","./app.js":"sha256-5g3bkzm9sS+vEl2JsPauGh0whttmak76Gmv5CQYmOfc=","./calc.js":"sha256-0YMZYM+C74/JF1FC39xW2jdvQGnpt1rOH5Qy3KSgd9Q=","./manifest.webmanifest":"sha256-ZeOVWKRcxCHElhHDt76OjaTaYpqPvvSBL124NycdndQ=","./icon-192.png":"sha256-x7WWn9eKBCDQXplXJt+0nfwdPjwT1ZZ4SEeWK7FUmK8=","./icon-512.png":"sha256-Gj5taMDaSMQQ6rcyqzkc9MQPAAtdtkuBopHt7yuwtv4=","./icon-maskable-512.png":"sha256-C6xKFP7OIhgDZhTGOUkIrxJSTNXxqntpH1qZQJy/Uig="};
+// Each scope has its own cache namespace. Never remove another site's caches.
+const PREFIX='jamb350:'+self.registration.scope+':';
+const CACHE_NAME=PREFIX+'jamb350-v2.7.0-'+REVISION;
+const urls=new Set(CORE.map(path=>new URL(path,self.registration.scope).href));
+async function fillCache(){
+    const cache=await caches.open(CACHE_NAME);
+    // The browser checks every response digest before committing the batch.
+    const requests=CORE.map(path=>new Request(new URL(path,self.registration.scope),
+      {cache:'reload',integrity:INTEGRITY[path]}));
+    await cache.addAll(requests);
+    // Intentionally wait for old clients to close before retiring their cache.
+}
+self.addEventListener('install',event=>event.waitUntil(fillCache()));
+self.addEventListener('activate',event=>{
+  event.waitUntil((async()=>{
+    for(const key of await caches.keys()){
+      if(key.startsWith(PREFIX)&&key!==CACHE_NAME) await caches.delete(key);
+    }
+    await self.clients.claim();
+  })());
+});
+async function ready(){
+  const cache=await caches.open(CACHE_NAME);
+  const responses=await cache.matchAll();
+  const found=new Set(responses.filter(r=>r.ok).map(r=>r.url));
+  return [...urls].every(url=>found.has(url));
+}
+self.addEventListener('message',event=>{
+  if(['offline-status','repair'].includes(event.data)&&event.ports[0]){
+    const result=event.data==='repair'?fillCache().then(ready):ready();
+    event.waitUntil(result.catch(()=>false).then(ok=>event.ports[0].postMessage({ok,cache:CACHE_NAME})));
+  }
+});
 self.addEventListener('fetch',event=>{
-  if(event.request.method!=='GET')return;
-  const url=new URL(event.request.url);
-  if(url.origin!==self.location.origin)return;
+  const request=event.request;
+  if(request.method!=='GET')return;
+  const url=new URL(request.url);
+  url.search='';
+  if(!url.href.startsWith(self.registration.scope))return;
+  if(!urls.has(url.href)&&request.mode!=='navigate')return;
   event.respondWith((async()=>{
-    const cached=await caches.match(event.request,{ignoreSearch:true});
+    const cache=await caches.open(CACHE_NAME);
+    const cached=await cache.match(url.href);
     if(cached)return cached;
-    try{
-      const response=await fetch(event.request);
-      if(response&&response.ok){const cache=await caches.open(CACHE_NAME);cache.put(event.request,response.clone());}
-      return response;
-    }catch{
-      if(event.request.mode==='navigate')return (await caches.match('./index.html'))||new Response('Open this app online once before using it offline.',{headers:{'Content-Type':'text/plain; charset=utf-8'}});
-      return new Response('',{status:503,statusText:'Offline'});
+    try{return await fetch(request);}
+    catch{
+      if(request.mode==='navigate'){
+        const fallback=await cache.match('./index.html');
+        if(fallback)return fallback;
+      }
+      return new Response('Reconnect to finish downloading this app.',{status:503});
     }
   })());
 });

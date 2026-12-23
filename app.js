@@ -9,8 +9,7 @@ let cbtRecord=safeRead('jamb350cbt-v15',{runs:0,best:0,last:0});
 const save=()=>{saveChanges({jamb350v2:data});renderDashboard();renderProgress();};
 const fmt=m=>{const h=Math.floor(m/60),r=m%60;return h?`${h}h ${r}m`:`${r}m`;};
 function renderDashboard(){const pct=Math.min(100,Math.round(data.minutes/data.goal*100));$('studiedTime').textContent=fmt(data.minutes);$('goalTime').textContent=fmt(data.goal);$('remainingTime').textContent=fmt(Math.max(0,data.goal-data.minutes));$('progressPercent').textContent=pct+'%';$('progressBar').style.width=pct+'%';$('dailyGoal').value=String(data.goal);$('todayLabel').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'});}
-function network(){ $('networkStatus').textContent=navigator.onLine?'Online':'Offline mode'; }
-addEventListener('online',network);addEventListener('offline',network);network();renderDashboard();
+renderDashboard();
 $('dailyGoal').addEventListener('change',e=>{data.goal=Number(e.target.value);save();});
 $('resetDay').addEventListener('click',()=>{if(confirm("Reset today's study time? This cannot be undone.")){data.minutes=0;save();}});
 
@@ -439,8 +438,57 @@ $('importProgress')?.addEventListener('change',async e=>{
   finally{e.target.value='';}
 });
 
-if('serviceWorker' in navigator && location.protocol!=='file:') addEventListener('load',async()=>{try{sessionStorage.removeItem('jamb350-reloaded');const hadController=!!navigator.serviceWorker.controller;const reg=await navigator.serviceWorker.register('./sw.js');reg.update().catch(()=>{});$('updateStatus')&&($('updateStatus').textContent='App updates are checked automatically when you open it online.');$('checkUpdates')?.addEventListener('click',async()=>{if(!navigator.onLine){$('updateStatus').textContent='Connect to the internet to check for an update.';return;}$('updateStatus').textContent='Checking for updates…';try{await reg.update();$('updateStatus').textContent='Update check complete. If a new release is available, it will install automatically.';}catch{$('updateStatus').textContent='Update check failed. Try again when your connection is stable.';}});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!sessionStorage.getItem('jamb350-reloaded')){sessionStorage.setItem('jamb350-reloaded','1');location.reload();}});}catch(err){console.warn('Service worker registration failed',err);}});
-
+async function checkOffline(repair=false){
+  const label=$('networkStatus');
+  const controller=navigator.serviceWorker?.controller;
+  label.textContent='Checking cache…';
+  let ok=false;
+  if(controller){
+    const channel=new MessageChannel();
+    ok=await new Promise(resolve=>{
+      const timer=setTimeout(()=>resolve(false),4000);
+      channel.port1.onmessage=e=>{clearTimeout(timer);resolve(e.data.ok);};
+      controller.postMessage(repair===true?'repair':'offline-status',[channel.port2]);
+    });
+    channel.port1.close();
+  }
+  label.textContent=ok?(navigator.onLine?'Offline ready':'Offline · ready'):'Offline unavailable';
+  label.dataset.ready=String(ok);
+}
+if('serviceWorker' in navigator && location.protocol!=='file:'){
+  navigator.serviceWorker.addEventListener('controllerchange',checkOffline);
+  for(const event of ['online','offline','pageshow','focus']) addEventListener(event,checkOffline);
+  addEventListener('load',async()=>{
+    const status=$('updateStatus');
+    try{
+      const reg=await navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'});
+      const show=()=>{
+        status.textContent=reg.waiting?'Update downloaded. Close all app tabs and reopen to apply it.':
+          reg.installing?'Downloading offline files…':'Updates are checked when you open the app online.';
+        checkOffline();
+      };
+      function observe(){
+        const worker=reg.installing;
+        worker?.addEventListener('statechange',()=>{
+          if(worker.state==='redundant'){
+            status.textContent='Update incomplete. Reconnect and check again.';
+            checkOffline();
+          }else show();
+        });
+        show();
+      }
+      reg.addEventListener('updatefound',observe);
+      observe();
+      $('checkUpdates').onclick=async()=>{
+        try{
+          if($('networkStatus').dataset.ready==='false')await checkOffline(true);
+          await reg.update();
+          show();
+        }catch{status.textContent='Update check failed. Reconnect and try again.';checkOffline();}
+      };
+    }catch{status.textContent='Offline installation failed. Check your connection.';checkOffline();}
+  });
+}else checkOffline();
 // Used by calc.js. Real UTME: no physical calculators, but a basic on-screen one for the calculation subjects.
 // 'full' = study mode, 'basic' = CBT Maths/Physics/Chemistry sections, 'off' = CBT English section.
 function calcContext(){if(run&&!finished&&$('cbtArea')&&!$('cbtArea').hidden){const it=qAt(run.pos);return it&&it.subject!=='English'?'basic':'off';}return 'full';}

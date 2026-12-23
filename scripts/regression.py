@@ -87,7 +87,7 @@ def check_browser(browser, url):
     p.goto(url)
     p.wait_for_function("navigator.serviceWorker.controller !== null")
     assets = p.evaluate("""async () => {
-      const cache=await caches.open('jamb350-v2.7.0');
+      const cache=await caches.open((await caches.keys()).find(k=>k.includes('jamb350-v2.7.0')));
       return (await cache.keys()).map(r=>new URL(r.url).pathname.slice(1));
     }""")
     assert len(assets)==18 and all(icon['src'] in assets for icon in json.loads((ROOT/'manifest.webmanifest').read_text())['icons'])
@@ -99,6 +99,20 @@ def check_browser(browser, url):
     p.on('dialog', lambda d: d.accept())
     p.goto(url)
     assert p.evaluate("async paths => (await Promise.all(paths.map(async x=>(await fetch('./'+x)).ok))).every(Boolean)",assets)
+    p.wait_for_function("document.querySelector('#networkStatus').dataset.ready==='true'")
+    assert p.evaluate('''() => {
+      for(const s of SUBJECTS){
+        openCourse(s,6);
+        showLessonQuestion(0);
+        document.querySelector('[data-answer]').click();
+        if(!$('lessonFeedback').textContent)return false;
+      }
+      document.querySelector('.calc-fab').click();
+      for(const k of ['2','+','3','='])document.querySelector('[data-k="'+k+'"]').click();
+      const answer=$('calcResult').textContent;
+      document.querySelector('.calc-close').click();
+      return answer.includes('5');
+    }''')
     check_bank(p)
     for tab in ['learn','practice','progress','home']:
         p.click('[data-tab='+tab+']')
