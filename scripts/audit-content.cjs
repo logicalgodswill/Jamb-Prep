@@ -80,10 +80,24 @@ for (const [subject, rows] of Object.entries(data.MORE_ITEMS)) {
   supplementary[subject] = validateRows(`MORE_ITEMS.${subject}`, rows);
 }
 
+// Exhaust the initial-value template, including every zero integration constant.
+const initialValue = vm.runInContext("GEN_MATHS.Integration[4]", context);
+for (let m=1; m<=4; m++) for (let x=1; x<=3; x++) for (let y=2; y<=9; y++) {
+  const inputs = [m,x,y];
+  const [stem,key,wrong] = initialValue({int: () => inputs.shift()});
+  const pairs = [key,...wrong].map(option => {
+    const match = /^y = (\d*)x²(?: ([+−]) (\d+))?$/.exec(option);
+    if (!match) throw new Error('Invalid quadratic: ' + option);
+    return [Number(match[1] || 1), Number(match[3] || 0) * (match[2] === '−' ? -1 : 1)];
+  });
+  check(new Set(pairs.map(String)).size === 4, 'Equivalent choices: ' + stem);
+  check(pairs[0][0] === m && pairs[0][1] === y-m*x*x, 'Incorrect key: ' + stem);
+}
+
 function validateGenerated(name, rows) {
   const seen = new Set();
   rows.forEach((item, i) => {
-    const options = [item.c, ...(item.w || [])].map(String);
+    const options = [item.c, ...(item.w || [])].map(x => String(x).trim());
     if (!item.q || !item.topic || typeof item.e !== 'string' ||
         options.length !== 4 || new Set(options).size !== 4) {
       errors.push(`${name} generated item ${i} has invalid question/options/explanation`);

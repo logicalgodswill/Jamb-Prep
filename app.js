@@ -243,6 +243,13 @@ function savedRun(){
     !r.flags.every(x=>typeof x==='boolean'))return null;
  const split={};r.ids.forEach(i=>{const s=examSlots[i].subject;split[s]=(split[s]||0)+1;});
  if(split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40)return null;
+ // In 2.6.0/1, slots A, C and D of question 1412 were all y = 2x².
+ // Preserve credit when restoring a choice made before the template repair.
+ if (!r.bankVersion) {
+   const pos = r.order.indexOf(r.ids.indexOf(1412));
+   if (pos >= 0 && [0,2].includes(r.picks[pos])) r.picks[pos] = examSlots[1412].a;
+   r.bankVersion = '2.6.2';
+ }
  return r;
 }
 const qAt=pos=>questionBank[run.order[pos]];
@@ -307,7 +314,7 @@ function startNewRun(){
  if(order.length!==n||new Set(order).size!==n||!order.every(i=>Number.isInteger(i)&&i>=0&&i<n)){
   alert('The test order could not be prepared safely. Please reload the app and try again.');return;
  }
- run={ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
+ run={bankVersion:'2.6.2',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
 }
 function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}
@@ -400,7 +407,7 @@ renderProgress();
 
 // Export/import keeps progress portable when changing browser or device.
 const BACKUP_KEYS=['jamb350v2','jamb350cbt-v15','jamb350syllabusv2','jamb350analytics-v3','jamb350syllabusv1','jamb350analytics-v2'];
-function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.6.1',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.6.2',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $('exportProgress')?.addEventListener('click',downloadBackup);
 $('importProgress')?.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const backup=JSON.parse(await file.text());if(backup.app!=='JAMB-350+'||!backup.keys||typeof backup.keys!=='object')throw new Error('This is not a JAMB 350+ backup file.');for(const key of BACKUP_KEYS){const v=backup.keys[key];if(typeof v==='string'){JSON.parse(v);localStorage.setItem(key,v);}}alert('Progress restored. The app will reload.');location.reload();}catch(err){alert('Could not restore backup: '+err.message);}finally{e.target.value='';}});
 
