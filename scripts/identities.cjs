@@ -1,0 +1,39 @@
+'use strict';
+const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict');
+const root=require('node:path').resolve(__dirname,'..');
+const context=vm.createContext({});
+for(const name of ['generated-2.6','identity','legacy-slots'])
+  vm.runInContext(fs.readFileSync(root+'/'+name+'.js','utf8'),context);
+const {legacySlots,identify,decodeRun,encodeRun,frozenRows}=vm.runInContext(
+  '({legacySlots,identify,decodeRun,encodeRun,frozenRows})',context);
+assert.equal(new Set(legacySlots.map(x=>x.split(':')[0])).size,6425);
+const slots=frozenRows.map(([subject,topic,q,o,a,e,p],i)=>{
+  const item={subject,topic,q,o,a,e,p};
+  identify(item);
+  const [id,order]=legacySlots[347+i].split(':');
+  assert.equal(item.id,id.split('~')[0]);
+  assert.equal(item.choices.map(c=>c[1]).join(''),order);
+  item.id=id;
+  return item;
+});
+const indexFor=bank=>new Map(bank.map((q,i)=>[q.id,i]));
+const ids=['English','Mathematics','Physics','Chemistry'].flatMap(s=>
+  slots.map((_,i)=>i).filter(i=>slots[i].subject===s).slice(0,s==='English'?60:40));
+ids[60]=1412-347;
+ids[100]=2738-347;
+const run={ids,order:ids.map((_,i)=>179-i),picks:ids.map((_,i)=>i%4),flags:ids.map((_,i)=>i%3===0),pos:11,endAt:2000000000000};
+const reversed=slots.map(q=>({...q,o:q.o.slice().reverse(),choices:q.choices.slice().reverse(),a:3-q.a})).reverse();
+const saved=encodeRun(run,slots);
+for(const version of ['2.6.0','2.6.1','2.6.2','2.7.0']){
+  const raw=version==='2.7.0'?saved:{...run,bankVersion:version,ids:ids.map(i=>i+347)};
+  const restored=decodeRun(raw,reversed,indexFor(reversed));
+  assert(restored);
+  for(const [i,j] of run.order.entries()){
+    const old=slots[ids[j]],current=reversed[restored.ids[j]];
+    assert.equal(current.id,old.id);
+    assert.equal(current.o[restored.picks[i]],old.o[run.picks[i]]);
+  }
+  assert.equal(restored.endAt,run.endAt);
+}
+assert.equal(decodeRun(saved,[],new Map()),null);
+console.log('PASS 6425 legacy IDs, frozen generated choices, reversed bank and choices, 4 save formats');

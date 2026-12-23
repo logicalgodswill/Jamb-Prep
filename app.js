@@ -182,10 +182,12 @@ function buildBank(){
   CHEM_ITEMS.forEach(([t,q,c,w,e])=>add('Chemistry',t,q,c,w,e));
   return out;
 }
+performance.mark('bankStart');
 const CURATED=buildBank();let questionBank=CURATED;
 // Supplementary questions may also enter the adapted CBT.
 const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
-const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[],typeof buildGeneratedChemistry==='function'?buildGeneratedChemistry(60):[],typeof buildGeneratedEnglish==='function'?buildGeneratedEnglish(60):[]).map((g,i)=>{const it=makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i);if(g.p)it.p=g.p;return it;});
+const GENERATED=frozenRows.map(([subject,topic,q,o,a,e,p])=>({subject,topic,q,o,a,e,p}));
+frozenRows.length=0;
 // Reuse the checked lesson questions in topic practice as well as inside
 // lessons. Append reconciled questions after every original slot.
 const LESSON_BANK=[];let _ls=8000;
@@ -206,7 +208,28 @@ for(const appended of [false,true]) for(const subject of SUBJECTS){
 }
 // Persisted CBT ids address this append-only array, including retired slots.
 const examSlots=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK);
-const retiredSlots=new Set([2738,2856,2857,3087,3165,3665,3723]);
+const retiredSlots=new Set(), slotIndex=new Map();
+const aliases=new Map(legacySlots.filter(code=>code.includes('~')).map(code=>{
+  const id=code.split(':')[0];
+  return [id.split('~')[0],id];
+}));
+const generatedItems=new Set(GENERATED);
+examSlots.forEach((item,i)=>{
+  identify(item);
+  if(generatedItems.has(item)&&aliases.has(item.id)){
+    retiredSlots.add(i);
+    item.id=aliases.get(item.id);
+  }
+  if(slotIndex.has(item.id)) throw Error('Duplicate question ID '+item.id);
+  slotIndex.set(item.id,i);
+});
+generatedItems.clear();
+for(const subject of SUBJECTS){
+  for(const lesson of [courses[subject],...expandedCourses[subject]]){
+    for(const q of lesson.questions) identify(Object.assign(q,{subject}));
+  }
+}
+performance.measure('bank','bankStart');
 const practiceBank=examSlots.filter((_,i)=>!retiredSlots.has(i));
 const eligibleIds=examSlots.map((_,i)=>i).filter(i=>!retiredSlots.has(i));
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
@@ -229,29 +252,8 @@ function passageHTML(item){if(!item.p)return '';let p=esc(item.p);const m=/gap \
 const clockText=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`;
 let run=null,clock=null,finished=false,showAllReview=false;
 function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;if(q.p){const key=q.p;if(!groups[key]){groups[key]=[];blocks.push(groups[key]);}groups[key].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
-const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}};
-function savedRun(){
- const r=safeRead(RUN_KEY,null);
- if(!r||!Array.isArray(r.ids)||!Array.isArray(r.order)||!Array.isArray(r.picks)||!Array.isArray(r.flags))return null;
- const n=r.ids.length;
- if(n!==180||r.order.length!==n||r.picks.length!==n||r.flags.length!==n||
-    !Number.isInteger(r.pos)||r.pos<0||r.pos>=n||!Number.isFinite(r.endAt))return null;
- if(!r.ids.every(i=>Number.isInteger(i)&&i>=0&&i<examSlots.length))return null;
- if(new Set(r.ids).size!==n||!r.order.every(i=>Number.isInteger(i)&&i>=0&&i<n)||
-    new Set(r.order).size!==n)return null;
- if(!r.picks.every(x=>x===null||(Number.isInteger(x)&&x>=0&&x<4))||
-    !r.flags.every(x=>typeof x==='boolean'))return null;
- const split={};r.ids.forEach(i=>{const s=examSlots[i].subject;split[s]=(split[s]||0)+1;});
- if(split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40)return null;
- // In 2.6.0/1, slots A, C and D of question 1412 were all y = 2x².
- // Preserve credit when restoring a choice made before the template repair.
- if (!r.bankVersion) {
-   const pos = r.order.indexOf(r.ids.indexOf(1412));
-   if (pos >= 0 && [0,2].includes(r.picks[pos])) r.picks[pos] = examSlots[1412].a;
-   r.bankVersion = '2.6.2';
- }
- return r;
-}
+const saveRun=()=>localStorage.setItem(RUN_KEY,JSON.stringify(encodeRun(run,examSlots)));
+function savedRun(){return decodeRun(safeRead(RUN_KEY,null),examSlots,slotIndex);}
 const qAt=pos=>questionBank[run.order[pos]];
 const sectionPositions=s=>{const r=[];run.order.forEach((qi,pos)=>{if(questionBank[qi].subject===s)r.push(pos);});return r;};
 function openCbt(){$('startCbt').hidden=true;$('cbtArea').hidden=false;finished=false;clearInterval(clock);clock=setInterval(tick,500);drawTest();$('cbtArea').scrollIntoView({behavior:'smooth',block:'start'});}
@@ -314,7 +316,7 @@ function startNewRun(){
  if(order.length!==n||new Set(order).size!==n||!order.every(i=>Number.isInteger(i)&&i>=0&&i<n)){
   alert('The test order could not be prepared safely. Please reload the app and try again.');return;
  }
- run={bankVersion:'2.6.2',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
+ run={bankVersion:'2.7.0',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
 }
 function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}

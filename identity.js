@@ -1,0 +1,62 @@
+'use strict';
+// Non-security content fingerprint. Reject collisions when indexing the bank.
+function itemID(item) {
+  const key = JSON.stringify([item.subject,item.p || '',item.q,item.o.slice().sort()]);
+  let a=2166136261, b=5381;
+  for (let i=0;i<key.length;i++) {
+    const code=key.charCodeAt(i);
+    a=Math.imul(a^code,16777619);
+    b=Math.imul(b,33)^code;
+  }
+  return 'q'+(a>>>0).toString(36)+'-'+(b>>>0).toString(36);
+}
+function identify(item) {
+  const sorted=item.o.slice().sort();
+  item.id=itemID(item);
+  item.choices=item.o.map(text=>'c'+sorted.indexOf(text));
+  if(new Set(item.choices).size!==4) throw Error('Invalid choices '+item.id);
+}
+
+// Runtime positions are disposable. Persist identities in bank order and
+// choice IDs in displayed order, just like the original picks and flags.
+function encodeRun(r, slots) {
+  return {
+    format:3, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
+    pos:r.pos, endAt:r.endAt
+  };
+}
+function decodeRun(record, slots, index) {
+  if (!record || typeof record!=='object') return null;
+  const {ids,order,picks,flags,pos,endAt,format,bankVersion}=record;
+  if (![ids,order,picks,flags].every(a=>Array.isArray(a)&&a.length===180) ||
+      !Number.isInteger(pos)||pos<0||pos>=180||!Number.isSafeInteger(endAt)||endAt<=0 ||
+      !flags.every(x=>typeof x==='boolean') || new Set(order).size!==180 ||
+      !order.every(i=>Number.isInteger(i)&&i>=0&&i<180)) return null;
+  const legacy=format===undefined;
+  if(legacy ? ![undefined,'2.6.0','2.6.1','2.6.2'].includes(bankVersion) : format!==3) return null;
+  if (legacy && !ids.every(i=>Number.isInteger(i)&&i>=0&&i<legacySlots.length)) return null;
+  const codes=legacy?ids.map(i=>legacySlots[i].split(':')):null;
+  const resolved=ids.map((id,i)=>index.get(legacy?codes[i][0]:id));
+  if (new Set(resolved).size!==180 || resolved.includes(undefined)) return null;
+  const split={};
+  for(const i of resolved) {
+    const subject=slots[i].subject;
+    split[subject]=(split[subject]||0)+1;
+  }
+  if(split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40)return null;
+  const answers=[];
+  for(let i=0;i<180;i++) {
+    const p=picks[i], j=order[i], item=slots[resolved[j]];
+    if(p===null){answers.push(null);continue;}
+    if(legacy && (!Number.isInteger(p)||p<0||p>3)) return null;
+    // The old Integration prompt had three equivalent correct options.
+    if(legacy && bankVersion!=='2.6.2' && ids[j]===1412 && [0,2].includes(p)){
+      answers.push(item.a);continue;
+    }
+    const choice=item.choices.indexOf(legacy?'c'+codes[j][1][p]:p);
+    if(choice<0) return null;
+    answers.push(choice);
+  }
+  return {bankVersion:'2.7.0',ids:resolved,order,picks:answers,flags,pos,endAt};
+}
