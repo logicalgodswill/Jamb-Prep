@@ -81,7 +81,7 @@ let topicDone=safeRead(SYL_KEY,null);
 const allTopicKeys=Object.entries(syllabus).flatMap(([s,groups])=>groups.flatMap(([g,topics])=>topics.map(t=>`${s}::${g}::${t}`)));
 if(!topicDone){topicDone={};const old=safeRead('jamb350syllabusv1',{});Object.keys(old).forEach(k=>{const p=k.split('::');if(p.length===3)allTopicKeys.filter(n=>{const q=n.split('::');return q[0]===p[0]&&q[2]===p[2];}).forEach(n=>topicDone[n]=true);});saveChanges({[SYL_KEY]:topicDone});}
 const subjectKey=name=>name==='Use of English'?'English':name;
-function topicQuestionCount(subject,topic){return practiceBank.filter(q=>q.subject===subjectKey(subject)&&q.topic===topic).length;}
+function topicQuestionCount(subject,topic){return practicePools.get(subjectKey(subject)+'::'+topic)?.length||0;}
 function renderSyllabus(filter=''){
  const count=allTopicKeys.filter(k=>topicDone[k]).length;
  $('syllabusProgress').innerHTML=`<div><strong>${count}/${allTopicKeys.length}</strong><small>official topics marked studied</small></div><div class="syllabus-track"><span style="width:${count/allTopicKeys.length*100}%"></span></div>`;
@@ -229,6 +229,13 @@ for(const subject of SUBJECTS){
 }
 performance.measure('bank','bankStart');
 const practiceBank=examSlots.filter((_,i)=>!retiredSlots.has(i));
+const practicePools=new Map([['All',practiceBank]]);
+for(const q of practiceBank){
+  for(const key of [q.subject,q.subject+'::'+q.topic]){
+    if(!practicePools.has(key))practicePools.set(key,[]);
+    practicePools.get(key).push(q);
+  }
+}
 const eligibleIds=examSlots.map((_,i)=>i).filter(i=>!retiredSlots.has(i));
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
 (function checkBank(){try{
@@ -364,14 +371,17 @@ if(savedRun())$('startCbt').textContent='Resume CBT test';
 // Topic practice: subject + official-topic filters, weak-topic drill, results feed the analytics.
 // ---------------------------------------------------------------------------
 let practiceItems=[],practiceIndex=0,practiceScore=0,practiceAnswered=false,practiceLabel='';
-function fillTopicSelect(){const s=$('practiceSubject').value,sel=$('practiceTopic');const topics=[...new Set(practiceBank.filter(q=>s==='All'||q.subject===s).map(q=>q.topic))].sort();sel.innerHTML='<option value="All">All topics</option>'+topics.map(t=>`<option value="${encodeURIComponent(t)}">${t}</option>`).join('');sel.disabled=s==='All';}
-function startPractice(){const s=$('practiceSubject').value,t=s==='All'?'All':$('practiceTopic').value==='All'?'All':decodeURIComponent($('practiceTopic').value);practiceItems=shuffle(practiceBank.filter(q=>(s==='All'||q.subject===s)&&(t==='All'||q.topic===t)));practiceLabel=t==='All'?(s==='All'?'All subjects':s):t;practiceIndex=0;practiceScore=0;drawPractice();}
+function fillTopicSelect(){const s=$('practiceSubject').value,sel=$('practiceTopic');const topics=[...new Set((practicePools.get(s)||[]).map(q=>q.topic))].sort();sel.innerHTML='<option value="All">All topics</option>'+topics.map(t=>`<option value="${encodeURIComponent(t)}">${t}</option>`).join('');sel.disabled=s==='All';}
+function startPractice(){const s=$('practiceSubject').value,t=s==='All'?'All':$('practiceTopic').value==='All'?'All':decodeURIComponent($('practiceTopic').value);practiceItems=(practicePools.get(t==='All'?s:s+'::'+t)||[]).slice();practiceLabel=t==='All'?(s==='All'?'All subjects':s):t;practiceIndex=0;practiceScore=0;drawPractice();}
 function startDrill(subject,topic){$('practiceSubject').value=subject;fillTopicSelect();$('practiceTopic').value=encodeURIComponent(topic);document.querySelector('.nav-tab[data-tab="practice"]')?.click();startPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
 function weakestTopics(n=3){const an=loadAnalytics();return Object.entries(an.topics).filter(([,v])=>v.total>=2&&v.right<v.total).sort((a,b)=>(a[1].right/a[1].total)-(b[1].right/b[1].total)||b[1].total-a[1].total).slice(0,n).map(([k])=>k);}
-function startWeakDrill(){const weak=weakestTopics(3);if(!weak.length){alert('No weak topics yet. Finish a CBT test or some topic practice first, and your weakest topics will appear here.');return;}practiceItems=shuffle(practiceBank.filter(q=>weak.includes(q.subject+'::'+q.topic)));practiceLabel='Your weakest topics';practiceIndex=0;practiceScore=0;document.querySelector('.nav-tab[data-tab="practice"]')?.click();drawPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
+function startWeakDrill(){const weak=weakestTopics(3);if(!weak.length){alert('No weak topics yet. Finish a CBT test or some topic practice first, and your weakest topics will appear here.');return;}practiceItems=weak.flatMap(k=>practicePools.get(k)||[]);practiceLabel='Your weakest topics';practiceIndex=0;practiceScore=0;document.querySelector('.nav-tab[data-tab="practice"]')?.click();drawPractice();setTimeout(()=>$('practiceArea').scrollIntoView({behavior:'smooth',block:'start'}),350);}
 function drawPractice(){const area=$('practiceArea');area.hidden=false;
   if(!practiceItems.length){area.innerHTML='<p class="muted">No questions match this choice yet.</p>';return;}
   if(practiceIndex>=practiceItems.length){const pct=Math.round(practiceScore/practiceItems.length*100);area.innerHTML=`<h3>Practice session complete</h3><p>${practiceLabel}: you scored ${practiceScore}/${practiceItems.length} (${pct}%).</p><button class="primary" id="restartPractice">Practise again</button>`;$('restartPractice').onclick=()=>{practiceItems=shuffle(practiceItems);practiceIndex=0;practiceScore=0;drawPractice();};return;}
+  // Draw one step of a Fisher–Yates permutation only as the learner advances.
+  const next=practiceIndex+Math.floor(Math.random()*(practiceItems.length-practiceIndex));
+  [practiceItems[practiceIndex],practiceItems[next]]=[practiceItems[next],practiceItems[practiceIndex]];
   const q=practiceItems[practiceIndex];practiceAnswered=false;
   area.innerHTML=`<div class="lesson-meta">${q.subject.toUpperCase()} · ${q.topic.toUpperCase()} · QUESTION ${practiceIndex+1} OF ${practiceItems.length}</div>${passageHTML(q)}<h3>${q.q}</h3>${q.o.map((o,i)=>`<button class="quiz-option" data-pick="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join('')}<div id="practiceFeedback"></div><div class="lesson-actions"><button class="primary" id="practiceNext" hidden>Next question</button></div>`;
   area.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{if(practiceAnswered)return;practiceAnswered=true;const n=Number(b.dataset.pick),ok=n===q.a;if(ok)practiceScore++;const an=loadAnalytics();recordAnalytics(an,q,ok);saveChanges({[AN_KEY]:an});area.querySelectorAll('[data-pick]').forEach((x,i)=>{x.disabled=true;if(i===q.a)x.classList.add('correct');if(i===n&&!ok)x.classList.add('wrong');});$('practiceFeedback').className='feedback';$('practiceFeedback').textContent=(ok?'Correct. ':'Incorrect. ')+q.e;$('practiceNext').hidden=false;renderProgress();});

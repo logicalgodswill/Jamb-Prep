@@ -21,7 +21,10 @@ jobs:
         with:
           node-version: 20
       - name: Run source and content audit
-        run: node scripts/audit-content.cjs
+        run: |
+          node scripts/audit-content.cjs
+          node scripts/identities.cjs
+          node scripts/cache-manifest.cjs --check
 
   browser-regression:
     runs-on: ubuntu-latest
@@ -37,3 +40,6 @@ jobs:
           export CHROMIUM="$(command -v google-chrome || command -v chromium)"
           test -x "$CHROMIUM"
           python scripts/regression.py
+          python scripts/upgrades.py
+          python scripts/integrity.py
+          git diff --exit-code QUESTION-INTEGRITY.csv

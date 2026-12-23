@@ -20,14 +20,20 @@ class Handler(SimpleHTTPRequestHandler):
 
 def check_bank(page):
     # d2a2cc8 slot identities, including every answer index and passage.
-    slots = page.evaluate("examSlots.slice(0,6414).map(q=>[q.subject,q.topic,q.p,q.q,q.a])")
+    slots = page.evaluate('''legacySlots.slice(0,6414).map(code=>{
+        const [id,order]=code.split(':'), q=examSlots[slotIndex.get(id)];
+        return [q.subject,q.topic,q.p,q.q,order.indexOf(q.choices[q.a][1])];
+    })''')
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
     assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
     page.evaluate("""() => {
       const check = (ok,msg) => {if(!ok) throw Error(msg)};
       const identity = q => JSON.stringify([q.subject,q.p,q.q,q.o.slice().sort()]);
-      check(examSlots.every((q,i)=>q.id===legacySlots[i].split(':')[0] &&
-        q.choices.map(c=>c[1]).join('')===legacySlots[i].split(':')[1]),'legacy slot map');
+      check(legacySlots.every(code=>slotIndex.has(code.split(':')[0])),'legacy slot map');
+      check(examSlots.every(q=>new Set(q.choices).size===4 && itemID(q)===itemID({...q,o:q.o.slice().reverse()})),'option identities');
+      for(const [key,items] of practicePools){
+        if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
+      }
       const expected = {
         English:[28,158,856], Mathematics:[29,295,1723],
         Physics:[45,370,2626], Chemistry:[30,167,1213]
@@ -125,6 +131,16 @@ def check_browser(browser, url):
         p.wait_for_function("tab=>location.hash==='#'+tab",arg=tab)
     print('PASS cold offline launch, 18 cached assets, tabs, left/right swipe')
     p.evaluate("""() => {
+      $('practiceSubject').value='Mathematics';fillTopicSelect();
+      $('practiceTopic').value=encodeURIComponent('Integration');startPractice();
+      const seen=new Set();
+      while(practiceIndex<practiceItems.length){
+        const item=practiceItems[practiceIndex];
+        if(seen.has(item.id)||item.topic!=='Integration')throw Error('Practice repeated an item');
+        seen.add(item.id);practiceIndex++;drawPractice();
+      }
+      if(seen.size!==topicQuestionCount('Mathematics','Integration'))throw Error('Practice count mismatch');
+      $('practiceSubject').value='All';fillTopicSelect();
       $('dailyGoal').value='180'; $('dailyGoal').dispatchEvent(new Event('change'));
       document.querySelector('input[data-topic]').click();
       startPractice(); document.querySelector('[data-pick]').click();
