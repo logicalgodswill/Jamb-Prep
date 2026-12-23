@@ -15,7 +15,7 @@ The current interface includes:
 
 ## Study-first checkpoint
 
-The current development build has an automated source-audit pass and an existing set of lessons, practice questions and CBT tools. See [STUDY-FIRST-CHECKPOINT.md](STUDY-FIRST-CHECKPOINT.md) for the verified inventory, limitations and the next Android smoke-test steps. Study access and real-device verification take priority over further low-impact expansion.
+See [development progress](DEVELOPMENT-PROGRESS.md) for the current inventory, local test results, publishing restrictions and next task. The [2.6.1 checkpoint](STUDY-FIRST-CHECKPOINT.md) is historical. Check Pages automation before pushing. Updating the draft PR branch has triggered automatic publication.
 
 ## Important academic limitations
 - The 180-question CBT is a practice simulation, not an official JAMB paper.
