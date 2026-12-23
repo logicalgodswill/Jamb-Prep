@@ -69,8 +69,7 @@ expandedCourses.English.push(
 let activeSubject=null,activeCourse=null;
 if(typeof LESSONS_MATHS!=='undefined')expandedCourses.Mathematics.push(...LESSONS_MATHS);
 if(typeof LESSONS_PHYSICS!=='undefined')expandedCourses.Physics.push(...LESSONS_PHYSICS);
-if(typeof LESSONS_CHEMISTRY!=='undefined')expandedCourses.Chemistry.push(...LESSONS_CHEMISTRY);
-if(typeof LESSONS_ENGLISH!=='undefined')expandedCourses.English.push(...LESSONS_ENGLISH);
+if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSONS_CHEM_ENG.English);expandedCourses.Chemistry.push(...LESSONS_CHEM_ENG.Chemistry);}
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
 function openSubject(name){activeSubject=name;const list=[courses[name],...(expandedCourses[name]||[])];const panel=$('learningPanel');panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · LEARNING PATH</div><h3>Choose a lesson</h3><p class="muted">Start with the foundation, then continue through the additional topic lessons. Your progress stays on this device.</p><div class="lesson-actions" style="display:grid;grid-template-columns:1fr;">${list.map((c,i)=>`<button class="secondary" data-lesson="${i}" style="text-align:left">${i+1}. ${c.title}<br><small>${c.duration}</small></button>`).join('')}</div><button class="text-btn" id="closeLesson">Close</button>`;panel.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>openCourse(name,Number(b.dataset.lesson)));$('closeLesson').onclick=()=>{panel.hidden=true;};panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
@@ -184,11 +183,32 @@ function buildBank(){
   return out;
 }
 const CURATED=buildBank();let questionBank=CURATED;
-// Practice-only extras (more.js): never used in the 180-question CBT.
+// Supplementary questions may also enter the adapted CBT.
 const EXTRA_BANK=[];let _xs=1000;Object.entries(MORE_ITEMS).forEach(([subject,items])=>items.forEach(([t,q,c,w,e,p])=>{const it=makeItem(subject,t,q,c,w,e,++_xs);if(p)it.p=p;EXTRA_BANK.push(it);}));
 const GENERATED=[].concat(typeof buildGeneratedMaths==='function'?buildGeneratedMaths(60):[],typeof buildGeneratedPhysics==='function'?buildGeneratedPhysics(60):[],typeof buildGeneratedChemistry==='function'?buildGeneratedChemistry(60):[],typeof buildGeneratedEnglish==='function'?buildGeneratedEnglish(60):[]).map((g,i)=>{const it=makeItem(g.subject,g.topic,g.q,g.c,g.w,g.e,5000+i);if(g.p)it.p=g.p;return it;});
-const practiceBank=CURATED.concat(EXTRA_BANK,GENERATED);
-const practiceIndexOf=new Map(practiceBank.map((q,i)=>[q,i]));
+// Reuse the checked lesson questions in topic practice as well as inside
+// lessons. Append reconciled questions after every original slot.
+const LESSON_BANK=[];let _ls=8000;
+const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
+for(const appended of [false,true]) for(const subject of SUBJECTS){
+  for(const lesson of (expandedCourses[subject]||[])){
+    if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
+    for(const q of lesson.questions){
+      if(Boolean(q?.reconciled)!==appended)continue;
+      if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
+      const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
+      if(existingPracticeStems.has(stemKey))continue;
+      existingPracticeStems.add(stemKey);
+      const correct=q.o[q.a],wrong=q.o.filter((_,i)=>i!==q.a);
+      LESSON_BANK.push(makeItem(subject,lesson.topic,q.q,correct,wrong,q.e,++_ls));
+    }
+  }
+}
+// Persisted CBT ids address this append-only array, including retired slots.
+const examSlots=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK);
+const retiredSlots=new Set([2738,2856,2857,3087,3165,3665,3723]);
+const practiceBank=examSlots.filter((_,i)=>!retiredSlots.has(i));
+const eligibleIds=examSlots.map((_,i)=>i).filter(i=>!retiredSlots.has(i));
 const expectedSplit={English:60,Mathematics:40,Physics:40,Chemistry:40};
 (function checkBank(){try{
   for(const [s,n] of Object.entries(expectedSplit)){const got=questionBank.filter(q=>q.subject===s).length;if(got!==n)console.warn('Question-bank split mismatch for',s,got,'expected',n);}
@@ -200,7 +220,7 @@ function recordAnalytics(an,q,ok){const a=an.subjects[q.subject]||(an.subjects[q
 const loadAnalytics=()=>safeRead(AN_KEY,{subjects:{},topics:{}});
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
-function passageHTML(item){if(!item.p)return '';let p=esc(item.p);const m=/gap \[(\d+)\]/.exec(item.q);if(m)p=p.replace(`[${m[1]}]`,`<mark>[${m[1]}]</mark>`);return `<div class="passage"><small>${item.g==='cloze'?'CLOZE PASSAGE':'READ THE PASSAGE'}</small><p>${p}</p></div>`;}
+function passageHTML(item){if(!item.p)return '';let p=esc(item.p);const m=/gap \[(\d+)\]/.exec(item.q);if(m)p=p.replace(`[${m[1]}]`,`<mark>[${m[1]}]</mark>`);return `<div class="passage"><small>${item.topic==='Cloze test'?'CLOZE PASSAGE':'READ THE PASSAGE'}</small><p>${p}</p></div>`;}
 
 // ---------------------------------------------------------------------------
 // Full CBT simulation: 120 minutes, subject sections, resumable, timestamp-based clock,
@@ -208,38 +228,95 @@ function passageHTML(item){if(!item.p)return '';let p=esc(item.p);const m=/gap \
 // ---------------------------------------------------------------------------
 const clockText=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`;
 let run=null,clock=null,finished=false,showAllReview=false;
-function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;const gk=q.g||q.p;if(gk){if(!groups[gk]){groups[gk]=[];blocks.push(groups[gk]);}groups[gk].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
+function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;if(q.p){const key=q.p;if(!groups[key]){groups[key]=[];blocks.push(groups[key]);}groups[key].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
 const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}};
-function savedRun(){const r=safeRead(RUN_KEY,null);return r&&Array.isArray(r.ids)&&Array.isArray(r.order)&&r.order.length===r.ids.length&&r.ids.every(i=>practiceBank[i])&&Array.isArray(r.picks)&&r.picks.length===r.ids.length&&typeof r.endAt==='number'?r:null;}
+function savedRun(){
+ const r=safeRead(RUN_KEY,null);
+ if(!r||!Array.isArray(r.ids)||!Array.isArray(r.order)||!Array.isArray(r.picks)||!Array.isArray(r.flags))return null;
+ const n=r.ids.length;
+ if(n!==180||r.order.length!==n||r.picks.length!==n||r.flags.length!==n||
+    !Number.isInteger(r.pos)||r.pos<0||r.pos>=n||!Number.isFinite(r.endAt))return null;
+ if(!r.ids.every(i=>Number.isInteger(i)&&i>=0&&i<examSlots.length))return null;
+ if(new Set(r.ids).size!==n||!r.order.every(i=>Number.isInteger(i)&&i>=0&&i<n)||
+    new Set(r.order).size!==n)return null;
+ if(!r.picks.every(x=>x===null||(Number.isInteger(x)&&x>=0&&x<4))||
+    !r.flags.every(x=>typeof x==='boolean'))return null;
+ const split={};r.ids.forEach(i=>{const s=examSlots[i].subject;split[s]=(split[s]||0)+1;});
+ if(split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40)return null;
+ // In 2.6.0/1, slots A, C and D of question 1412 were all y = 2x².
+ // Preserve credit when restoring a choice made before the template repair.
+ if (!r.bankVersion) {
+   const pos = r.order.indexOf(r.ids.indexOf(1412));
+   if (pos >= 0 && [0,2].includes(r.picks[pos])) r.picks[pos] = examSlots[1412].a;
+   r.bankVersion = '2.6.2';
+ }
+ return r;
+}
 const qAt=pos=>questionBank[run.order[pos]];
 const sectionPositions=s=>{const r=[];run.order.forEach((qi,pos)=>{if(questionBank[qi].subject===s)r.push(pos);});return r;};
 function openCbt(){$('startCbt').hidden=true;$('cbtArea').hidden=false;finished=false;clearInterval(clock);clock=setInterval(tick,500);drawTest();$('cbtArea').scrollIntoView({behavior:'smooth',block:'start'});}
-// Every CBT draws a fresh paper: English follows the fixed official-structure set; Mathematics, Physics and Chemistry
-// are sampled topic by topic (one from each topic in turn, then repeat) from the whole practice pool.
-function sampleEnglishIds(){
-  const eng=[];practiceBank.forEach((q,i)=>{if(q.subject==='English')eng.push(i);});
-  const used=new Set(),out=[];
-  const byTopic=t=>eng.filter(i=>practiceBank[i].topic===t&&!practiceBank[i].p&&!used.has(i));
-  const add=list=>list.forEach(i=>{if(!used.has(i)){used.add(i);out.push(i);}});
-  const take=(topics,n)=>{const pool=[].concat(...[].concat(topics).map(byTopic));add(shuffle(pool).slice(0,n));};
-  const groups={};eng.forEach(i=>{const q=practiceBank[i];if(q.p){const k=(q.topic==='Cloze test'?'C|':'P|')+q.p;(groups[k]=groups[k]||[]).push(i);}});
-  const pick=(pre,min,n)=>{const ks=Object.keys(groups).filter(k=>k.startsWith(pre)&&groups[k].length>=min);if(ks.length)add(groups[shuffle(ks)[0]].slice(0,n));};
-  pick('P|',5,5);pick('C|',10,10);
-  take('Synonyms',5);take('Antonyms',5);take('Sentence interpretation',5);
-  take('Concord (agreement)',3);take('Mood, tense, aspect and number',2);take('Degree and question tags',2);take('Word classes and their functions',1);take('Clause and sentence patterns',1);take('Mechanics: spelling and punctuation',1);
-  ['Vowels (monophthongs, diphthongs, triphthongs)','Consonants and consonant clusters','Rhymes and homophones','Word stress','Emphatic stress'].forEach(t=>take(t,2));
-  take('Ordinary, figurative and idiomatic usage',6);take('Sentence interpretation',4);
-  if(out.length<60)add(shuffle(eng.filter(i=>!used.has(i)&&!practiceBank[i].p)).slice(0,60-out.length));
-  return out.slice(0,60);
+// Index eligible pools once. Passage questions travel as ordered blocks.
+const englishGroups = new Map(), englishTopics = new Map();
+const scienceTopics = {Mathematics:{}, Physics:{}, Chemistry:{}};
+for (const id of eligibleIds) {
+  const {subject,topic,p} = examSlots[id];
+  if (subject !== 'English') {
+    (scienceTopics[subject][topic] ||= []).push(id);
+  } else if (topic !== 'Approved reading text') {
+    const pool = p ? englishGroups : englishTopics;
+    const key = p || topic;
+    if (!pool.has(key)) pool.set(key, []);
+    pool.get(key).push(id);
+  }
 }
+
+function sampleEnglishIds() {
+  const ids = [];
+  for (const size of [5,10]) {
+    const blocks = [...englishGroups.values()].filter(block =>
+      block.length === size && block.every(i => (examSlots[i].topic === 'Cloze test') === (size === 10)));
+    if (!blocks.length) return [];
+    ids.push(...shuffle(blocks)[0]);
+  }
+  // Main's adapted blueprint replaces the ten external novel slots with
+  // six idiom/usage questions and four additional interpretation questions.
+  const quotas = {
+    'Synonyms':5, 'Antonyms':5, 'Sentence interpretation':9,
+    'Concord (agreement)':3, 'Mood, tense, aspect and number':2,
+    'Degree and question tags':2, 'Word classes and their functions':1,
+    'Clause and sentence patterns':1, 'Mechanics: spelling and punctuation':1,
+    'Vowels (monophthongs, diphthongs, triphthongs)':2,
+    'Consonants and consonant clusters':2, 'Rhymes and homophones':2,
+    'Word stress':2, 'Emphatic stress':2,
+    'Ordinary, figurative and idiomatic usage':6
+  };
+  for (const [topic,count] of Object.entries(quotas)) {
+    const pool = englishTopics.get(topic) || [];
+    if (pool.length < count) return [];
+    ids.push(...shuffle(pool.slice()).slice(0,count));
+  }
+  return ids;
+}
+
 function sampleTestIds(){const ids=sampleEnglishIds();
-  ['Mathematics','Physics','Chemistry'].forEach(s=>{const by={};practiceBank.forEach((q,i)=>{if(q.subject===s)(by[q.topic]=by[q.topic]||[]).push(i);});
+  ['Mathematics','Physics','Chemistry'].forEach(s=>{const by=scienceTopics[s];
     const queues=shuffle(Object.keys(by)).map(t=>shuffle(by[t].slice())),chosen=[];let guard=0;
     while(chosen.length<40&&guard++<200){for(const qu of queues){if(chosen.length>=40)break;if(qu.length)chosen.push(qu.shift());}}
     ids.push(...chosen);});
   return ids;}
-function startNewRun(){const ids=sampleTestIds();questionBank=ids.map(i=>practiceBank[i]);const n=questionBank.length;run={ids,order:makeOrder(),picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();}
-function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>practiceBank[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
+function startNewRun(){
+ const ids=sampleTestIds();
+ const counts={};ids.forEach(i=>{const q=examSlots[i];if(q)counts[q.subject]=(counts[q.subject]||0)+1;});
+ if(ids.length!==180||counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40||new Set(ids).size!==180){
+  alert('The question bank could not produce a complete 180-question paper. Please update the app online and try again.');return;
+ }
+ questionBank=ids.map(i=>examSlots[i]);const n=questionBank.length,order=makeOrder();
+ if(order.length!==n||new Set(order).size!==n||!order.every(i=>Number.isInteger(i)&&i>=0&&i<n)){
+  alert('The test order could not be prepared safely. Please reload the app and try again.');return;
+ }
+ run={bankVersion:'2.6.2',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
+}
+function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}
 function drawTest(){if(finished||!run)return;
   const item=qAt(run.pos),range=sectionPositions(item.subject),local=range.indexOf(run.pos)+1,left=Math.max(0,Math.round((run.endAt-Date.now())/1000));
@@ -326,11 +403,11 @@ renderProgress();
 
 
 // Navigation: explicit tab clicks and swipe gestures use the same page activation path.
-(()=>{const keys=['home','learn','practice','progress'],viewport=$('tabViewport'),track=$('tabTrack');let current=0,touchX=0,touchY=0,tracking=false;function paint(){track.style.transform=`translate3d(${-current*25}%,0,0)`;document.querySelectorAll('.nav-tab').forEach((b,i)=>{const active=i===current;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false');});}function activate(index,hash=true){current=Math.max(0,Math.min(3,index));paint();if(hash)history.replaceState(null,'','#'+keys[current]);}document.querySelectorAll('.nav-tab').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.tab))));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.go))));viewport.addEventListener('touchstart',e=>{if(e.touches.length!==1)return;touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;tracking=true;},{passive:true});viewport.addEventListener('touchend',e=>{if(!tracking)return;tracking=false;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));},{passive:true});document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);});addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));if(i>=0)activate(i,false);});const initial=keys.indexOf(location.hash.slice(1));activate(initial<0?0:initial,false);})();
+(()=>{const keys=['home','learn','practice','progress'],viewport=$('tabViewport'),track=$('tabTrack');let current=0,touchX=0,touchY=0,tracking=false;function paint(){track.style.transform=`translate3d(${-current*25}%,0,0)`;document.querySelectorAll('.nav-tab').forEach((b,i)=>{const active=i===current;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false');});}function activate(index,hash=true){current=Math.max(0,Math.min(3,index));paint();if(hash)history.replaceState(null,'','#'+keys[current]);}document.querySelectorAll('.nav-tab').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.tab))));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.go))));viewport.addEventListener('touchstart',e=>{tracking=false;if(e.touches.length!==1)return;touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;tracking=true;},{passive:true});viewport.addEventListener('touchcancel',()=>{tracking=false;},{passive:true});viewport.addEventListener('touchend',e=>{if(!tracking||!e.changedTouches.length)return;tracking=false;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));},{passive:true});document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);});addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));if(i>=0)activate(i,false);});const initial=keys.indexOf(location.hash.slice(1));activate(initial<0?0:initial,false);})();
 
 // Export/import keeps progress portable when changing browser or device.
 const BACKUP_KEYS=['jamb350v2','jamb350cbt-v15','jamb350syllabusv2','jamb350analytics-v3','jamb350syllabusv1','jamb350analytics-v2'];
-function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.1.0',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.6.2',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $('exportProgress')?.addEventListener('click',downloadBackup);
 $('importProgress')?.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const backup=JSON.parse(await file.text());if(backup.app!=='JAMB-350+'||!backup.keys||typeof backup.keys!=='object')throw new Error('This is not a JAMB 350+ backup file.');for(const key of BACKUP_KEYS){const v=backup.keys[key];if(typeof v==='string'){JSON.parse(v);localStorage.setItem(key,v);}}alert('Progress restored. The app will reload.');location.reload();}catch(err){alert('Could not restore backup: '+err.message);}finally{e.target.value='';}});
 

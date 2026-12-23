@@ -199,7 +199,14 @@ const GEN_MATHS={
  r=>{const n=r.int(1,3),lo=r.int(0,2),hi=lo+r.int(1,3),m=r.int(1,3),a=(n+1)*m;const F=x=>m*x**(n+1);const v=F(hi)-F(lo);return [`Evaluate the integral of ${a}x^${n} from x = ${lo} to x = ${hi}.`,String(v),W(v,[F(hi)+F(lo),a*(hi**n-lo**n),v+m,F(hi)].map(String),String),`The antiderivative is ${m}x^${n+1}; ${F(hi)} − ${F(lo)} = ${v}.`];},
  r=>{const k=r.int(1,4),n=r.pick([1,2]),b=r.int(1,4);const F=x=>k*x**(n+1)/(n+1)*(n===1?1:1);const v=n===1?k*b*b/2:k*b**3/3;if(!Number.isInteger(v))return null;return [`Find the area under the curve y = ${k}${n===1?'x':'x²'} from x = 0 to x = ${b}.`,String(v),W(v,[k*b**n,v*2,k*b*b].map(String),String),`Area = ∫ from 0 to ${b} = ${v}.`];},
  r=>{const a=r.int(2,9),f=r.pick(['cos','sin']);const ans=f==='cos'?`${a}sin x + c`:`−${a}cos x + c`;const w=f==='cos'?[`−${a}sin x + c`,`${a}cos x + c`,`sin x + c`]:[`${a}cos x + c`,`−${a}sin x + c`,`cos x + c`];return [`Find ∫ ${a}${f} x dx.`,ans,w,`∫${f} x dx = ${f==='cos'?'sin x':'−cos x'}, multiplied by ${a}.`];},
- r=>{const m=r.int(1,4),x1=r.int(1,3),y1=r.int(2,9);const c=y1-m*x1*x1;return [`dy/dx = ${2*m}x and the curve passes through (${x1}, ${y1}). Find y.`,`y = ${m===1?'':m}x² ${c<0?'−':'+'} ${Math.abs(c)}`.replace('+ 0','').replace('− 0',''),[`y = ${m}x² ${c<0?'+':'−'} ${Math.abs(c)}`,`y = ${2*m}x² ${c<0?'−':'+'} ${Math.abs(c)}`,`y = ${m}x²`].filter(s=>s.trim()!==`y = ${m===1?'':m}x² ${c<0?'−':'+'} ${Math.abs(c)}`.trim()),`y = ${m}x² + c; substituting (${x1}, ${y1}) gives c = ${c}.`];},
+ r=>{
+   const m=r.int(1,4), x1=r.int(1,3), y1=r.int(2,9), c=y1-m*x1*x1;
+   // Construct distinct (quadratic coefficient, constant) pairs before formatting.
+   const curve=(a,b)=>'y = '+(a===1?'':a)+'x²'+(b===0?'':' '+(b<0?'−':'+')+' '+Math.abs(b));
+   const wrong=[curve(m,c===0?1:-c),curve(2*m,c),curve(m,c===0?-1:0)];
+   return [`dy/dx = ${2*m}x and the curve passes through (${x1}, ${y1}). Find y.`,
+     curve(m,c),wrong,`Integrate to get ${curve(m,0)} + C. At (${x1}, ${y1}), C = ${y1} − ${m} × ${x1}² = ${c}. Thus ${curve(m,c)}.`];
+ },
  r=>{const a=r.int(1,4),hi=r.int(1,3);const v=a*(hi**2+hi);return [`Evaluate the integral of (${2*a}x + ${a}) dx from 0 to ${hi}.`,String(v),W(v,[a*hi*hi,v+a,2*v].map(String),String),`[${a}x² + ${a}x] from 0 to ${hi} = ${v}.`];}
 ],
 'Representation of data':[

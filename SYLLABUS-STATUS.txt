@@ -1,19 +1,693 @@
-SYLLABUS SOURCE AND VERIFICATION STATUS (v2.1.0)
+SYLLABUS SOURCE AND VERIFICATION STATUS
+App build under audit: 2.6.1
+Verification date: 21 December 2026
 
-Official source of truth: JAMB IBASS  https://ibass.jamb.gov.ng/e-syllabus
+OFFICIAL SOURCE OF TRUTH
+JAMB Integrated Brochure and Syllabus System (IBASS):
+https://ibass.jamb.gov.ng/e-syllabus
 
-The 109-topic roadmap in this release follows the topic structure of the four official
-UTME syllabus documents: Use of English, Mathematics, Physics and Chemistry (the
-Chemistry document lists the current recommended texts, including 2023-2024 editions).
-All four were read for this build, so the earlier "Mathematics and Chemistry not audited" gap is closed.
+Current official syllabus documents located during this audit:
+- Use of English:
+  https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf
+- Chemistry:
+  https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf
+- Physics:
+  https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+- Mathematics:
+  https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf
 
-- Use of English: 3 sections (Comprehension, Lexis and Structure, Oral Forms), 60 questions.
-- Mathematics: 5 sections, 23 topics.
-- Physics: 39 topics.
-- Chemistry: 17 official topics, split into 24 study topics (organic chemistry and a few others are subdivided).
+ROADMAP INVENTORY IN THE APP
+- Use of English: 3 sections and 23 roadmap entries.
+- Mathematics: 5 sections and 23 roadmap entries.
+- Physics: 5 grouped sections and 39 roadmap entries.
+- Chemistry: 5 grouped sections and 24 study entries. The official Chemistry syllabus is numbered by broader topics; some app entries split a broader topic into smaller study units.
+- Total app roadmap entries: 109.
 
-Limits: the roadmap lists topics, not every line-by-line objective. The English "approved reading text"
-(10 questions) depends on the JAMB-prescribed novel, which this app does not contain.
-Questions are original practice items, not past or official questions. Recheck IBASS for revisions.
+USE OF ENGLISH EXAMINATION STRUCTURE
+The current official Use of English PDF describes 60 questions:
+- One comprehension passage: 5 questions.
+- One cloze passage: 10 questions.
+- Approved reading text: 10 questions.
+- Sentence interpretation: 5; antonyms: 5; synonyms: 5; basic grammar: 10.
+- Oral forms: 10 (2 each on vowels, consonants, rhymes, word stress and emphatic stress).
 
-Coverage (v2.6.0): all 109 roadmap topics have a lesson. The English Approved Reading Text has a study-method lesson but no novel-specific questions.
+IMPORTANT COVERAGE LIMITATIONS
+- The 109 entries are roadmap headings, not a verified line-by-line transcription of every official syllabus objective.
+- The app currently has 24 foundation/bridge lessons, 23 dedicated Mathematics topic lessons, 39 Physics topic lessons, 22 English topic lessons and 24 Chemistry topic lessons (132 guided lessons total). English and Chemistry coverage remains partial, and all four subjects still require objective-by-objective mapping and review.
+- A topic heading or a question tag does not prove that all objectives under that topic have been taught or assessed.
+- Per the user's instruction, the app intentionally contains no questions based on the prescribed reading text (the novel). Candidates should study the current JAMB-prescribed novel independently. The CBT's English practice set uses other English skills instead, so its 60-question distribution is a practice allocation, not a claim to reproduce every official component.
+- The app's 180-question CBT is a practice simulation. Its questions are original practice items, not authenticated JAMB past questions or official questions.
+- Question-bank structure and generated question counts do not establish academic accuracy. Calculations, answer keys, explanations, distractors and syllabus alignment still require subject-by-subject review.
+- The English question distribution shown in the app should be labelled transparently: 60 practice questions with no prescribed-novel questions. Do not claim it exactly reproduces the official English paper distribution.
+
+RELEASE GATE
+Do not describe the app as complete or syllabus-comprehensive until:
+1. Every official syllabus objective has been mapped to a lesson and assessment item.
+2. English and Chemistry teaching coverage has been expanded and checked.
+3. Authored and generated question answers and explanations have been academically reviewed.
+4. CBT regression tests and real Android browser/PWA tests have passed.
+
+Recheck IBASS for amendments before each examination cycle. This document records the source review performed on the date above; it is not a JAMB endorsement.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.3)
+- Added six English topic lessons: comprehension passage analysis, synthesis/summary, word classes, spelling and punctuation, consonants/clusters, and word stress.
+- Added seven Chemistry topic lessons: atomic structure/isotopes, nuclear chemistry, air, water, solubility/solutions/colloids, environmental pollution, and acids/bases/salts.
+- Current dedicated topic-lesson counts: Mathematics 23, Physics 39, English 22, Chemistry 24; plus 24 foundation/bridge lessons = 132 guided lessons.
+- The new lessons include worked examples and three in-lesson checks each. These checks are not counted as part of the proposed 40–100 question-per-topic mastery bank.
+- Official source review confirmed the current IBASS English, Chemistry and Physics PDF URLs listed above. The IBASS portal is a JavaScript application and the current Mathematics PDF could not be independently verified in this pass; Mathematics is explicitly still pending rather than assumed current.
+- The official English PDF now located through IBASS identifies comprehension, lexis/structure and oral forms objectives. The prescribed reading-text objective remains deliberately excluded from in-app assessment at the user's request and must be recorded as external self-study.
+- This expansion improves lesson breadth but does not establish complete coverage of all detailed objectives or verified academic correctness. The question-bank expansion and answer-key audit remain outstanding.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.4)
+- Added dedicated English lessons for synonyms, antonyms, sentence interpretation, and degree/question tags. The English lesson inventory is now 15.
+- Total guided lessons: 113 (24 foundation/bridge, 23 Mathematics, 39 Physics, 15 English, 12 Chemistry).
+- The new lessons have worked examples and three checks each. This is still not a complete official-objective map or the proposed 40–100 quality-reviewed questions per topic.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.5)
+- Added the remaining 12 Chemistry topic lessons: redox, electrolysis, energy changes, reaction rates, equilibrium, non-metals, metals, organic nomenclature/hydrocarbons, oxygen-containing organic compounds, esters/soaps/amines, biomolecules/polymers, and chemistry in industry.
+- Chemistry now has 24 dedicated topic lessons matching the 24 app roadmap entries. This is topic-heading coverage only; each detailed official objective still requires explicit mapping and academic review.
+- Total guided lessons: 125 (24 foundation/bridge, 23 Mathematics, 39 Physics, 15 English, 24 Chemistry).
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.4.6)
+- Added seven English lessons: main points/topic sentences, implied meaning/inference, words/phrases/clauses/idioms in context, writer intention/mood/attitude, cloze strategy, rhymes/homophones, and emphatic stress.
+- English now has 22 dedicated topic lessons. The approved reading-text/novel item remains deliberately excluded from in-app assessment and is recorded as candidate self-study.
+- The source audit now requires an exact lesson-topic mapping for every roadmap heading, with only the approved reading text exempted. This is topic-heading coverage, not a substitute for the full detailed objective-to-question matrix.
+- Total guided lessons: 132 (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry).
+
+
+PWA CACHE HARDENING — BUILD 2.4.7
+- Service-worker installation now uses cache.addAll(CORE) and activates the new worker only after every core asset has been fetched and cached. A partial offline cache no longer silently activates as a valid release; if installation fails, the previous active worker remains in place.
+- This behaviour is verified structurally in CI. Actual first-install/offline-relaunch testing in Android Chrome is still required.
+
+
+OBJECTIVE-LEVEL TRACEABILITY UPDATE
+- ENGLISH-OBJECTIVE-MAP.md now maps the official Use of English general capabilities and all published section objectives to lessons and assessment routes.
+- Approved reading text is marked external self-study by design. This is the only explicit exception in the English topic coverage gate.
+- Detailed objective-to-lesson-to-question maps for Mathematics, Physics and Chemistry remain outstanding; do not describe the whole app as fully syllabus-complete yet.
+
+
+TOPIC-HEADING AUDIT RESULT
+- Automated CI run 123 passed with zero warnings/errors: English 22/22 in-app roadmap headings (approved reading text intentionally external), Mathematics 23/23, Physics 39/39, Chemistry 24/24. Total 108 mapped topic headings plus one explicit novel self-study exception.
+- This does not yet prove complete coverage of every detailed IBASS objective or academic validity of every question answer/explanation.
+- English objective mapping is documented in ENGLISH-OBJECTIVE-MAP.md. Mathematics, Physics and Chemistry still need detailed objective matrices.
+- Question-bank target remains incomplete: 40–100 distinct quality-reviewed items per topic with tiered difficulty is not yet achieved.
+
+
+TOPIC PRACTICE EXPANSION — BUILD 2.4.8
+- Added each dedicated topic lesson's in-lesson checks to the broader topic practice bank. These items are not inserted into the fixed 180-question CBT paper.
+- This makes lesson checks available for repeat practice and increases the practice bank's coverage for English and Chemistry topic headings. It does not meet the 40–100 quality-reviewed questions-per-topic target.
+- Automated source audit now checks that the lesson-check bank is assembled into topic practice.
+
+- Topic lesson checks are deduplicated against existing practice questions by subject, topic and normalized stem before they are added.
+
+
+PHYSICS OBJECTIVE INVENTORY — 21 DECEMBER 2026
+- Added `PHYSICS-OBJECTIVE-MAP.md` based on the current IBASS Physics PDF. It lists all 39 numbered Physics topics and condenses the official content/objective areas alongside each matching app lesson.
+- All 39 Physics lesson topic labels match the 39 numbered syllabus topics, with two in-lesson checks per lesson. This is topic traceability only; detailed objective-level content validation and academic answer-key review remain outstanding.
+- Physics PDF: https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf
+
+
+MATHEMATICS SOURCE UPDATE — 21 DECEMBER 2026
+- Located the current Mathematics syllabus PDF URL on the official IBASS domain: https://ibass.jamb.gov.ng/static/media/Mathematics.c0621f4b8b674e75fd05.pdf
+- The direct document endpoint returned the IBASS JavaScript shell to the available text reader, so its pages have not yet been visually verified in this workflow. The topic inventory was cross-checked against current independent transcriptions that cite this exact IBASS PDF; these are secondary aids, not official sources.
+- Added `MATHEMATICS-OBJECTIVE-MAP.md` with all 23 roadmap topics, matching lesson labels and a detailed validation checklist. This is topic-level traceability, not proof that each detailed objective has been taught and assessed.
+- Before release, visually inspect the official PDF itself and audit every individual objective against lesson text, worked examples and questions.
+
+
+CHEMISTRY OBJECTIVE INVENTORY — 21 DECEMBER 2026
+- Reviewed the current official IBASS Chemistry PDF and added `CHEMISTRY-OBJECTIVE-MAP.md`.
+- The official syllabus has 17 broad numbered topics; the app uses 24 smaller Chemistry lesson units, including deliberate subdivisions. The map records the 17 official areas and their app lesson routes.
+- This is an inventory/traceability aid, not completed detailed objective validation. Every individual objective still requires a covered/partial/missing verdict against lesson content, worked examples and assessment items, plus answer-key review.
+- Official PDF: https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf
+
+
+MATHEMATICS QUESTION EXPANSION — BUILD 2.5.0
+- Added 22 original topic-tagged questions across 11 Mathematics topics that previously had only one or very few authored checks: Sets, Variation, Inequalities, Binary Operations, Loci, Coordinate Geometry, Application of Differentiation, Integration, Representation of Data, Measures of Dispersion, and Permutation/Combination.
+- Mathematics lessons now contain 3–5 checks depending on topic; the overall lesson-check inventory rises from 285 to 307, subject to CI verification.
+- These additions are a first targeted expansion, not the planned 40–100 distinct, academically reviewed questions per topic. The new items still require expert content review and full syllabus-objective mapping.
+- App version, visible footer, backup metadata and service-worker cache were advanced to 2.5.0; audit minimum raised to 300 lesson checks.
+
+
+PHYSICS QUESTION EXPANSION — BUILD 2.5.1
+- Added one new original application question to each of the 39 Physics topic lessons, taking Physics lesson checks from 78 to 117.
+- Across all four subjects, dedicated lesson checks rise from 307 to 346. The audit threshold is raised to 340.
+- These are additional reinforcement questions, not 40–100-question mastery banks. Correct-answer review, full objective-level mapping and more questions per topic remain outstanding.
+
+
+QUESTION EXPANSION — BUILD 2.5.4
+- Chemistry: added two original practice checks to each of 24 Chemistry topic lessons; each now has six checks (144 total across Chemistry lessons).
+- Total dedicated lesson checks across all four subjects: 440 (subject to final CI verification).
+- Audit gate now requires at least six checks in each Chemistry lesson and four in each English lesson, plus at least 440 total dedicated lesson checks.
+- These remain starter lesson checks, not the requested 40–100-question-per-topic banks. Objective-level syllabus validation and academic review remain mandatory.
+
+
+USE OF ENGLISH QUESTION EXPANSION — BUILD 2.5.5
+- Added 44 original skill-focused English questions: two to each of 22 English topic lessons. English now has six in-lesson checks per topic (132 total).
+- Across all four subjects, dedicated lesson checks now total 523: Mathematics 91, Physics 117, English 132, Chemistry 144.
+- Automated source audit now requires at least six checks in each English and Chemistry lesson, at least 132 English checks, 144 Chemistry checks, and 523 overall.
+- This is still below the user's requested 40–100 questions per topic. It is a staged expansion, not a claim of a complete mastery bank. Academic answer-key review and detailed objective verification remain outstanding.
+
+
+CONTENT UPDATE — BUILD 2.5.6
+- Added one additional original Physics practice question to each of the 39 Physics topic lessons. Physics lesson checks increased from 117 to 156 (four per topic).
+- Dedicated lesson-check total increased from 484 to 523 across Mathematics (114), Physics (195), English (132) and Chemistry (144).
+- Structural validation confirms four distinct options, valid answer indices and non-empty explanations for all 156 Physics lesson checks. This is not a full academic review of every key or explanation.
+- The 40–100-question-per-topic mastery-bank target remains outstanding; current checks are a starter layer, not completion of that target.
+
+PHYSICS CONTENT UPDATE — BUILD 2.5.8
+- Added one new original question to each of the 39 Physics lessons, increasing Physics lesson checks from 156 to 195 (five per topic).
+- Physics additions cover measurement, vectors, projectiles, gravitation, equilibrium, work graphs, friction, machines, elasticity, pressure, floatation, temperature, expansion, gas laws, calorimetry, phase change, humidity, kinetic theory, heat transfer, waves, echoes, sound intensity, refraction, mirror rotation, total internal reflection, lens magnification/power, dispersion, electrostatics, capacitance, internal resistance, parallel resistance, electrical energy, motor rule, transformers, AC RMS, electrolysis, photoelectric effect and transistor bias.
+- Structural validation confirms four distinct options, valid answer indices and non-empty explanations for all 196 Physics lesson checks. Academic verification of every key and detailed syllabus objective is still required.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Expanded the Physics Motion lesson with forced vibration, resonance, natural frequency, driving frequency, amplitude, damping and practical examples.
+- Added a sixth Motion lesson check assessing resonance; Physics lesson checks now total 196 (one Motion lesson has six; the remaining 38 have five each).
+- This closes the explicitly identified teaching omission for forced vibration/resonance at the topic-lesson level. The rest of the Physics objective-by-objective and academic review remains pending.
+
+
+ENGLISH ORAL-FORMS EXPANSION — 21 DECEMBER 2026
+- Expanded the Word stress lesson with connected-speech processes: linking, weak forms, assimilation, elision and intonation.
+- Added two assessment checks (linking and elision). English lesson checks now total 134; Word stress has eight checks and the other 21 English units have six each.
+- This improves explicit teaching of connected pronunciation; detailed syllabus and academic review remains pending.
+
+
+PHYSICS A.C. CIRCUITS EXPANSION — 21 DECEMBER 2026
+- Clarified real/average power and power factor in the Simple a.c. circuits lesson, including a worked impedance/current example.
+- Added two calculation checks for series R-L-C impedance and power factor. Physics lesson checks now total 198; the AC circuits lesson has seven checks.
+- This is a focused improvement, not a claim that every AC objective (including phasor diagrams and all circuit configurations) has been fully audited.
+
+
+PHYSICS MEASUREMENTS AND GRAPH INTERPRETATION EXPANSION — 21 DECEMBER 2026
+- Added explicit teaching on position, origin/reference frames, coordinates, distance versus displacement, and position–time graph gradients.
+- Added two checks on displacement and interpreting a position–time graph. Measurements lesson now has seven checks; Physics has 200 lesson checks in total.
+- This closes only these identified teaching gaps; measurement instrument uncertainty, graphical analysis and all remaining objectives still require a detailed check against the IBASS wording.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Expanded the Physics Scalars and vectors lesson with two additional application checks: opposite-direction force resultants and perpendicular relative velocity.
+- Physics topic lesson checks: 202. Total dedicated lesson checks across all four subjects: 594 (Mathematics 114, Physics 202, English 134, Chemistry 144).
+- This is a focused content increment, not completion of the 40–100 questions-per-topic target or the detailed syllabus and academic review gates.
+
+
+CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Expanded Physics Gravitational field with gravitational potential, potential energy, conservative-field work, variation of field strength with altitude, and geostationary-orbit conditions.
+- Added two assessment checks on gravitational potential and path independence of conservative-field work.
+- Physics lesson checks: 204. Total dedicated lesson checks: 596 (Mathematics 114, Physics 204, English 134, Chemistry 144).
+- Detailed objective coverage and academic answer-key review remain open; these additions do not meet the 40–100 questions-per-topic target.
+
+
+OFFICIAL MATHEMATICS SOURCE UPDATE — 21 DECEMBER 2026
+- Located the Mathematics syllabus PDF on the official JAMB IBASS domain and confirmed its indexed content: five sections (Number and Numeration; Algebra; Geometry/Trigonometry; Calculus; Statistics) and detailed objectives.
+- Updated the Mathematics objective map to cite the official IBASS PDF URL and record the limits of search-index verification.
+- Detailed visual page-by-page source verification and objective-to-lesson coverage verdicts remain release tasks.
+
+
+MATHEMATICS CONTENT EXPANSION — 21 DECEMBER 2026 (BUILD 2.5.8)
+- Improved the Measures of dispersion assessment: replaced a misplaced weighted-mean item with a grouped-frequency population-variance calculation and added mean-deviation and standard-deviation concept checks.
+- Mathematics lesson checks: 116. Total dedicated lesson checks: 598 (English 134, Mathematics 116, Physics 204, Chemistry 144).
+- Academic review and objective-by-objective coverage remain outstanding; this is not yet the 40–100 question mastery bank per topic.
+
+
+DETAILED USE OF ENGLISH SYLLABUS AUDIT — 21 DECEMBER 2026
+- Audited the actual 22 English lesson bodies and checks against the current official IBASS Use of English PDF.
+- Result: PARTIAL, not syllabus-complete. Detailed objective verdicts are in ENGLISH-OBJECTIVE-MAP.md.
+- Main gaps: no validated three-passage exam-format set of discipline-varied ~200-word passages; cloze/passage format not fully verified; partial coverage of grammatical mood/number, full word-class and clause-pattern scope, mechanics breadth and formal Standard British English idioms; oral-form phonemic inventory, minimal-pair and stress-pattern practice are incomplete.
+- No audio/listening or spoken-response assessment exists; oral content must be described as text-based preparation, not full pronunciation assessment.
+- Approved reading text remains external self-study by the user's instruction.
+- Coverage audit only: answer-key correctness, distractor quality and full passage/question-bank academic review remain separate tasks.
+
+
+DETAILED MATHEMATICS SYLLABUS AUDIT — 21 DECEMBER 2026
+- Audited all 23 actual Mathematics lesson objects (lesson body, worked example and checks) against the official JAMB IBASS Mathematics PDF, indexed pages 2–5.
+- Result: PARTIAL — not syllabus-complete. Four topics are covered at teaching-route level (Loci, Coordinate Geometry, Application of Differentiation, Probability); 19 are partial. No entire topic is absent, but several sub-objectives are effectively missing.
+- Highest-priority gaps: sine/cosine graphs; polynomial graphs and extrema; 3×3 matrix operations/determinants; actual ogive and chart interpretation; grouped median/mode/mean deviation; standard form; full surd operations; all four operations in non-decimal bases; pyramid/composite mensuration and Earth-distance application; visual construction procedures.
+- Detailed evidence and per-topic verdicts are recorded in MATHEMATICS-OBJECTIVE-MAP.md.
+- This audit does not certify answer-key correctness or question quality. The original PDF still needs final visual page-by-page verification; independent answer-key review remains separate.
+
+
+DETAILED PHYSICS SYLLABUS AUDIT — 21 DECEMBER 2026
+- Audited all 39 actual Physics lesson objects in lessons-phys.js (lesson bodies, worked examples and in-lesson checks) against the current official JAMB IBASS Physics syllabus, including all 39 numbered topics.
+- Result: PARTIAL — not syllabus-complete. Five topics are covered at teaching-route level (Simple Machines, Liquids at Rest, Temperature and its Measurement, Change of State, Capacitors); 34 are partial; no whole topic is absent.
+- Major gaps: practical measurement/instrument use; graphical vector methods; motion graphs, force-time graphs, circular motion and SHM calculations; Lami's theorem and polygon-force problems; Stokes' law applications; real/apparent expansivity calculations; Van der Waals equation; vapour-pressure apparatus and weather formation; law of definite proportions; engines; wave equation/phase/vector/interference/beats/Doppler; optics ray diagrams and lateral displacement; optical-instrument calculations; solar cells; potentiometer/metre-bridge/Kirchhoff problems; fuse rating; magnetic field diagrams and parallel-wire forces; inductance combinations; AC phasors/instantaneous power; Faraday's second-law problems; and modern-physics numerical/objective gaps.
+- Cross-topic/duplicate check issues were found, including prism colour in Electrostatics, capacitor charge in Electric Cells, capacitor/resistance in Current Electricity, electrical energy in Magnets, and a duplicated Current Electricity stem. The Measurements lesson incorrectly says a distance-time graph gradient is velocity; it should say speed.
+- Detailed objective evidence and per-topic verdicts are recorded in PHYSICS-OBJECTIVE-MAP.md.
+- This is a coverage audit, not full academic validation of every answer key/distractor/explanation. The 204 check count is not evidence of mastery or syllabus completeness.
+
+
+DETAILED CHEMISTRY SYLLABUS AUDIT — 21 DECEMBER 2026
+- Inspected all 24 Chemistry lesson objects in lessons-chem-eng.js, including lesson body sections, worked examples and all 144 in-lesson checks.
+- Compared the content against the full extracted official JAMB IBASS Chemistry syllabus (printed pages 40–52; 17 broad official topic areas).
+- Result: PARTIAL — none of the 17 broad official areas meets the strict Covered criterion; all 17 are partial. The 24 app lesson units split and regroup the 17 official areas.
+- Major gaps include chemical laws and graphical deductions; Graham/Dalton gas laws and vapour density; atomic-structure scientists, orbitals, hydrogen bonding and van der Waals forces; water crystallisation phenomena; solubility curves; acid/base conductance, titration curves and salt classes; redox balancing and tests; full electrolysis/electrochemical-cell calculations; entropy/Gibbs free energy; rate curves/Arrhenius/light effects; equilibrium constant; detailed non-metal preparations/tests; named metal extraction processes, ion tests and alloys; and extensive organic chemistry (isomerism, petroleum, benzene, alkanols classes/tests, carbohydrate/protein tests, polymerisation/vulcanisation).
+- Non-metals, metals and organic chemistry have the largest syllabus breadth deficits. Practical/qualitative analysis is also substantially underdeveloped.
+- The 144 check count is not evidence of syllabus completion or mastery. Several objectives have no corresponding assessment, and some questions test material not explained in their lesson.
+- Detailed per-topic evidence and gaps are recorded in CHEMISTRY-OBJECTIVE-MAP.md.
+- This is a coverage audit, not independent validation of every answer key/distractor/explanation.
+
+
+
+REMEDIATION START — 21 DECEMBER 2026
+- The four detailed syllabus audits are complete and all four subjects remain PARTIAL. The next work phase is objective-level remediation, not another topic-heading audit.
+- First correction pass: corrected the Physics distance-time/displacement-time graph gradient distinction; corrected the finite-GP sum formula's r = 1 special case; and explicitly distinguished population variance from sample variance in Mathematics.
+- These corrections are targeted factual clarity fixes. They do not change the overall PARTIAL syllabus verdict or establish academic validation of the remaining lesson content and question keys.
+- Next remediation sequence: (1) remove factual errors, duplicated stems and cross-topic misplacements; (2) add missing worked teaching and assessment to foundational Mathematics objectives; (3) expand Physics mechanics, waves, optics and electricity with diagrams/calculations; (4) expand Chemistry quantitative, electrochemical, inorganic and organic objectives; (5) complete English passage, grammar and oral-forms practice, excluding the prescribed novel by user instruction; (6) re-audit all objectives and independently review answer keys.
+- Each objective should have explicit teaching, a worked example where procedural, and assessment that directly tests it. Increasing raw question counts alone is not an acceptable completion criterion.
+
+
+SESSION 1 — MATHEMATICS INTEGRATION REMEDIATION — 21 DECEMBER 2026
+- Targeted gap: the Integration lesson covered algebraic, sine and cosine antiderivatives but omitted standard reciprocal-trigonometric derivative pairs.
+- Added antiderivative rules for sec²x, cosec²x, sec x tan x and cosec x cot x, with sign conventions explained through reverse differentiation.
+- Added a worked indefinite-integral example and a definite-integral example using upper-limit minus lower-limit evaluation.
+- Added four topic-specific checks covering the new antiderivatives and definite integration.
+- Commit: b2eee3143f05c9a1260541108fbc8f08cc33abb1 (lesson source). Structural verification and CI verification are pending.
+- Scope: this addresses the identified reciprocal-trigonometric integration gap only; it does not certify the full Integration syllabus objective or Mathematics as complete.
+
+
+SESSION 2 — MATHEMATICS PERMUTATION & COMBINATION — 21 DECEMBER 2026
+- Targeted gap: the lesson stated the circular-arrangement formula but had no worked circular-arrangement example or direct circular-arrangement assessment.
+- Added a worked round-table example for six distinct people (5! = 120).
+- Added a worked restriction example where two specified people must sit together (4! × 2 = 48), and clarified that round-table rotations are equivalent while necklace reflections require separate treatment.
+- Added four assessment questions: six-person round table, five-person round table, specified pair together, and specified pair not together.
+- Structural validation: JavaScript parsed successfully; 23 lesson objects; 156 total Mathematics questions; 10 questions in Permutation and Combination; all questions have four options, valid answer indices and explanations; zero structure errors.
+- Duplicate-stem scan still detects one repeated loci stem across the Mathematics bank; this is recorded as a separate cleanup item and was not silently counted as resolved.
+- Commit: f9dd39d9cf0ce85124a3f9c7982d4ac20395f78b. CI verification pending.
+- Scope: this closes the identified circular-arrangement worked-example and assessment gap only; it does not certify the entire Permutation and Combination syllabus objective or Mathematics as complete.
+
+
+SESSION 3 — MATHEMATICS MATRICES AND DETERMINANTS — 21 DECEMBER 2026
+- Targeted gap: the earlier lesson introduced 3×3 determinant expansion and a 3×3 product, but the worked determinant example was too compressed and 3×3 addition was not demonstrated; assessment was limited to one 3×3 determinant and one 3×3 product.
+- Replaced the compressed determinant example with a fully expanded first-row cofactor calculation for [[1,2,3],[0,1,4],[5,6,0]], showing the +, −, + sign pattern and obtaining determinant 1.
+- Expanded the 3×3 operations section with a worked 3×3 addition example and the dimension-compatibility rule for matrix multiplication.
+- Added four checks: a 3×3 determinant calculation, 3×3 matrix addition, determinant-zero/singularity interpretation, and the order of a compatible 2×3 by 3×2 product.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 160 total Mathematics lesson questions; 10 Matrix lesson questions; all question rows have four options, valid answer indices and non-empty explanations; zero structural errors.
+- Commit: bd61d27c960e608c02bcbbb5d59d3f53d6fd0444 (lesson source).
+- Scope: this improves identified 3×3 matrix teaching and assessment only. It does not certify all matrix syllabus objectives, the complete Mathematics syllabus, or academic review of every existing answer key.
+
+
+SESSION 4 — MATHEMATICS GRAPHICAL INEQUALITIES — 21 DECEMBER 2026
+- Targeted gap: the prior graphical-solution note described boundary styles and test-point shading, but lacked a fully explicit coordinate-plotting example and adequate checks of the intersection and strict-boundary rules.
+- Expanded the worked system y ≥ 2x−1 and y < −x+5 with two plotting points for each boundary, correct solid/dashed line treatment, origin test, intersection calculation (2,3), overlap interpretation, and a reminder to choose a test point not on the boundary.
+- Added four assessment checks: solid versus dashed boundary, intersection of two boundary lines, identifying a point satisfying both inequalities, and recognizing a boundary point excluded by a strict inequality.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 164 total Mathematics lesson questions; 10 Inequalities questions; all questions have four options, valid answer indices and non-empty explanations; zero structural errors.
+- Commit: eed1254e2c88edcf95d9fae4ce9a4fcbbce38989 (lesson source).
+- Scope: targeted graphical-inequality remediation only; no claim that all Mathematics syllabus objectives or the full PWA have passed release QA.
+
+
+SESSION 5 — MATHEMATICS POLYNOMIALS AND CUBIC GRAPHS — 21 DECEMBER 2026
+- Targeted gaps: polynomial division using missing terms; systematic cubic factorisation and roots; cubic graph end behaviour and sketching; and maximum/minimum turning-point calculations.
+- Added synthetic division with a zero coefficient for a missing x² term, including a non-zero remainder example and a direct remainder-theorem check.
+- Added a fully worked cubic factorisation: x³−2x²−5x+6=(x−1)(x−3)(x+2), giving roots −2, 1 and 3 and y-intercept 6.
+- Added cubic end-behaviour and sketching guidance, including the distinction between simple and repeated roots.
+- Added a worked stationary-point calculation for f(x)=x³−3x²−9x+5: stationary x-values −1 and 3; local maximum (−1,10); local minimum (3,−22), classified with the second derivative.
+- Added four checks covering synthetic-division remainder, all three cubic roots, stationary-point x-values and local-maximum classification. Polynomial lesson now has nine checks.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 168 total Mathematics lesson checks; all question rows have four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: f50ec929ae81bc7cc86ae56045e9483ebca679e8.
+- Scope: this is targeted polynomial remediation. It does not establish full Mathematics syllabus coverage or independent academic validation of the complete question bank. The overall Mathematics audit verdict remains PARTIAL pending objective-by-objective re-audit and remaining gaps.
+
+
+SESSION 6 — MATHEMATICS EUCLIDEAN GEOMETRY AND CONSTRUCTIONS — 21 DECEMBER 2026
+- Targeted gaps: explicit quadrilateral properties and stepwise ruler-and-compass construction procedures.
+- Added defining properties of parallelograms, rectangles, rhombi, squares, kites and isosceles trapezia, including diagonal and angle relationships.
+- Added sequential construction procedures for the perpendicular bisector and angle bisector, plus perpendicular construction from points on and outside a line.
+- Expanded standard-angle construction guidance for 30°, 45°, 60°, 75°, 90° and 120°, including the 75° construction by bisecting between 60° and 90°.
+- Added a worked perpendicular-bisector construction example for an 8 cm segment.
+- Added five assessment checks covering rhombus properties, parallelogram diagonals, compass radius for perpendicular bisectors, 75° construction and isosceles trapezium properties.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 173 total Mathematics lesson checks; Euclidean geometry lesson now has nine checks; all question rows have four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: a1509777c5fdb8a7782d80a0045d3e2caf542f50.
+- Scope: targeted geometry/construction remediation only. Visual construction accuracy still requires diagram-based learner testing, and the full Mathematics syllabus remains PARTIAL pending objective-level re-audit and academic review.
+
+
+SESSION 7 — MATHEMATICS MENSURATION AND EARTH-DISTANCE APPLICATIONS — 21 DECEMBER 2026
+- Targeted gaps: composite-solid exposed surface area and a worked Earth-distance application distinguishing meridian arcs from parallels of latitude.
+- Expanded composite-solid guidance to distinguish joined internal faces from exposed outer surfaces and to account for inner surfaces in hollow solids.
+- Added a fully worked cylinder-plus-hemisphere example: volume 108π cm³ and exposed surface area 87π cm², counting the cylinder bottom but excluding the joined circular face.
+- Clarified that meridians and the equator are great-circle paths, while other parallels of latitude are smaller circles with radius R cos α.
+- Added two worked Earth-distance calculations using R = 6,400 km: 45° along a meridian = 1,600π km (about 5,026.5 km using π ≈ 3.1416); 30° longitude separation at latitude 60° = 1,600π/3 km (about 1,675.5 km).
+- Added four checks covering composite exposed area, meridian distance, distance along a latitude parallel and identification of a great circle. Mensuration now has nine checks.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 177 total Mathematics lesson checks; all questions have four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: d3a98184a1901e6abf9f2a24b291812aca8e46d9.
+- Scope: targeted Mensuration remediation only. Visual diagrams, objective-level re-audit and independent academic review remain outstanding; the overall Mathematics syllabus verdict remains PARTIAL.
+
+
+SESSION 8 — MATHEMATICS TRIGONOMETRY AND TRIANGLE APPLICATIONS — 21 DECEMBER 2026
+- Targeted gaps: procedural sine-rule and cosine-rule applications, solving for unknown sides and angles, bearings, elevation/depression calculations, and transformed sine/cosine graphs.
+- Expanded the sine-rule explanation to label opposite side-angle pairs and warn about the ambiguous SSA case; clarified when to use sine rule versus cosine rule.
+- Added a worked sine-rule calculation (A=30°, B=45°, a=8 cm; b=8√2 cm) and two cosine-rule calculations: SAS side √57 cm, and the angle opposite side 7 in a 5–6–7 triangle (about 78.46°).
+- Expanded graph transformations to include amplitude, period, midline, range and reflection for y=a sin(bx)+d and y=a cos(bx)+d.
+- Added a bearing method and worked east-then-north displacement example (12 km east, 5 km north; bearing 067°), plus a tower-height elevation example.
+- Added six checks covering sine rule, cosine-rule side, cosine-rule angle, bearing, transformed graph amplitude/period and angle of elevation. Trigonometry now has 11 checks.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 183 total Mathematics lesson checks; all question rows have exactly four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: 6e33860e575d4c5e52ad49f5597284a9c158f122.
+- Scope: focused Trigonometry remediation only. Diagram-based graph/bearing exercises, objective-level syllabus re-audit and independent academic review remain outstanding; the overall Mathematics syllabus verdict remains PARTIAL.
+
+SESSION 9 — MATHEMATICS STATISTICS AND DATA INTERPRETATION — 21 DECEMBER 2026
+- Targeted gaps: the grouped-mean method was not demonstrated with a worked frequency-table calculation; ogive quartile reading and interquartile range were not directly assessed; one mean-algebra question was incorrectly placed in the Representation of Data lesson.
+- Added a grouped-mean worked example using class midpoints 5, 15 and 25 with frequencies 2, 3 and 5, giving estimated mean 18. Explicitly stated why grouped mean is an estimate.
+- Added an ogive section explaining Q1 at N/4, median at N/2, Q3 at 3N/4, interquartile range Q3−Q1, and interpolation as an estimate.
+- Added four checks to Measures of Location: restored the misplaced mean question to its proper lesson, grouped mean calculation, upper-quartile ogive reading, and interquartile range.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 187 total Mathematics lesson checks; Measures of Location now has nine checks; Representation of Data has seven. Every question has exactly four distinct options, a valid answer index and a non-empty explanation; zero structural errors.
+- Lesson-source commit: 85363ee44489f34f3d8fba1e024759d233066b31.
+- Scope: targeted grouped-statistics remediation only. Full objective-level re-audit, independent answer-key review, duplicate-stem cleanup and 40–100 questions-per-topic expansion remain outstanding. Overall Mathematics verdict remains PARTIAL.
+
+SESSION 10 — MATHEMATICS GROUPED DISPERSION — 21 DECEMBER 2026
+- Targeted gaps: grouped mean deviation and grouped standard deviation were named in the audit but lacked a complete worked frequency-table calculation and direct assessment.
+- Added a worked grouped-data calculation for values 2, 4 and 6 with frequencies 1, 2 and 1: mean 4; mean deviation 1; population variance 2; population standard deviation √2.
+- Clarified that interval-grouped data uses class midpoints and therefore produces estimates.
+- Added two direct assessment questions: grouped mean deviation and grouped population standard deviation.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md to reflect the new teaching and assessment while retaining the overall PARTIAL verdict and the remaining limitations.
+- Structural validation: JavaScript source evaluated successfully; 23 Mathematics lesson objects; 189 total Mathematics lesson questions; Measures of Dispersion now has 11 checks; all questions have exactly four distinct options, valid answer indices and non-empty explanations; zero structural errors.
+- Lesson-source commit: 3d89cc2e8516ae4deebac1ce80d7055814cc2096.
+- Scope: introductory grouped-dispersion teaching gap addressed. Broader interval-grouped practice, visual data interpretation, duplicate-stem cleanup, independent answer-key review and 40–100 questions-per-topic expansion remain outstanding. Overall Mathematics verdict remains PARTIAL.
+
+
+SESSION 11 — MATHEMATICS DIFFERENTIATION AND DUPLICATE-STEM CLEANUP — 21 DECEMBER 2026
+- Expanded Differentiation teaching with factor-cancellation limits, conjugate rationalisation, the derivative limit definition, trigonometric derivatives in radians and chain-rule application to composite sine/tangent functions.
+- Added a worked composite trigonometric derivative and three checks covering composite sine/cosine differentiation, composite tangent differentiation and a radical limit. Differentiation now has seven checks.
+- Removed the duplicated angle-bisector locus stem and a repeated rectangle-maximum question; replaced them with a fixed-distance-from-a-line locus check and a related-rates circle-area calculation.
+- A whole-bank exact-stem scan found a repeated mean-algebra question across Representation of Data and Measures of Location. Replaced the Representation of Data copy with a histogram frequency-density interpretation question.
+- Structural validation: source parsed successfully; 23 Mathematics lesson objects; 192 total Mathematics checks; four distinct options, valid answer index and non-empty explanation for every question; zero exact duplicate stems; zero structural errors.
+- Lesson-source commits: d537f4e72b5f35efcd313f7aaee6ebeabffcac4c (initial edit), 78884e8f210e564b89c05d0c219316929040cc4c (syntax correction), fef03260531b945dc6a5d100679d14d3875d09ce (duplicate replacement).
+- Scope: focused calculus and duplicate-cleanup remediation only. Overall Mathematics remains PARTIAL; full objective re-audit, independent answer-key verification, visual graph/ogive practice and 40–100 questions per topic remain outstanding.
+
+
+SESSION 12 — MATHEMATICS VARIATION AND STATISTICS REMEDIATION — 21 DECEMBER 2026
+- Variation: added a worked partial-variation example y=a+bx² solved from two observations, a direct prediction check, and percentage-decrease teaching/checks for square variation. Explicitly demonstrated that a 10% decrease in x gives a 19% decrease in y when y∝x². Variation now has eight checks.
+- Measures of Location: added a worked grouped-mode calculation and direct check; added ogive coordinate reading and linear interpolation for quartiles/median, with a direct interpolation check. Measures of Location now has 11 checks.
+- Representation of Data: clarified histogram density versus frequency and added a question distinguishing the tallest bar from the greatest class frequency. Representation of Data now has eight checks.
+- Validation: source parsed successfully; 23 Mathematics lesson objects; 197 total Mathematics checks; four distinct options, valid answer index and non-empty explanation for every question; zero exact duplicate stems; zero structural errors.
+- Lesson-source commits: c65c5ca7e06c2240e6638bdab57de498ebc53871 (partial variation and grouped mode); 59c8d1e4e767feb819907a4dab33e7bd5e37c1a9 (ogive interpolation and histogram interpretation).
+- Scope: focused objective remediation only. No embedded plotted chart/ogive graphics have been added. Full Mathematics objective re-audit, independent answer-key review and requested 40–100 questions per topic remain outstanding; Mathematics remains PARTIAL.
+
+
+SESSION 13 — MATHEMATICS COORDINATE GEOMETRY AND TRIGONOMETRY — 21 DECEMBER 2026
+- Coordinate geometry: added internal section formula, a worked ratio-division example, collinearity via zero triangle area, and the coordinate-triangle area formula. Added four checks; topic now has 10 checks.
+- Trigonometry: added core identities, the derived secant identity, and a method for solving simple trigonometric equations over a stated interval. Added four checks; topic now has 15 checks.
+- Validation: 23 Mathematics lessons; 205 checks; four distinct options, valid answer index and non-empty explanation for every check; zero duplicate stems; zero structural errors.
+- Lesson-source commit: d2af19f1d16bfeb46fb68fabb59050a6f6774da6. Objective-map commit: baa220835664becaa9436776ea0d342ab7709ebb.
+- Scope: focused remediation only. Mathematics remains PARTIAL; actual plotted graph/diagram tasks, complete objective re-audit, independent mathematical review and the requested 40–100 questions per topic remain outstanding.
+
+- Session 13 persistence correction: the first source commit contained the new teaching text but did not serialize the four new coordinate-geometry checks and four new trigonometry checks. These eight checks have now been inserted into the lesson source itself and revalidated. Correct persisted lesson-source commit: 81fcf65950e1ec70935d79c16d154274b73dd248. The current 205-check count includes these eight checks. The earlier d2af19f1 commit should be treated as the teaching-text commit, not the complete assessment commit.
+
+
+SESSION 14 — MATHEMATICS IBASS RECONCILIATION AND ASSESSMENT REMEDIATION — 21 DECEMBER 2026
+- Rechecked the official JAMB IBASS Mathematics PDF against the current 23 lesson objects. Corrected stale audit statements so the objective map now describes the actual current content rather than gaps already remediated in prior sessions.
+- Added two finite arithmetic-progression sum checks. Replaced an unrelated committee-count item in Probability with experimental probability; added mutually exclusive addition, general addition for overlapping events, complement and combined-event checks.
+- Probability now has eight checks; Progression now has eight checks. Total Mathematics lesson bank: 23 lessons and 211 checks.
+- Structural validation: JavaScript source parsed; every question has four distinct options, a valid answer index and a non-empty explanation; zero exact duplicate stems and zero structural errors. The six new numerical answers were manually recomputed.
+- Lesson-source commit: 7d8db472ebc16c5defab03c8df7d9c3d6f6516e1. Objective-map commits: ed89a442ed9e3960342fd74a82f17c0c33609804 and the coverage-total correction recorded in the following commit.
+- Current Mathematics audit verdict: PARTIAL. Two topics are covered at teaching-route level (Loci; Application of Differentiation); 21 remain partial. The 40–100 independently reviewed questions-per-topic target, plotted graph/diagram assessment and full academic answer-key review remain outstanding.
+- Official Mathematics syllabus PDF: https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf
+
+
+SESSION 15 — PHYSICS MEASUREMENT, VECTOR AND EQUILIBRIUM REMEDIATION — 21 DECEMBER 2026
+- Added two Measurement checks: positive micrometer zero-error correction and percentage uncertainty.
+- Added two Scalars and vectors checks: vertical component resolution and direction from perpendicular components.
+- Added two Equilibrium checks: a 6–8–10 force-triangle application and Lami’s-theorem angle interpretation. A full numerical Lami problem and graphical force construction remain open.
+- Physics now contains 39 lessons and 214 in-lesson checks. Validation: all checks have four distinct options, valid answer indices and non-empty explanations; zero exact duplicate stems and zero structural errors.
+- Lesson-source commit: 5a2691c80faa6912e12383df19dc6c93714519ea. Physics objective-map commit: 4d283a2a3121396e01527de02032866e2a88a988.
+- Physics verdict remains PARTIAL (3 covered, 36 partial). This remediation does not close the practical measurement or graphical vector/equilibrium objectives and is not an independent academic answer-key certification.
+
+SESSION 16 — PHYSICS MOTION GRAPHS, IMPULSE AND CIRCULAR MOTION — 21 DECEMBER 2026
+- Added five Motion assessment checks: displacement from a velocity–time trapezium; impulse from a triangular force–time graph; numerical centripetal force; angular speed from period; and a projectile launched from a cliff with both horizontal and upward vertical velocity.
+- Recomputed the numerical answers: 40 m displacement; 20 N s impulse; 40 N centripetal force; π/2 rad/s angular speed; and 36 m horizontal projectile range (3 s flight).
+- Motion now has 13 checks; Physics lesson inventory is 39 lessons and 219 checks, pending whole-file structural revalidation.
+- Updated PHYSICS-OBJECTIVE-MAP.md: the new numerical graph/impulse/circular/projectile checks are recorded, while SHM numerical breadth, actual plotted graphs, instantaneous quantities and other motion objectives remain partial.
+- Lesson-source commit: a988daad7ec632f1abaec27bf1af02276461fe23. Objective-map commit: e8e421ea1a43c2b3844161d9f23f0dfee0734058.
+- Scope: this is a targeted Motion assessment expansion, not a complete Motion syllabus certification or independent review of the full Physics bank.
+
+SESSION 17 — PHYSICS WAVES AND REFRACTION REMEDIATION — 21 DECEMBER 2026
+- Added five Waves checks: quarter-wavelength phase difference; progressive-wave speed; constructive interference from path difference; Doppler shift for a receding source; and direction of propagation from y=A sin(ωt−kx).
+- Corrected the progressive-wave expression so the phase argument is dimensionless and grouped correctly: y=A sin[(2π/λ)(vt±x)] = A sin(ωt±kx).
+- Added four Refraction checks: lateral displacement through a parallel-sided slab; prism refractive index at minimum deviation; critical angle for a glass–water boundary; and the image formed when an object is at 2F of a converging lens.
+- Recomputed the new numerical results: wave speed 10 m/s; receding-source frequency about 472 Hz; slab displacement about 2.89 cm; prism refractive index about 1.53; glass–water critical angle about 62.5°.
+- Physics question inventory rises from 219 to 228 across 39 lessons (provisional until whole-file audit). Waves rises from 7 to 12 checks; Refraction of light rises from 5 to 9 checks.
+- Updated PHYSICS-OBJECTIVE-MAP.md. Waves and refraction remain PARTIAL: graphical wave/superposition work, lens ray-diagram breadth and detailed objective-by-objective audit remain.
+- Lesson-source commit: e84916f2d9b73dbe19f51456ce8b9fa80c90dc01.
+- This is targeted assessment remediation, not full Physics syllabus completion or independent academic certification.
+
+SESSION 18 — PHYSICS REFLECTION, OPTICAL INSTRUMENTS AND DISPERSION — 21 DECEMBER 2026
+- Added 13 assessment checks across three Physics lessons.
+- Reflection of light: image at centre of curvature, concave-mirror numerical image distance, magnification and principal-ray focus rule.
+- Optical instruments: compound microscope magnification, telescope magnification, retinal image formation, eye-camera comparison and hypermetropia.
+- Dispersion/electromagnetic spectrum: collimator parallel beam, cyan/yellow subtractive filter result, Geiger–Müller radiation detection and infrared detection by thermopile.
+- Physics inventory now contains 241 checks across 39 lesson objects. Reflection has 9 checks; Optical instruments 10; Dispersion/electromagnetic spectrum 10.
+- Whole-file source parse and structural audit: 39 lessons; 241 questions; zero invalid option arrays, duplicate options, invalid answer indices or empty explanations; zero exact duplicate stems.
+- Updated PHYSICS-OBJECTIVE-MAP.md. All three topic verdicts remain PARTIAL; diagram-based ray tracing, further optical instrument calculations, pure-spectrum apparatus and wider radiation detection remain outstanding.
+- Lesson-source commit: 2c5aa7b69af2a900977230c650d683e6817a3099.
+- This is a targeted assessment expansion, not completion of the Physics syllabus or independent academic certification.
+
+
+SESSION 19 — PHYSICS ELECTROSTATICS, CAPACITORS, CELLS AND SOLAR CELLS — 21 DECEMBER 2026
+- Added 19 checks across four Physics lessons: Electrostatics (+5), Capacitors (+5), Electric cells (+5) and Introductory electronics (+4, including photovoltaic/solar-cell principles).
+- Updated the Physics objective map. This focused addition does not mark any topic fully complete; diagram-based work, remaining detailed syllabus objectives, question-bank expansion and independent answer-key review remain.
+- Physics inventory now contains 260 checks across 39 lesson objects.
+- Whole-file structural validation: zero malformed question rows, duplicate options, invalid answer indices, empty explanations or exact duplicate stems.
+- Lesson-source commit: 5120d3bab6978dda0de265038b5597be59f8fbde; objective-map commit: 98470cc07ef024449298d31d3e3fd51b8b3197ad.
+- Academic correctness has not been independently certified; no Android runtime/offline test was performed in this session.
+
+
+SESSION 20 — PHYSICS CURRENT ELECTRICITY, POWER AND MAGNETISM — 21 DECEMBER 2026
+- Added 18 checks: Current electricity (+5), Electrical energy and power (+5), Magnets and magnetic fields (+5), Force on a current-carrying conductor (+3).
+- Physics inventory now contains 278 checks across 39 lessons.
+- Structural validation: zero malformed question rows, duplicate options, invalid answer indices, empty explanations or exact duplicate stems.
+- Updated PHYSICS-OBJECTIVE-MAP.md. This is focused remediation, not completion of the Physics syllabus. Circuit diagrams, field diagrams, practical work, other objective gaps, topic-sized assessment coverage based on complete objective mapping, plus independent academic review, remain.
+- Lesson-source commit: f14667f2c58f4acd1fb3a28f28ad230906bfa523; map commit: 799ad935c075ba0b51d0eb42126db08c878c652a.
+- No Android browser or offline runtime test was performed in this session.
+
+
+QUESTION-BANK COMPLETION STANDARD — USER REQUIREMENT UPDATE — 21 DECEMBER 2026
+- Supersedes earlier references to a fixed target of 40–100 questions per topic, including any standard minimum or default count. Do not use a fixed number as the definition of completion.
+- Determine the required assessment volume separately for each topic from the official syllabus scope, number and complexity of its objectives, distinct subskills, conceptual variations, practical/diagram/graph requirements, numerical applications and likely JAMB question forms.
+- A topic is complete only when its objective-to-lesson-to-assessment traceability demonstrates that every in-scope objective is taught and adequately assessed. Questions must be meaningfully distinct, syllabus-aligned, appropriately tiered in difficulty, and have verified answers, plausible distractors and sound explanations.
+- Broad or technically dense topics will naturally require more questions; narrow topics may require fewer. Avoid padding a bank with superficial numerical substitutions or repetitive stems. There is no universal per-topic quota.
+- Completion evidence must report, topic by topic: official objectives covered; teaching/examples; assessment coverage and question count; difficulty/application coverage; diagram/graph/practical coverage where relevant; duplicate and structural checks; and academic answer-key review status.
+- The prescribed English reading text remains excluded from in-app questions by the user's instruction and must remain clearly marked as external self-study.
+- Overall project completion still requires all syllabus objectives to be accounted for, academic review, CBT regression, and real Android installation/offline/runtime validation. Structural checks alone do not certify completeness.
+
+
+SESSION 21 — PHYSICS ASSESSMENT EXPANSION — 21 DECEMBER 2026
+- Electromagnetic induction: +4 checks; now 9.
+- Simple a.c. circuits: +4 checks; now 11.
+- Conduction of electricity through liquids and gases: +5 checks; now 10.
+- Total added: 13. Physics inventory: 291 checks across 39 lesson objects.
+- Validation executed by parsing the complete JavaScript lesson array: 39 lessons, 291 checks, four distinct options per question, valid answer indices, non-empty explanations, zero exact duplicate stems and zero structural errors.
+- This is a source-structure and duplicate check, not independent academic validation. Numerical working was checked during authoring; a separate full answer-key review is still required.
+- Session commits: lesson source 437f25c0bf5fdcf1cf811f0bde8b6319e6789579; objective map d88becd086fb0e559d133e5ad73c1fa2dbb8cae1.
+- Physics remains incomplete pending full official-objective traceability, topic-specific breadth decisions, diagram/graph/practical coverage, independent academic review and real Android testing.
+
+
+SESSION 22 — PHYSICS SHM AND EQUILIBRIUM EXPANSION — 21 DECEMBER 2026
+- Motion: +5 checks; now 18. Teaching now explicitly covers SHM equations and energy, pendulum and spring periods, maximum speed/acceleration, angular motion and contact/field forces.
+- Equilibrium of forces: +4 checks; now 11. Teaching now explicitly covers three-force equilibrium, Lami's theorem conditions, force triangles/polygons, couple moment and stability.
+- Total added: 9. Physics inventory: 300 checks across 39 lesson objects.
+- Validation parsed all 39 lessons and 300 question rows: four distinct options, valid answer index, non-empty explanation, zero exact duplicate stems and zero structural errors.
+- Numerical answer checks were recalculated during authoring; a full independent answer-key review remains outstanding. No Android/browser runtime test in this session.
+- Lesson source commit: a5fcdc85b34278a3e71511ef88e0768461e2cb12; objective map commit: a1fabe08cd78bd8bb9df6b0eaca88664faebb012.
+- Physics remains in progress; question count alone does not establish syllabus completion. Complete objective traceability and practical/diagram coverage remain required.
+
+
+SESSION 23 — PHYSICS THERMAL PHYSICS EXPANSION — 21 DECEMBER 2026
+- Expanded teaching notes and added 12 checks across six topics: Thermal expansion, Gas laws, Quantity of heat, Change of state, Vapours and Heat transfer (+2 each).
+- Physics inventory: 39 lesson objects, 312 in-lesson checks. Each of these six topics now has seven checks.
+- Structural audit: 39 lessons and 312 rows parsed; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems or structural errors.
+- Lesson source commit: 72be570c1b6bb0e57f043f5c6cf2ee9f0e285809; objective-map commit: 7766bf0627254b92e6bb3af660182dd393d6e491.
+- Academic answer-key audit, full official-objective traceability, remaining diagram/graph/practical coverage and Android install/offline/runtime tests are not yet complete.
+
+
+SESSION 24 — PHYSICS WAVES AND SOUND EXPANSION — 21 DECEMBER 2026
+- Waves: +3 checks; now 15. Expanded stationary-wave nodes/antinodes, coherent-source interference and energy transfer.
+- Propagation of sound waves: +2 checks; now 7. Expanded temperature dependence, sonar and reverberation.
+- Characteristics of sound waves: +3 checks; now 8. Expanded closed-pipe harmonics, string tension and decibel calculations.
+- Total added: 8. Physics inventory: 39 lessons, 320 in-lesson checks.
+- Structural audit: 39 lessons and 320 rows parsed; four distinct options, valid answer indices, non-empty explanations, zero exact duplicate stems and zero structural errors.
+- Lesson source commit: 362c5eb872622586b1a6d950b1c8fb9eaf592ae2; objective-map commit: 97d3abe244d9b86ed0f732970fade7aefbba06f8.
+- Independent answer-key review, full objective traceability, visual/practical checks and Android offline/runtime tests remain outstanding.
+
+
+SESSION 25 — GEOMETRICAL OPTICS AND SPECTRUM ASSESSMENT — 21 DECEMBER 2026
+- Reflection of light: +2 checks; now 11. Added concave-mirror virtual-image magnification and convex-mirror image-distance calculations.
+- Refraction of light: +2 checks; now 11. Added a converging-lens image-distance calculation and optical-fibre total-internal-reflection principle.
+- Optical instruments: +3 checks; now 13. Added projector focusing and image-size calculations, plus numerical hypermetropia correction.
+- Dispersion/EM spectrum: +2 checks; now 12. Added frequency-to-wavelength conversion and photoelectric detection of ultraviolet radiation.
+- Added 9 checks. Physics inventory: 39 lessons, 329 checks.
+- Structural validation: 39 lesson objects and 329 question rows; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems or malformed structures.
+- Lesson-source commit: e6b58571007360487b73533d849c16a77c427680.
+- This does not certify academic accuracy or full syllabus coverage. Remaining: complete objective-by-objective mapping, visual ray constructions, practical/apparatus tasks, independent answer-key review and real Android install/offline/runtime tests.
+
+
+SESSION 26 — ELECTRICITY, INDUCTION AND AC ASSESSMENT — 21 DECEMBER 2026
+- Current electricity: +4 checks; now 14. Added potentiometer e.m.f. comparison, cell internal-resistance calculation, simultaneous two-mesh Kirchhoff solution and metre-bridge balance calculation.
+- Electromagnetic induction: +3 checks; now 12. Added self-induced e.m.f., energy stored in an inductor and mutual-induction assessment.
+- Simple a.c. circuits: +2 checks; now 13. Added capacitor phase relation and series-RLC resonance condition.
+- Added 9 checks. Physics inventory: 39 lesson objects, 338 in-lesson checks.
+- Structural validation: all 39 lessons parsed; all 338 questions have four distinct options, valid answer indices and non-empty explanations; zero exact duplicate stems and zero malformed structures.
+- Numerical checks independently recomputed during authoring: potentiometer ratio, internal resistance, mesh-current simultaneous equations, metre-bridge ratio, induced e.m.f. and inductor energy.
+- Lesson-source commit: 7ecb6ee43578e8a65f5ac3d84b88682f168f6b5e.
+- Remaining: circuit diagrams/phasor visuals, broader network configurations, equivalent inductance assessment, practical/apparatus coverage, full objective traceability, independent answer-key audit and Android runtime/offline tests.
+
+
+SESSION 27 — PHYSICS MAGNETIC FIELDS AND ELECTRICAL APPLICATIONS — 21 DECEMBER 2026
+- Electrical energy and power: +2 checks; now 12. Added a transmission-line I²R loss calculation and a fixed-power comparison showing current reduction when transmission voltage is increased tenfold.
+- Magnets and magnetic fields: +2 checks; now 11. Added opposite-direction parallel-current repulsion and solenoid pole identification using the right-hand grip rule.
+- Force on a current-carrying conductor: +2 checks; now 10. Added force per unit length between parallel wires and an oblique-conductor force calculation.
+- Added 6 checks. Physics inventory: 39 lesson objects, 344 in-lesson checks.
+- Whole-file structural validation: 39 lessons and 344 question rows parsed; four distinct options, valid answer indices and non-empty explanations for every question; zero exact duplicate stems and zero malformed structures.
+- Numerical checks recomputed: transmission loss 200 W; current 50 A to 5 A at tenfold voltage; parallel-wire force per length 4.0×10⁻⁵ N/m; oblique conductor force 0.15 N.
+- Updated PHYSICS-OBJECTIVE-MAP.md for topics 32–34. All remain PARTIAL: diagrams, practical work and remaining detailed objectives are not closed by these additions.
+- Lesson-source commit: 09b0df4ece9933854c6adc43f66a1c464ba27484. Objective-map commit: dfe315a471c93164eb5f716f70c7d62c089b528f.
+- Academic answer-key review, full objective traceability, diagram/practical coverage, and real Android installation/offline/runtime testing remain outstanding. This structural audit does not certify the whole Physics syllabus or app release.
+
+
+SESSION 28 — PHYSICS PRACTICAL MEASUREMENT, MOTION GRAPHS AND THERMAL APPLICATIONS — 21 DECEMBER 2026
+- Measurements and units: +1 check; now 10. Added irregular-solid volume determination by water displacement.
+- Motion: +1 check; now 19. Added total distance from a piecewise speed–time graph using rectangle and triangle areas.
+- Pressure: +2 checks; now 7. Added atmospheric pressure from a mercury-barometer column and pressure difference from a U-tube manometer.
+- Quantity of heat: +2 checks; now 9. Added electrical-heating temperature-rise calculation and Newton’s-law-of-cooling temperature-excess application.
+- Vapours: +2 checks; now 9. Added wet-bulb depression interpretation and the barometer-tube principle for saturated vapour pressure.
+- Added 8 checks. Physics inventory: 39 lesson objects, 352 in-lesson checks.
+- Whole-file structural validation: all 39 lesson objects and 352 question rows parsed; every question has four distinct options, valid answer index and non-empty explanation; zero exact duplicate stems and zero malformed structures.
+- Numerical checks recomputed: displaced volume 23 cm³; piecewise graph distance 33 m; barometer pressure 1.02×10⁵ Pa; manometer pressure difference 1.632×10⁴ Pa; electrical-heating temperature rise approximately 28.6 K.
+- Updated PHYSICS-OBJECTIVE-MAP.md for topics 1, 3, 10, 15 and 17. These remain PARTIAL; a written question does not replace actual apparatus/graph diagrams or complete practical coverage.
+- Lesson-source commit: bbd196ce1c7b1e9c12cabb99ea8d9fcbff9dcdd5. Objective-map commit: 21da2a8015f2f2671c0e39c5cfad6242348040ff.
+- Remaining: actual plotted graphs and apparatus diagrams, wider objective coverage, independent academic answer-key audit, CBT integration/regression and real Android install/offline/runtime tests.
+
+
+SESSION 29 — MATHEMATICS: MODULAR ARITHMETIC REMEDIATION — 21 DECEMBER 2026
+- Began the Mathematics-first completion sequence, following the subject order agreed with the user.
+- Audited the Number bases and modular arithmetic lesson against the official objective map. Existing teaching included base conversion, four base operations, fractional conversion and an introductory modular example; the mapped gap was insufficient modular-operation assessment.
+- Expanded the teaching section to explain modular addition, subtraction, multiplication, least non-negative residues, multiplicative inverses and why modular division depends on gcd(a,m).
+- Added five distinct JAMB-style checks: modular addition, negative-residue subtraction, modular multiplication, a congruence with a non-invertible coefficient, and solving a congruence using a modular inverse.
+- Number bases and modular arithmetic: 9 to 14 checks (+5). Mathematics inventory: 23 lesson objects, 216 checks (previously 211).
+- Structural validation: all 23 lessons parsed; all 216 questions have four distinct options, valid answer indices and non-empty explanations; zero malformed structures and zero exact duplicate stems.
+- Recomputed new results: (38+27) mod 9 = 2; (14−23) mod 6 = 3; 7×11 mod 5 = 2; least positive solution of 3x≡6 (mod 9) is 2; solution of 5x≡3 (mod 7) is x≡2 (mod 7).
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic remains PARTIAL because the full base-2-to-10 coverage and broader fractional conversions still need evidence; five added checks do not close the full official objective.
+- Lesson-source commit: 9d9b6a2e52b37c41c67f232f49fd0062520be935.
+- Remaining in Mathematics: continue objective-by-objective gap closure, including fractional/decimal operations and visual diagram/graph requirements; independently review answer keys and then run whole-subject regression.
+
+
+SESSION 30 — MATHEMATICS: FRACTIONS, DECIMALS AND APPROXIMATIONS — 21 DECEMBER 2026
+- Continued the Mathematics-first sequence; worked specifically on topic 2, Fractions, decimals, approximations and percentages.
+- Expanded teaching on recurring-decimal-to-fraction conversion, decimal addition/subtraction and multiplication, rounding rules, and measurement bounds.
+- Added six distinct assessment checks: mixed decimal addition/subtraction; decimal multiplication; recurring decimal conversion; rounding bounds; rounding to decimal places; percentage price reduction.
+- Topic checks: 9 to 15 (+6). Mathematics inventory: 23 lesson objects, 222 checks (previously 216).
+- Structural validation: all 23 lessons parsed; all 222 questions have four distinct options, valid answer indices and non-empty explanations; zero malformed structures and zero exact duplicate stems.
+- Recomputed new results: 12.48+3.7−0.965=15.215; 2.4×0.35=0.84; 0.363636…=4/11; 4.7 cm to nearest 0.1 cm gives 4.65≤L<4.75; 18.746 to 2 d.p.=18.75; 15% reduction of ₦8,000 gives ₦6,800.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic remains PARTIAL: broader decimal addition/subtraction and multi-step VAT/share applications plus independent answer-key review remain.
+- Lesson-source commit: 547125a0ef305abab863320aff030ef828d7559e.
+- Next: continue Mathematics objective-by-objective; audit and remediate remaining percentage, ratio, proportion, rate, simple-interest, VAT and share subskills before advancing to topic 3.
+
+
+SESSION 31 — MATHEMATICS: PERCENTAGE, RATIO AND FINANCIAL APPLICATIONS — 21 DECEMBER 2026
+- Continued topic 2, Fractions, decimals, approximations and percentages; expanded teaching on successive percentage changes, ratio division, direct/inverse proportion, rates, simple-interest amount, VAT-inclusive totals, discounts and dividend yield.
+- Added eight distinct checks: successive discounts; percentage increase; three-part ratio; direct proportion/unit pricing; inverse proportion/work rate; simple-interest amount; reversing VAT-inclusive price; and dividend yield.
+- Topic 2 assessment inventory: 15 to 23 checks (+8). Mathematics inventory: 23 lesson objects, 230 in-lesson checks (previously 222).
+- Recomputed results: ₦24,000 after 10% then 15% reductions = ₦18,360; increase 480 to 540 = 12.5%; largest 2:3:7 share of ₦8,400 = ₦4,900; eight notebooks = ₦1,200; 10 workers complete the job in 9 days; simple-interest amount = ₦41,400; ₦43,000 VAT-inclusive at 7.5% gives pre-VAT price ₦40,000; dividend yield = 8%.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 2 remains PARTIAL; further varied decimal and financial applications, full objective-level verification and independent answer-key review remain.
+- Lesson-source commit: e91a88e56cb281715a322efc06daff09bb078685.
+- Structural validation is pending a fresh whole-file parse; this session's additions have been checked arithmetically during authoring but are not yet independently certified.
+- Next: run whole-Mathematics structural validation and review topic 2's objective traceability; close any remaining gaps before moving to topic 3.
+
+
+SESSION 32 — MATHEMATICS: TOPIC 2 OBJECTIVE AUDIT AND ASSESSMENT DEEPENING — 21 DECEMBER 2026
+- Re-audited the topic 2 lesson against the mapped JAMB objective groups. The earlier 23 checks represented the major strands but did not adequately assess profit/loss recovery, reverse percentages, ratio simplification with unlike units, fraction addition, decimal subtraction, rate-unit conversion and finding an unknown simple-interest rate.
+- Added eight distinct questions covering: percentage profit; marked price from a discounted selling price; ratio simplification after unit conversion; fraction addition; decimal subtraction; average-speed conversion from km/h to m/s; simple-interest rate; and cost price from a stated percentage loss.
+- Topic 2 inventory: 23 to 31 checks (+8). Mathematics inventory: 23 lesson objects, 238 in-lesson checks (previously 230).
+- Recomputed results: profit 15%; marked price ₦20,000; ratio 5:2; 5/6+7/9=29/18; 0.8040−0.0675=0.7365; 150 km/2.5 h=16⅔ m/s; simple-interest rate 5%; cost price ₦12,000.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 2 remains PARTIAL pending final objective-by-objective syllabus cross-check, any further warranted mixed applications, and independent answer-key verification.
+- Lesson-source commit: c6d5e43a4ad894f913e012cb394ddcc45ad18611. Objective-map commit: 3d8ed8255e7fca898d1e96dcbc85720292448a15.
+- Structural audit and workflow status will be reported only after a fresh whole-file validation.
+- Next: verify the complete Mathematics file structure and new topic 2 question rows; continue with remaining topic 2 objective gaps before advancing.
+
+
+SESSION 33 — MATHEMATICS: INDICES, LOGARITHMS AND SURDS — 21 DECEMBER 2026
+- Continued the Mathematics-first sequence after checking the existing topic 3 lesson and objective map.
+- Identified thin assessment for solving index equations beyond simple positive integer powers, logarithmic equation domain restrictions, quotient-law applications, rationalising unlike-surd binomial denominators, surd division and standard-form calculations.
+- Expanded teaching with worked guidance on fractional/negative index equations, logarithmic-domain checks, change of base/conjugate rationalisation and standard-form multiplication/division.
+- Added seven distinct questions: two common-base index equations; logarithmic quotient simplification; a logarithmic equation with domain validation; rationalisation using a conjugate; surd division; and multiplication in standard form.
+- Topic 3 assessment: 10 to 17 checks (+7). Mathematics inventory: 23 lesson objects, 245 in-lesson checks (238 previously).
+- Recomputed answers: x=−1; x=1/2; log₂12−log₂3=2; log₃(x−1)=2 gives x=10; 5/(√5+√2)=5(√5−√2)/3; (3√8−√18)/√2=3; (3×10⁵)(4×10⁻³)=1.2×10³.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 3 remains PARTIAL pending full objective traceability, broader mixed equation forms and independent answer-key review.
+- Source commit: db4560fad3376a7f61a74c49448cff381c8b3f47; objective-map commit: 47abf70dadaf3e9f2bca1a7bbe6acbbf28ec087c.
+- This session has not independently certified the whole Mathematics answer key, nor performed browser/offline testing.
+
+- Verification correction: the whole-file parser counted seven new topic 3 questions, not eight. The map and session record have been corrected to 17 topic 3 checks and 245 Mathematics checks; the structural audit remains zero malformed rows and zero duplicate stems.
+
+
+MAIN-BRANCH INTEGRATION — 22 DECEMBER 2026 (BUILD 2.6.1)
+- Integrated the Chemistry and English generated-practice modules from main v2.6.0 into the audited development branch.
+- Retained the existing expanded English/Chemistry lesson source and CBT validation safeguards rather than replacing them with the less-audited main app.js implementation.
+- The new generator output is subject to the same structural audit; generated practice is not independently authored or academically certified solely by passing that audit.
+
+
+SESSION 35 — MATHEMATICS: INDICES, LOGARITHMS AND SURDS — 22 DECEMBER 2026
+- Continued the Mathematics-first syllabus audit, focusing on topic 3 rather than moving to a new topic prematurely.
+- Reviewed the existing topic 3 teaching and 17 checks against the mapped objective groups. The remaining assessment weakness was breadth across mixed index equations, logarithms with non-integer bases and domain restrictions, combined log laws, surd operations and standard-form division.
+- Added nine distinct checks: fractional-power index equation; negative-power index equation; logarithm with a fractional base; a two-log equation requiring a domain check; combined logarithms; addition/subtraction of unlike surds; rationalisation of a binomial denominator; multiplication of surds; and standard-form division.
+- Topic 3 checks: 17 to 26 (+9). Mathematics inventory: 23 lesson objects, 254 in-lesson checks (245 previously).
+- Recomputed results: x=3/2; x=1/3; log_(1/3)27=−3; log₂x+log₂(x−2)=3 gives x=4 after rejecting the out-of-domain root; combined log result 1; surd sum 4√2; rationalised result 6+3√3; surd product 18√2; standard-form quotient 2×10⁹.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 3 remains PARTIAL: the additions improve assessment breadth but do not replace the final objective-by-objective official syllabus traceability or independent answer-key review.
+- Structural audit and workflow validation are pending; no claim of academic certification is made.
+
+
+MATHEMATICS SYLLABUS SOURCE VERIFICATION — 22 DECEMBER 2026
+- Verified the current Mathematics syllabus directly from JAMB's official IBASS-hosted PDF: https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf
+- The official Topic 3 objectives explicitly require application of index laws; the relationship between indices and logarithms; solving index equations; logarithms in different bases; simplifying/rationalising surds; and basic surd operations. The current lesson and map were checked against these six objective statements and the listed content strands.
+- Added three further Topic 3 assessment checks: fractional-index evaluation (81^(3/4)); a change-of-base logarithm calculation using supplied common logarithms; and an exact logarithm in a non-integer base (log₄8).
+- Topic 3 now contains 29 checks; Mathematics now contains 257 in-lesson checks. Topic 3 remains PARTIAL pending final question-to-objective traceability and independent answer-key review.
+- Source confirmation is not a claim that all Mathematics topics or all Topic 3 questions have been academically certified.
+
+
+SESSION 36 — MATHEMATICS: TOPIC 3 OBJECTIVE TRACEABILITY AND ANSWER-KEY AUDIT — 22 DECEMBER 2026
+- Completed the final Topic 3 cross-check against the six official IBASS objective groups: index laws; the index–log relationship; index equations; logarithms in different bases; surd simplification/rationalisation; and basic surd operations. Standard-form representation and calculations were also checked against the lesson's mapped content.
+- Added explicit objective-to-question traceability for all 29 Topic 3 checks in MATHEMATICS-OBJECTIVE-MAP.md.
+- Recomputed all 29 answer keys against their stems, options and explanations. Checked common-base index equations, logarithm domains and arbitrary bases, change-of-base arithmetic, surd operations/conjugates and standard-form calculations. No answer-key mismatch was found in this pass.
+- Topic 3 now passes the current teaching-route and assessment audit and is marked Covered (teaching + assessment). This is not external examiner certification or a claim that all Mathematics topics are complete.
+- Mathematics remains 23 topic lessons and 257 in-lesson checks; no question count changed in this session.
+- Next: begin Topic 4, Sets and Venn diagrams, by mapping the official objectives and adding labelled diagram-reading/region-filling practice rather than relying only on prose examples.
+
+
+SESSION 37 — MATHEMATICS: SETS AND VENN DIAGRAMS — 22 DECEMBER 2026
+- Began Topic 4 after completing Topic 3's teaching-route and assessment audit.
+- Added a labelled, accessible three-set SVG Venn diagram to the lesson, with A-only, B-only, C-only, pair-only, triple-overlap and outside regions. Added guidance distinguishing an inclusive pair intersection from a pair-only region.
+- Added five checks: two-set neither count; exactly-one-of-two count; three-set inclusion–exclusion with a none region; pair-only region after removing the triple intersection; and proper-subset counting.
+- Topic 4 assessment: 9 to 14 checks (+5). Mathematics inventory: 23 topic lessons, 262 in-lesson checks (257 previously).
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 4 remains PARTIAL pending official objective wording verification, broader diagram-reading practice and independent answer-key review.
+- Structural and browser-render validation are pending; no claim is made that the SVG has been tested on Android yet.
+
+
+SESSION 38 — MATHEMATICS: SETS AND VENN DIAGRAMS OBJECTIVE AUDIT — 22 DECEMBER 2026
+- Verified the exact four official IBASS Topic 4 objective groups: identify empty/universal/complement/subset/finite/infinite/disjoint sets; solve cardinality problems; use set symbols; and solve Venn problems involving up to three sets.
+- Added four distinct checks covering disjoint-set intersection, the absorption law A∪(A∩B)=A, a three-set none-region calculation and a three-set C-only region calculation.
+- Topic 4 assessment: 14 to 18 checks (+4). Mathematics inventory: 23 topic lessons, 266 in-lesson checks (262 previously).
+- Rechecked all 18 Topic 4 answer indices, calculations and explanations against their question stems and options; no answer-key mismatch found in this pass.
+- Corrected the SVG diagram layout: increased the viewBox height and separated the C label from the outside-all region caption.
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 4 now passes the current teaching-route and assessment audit; this is not external examiner certification or a claim that all Mathematics topics are complete.
+- Structural and browser-render validation are pending a fresh run; Android visual testing remains outstanding.
+
+
+SESSION 39 — MATHEMATICS: POLYNOMIALS AND CUBIC GRAPHS — 22 DECEMBER 2026
+- Checked the official IBASS Section II Polynomials content and six objective groups: change of subject; polynomial multiplication/division and defined/undefined expressions; factor/remainder theorems; factorisation and roots through degree 3; simultaneous linear–quadratic equations; and interpretation of cubic graphs including local maximum/minimum values.
+- Added four teaching sections on polynomial operations, domain restrictions in rational expressions, graph interpretation and cubic turning points; added a plotted SVG of y=x³−3x with labelled local maximum/minimum points.
+- Added 11 distinct checks covering polynomial addition, multiplication, division, undefined quotient values, remainder theorem, cubic roots/factorisation, simultaneous equations, cubic graph extrema and changing the subject of a formula.
+- Polynomials assessment: 9 to 20 checks (+11). Mathematics inventory: 23 topic lessons, 277 in-lesson checks (266 previously).
+- Updated MATHEMATICS-OBJECTIVE-MAP.md. Topic 5 remains PARTIAL pending objective-to-question traceability, broader graph-reading assessment and independent answer-key review.
+- Source and map edits are committed. Structural audit and workflow validation are pending; Android rendering of the new graph remains untested.
+
+
+STUDY-FIRST CHECKPOINT — 22 DECEMBER 2026 (BUILD 2.6.1)
+- Reprioritised immediate work: establish usable study access and perform real Android smoke testing before continuing low-impact content expansion.
+- Latest GitHub Actions source audit: run #593 completed successfully on the current development head. It reported 109 mapped roadmap headings (with prescribed reading text intentionally external), 907 lesson checks, 5,179 generated practice variants, all configured CBT source-level contracts present, zero structural errors and zero warnings.
+- Inventory: 132 guided lessons (24 foundation/bridge, 23 Mathematics, 39 Physics, 22 English, 24 Chemistry); lesson checks: Mathematics 277, Physics 352, English 134, Chemistry 144; generated variants: Mathematics 1,380, Physics 2,173, Chemistry 991, English 635.
+- This automated pass checks source structure and selected implementation contracts. It does not certify academic answer accuracy, full detailed-objective coverage or Android browser behaviour.
+- Immediate release gate: confirm a reachable deployment, open/install on Android, verify offline relaunch, topic practice persistence and CBT smoke test. Export a backup before clearing browser data.
+- See STUDY-FIRST-CHECKPOINT.md for the user-facing study-first plan. `main` remains unchanged; no final release or merge is claimed.
+
+STUDY ACCESS GATE UPDATE — 22 DECEMBER 2026
+- Latest confirmed source-audit run is GitHub Actions run #596 (push to audit-and-completion), completed successfully. The run reports 907 lesson checks, generated practice inventory of 5,179, and zero source-audit errors/warnings.
+- Deployment status is NOT VERIFIED. The checked-in workflow only runs scripts/audit-content.cjs; it does not publish the site. README describes how to deploy but no live deployment URL is recorded. An attempted Pages API lookup was not available through the connected GitHub interface, so do not infer that Pages is enabled or disabled.
+- Next gate requires repository-owner action: provide an existing live HTTPS URL or configure GitHub Pages for the intended branch/build. Once reachable, the user must open it on Android and run the smoke test. Do not claim study-ready release until this succeeds.
