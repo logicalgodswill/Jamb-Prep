@@ -1,0 +1,684 @@
+ID,Subject,First page,Last page,Content
+M01-C01,Mathematics,2,2,1. Number bases/Modular Arithmetic:
+M01-C02,Mathematics,2,2,(a) operations in different number bases from 2 to 10;
+M01-C03,Mathematics,2,2,(b) conversion from one base to another including fractional parts;
+M01-C04,Mathematics,2,2,(c) modular arithmetic.
+M02-C01,Mathematics,2,2,"2. Fractions, Decimals, Approximations and Percentages:"
+M02-C02,Mathematics,2,2,(a) fractions and decimals;
+M02-C03,Mathematics,2,2,(b) significant figures;
+M02-C04,Mathematics,2,2,(c) decimal places;
+M02-C05,Mathematics,2,2,(d) percentage errors;
+M02-C06,Mathematics,2,2,(e) simple interest;
+M02-C07,Mathematics,2,2,(f) profit and loss percent;
+M02-C08,Mathematics,2,2,"(g) ratio, proportion and rate;"
+M02-C09,Mathematics,2,2,(h) shares and valued added tax (VAT).
+M03-C01,Mathematics,2,2,"3. Indices, Logarithms and Surds:"
+M03-C02,Mathematics,2,2,(a) laws of indices;
+M03-C03,Mathematics,2,2,(b) equations involving indices;
+M03-C04,Mathematics,2,2,(c) standard form;
+M03-C05,Mathematics,2,2,(d) laws of logarithm;
+M03-C06,Mathematics,2,2,(e) logarithm of any positive number to a given base;
+M03-C07,Mathematics,2,2,(f) change of bases in logarithm and application;
+M03-C08,Mathematics,2,2,(g) relationship between indices and logarithm;
+M03-C09,Mathematics,2,2,(h) Surds.
+M04-C01,Mathematics,2,2,4. Sets:
+M04-C02,Mathematics,2,2,(a) types of sets;
+M04-C03,Mathematics,2,2,(b) algebra of sets;
+M04-C04,Mathematics,2,2,(c) Venn diagrams and their applications.
+M05-C01,Mathematics,2,2,1. Polynomials:
+M05-C02,Mathematics,2,2,(a) change of subject of formula;
+M05-C03,Mathematics,2,2,"(b) addition, subtraction, multiplication and division of polynomials;"
+M05-C04,Mathematics,2,2,(c) factorization of polynomials of degree not exceeding 3;
+M05-C05,Mathematics,2,2,(d) roots of polynomials not exceeding degree 3;
+M05-C06,Mathematics,2,2,(e) factor and remainder theorems;
+M05-C07,Mathematics,3,3,(f) simultaneous equations including one linear one quadratic;
+M05-C08,Mathematics,3,3,(g) graphs of polynomials of degree not greater than 3.
+M06-C01,Mathematics,3,3,2. Variation:
+M06-C02,Mathematics,3,3,(a) direct;
+M06-C03,Mathematics,3,3,(b) inverse;
+M06-C04,Mathematics,3,3,(c) joint;
+M06-C05,Mathematics,3,3,(d) partial;
+M06-C06,Mathematics,3,3,(e) percentage increase and decrease.
+M07-C01,Mathematics,3,3,3. Inequalities:
+M07-C02,Mathematics,3,3,(a) analytical and graphical solutions of linear inequalities;
+M07-C03,Mathematics,3,3,(b) quadratic inequalities with integral roots
+M07-C04,Mathematics,3,3,only.
+M08-C01,Mathematics,3,3,4. Progression:
+M08-C02,Mathematics,3,3,(a) nth term of a progression;
+M08-C03,Mathematics,3,3,(b) sum of A. P. and G. P.
+M09-C01,Mathematics,3,3,5. Binary Operations:
+M09-C02,Mathematics,3,3,"(a) properties of closure, commutativity, associativity and distributivity;"
+M09-C03,Mathematics,3,3,(b) identity and inverse elements (simple cases only).
+M10-C01,Mathematics,3,3,6. Matrices and Determinants:
+M10-C02,Mathematics,3,3,(a) algebra of matrices not exceeding 3 x 3;
+M10-C03,Mathematics,3,3,(b) determinants of matrices not exceeding 3 x 3;
+M10-C04,Mathematics,3,3,(c) inverses of 2 x 2 matrices; [excluding quadratic and higher degree equations].
+M11-C01,Mathematics,3,3,1. Euclidean Geometry:
+M11-C02,Mathematics,3,3,(a) Properties of angles and lines
+M11-C03,Mathematics,3,3,"(b) Polygons: triangles, quadrilaterals and general polygons;"
+M11-C04,Mathematics,3,3,"(c) Circles: angle properties, cyclic; quadrilaterals and intersecting chords;"
+M11-C05,Mathematics,4,4,(d) construction.
+M12-C01,Mathematics,4,4,2. Mensuration:
+M12-C02,Mathematics,4,4,(a) lengths and areas of plane geometrical figures;
+M12-C03,Mathematics,4,4,(b) lengths of arcs and chords of a circle;
+M12-C04,Mathematics,4,4,(c) Perimeters and areas of sectors and segments of circles;
+M12-C05,Mathematics,4,4,(d) surface areas and volumes of simple solids and composite figures;
+M12-C06,Mathematics,4,4,(e) the earth as a sphere: longitudes and
+M12-C07,Mathematics,4,4,latitudes.
+M13-C01,Mathematics,4,4,3. Loci: locus in 2 dimensions based on geometric principles relating to lines and curves.
+M14-C01,Mathematics,4,4,4. Coordinate Geometry:
+M14-C02,Mathematics,4,4,(a) midpoint and gradient of a line segment;
+M14-C03,Mathematics,4,4,(b) distance between two points;
+M14-C04,Mathematics,4,4,(c) parallel and perpendicular lines;
+M14-C05,Mathematics,4,4,(d) equations of straight lines.
+M15-C01,Mathematics,4,4,5. Trigonometry:
+M15-C02,Mathematics,4,4,(a) trigonometrical ratios of angles;
+M15-C03,Mathematics,4,4,(b) angles of elevation and depression;
+M15-C04,Mathematics,4,4,(c) bearings;
+M15-C05,Mathematics,4,4,(d) areas and solutions of triangle;
+M15-C06,Mathematics,4,4,(e) graphs of sine and cosine;
+M15-C07,Mathematics,4,4,(f) sine and cosine formulae.
+M16-C01,Mathematics,4,4,I. Differentiation:
+M16-C02,Mathematics,4,4,(a) limit of a function;
+M16-C03,Mathematics,4,5,"(b) differentiation of explicit algebraic and simple trigonometrical functions – sine, cosine and tangent."
+M17-C01,Mathematics,5,5,2.Application of differentiation:
+M17-C02,Mathematics,5,5,(a) rate of change;
+M17-C03,Mathematics,5,5,(b) maxima and minima.
+M18-C01,Mathematics,5,5,3. Integration:
+M18-C02,Mathematics,5,5,(a) integration of explicit algebraic and simple trigonometrical functions;
+M18-C03,Mathematics,5,5,(b) area under the curve.
+M19-C01,Mathematics,5,5,1. Representation of data:
+M19-C02,Mathematics,5,5,(a) frequency distribution;
+M19-C03,Mathematics,5,5,"(b) histogram, bar chart and pie chart."
+M20-C01,Mathematics,5,5,2. Measures of Location:
+M20-C02,Mathematics,5,5,"(a) mean, mode and median of ungrouped and grouped data – (simple cases only);"
+M20-C03,Mathematics,5,5,(b) cumulative frequency.
+M21-C01,Mathematics,5,5,"3. Measures of Dispersion: range, mean deviation, variance and standard"
+M21-C02,Mathematics,5,5,deviation.
+M22-C01,Mathematics,5,5,4. Permutation and Combination:
+M22-C02,Mathematics,5,5,(a) Linear and circular arrangements;
+M22-C03,Mathematics,5,5,(b) Arrangements involving repeated objects.
+M23-C01,Mathematics,5,5,5. Probability:
+M23-C02,Mathematics,5,5,"(a) experimental probability (tossing of coin, throwing of a dice etc);"
+M23-C03,Mathematics,5,5,(b) Addition and multiplication of probabilities (mutual and independent cases).
+P01-C01,Physics,1,1,1. MEASUREMENTS AND UNITS
+P01-C02,Physics,1,1,"(a) Length, area and volume: Metre rule, Venier calipers Micrometer Screw-guage, measuring cylinder."
+P01-C03,Physics,1,1,(b) Mass
+P01-C04,Physics,1,1,(i) unit of mass;
+P01-C05,Physics,1,1,(ii) use of simple beam balance;
+P01-C06,Physics,1,1,(iii) concept of beam balance.
+P01-C07,Physics,1,1,(c) Time
+P01-C08,Physics,1,1,(i) unit of time;
+P01-C09,Physics,1,1,(ii) time-measuring devices.
+P01-C10,Physics,1,1,(d) Fundamental physical quantities
+P01-C11,Physics,2,2,(e) Derived physical quantities and their units
+P01-C12,Physics,2,2,(i) Combinations of fundamental quantities and determination of their units;
+P01-C13,Physics,2,2,(f) Dimensions
+P01-C14,Physics,2,2,(i) definition of dimensions
+P01-C15,Physics,2,2,(ii) simple examples
+P01-C16,Physics,2,2,(g) Limitations of experimental measurements
+P01-C17,Physics,2,2,(i) accuracy of measuring instruments;
+P01-C18,Physics,2,2,(ii) simple estimation of errors;
+P01-C19,Physics,2,2,(iii) significant figures;
+P01-C20,Physics,2,2,(iv) standard form.
+P02-C01,Physics,2,2,"(h) Measurement, position, distance and displacement"
+P02-C02,Physics,2,2,(i) concept of displacement;
+P02-C03,Physics,2,2,(ii) distinction between distance and displacement;
+P02-C04,Physics,2,2,(iii) concept of position and coordinates;
+P02-C05,Physics,2,2,(iv) frame of reference.
+P03-C01,Physics,2,2,2. Scalars and Vectors
+P03-C02,Physics,2,2,(i) definition of scalar and vector quantities;
+P03-C03,Physics,2,2,(ii) examples of scalar and vector quantities;
+P03-C04,Physics,2,2,(iii) relative velocity;
+P03-C05,Physics,2,2,(iv) resolution of vectors into two perpendicular directions including graphical methods of
+P03-C06,Physics,3,3,solution.
+P04-C01,Physics,3,3,3. Motion
+P04-C02,Physics,3,3,"(a) Types of motion: translational, oscillatory, rotational, spin and random"
+P04-C03,Physics,3,3,(b) Relative motion
+P04-C04,Physics,3,3,(c) Causes of motion
+P04-C05,Physics,3,3,(d) Types of force
+P04-C06,Physics,3,3,(i) contact
+P04-C07,Physics,3,3,(ii) force field
+P04-C08,Physics,3,3,(e) linear motion
+P04-C09,Physics,3,3,"(i) speed, velocity and acceleration;"
+P04-C10,Physics,3,3,(ii) equations of uniformly accelerated motion;
+P04-C11,Physics,3,3,(iii) motion under gravity;
+P04-C12,Physics,3,3,(iv) distance-time graph and velocity time graph;
+P04-C13,Physics,3,3,(v) instantaneous velocity and
+P04-C14,Physics,3,3,acceleration.
+P04-C15,Physics,3,3,(f) Projectiles:
+P04-C16,Physics,3,3,"(i) calculation of range, maximum height and time of flight from the ground and a height;"
+P04-C17,Physics,3,3,(ii) applications of projectile motion.
+P04-C18,Physics,3,3,(g) Newton’s laws of motion:
+P04-C19,Physics,3,3,"(i) inertia, mass and force;"
+P04-C20,Physics,3,3,(ii) relationship between mass and acceleration;
+P04-C21,Physics,4,4,(iii) impulse and momentum;
+P04-C22,Physics,4,4,(iv) force – time graph;
+P04-C23,Physics,4,4,(v) conservation of linear momentum (Coefficient of restitution not necessary).
+P04-C24,Physics,4,4,(h) Motion in a circle:
+P04-C25,Physics,4,4,(i) angular velocity and angular acceleration;
+P04-C26,Physics,4,4,(ii) centripetal and centrifugal forces;
+P04-C27,Physics,4,4,(iii) applications.
+P04-C28,Physics,4,4,(i) Simple Harmonic Motion (S.H.M):
+P04-C29,Physics,4,4,(i) definition and explanation of simple harmonic motion;
+P04-C30,Physics,4,4,(ii) examples of systems that execute S.H.M;
+P04-C31,Physics,4,4,"(iii) period, frequency and amplitude of S.H.M;"
+P04-C32,Physics,4,4,(iv) velocity and acceleration of S.H.M;
+P04-C33,Physics,4,4,(iii) simple treatment of energy change in S.H.M;
+P04-C34,Physics,4,4,(iv) force vibration and resonance (simple treatment).
+P05-C01,Physics,4,4,4 Gravitational field
+P05-C02,Physics,4,4,(i) Newton’s law of universal gravitation;
+P05-C03,Physics,4,4,(ii) gravitational potential;
+P05-C04,Physics,4,4,(iii) conservative and non-conservative fields;
+P05-C05,Physics,4,4,(iv) acceleration due to gravity;
+P05-C06,Physics,4,4,(v) variation of g on the earth’s surface;
+P05-C07,Physics,4,4,(vi) distinction between mass and weight escape velocity;
+P05-C08,Physics,4,4,(vii) parking orbit and weightlessness.
+P06-C01,Physics,5,5,5. Equilibrium of Forces
+P06-C02,Physics,5,5,(a) equilibrium of particles:
+P06-C03,Physics,5,5,(i) equilibrium of coplanar forces;
+P06-C04,Physics,5,5,(ii) triangles and polygon of forces;
+P06-C05,Physics,5,5,(iii) Lami’s theorem.
+P06-C06,Physics,5,5,(b) principles of moments
+P06-C07,Physics,5,5,(i) moment of a force;
+P06-C08,Physics,5,5,(ii) simple treatment and moment of a couple (torque);
+P06-C09,Physics,5,5,(iii) applications.
+P06-C10,Physics,5,5,(c) conditions for equilibrium of rigid bodies under the action of parallel and non- parallel forces
+P06-C11,Physics,5,5,(i) resolution and composition of forces in two perpendicular directions;
+P06-C12,Physics,5,5,(ii) resultant and equilibrant.
+P06-C13,Physics,5,5,(d) centre of gravity and stability
+P06-C14,Physics,5,5,"(i) stable, unstable and neutral equilibra."
+P07-C01,Physics,5,5,"6. (a) Work, Energy and Power"
+P07-C02,Physics,5,5,"(i) definition of work, energy and power;"
+P07-C03,Physics,5,5,(ii) forms of energy;
+P07-C04,Physics,5,5,(iii) conservation of energy;
+P07-C05,Physics,5,5,(iv) qualitative treatment between different forms of energy;
+P07-C06,Physics,5,5,(v) interpretation of area under the force- distance curve.
+P08-C01,Physics,5,5,(b) Energy and society
+P08-C02,Physics,5,5,(i) sources of energy;
+P08-C03,Physics,5,5,"(ii) renewable and non-renewable energy e.g. coal, crude oil, sun, wind etc.;"
+P08-C04,Physics,5,5,(iii) uses of energy;
+P08-C05,Physics,5,5,(iv) energy and development;
+P08-C06,Physics,6,6,(v) energy diversification;
+P08-C07,Physics,6,6,"(vi) environmental impact of energy e.g. global warming, greenhouse effect and spillage;"
+P08-C08,Physics,6,6,(vii) energy crises;
+P08-C09,Physics,6,6,(viii) conversion of energy;
+P08-C10,Physics,6,6,(ix) devices used in energy production.
+P08-C11,Physics,6,6,(c) Dams and energy production
+P08-C12,Physics,6,6,(i) location of dams
+P08-C13,Physics,6,6,(ii) energy production
+P08-C14,Physics,6,6,(d) nuclear energy
+P08-C15,Physics,6,6,(e) solar energy
+P08-C16,Physics,6,6,(i) solar collector;
+P08-C17,Physics,6,6,(ii) solar panel for energy supply.
+P09-C01,Physics,6,6,7. Friction
+P09-C02,Physics,6,6,(i) static and dynamic friction;
+P09-C03,Physics,6,6,(ii) coefficient of limiting friction and its determination;
+P09-C04,Physics,6,6,(iii) advantages and disadvantages of friction
+P09-C05,Physics,6,6,(iv) reduction of friction;
+P09-C06,Physics,6,6,(v) qualitative treatment of viscosity and terminal velocity;
+P09-C07,Physics,6,6,(vi) Stoke’s law.
+P10-C01,Physics,6,6,8. Simple Machines
+P10-C02,Physics,6,6,(i) definition of simple machines;
+P10-C03,Physics,6,6,(ii) types of machines;
+P10-C04,Physics,6,6,"(iii) mechanical advantage, velocity ratio and efficiency of machines."
+P11-C01,Physics,6,6,9. Elasticity: Hooke’s Law and Young’s Modulus
+P11-C02,Physics,7,7,"(i) elastic limit, yield point, breaking point, Hooke’s law and Young’s modulus;"
+P11-C03,Physics,7,7,(ii) the spring balance as a device for measuring force; (iii.) work done per unit volume in springs and elastic strings;
+P12-C01,Physics,7,7,10. Pressure
+P12-C02,Physics,7,7,(a) Atmospheric Pressure
+P12-C03,Physics,7,7,(i) definition of atmospheric pressure;
+P12-C04,Physics,7,7,(ii) units of pressure (S.I) units (Pa);
+P12-C05,Physics,7,7,(iii) measurement of pressure;
+P12-C06,Physics,7,7,(iv) simple mercury barometer; aneroid barometer and manometer;
+P12-C07,Physics,7,7,(v) variation of pressure with height;
+P12-C08,Physics,7,7,(vi) the use of barometer as an altimeter.
+P12-C09,Physics,7,7,(b) Pressure in liquids
+P12-C10,Physics,7,7,"(i) the relationship between pressure, depth and density (P = gh)"
+P12-C11,Physics,7,7,(ii) transmission of pressure in liquids (Pascal’s Principle)
+P12-C12,Physics,7,7,(iii) application
+P13-C01,Physics,7,7,11. Liquids At Rest
+P13-C02,Physics,7,7,(i) determination of density of solids and liquids
+P13-C03,Physics,7,7,(ii) definition of relative density
+P13-C04,Physics,7,7,(iii) upthrust on a body immersed in a liquid
+P13-C05,Physics,7,7,"(iv) Archimedes’ principle and law of floatation and applications, e.g. ships and hydrometers."
+P14-C01,Physics,7,7,12. Temperature and Its Measurement
+P14-C02,Physics,7,7,(i) concept of temperature
+P14-C03,Physics,7,7,(ii) thermometric properties
+P14-C04,Physics,7,7,(iii) calibration of thermometers
+P14-C05,Physics,7,7,(iv) temperature scales –Celsius and Kelvin.
+P14-C06,Physics,7,7,(v) types of thermometers
+P14-C07,Physics,7,7,(vi) conversion from one scale of temperature to another
+P15-C01,Physics,8,8,13. Thermal Expansion
+P15-C02,Physics,8,8,(a) Solids
+P15-C03,Physics,8,8,"(i) definition and determination of linear, volume and area expansivities;"
+P15-C04,Physics,8,8,"(ii) effects and applications, e.g. expansion in building strips and railway lines;"
+P15-C05,Physics,8,8,(iii) relationship between different
+P15-C06,Physics,8,8,expansivities.
+P15-C07,Physics,8,8,(b) Liquids
+P15-C08,Physics,8,8,(i) volume expansivity;
+P15-C09,Physics,8,8,(ii) real and apparent expansivities;
+P15-C10,Physics,8,8,(iii) determination of volume expansivity;
+P15-C11,Physics,8,8,(iv) anomalous expansion of water.
+P16-C01,Physics,8,8,14. Gas Laws
+P16-C02,Physics,8,8,(i) Boyle’s law (isothermal process)
+P16-C03,Physics,8,8,(ii) Charle’s law (isobaric process)
+P16-C04,Physics,8,8,(iii) Pressure law (volumetric process)
+P16-C05,Physics,8,8,(iv) absolute zero of temperature
+P16-C06,Physics,8,8,(v) general gas equation: PV ( = constant ) T
+P16-C07,Physics,8,8,(vi) ideal gas equation Pv = nRT
+P16-C08,Physics,8,8,(iv) Van der waal gas
+P17-C01,Physics,8,8,15. Quantity of Heat
+P17-C02,Physics,8,8,(i) heat as a form of energy;
+P17-C03,Physics,8,8,(ii) definition of heat capacity and specific heat capacity of solids and liquids;
+P17-C04,Physics,8,9,(iii) determination of heat capacity and specific heat capacity of substances by simple methods e.g. method of mixtures and electrical method and Newton’s law of cooling
+P18-C01,Physics,9,9,16. Change of State
+P18-C02,Physics,9,9,(i) latent heat;
+P18-C03,Physics,9,9,(ii) specific latent heats of fusion and vaporization;
+P18-C04,Physics,9,9,"(iii) melting, evaporation and boiling;"
+P18-C05,Physics,9,9,(iv) the influence of pressure and of dissolved substances on boiling and melting points;
+P18-C06,Physics,9,9,(v) application in appliances.
+P19-C01,Physics,9,9,17. Vapours
+P19-C02,Physics,9,9,(i) unsaturated and saturated vapours;
+P19-C03,Physics,9,9,(ii) relationship between saturated vapour pressure (S.V.P) and boiling;
+P19-C04,Physics,9,9,(iii) determination of S.V.P by barometer tube method;
+P19-C05,Physics,9,9,"(iv) formation of dew, mist, fog, clouds and rain;"
+P19-C06,Physics,9,9,"(v) study of dew point, humidity and relative humidity;"
+P19-C07,Physics,9,9,(vi) hygrometry; estimation of the humidity of the atmosphere using wet and dry bulb
+P19-C08,Physics,9,9,hygrometers.
+P20-C01,Physics,9,9,18. Structure of Matter and Kinetic Theory
+P20-C02,Physics,9,9,(a) Molecular nature of matter
+P20-C03,Physics,9,9,(i) atoms and molecules;
+P20-C04,Physics,9,9,"(ii) molecular theory: explanation of Brownian motion, diffusion, surface tension, capillarity, adhesion, cohesion and angles of contact law of definite proportion;"
+P20-C05,Physics,9,9,(iii) examples and applications.
+P20-C06,Physics,9,9,(b) Kinetic Theory
+P20-C07,Physics,9,9,(i) assumptions of the kinetic theory
+P20-C08,Physics,9,10,"(ii) using the theory to explain the pressure exerted by gas, Boyle’s law, Charles’ law, melting, boiling, vapourization, change in temperature, evaporation, etc."
+P21-C01,Physics,10,10,19. Heat Transfer
+P21-C02,Physics,10,10,"(i) conduction, convection and radiation as modes of heat transfer;"
+P21-C03,Physics,10,10,"(ii) temperature gradient, thermal conductivity and heat flux;"
+P21-C04,Physics,10,10,(iii) effect of the nature of the surface on the energy radiated and absorbed by it;
+P21-C05,Physics,10,10,(iv) the conductivities of common materials;
+P21-C06,Physics,10,10,(v) the thermos flask and vacuum flask;
+P21-C07,Physics,10,10,(vi) land and sea breeze;
+P21-C08,Physics,10,10,(vii) combustion engine.
+P22-C01,Physics,10,10,20. Waves
+P22-C02,Physics,10,10,(a) Production and Propagation
+P22-C03,Physics,10,10,(i) wave motion;
+P22-C04,Physics,10,10,(ii) vibrating systems as source of waves;
+P22-C05,Physics,10,10,(iii) waves as mode of energy transfer;
+P22-C06,Physics,10,10,(iv) distinction between particle motion and wave motion;
+P22-C07,Physics,10,10,"(v) relationship between frequency, wavelength and wave velocity (V=f λ);"
+P22-C08,Physics,10,10,"(vi) phase difference, wave number and wave vector;"
+P22-C09,Physics,10,10,(vii) progressive wave equation e.g. 2  ( ) Y = A sin vt   
+P22-C10,Physics,10,10,(b) Classification
+P22-C11,Physics,10,10,(i) types of waves; mechanical and electromagnetic waves;
+P22-C12,Physics,10,10,(ii) longitudinal and transverse waves;
+P22-C13,Physics,10,10,(iii) stationary and progressive waves;
+P22-C14,Physics,10,10,"(iv) examples of waves from springs, ropes, stretched strings and the ripple tank."
+P22-C15,Physics,11,11,(c) Characteristics/Properties
+P22-C16,Physics,11,11,"(i) reflection, refraction, diffraction and plane polarization;"
+P22-C17,Physics,11,11,(ii) superposition of waves e.g. interference
+P22-C18,Physics,11,11,(iii) Beats;
+P22-C19,Physics,11,11,(iv) Doppler effects (qualitative treatment only).
+P23-C01,Physics,11,11,21. Propagation of Sound Waves
+P23-C02,Physics,11,11,(i) the necessity for a material medium;
+P23-C03,Physics,11,11,"(ii) speed of sound in solids, liquids and air;"
+P23-C04,Physics,11,11,"(iii) reflection of sound; echoes, reverberation and their applications;"
+P23-C05,Physics,11,11,(v) advantages and disadvantages of echoes and reverberations.
+P24-C01,Physics,11,11,22. Characteristics of Sound Waves
+P24-C02,Physics,11,11,(i) noise and musical notes;
+P24-C03,Physics,11,11,"(ii) quality, pitch, intensity and loudness and their application to musical instruments;"
+P24-C04,Physics,11,11,(iii) simple treatment of harmonics and overtones produced by vibrating strings and their columns 1 T Fo= (  = m /  ) 2 L 
+P24-C05,Physics,11,11,(iv) acoustic examples of resonance;
+P24-C06,Physics,11,11,(v) frequency of a note emitted by air columns in closed and open pipes in relation to their
+P24-C07,Physics,11,11,lengths.
+P25-C01,Physics,11,11,23. Light Energy
+P25-C02,Physics,11,11,(a) Sources of Light
+P25-C03,Physics,12,12,(i) natural and artificial sources of light;
+P25-C04,Physics,12,12,(ii) luminous and non-luminous objects.
+P25-C05,Physics,12,12,(b) Propagation of light
+P25-C06,Physics,12,12,"(i) speed, frequency and wavelength of light;"
+P25-C07,Physics,12,12,(ii) formation of shadows and eclipse;
+P25-C08,Physics,12,12,(iii) the pin-hole camera.
+P26-C01,Physics,12,12,24. Reflection of Light at Plane and Curved Surfaces
+P26-C02,Physics,12,12,(i) laws of reflection;
+P26-C03,Physics,12,12,(ii) application of reflection of light;
+P26-C04,Physics,12,12,"(iii) formation of images by plane, concave and convex mirrors and ray diagrams;"
+P26-C05,Physics,12,12,(iv) use of the mirror formula: 1 1 1 = + f u v
+P26-C06,Physics,12,12,(v) linear and angular magnification.
+P27-C01,Physics,12,12,25. Refraction of Light Through at Plane and Curved Surfaces
+P27-C02,Physics,12,12,(i) explanation of refraction in terms of velocity of light in the media;
+P27-C03,Physics,12,12,(ii) laws of refraction;
+P27-C04,Physics,12,12,(iii) definition of refractive index of a medium;
+P27-C05,Physics,12,12,(iv) determination of refractive index of glass and liquid using Snell’s law;
+P27-C06,Physics,12,12,(v) real and apparent depth and lateral displacement;
+P27-C07,Physics,12,12,(vi) critical angle and total internal reflection.
+P27-C08,Physics,12,12,(b) Glass Prism
+P27-C09,Physics,12,12,(i) use of the minimum deviation formula:  A + D  sin   2 U =  A  sin   2
+P27-C10,Physics,12,12,"(ii) type of lenses: triangular, rectangularetc"
+P27-C11,Physics,13,13,(iii) use of lens formula: 1 1 1 = + and Newton’s formular (F2 = ab) f u v
+P27-C12,Physics,13,13,(iv) magnification.
+P28-C01,Physics,13,13,26. Optical Instruments
+P28-C02,Physics,13,13,"(i) general principles of microscopes, telescopes, projectors, cameras and the human eye (physiological details of the eye are not required);"
+P28-C03,Physics,13,13,(ii) power of a lens;
+P28-C04,Physics,13,13,(iii) angular magnification;
+P28-C05,Physics,13,13,(iv) near and far points;
+P28-C06,Physics,13,13,(v) sight defects and their corrections.
+P29-C01,Physics,13,13,27. (a) Dispersion of light and colours
+P29-C02,Physics,13,13,(i) dispersion of white light by a triangular Prism;
+P29-C03,Physics,13,13,(ii) production of pure spectrum;
+P29-C04,Physics,13,13,(iii) colour mixing by addition and subtraction;
+P29-C05,Physics,13,13,(iv) colour of objects and colour filters;
+P29-C06,Physics,13,13,(v) rainbow and formation. (b)Electromagnetic spectrum
+P29-C07,Physics,13,13,(i) description of sources and uses of various types of radiation.
+P30-C01,Physics,13,13,28. Electrostatics
+P30-C02,Physics,13,13,(i) existence of positive and negative charges in matter;
+P30-C03,Physics,13,13,"(ii) charging a body by friction, contact and induction;"
+P30-C04,Physics,13,13,(iii) electroscope;
+P30-C05,Physics,13,13,"(iv) Coulomb’s inverse square law, electric field and potential;"
+P30-C06,Physics,13,13,(v) electric field intensity potential and potential difference;
+P30-C07,Physics,14,14,(vi) electric discharge and lightning.
+P31-C01,Physics,14,14,29. Capacitors
+P31-C02,Physics,14,14,(i) types and functions of capacitors;
+P31-C03,Physics,14,14,(ii) parallel plate capacitors;
+P31-C04,Physics,14,14,(iii) capacitance of a capacitor;
+P31-C05,Physics,14,14,"(iv) the relationship between capacitance, area separation of plates and medium between the plates EA C = d"
+P31-C06,Physics,14,14,(v) capacitors in series and parallel;
+P31-C07,Physics,14,14,(vi) energy stored in a capacitor.
+P32-C01,Physics,14,14,30. Electric Cells
+P32-C02,Physics,14,14,(i) simple voltaic cell and its defects;
+P32-C03,Physics,14,14,"(ii) Daniel cell, Leclanche cell (wet and dry);"
+P32-C04,Physics,14,14,(iii) lead –acid accumulator and Nickel-Iron (Nife) Lithium lon and Mercury cadmium;
+P32-C05,Physics,14,14,(iv) maintenance of cells and batteries (detail treatment of the chemistry of a cell is not required);
+P32-C06,Physics,14,14,(vi) arrangement of cells;
+P32-C07,Physics,14,14,(vii) efficiency of a cell.
+P33-C01,Physics,14,14,31. Current Electricity
+P33-C02,Physics,14,14,"(i) electromagnetic force (emf), potential difference (p.d.), current, internal resistance of a cell and lost Volt;"
+P33-C03,Physics,14,14,"(ii) Ohm’s law, resistivity and conductivity;"
+P33-C04,Physics,14,14,(iii) measurement of resistance;
+P33-C05,Physics,14,14,(iv) meter bridge;
+P33-C06,Physics,14,14,(v) resistance in series and in parallel and their combination;
+P33-C07,Physics,14,14,"(vi) the potentiometer method of measuring emf, current and internal resistance of a cell."
+P33-C08,Physics,14,14,(i) electrical networks.
+P34-C01,Physics,15,15,32. Electrical Energy and Power
+P34-C02,Physics,15,15,(i) concepts of electrical energy and power;
+P34-C03,Physics,15,15,(ii) commercial unit of electric energy and power;
+P34-C04,Physics,15,15,(iii) electric power transmission
+P34-C05,Physics,15,15,(v) heating effects of electric current;
+P34-C06,Physics,15,15,(vi) electrical wiring of houses;
+P34-C07,Physics,15,15,(vii) use of fuses.
+P35-C01,Physics,15,15,33. Magnets and Magnetic Fields
+P35-C02,Physics,15,15,(i) natural and artificial magnets;
+P35-C03,Physics,15,15,(ii) magnetic properties of soft iron and steel;
+P35-C04,Physics,15,15,(iii) methods of making magnets and demagnetization;
+P35-C05,Physics,15,15,(iv) concept of magnetic field;
+P35-C06,Physics,15,15,(v) magnetic field of a permanent magnet;
+P35-C07,Physics,15,15,"(vi) magnetic field round a straight current carrying conductor, circular wire and solenoid;"
+P35-C08,Physics,15,15,"(vii) properties of the earth’s magnetic field; north and south poles, magnetic meridian and angle of dip and declination;"
+P35-C09,Physics,15,15,(viii) flux and flux density;
+P35-C10,Physics,15,15,(ix) variation of magnetic field intensity over the earth’s surface
+P35-C11,Physics,15,15,(x) applications: earth’s magnetic field in navigation and mineral exploration.
+P36-C01,Physics,16,16,34. Force on a Current-Carrying Conductor in a Magnetic Field
+P36-C02,Physics,16,16,(i) quantitative treatment of force between two parallel current-carrying conductors;
+P36-C03,Physics,16,16,(ii) force on a charge moving in a magnetic field;
+P36-C04,Physics,16,16,(iii) the d. c. motor;
+P36-C05,Physics,16,16,(iv) electromagnets;
+P36-C06,Physics,16,16,(v) carbon microphone;
+P36-C07,Physics,16,16,(vi) moving coil and moving iron instruments;
+P36-C08,Physics,16,16,(viii) conversion of galvanometers to ammeters and voltmeter using shunts and multipliers;
+P36-C09,Physics,16,16,(ix) sensitivity of a galvanometer.
+P37-C01,Physics,16,16,35. (a) Electromagnetic Induction
+P37-C02,Physics,16,16,(i) Faraday’s laws of electromagnetic induction;
+P37-C03,Physics,16,16,(ii) factors affecting induced emf;
+P37-C04,Physics,16,16,(iii) Lenz’s law as an illustration of the principle of conservation of energy;
+P37-C05,Physics,16,16,(iv) a.c. and d.c generators;
+P37-C06,Physics,16,16,(v) transformers;
+P37-C07,Physics,16,16,(vi) the induction coil.
+P37-C08,Physics,16,16,(b) Inductance
+P37-C09,Physics,16,16,(i) explanation of inductance;
+P37-C10,Physics,16,16,(ii) unit of inductance;
+P37-C11,Physics,16,16,(iii) energy stored in an inductor: E= 1 I2L 2
+P37-C12,Physics,16,16,(iv) application/uses of inductors.
+P37-C13,Physics,16,16,(c) Eddy Current
+P37-C14,Physics,16,16,(i) reduction of eddy current
+P37-C15,Physics,16,16,(ii) applications of eddy current
+P38-C01,Physics,17,17,36. Simple A. C. Circuits
+P38-C02,Physics,17,17,(i) explanation of a.c. current and voltage;
+P38-C03,Physics,17,17,(ii) peak and r.m.s. values;
+P38-C04,Physics,17,17,(iii) a.c. source connected to a resistor;
+P38-C05,Physics,17,17,(iv) a.c source connected to a capacitor- (capacitive reactance);
+P38-C06,Physics,17,17,(v) a.c source connected to an inductor (inductive reactance);
+P38-C07,Physics,17,17,(vi) R-L-C circuits;
+P38-C08,Physics,17,17,"(vii) vector diagram, phase angle and power factor;"
+P38-C09,Physics,17,17,(viii) resistance and impedance;
+P38-C10,Physics,17,17,(ix) effective voltage in an R-L-C circuits;
+P38-C11,Physics,17,17,(x) resonance and resonance frequency: 1 F0 = 2  LC
+P39-C01,Physics,17,17,37. Conduction of Electricity Through
+P39-C02,Physics,17,17,(a) liquids
+P39-C03,Physics,17,17,(i) electrolytes and non-electrolyte;
+P39-C04,Physics,17,17,(ii) concept of electrolysis;
+P39-C05,Physics,17,17,(iii) Faraday’s laws of electrolysis;
+P39-C06,Physics,17,17,"(iv) application of electrolysis, e.g. electroplating, calibration of ammeter etc."
+P39-C07,Physics,17,17,(b) gases
+P39-C08,Physics,17,17,(i) discharge through gases (qualitative treatment only);
+P39-C09,Physics,17,17,(ii) application of conduction of electricity through gases;
+P40-C01,Physics,17,17,38. Elementary Modern Physics-Bohr’s Theory
+P40-C02,Physics,17,17,(i) models of the atom and their limitations;
+P40-C03,Physics,17,17,(ii) elementary structure of the atom;
+P40-C04,Physics,17,17,(iii) energy levels and spectra;
+P40-C05,Physics,17,17,(iv) thermionic and photoelectric emissions;
+P40-C06,Physics,18,18,(v) Einstein’s equation and stopping potential
+P40-C07,Physics,18,18,(vi) applications of thermionic emissions and photoelectric effects;
+P40-C08,Physics,18,18,(vii) simple method of production of x-rays;
+P40-C09,Physics,18,18,"(viii) properties and applications of alpha, beta and gamma rays;"
+P40-C10,Physics,18,18,(ix) half-life and decay constant;
+P40-C11,Physics,18,18,(x) simple ideas of production of energy by fusion and fission;
+P40-C12,Physics,18,18,"(xi) binding energy, mass defect and Einstein’s Energy equation [∆E = ∆Mc2]"
+P40-C13,Physics,18,18,(xii) wave-particle (duality of matter);
+P40-C14,Physics,18,18,(xiii) electron diffraction;
+P40-C15,Physics,18,18,(xiv) the uncertainty principle.
+P41-C01,Physics,18,18,39. Introductory Electronics
+P41-C02,Physics,18,18,"(i) distinction between metals, semiconductors and insulators (elementary knowledge of band gap is required);"
+P41-C03,Physics,18,18,(ii) intrinsic and extrinsic semiconductors (n- type and p-type semiconductors);
+P41-C04,Physics,18,18,(iii) uses of semiconductors and diodes in rectification and transistors in amplification;
+P41-C05,Physics,18,18,(iv) elementary knowledge of diodes and
+P41-C06,Physics,18,18,transistors.
+C01-C01,Chemistry,1,1,1. Separation of Mixtures and Purification of Chemical Substances
+C01-C02,Chemistry,1,1,(a) Pure and impure substances
+C01-C03,Chemistry,1,1,(b) Boiling and melting points
+C01-C04,Chemistry,1,1,"(c) Elements, compounds and mixtures"
+C01-C05,Chemistry,1,1,(d) Chemical and physical changes
+C01-C06,Chemistry,1,1,"(e) Separation processes: Evaporation, simple and fractional distillation, sublimation, filtration, crystallization, paper and column chromatography, simple and fractional crystallization, magnetization,"
+C01-C07,Chemistry,1,1,decantation.
+C02-C01,Chemistry,1,1,"2. Chemical Combination Laws of definite, multiple and reciprocal proportions, law of conservation of matter, Gay Lussac’s law of combining volumes, Avogadro’s law; chemical symbols, formulae, equations and their uses, relative atomic mass based on 12C=12, the mole concept and Avogadro’s number and stoichiometry of"
+C02-C02,Chemistry,1,1,reactions.
+C03-C01,Chemistry,1,1,3. Kinetic Theory of Matter and Gas Laws
+C03-C02,Chemistry,1,1,(a) Phenomena to support the kinetic theory of matter using
+C03-C03,Chemistry,2,2,"(i) melting,"
+C03-C04,Chemistry,2,2,(ii) vapourization
+C03-C05,Chemistry,2,2,(iii) boiling
+C03-C06,Chemistry,2,2,(iv) freezing
+C03-C07,Chemistry,2,2,(v) condensation in terms of molecular motion and Brownian
+C03-C08,Chemistry,2,2,movement.
+C03-C09,Chemistry,2,2,"(b) (i) The laws of Boyle, Charles, Graham and Dalton (law of partial pressure); combined gas law, molar volume and atomicity of"
+C03-C10,Chemistry,2,2,gases.
+C03-C11,Chemistry,2,2,(ii) The ideal gas equation (PV = nRT).
+C03-C12,Chemistry,2,2,(iii) The relationship between vapour density of gases and the relative molecular mass.
+C04-C01,Chemistry,2,2,4. Atomic Structure and Bonding
+C04-C02,Chemistry,2,2,"(a) (i)The concept of atoms, molecules and ions, the works of Dalton, Millikan, Rutherford, Moseley, Thompson and Bohr."
+C04-C03,Chemistry,2,2,"(ii) Atomic structure, electron configuration, atomic number, mass number and isotopes; specific examples should be drawn from elements of atomic number 1 to 20."
+C04-C04,Chemistry,2,2,(iii) Shapes of s and p orbitals.
+C04-C05,Chemistry,2,2,"(b) The periodic table and periodicity of elements, presentation of the periodic table with a view to recognizing families of elements e.g. alkali metals, halogens, the noble gases and transition metals. The variation of the following properties: ionization energy, ionic radii, electron affinity and electronegativity."
+C04-C06,Chemistry,2,2,"(c) Chemical bonding. Electrovalency and covalency, the electron configuration of elements and their tendency to attain the noble gas structure. Hydrogen bonding and metallic bonding as special types of electrovalency and covalency respectively; coordinate bond as a type of covalent bond as illustrated by complexes like [Fe(CN)6]3-, [Fe(CN)6]4-, [Cu(NH3)4]2+and [Ag(NH3)2]+; van der Waals’ forces should be mentioned as a special type of bonding forces."
+C04-C07,Chemistry,2,2,"(d) Shapes of simple molecules: linear ((H2, O2, C12, HCl and CO2), non-linear (H2O), tetrahedral; (CH4) and pyramidal (NH3)."
+C04-C08,Chemistry,3,3,(e) Nuclear Chemistry:
+C04-C09,Chemistry,3,3,(i) Radioactivity – Types and properties of radiations
+C04-C10,Chemistry,3,3,"(ii) Nuclear reactions. Simple equations, uses and applications of natural and artificial radioactivity."
+C05-C01,Chemistry,3,3,5. Air
+C05-C02,Chemistry,3,3,"(a) The natural gaseous constituents and their proportion in the air. – nitrogen, oxygen, water vapour, carbon (IV) oxide and the noble gases (argon and neon)."
+C05-C03,Chemistry,3,3,(b) Air as a mixture and some uses of the noble gas.
+C06-C01,Chemistry,3,3,6. Water
+C06-C02,Chemistry,3,3,(a) Water as a product of the combustion of hydrogen and its composition by
+C06-C03,Chemistry,3,3,volume.
+C06-C04,Chemistry,3,3,"(b) Water as a solvent, atmospheric gases dissolved in water and their biological"
+C06-C05,Chemistry,3,3,significance.
+C06-C06,Chemistry,3,3,(c) Hard and soft water: Temporary and permanent hardness and methods of softening hard water.
+C06-C07,Chemistry,3,3,(d) Treatment of water for town supply.
+C06-C08,Chemistry,3,3,"(e) Water of crystallization, efflorescence, deliquescence and hygroscopy. Example of the substances exhibiting these properties and their uses."
+C07-C01,Chemistry,3,3,6. Solubility
+C07-C02,Chemistry,3,3,"(a) Unsaturated, saturated and supersaturated solutions. Solubility curves and simple deductions from them, (solubility defined in terms of mole per dm3) and simple"
+C07-C03,Chemistry,3,3,calculations.
+C07-C04,Chemistry,4,4,"(b) Solvents for fats, oil and paints and the use of such solvents for the removal of stains."
+C07-C05,Chemistry,4,4,"(c) True and False solutions (Suspensions and colloids): Properties and examples. Harmattan haze and water paints as examples of suspensions and fog, milk, aerosol spray, emulsion paints and rubber solution as examples of colloids."
+C08-C01,Chemistry,4,4,8. Environmental Pollution
+C08-C02,Chemistry,4,4,(a) Sources and effects of pollutants.
+C08-C03,Chemistry,4,4,"(b) Air pollution: Examples of air pollutants such as H2S, CO, SO2, oxides of nitrogen, chlorofluorocarbons and dust."
+C08-C04,Chemistry,4,4,(c) Water pollution Sewage and oil pollution should be
+C08-C05,Chemistry,4,4,known.
+C08-C06,Chemistry,4,4,"(d) Soil pollution: Oil spillage, biodegradable and non-biodegradable pollutants."
+C09-C01,Chemistry,4,4,"9. Acids, Bases and Salts"
+C09-C02,Chemistry,4,4,"(a) General characteristics, properties and uses of acids, bases and salts. Acids/base indicators, basicity of acids; normal, acidic, basic and double salts. An acid defined as a substance whose aqueous solution furnishes H3O+ions or as a proton donor. Ethanoic, citric and tartaric acids as examples of naturally occurring organic acids, alums as examples of double salts, preparation of salts by neutralization, precipitation and action of acids on metals. Oxides and trioxocarbonate (IV) salts"
+C09-C03,Chemistry,4,4,"(b) Qualitative comparison of the conductance of molar solutions of strong and weak acids and bases, relationship between conductance and amount of ions present."
+C09-C04,Chemistry,5,5,(c) pH and pOH scale; Simple calculations
+C09-C05,Chemistry,5,5,(d) Acid/base titrations.
+C09-C06,Chemistry,5,5,"(e) Hydrolysis of salts: Simple examples such as NH4Cl, AlCl3, Na2CO3and CH3COONa"
+C10-C01,Chemistry,5,5,10. Oxidation and Reduction - Redox
+C10-C02,Chemistry,5,5,(a) Oxidation in terms of the addition of oxygen or removal of hydrogen.
+C10-C03,Chemistry,5,5,(b) Reduction as removal of oxygen or addition of hydrogen.
+C10-C04,Chemistry,5,5,(c) Oxidation and reduction in terms of electron transfer.
+C10-C05,Chemistry,5,5,(d) Use of oxidation numbers. Oxidation and reduction treated as change in oxidation number and use of oxidation numbers in balancing simple equations.
+C10-C06,Chemistry,5,5,(e) IUPAC nomenclature of inorganic compounds using oxidation number.
+C10-C07,Chemistry,5,5,(f) Tests for oxidizing and reducing agents.
+C11-C01,Chemistry,5,5,10. Electrolysis
+C11-C02,Chemistry,5,5,(a) Electrolytes and non-electrolytes. Faraday’s laws of electrolysis.
+C11-C03,Chemistry,5,5,"(b) (i) Electrolysis of dilute H2SO4, aqueous CuSO4, CuC12 solution, dilute and concentrated NaC1 solutions and fused NaC1"
+C11-C04,Chemistry,5,5,(ii) Factors affecting discharge of ions at the electrodes.
+C11-C05,Chemistry,6,6,"(c) Uses of electrolysis: Purification of metals e.g. copper and production of elements and compounds (Al, Na, O2, Cl2 and NaOH)."
+C11-C06,Chemistry,6,6,"(d) Electrochemical cells: Electrochemical series (K, Ca,Na, Mg, Al, Zn, Fe, Sn, Pb, H, Cu, Hg, Ag, Au,) half-cell reactions and electrode potentials. (Simple calculations only)."
+C11-C07,Chemistry,6,6,"(e) Corrosion as an electrolytic process, cathodic protection of metals, painting, electroplating and coating with grease or oil as ways of preventing iron from corrosion."
+C12-C01,Chemistry,6,6,12. Energy Changes
+C12-C02,Chemistry,6,6,"(a) Energy changes(∆H) accompanying physical and chemical changes: dissolution of substances in/or reaction with water e.g. Na, NaOH, K, NH4Cl. Endothermic (+∆H) and exothermic (-∆H) reactions."
+C12-C03,Chemistry,6,6,(b) Entropy as an order-disorder phenomenon: simple illustrations like mixing of gases and dissolution of salts.
+C12-C04,Chemistry,6,6,"(c) Spontaneity of reactions: ∆Gѳ = 0 as a criterion for equilibrium, ∆G greater or less than zero as a criterion for non-spontaneity or spontaneity respectively."
+C13-C01,Chemistry,6,6,13. Rates of Chemical Reaction
+C13-C02,Chemistry,6,6,(a) Elementary treatment of the following factors which can change the rate of a chemical reaction:
+C13-C03,Chemistry,6,6,(i) Temperature e.g. the reaction between HCl and Na2S2O3 or Mg and HCl
+C13-C04,Chemistry,7,7,"(ii) Concentration/pressure e.g. the reaction between HCl and Na2S2O3, HCl and marble and the iodine clock reaction, for gaseous systems, pressure may be used as concentration term."
+C13-C05,Chemistry,7,7,(iii) Surface area e.g. the reaction between marble and HCl with marble in
+C13-C06,Chemistry,7,7,(i) powdered form
+C13-C07,Chemistry,7,7,(ii) lumps of the same mass.
+C13-C08,Chemistry,7,7,(iv) Catalyst e.g. the decomposition of H2O2 or KClO3 in the presence or absence of MnO2
+C13-C09,Chemistry,7,7,(b) Reaction rate curves.
+C13-C10,Chemistry,7,7,"(c) Activation energy Qualitative treatment of Arrhenius’ law and the collision theory, effect of light on some"
+C13-C11,Chemistry,7,7,reactions. e.g. halogenation of alkanes
+C14-C01,Chemistry,7,7,14. Chemical Equilibra Reversible reactions and factors governing the equilibrium position. Dynamic
+C14-C02,Chemistry,7,7,equilibrium. Le Chatelier’s principle and equilibrium constant. Simple examples to include action of steam on iron and N2O4 2NO2. No calculation will be required.
+C15-C01,Chemistry,7,7,15. Non-metals and Their Compounds
+C15-C02,Chemistry,7,7,"(a) Hydrogen: commercial production from water gas and cracking of petroleum fractions, laboratory preparation, properties, uses and test for hydrogen."
+C15-C03,Chemistry,7,7,"(c) Halogens: Chlorine as a representative element of the halogen. Laboratory preparation, industrial preparation by electrolysis, properties and uses, e.g. water sterilization, bleaching, manufacture of HCl, plastics and"
+C15-C04,Chemistry,7,8,insecticides. Hydrogen chloride and Hydrochloric acid: Preparation and properties. Chlorides and test for chlorides.
+C15-C05,Chemistry,8,8,(c) Oxygen and Sulphur
+C15-C06,Chemistry,8,8,"(i) Oxygen: Laboratory preparation, properties and uses. Commercial production from liquid air. Oxides: Acidic, basic, amphoteric and neutral, trioxygen (ozone) as an allotrope and the importance of ozone in the atmosphere."
+C15-C07,Chemistry,8,8,"(ii) Sulphur: Uses and allotropes: preparation of allotropes is not expected. Preparation, properties and uses of sulphur (IV) oxide, the reaction of SO2 with alkalis. Trioxosulphate (IV) acid and its salts, the effect of acids on salts of trioxosulphate (IV), Tetraoxosulphate (VI) acid: Commercial preparation (contact process only), properties as a dilute acid, an oxidizing and a dehydrating agents and uses. Test for SO42-. Hydrogen sulphide: Preparation and properties as a weak acid, reducing and precipitating"
+C15-C08,Chemistry,8,8,agents. Test for S2-
+C15-C09,Chemistry,8,8,(d) Nitrogen:
+C15-C10,Chemistry,8,8,(i) Laboratory preparation
+C15-C11,Chemistry,8,8,(ii) Production from liquidair
+C15-C12,Chemistry,8,8,"(iii) Ammonia: Laboratory and industrial preparations (Haber Process only), properties and uses, ammonium salts and their uses, oxidation of ammonia to nitrogen (IV) oxide and trioxonitrate (V) acid. Test for NH4+"
+C15-C13,Chemistry,8,8,(iv) Trioxonitrate (V) acid: Laboratory preparation from ammonia; properties and uses. Trioxonitrate (V) salt- action of heat and uses. Test for NO3-
+C15-C14,Chemistry,8,9,(v) Oxides of nitrogen: Properties. The nitrogen cycle.
+C15-C15,Chemistry,9,9,(e) Carbon:
+C15-C16,Chemistry,9,9,(i) Allotropes: Uses and properties
+C15-C17,Chemistry,9,9,"(ii) Carbon (IV) oxide: Laboratory preparation, properties and uses. Action of heat on trioxocarbonate (IV) salts and test for CO32-"
+C15-C18,Chemistry,9,9,"(iii) Carbon (II) oxide: Laboratory preparation, properties including its effect on blood; sources of carbon (II) oxide to include charcoal, fire and exhaust"
+C15-C19,Chemistry,9,9,fumes.
+C15-C20,Chemistry,9,9,"(iv) Coal: Different types, products obtained from destructive distillation of wood and coal."
+C15-C21,Chemistry,9,9,(v) Coke: Gasification and uses. Manufacture of synthesis gas and uses.
+C16-C01,Chemistry,9,9,16. Metals and their compounds
+C16-C02,Chemistry,9,9,(a) General properties of metals
+C16-C03,Chemistry,9,9,(b) Alkali metals e.g. sodium
+C16-C04,Chemistry,9,9,"(i) Sodium hydroxide:- Production by electrolysis of brine, its action on aluminium, zinc and lead ions. Uses including precipitation of metallic"
+C16-C05,Chemistry,9,9,hydroxides.
+C16-C06,Chemistry,9,9,"(ii) Sodium trioxocarbonate (IV) and sodium hydrogen trioxocarbonate (IV): Production by Solvay process, properties and uses, e.g. Na2CO3 in the manufacture of"
+C16-C07,Chemistry,9,9,glass.
+C16-C08,Chemistry,9,9,"(iii) Sodium chloride: its occurrence in sea water and uses, the economic importance of sea water and the recovery of sodium chloride."
+C16-C09,Chemistry,9,9,"(c) Alkaline-earth metals, e.g. calcium; calcium oxide, calcium hydroxide and calcium trioxocarbonate (IV); Properties and uses. Preparation of calcium oxide from sea shells, the chemical composition of cement and the setting of mortar. Test for Ca2+."
+C16-C10,Chemistry,10,10,"(d) Aluminium Purification of bauxite, electrolytic extraction, properties and uses of aluminium and its compounds. Test for A13+"
+C16-C11,Chemistry,10,10,(e) Tin Extraction from its ores. Properties and uses.
+C16-C12,Chemistry,10,10,(f) Metals of the first transition series. Characteristic properties:
+C16-C13,Chemistry,10,10,(i) electron configuration
+C16-C14,Chemistry,10,10,(ii) oxidation states
+C16-C15,Chemistry,10,10,(iii) complex ion formation
+C16-C16,Chemistry,10,10,(iv) formation of coloured ions
+C16-C17,Chemistry,10,10,(v) catalysis
+C16-C18,Chemistry,10,10,"(g) Iron Extraction from sulphide and oxide ores, properties and uses, different forms of iron and their properties and advantages of steel over iron. Test for Fe2+ and Fe3+"
+C16-C19,Chemistry,10,10,"(h) Copper Extraction from sulphide and oxide ores, properties and uses of copper. Preparation and uses of copper ( II ) Tetraoxosulphate (VI). Test for Cu2+"
+C16-C20,Chemistry,10,10,"(i) Alloy Steel, stainless steel, brass, bronze, type-metal, duralumin, soft solder, permallory and alnico (constituents and uses only)."
+C17-C01,Chemistry,10,10,"17. Organic Compounds An introduction to the tetravalency of carbon, the general formula, IUPAC nomenclature and the determination of empirical formula of each class of the organic compounds mentioned below."
+C17-C02,Chemistry,10,10,(a) Aliphatic hydrocarbons
+C17-C03,Chemistry,10,10,"(i) Alkanes Homologous series in relation to physical properties, substitution reaction and a few examples and uses of halogenated"
+C17-C04,Chemistry,11,11,"products. Isomerism: structural only (examples on isomerism should not go beyond six carbon atoms). Petroleum: composition, fractional distillation and major products; cracking and reforming, Petrochemicals – starting materials of organic syntheses, quality of petrol and meaning of octane number."
+C17-C05,Chemistry,11,11,"(ii) Alkenes Isomerism: structural and geometric isomerism, additional and polymerization reactions, polythene and synthetic rubber as examples of products of polymerization and its use in vulcanization."
+C17-C06,Chemistry,11,11,"(iii) Alkynes Ethyne – production from action of water on carbides, simple reactions and properties of ethyne."
+C17-C07,Chemistry,11,11,"(b) Aromatic hydrocarbons e.g. benzene - structure, properties and uses."
+C17-C08,Chemistry,11,11,"(c) Alkanols Primary, secondary, tertiary – production of ethanol by fermentation and from petroleum by-products. Local examples of fermentation and distillation, e.g. gin from palm wine and other local sources and glycerol as a polyhydric"
+C17-C09,Chemistry,11,11,"alkanol. Reactions of OH group – oxidation as a distinguishing test among primary, secondary and tertiary alkanols (Lucas test)."
+C17-C10,Chemistry,11,11,(d) Alkanals and alkanones. Chemical test to distinguish between alkanals and alkanones.
+C17-C11,Chemistry,11,11,"(e) Alkanoic acids. Chemical reactions; neutralization and esterification, ethanedioic (oxalic) acid as an example of a dicarboxylic acid and benzene carboxylic acid as an example of an aromatic acid."
+C17-C12,Chemistry,12,12,(f) Alkanoates Formation from alkanoic acids and alkanols – fats and oils as alkanoates. Saponification: Production of soap and margarine from alkanoates and distinction between detergents and soaps.
+C17-C13,Chemistry,12,12,"(g) Amines (Alkanamines) Primary, Secondary, and tertiary"
+C17-C14,Chemistry,12,12,"(h) Carbohydrates Classification – mono-, di- and polysaccharides; composition, chemical tests for simple sugars and reaction with concentrated tetraoxosulphate (VI) acid. Hydrolysis of complex sugars e.g. cellulose from cotton and starch from cassava, the uses of sugar and starch in the production of alcoholic beverages, pharmaceuticals and textiles."
+C17-C15,Chemistry,12,12,"(i) Proteins: Primary structures, hydrolysis and tests (Ninhydrin, Biuret, Millon’s and"
+C17-C16,Chemistry,12,12,xanthoproteic) Enzymes and their functions.
+C17-C17,Chemistry,12,12,"(j) Polymers: Natural and synthetic rubber; addition and condensation polymerization. Methods of preparation, examples and uses. Thermoplastic and thermosetting plastics."
+C18-C01,Chemistry,12,12,"(k) Chemistry and Industry Chemical industries: Types, raw materials and relevance; Biotechnology."
+E01-C01,English,1,1,A. Comprehension
+E01-C02,English,1,1,(a) description
+E01-C03,English,1,1,(b) narration
+E01-C04,English,1,1,(c) exposition
+E01-C05,English,1,1,(d) argumentation/persuasion
+E01-C06,English,1,1,(i) Each of the three passages to be set (one will be a cloze test) should reflect various disciplines and be about 200 words long.
+E01-C07,English,1,1,(ii) Questions on the passages will test the following:
+E01-C08,English,1,1,(a) Comprehension of the whole or part of each passage.
+E01-C09,English,1,1,"(b) Comprehension of words, phrases, clauses, sentences, figures of speech and idioms as used in the passages."
+E01-C10,English,1,1,"(c) Coherence and logical reasoning (deductions, inferences, etc)."
+E01-C11,English,1,1,(d) Approved Reading Text.
+E01-C12,English,1,1,(e) Synthesis of ideas from the
+E01-C13,English,1,1,passages.
+E01-C14,English,2,2,NOTE: Synthesis of ideas means the art of combining distinct or separate pieces of information to form a complete whole as summary.
+E02-C01,English,2,2,B. Lexis and Structure
+E02-C02,English,2,2,(a) synonyms
+E02-C03,English,2,2,(b) antonyms
+E02-C04,English,2,2,(c) clause and sentence patterns
+E02-C05,English,2,2,(d) word classes and their functions
+E02-C06,English,2,2,"(e) mood, tense, aspect, number, agreement/concord, degree (positive, comparative and superlative) and question tags"
+E02-C07,English,2,2,(f) mechanics
+E02-C08,English,2,2,"(g) ordinary usage, figurative usage and idiomatic usage."
+E02-C09,English,2,2,NOTE: Idioms to be tested are those that are formal and expressed in Standard British English. (SBE).
+E03-C01,English,2,2,C. Oral Forms
+E03-C02,English,2,2,"(a) Vowels (monothongs, diphthongs and"
+E03-C03,English,2,2,triphthongs)
+E03-C04,English,2,2,(b) Consonants (including clusters)
+E03-C05,English,2,2,(c) Rhymes (including homophones)
+E03-C06,English,2,2,(d) Word stress (monosyllabic and polysyllabic)
+E03-C07,English,2,2,(e) Emphatic stress (in connected speech)
+E03-C08,English,2,2,NOTE: Emphatic stress involves the placement of stress on words in an utterance for the purpose of emphasis.
+E-Blueprint-00,English,3,3,Use of English
+E-Blueprint-02,English,3,3,D. THE STRUCTURE OF THE EXAMINATION
+E-Blueprint-06,English,3,3,SECTION A: Comprehension and Summary
+E-Blueprint-08,English,3,3,(a) 1comprehension passage - 5 questions
+E-Blueprint-10,English,3,3,(c) 1 cloze passage - 10 questions
+E-Blueprint-12,English,3,3,(d) 1 reading text - 10 questions
+E-Blueprint-18,English,3,3,SECTION B: Lexis and Structure
+E-Blueprint-20,English,3,3,(a) Sentence interpretation - 5 questions
+E-Blueprint-22,English,3,3,(b) Antonyms - 5 questions
+E-Blueprint-24,English,3,3,(c) Synonyms - 5questions
+E-Blueprint-26,English,3,3,(d) Basic Grammar - 10 questions
+E-Blueprint-32,English,3,3,SECTION C: Oral Forms
+E-Blueprint-34,English,3,3,a) Vowels - 2 questions
+E-Blueprint-36,English,3,3,b) Consonants - 2 questions
+E-Blueprint-38,English,3,3,c) Rhymes - 2 questions
+E-Blueprint-40,English,3,3,d) Word Stress - 2 questions
+E-Blueprint-42,English,3,3,e) Emphatic Stress - 2 questions
+E-Blueprint-45,English,3,3,Total: 60 questions

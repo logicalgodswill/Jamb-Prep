@@ -1,0 +1,2351 @@
+## Mathematics · PDF 1
+
+    MATHEMATICS
+
+                              GENERAL OBJECTIVES
+
+    The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Mathematics is to
+    prepare the candidates for the Board’s examination.  It is designed to test the achievement of the
+    course objectives which are to:
+
+    (1)   acquire computational and manipulative skills;
+    (2)   develop precise, logical and formal reasoning skills;
+    (3)   develop deductive skills in interpretation of graphs, diagrams and data;
+    (4)   apply mathematical concepts to resolve issues in daily living.
+
+    This syllabus is divided into five sections:
+
+    I.   Number and Numeration;
+    II.    Algebra;
+    III.   Geometry/Trigonometry;
+    IV.   Calculus;
+    V.    Statistics.
+
+                                    DETAILED SYLLABUS
+
+## Mathematics · PDF 2
+
+    TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+    SECTION I: NUMBER AND
+           NUMERATION
+    1.   Number bases/Modular Arithmetic:        Candidates should be able to:
+           (a)  operations  in  different number bases                                                                                  i.   perform four basic operations (x,+,-,÷);
+              from 2   to 10;                                                                                 ii.  convert one base to another;
+           (b)  conversion from one base to another                                                                                iii.  perform operations in modulo arithmetic.
+                including fractional parts;
+           (c)  modular arithmetic.
+
+
+     2.    Fractions, Decimals, Approximations                                                 Candidates should be able to:
+         and Percentages:                                                                                   i.   perform basic operations
+           (a)  fractions and decimals;
+                                                                                fractions and decimals;       (b)  significant figures;                       (x,+,-,÷)on
+           (c)  decimal places;                                         ii.  express to specified number of significant figures
+           (d) percentage errors;                         and decimal places;
+           (e)  simple interest;                                         iii.  calculate simple interest, profit and loss per cent;
+            (f)  profit and loss percent;                           ratio proportion, rate and percentage error;
+           (g)  ratio, proportion and rate;                    iv.  solve problems involving share and VAT.
+           (h)  shares and valued added tax (VAT).
+
+      3. Indices, Logarithms and Surds:             Candidates should be able to:
+          (a)  laws of indices;                                           i.   apply the laws of indices in calculation;
+          (b) equations involving indices;                        ii.   establish the relationship between indices and
+          (c)  standard form;                                logarithms in solving problems;
+          (d) laws of logarithm;                                      iii.  solve equations involving indices;
+          (e)  logarithm of any positive number to a   iv.  solve problems in different bases in logarithms;
+             given base;                                    v.   simplify and rationalize surds;
+           (f)  change  of  bases  in  logarithm  and   vi.  perform basic operations on surds.
+              application;
+          (g)  relationship   between    indices   and
+              logarithm;
+          (h)  Surds.
+
+      4. Sets:
+          (a)  types of sets;                            Candidates should be able to:
+          (b)  algebra of sets;                                             i.   identify types of sets, i.e. empty, universal,
+          (c) Venn diagrams and their applications.         complements, subsets, finite, infinite and disjoint
+                                                                      sets;
+                                                                                     ii. solve problems involving cardinality of sets;
+                                                                                    iii.  solve set problems using symbols;
+                                                                    iv.  use Venn diagrams to solve problems involving
+                                                           not more than 3 sets.
+     SECTION II: ALGEBRA
+
+      1.  Polynomials:
+      (a) change of subject of formula;                 Candidates should be able to:
+      (b) addition,  subtraction,  multiplication  and    i.   find  the  subject  of  the formula  of  a  given
+          division of polynomials;                           equation;
+      (c) factorization of polynomials of degree not    ii.  apply factor and remainder theorem to factorize a
+          exceeding 3;                                    given expression;
+      (d) roots of polynomials not exceeding degree 3;    iii.  multiply, divide polynomials of degree not more
+      (e) factor and remainder theorems;                    than 3 and determine values of defined and
+                                                         undefined expression;
+
+## Mathematics · PDF 3
+
+    TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+      (f) simultaneous equations including one linear   iv.  factorize by regrouping difference of two squares,
+         one quadratic;                                      perfect squares and cubic expressions; etc.
+      (g) graphs of polynomials of degree not greater   v.   solve simultaneous equations – one linear, one
+          than 3.                                             quadratic;
+                                                                    vi.  interpret  graphs  of  polynomials  including
+                                                              applications to maximum and minimum values.
+
+
+                                                     Candidates should be able to:
+      2.  Variation:
+      (a) direct;                                                                 i.  solve problems involving direct, inverse, joint
+      (b) inverse;                                     and partial variations;
+      (c)  joint;                                                                 ii. solve  problems  on  percentage  increase  and
+      (d) partial;                                          decrease in variation.
+      (e) percentage increase and decrease.
+                                                     Candidates should be able to:
+      3.  Inequalities:                                                     i.  solve problems on linear and quadratic
+      (a)  analytical and graphical solutions of linear      inequalities;
+           inequalities;                                                     ii.  interpret graphs of inequalities.
+      (b)  quadratic inequalities with integral roots
+           only.
+                                                     Candidates should be able to:
+      4.  Progression:                                                       i.  determine the nth term of a progression;
+                                                                                       ii. compute the sum of A. P. and G.P;
+           (a)  nth term of a progression;                            iii. sum to infinity of a given G.P.
+           (b) sum of A. P. and G. P.
+                                                      Candidates should be able to:
+
+      5.  Binary Operations:                                           i.  solve problems involving closure,
+           (a)  properties of closure, commutativity,         commutativity, associativity and distributivity;
+               associativity and distributivity;                    ii. solve problems involving identity and inverse
+           (b)  identity and inverse elements (simple          elements.
+               cases only).
+
+                                                      Candidates should be able to:
+                                                                                          i.  perform   basic   operations(x,+,-,÷)   on  6.  Matrices and Determinants:
+                                                              matrices;       (a)  algebra of matrices not exceeding 3 x 3;
+                                                                                        ii.  calculate determinants;       (b) determinants of matrices not exceeding
+                                                                                        iii. compute inverses of 2 x 2 matrices.         3 x 3;
+           (c)  inverses of 2 x 2 matrices;
+              [excluding quadratic and higher degree
+               equations].
+
+
+    SECTION III: GEOMETRY AND
+    TRIGONOMETRY
+
+                                                     Candidates should be able to:  1. Euclidean Geometry:
+         (a)  Properties of angles and lines
+                                                                                             i.  identify various types of   lines and angles;     (b) Polygons:  triangles,  quadrilaterals  and
+                                                                                            ii. solve problems involving polygons;         general polygons;
+                                                                                           iii. calculate angles using circle theorems;     (c)  Circles: angle properties, cyclic;
+             quadrilaterals and intersecting chords;
+
+## Mathematics · PDF 4
+
+    TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+         (d)  construction.                                           iv. identify construction procedures of special
+                                                                  angles, e.g. 30º, 45º, 60º, 75º, 90º etc.
+
+      2.     Mensuration:
+        (a)   lengths and areas of plane geometrical      Candidates should be able to:
+             figures;
+        (b)  lengths of arcs and chords of a circle;                  i.  calculate the perimeters and areas of triangles,
+        (c)  Perimeters and areas of sectors and                   quadrilaterals, circles and composite figures;
+            segments of circles;                                            ii. find the length of an arc, a chord, perimeters
+        (d)  surface areas and volumes of simple              and areas of sectors and segments of circles;
+             solids and composite figures;                              iii. calculate total surface areas and volumes of
+         (e)  the earth as a sphere: longitudes and                cuboids, cylinders. cones, pyramids, prisms,
+              latitudes.                                         spheres and composite figures;
+                                                                         iv. determine the distance between two points on
+                                                                 the earth’s surface.
+
+
+      3.  Loci:                                      Candidates should be able to:
+          locus in 2 dimensions based on geometric           identify and  interpret  loci  relating to  parallel
+          principles relating to lines and curves.                lines, perpendicular bisectors, angle bisectors and
+                                                                      circles.
+
+      4.  Coordinate Geometry:                      Candidates should be able to:
+              (a)  midpoint  and  gradient  of  a  line        i.   determine the midpoint and gradient of a line
+                segment;                                  segment;
+             (b)  distance between two points;                     ii.  find the distance between two points;
+              (c)  parallel and perpendicular lines;                iii.  identify   conditions   for   parallelism  and
+             (d) equations of straight lines.                     perpendicularity;
+                                                                      iv.  find the equation of a line in the two-point
+                                                            form, point-slope form, slope intercept form
+                                                       and the general form.
+
+
+
+                                                     Candidates should be able to:
+    5. Trigonometry:                                                           i.   calculate the sine, cosine and tangent of angles
+              (a)  trigonometrical ratios of angles;             between - 360º ≤ Ɵ ≤ 360º;
+             (b) angles of elevation and depression;            ii.  apply these special angles, e.g. 30º, 45º, 60º,
+              (c)  bearings;                                       75º, 90º, 1050, 135º to solve simple problems in
+             (d)  areas and solutions of triangle;                trigonometry;
+              (e)  graphs of sine and cosine;                         iii.  solve problems involving angles of elevation
+               (f)  sine and cosine formulae.                  and depression;
+                                                                      iv.  solve problems involving bearings;
+                                                                 v.  apply trigonometric formulae to find areas of
+                                                                      triangles;
+                                                                      vi.  solve  problems  involving  sine and  cosine
+                                                               graphs.
+
+
+    SECTION IV: CALCULUS
+                                                     Candidates should be able to:
+         I. Differentiation:                                                    i.   find the limit of a function;
+           (a)   limit of a function;                                       ii.  differentiate  explicit  algebraic  and  simple
+           (b)  differentiation of explicit                        trigonometrical functions.
+
+## Mathematics · PDF 5
+
+    TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+               algebraic and simple
+               trigonometrical functions –
+                 sine, cosine and tangent.
+                                                     Candidates should be able to:
+       2.Application of differentiation:                solve problems involving  applications of  rate of
+           (a)  rate of change;                          change, maxima and minima.
+           (b) maxima and minima.
+                                                     Candidates should be able to:
+       3.  Integration:                                                         i.    solve  problems  of  integration  involving
+            (a)  integration of explicit                             algebraic   and    simple    trigonometric
+                algebraic and simple                               functions;
+                trigonometrical functions;                            ii.   calculate area under the curve (simple cases
+            (b) area under the curve.                             only).
+
+
+           SECTION V: STATISTICS
+
+     1. Representation of data:                      Candidates should be able to:
+          (a)  frequency distribution;                                     i.    identify and interpret frequency distribution
+          (b)  histogram, bar chart and pie chart.                    tables;
+                                                                                          ii.    interpret information on histogram, bar chat
+                                                         and pie chart.
+
+     2. Measures of Location:                        Candidates should be able to:
+         (a)  mean, mode and median of ungrouped         i.   calculate  the mean, mode and median of
+            and grouped data – (simple cases only);           ungrouped and grouped data (simple cases
+         (b) cumulative frequency.                               only);
+                                                                                          ii.  use Ogive to find the median, quartiles and
+                                                                     percentiles.
+
+
+    3. Measures of Dispersion:
+         range, mean deviation, variance and standard   Candidates should be able to:
+        deviation.                                            calculate the range, mean deviation, variance and
+                                                          standard deviation of ungrouped and grouped data.
+
+    4.  Permutation and Combination:
+                                                     Candidates should be able to:
+     (a) Linear and circular arrangements;                  solve simple problems involving permutation and
+     (b) Arrangements involving repeated objects.         combination.
+
+
+    5. Probability:
+                                                      Candidates should be able to:
+     (a) experimental probability (tossing of coin,          solve simple problems in probability (including
+         throwing of a dice etc);                           addition and multiplication).
+     (b) Addition and multiplication of probabilities
+         (mutual and independent cases).
+
+## Mathematics · PDF 6
+
+    TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+## Mathematics · PDF 7
+
+    RECOMMENDED TEXTS
+
+    Adelodun A. A. (2000)Distinction in Mathematics: Comprehensive Revision Text, (3rd Edition)
+    Ado –Ekiti: FNPL.
+
+    Anyebe, J. A. B. (1998)  Basic Mathematics for Senior Secondary Schools and Remedial Students
+            in Higher Institutions, Lagos: Kenny Moore.
+
+    Channon, J. B. Smith, A. M. (2001)New General Mathematics for West Africa SSS 1 to 3, Lagos:
+          Longman.
+
+
+    David –Osuagwu, M. et al. (2000)New School Mathematics for Senior Secondary Schools, Onitsha:
+           Africana - FIRST Publishers.
+
+    Egbe. E et al (2000)Further Mathematics, Onitsha: Africana – FIRST Publishers
+
+    Ibude, S. O. et al.. (2003)Algebra and Calculus for Schools and Colleges: LINCEL Publishers.
+
+    Tuttuh – Adegun M. R. et al. (1997)Further Mathematics Project Books 1 to 3, Ibadan: NPS
+            Educational
+
+    Wisdomline Pass at Once JAMB.
+
+## Physics · PDF 1
+
+    Physics
+
+
+                                  PHYSICS
+
+                          GENERAL OBJECTIVES
+
+     The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Physics is
+
+     to prepare the candidates for the Board’s examination.    It  is designed to  test their
+
+     achievement of the course objectives, which are to:
+
+     (1)     sustain their interest in physics;
+
+     (2)    develop  attitude  relevant  to physics  that encourage  accuracy,  precision and
+
+            objectivity;
+
+     (3)     interpret physical phenomena, laws, definitions, concepts and other theories;
+
+     (4)    demonstrate the ability to solve correctly physics problems using relevant theories
+
+           and concepts.
+
+
+
+                            DETAILED SYLLABUS
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+
+    1.   MEASUREMENTS AND UNITS          Candidates should be able to:
+      (a)   Length, area and volume: Metre   rule,           i.      identify the units of length, area and
+           Venier calipers  Micrometer                      volume;
+           Screw-guage, measuring cylinder.                  ii.     use different measuring instruments;
+                                                                                    iii.    determine the lengths, surface areas
+                                                        and volume of regular and irregular
+                                                                bodies;
+
+
+      (b)   Mass                                                iv.     identify the unit of mass;
+             (i)  unit of mass;                                v.     use  simple  beam   balance,   e.g
+              (ii) use of simple beam balance;                     Buchart’s  balance  and  chemical
+              (iii) concept of beam balance.                        balance;
+
+                                                                    vi.     identify the unit of time;
+      (c)   Time                                                   vii.    use different time-measuring devices;
+             (i)  unit of time;
+              (ii) time-measuring devices.                       viii.    relate   the  fundamental   physical
+                                                                    quantities to their units;
+      (d)  Fundamental physical quantities
+
+
+
+
+                                             172
+
+## Physics · PDF 2
+
+    Physics
+
+
+          TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+                                                                  ix.    deduce the units of derived physical
+    (e) Derived physical quantities and their                   quantities;
+         units
+          (i)  Combinations of fundamental quantities   x.     determine the dimensions of physical
+           and determination of their units;                     quantities;
+                                                                  xi.    use the dimensions to determine the
+    (f)    Dimensions                                           units of physical quantities;
+           (i)  definition of dimensions                       xii.     test the homogeneity of an equation;
+            (ii) simple examples
+
+
+
+
+    (g)   Limitations of experimental                      xiii.   determine the accuracy of measuring
+         measurements                                      instruments;
+            (i)  accuracy of measuring                     xiv.    estimate simple errors;
+               instruments;                             xv.    express  measurements  in  standard
+            (ii)  simple estimation of errors;                    form.
+            (iii) significant figures;
+           (iv) standard form.
+
+    (h)  Measurement,   position,  distance  and  Candidates should be able to:
+         displacement
+           (i)  concept of displacement;                          i.      use strings, meter ruler and
+            (ii)  distinction between distance and                engineering calipers, vernier calipers
+              displacement;                              and micrometer, screw guage;
+            (iii) concept of position and  coordinates;      ii.     note the degree of accuracy;
+           (iv) frame of reference.                                  iii.     identify distance travel in a specified
+                                                                   direction;
+                                                                  iv.    use compass and protractor to locate
+                                                                   points/directions;
+                                                             v.     use Cartesians systems to locate
+                                                                positions in x-y plane;
+                                                                  vi.     plot graph and draw inference from
+                                                               the graph.
+
+
+                                                    Candidates should be able to:
+    2.   Scalars and Vectors
+            (i) definition of scalar and vector quantities;    i.      distinguish between scalar and
+            (ii) examples of scalar and vector quantities;          vector quantities;
+            (iii) relative velocity;                                      ii.     give examples of scalar and vector
+           (iv) resolution   of   vectors   into   two          quantities;
+              perpendicular    directions   including   iii.    determine the resultant of two or
+              graphical methods of                       more vectors;
+
+                                            173
+
+## Physics · PDF 3
+
+    Physics
+
+
+          TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+              solution.                                       iv.    determine relative velocity;
+                                                            v.     resolve vectors into two
+                                                             perpendicular components;
+                                                                 vi.    use graphical methods to solve
+                                                              vector problems.
+
+
+                                                   Candidates should be able to;
+
+    3.  Motion                                                              i.  identify different types of motion;
+        (a) Types of motion:                                       ii.   solve numerical problem on collinear
+            translational, oscillatory, rotational, spin       motion;
+          and random                                                iii.   identify force as cause of motion;
+                                                                 iv.   identify push and pull as forms of force;
+        (b) Relative motion                              v.    identify    electric   and    magnetic
+                                                                   attractions, gravitational pull as forms of
+        (c) Causes of motion                                   field forces;
+
+        (d) Types of force                                   vi.   differentiate between  speed,  velocity
+                                                    and acceleration;
+            (i) contact                                            vii.  deduce    equations    of   uniformly
+            (ii) force field                                     accelerated motion;
+                                                                      viii.  solve problems of motion under gravity;
+        (e) linear motion
+              (i)  speed, velocity and acceleration;         ix.   interpret   distance-time   graph  and
+              (ii)  equations of uniformly  accelerated          velocity-time graph;
+               motion;                                  x.   compute  instantaneous  velocity  and
+             (iii) motion under gravity;                         acceleration;
+            (iv) distance-time graph and velocity time
+               graph;
+           (v)  instantaneous velocity and                 xi. establish  expressions  for  the  range,
+                acceleration.                     maximum height and time of flight of
+                                                                 projectiles, rockets, missiles
+                                                                    xii. solve  problems  involving   projectile
+                                                       motion;
+         (f) Projectiles:
+           (i) calculation of range, maximum height   xiii. solve  numerical  problems  involving
+             and time of flight from the ground and a      impulse and momentum;
+              height;                                     xiv. interpretation of area under force – time
+           (ii) applications of projectile motion.             graph;
+                                                       xv. interpret Newton’s laws of motion;
+        (g) Newton’s laws of motion:                   xvi. compare inertia, mass and force;
+           (i)   inertia, mass and force;                     xvii. deduce the relationship between mass
+           (ii)  relationship between mass and               and acceleration;
+              acceleration;
+
+                                           174
+
+## Physics · PDF 4
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+             (iii)  impulse and momentum;                    xviii. interpret the law of conservation of
+              (iv) force – time graph;                              linear momentum and application;
+             (v)  conservation of linear momentum        xix.  establish   expression   for   angular
+                  (Coefficient of restitution not                  velocity,  angular  acceleration  and
+                  necessary).                                      centripetal force;
+                                                         xx.    solve numerical problems involving
+                                                        motion in a circle;
+          (h) Motion in a circle:                           xxi.    establish  the  relationship  between
+                (i)  angular velocity and angular                   period and frequency;
+                  acceleration;                               xxii.   analyse the energy changes occurring
+                 (ii) centripetal and centrifugal forces;             during S.H.M;
+                 (iii) applications.                                 xxiii.  identify  different  types  of  forced
+                                                                    vibration;
+           (i) Simple Harmonic Motion (S.H.M):        xxiv.  enumerate applications of resonance.
+                (i)  definition and explanation of simple
+                harmonic motion;
+                (ii)  examples  of  systems  that  execute
+               S.H.M;
+                (iii) period, frequency and amplitude of
+               S.H.M;
+              (iv) velocity and acceleration of S.H.M;
+                (iii) simple treatment of energy change in
+               S.H.M;
+              (iv) force vibration and resonance (simple
+                  treatment).
+
+                                                     Candidates should be able to:
+    4      Gravitational field                                        i. identify the expression for gravitational
+                (i) Newton’s law of universal gravitation;     force between two bodies;
+                (ii)  gravitational potential;                         ii.   apply  Newton’s  law   of   universal
+                (iii) conservative and non-conservative        gravitation;
+                    fields;                                                  iii. give examples of conservative and non-
+              (iv) acceleration due to gravity;                conservative fields;
+              (v)  variation of g on the earth’s surface;     iv. deduce the expression for gravitational
+              (vi) distinction between mass and weight        field  potentials;
+                 escape velocity;                          v. identify the causes of variation of g on the
+               (vii) parking orbit and weightlessness.           earth’s surface;
+                                                                   vi. differentiate between mass and weight;
+                                                                      vii. determine escape velocity.
+
+
+
+
+
+                                             175
+
+## Physics · PDF 5
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+
+                                                     Candidates should be able to:
+    5.   Equilibrium of Forces                                      i. apply the conditions for the equilibrium of
+         (a) equilibrium of particles:                     coplanar forces to solve problems;
+            (i)  equilibrium of coplanar forces;                   ii. use triangle and polygon laws of forces to
+           (ii)  triangles and polygon of forces;               solve equilibrium problems;
+           (iii) Lami’s theorem.                                         iii. use Lami’s theorem to solve problems;
+                                                                   iv. analyse the principle of moment of a
+         (b) principles of moments                         force;
+           (i) moment of a force;                           v. determine moment of a force and couple;
+          (ii) simple treatment and moment of a couple  vi. describe some applications of moment of a
+            (torque);                                        force and couple;
+           (iii) applications.                                      vii. apply the conditions for the equilibrium of
+                                                                rigid bodies to solve problems;
+                                                                        viii. resolve forces into two perpendicular
+        (c) conditions for equilibrium of rigid bodies       directions;
+          under the action of parallel and non-   ix. determine the resultant and equilibrant of
+           parallel forces                                    forces;
+             (i)  resolution and composition of forces in  x.  differentiate between stable, unstable and
+           two perpendicular directions;                    neutral equilibra.
+           (ii) resultant and equilibrant.
+
+       (d) centre of gravity and stability
+           (i) stable, unstable and neutral equilibra.
+
+                                                     Candidates should be able to:
+    6.  (a) Work, Energy and Power                             i.   differentiate between work, energy and
+           (i)  definition of work, energy and power;         power;
+           (ii)  forms of energy;                                         ii. compare different forms of energy, giving
+          (iii) conservation of energy;                      examples;
+          (iv) qualitative treatment between different        iii. apply the principle of conservation of
+             forms of energy;                              energy;
+         (v)   interpretation of area under the force-        iv.  examine  the  transformation  between
+              distance curve.                                   different forms of energy;
+                                                              v. interpret the area under the force –distance
+                                                             curve.
+                                                                   vi. solve numerical problems in work, energy
+                                                    and   power.
+
+       (b) Energy and society                         Candidates should be able to:
+          (i)   sources of energy;                                       i. itemize the sources of energy;
+          (ii)  renewable and non-renewable energy e.g.   ii. distinguish between renewable and non-
+               coal, crude oil, sun, wind etc.;              renewable  energy, examples  should  be
+          (iii)  uses of energy;                              given;
+         (iv)   energy and development;                           iii. identify methods of energy transition;
+
+                                             176
+
+## Physics · PDF 6
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+         (v)   energy diversification;                        iv. explain the importance of energy in the
+         (vi)   environmental  impact  of  energy  e.g.    development of the society;
+              global warming, greenhouse effect and  v. analyze the effect of energy use to the
+               spillage;                                  environment;
+         (vii) energy crises;                                   vi.   identify the impact of energy on the
+         (viii) conversion of energy;                      environment;
+         (ix)  devices used in energy production.
+
+
+    (c) Dams and energy production                       vii. identify energy sources that are friendly or
+                                                       hazardous to the environment;
+        (i) location of dams                                        viii. identify energy uses in their immediate
+        (ii) energy production                             environment;
+                                                                   ix.  suggests ways of safe energy use
+       (d) nuclear energy
+                                                              x. state different forms of energy conversion.
+        (e)   solar energy
+
+             (i) solar collector;
+             (ii) solar panel for energy supply.
+
+
+    7.    Friction                                    Candidates should be able to:
+           (i) static and dynamic friction;                            i. differentiate between static and dynamic
+           (ii)  coefficient of  limiting  friction and  its     friction;
+            determination;                                              ii.  determine the coefficient of limiting
+           (iii) advantages and disadvantages of friction         friction;
+          (iv) reduction of friction;                                    iii. compare the advantages and
+         (v)  qualitative  treatment  of  viscosity  and      disadvantages of friction;
+           terminal velocity;                                  iv. suggest ways by which friction can be
+         (vi) Stoke’s law.                                   reduced;
+                                                              v. analyse factors that affect viscosity and
+                                                            terminal velocity;
+                                                                   vi. apply Stoke’s law.
+
+
+    8.  Simple Machines
+         (i) definition of simple machines;               Candidates should be able to:
+        (ii) types of machines;                                            i. identify different types of simple machines;
+        (iii) mechanical advantage, velocity ratio and          ii. solve problems involving simple machines.
+           efficiency of machines.
+
+
+
+    9. Elasticity: Hooke’s Law and Young’s Modulus  Candidates should be able to:
+
+                                             177
+
+## Physics · PDF 7
+
+    Physics
+
+
+            TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+          (i)  elastic  limit,  yield  point, breaking  point,   i.   interpret force-extension curves;
+          Hooke’s law and Young’s modulus;                   ii.  interpret  Hooke’s  law  and  Young’s
+          (ii) the spring balance as a device for measuring     modulus of a material;
+           force;                                                             iii  use spring balance to measure force;
+         (iii.) work done per unit volume in springs and   iv. determine the work done in spring and
+            elastic strings;                                          elastic strings.
+
+
+
+     10. Pressure
+         (a) Atmospheric Pressure                     Candidates should be able to:
+          (i)  definition of atmospheric pressure;                  i.  recognize the S.I units of pressure (Pa);
+         (ii)  units of pressure (S.I) units (Pa);                     ii. identify pressure measuring instruments;
+         (iii) measurement of pressure;                              iii relate the variation of pressure to
+        (iv) simple mercury barometer;                       height;
+            aneroid barometer and manometer;
+       (v)   variation of pressure with height;                iv. use a barometer as an altimeter;
+        (vi) the use of barometer as an altimeter.             v. determine the relationship between
+                                                             pressure depth and density;
+       (b) Pressure in liquids                                 vi. apply the principle of transmission of
+        (i)  the relationship between pressure, depth and     pressure in liquids to solve problems;
+           density (P = gh)                                      vii. determine and apply the principle of
+        (ii) transmission of pressure in liquids (Pascal’s      pressure in liquid.
+           Principle)
+        (iii) application
+
+     11. Liquids At Rest
+       (i) determination of density of solids  and liquids   Candidates should be able to:
+       (ii) definition of relative density                                i.  distinguish between density and relative
+       (iii) upthrust on a body immersed in a liquid             density of substances;
+       (iv) Archimedes’ principle and law of floatation   ii. determine the upthrust on a body immersed
+          and applications, e.g. ships and hydrometers.       in a liquid;
+                                                                                      iii. apply Archimedes’ principle and law
+                                                             of floatation to solve problems.
+    12. Temperature and Its Measurement
+          (i) concept of temperature                      Candidates should be able to:
+         (ii) thermometric properties                                   i.   identify  thermometric   properties   of
+        (iii) calibration of thermometers                       materials  that  are  used  for  different
+        (iv) temperature scales –Celsius and Kelvin.           thermometers;
+       (v) types of thermometers                                      ii.  calibrate thermometers;
+        (vi) conversion from one scale of temperature to
+          another                                                              iii.  differentiate between temperature scales
+                                                                      e.g. Celsius, Faranheight and Kelvin;
+                                                                     iv. compare the types of thermometers;
+                                                                     vi. convert from one scale of temperature to
+
+                                              178
+
+## Physics · PDF 8
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+                                                             another.
+
+    13. Thermal Expansion
+         (a) Solids                                    Candidates should be able to:
+          (i) definition and determination of linear,
+          volume and area expansivities;                       i.  determine linear and volume
+          (ii) effects and applications, e.g. expansion in         expansivities;
+            building strips and railway lines;                    ii.  assess  the  effects and  applications  of
+         (iii) relationship between different                  thermal expansivities;
+            expansivities.                                                iii. determine the relationship between
+                                                                different expansivities;
+        (b) Liquids
+         (i) volume expansivity;                               iv. determine volume, apparent, and real
+         (ii) real and apparent expansivities;                  expansivities of liquids;
+         (iii) determination of volume expansivity;         v. analyse the anomalous expansion of water.
+       (iv) anomalous expansion of water.
+
+
+    14. Gas Laws                                    Candidates should be able to:
+          (i) Boyle’s law (isothermal process)                    i.  interpret the gas laws;
+                                                                                    ii. use expression of these laws  to solve
+          (ii) Charle’s law (isobaric process)                 numerical problems;
+          (iii) Pressure law (volumetric process)                 iii. interpret Van der waal equation for one
+                                                  mole of a real gas.
+        (iv) absolute zero of temperature
+
+        (v)  general gas equation:
+           PV
+               (    = constant )
+            T
+
+       (vi)  ideal gas equation
+           Pv = nRT
+        (iv)  Van der waal gas
+
+
+                                                     Candidates should be able to:15. Quantity of Heat
+
+                                                                                       i. differentiate between heat capacity and      (i)  heat as a form of energy;
+                                                                specific heat capacity;     (ii) definition of heat capacity and specific heat
+                                                                                    ii.  determine heat capacity and specific heat       capacity of solids and liquids;
+                                                            capacity using simple methods;     (iii) determination of heat capacity and specific
+                                                                                    iii. solve numerical problems.       heat  capacity  of  substances  by  simple
+          methods  e.g.  method  of  mixtures  and
+
+
+
+                                             179
+
+## Physics · PDF 9
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+            electrical method and Newton’s law  of
+           cooling
+
+
+    16. Change of State                              Candidates should be able to:
+         (i)  latent heat;                                                       i. differentiate between latent heat and
+        (ii)   specific   latent   heats  of  fusion  and      specific   latent  heats  of  fusion  and
+           vaporization;                                     vaporization;
+        (iii) melting, evaporation and boiling;                    ii. differentiate between melting,
+       (iv)  the influence of pressure and of dissolved      evaporation and boiling;
+           substances on boiling and melting points;         iii. examine the effects of pressure and of
+       (v) application in appliances.                        dissolved substance on boiling and
+                                                          melting points.
+                                                                   iv.  solve numerical problems.
+
+    17. Vapours                                     Candidates should be able to:
+          (i) unsaturated and saturated vapours;                    i.  distinguish between saturated and
+         (ii)  relationship  between  saturated  vapour      unsaturated vapours;
+          pressure (S.V.P) and boiling;                             ii. relate saturated vapour pressure to boiling
+        (iii) determination of S.V.P by barometer tube      point;
+          method;                                                           iii. determine S.V.P by barometer tube
+        (iv) formation of dew, mist, fog, clouds and rain;     method;
+       (v) study of dew point, humidity and relative   iv. differentiate between dew point, humidity
+          humidity;                                   and relative humidity;
+       (vi) hygrometry; estimation of the humidity of   vi. estimate the humidity of the atmosphere
+          the  atmosphere  using wet and  dry  bulb      using wet and dry bulb hygrometers;
+          hygrometers.                                          vii. solve numerical problems.
+
+
+
+                                                     Candidates should be able to:
+    18. Structure of Matter and Kinetic Theory            i.  differentiate between atoms and molecules;
+        (a)  Molecular nature of matter                         ii. use molecular theory to explain Brownian
+         (i)  atoms and molecules;                         motion, diffusion, surface, tension,
+         (ii) molecular theory: explanation of Brownian      capillarity, adhesion, cohesion and angle
+          motion, diffusion, surface tension, capillarity,     of contact;
+          adhesion, cohesion and angles of contact law    iii. examine the assumptions of kinetic
+          of definite proportion;                             theory;
+         (iii) examples and applications.                       iv. interpret kinetic theory, the pressure
+                                                            exerted by gases, Boyle’s law, Charles’s
+       (b) Kinetic Theory                                 law,   melting,   boiling,   vaporization,
+         (i) assumptions of the kinetic theory               change in temperature, evaporation, etc.
+        (ii) using the theory  to explain the pressure
+          exerted by gas, Boyle’s law, Charles’ law,
+
+
+                                             180
+
+## Physics · PDF 10
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+          melting,  boiling, vapourization, change  in
+          temperature, evaporation, etc.                Candidates should be able to:
+                                                                                      i.   differentiate between conduction,
+    19. Heat Transfer                                   convection and radiation as modes of heat
+         (i)  conduction,  convection and  radiation  as       transfer;
+          modes of heat transfer;                                    ii. solve problems on temperature gradient,
+        (ii)  temperature gradient, thermal conductivity     thermal conductivity and heat flux;
+          and heat flux;                                                 iii. assess the effect of the nature of the
+       (iii) effect of the nature of the surface on the          surface  on  the  energy  radiated  and
+           energy radiated and absorbed by it;              absorbed by it;
+       (iv) the conductivities of common materials;       iv. compare the conductivities of common
+       (v)  the thermos flask and vacuum flask;               materials;
+       (vi) land and sea breeze;                             v.  relate the component part of the working
+       (vii) combustion engine.                              of the thermos flask;
+                                                                   vi. differentiate between land and sea
+                                                            breeze;
+                                                                      vii. analyse the principles of operating internal
+                                                      combustion jet engines, rockets.
+
+
+                                                     Candidates should be able to:
+    20.  Waves                                                               i.  interpret wave motion;
+        (a) Production and Propagation                        ii. identify vibrating systems as sources of
+        (i) wave motion;                                waves;
+         (ii) vibrating systems as source of waves;              iii. use waves as a mode of energy transfer;
+        (iii) waves as mode of energy transfer;              iv distinguish between particle motion and
+        (iv)  distinction between  particle motion and    wave motion;
+          wave motion;                                   v. relate frequency and wave length to wave
+       (v)  relationship between frequency, wavelength      velocity;
+          and wave velocity (V=f λ);                       vi. determine phase difference, wave
+        (vi)  phase difference, wave number and wave     number and wave vector;
+            vector;                                                 vii. use the progressive wave equation to
+      (vii) progressive wave equation e.g.                 compute basic wave parameters;
+                  2                                          viii. differentiate between mechanical and   Y = A sin      (vt   )
+                                               electromagnetic waves;
+                                                                   ix.  differentiate between longitudinal and
+                                                               transverse waves;       (b) Classification
+                                                              x.   distinguish  between   stationary  and          (i)  types  of  waves;  mechanical  and
+                                                             progressive waves;         electromagnetic waves;
+                                                                  xi.  indicate the example of waves generated          (ii) longitudinal and transverse waves;
+                                                    from springs, ropes, stretched strings and         (iii) stationary and progressive waves;
+                                                             the ripple tank;        (iv) examples of waves from springs, ropes,
+             stretched strings and the ripple tank.
+                                                                     xii. differentiate between reflection,
+                                                                  refraction, diffraction and plane
+
+                                             181
+
+## Physics · PDF 11
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+                                                               polarization of waves;
+        (c) Characteristics/Properties                        xiii. analyse the principle of superposition of
+             (i) reflection, refraction, diffraction and           waves;
+              plane polarization;
+             (ii) superposition of waves e.g. interference   xiv. solve numerical problems on waves
+            (iii) Beats;                                      explain the phenomenon of beat, beat
+           (iv) Doppler effects (qualitative treatment         frequency and uses;
+            only).                                      xv. explain Doppler effect of sound and
+                                                             application
+
+                                                     Candidates should be able to:
+                                                                                      i. determine the need for a material medium
+    21. Propagation of Sound Waves                        in the propagation of sound waves;
+            (i) the necessity for a material medium;             ii. compare the speed of sound in  solids,
+           (ii) speed of sound in solids, liquids and air;         liquids and air;
+           (iii) reflection of sound; echoes, reverberation   iii. relate  the  effects  of  temperature  and
+          and their applications;                           pressure to the speed of sound in air;
+         (v) advantages and disadvantages of echoes   iv. solve problem on echoes, reverberation
+           and reverberations.                         and speed;
+                                                              v.  compare the disadvantages and
+                                                        advantages of echoes.
+                                                                   vi. solve problems on echo, reverberation and
+                                                       speed of sound.
+
+                                                     Candidates should be able to:
+    22. Characteristics of Sound Waves                         i.  differentiate between noise and musical
+          (i) noise and musical notes;                          notes;
+         (ii) quality, pitch, intensity and loudness and   ii.  analyse  quality,  pitch,  intensity  and
+           their application to musical instruments;          loudness of sound notes;
+        (iii) simple treatment of harmonics and overtones   iii. evaluate the application of (ii) above in the
+          produced  by  vibrating  strings  and  their      construction of musical instruments;
+         columns                                               iv. identify overtones by vibrating stings and
+                                                                      air columns;
+                                                                   iv. itemize acoustical examples of resonance;         1   T
+        Fo=           (= m /  )                              vi. determine the frequencies of notes emitted        2 L 
+                                                  by air columns in open and closed pipes in
+                                                                 relation to their lengths.
+         (iv) acoustic examples of resonance;
+         (v) frequency of a note emitted by air columns
+            in closed and open pipes in relation to their
+            lengths.
+                                                     Candidates should be able to:
+                                                                                       i. compare the natural and artificial sources
+     23. Light Energy                                                        of light;
+        (a) Sources of Light
+
+
+                                             182
+
+## Physics · PDF 12
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+               (i)  natural and artificial sources of light;       ii. differentiate between luminous and non
+               (ii) luminous and non-luminous objects.        luminous objects;
+                                                                                    iii. relate the speed, frequency and wavelength
+        (b) Propagation of light                           of light;
+           (i)  speed, frequency and wavelength of light;   iv. interpret the formation of shadows and
+           (ii) formation of shadows and eclipse;              eclipses;
+           (iii) the pin-hole camera.                          v. solve problems using the  principle of
+                                                           operation of a pin-hole camera.
+
+    24. Reflection of Light at Plane and Curved  Candidates should be able to:
+    Surfaces                                                                    i. interpret the laws of reflection;
+         (i)  laws of reflection;                                         ii. illustrate the formation of images by plane,
+         (ii) application of reflection of light;             concave and convex mirrors;
+         (iii) formation of images by plane, concave and    iii. apply the mirror formula to solve optical
+           convex mirrors and ray diagrams;              problems;
+        (iv) use of the mirror formula:                       iv. determine the linear magnification;
+            1   1  1                                      v. apply the laws of reflection of light to the
+             =  +                                                 working of periscope, kaleidoscope and              f   u   v
+                                                             the sextant.
+        (v)  linear and angular magnification.
+
+
+                                                     Candidates should be able to: 25.  Refraction of Light Through at Plane and
+                                                                                      i.  interpret the laws of reflection;    Curved Surfaces
+                                                                                     ii. determine the refractive index of glass and      (i)  explanation of refraction in terms of
+                                                                liquid using Snell’s law;         velocity of light in the media;
+                                                                                    iii. determine the refractive index using the      (ii) laws of refraction;
+                                                               principle of real and apparent depth;      (iii) definition of refractive index of a medium;
+                                                                   iv. determine the conditions necessary for     (iv) determination of refractive index of glass
+                                                                     total internal reflection;       and liquid using Snell’s law;
+                                                              v. examine  the  use  of  periscope,  prism,     (v) real and apparent depth and lateral
+                                                              binoculars, optical fibre;        displacement;
+                                                                  vi.  apply  the  principles  of  total  internal    (vi) critical angle and total internal reflection.
+                                                                 reflection to the formation of mirage;
+                                                                     vii. use of lens formula and ray diagrams to    (b) Glass Prism
+                                                           solve optical numerical problems;      (i) use of the minimum deviation formula:
+                                                                        viii. determine the magnification of an image;
+                                                                   ix. calculate the refractive index of a glass
+                A + D         sin                                          prism using minimum deviation formula.
+                            2      U =
+                  A 
+              sin
+                                2 
+
+          (ii) type of lenses: triangular, rectangularetc
+
+
+                                             183
+
+## Physics · PDF 13
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+
+         (iii) use of lens formula:
+         1   1  1
+          =  +   and Newton’s formular (F2 = ab)
+             f   u   v
+
+        (iv) magnification.
+
+                                                     Candidates should be able to:26. Optical Instruments
+                                                                                      i. apply the principles of operation of optical     (i) general principles of microscopes,
+                                                          instruments to solve problems;         telescopes, projectors, cameras and the
+                                                                                     ii. distinguish between the human eye and the       human eye (physiological details of the
+                                                        cameras;        eye are not required);
+                                                                                    iii. calculate the power of a lens;      (ii) power of a lens;
+                                                                    iv.   evaluate the angular magnification of      (iii) angular magnification;
+                                                                optical instruments;     (iv) near and far points;
+                                                               v. determine the near and far points;     (v) sight defects and their corrections.
+                                                                    vi. detect sight defects and their corrections.
+
+
+                                                     Candidates should be able to:27. (a) Dispersion of light and colours
+                                                                                      i.  identify primary colours and obtain     (i)  dispersion of white light by a triangular
+                                                       secondary colours by mixing;       Prism;
+                                                                                     ii. understand the formation of rainbow;     (ii) production of pure spectrum;
+                                                                                    iii. deduce why objects have colours;     (iii) colour mixing by addition and subtraction;
+                                                                   iv. relate the expression for gravitational force    (iv) colour of objects and colour filters;
+                                                     between two bodies;   (v)  rainbow and formation.
+                                                              v.  apply  Newton’s  law   of   universal
+                                                                gravitation;
+                                                                     vi. analyse colours using colour filters;
+    (b)Electromagnetic spectrum
+                                                                       vii. analyse the electromagnetic spectrum in      (i) description of sources and uses of various
+                                                                 relation  to  their wavelengths,  sources,      types of radiation.
+                                                             detection and uses.
+
+    28. Electrostatics
+          (i) existence of positive and negative charges in
+                                                     Candidates should be able to:       matter;
+                                                                                      i.   identify charges;      (ii) charging a body by friction, contact and
+                                                                                     ii.  examine uses of an electroscope;      induction;
+                                                                                    iii. apply Coulomb’s square law of     (iii) electroscope;
+                                                                  electrostatics to solve problems;    (iv) Coulomb’s inverse square law, electric field
+                                                                   iv. deduce expressions for electric field     and potential;
+                                                                 intensity and potential difference;    (v) electric field intensity potential and potential
+                                                              v.  identify electric field flux patterns of     difference;
+                                                                isolated and interacting charges;
+
+                                             184
+
+## Physics · PDF 14
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+       (vi) electric discharge and lightning.                 vi.  analyse the distribution of charges on a
+                                                        conductor and how it is used in lightening
+                                                           conductors.
+
+
+    29. Capacitors                                  Candidates should be able to:
+         (i)  types and functions of capacitors;                   i.  determine uses of capacitors;
+        (ii)  parallel plate capacitors;                                ii.  analyse parallel plate capacitors;
+        (iii) capacitance of a capacitor;                             iii. determine the capacitance of a
+       (iv) the relationship between capacitance, area        capacitor;
+            separation of plates and medium between      iv. analyse the factors that affect the
+            the plates                                      capacitance of a capacitor;
+                                                              v.  solve problems involving the
+                EA                                arrangement of a capacitor;
+            C =                                                                vi. determine the energy stored in               d
+                                                                capacitors.
+     (v)  capacitors in series and parallel;
+     (vi)  energy stored in a capacitor.
+
+    30. Electric Cells
+                                                     Candidates should be able to:   (i)  simple voltaic cell and its defects;
+                                                                                      i.   identify the defects of the simple voltaic   (ii)  Daniel cell, Leclanche cell (wet and dry);
+                                                                     cell and their correction;   (iii) lead –acid accumulator and Nickel-Iron
+                                                                                     ii.  compare different types of cells      (Nife) Lithium lon and Mercury cadmium;
+                                                           including solar cell;   (iv) maintenance of cells and batteries (detail
+                                                                                    iii. compare the advantages of lead-acid and       treatment of the chemistry of a cell is not
+                                                        Nikel iron accumulator;        required);
+                                                                   iv.  solve  problems  involving  series  and  (vi) arrangement of cells;
+                                                                  parallel combination of cells.  (vii) efficiency of a cell.
+
+    31.  Current Electricity
+                                                     Candidates should be able to:      (i)  electromagnetic  force  (emf),  potential
+                                                                                       i. differentiate between emf, p.d., current and       difference (p.d.), current, internal resistance
+                                                                 internal resistant of a cell;      of a cell and lost Volt;
+                                                                                     ii. apply Ohm’s law to solve problems;       (ii) Ohm’s law, resistivity and conductivity;
+                                                                                    iii. use metre bridge to calculate resistance;       (iii) measurement of resistance;
+                                                                   iv. compute effective total resistance of both      (iv) meter bridge;
+                                                                   parallel  and   series  arrangement  of     (v) resistance in series and in parallel and their
+                                                                     resistors;      combination;
+                                                               v.  determine   the   resistivity  and   the     (vi) the potentiometer method of measuring
+                                                            conductivity of a conductor;      emf, current and internal resistance of a cell.
+                                                                   vi.  measure  emf.  current  and  internal      (i)   electrical networks.
+                                                                 resistance   of   a   cell   using   the
+                                                             potentiometer;
+
+
+                                             185
+
+## Physics · PDF 15
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+                                                                      vii.   identify   the   advantages   of   the
+                                                             potentiometer;
+                                                                        viii.  apply  Kirchoff’s  law  in  electrical
+                                                           networks.
+
+
+    32. Electrical Energy and Power                 Candidates should be able to:
+          (i) concepts of electrical energy and power;           i. apply the expressions of electrical energy
+         (ii) commercial  unit  of  electric energy and     and power to solve problems;
+          power;                                                              ii. analyse how power is transmitted from the
+        (iii) electric power transmission                  power station to the consumer;
+       (v)   heating effects of   electric current;               iii. identify the heating effects of current and
+        (vi)   electrical wiring of houses;                           its uses;
+        (vii) use of fuses.                                      iv.  identify the advantages of parallel
+                                                        arrangement over series;
+                                                              v.   determine the fuse rating.
+
+
+    33. Magnets and Magnetic Fields                 Candidates should be able to:
+          (i) natural and artificial magnets;                          i.  give examples of natural and  artificial
+          (ii) magnetic properties of soft iron and steel;       magnets;
+         (iii)  methods   of  making  magnets  and   ii.   differentiate  between   the  magnetic
+          demagnetization;                                  properties of soft iron and steel;
+        (iv) concept of magnetic field;                               iii. identify the various methods of making
+        (v) magnetic field of a permanent magnet;          magnets and demagnetizing magnets;
+        (vi) magnetic  field round a  straight  current   iv. describe how to keep a magnet from
+          carrying   conductor,   circular  wire  and      losing its magnetism;
+          solenoid;                                         v. determine the flux pattern exhibited when
+        (vii) properties of the earth’s magnetic  field;     two magnets are placed together pole to
+          north and south poles, magnetic meridian and      pole;
+          angle of dip and declination;                      vi. determine the flux of a current carrying
+        (viii) flux and flux density;                          conductor,  circular  wire and  solenoid
+        (ix) variation of magnetic field intensity over the      including the polarity of the solenoid;
+           earth’s surface                                        vii. determine the flux pattern of a magnet
+       (x)  applications:  earth’s  magnetic  field  in      placed in the earth’s magnetic fields;
+          navigation and mineral exploration.                viii. identify the magnetic elements of the
+                                                                earth’s flux;
+                                                                    ix.  determine  the  variation  of  earth’s
+                                                       magnetic field on the earth’s surface;
+                                                              x. examine the applications of the earth’s
+                                                       magnetic field.
+
+
+
+
+
+                                             186
+
+## Physics · PDF 16
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+    34. Force on a Current-Carrying Conductor in a  Candidates should be able to:
+        Magnetic Field                                                    i.  determine the direction of force on a
+          (i)    quantitative treatment of force between      current    carrying   conductor   using
+             two parallel current-carrying conductors;      Fleming’s left-hand rule;
+           (ii)  force on a charge moving in a magnetic       ii. interpret the attractive and repulsive forces
+               field;                                    between  two  parallel  current-carrying
+           (iii) the d. c. motor;                              conductors using diagrams;
+          (iv) electromagnets;                                          iii. determine the relationship between the
+          (v) carbon microphone;                            force, magnetic field strength, velocity and
+          (vi) moving coil and moving iron instruments;     the angle through which the charge enters
+          (viii) conversion of galvanometers to ammeters    the field;
+             and   voltmeter   using   shunts   and   iv. interpret the working of the d. c. motor;
+               multipliers;                                  v.   analyse the principle of electromagnets
+         (ix)  sensitivity of a galvanometer.               and give examples of its application;
+                                                                   vi. compare moving iron and moving coil
+                                                            instruments;
+                                                                      vii. convert a galvanometer into an ammeter
+                                                            or a voltmeter;
+                                                                        viii.    identify  the  factors  affecting  the
+                                                                  sensitivity of a galvanometer.
+
+
+    35. (a) Electromagnetic Induction                Candidates should be able to:
+         (i)  Faraday’s laws of electromagnetic                 i.  interpret  the  laws  of  electromagnetic
+             induction;                                       induction;
+         (ii)  factors affecting induced emf;                       ii. identify factors affecting induced emf;
+        (iii)  Lenz’s law as an illustration of the                iii. recognize how Lenz’s law illustrates the
+             principle of conservation of energy;             principle of conservation of energy;
+       (iv) a.c. and d.c generators;
+       (v)  transformers;                                       iv. interpret the diagrammatic set up of A. C.
+       (vi) the induction coil.                                generators;
+                                                              v. identify the types of transformer;
+        (b) Inductance                                        vi.  examine  principles  of  operation  of
+         (i) explanation of inductance;                        transformers;
+         (ii) unit of inductance;                                  vii. assess the functions of an induction coil;
+         (iii) energy stored in an inductor:                      viii.  draw  some  conclusions  from  the
+            E=              1 I2L                                       principles of operation of an induction
+                  2                                               coil;
+                                                                   ix. interpret the inductance of an inductor;    (iv) application/uses of inductors.
+                                                              x.   recognize units of inductance;
+                                                                   xi. calculate the effective total inductance in
+                                                                 series and parallel arrangement;   (c) Eddy Current
+                                                                      xii. deduce the expression  for the energy     (i)  reduction of eddy current
+                                                             stored in an inductor;      (ii) applications of eddy current
+                                                                        xiii. examine the applications of inductors;
+
+                                             187
+
+## Physics · PDF 17
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+                                                             xiv.  describe  the method by which eddy
+                                                              current losses can be reduced;
+                                                         xv. determine ways by which eddy currents
+                                                      can be used.
+
+    36. Simple A. C. Circuits                         Candidates should be able to:
+          (i) explanation of a.c. current and voltage;            i. identify a.c. current and d.c. voltage;
+         (ii) peak and r.m.s. values;                                    ii. differentiate between the peak and r.m.s.
+        (iii) a.c. source connected to a resistor;               values of a.c.;
+       (iv)  a.c  source  connected  to  a  capacitor-   iii. determine the phase difference between
+            (capacitive reactance);                            current and voltage;
+       (v)    a.c  source  connected  to  an  inductor   iv. interpret R-L-C circuits;
+            (inductive reactance);                          v. analyse vector diagrams;
+       (vi) R-L-C circuits;                                     vi. calculate the effective voltage, reactance
+       (vii) vector diagram, phase angle and power     and impedance;
+            factor;                                                 vii. recognize the condition by which the
+      (viii) resistance and impedance;                           circuit is at resonance;
+       (ix)  effective voltage in an R-L-C circuits;                  viii. determine the resonant frequency of
+       (x)  resonance and resonance frequency:           R-L-C arrangement;
+                     1                                      ix.  determine  the  instantaneous  power,
+               F0 =                                                    average power and the power factor in a.              2 LC
+                                                                       c. circuits.
+
+
+                                                     Candidates should be able to:37. Conduction of Electricity Through
+                                                                                      i. distinguish between electrolytes and non-     (a) liquids
+                                                                 electrolytes;
+                                                                                     ii. analyse the processes of electrolysis;      (i)   electrolytes and non-electrolyte;
+                                                                                    iii. apply Faraday’s laws of electrolysis to      (ii)  concept of electrolysis;
+                                                           solve problems;      (iii) Faraday’s laws of electrolysis;
+                                                                   iv. analyse discharge through gases;     (iv) application of electrolysis, e.g.
+                                                              v.  determine  some  applications/uses  of       electroplating, calibration of ammeter etc.
+                                                        conduction of electricity through gases.
+        (b) gases
+          (i) discharge through gases (qualitative
+           treatment only);
+           (ii) application of conduction of electricity
+           through gases;
+
+                                                     Candidates should be able to:38. Elementary Modern Physics-Bohr’s Theory
+                                                                                      i. identify the models of the atom and write      (i)  models of the atom and their limitations;
+                                                                   their limitations;      (ii) elementary structure of the atom;
+                                                                                     ii. describe elementary structure of the atom;     (iii) energy levels and spectra;
+                                                                                    iii. differentiate between the energy levels and    (iv) thermionic and photoelectric emissions;
+                                                             spectra of atoms;
+
+                                             188
+
+## Physics · PDF 18
+
+    Physics
+
+
+           TOPICS/CONTENTS/NOTES                   OBJECTIVES
+
+        (v)  Einstein’s equation and stopping potential    iv.  compare   thermionic   emission  and
+        (vi) applications of thermionic emissions and        photoelectric emission;
+             photoelectric effects;                          v. apply Einstein’s equation to solve problems
+        (vii) simple method of production of x-rays;          of photoelectric effect;
+        (viii) properties and applications of alpha, beta     vi. calculate the stopping potential;
+          and gamma rays;                                    vii.  relate some  application of thermionic
+        (ix) half-life and decay constant;                   emission and photoelectric effects;
+       (x) simple ideas of production of energy by         viii. interpret the process involved in the
+           fusion and fission;                               production of x-rays;
+       (xi) binding energy, mass defect and Einstein’s    ix. dentify some properties and applications
+          Energy equation                                 of x-rays;
+                                                              x.   analyse elementary radioactivity;
+           [∆E = ∆Mc2]                                      xi.  distinguish between stable and unstable
+                                                                  nuclei;
+       (xii) wave-particle (duality of matter);                xii.  identify isotopes of an element;
+      (xiii) electron diffraction;                                 xiii. compare the properties of alpha, beta and
+      (xiv) the uncertainty principle.                 gamma rays;
+                                                             xiv. relate half-life and decay constant of a
+                                                              radioactive element;
+                                                         xv.  determine  the  binding  energy, mass
+                                                             defect and Einstein’s energy equation;
+                                                             xvi. analyse wave particle duality;
+                                                                xvii. solve some numerical problems based on
+                                                             the  uncertainty  principle and wave –
+                                                                  particle duality.
+
+
+
+
+
+    39. Introductory Electronics                     Candidates should be able to:
+         (i)  distinction between metals, semiconductors   i.  differentiate between  conductors, semi-
+         and insulators (elementary knowledge of band      conductors and insulators;
+         gap is required);                                                ii. distinguish between intrinsic and extrinsic
+        (ii)    intrinsic and extrinsic semiconductors (n-     semiconductors   (n-type   and   p-type
+         type and p-type semiconductors);                  semiconductors);
+        (iii)  uses  of  semiconductors  and  diodes  in    iii. distinguish between electron and hole
+          rectification and transistors in amplification;         carriers;
+       (iv)  elementary  knowledge  of  diodes  and   iv. analyse diodes and transistor
+          transistors.                                         v. relate diodes to rectification and transistor
+                                                                to amplification.
+
+
+
+
+
+                                             189
+
+## Physics · PDF 19
+
+    Physics
+
+
+
+
+
+                RECOMMENDED TEXTS
+
+
+    Ike, E.E. (2014). Essential Principles of Physics, Jos ENIC Publishers.
+
+    Ike, E.E. (2014). Numerical Problems and Solutions in Physics, Jos: ENIC Publishers.
+
+    Nelkon, M. (1977). Fundamentals of Physics, Great Britain: Hart Davis Education.
+
+    Nelkon, M. and Parker … (1989). Advanced Level Physics, (Sixth Edition): Heinemann.
+
+    Okeke, P.N. and Anyakoha, M.W. (2000). Senior Secondary School Physics, Lagos: Pacific
+    Printers.
+
+    Olumuyiwa, Awe. and Ogunkoya, O. O. (1992). Comprehensive Certificate Physics, Ibadan:
+    University Press Plc.
+
+
+
+
+
+                                            190
+
+## Chemistry · PDF 1
+
+    Chemistry
+
+
+                                  CHEMISTRY
+
+                              GENERAL OBJECTIVES
+
+    The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Chemistry is to
+    prepare the candidates for the Board’s examination. It is designed to test their comprehension of the
+    course objectives, which are to:
+
+    (i)   understand the basic principles and concepts in chemistry;
+    (ii)    Interpret scientific data relating to chemistry;
+    (iii)   deduce the relationships between chemistry and other sciences; and
+    (iv)   apply the knowledge of chemistry to industry and everyday life.
+
+                                    DETAILED SYLLABUS
+
+
+              TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+      1. Separation of Mixtures and                    Candidates should be able to:
+        Purification of Chemical
+        Substances
+
+      (a) Pure and impure substances                             (i) distinguish between pure and impure   substances;
+                                                                             (ii)  use boiling and melting points as criteria for
+     (b) Boiling and melting points                             purity of chemical substances;
+                                                                              (iii) distinguish between elements, compounds and
+      (c) Elements, compounds and mixtures                   mixture;
+                                                                  (iv)  differentiate between  chemical and  physical
+     (d) Chemical and physical changes                      changes;
+                                                             (v)   identify the properties of the components of a
+      (e) Separation processes:                                mixture;
+         Evaporation, simple and fractional distillation,    (vi) specify the principle involved in each separation
+          sublimation, filtration, crystallization, paper          method; and
+         and column chromatography, simple and          (vii) apply the basic principle of separation processes
+          fractional crystallization, magnetization,               in everyday life.
+          decantation.
+
+      2. Chemical Combination                        Candidates should be able to:
+        Laws  of  definite,  multiple  and  reciprocal   (i)  perform simple calculations involving formulae,
+          proportions, law of conservation of matter, Gay       equations/chemical composition and the mole
+         Lussac’s   law   of   combining   volumes,       concept;
+         Avogadro’s law; chemical symbols, formulae,   (ii)  deduce   the  chemical  laws  from  given
+          equations and their uses, relative atomic mass         expressions/statements/data;
+         based  on  12C=12,  the  mole  concept  and   (iii)  interpret graphical representations related
+         Avogadro’s  number  and  stoichiometry  of         to these laws; and
+          reactions.                                            (iv)  deduce the stoichiometry of chemical reactions.
+
+
+
+                                                      Candidates should be able to:
+     3.  Kinetic Theory of Matter and Gas Laws
+                                                                           (i)  apply the theory to distinguish between solids,
+      (a) Phenomena to support the kinetic theory of             liquids and gases;
+          matter using                                                 (ii) deduce reasons for change of state;
+
+
+                                             40
+
+## Chemistry · PDF 2
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+     (i) melting,                                                       (iii) draw inferences based on molecular motion;
+     (ii) vapourization
+     (iii) boiling                                               (iv)    deduce    gas    laws    from    given
+     (iv) freezing                                             expressions/statements;
+     (v) condensation                                     (v) interpret graphical representations related to these
+         in terms of molecular motion and Brownian          laws; and
+        movement.                                           (vi) perform simple calculations based on these laws,
+                                                            equations and relationships.
+    (b) (i) The laws of Boyle, Charles, Graham and
+          Dalton (law of partial pressure); combined
+          gas law, molar volume and atomicity of
+           gases.
+         (ii) The ideal gas equation (PV = nRT).
+         (iii) The relationship between vapour density of
+            gases and the relative molecular mass.      Candidates should be able to:
+
+    4.     Atomic Structure and Bonding                (i) distinguish between atoms, molecules and ions;
+                                                                           (ii) identify the contributions of these scientists to
+    (a) (i)The concept of atoms, molecules and ions, the       the development of the atomic structure;
+         works  of  Dalton,  Millikan,  Rutherford,    (iii) deduce the number of protons, neutrons and
+         Moseley, Thompson and Bohr.                       electrons from atomic and mass numbers of
+                                                       an atom;
+    (ii) Atomic structure, electron configuration, atomic
+         number, mass number and isotopes; specific   (iv) apply the rules guiding the arrangement of
+         examples should be drawn from elements of       electrons in an atom;
+         atomic number 1 to 20.                          (v) identify common elements exhibiting isotopy;
+    (iii)  Shapes of s and p orbitals.                         (vi) relate isotopy to mass number;
+                                                                   (vii) perform simple calculations relating to isotopy;
+                                                                     (viii) differentiate between the shapes of the orbitals;
+    (b)  The periodic table and periodicity of elements,   (ix) determine the number of electrons in s and
+          presentation of the periodic table with a view       p atomic orbitals;
+          to recognizing families of elements e.g. alkali   (x) relate atomic number to the position of an
+          metals,  halogens,  the  noble  gases  and       element on the periodic table;
+          transition  metals.   The  variation  of  the   (xi)  relate properties of groups of elements on the
+         following properties: ionization energy, ionic        periodic table;
+          radii, electron affinity and electronegativity.     (xii) identify reasons for variation in properties
+    (c)  Chemical bonding.                                  across the period and down the groups;
+         Electrovalency and covalency, the electron
+         configuration of elements and their tendency   (xiii) differentiate between the different types
+          to attain the noble gas structure. Hydrogen       of bonding;
+         bonding and metallic bonding as special types   (xiv) deduce bond types based on electron
+         of electrovalency and covalency respectively;        configurations;
+         coordinate bond as a type         of covalent   (xv) relate the nature of bonding to properties
+        bond  as   illustrated  by  complexes   like         of compounds;
+          [Fe(CN)6]3-,  [Fe(CN)6]4-,  [Cu(NH3)4]2+and
+         [Ag(NH3)2]+; van der Waals’ forces should be
+         mentioned as a special type of bonding forces.
+
+
+    (d)  Shapes of simple molecules: linear ((H2, O2,    (xvi) differentiate between the various shapes
+         C12, HCl and CO2), non-linear (H2O),                of molecules;
+          tetrahedral; (CH4) and pyramidal (NH3).
+
+
+
+                                            41
+
+## Chemistry · PDF 3
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+    (e)  Nuclear Chemistry:                               xvii) distinguish between ordinary chemical
+                                                                reaction and nuclear reaction;
+           (i) Radioactivity – Types and properties of      (xviii) differentiate between natural and
+              radiations                                                  artificial radioactivity;
+           (ii) Nuclear reactions. Simple equations,        (xix) compare the properties of the different
+            uses and applications of natural and               types of nuclear radiations;
+              artificial radioactivity.                      (xx)  compute simple calculations on the
+                                                                        half-life of a radioactive material;
+                                                            (xxi)  balance simple nuclear equation; and
+                                                               (xxii) identify the various applications of
+                                                                     radioactivity.
+
+      5.  Air                                        Candidates should be able to:
+
+          (a)  The natural gaseous constituents and         (i) deduce reason (s) for the existence of
+                their proportion in the air.                        air as a mixture;
+            – nitrogen, oxygen, water vapour, carbon     (ii) identify the principle involved in the
+              (IV) oxide and the noble gases (argon         separation of air components;
+             and neon).                                            (iii) deduce reasons for the variation in the
+                                                        composition of air in the environment; and
+          (b) Air as a mixture and some uses of the       (iv) specify the uses of some of the
+              noble gas.                                     constituents of air.
+
+       6. Water                                     Candidates should be able to:
+
+            (a) Water as a product of the combustion       (i)  identify the various uses of water;
+               of hydrogen and its composition by         (ii) identify the effects of dissolved atmospheric
+              volume.                                    gases in water;
+           (b) Water as a solvent, atmospheric gases      (iii) distinguish between the properties of hard and
+               dissolved in water and their biological         soft water;
+                significance.                                  (iv) determine the causes of hardness;
+            (c) Hard and soft water:                       (v) identify methods of removal of hardness;
+             Temporary and permanent                   (vi) describe the processes involved in the
+               hardness and methods of softening             treatment of water for town supply;
+               hard water.                                     (vii) distinguish between these phenomena; and
+           (d) Treatment of water for town supply.         (viii) identify the various compounds that exhibit
+            (e) Water of crystallization, efflorescence,          these phenomena.
+               deliquescence and hygroscopy. Example
+                of the substances exhibiting these
+                properties and their uses.
+
+      6.   Solubility                                  Candidates should be able to:
+
+            (a)  Unsaturated, saturated  and                  (i) distinguish between the different types of
+                supersaturated solutions. Solubility           solutions;
+               curves and simple deductions from         (ii) interpret solubility curves;
+               them, (solubility defined in terms of        (iii) calculate the amount of solute that can
+              mole per dm3) and simple                     dissolve in a given amount of solvent at a
+                 calculations.                               given temperature;
+                                                                (iv) deduce that solubility is temperature-dependent;
+
+
+
+
+                                            42
+
+## Chemistry · PDF 4
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+     (b) Solvents for fats, oil and paints                   (v)  relate nature of solvents to their uses;
+        and the use of such solvents
+         for the removal of stains.
+
+     (c) True and False solutions (Suspensions and         (vi) differentiate among true solutions,
+        colloids):                                           suspensions and colloids;
+        Properties and examples.                              (vii) compare the properties of a ‘true’ solution
+       Harmattan haze and water paints as examples         and a ‘false’ solution; and
+        of suspensions and fog, milk, aerosol spray,        (viii) provide typical examples of suspensions
+       emulsion paints and rubber solution as               and colloids.
+       examples of colloids.
+
+
+    8.  Environmental Pollution                     Candidates should be able to:
+
+    (a)      Sources and effects of pollutants.               (i)       identify the different types of pollution and
+                                                                      pollutants;
+     (b)     Air pollution:                                         (ii)      specify different sources of pollutants;
+           Examples of air pollutants such as               (iii)      classify pollutants as biodegradable and
+            H2S, CO, SO2, oxides of nitrogen,                   non-biodegradable;
+            chlorofluorocarbons and dust.                 (iv)     specify the effects of pollution on the
+                                                             environment; and
+       (c)   Water pollution                              (v)      identify measures for control of
+           Sewage and oil pollution should be                 environmental pollution.
+           known.
+      (d)    Soil pollution:
+            Oil spillage, biodegradable and
+             non-biodegradable pollutants.
+
+    9.  Acids, Bases and Salts
+                                                     Candidates should be able to:
+         (a) General characteristics, properties and
+          uses of acids, bases and salts. Acids/base         (i) distinguish between the properties of
+           indicators, basicity of acids; normal, acidic,        acids and bases;
+           basic and double salts. An acid defined as a     (ii) identify the different types of acids
+          substance whose aqueous solution furnishes       and bases;
+          H3O+ions or as a proton donor. Ethanoic,         (iii) determine the basicity of acids;
+            citric and tartaric acids as examples of          (iv) differentiate between acidity and
+           naturally occurring organic acids, alums as          alkalinity using acid/base indicators;
+          examples of double salts, preparation of        (v) identify the various methods of
+            salts by neutralization, precipitation and            preparation of salts;
+           action of acids on metals. Oxides and          (vi) classify different types of salts;
+          trioxocarbonate (IV) salts
+
+      (b) Qualitative comparison of the
+          conductance of molar solutions of                (vii) relate degree of dissociation to strength
+          strong and weak acids and bases,                   of acids and bases;
+          relationship between conductance and            (viii) relate degree of dissociation to
+         amount of ions present.                           conductance;
+
+
+
+
+
+                                            43
+
+## Chemistry · PDF 5
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+    (c) pH and pOH scale; Simple calculations             (ix) perform simple calculations on pH and pOH;
+
+
+
+     (d) Acid/base titrations.                              (x)   identify the appropriate acid-base
+                                                                   indicator;
+                                                                (xi)  interpret graphical representation of
+                                                                         titration curves;
+                                                                   (xii) perform simple calculations based on
+                                                               the mole concept;
+         (e)  Hydrolysis of salts:                               (xiii) balance equations for the hydrolysis
+           Simple examples such as                         of salts; and
+           NH4Cl, AlCl3, Na2CO3and CH3COONa      (xiv) deduce the properties (acidic, basic,
+                                                                  neutral) of the resultant solution.
+
+    10. Oxidation and Reduction - Redox             Candidates should be able to:
+
+          (a) Oxidation in terms of the addition of            (i) identify the various forms of expressing
+           oxygen or removal of hydrogen.                oxidation and reduction;
+         (b) Reduction as removal of oxygen or              (ii) classify chemical reactions in terms of
+             addition of hydrogen.                            oxidation or reduction;
+          (c) Oxidation and reduction in terms of             (iii) balance redox reaction equations;
+             electron transfer.                                (iv) deduce the oxidation number of chemical
+         (d) Use of oxidation numbers.                         species;
+            Oxidation and reduction treated as change    (v)  compute the number of electron transfer
+             in oxidation number and use of oxidation          in redox reactions;
+           numbers in balancing simple equations.
+          (e) IUPAC nomenclature of inorganic             (vi) identify the name of redox species in a reaction
+           compounds using oxidation number.           (vii) distinguish between oxidizing and reducing
+          (f) Tests for oxidizing and reducing agents.           agents in redox reactions;
+                                                                      (viii) apply oxidation number in naming inorganic
+                                                     compounds; and
+                                                                 (ix) relate reagents to their oxidizing and reducing
+                                                                           abilities.
+
+
+       10. Electrolysis                                Candidates should be able to:
+
+          (a) Electrolytes and non-electrolytes.               (i)  distinguish between electrolytes and non-
+            Faraday’s laws of electrolysis.                     electrolytes;
+         (b) (i) Electrolysis of dilute H2SO4, aqueous      (ii) perform calculations based on faraday as
+              CuSO4, CuC12 solution, dilute and          mole of electrons;
+                concentrated NaC1 solutions and             (iii) identify suitable electrodes for different
+               fused NaC1                                     electrolytes;
+                (ii) Factors affecting discharge of ions at      (iv) specify the chemical reactions at the
+                the electrodes.                                 electrodes;
+                                                            (v) determine the products at the electrodes;
+                                                                 (vi) identify the factors that affect the products
+                                                              of electrolysis;
+
+
+
+
+
+                                            44
+
+## Chemistry · PDF 6
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+    (c)  Uses of electrolysis:                                   (vii) specify the different areas of application of
+         Purification of metals e.g. copper and                    electrolysis;
+         production of elements and compounds
+         (Al, Na, O2, Cl2 and NaOH).
+
+    (d)  Electrochemical cells:                                  (viii) identify the various electrochemical cells;
+         Electrochemical series (K, Ca,Na, Mg,            (ix)  calculate electrode potentials using half-
+         Al, Zn, Fe, Sn, Pb, H, Cu, Hg, Ag, Au,)                  cell reaction equations;
+         half-cell reactions and electrode potentials.
+        (Simple calculations only).
+
+    (e) Corrosion as an electrolytic process,               (x)  determine the different areas of
+        cathodic protection of metals,                          application of electrolytic processes; and
+         painting, electroplating and coating                 (xi) identify methods used in protecting metals.
+        with grease or oil as ways of
+        preventing iron from corrosion.
+
+    12. Energy Changes                             Candidates should be able to:
+
+    (a)  Energy changes(∆H) accompanying physical      (i) determine the types of heat changes
+        and chemical changes:                        (∆H) in physical and chemical processes;
+         dissolution of substances in/or                         (ii) interpret graphical representations of heat
+        reaction with water e.g. Na, NaOH,                  changes;
+        K, NH4Cl. Endothermic (+∆H) and                    (iii) relate the physical state of a substance
+        exothermic (-∆H) reactions.                            to the degree of orderliness;
+    (b)  Entropy as an order-disorder                       (iv) determine the conditions for spontaneity
+        phenomenon: simple illustrations                    of a reaction;
+         like mixing of gases and dissolution              (v)  relate ∆H0, ∆S0 and ∆G0 as the driving
+        of salts.                                              forces for chemical reactions; and
+    (c)  Spontaneity of reactions:                           (vi) solve simple problems based on the
+        ∆Gѳ = 0 as a criterion for equilibrium, ∆G             relationships ∆Gѳ = ∆H0 - T∆S0
+        greater or less than zero as a criterion for
+        non-spontaneity or spontaneity respectively.
+
+    13. Rates of Chemical Reaction                  Candidates should be able to:
+
+    (a)  Elementary treatment of the following factors   (i) identify the factors that affect the rates of a
+        which can change  the  rate  of a chemical      chemical reaction;
+         reaction:                                                      (ii) determine the effects of temperature on
+                                                              the rate of reactions;
+    (i)  Temperature e.g. the reaction between HCl and
+        Na2S2O3 or Mg and HCl
+
+
+
+
+
+                                            45
+
+## Chemistry · PDF 7
+
+    Chemistry
+
+
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+    (ii)  Concentration/pressure e.g. the reaction            (iii) examine the effect of concentration/pressure on
+         between HCl and Na2S2O3, HCl and marble          the rate of a chemical reaction;
+         and the iodine clock reaction, for gaseous        (iv)  describe how the rate of a chemical reaction is
+         systems, pressure may be used as                     affected by surface area;
+         concentration term.
+                                                            (v)  determine the types of catalysts suitable for
+    (iii) Surface area e.g. the reaction                           different reactions and their effects;
+         between marble and HCl with                     (vi)  determine ways of moderating these effects in
+         marble in                                       chemical reactions;
+         (i)  powdered form
+         (ii) lumps of the same mass.
+
+    (iv) Catalyst e.g. the decomposition
+         of H2O2 or KClO3 in the
+         presence or absence of MnO2
+                                                                    (vii) interpret reaction rate curves;
+    (b)  Reaction rate curves.                                   (viii) solve simple problems on the rate of reactions;
+    (c)  Activation energy                                    (ix)  relate the rate of reaction to the kinetic theory
+        Qualitative treatment of Arrhenius’ law and            of matter.
+        the collision theory, effect of light on some        (x) examine the significance of activation energy to
+         reactions. e.g. halogenation of alkanes                chemical reactions; and
+                                                                 (xi) deduce the value of activation energy (Ea) from
+                                                                reaction rate curves.
+
+    14. Chemical Equilibra                          Candidates should be able to:
+
+        Reversible reactions and factors governing         (i) identify the factors that affect the position
+        the equilibrium position. Dynamic                   of equilibrium of a chemical reaction;
+        equilibrium. Le Chatelier’s principle and           (ii) predict the effects of each factor on the position
+        equilibrium constant. Simple examples to            of equilibrium; and
+        include action of steam on iron and                   (iii) determine the effects of these factors on
+          N2O4      2NO2.                              equilibrium constant.
+       No calculation will be required.
+
+    15. Non-metals and Their Compounds            Candidates should be able to:
+
+          (a)  Hydrogen: commercial production from     (i) predict reagents for the laboratory and
+              water gas and cracking of petroleum            industrial preparation of these gases and
+               fractions, laboratory preparation,                 their compounds;
+               properties, uses and test for hydrogen.        (ii) identify the properties of the gases and their
+                                                     compounds;
+           (c)  Halogens: Chlorine as a representative        (iii) compare the properties of these gases and
+             element of the halogen. Laboratory               their compounds;
+               preparation, industrial preparation by        (iv) specify the uses of each gas and its
+                electrolysis, properties and uses, e.g.          compounds;
+              water sterilization, bleaching,               (v) determine the specific test for each gas and its
+             manufacture of HCl, plastics and             compounds;
+               insecticides.                                   (vi) determine specific tests for Cl-, SO42-, SO32-,
+                                                              S2-,NH4+, NO3-, CO32-, HCO−3
+
+
+
+                                            46
+
+## Chemistry · PDF 8
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+       Hydrogen chloride and Hydrochloric acid:          (vii) predict the reagents for preparation,
+        Preparation and properties. Chlorides and test           properties and uses of HCl(g) and HCl(aq);
+        for chlorides.                                             (viii) identify the allotropes of oxygen;
+    (c) Oxygen and Sulphur                                  (ix)  determine the significance of ozone to
+         (i) Oxygen:                                        our environment;
+        Laboratory preparation, properties and uses.       (x)   classify the oxides of oxygen and their
+       Commercial production from liquid air.                  properties;
+       Oxides: Acidic, basic, amphoteric and neutral,
+       trioxygen (ozone) as an allotrope and the
+       importance of ozone in the atmosphere.             (xi) identify the allotropes of sulphur and their
+    (ii) Sulphur:                                               uses;
+       Uses and allotropes:
+       preparation  of  allotropes   is  not  expected.    (xii) predict the reagents for preparation, properties
+       Preparation, properties and uses of sulphur (IV)       and uses of SO2and H2S;
+       oxide,  the  reaction  of  SO2  with   alkalis.    (xiii) specify the preparations of H2SO4 and H2SO3,
+       Trioxosulphate (IV) acid and its salts, the effect          their properties and uses;
+       of  acids  on  salts  of  trioxosulphate  (IV),
+       Tetraoxosulphate   (VI)   acid:  Commercial
+       preparation (contact process only), properties as
+       a dilute acid, an oxidizing and a dehydrating
+       agents and uses. Test for SO42-.
+       Hydrogen sulphide: Preparation and properties
+       as a weak  acid,  reducing and  precipitating
+       agents. Test for S2-                                  (xiv) specify the laboratory and industrial
+    (d) Nitrogen:                                              preparation of NH3;
+          (i) Laboratory preparation
+         (ii) Production from liquidair                      (xv) identify the properties and uses of NH3;
+    (iii) Ammonia:
+         Laboratory and industrial
+         preparations (Haber Process only),
+         properties and uses, ammonium salts
+        and their uses, oxidation of
+        ammonia to nitrogen (IV)
+        oxide and trioxonitrate (V) acid.
+         Test for NH4+
+    (iv) Trioxonitrate (V) acid:                             (xvi) identify reagents for the laboratory
+        Laboratory preparation from ammonia;                 preparation of HNO3, its properties and
+         properties and uses. Trioxonitrate (V) salt-              uses;
+         action of heat and uses. Test for NO3-             (xvii) specify the properties of N2O, NO, NO2 gases.
+    (v) Oxides of nitrogen: Properties.
+
+
+
+
+
+                                            47
+
+## Chemistry · PDF 9
+
+    Chemistry
+
+
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+
+    The nitrogen cycle.                                         (xviii) examine the relevance of nitrogen cycle
+                                                                     to the environment;
+       (e) Carbon:                                         (xix) identify allotropes of carbon;
+           (i) Allotropes: Uses and properties              (xx) predict reagents for the laboratory
+           (ii) Carbon (IV) oxide:                               preparation of CO2;
+            Laboratory preparation, properties            (xxi) specify the properties of CO2 and its
+            and uses. Action of heat on                          uses;
+             trioxocarbonate (IV) salts and test for         (xxii) determine the reagents for the
+            CO32-                                             laboratory preparation of CO;
+            (iii) Carbon (II) oxide:                             (xxiii) predict the effects of CO on human;
+              Laboratory preparation, properties
+              including its effect on blood;
+              sources of carbon (II) oxide to              (xxiv) identify the different forms of coal;
+              include charcoal, fire and exhaust          (xxv)  determine their uses;
+              fumes.                                     (xxvi) specify the products of the destructive
+          (iv) Coal: Different types, products                       distillation of wood and coal; and
+              obtained from destructive distillation of     (xxvii) specify the uses of coke and synthesis gas.
+            wood and coal.
+           (v) Coke: Gasification and uses.
+              Manufacture of synthesis gas and uses.
+
+
+                                                     Candidates should be able to:
+    16. Metals and their compounds
+                                                                         (i)   specify the general properties of metals;
+    (a) General properties of metals                             (ii)  determine the method of extraction suitable
+                                                                 for each metal;
+     (b) Alkali metals e.g. sodium                                (iii)  relate the methods of extraction to the
+        (i) Sodium hydroxide:-                                 properties for the metals;
+          Production by electrolysis of brine, its action   (iv)  compare the chemical reactivities of the metals;
+          on aluminium, zinc and lead ions.              (v)  specify the uses of the metals;
+          Uses including precipitation of metallic         (vi)  determine specific test for metallic ions;
+          hydroxides.                                         (vii) determine the process for the production
+      (ii) Sodium trioxocarbonate (IV)                        of the compounds of these metals;
+         and sodium hydrogen trioxocarbonate (IV):     (viii) compare the chemical reactivities of the
+          Production by Solvay process, properties          compounds;
+         and uses, e.g. Na2CO3 in the manufacture of    (ix)  specify the uses of these compounds;
+           glass.                                           (x)  specify the chemical composition of cement.
+      (iii) Sodium chloride: its occurrence in
+          sea water and uses, the economic
+          importance of sea water and the
+          recovery of sodium chloride.
+     (c)  Alkaline-earth metals, e.g. calcium;
+         calcium oxide, calcium hydroxide
+         and calcium trioxocarbonate (IV);
+          Properties and uses. Preparation of
+         calcium oxide from sea shells, the
+         chemical composition of cement
+        and the setting of mortar. Test for Ca2+.
+
+
+
+                                            48
+
+## Chemistry · PDF 10
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+                                                                 (xi)  describe the method of purification of bauxite;
+          (d) Aluminium
+               Purification of bauxite, electrolytic
+               extraction, properties and uses of
+             aluminium and its compounds.                (xii) specify the ores of tin;
+              Test for A13+                                     (xiii) relate the method of extraction to its
+         (e) Tin                                                  properties;
+            Extraction from its ores.                       (xiv) specify the uses of tin;
+             Properties and uses.
+
+                                                         (xv) identify the general properties of the first
+                                                                    transition metals;
+         (f)  Metals of the first transition series.
+             Characteristic properties:                      (xvi) deduce reasons for the specific properties
+               (i) electron configuration                        of the transition metals;
+               (ii) oxidation states
+                (iii) complex ion formation                    (xvii) determine the IUPAC names of simple
+              (iv) formation of coloured ions                       transition metal complexes;
+             (v) catalysis
+                                                                 (xviii) determine the suitable method of
+          (g) Iron                                                extraction of iron;
+              Extraction from sulphide and oxide          (xix)  specify the properties and uses of iron;
+              ores, properties and uses, different forms    (xx)   identify the different forms of iron, their
+              of iron and their properties and                    compositions, properties and uses;
+             advantages of steel over iron.
+             Test for Fe2+ and Fe3+
+                                                            (xxi) identify the appropriate method of
+          (h) Copper                                             extraction of copper from its compounds;
+              Extraction from sulphide and oxide          (xxii) relate the properties of copper and its
+              ores, properties and uses of copper.            compound to their uses;
+              Preparation and uses of copper ( II )          (xxiii) specify the method for the preparation of
+             Tetraoxosulphate (VI). Test for Cu2+             CuSO4;
+                                                          (xxiv) specify the constituents and uses of the
+           (i)   Alloy                                            various alloys mentioned; and
+                Steel, stainless steel, brass, bronze,        (xxv)  compare the properties and uses of alloys
+               type-metal, duralumin, soft solder,                  to pure metals.
+              permallory and alnico (constituents and
+              uses only).
+                                                     Candidates should be able to:
+    17. Organic Compounds
+                                                                         (i) derive the name of organic compounds from
+       An introduction to the tetravalency of                 their general formulae;
+         carbon, the general formula, IUPAC                 (ii) relate the name of a compound to its structure;
+         nomenclature and the determination of             (iii) relate the tetravalency of carbon to its ability
+         empirical formula of each class of the                to form chains of compound (catenation);
+         organic compounds mentioned below.            (iv) classify compounds according to their
+                                                              functional groups;
+          (a) Aliphatic hydrocarbons
+                                                            (v) derive empirical formula and molecular
+           (i) Alkanes                                       formula, from given data;
+              Homologous series in relation            (vi)  relate structure/functional groups to specific
+                  to physical properties,                         properties;
+                  substitution reaction and a few            (vii) derive various isomeric forms from a given
+               examples and uses of halogenated           formula;
+
+                                            49
+
+## Chemistry · PDF 11
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+      products. Isomerism: structural only                  (viii) distinguish between the different types of
+       (examples on isomerism should                       isomerism;
+        not go beyond six carbon atoms).                   (ix)   classify the various types of hydrocarbons;
+                                                            (x)   distinguish each class of hydrocarbons by their
+      Petroleum: composition, fractional distillation             properties;
+    and major products; cracking and reforming,           (xi)  specify the uses of various hydrocarbons;
+      Petrochemicals – starting materials of organic        (xii)  identify crude oil as a complex mixture
+      syntheses, quality of petrol and meaning of               of hydrocarbons;
+      octane number.                                            (xiii) relate the fractions of hydrocarbons to their
+                                                                 properties and uses;
+                                                            (xiv) relate transformation processes to quality
+                                                      improvement of the fractions;
+
+
+    (ii) Alkenes
+           Isomerism: structural and geometric          (xv) distinguish between various polymerization
+            isomerism, additional and                          processes;
+           polymerization reactions, polythene            (xvi) specify the process involved in vulcanization;
+          and synthetic rubber as examples of
+           products of polymerization and its use
+            in vulcanization.
+
+    (iii) Alkynes                                             (xvii) specify chemical test for terminal alkynes;
+           Ethyne – production from action of
+            water on carbides, simple reactions and
+             properties of ethyne.
+
+      (b)  Aromatic hydrocarbons e.g. benzene -           (xviii) distinguish between aliphatic and aromatic
+           structure, properties and uses.                        hydrocarbons;
+                                                            (xix)  relate the properties of benzene to its structure;
+      (c) Alkanols
+      Primary, secondary, tertiary – production
+      of ethanol by fermentation and from               (xx) compare the various classes of alkanols;
+      petroleum by-products. Local examples            (xxi) determine the processes involved in ethanol
+      of fermentation and distillation, e.g.                      production;
+      gin from palm wine and other local                   (xxii)  examine the importance of ethanol as an
+      sources and glycerol as a polyhydric                        alternative energy provider;
+      alkanol.                                                  (xxiii) distinguish the various classes of alkanols;
+      Reactions of OH group – oxidation as a
+      distinguishing test among primary, secondary
+     and tertiary alkanols (Lucas test).
+
+      (d) Alkanals and alkanones.
+     Chemical test to distinguish between
+      alkanals and alkanones.                             (xxiv) differentiate between alkanals and alkanones;
+
+      (e)  Alkanoic acids.
+     Chemical reactions; neutralization and
+      esterification, ethanedioic (oxalic) acid             (xxv) compare the various types of alkanoic acids;
+      as an example of a dicarboxylic acid
+     and benzene carboxylic acid as an
+     example of an aromatic acid.
+
+
+
+                                            50
+
+## Chemistry · PDF 12
+
+    Chemistry
+
+
+
+             TOPICS/CONTENTS/NOTES                           OBJECTIVES
+
+      (f)  Alkanoates
+      Formation from alkanoic acids and                  (xxvi) identify natural sources of alkanoates;
+      alkanols – fats and oils as alkanoates.
+      Saponification:                                       (xxvii) specify the methods for the production of
+      Production of soap and margarine from                     soap, detergent and margarine;
+      alkanoates and distinction between                    (xxviii) distinguish between detergent and soap;
+      detergents and soaps.
+
+      (g) Amines (Alkanamines) Primary, Secondary,
+         and tertiary                                     (xxix)   compare the various classes of alkanamine;
+
+      (h) Carbohydrates
+      Classification – mono-, di- and polysaccharides;    (xxx)    identify the natural sources of
+         composition, chemical tests for simple sugars             carbohydrates;
+        and reaction with concentrated                   (xxxi)   compare the various classes of
+         tetraoxosulphate (VI) acid. Hydrolysis of                 carbohydrates;
+        complex sugars e.g. cellulose from cotton and    (xxxii)   infer the products of hydrolysis and
+         starch from cassava, the uses of sugar and                dehydration of carbohydrates;
+         starch in the production of alcoholic              (xxxiii)  determine the uses of carbohydrates;
+         beverages, pharmaceuticals and textiles.        (xxxiv)  specify the tests for simple sugars;
+
+      (i) Proteins:
+         Primary  structures,  hydrolysis  and   tests
+         (Ninhydrin,     Biuret,     Millon’s    and
+         xanthoproteic)                               (xxxv)   identify the basic structure of proteins;
+        Enzymes and their functions.                   (xxxvi)  specify the methods and products of
+                                                                   hydrolysis;
+      (j) Polymers:                                       (xxxvii) specify the various tests for proteins;
+         Natural and synthetic rubber; addition and
+         condensation polymerization.                    (xxxviii) distinguish between natural and synthetic
+        Methods of preparation, examples and uses.             polymers;
+         Thermoplastic and thermosetting plastics.       (xxxix)  differentiate between addition and
+                                                              condensation polymerization processes;
+                                                                (xl)      classify natural and commercial polymers
+                                                         and their uses; and
+                                                                   (xli)    distinguish between thermoplastics and
+                                                                thermosetting plastics.
+
+
+    (k) Chemistry and Industry                        Candidates should be able to:
+
+       Chemical industries: Types, raw materials and       (i)      classify chemical industries interms of
+        relevance; Biotechnology.                                products;
+                                                                             (ii)     identify raw materials for each industry;
+                                                                              (iii)    distinguish between fine and heavy
+                                                                chemicals;
+                                                                 (iv)    enumerate the relevance of each of these
+                                                                       industries; and
+                                                             (v)     relate industrial processes to biotechnology.
+
+
+
+
+
+                                            51
+
+## Chemistry · PDF 13
+
+    Chemistry
+
+
+
+
+
+                        RECOMMENDED TEXTS
+
+
+
+    1.  Ababio, O. Y. (2024).New School Chemistry for Senior Secondary Schools (Ninth edition),
+                 Onitsha: Africana FIRST Publishers Limited.
+
+    2.  Bajah, S.T.; Teibo, B. O., Onwu, G.; and Obikwere, A. Book 1 (1999).Senior Secondary Chemistry,
+              Books 2 and 3 (2000). Lagos: Longman.
+
+    3.  Ojokuku, G. O. (2023). Understanding Chemistry for Schools and Colleges, (4th Edition),
+                  Zaria: Press-On Chemresources.
+
+    4.  Odesina, I. A. (2008).Essential: Chemistry for Senior Secondary Schools,(2nd Edition),Lagos:
+               Tonad  Publishers Limited.
+
+    5.  Uche, I. O. Adenuga, I. J. and Iwuagwu, S. L. (2003).Countdown to WASSCE/SSCE, NECO, JME Chemistry,
+                 Ibadan: Evans.
+
+
+
+
+
+                                         52
+
+## English · PDF 1
+
+    Use of English
+
+                            USE OF ENGLISH
+
+    1.    GENERAL OBJECTIVES
+
+          The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Use of English is to
+           guide candidates in their preparation for the Board’s examination.  It is designed to evaluate the
+            candidates’ ability to:
+
+              (i)     communicate effectively in both written and spoken English; and
+               (ii)     use English Language for learning at the tertiary level.
+
+    2.     The syllabus consists of three sections:
+
+         SECTION A: Comprehension
+         SECTION B: Lexis and Structure
+         SECTION C: Oral Forms
+
+    3.    DETAILED SYLLABUS/CONTENTS
+
+
+     TOPICS/CONTENTS/NOTES              OBJECTIVES
+
+     A.  Comprehension                             Candidates should be able to:
+           (a)  description
+           (b)  narration                                                      i.    identify main points/topic sentences in passages;
+           (c)  exposition                                                   ii.   determine implied meanings;
+           (d)  argumentation/persuasion                           iii.   identify the grammatical functions of words,
+                                                                 phrases,  clauses  and  figurative  /idiomatic
+             (i)  Each of the three passages to be set (one        expressions; and
+                will be a cloze test) should reflect various   iv.   deduce or infer the writers’ intentions including
+                disciplines and be about 200 words long.       mood, attitude to the subject matter and opinion.
+
+             (ii)  Questions on the passages will test the
+                following:
+
+                 (a)  Comprehension of the whole or part
+                     of each passage.
+
+                (b)  Comprehension of words, phrases,
+                      clauses, sentences, figures of speech
+                  and idioms as used in the passages.
+
+                 (c)  Coherence and  logical  reasoning
+                     (deductions, inferences, etc).
+
+                (d)  Approved Reading Text.
+
+                 (e)  Synthesis   of   ideas  from   the
+                     passages.
+
+
+
+
+
+                                             198
+
+## English · PDF 2
+
+    Use of English
+
+
+    TOPICS/CONTENTS/NOTES              OBJECTIVES
+
+    NOTE:
+         Synthesis of ideas means the art of combining
+          distinct or separate pieces of information to
+        form a complete whole as summary.
+
+
+    B.   Lexis and Structure                              Candidates should be able to:
+
+          (a)  synonyms                                                          i.     identify words and expressions in  their ordinary,
+          (b)  antonyms                                               figurative and idiomatic contexts;
+          (c)   clause and sentence patterns                              ii.    determine similar and opposite meanings of words;
+          (d)  word classes and their functions                        iii.    differentiate between correct and incorrect spellings;
+          (e)  mood, tense, aspect, number,                       iv.    identify various grammatical patterns in use; and
+               agreement/concord, degree (positive,            v.     interpret information conveyed in sentences.
+               comparative and superlative) and question
+                tags
+            (f)   mechanics
+           (g)  ordinary usage, figurative usage and
+               idiomatic usage.
+
+    NOTE:
+         Idioms to be tested are those that are formal and
+         expressed in Standard British English. (SBE).
+
+    C.   Oral Forms                                      Candidates should be able to:
+
+          (a)   Vowels (monothongs, diphthongs and                i.    make distinctions among vowel types;
+                triphthongs)                                                      ii.    differentiate among consonant types; and
+          (b)   Consonants (including clusters)                         iii.   identify correct pronunciation of individual words and
+          (c)  Rhymes (including homophones)                       articulation of connected speech.
+          (d)  Word stress (monosyllabic and polysyllabic)
+          (e)   Emphatic stress (in connected speech)
+
+    NOTE:
+         Emphatic stress involves the placement of stress on
+         words in an utterance for the purpose of emphasis.
+
+
+
+
+
+                                            199
+
+## English · PDF 3
+
+    Use of English
+
+    D.    THE STRUCTURE OF THE EXAMINATION
+
+
+
+    SECTION A: Comprehension and Summary
+
+    (a)     1comprehension passage -        5 questions
+
+    (c)     1 cloze passage -               10 questions
+
+    (d)     1 reading text -                 10 questions
+
+
+
+
+
+    SECTION B: Lexis and Structure
+
+    (a)     Sentence interpretation -         5 questions
+
+    (b)     Antonyms -                   5 questions
+
+    (c)     Synonyms -                       5questions
+
+    (d)      Basic Grammar -               10 questions
+
+
+
+
+
+    SECTION C: Oral Forms
+
+    a)     Vowels -               2 questions
+
+    b)      Consonants -           2 questions
+
+    c)     Rhymes -              2 questions
+
+    d)     Word Stress -           2 questions
+
+    e)      Emphatic Stress -        2 questions
+
+
+             Total: 60 questions
+
+
+
+
+
+                                             200
+
+## English · PDF 4
+
+    Use of English
+
+                            RECOMMENDED TEXTS
+
+     Adedimeji, M. A (2021) Doses of Grammar. Patigi. Ahman Pategi University Press.
+
+     Attah, M. O. (2013). Practice in Spoken English for Intermediate and Advanced Learners. Maiduguri: University of
+
+     Maiduguri Press.
+
+    Bamgbose, A. (2002). English Lexis and Structure for Senior Secondary Schools and Colleges (Revised Edition).
+
+    Ibadan: Heinemann.
+
+    Banjo, A., Adeniran A., Akano, A. and Onoga, U. (2004) New Oxford Secondary English Course Book six
+
+    for Senior Secondary Schools. Ibadan: University Press Plc.
+
+    Caesar, O. J. (2003). Essential Oral English for Schools and Colleges. Lagos: Tonad Publishers Limited.
+
+    Jones, D. (2011). Cambridge English Pronouncing Dictionary. Cambridge: Cambridge University Press.
+
+    Egbe, D. I (1996). Mastering English Usage and Communication Skills. Lagos: Tisons.
+
+    Elugbe, B. (2000). Oral English for Schools and Colleges. Ibadan: Heinemann.
+
+    Grant, N. J. H., Nnamonu, S. and Jowitt, D. (1998) Senior English Project 3. (New Edition) Harlow: Longman.
+
+    Idowu., O. O., Sogbesan, T. S., Adofo, A. K., Burgess, D. F. and Burgess, L. J. (1998) Round-up English: A Complete
+
+    Guide, Lagos: Longman.
+
+    Idris, U. (2001). Oral English at Your Fingertips for Schools and Colleges. Lagos: M. Youngbrain Publishers.
+
+    Igiligi, E. C. and Ogenyi, S. O. (2010) Grammar and Composition in the G.S.M. Age. Enugu: Joe Hills Production
+
+    Services.
+
+    Jauro, L. B. (2013). Oral English for Schools and Colleges: A Teaching and Learning Approach. Yola: Paraclete
+
+    Publishers.
+
+    Nnamonu, S. and Jowitt, D. (1989) Common Errors in English. Lagos: Longman.
+
+    Obinna, M. F. (2001) University Matriculation Use of English. (Fourth Edition). Port Harcourt: Sunray Books
+
+    Limited.
+
+    Ogunsanwo, O., Duruaku, A. B.C., Ezechukwu, J. and Nwachukwu, U. I. (2005) Countdown English Language
+
+    (Revised Edition). Ibadan: Evans Brothers.
+
+    Olatoye, S. (2006) The Silent Teacher. Ado-Ekiti: Segun and Sons Enterprises.
+
+    Oluikpe, B. O. A., Nnaemeka, B. A., Obah, T. Y., Otagburuagu, E. J., Onuigbo, S. and Ogbonna, E. A. (1998)
+
+    Intensive English for Senior Secondary School 3. Onitsha: Africana. First Publishers.
+
+
+                                             201
+
+## English · PDF 5
+
+    Use of English
+
+    Tomori, S. H. O. (2000) Objective Tests for School Certificate English: Practice in Lexis, Structure and Idiom
+
+    (Reprinted Edition). Ibadan: Heinemann.
+
+    Ukwuegbu, C., Okoro, O., Idris, A. U., Okebukola, F. O. and Owokade, C. O. (2002) Catch-up English for
+
+    SSCE/UME. Ibadan: Heinemann.
+
+
+
+
+
+                                             202
