@@ -3,7 +3,7 @@
 An offline-first, installable study and practice PWA for the four UTME subjects: Use of English, Mathematics, Physics and Chemistry.
 
 ## Current build
-See VERSION.txt for the release identifier and SYLLABUS-STATUS.txt for the current syllabus-map scope and limitations.
+Local candidate 2.7.0. Read [deployment safety](DEPLOYMENT-SAFETY.md) before considering any remote write. Run `node scripts/cache-manifest.cjs` after editing any runtime asset. See VERSION.txt for the release identifier and SYLLABUS-STATUS.txt for the current syllabus-map scope and limitations.
 
 The current interface includes:
 - Four main areas: Home, Learn, Practice and Progress.

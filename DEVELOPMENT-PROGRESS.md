@@ -1,5 +1,82 @@
 # JAMB Prep development progress
 
+## Phase 2 · local 2.7.0 · 23 December 2026
+
+**Decision** — ready for a supervised local study pilot. Public release remains on hold. No remote changes, publication, PR updates, settings changes or cancellations during Phase 2. All new commits are on local phase2-reliability. Earlier Phase 1 instructions below are historical.
+
+**Exact next task** — verify the external Pages source, CI-only branch conditions and protection rules using [the owner checklist](DEPLOYMENT-SAFETY.md). Obtain explicit approval before any remote action. In parallel, run the physical Android checklist below on the local candidate. When the official documents arrive, the next academic phase starts with an edition-controlled objective matrix and an independent review of English passages. Avoid question volume targets.
+
+### Recovery and release boundary
+
+Both original Phase 1 bundles were verified. phase1-reconciliation remains bc1762d (includes 0cc6d22), baseline/phase1-d2a2cc8 remains d2a2cc8. The Phase 2 bundle includes both plus phase2-reliability. Recover in a separate directory with `git clone -b phase2-reliability phase2-reliability.bundle Jamb-recovered`. For Phase 1 use `git clone -b phase1-reconciliation phase1-reconciliation.bundle Jamb-phase1`. A Git bundle contains source history, not learner data. Export progress separately.
+
+The last successful Pages record was dynamic run 51390873124 at 21164b6 on audit-and-completion. The development push triggered managed Pages, independently of test results. Settings, deployment API and live URL returned 403. Exact live revision, directory and current protection rules are unconfirmed. Neither this branch nor any alternative ref has been verified safe to push. Keep automatic publication separate from CI. Remote main was 34d113e at inspection.
+
+### Implementation history
+
+|Commit|Evidence and scope|
+|---|---|
+|e15936a|Read-only deployment investigation and owner instructions|
+|093d66a|Frozen generated rows, choice ranks independent of display order, content IDs and legacy mapping|
+|b2d6ffb|Single-write progress, validated imports, active test backups, quota failures|
+|8f90535|Integrity report, corrected three surd choice sets and preserved legacy credit|
+|3bd8444|Unique examination identities, interrupted saves and scoring tests|
+|d156004|Scoped cache revisions, integrity-checked atomic installation, updates, eviction and upgrade tests|
+|af3a3ee|Practice pools, incremental shuffle, performance harness and expanded CI|
+
+### Data contracts
+
+- The original generator sources remain available to audit. Runtime uses 5,179 frozen generated rows in generated-2.6.js so different browser sort implementations cannot produce different options. Edit both sources and snapshot when applicable. Do not silently rebuild from random sort comparisons. Automated tests check identity, key placement and counts. They do not prove that every source edit was propagated to the snapshot.
+- Runtime IDs fingerprint subject, passage, stem and sorted choices. Choice IDs are canonical ranks within that item. Reordering retains these IDs. Exact duplicates retired in Phase 1 have compatibility aliases. Keep legacy-slots.js immutable. Before changing wording, options or deleting questions, provide explicit audited aliases and choice migration or retain the original as a recovery-only item. Unknown references fail closed. Historical positional saves cannot reveal an old browser's exact distractor permutation if it differed from the audited Chromium build.
+- 2.6.0/1/2 positional records resolve through the frozen map. Old equivalent Integration answers and the old 6√18 surd alternative receive credit on resume. Results already submitted are unchanged. New saves store stable IDs and flags, absolute deadline, order, position and choice IDs. Reopening an expired test submits it. Device-clock changes can still affect elapsed time.
+- One localStorage snapshot commits all progress in one replacement. A failed write leaves the prior snapshot intact. An unsuccessful submission retains the exam and offers retry. Old keys remain available and are ignored after migration. Restore validates supported keys and values before asking to replace them. A 2.7.0 export includes a live run or an explicit null, including the original deadline. A 2.6 export lacks the run and keeps the local saved test. No cross-device synchronisation. Avoid concurrent edits from multiple tabs. Stale snapshot detection is not a distributed lock.
+- English selects 5 comprehension, 10 cloze, 9 interpretation, 5 synonyms, 5 antonyms, 10 grammar, 10 oral and 6 usage questions. Six usage and four interpretation questions replace the ten novel positions. Other subjects have 40 questions each. Each subject percentage is rounded independently and summed. The 400-point estimate does not implement official scaling or predict a UTME result.
+
+### Acceptance evidence
+
+All checks passed locally against the final runtime with Node and Python Playwright/Chromium. No hosted tests were dispatched.
+
+- `node scripts/audit-content.cjs` — zero structural errors and warnings. `node scripts/identities.cjs` — 6,425 unique legacy references, reversed bank and choices, old and new save formats.
+- `python scripts/regression.py` — 1,000 seeded papers and 1,000 English selections, 180 unique IDs per paper, 60/40/40/40 split, grouped passages and ordered cloze, no novel, no retired slots. Perfect, wrong, half-correct and unanswered scores were 400, 0, 200 and 0. Tested four tabs, both swipes, offline lessons in four subjects, practice, calculator, syllabus, goal, flags, answers, result history and valid backup import. Ten malformed or incompatible payloads, cancelled restore, simulated quota failure and interrupted commit boundaries tested. Browser process termination mid-write and hardware storage faults were not simulated.
+- `python scripts/upgrades.py 34d113e d2a2cc8 bc1762d` — three actual historical builds each resumed a saved test after replacement on /study/. A corrupt update was rejected, the previous version remained usable offline, a complete update then activated after clients closed. Unrelated cache survived. Removing an icon cleared readiness, online repair restored it. Immediate reopening while a worker is still waiting can show the older version. Close all app windows, wait briefly and verify the footer. Older unscoped cache names are deliberately left alone.
+- Run `node scripts/cache-manifest.cjs` after changing served files, then `node scripts/cache-manifest.cjs --check`. 18 URLs are installed as a batch with expected byte digests. Hosting that rewrites HTML or scripts can invalidate installation. Verify the eventual HTTPS subpath. Readiness is a point-in-time check on load, focus, connection changes and update requests. It cannot prevent future browser eviction.
+- `python scripts/integrity.py` regenerated [QUESTION-INTEGRITY.csv](QUESTION-INTEGRITY.csv) with no diff. Each occurrence may have several category rows. Group by ID before counting distinct questions. Counts include practice and in-lesson occurrences, including intentional reuse. Exact checks run separately within each source.
+
+### Academic findings and remaining risks
+
+|Subject|Arithmetic recomputed|Unverified occurrences|Short explanations|Generic explanations|Numerical template flags|
+|---|---:|---:|---:|---:|---:|
+|Mathematics|46|1,972|626|0|727|
+|Physics|15|2,981|827|0|1,619|
+|Chemistry|2|1,378|426|0|237|
+|English|0|1,014|476|45|20|
+
+The 7,408 occurrences comprise 6,418 active practice records and 990 lesson checks across 132 lessons. The independent rules cover selected bases, modular arithmetic, initial values, conversions and hydrogen combustion. A verified arithmetic result does not certify the wording or explanation. The checker handles trimmed strings, rational values, percentages, simple surds with like units and a quadratic form. Three Mathematics items were corrected. No remaining critical flags under those rules. No exhaustive symbolic, scientific or linguistic correctness claim.
+
+- **Release gate** — Pages separation, hosted browser CI, actual HTTPS cache digest compatibility and physical itel A06 remain unverified.
+- **High academic priority** — independently verify 7,345 remaining occurrences, starting with 45 generic English explanations, including 30 generic passage references. Review the critical-answer risk outside covered numerical forms.
+- **Review queue** — 2,355 other explanations under eight words, 30 close numerical alternatives, 138 similar stem/key occurrences and 2,603 occurrences in numerical patterns of eight or more. These heuristics can overcount harmless variants and miss paraphrases. No blanket deletion is justified.
+- **Moderate technical risk** — old engine-specific distractor order, simultaneous tabs, local-only storage and clock changes. Recheck migrations before changing any question or option text.
+
+### Performance and device gate
+
+Seven offline reloads at 360 × 720 with touch in desktop Chromium. Medians from `python scripts/profile-mobile.py` and the same harness on an instrumented temporary bc1762d checkout. Reload includes browser navigation through Playwright reload completion. Batches measure synchronous work, not animation smoothness or input-to-paint latency.
+
+|Measurement|2.6.2|2.7.0|
+|---|---:|---:|
+|Offline reload, ms|240|114.5|
+|Bank initialization, ms|172.6|34|
+|Ten syllabus renders, ms|74|15.8|
+|Thirty practice starts, ms|9|1.5|
+|Thirty tab clicks, ms|18.6|16.5|
+|Post-GC JS heap, MiB|6.38|5.60|
+
+The trade-off is more data on first download. Summing unique static core files excluding the repeated root URL gives 854,822 → 1,914,228 bytes, or 319,386 → 472,537 bytes with local per-file gzip. Actual transfer depends on the host.
+
+On the itel A06 record Android/Chrome versions, free space and network conditions. Test installation and icons, ten offline cold launches, 30 interactions per action, both swipe directions, vertical reading and text scaling, calculator access, background recovery, active backup restore, low storage and a full two-hour CBT. Proposed budgets remain a median start within three seconds, p95 tap feedback within 200 ms and no lost answers, timer resets or crashes. No physical-device numbers have been collected.
+
+---
+
 ## Phase 1 · 2.6.2 · 23 December 2026
 
 **Status** — reconciliation implemented and locally tested. Release approval remains outstanding. No merge into main. Do not push to audit-and-completion while it is linked to Pages unless deployment is explicitly approved.
