@@ -12,6 +12,7 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qvz18pa-1rls1gy','q13sfy5l-n8x7k9'],
   ['q133th0q-wxbtp8','qfuo7i8-1m3cis2'],
   ['qqoff7i-2tjrpo','qllqvjc-1889wau'],
   ['q1co9afo-6rr73i','q1rv0y8z-npje5x']
@@ -28,7 +29,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:1, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -64,9 +65,13 @@ function decodeRun(record, slots, index) {
     if(legacy && ids[j]===5724 && p===2){
       answers.push(item.a);continue; // 6√18 was equivalent to 18√2 in 2.6.x
     }
+    // Prior cloze gap 4 accepted both 'much' and 'most' in ordinary usage.
+    if(item.id==='q13sfy5l-n8x7k9' && (legacy?p===3:record.revision===undefined&&p==='c3')){
+      answers.push(item.a);continue;
+    }
     const choice=item.choices.indexOf(legacy?'c'+codes[j][1][p]:p);
     if(choice<0) return null;
     answers.push(choice);
   }
-  return {bankVersion:'2.7.0',ids:resolved,order,picks:answers,flags,pos,endAt};
+  return {bankVersion:'2.8.0',ids:resolved,order,picks:answers,flags,pos,endAt};
 }

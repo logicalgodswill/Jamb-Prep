@@ -85,9 +85,9 @@ function validateProgress(key,value){
 }
 function validateBackup(payload){
   requireFields(payload,['app','version','createdAt','keys']);
-  ensure(payload.app==='JAMB-350+'&&['2.6.0','2.6.1','2.6.2','2.7.0'].includes(payload.version));
+  ensure(payload.app==='JAMB-350+'&&['2.6.0','2.6.1','2.6.2','2.7.0','2.8.0'].includes(payload.version));
   ensure(typeof payload.createdAt==='string'&&Number.isFinite(Date.parse(payload.createdAt)));
-  const legacy=payload.version!=='2.7.0';
+  const legacy=payload.version.startsWith('2.6.');
   requireFields(payload.keys,legacy?OLD_KEYS:BACKUP_KEYS);
   const next={};
   for(const [k,raw] of Object.entries(payload.keys)){
@@ -101,7 +101,7 @@ function validateBackup(payload){
 function makeBackup(){
   const keys=readSnapshot();
   if(run&&!finished) keys[RUN_KEY]=JSON.stringify(encodeRun(run,examSlots));
-  const payload={app:'JAMB-350+',version:'2.7.0',createdAt:new Date().toISOString(),keys};
+  const payload={app:'JAMB-350+',version:'2.8.0',createdAt:new Date().toISOString(),keys};
   payload.keys=validateBackup(payload);
   return payload;
 }

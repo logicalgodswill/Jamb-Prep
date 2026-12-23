@@ -45,7 +45,7 @@ def exercise(browser,base,url,ref):
     worker=sw.read_text()
     if not ref:
         # Simulate an interrupted/mixed release with one corrupt core dependency.
-        sw.write_text(worker.replace('v2.7.0','v2.7.1'))
+        sw.write_text(worker.replace('v2.8.0','v2.8.1'))
         (folder/'identity.js').write_text('/* incomplete */')
         status=p.evaluate("""async () => {
           const reg=await navigator.serviceWorker.ready;
@@ -62,7 +62,7 @@ def exercise(browser,base,url,ref):
         assert p.evaluate('savedRun().flags[5]')
         ctx.set_offline(False)
         copy_site(folder)
-        sw.write_text(worker.replace('v2.7.0','v2.7.2'))
+        sw.write_text(worker.replace('v2.8.0','v2.8.2'))
     p.evaluate('navigator.serviceWorker.ready.then(reg=>reg.update()).then(()=>true)')
     p.wait_for_function('async()=>!!(await navigator.serviceWorker.ready).waiting')
     p.close()
@@ -75,7 +75,7 @@ def exercise(browser,base,url,ref):
     p.on('dialog',lambda d:d.accept())
     p.goto(url)
     ready(p)
-    if not ref:assert p.evaluate("async()=> (await caches.keys()).some(k=>k.includes('v2.7.2'))")
+    if not ref:assert p.evaluate("async()=> (await caches.keys()).some(k=>k.includes('v2.8.2'))")
     assert p.evaluate("caches.has('unrelated-cache')")
     ctx.set_offline(True)
     p.reload()

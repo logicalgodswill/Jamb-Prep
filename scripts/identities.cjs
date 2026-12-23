@@ -37,3 +37,18 @@ for(const version of ['2.6.0','2.6.1','2.6.2','2.7.0']){
 }
 assert.equal(decodeRun(saved,[],new Map()),null);
 console.log('PASS 6425 legacy IDs, frozen generated choices, reversed bank and choices, 4 save formats');
+
+// Both earlier answer formats must honour "much", without crediting "numerous".
+{
+  const ids2=ids.slice();
+  ids2[0]=5489-347;
+  const r={...run,ids:ids2,picks:run.picks.slice()};
+  r.picks[179]=3;
+  const current=encodeRun(r,slots);
+  for(const raw of [{...current,revision:undefined},{...r,ids:ids2.map(i=>i+347),bankVersion:'2.6.2'}]){
+    const restored=decodeRun(raw,reversed,indexFor(reversed));
+    assert.equal(restored.picks[179],reversed[restored.ids[0]].a);
+  }
+  assert.equal(decodeRun(current,slots,indexFor(slots)).picks[179],3);
+  assert.notEqual(slots[ids2[0]].a,3);
+}

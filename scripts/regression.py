@@ -93,7 +93,7 @@ def check_browser(browser, url):
     p.goto(url)
     p.wait_for_function("navigator.serviceWorker.controller !== null")
     assets = p.evaluate("""async () => {
-      const cache=await caches.open((await caches.keys()).find(k=>k.includes('jamb350-v2.7.0')));
+      const cache=await caches.open((await caches.keys()).find(k=>k.includes('jamb350-v2.8.0')));
       return (await cache.keys()).map(r=>new URL(r.url).pathname.slice(1));
     }""")
     assert len(assets)==18 and all(icon['src'] in assets for icon in json.loads((ROOT/'manifest.webmanifest').read_text())['icons'])
@@ -194,7 +194,7 @@ def check_browser(browser, url):
     with p.expect_download() as event:
         p.evaluate('downloadBackup()')
     backup = event.value.path().read_bytes()
-    assert json.loads(backup)['version']=='2.7.0'
+    assert json.loads(backup)['version']=='2.8.0'
     p.evaluate("data.goal=240;save()")
     with p.expect_navigation():
         p.set_input_files('#importProgress', {'name':'backup.json','mimeType':'application/json','buffer':backup})

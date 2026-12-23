@@ -321,7 +321,7 @@ function startNewRun(){
  if(order.length!==n||new Set(order).size!==n||!order.every(i=>Number.isInteger(i)&&i>=0&&i<n)){
   alert('The test order could not be prepared safely. Please reload the app and try again.');return;
  }
- run={bankVersion:'2.7.0',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
+ run={bankVersion:'2.8.0',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
 }
 function startTest(){const saved=savedRun();
 let present;
@@ -437,7 +437,7 @@ $('importProgress')?.addEventListener('change',async e=>{
   if(!file)return;
   try{
     const payload=JSON.parse(await file.text());
-    const message=payload.version==='2.7.0'?
+    const message=['2.7.0','2.8.0'].includes(payload.version)?
       'Replace all progress and your saved exam? The backup deadline stays unchanged.':
       'Replace study progress? This older backup will keep your local saved exam.';
     if(restoreBackup(payload,()=>confirm(message))){
