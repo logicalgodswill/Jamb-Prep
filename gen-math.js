@@ -57,7 +57,7 @@ const GEN_MATHS={
  r=>{const b=r.pick([2,3,5]),p=r.int(1,4),q=r.int(1,4),s=r.int(0,2),v=p+q-s;return [`Evaluate log${sub(b)} ${b**p} + log${sub(b)} ${b**q} − log${sub(b)} ${b**s||1}.`,String(v),W(v,[p*q-s,p+q+s,v+1].map(String),String),`The logarithms are ${p}, ${q} and ${s}: ${p} + ${q} − ${s} = ${v}.`];},
  r=>{const a=r.int(2,9),b=r.pick([2,3,5,6,7]);return [`Simplify √${a*a*b}.`,`${a}√${b}`,W(0,[`${b}√${a}`,`${a*a}√${b}`,`${a+b}√${b}`,`${a}√${b*a}`],x=>typeof x==='string'?x:''),`${a*a*b} = ${a*a} × ${b}, so √${a*a*b} = ${a}√${b}.`];},
  r=>{const p=r.pick([5,6,7,10,11]),q=r.pick([2,3]),v=p-q;return [`Simplify (√${p} + √${q})(√${p} − √${q}).`,String(v),W(v,[p+q,p*q,v+1].map(String),String),`Difference of two squares: ${p} − ${q} = ${v}.`];},
- r=>{const n=r.pick([2,3,5,7]),m=r.int(2,9);return [`Rationalise ${m*n}/√${n}.`,`${m}√${n}`,W(0,[`${m*n}√${n}`,`${m}/√${n}`,`${n}√${m}`],x=>x),`Multiply top and bottom by √${n}: ${m*n}√${n}/${n} = ${m}√${n}.`];},
+ r=>{const n=r.pick([2,3,5,7]),m=r.int(2,9);return [`Rationalise ${m*n}/√${n}.`,`${m}√${n}`,W(0,[`${m*n}√${n}`,`${m}/√${n}`,m===n**3?`6√2`:`${n}√${m}`],x=>x),`Multiply top and bottom by √${n}: ${m*n}√${n}/${n} = ${m}√${n}.`];},
  r=>{const b=r.pick([2,3,4,5]),x=r.int(2,4);return [`Evaluate ${b}^${x} × ${b}^−${x-1}.`,String(b),W(b,[b**x,b*b,1].map(String),String),`Add the powers: ${x} + (−${x-1}) = 1, so the result is ${b}.`];}
 ],
 'Sets and Venn diagrams':[

@@ -170,7 +170,7 @@ const frozenRows = [
 ["Mathematics","Indices, logarithms and surds","Evaluate log base 2 of 32.",["10","5","6","4"],1,"2^5 = 32, so the logarithm is 5.",null],
 ["Mathematics","Indices, logarithms and surds","Evaluate log₃ 81 + log₃ 27 − log₃ 1.",["7","12","8","6"],0,"The logarithms are 4, 3 and 0: 4 + 3 − 0 = 7.",null],
 ["Mathematics","Indices, logarithms and surds","Simplify √63.",["7√3","9√7","10√7","3√7"],3,"63 = 9 × 7, so √63 = 3√7.",null],
-["Mathematics","Indices, logarithms and surds","Rationalise 16/√2.",["8/√2","2√8","8√2","16√2"],2,"Multiply top and bottom by √2: 16√2/2 = 8√2.",null],
+["Mathematics","Indices, logarithms and surds","Rationalise 16/√2.",["8/√2","6√2","8√2","16√2"],2,"Multiply top and bottom by √2: 16√2/2 = 8√2.",null],
 ["Mathematics","Indices, logarithms and surds","Simplify (x^9 × x^5) ÷ x^1.",["x^5","x^13","x^44","x^15"],1,"Add the powers when multiplying and subtract when dividing: 9 + 5 − 1 = 13.",null],
 ["Mathematics","Indices, logarithms and surds","Solve 2^(x + 1) = 32.",["x = 4","x = 5","x = 6","x = −4"],0,"32 = 2^5, so x + 1 = 5 and x = 4.",null],
 ["Mathematics","Indices, logarithms and surds","Evaluate log₅ 5 + log₅ 625 − log₅ 1.",["4","6","11","5"],3,"The logarithms are 1, 4 and 0: 1 + 4 − 0 = 5.",null],

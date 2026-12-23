@@ -10,9 +10,16 @@ function itemID(item) {
   }
   return 'q'+(a>>>0).toString(36)+'-'+(b>>>0).toString(36);
 }
+// Corrections that leave canonical choice ranks unchanged keep the historical ID.
+const revisedIDs = new Map([
+  ['q133th0q-wxbtp8','qfuo7i8-1m3cis2'],
+  ['qqoff7i-2tjrpo','qllqvjc-1889wau'],
+  ['q1co9afo-6rr73i','q1rv0y8z-npje5x']
+]);
 function identify(item) {
   const sorted=item.o.slice().sort();
-  item.id=itemID(item);
+  const id=itemID(item);
+  item.id=revisedIDs.get(id)||id;
   item.choices=item.o.map(text=>'c'+sorted.indexOf(text));
   if(new Set(item.choices).size!==4) throw Error('Invalid choices '+item.id);
 }
@@ -53,6 +60,9 @@ function decodeRun(record, slots, index) {
     // The old Integration prompt had three equivalent correct options.
     if(legacy && bankVersion!=='2.6.2' && ids[j]===1412 && [0,2].includes(p)){
       answers.push(item.a);continue;
+    }
+    if(legacy && ids[j]===5724 && p===2){
+      answers.push(item.a);continue; // 6√18 was equivalent to 18√2 in 2.6.x
     }
     const choice=item.choices.indexOf(legacy?'c'+codes[j][1][p]:p);
     if(choice<0) return null;
