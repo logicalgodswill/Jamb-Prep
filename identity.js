@@ -12,6 +12,8 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q1u4sy56-jnor52','q5d23qa-8fbd5w'],
+  ['q1u8go8j-6yhif','q155dmvj-vhenp9'],
   ['qsuzudu-108sote','qvf4j00-1t2lu98'],
   ['q35y1pk-o4jjq0','q6v8xoo-139lx8w'],
   ['q1axt0n8-abt16u','qrxmzm5-1sxddjd'],
@@ -121,7 +123,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:1, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:2, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -159,6 +161,10 @@ function decodeRun(record, slots, index) {
     }
     // Prior cloze gap 4 accepted both 'much' and 'most' in ordinary usage.
     if(item.id==='q13sfy5l-n8x7k9' && (legacy?p===3:record.revision===undefined&&p==='c3')){
+      answers.push(item.a);continue;
+    }
+    // "Withheld" is also correctly spelt in pre-revision-2 papers.
+    if(item.id==='q5d23qa-8fbd5w' && (legacy?p===1:(record.revision===undefined||record.revision===1)&&p==='c1')){
       answers.push(item.a);continue;
     }
     const choice=item.choices.indexOf(legacy?'c'+codes[j][1][p]:p);

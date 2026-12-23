@@ -158,6 +158,13 @@ if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSON
  ['P36-O07','A 20 Ω galvanometer takes 5 mA at full scale. What shunt extends its range to 105 mA?',['0.95 Ω','20 Ω','1 Ω','400 Ω'],2,'The parallel branches share 0.005 × 20 = 0.10 V. The shunt carries 0.105 − 0.005 = 0.100 A. Dividing gives 1 Ω. Using total current instead gives about 0.95 Ω.'],
  ['P36-O08','The number of turns of a moving coil doubles and the spring constant triples. With area and field unchanged, what is the new current sensitivity divided by the old?',['6','3/2','1/6','2/3'],3,'Balancing NBIA and kθ gives θ/I = NBA/k. Multiply by two for the turns and divide by three for the stiffer spring. Resistance only enters when relating current to voltage.']
  ]);
+ extend('English','Mechanics:','Proofread by meaning, then by spelling',
+ 'Read the entire sentence before inspecting its letters. An adviser gives advice, but advisers advise. A principal leads a school while a principle guides a decision. For a contraction, expand the missing letters. For possession, find the owner first. One pupil’s desk belongs to one pupil and the pupils’ desks belong to several. In “After the rain, the roads flooded”, the comma ends the introductory phrase. Two complete clauses can be linked by a semicolon or by a comma followed by a suitable conjunction. A comma alone creates a comma splice. Begin a direct question with a capital and put its question mark inside the quotation marks.',[
+ ['E02-O03','In “The commitee will recieve the report tomorow”, which revision corrects every spelling error?',['The committee will receive the report tomorrow.','The commitee will receive the report tomorrow.','The committee will recieve the report tomorrow.','The committee will receive the report tomorow.'],0,'Committee needs mm, tt and ee. Receive has ei after c. Tomorrow has one m and two letters r. Check each word individually.'],
+ ['E02-O03','Which pair correctly completes “The school ___ asked us to follow a sound moral ___”?',['principle … principal','principal … principle','principal … principal','principle … principle'],1,'The school head is the principal. A rule guiding conduct is a principle. Both words sound alike, so the two meanings decide their order.'],
+ ['E02-O04','Which revision joins two complete clauses without a comma splice?',['The bell rang, we left.','The bell rang we left.','The bell rang, so we left.','The bell, rang so we left.'],2,'The bell rang and we left each have a subject and a finite verb. The comma and so connect them and express a result. A bare comma cannot do this.'],
+ ['E02-O04','Several pupils each have a locker. Which phrase shows that the lockers belong to those pupils?',['the pupil’s lockers','the pupils locker’s','the pupils’ lockers','the pupils’s lockers'],2,'Form the plural pupils first. Its final s is followed by an apostrophe to mark possession. The lockers are plural and need no apostrophe.']
+ ]);
 }
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
@@ -281,11 +288,11 @@ frozenRows.length=0;
 // lessons. Append reconciled questions after every original slot.
 const LESSON_BANK=[];let _ls=8000;
 const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
-for(const batch of [0,1,2,3,4,5]) for(const subject of SUBJECTS){
+for(const batch of [0,1,2,3,4,5,6]) for(const subject of SUBJECTS){
   for(const lesson of (expandedCourses[subject]||[])){
     if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
     for(const q of lesson.questions){
-      if((q?.phase3?(q.objective.startsWith('P36-')?5:q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
+      if((q?.phase3?(q.objective.startsWith('E02-')?6:q.objective.startsWith('P36-')?5:q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
       if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
       const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
       if(existingPracticeStems.has(stemKey))continue;

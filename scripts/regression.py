@@ -27,6 +27,8 @@ def check_bank(page):
     # Preserve the historical checksum and assert the intentional clarification.
     assert slots[1072][3]=='The locus of points equidistant from two infinite straight lines crossing at 60° is ___.'
     slots[1072][3]='The locus of points equidistant from the two arms of an angle is ___.'
+    assert slots[5576][3]=='Which sentence correctly uses an apostrophe to show that the screen belongs to one phone?'
+    slots[5576][3]='Choose the sentence with correct apostrophe use.'
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
     assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
     page.evaluate("""() => {
@@ -38,7 +40,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,163,861], Mathematics:[29,309,1737],
+        English:[28,167,865], Mathematics:[29,309,1737],
         Physics:[45,385,2641], Chemistry:[30,173,1219]
       };
       for(const s of SUBJECTS){
@@ -47,7 +49,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,939','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,943','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
