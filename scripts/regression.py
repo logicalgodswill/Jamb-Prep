@@ -24,6 +24,9 @@ def check_bank(page):
         const [id,order]=code.split(':'), q=examSlots[slotIndex.get(id)];
         return [q.subject,q.topic,q.p,q.q,order.indexOf(q.choices[q.a][1])];
     })''')
+    # Preserve the historical checksum and assert the intentional clarification.
+    assert slots[1072][3]=='The locus of points equidistant from two infinite straight lines crossing at 60° is ___.'
+    slots[1072][3]='The locus of points equidistant from the two arms of an angle is ___.'
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
     assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
     page.evaluate("""() => {
@@ -35,7 +38,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,163,861], Mathematics:[29,303,1731],
+        English:[28,163,861], Mathematics:[29,309,1737],
         Physics:[45,374,2630], Chemistry:[30,173,1219]
       };
       for(const s of SUBJECTS){
@@ -44,7 +47,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,922','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,928','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -64,6 +67,9 @@ def check_bank(page):
           const ids=sampleTestIds();
           check(ids.length===180 && new Set(ids).size===180,'paper size');
           check(ids.every(i=>!retiredSlots.has(i)),'retired slot sampled');
+          for(const groups of [baseSkills,locusSkills]){
+            for(const group of groups)check(group.filter(id=>ids.includes(slotIndex.get(id))).length<=1,'same skill repeated');
+          }
           questionBank=ids.map(i=>examSlots[i]);
           check(new Set(questionBank.map(q=>q.id)).size===180,'duplicate ID');
           const order=makeOrder(), paper=order.map(i=>questionBank[i]);

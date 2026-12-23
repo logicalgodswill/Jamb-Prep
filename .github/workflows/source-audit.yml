@@ -44,5 +44,6 @@ jobs:
           python scripts/integrity.py
           python scripts/skills-map.py
           python scripts/trace.py
+          python scripts/review-queue.py
           git diff --exit-code curriculum
           git diff --exit-code QUESTION-INTEGRITY.csv

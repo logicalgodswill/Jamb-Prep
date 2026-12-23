@@ -1,4 +1,14 @@
 ID,Parent,Objective page,Requirement IDs,Content pages,Skill,State
+M13-O01.1,M13-O01,4,M13-C01,4,fixed distance from a line,local rubric met
+M13-O01.2,M13-O01,4,M13-C01,4,equal distance from two points,local rubric met
+M13-O01.3,M13-O01,4,M13-C01,4,bisect intersecting lines,local rubric met
+M13-O01.4,M13-O01,4,M13-C01,4,circle from fixed distance,local rubric met
+M13-O01.5,M13-O01,4,M13-C01,4,path length,local rubric met
+M13-O01.6,M13-O01,4,M13-C01,4,accessible area,local rubric met
+M13-O01.7,M13-O01,4,M13-C01,4,boundary inequalities,local rubric met
+M13-O01.8,M13-O01,4,M13-C01,4,intersect two loci,local rubric met
+M13-O01.9,M13-O01,4,M13-C01,4,construct a bisector,local rubric met
+M13-O01.10,M13-O01,4,M13-C01,4,midway parallel,local rubric met
 M01-O01.1,M01-O01,2,M01-C02,2,add with carries,local rubric met
 M01-O01.2,M01-O01,2,M01-C02,2,subtract across a zero,local rubric met
 M01-O01.3,M01-O01,2,M01-C02,2,multiply with carries,local rubric met

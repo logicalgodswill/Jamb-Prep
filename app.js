@@ -126,6 +126,18 @@ if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSON
  ['M01-O03','A duty roster repeats every 6 days. Ada works today, a Wednesday. On which weekday is her tenth subsequent duty?',['Saturday','Wednesday','Sunday','Monday'],2,'Ten full intervals take 60 days. Remove eight complete weeks to leave four days. Thursday is day one and Sunday is day four. Counting today as the first duty would use only nine intervals.'],
  ['M01-O03','Which congruence has no integer solution?',['4x ≡ 6 (mod 8)','3x ≡ 6 (mod 9)','5x ≡ 3 (mod 7)','2x ≡ 4 (mod 6)'],0,'Every multiple of four leaves 0 or 4 modulo eight. It cannot leave 6. For each other option x = 2 works. A shared factor alone does not rule out solutions.']
  ]);
+ extend('Mathematics','Loci','Construct the set before solving',
+ 'Let A and B be 6 cm apart. Open a compass to 5 cm. Draw arcs above and below AB from each end without changing the opening. Join their crossings P and Q. Each crossing is 5 cm from both endpoints. The congruent triangles on opposite sides of the midpoint M show that PQ meets AB at right angles. Conversely every point on PQ is equally far from A and B by the same right-triangle argument.<svg viewBox="-8 0 296 216" width="100%" role="img" aria-label="Equal circles centred at A and B meet at P and Q. The vertical bisector PQ cuts AB at M."><g fill="none" stroke="currentColor"><circle cx="86" cy="108" r="90"/><circle cx="194" cy="108" r="90"/><path d="M86 108H194M140 6V210 M140 99H149V108" stroke-width="2"/><path stroke-dasharray="4 3" d="M86 108L140 36L194 108"/></g><g fill="currentColor" font-size="13"><text x="72" y="120">A</text><text x="196" y="120">B</text><text x="144" y="124">M</text><text x="147" y="33">P</text><text x="147" y="192">Q</text><text x="89" y="64">5</text><text x="110" y="123">3</text></g></svg>AM = 3 cm, so MP = √(25 − 9) = 4 cm. Both intersections count unless a condition specifies a side. A radius of 3 cm gives one meeting point. A smaller radius gives none.',[
+ ['M13-O01','Two sensors A and B are 8 m apart. A marker must be 5 m from each. How far apart are its two possible positions?',['3 m','4 m','6 m','10 m'],2,'Bisect AB to get a 4 m leg. The other leg is √(25 − 16) = 3 m. There is one marker position on each side, so their separation is 6 m.'],
+ ['M13-O01','Which compass setting will produce two crossings when constructing the perpendicular bisector of a 12 cm segment using equal arcs from its ends?',['5 cm','6 cm','7 cm','Any positive radius'],2,'Two crossings require twice the common radius to exceed the 12 cm separation. At 6 cm the arcs only touch. At 5 cm they cannot meet.']
+ ]);
+ extend('Mathematics','Loci','Know which boundary counts',
+ 'Measure distance to a line along a perpendicular. For a parallel at a given distance, erect perpendiculars at two points, mark the same distance on the same side and join the marks. For two intersecting lines, draw an arc from the vertex across both arms of one angle. Draw equal crossing arcs from those marks and join their inner crossing to the vertex. Repeat in the adjacent angle. The two bisectors are perpendicular because adjacent angles sum to 180°. For two distinct parallel lines only the midway parallel qualifies. For a disk use ≤ to include its circle, and < to omit it.',[
+ ['M13-O01','A road follows y = 2. A pipe must run 3 units from it on the side containing the origin. Which line qualifies?',['y = 5','y = −1','x = −1','y = −3'],1,'The candidates are y = 2 ± 3. The origin has y below 2, so choose y = −1. The other parallel lies on the opposite side.'],
+ ['M13-O01','Which equation describes every point equally distant from the parallel lines x = −2 and x = 8?',['x = 5','y = 3','x = 6','x = 3'],3,'Solve |x + 2| = |x − 8|. The midway coordinate is (−2 + 8)/2 = 3. The distance to either line is 5, which is different from the coordinate.'],
+ ['M13-O01','Which point inside the second quadrant is equally distant from the two coordinate axes?',['(−4, 4)','(4, 4)','(−4, 0)','(−4, 2)'],0,'Distances to the axes are |y| and |x|. They must agree. Only the second quadrant requires x negative and y positive, so the point lies on the bisector y = −x.'],
+ ['M13-O01','A point must satisfy 2 < OP ≤ 5 in centimetres. Which description gives the entire locus?',['A disk of radius 5','A ring including only its outer boundary','Two circles without the region between','A ring including both boundaries'],1,'The strict lower inequality removes the inner circle and its interior. The upper inequality includes the outer circle. All intermediate radii are allowed.']
+ ]);
 }
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
@@ -249,11 +261,11 @@ frozenRows.length=0;
 // lessons. Append reconciled questions after every original slot.
 const LESSON_BANK=[];let _ls=8000;
 const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
-for(const batch of [0,1,2,3]) for(const subject of SUBJECTS){
+for(const batch of [0,1,2,3,4]) for(const subject of SUBJECTS){
   for(const lesson of (expandedCourses[subject]||[])){
     if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
     for(const q of lesson.questions){
-      if((q?.phase3?(q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
+      if((q?.phase3?(q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
       if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
       const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
       if(existingPracticeStems.has(stemKey))continue;
@@ -368,7 +380,7 @@ function sampleEnglishIds() {
 
 function sampleTestIds(){const ids=sampleEnglishIds();
   ['Mathematics','Physics','Chemistry'].forEach(s=>{const by=scienceTopics[s];
-    const queues=shuffle(Object.keys(by)).map(t=>shuffle(by[t].slice())),chosen=[];let guard=0;
+    const queues=shuffle(Object.keys(by)).map(t=>skillQueue(t,by[t])),chosen=[];let guard=0;
     while(chosen.length<40&&guard++<200){for(const qu of queues){if(chosen.length>=40)break;if(qu.length)chosen.push(qu.shift());}}
     ids.push(...chosen);});
   return ids;}
@@ -549,6 +561,110 @@ const baseSkills = [
     "qdzv8xs-fh6o44"
   ]
 ];
+const locusSkills=[
+  [
+    "qrdyf29-12sy75b",
+    "qas1npf-xpvii9",
+    "qax9klf-1241301",
+    "q187uui7-dhgx2p",
+    "q1xqoxif-53q4xd",
+    "qjzsuf9-14l68gh",
+    "quorxuv-1h9rzap",
+    "qwqd67h-1mp913l",
+    "qfn1a27-ba7re9",
+    "q1fhne4z-1dk61m9",
+    "q16u4tmf-jnyjjl",
+    "q1dukxrf-vg38z5",
+    "q1y67jtz-kz0969",
+    "q1uspga7-lgap9t",
+    "qnzuytz-f9t2sx",
+    "q3p5eap-1n5jma1",
+    "q1cyh5cd-gf0nen"
+  ],
+  [
+    "q17rpked-l5esqz",
+    "qwoe1o4-80egdw",
+    "qf1ux7o-1qlaq6g",
+    "qpqeifl-1wzt61",
+    "q1tauae7-1uoz3b",
+    "qsiwua3-2hxfs3",
+    "qxfks6y-1ytsmyu",
+    "q1kb1b5a-fx1oi",
+    "q1arp5d4-1ai6kfk",
+    "qazms7x-3vsitt",
+    "q2a5df1-1bk1wbp",
+    "q839xnz-1gc9xjn",
+    "q9f53yw-1178rd0"
+  ],
+  [
+    "qewy2bg-ioyajg",
+    "q1rrv6ow-1i2xq6u",
+    "q1nmdsuj-ytpyil",
+    "q1jnyown-7m6myz",
+    "qkqp9s1-1ie599t",
+    "q1fny8zu-1arxo1a"
+  ],
+  [
+    "q17eue8x-1b4krij",
+    "q1vie5u1-maenrf",
+    "q1s20mpb-1qr3gvf",
+    "q1kxngn1-rqkg0b",
+    "qklbbml-1ore0az",
+    "q1k24nin-129e8rv",
+    "qqfmbnx-ttdksr",
+    "qr40hdp-knkwuj",
+    "q1caujz3-1ogh1m3",
+    "qvis633-7bdt9n",
+    "q1uwtbnj-11wxd4b",
+    "qvr08oe-u8lgg2",
+    "q15qu7pc-13ef05w"
+  ],
+  [
+    "q1a4o5ab-v134mv",
+    "q4ezosr-u0wjcv",
+    "q1l34of7-p3tzc1",
+    "qy3tli4-1uvll9c",
+    "q4uvwtk-pydivw",
+    "qds0l7m-1nx900i"
+  ],
+  [
+    "qsdlipr-n7ng8l",
+    "q14tk0ke-1gptxla",
+    "qmq63uo-pqrqwe",
+    "q10si5pf-4htl0v",
+    "q1n5o6cc-1d9sd5y",
+    "q12b6lge-125pvyi"
+  ],
+  [
+    "qvaehdo-1oc1apk",
+    "qztbx8s-12awrqw",
+    "qot4464-5fhc6w",
+    "q1enafo2-1fzxmta",
+    "q1e9le1y-1mmdgoq",
+    "q1wnul18-hysgl4",
+    "qvfy0z6-xvf5py",
+    "qzvgo2m-4kj3u",
+    "q144zyul-xgf0b5",
+    "q1iocwj4-1pvt4xq"
+  ],
+  [
+    "q1wutxxe-bl3wao"
+  ],
+  [
+    "qvvvly7-1edz1gz"
+  ],
+  [
+    "q7tginq-it1fpc"
+  ]
+];
+// Sample one variant per skill before taking another from the same family.
+function skillQueue(topic,indices){
+  const groups=topic==='Loci'?locusSkills:topic==='Number bases and modular arithmetic'?baseSkills:null;
+  if(!groups)return shuffle(indices.slice());
+  const first=shuffle(groups.map(group=>slotIndex.get(group[Math.floor(Math.random()*group.length)])));
+  const used=new Set(first);
+  return first.concat(shuffle(indices.filter(i=>!used.has(i))));
+}
 function startBaseReview(){
   practiceItems=baseSkills.map(ids=>examSlots[slotIndex.get(ids[Math.floor(Math.random()*ids.length)])]);
   practiceLabel='Number bases · checked keys';

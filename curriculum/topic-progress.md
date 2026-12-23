@@ -7,3 +7,13 @@ Local rubric met for M01-C01 through C04 and M01-O01 through O03. M01-evidence.c
 The progression uses place values before carrying and borrowing, then conversion across bases, mixed fractions, periodic applications and cancellation. Repeated parameter sets remain for fluency. The focused session takes one variant per skill to avoid repeated templates. Regular practice and CBT retain all IDs. Difficulty reflects estimated reasoning steps and has no candidate performance data.
 
 The initial source check compares each normalized token against its referenced pages. It cannot detect omissions, word order or symbol corruption. 29 continuations were joined in teaching-requirements.csv. P29-O04 and O05 repeat the substance of P05-O01 and O02. Both printed locations remain traceable. The denominator counts printed statements. E01-C11 and E-Blueprint-12 remain excluded from question generation.
+
+## M13 · Loci · Maths p. 4
+
+M13-C01 and M13-O01 meet the local rubric across 10 mapped skills, including the four named geometrical sets. The 75 identities include 74 practice items and a separate lesson-only circle check. M13-evidence.csv distinguishes 12 numerical recomputations, 57 geometric desk reviews and six authored applications. The compass diagram shows the two-circle construction. The teaching now distinguishes both bisectors of intersecting lines from the single internal bisector of a specified angle. Slot 1072 explicitly uses infinite lines. Its earlier wording could imply rays. The original checksum is still checked after asserting this one approved wording change.
+
+Mathematical basis for the desk review includes Euclid, Elements, Book I, circle definitions and propositions 9, 10, 26 and 47. For a fixed line y = 0 the distance condition is |y| = d. For endpoints (±a,0), equating squared distances gives x = 0. Perpendicular distances to two intersecting lines agree on both angle bisectors by congruent right triangles. The path of a taut rope is a circle and the reachable region is its disk. For the two-circle example the half-chord follows from Pythagoras. Difficulty estimates remain provisional until learner testing.
+
+## Repeat control
+
+The screen groups 108 numerical repetition flags across these two topics. Keep useful variants accessible for practice and saved exams. In CBT sample across skills before recycling a skill. The focused number-base activity uses the same principle, with independent answer calculations for every choice set. No full mock has been certified.

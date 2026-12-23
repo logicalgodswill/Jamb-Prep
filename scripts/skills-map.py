@@ -5,6 +5,7 @@ base=Path(__file__).resolve().parents[1]/'curriculum'
 source={r['ID']:r for r in csv.DictReader((base/'objectives.csv').open())}
 content={r['ID']:r for r in csv.DictReader((base/'requirements.csv').open())}
 groups={
+'M13-O01':'01:fixed distance from a line|01:equal distance from two points|01:bisect intersecting lines|01:circle from fixed distance|01:path length|01:accessible area|01:boundary inequalities|01:intersect two loci|01:construct a bisector|01:midway parallel',
 'M01-O01':'02:add with carries|02:subtract across a zero|02:multiply with carries|02:divide and check the quotient',
 'M01-O02':'03:expand place values|03:convert decimal integers|03:convert across two nondecimal bases|03:convert terminating fractions|03:recognise a recurring fraction',
 'M01-O03':'04:sum residues|04:reduce a negative difference|04:multiply residues|04:solve linear congruences|04:interpret a periodic event',
@@ -28,4 +29,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith('M01') else 'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith(('M01','M13')) else 'review pending'])

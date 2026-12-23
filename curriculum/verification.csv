@@ -84,7 +84,7 @@ q1dvzc8j-p1kvsn,Mathematics,Euclidean geometry and construction,True,pending,,PQ
 q51443v-1v22aoj,Mathematics,Euclidean geometry and construction,True,pending,,Each exterior angle of a regular polygon is 24°. How many sides has the polygon?,15
 q708dmy-l5l386,Mathematics,Mensuration,True,pending,,A sector of a circle of radius 12 cm subtends an angle of 60° at the centre. Find the length of its arc. (Take π = 22/7.),88/7 cm
 q49qg1w-149c876,Mathematics,Mensuration,True,pending,,A cone has base radius 7 cm and height 24 cm. Find its curved surface area. (Take π = 22/7.),550 cm²
-qrdyf29-12sy75b,Mathematics,Loci,True,pending,,The locus of points equidistant from two fixed points A and B is ___.,the perpendicular bisector of AB
+qrdyf29-12sy75b,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points A and B is ___.,the perpendicular bisector of AB
 q1dnata7-1dhfvfx,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (1, 2) that is perpendicular to 2x + y = 5.",x − 2y + 3 = 0
 q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,pending,,"From a point 60 m from the base of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",20√3 m
 qizs200-1ps1jbo,Mathematics,Trigonometry,True,pending,,A ship sails 8 km due north and then 6 km due east. Find its bearing from the starting point.,037°
@@ -217,8 +217,8 @@ qfrfy1a-12anfmi,Mathematics,Binary operations,True,pending,,"On the integers, a 
 q1kph5rf-45y9zl,Mathematics,Matrices and determinants,True,pending,,"If the determinant of the matrix with rows (x, 2) and (3, 4) is 2, find x.",2
 qy9ppi6-1cnoibg,Mathematics,Euclidean geometry and construction,True,pending,,"The interior angles of a pentagon are x, 2x, 3x, 100° and 110°. Find x.",55°
 qfblngf-17hzuxp,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 7 cm and height 10 cm. (π = 22/7),"1,540 cm³"
-q17rpked-l5esqz,Mathematics,Loci,True,pending,,The locus of a point that is 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
-qewy2bg-ioyajg,Mathematics,Loci,True,pending,,The locus of points equidistant from two intersecting lines is ___.,the pair of angle bisectors
+q17rpked-l5esqz,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of a point that is 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
+qewy2bg-ioyajg,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two intersecting lines is ___.,the pair of angle bisectors
 q72ztou-bn1s16,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of (−2, 5) and (6, −1).","(2, 2)"
 q1d029aw-1bwmb9y,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (1, 2) and (4, 6).",5
 q14tde8l-wq5no1,Mathematics,Trigonometry,True,pending,,Find the value of sin 150°.,1/2
@@ -1066,66 +1066,66 @@ q1n1gjqz-12p62ql,Mathematics,Mensuration,True,pending,,Find the total surface ar
 q1s9065-ocmv0r,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 14 cm and height 6 cm.,42 cm²
 q16r5hsm-1mnqnmy,Mathematics,Mensuration,True,pending,,Find the area of a circle of radius 21 cm. (π = 22/7),1386 cm²
 q1bj7ooh-i6ah0d,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 14 cm and height 14 cm. (π = 22/7),8624 cm³
-qwoe1o4-80egdw,Mathematics,Loci,True,pending,,The locus of points 14 cm from a fixed point O is ___.,a circle of radius 14 cm centred at O
-q17eue8x-1b4krij,Mathematics,Loci,True,pending,,The locus of points 4 cm from an infinite straight line is ___.,"two parallel lines, 4 cm on each side of the line"
-qas1npf-xpvii9,Mathematics,Loci,True,pending,,A and B are 13 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q1a4o5ab-v134mv,Mathematics,Loci,True,pending,,A point moves so that it is always 21 cm from a fixed point. Find the circumference of its locus. (π = 22/7),132 cm
-qsdlipr-n7ng8l,Mathematics,Loci,True,pending,,A goat is tied to a post by a rope 28 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),2464 m²
-q1rrv6ow-1i2xq6u,Mathematics,Loci,True,pending,,The locus of points equidistant from the two arms of an angle is ___.,the bisectors of the angles between them
-qvaehdo-1oc1apk,Mathematics,Loci,True,pending,,Points within 9 cm of a fixed point O and more than 8 cm from O lie in ___.,a ring (annulus) between two concentric circles
-qf1ux7o-1qlaq6g,Mathematics,Loci,True,pending,,The locus of points 9 cm from a fixed point O is ___.,a circle of radius 9 cm centred at O
-q1vie5u1-maenrf,Mathematics,Loci,True,pending,,The locus of points 8 cm from an infinite straight line is ___.,"two parallel lines, 8 cm on each side of the line"
-qax9klf-1241301,Mathematics,Loci,True,pending,,A and B are 16 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q4ezosr-u0wjcv,Mathematics,Loci,True,pending,,A point moves so that it is always 7 cm from a fixed point. Find the circumference of its locus. (π = 22/7),44 cm
-q14tk0ke-1gptxla,Mathematics,Loci,True,pending,,A goat is tied to a post by a rope 7 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),154 m²
-q1nmdsuj-ytpyil,Mathematics,Loci,True,pending,,The locus of points equidistant from two intersecting lines is ___.,the bisectors of the angles between them
-qztbx8s-12awrqw,Mathematics,Loci,True,pending,,Points within 5 cm of a fixed point O and more than 4 cm from O lie in ___.,a ring (annulus) between two concentric circles
-qpqeifl-1wzt61,Mathematics,Loci,True,pending,,The locus of points 8 cm from a fixed point O is ___.,a circle of radius 8 cm centred at O
-q1s20mpb-1qr3gvf,Mathematics,Loci,True,pending,,The locus of points 5 cm from an infinite straight line is ___.,"two parallel lines, 5 cm on each side of the line"
-q187uui7-dhgx2p,Mathematics,Loci,True,pending,,A and B are 14 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q1l34of7-p3tzc1,Mathematics,Loci,True,pending,,A point moves so that it is always 42 cm from a fixed point. Find the circumference of its locus. (π = 22/7),264 cm
-qot4464-5fhc6w,Mathematics,Loci,True,pending,,Points within 7 cm of a fixed point O and more than 6 cm from O lie in ___.,a ring (annulus) between two concentric circles
-q1kxngn1-rqkg0b,Mathematics,Loci,True,pending,,The locus of points 10 cm from an infinite straight line is ___.,"two parallel lines, 10 cm on each side of the line"
-qy3tli4-1uvll9c,Mathematics,Loci,True,pending,,A point moves so that it is always 35 cm from a fixed point. Find the circumference of its locus. (π = 22/7),220 cm
-qmq63uo-pqrqwe,Mathematics,Loci,True,pending,,A goat is tied to a post by a rope 35 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),3850 m²
-q1enafo2-1fzxmta,Mathematics,Loci,True,pending,,Points within 4 cm of a fixed point O and more than 3 cm from O lie in ___.,a ring (annulus) between two concentric circles
-q1tauae7-1uoz3b,Mathematics,Loci,True,pending,,The locus of points 6 cm from a fixed point O is ___.,a circle of radius 6 cm centred at O
-qklbbml-1ore0az,Mathematics,Loci,True,pending,,The locus of points 2 cm from an infinite straight line is ___.,"two parallel lines, 2 cm on each side of the line"
-q1xqoxif-53q4xd,Mathematics,Loci,True,pending,,A and B are 10 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q1e9le1y-1mmdgoq,Mathematics,Loci,True,pending,,Points within 6 cm of a fixed point O and more than 5 cm from O lie in ___.,a ring (annulus) between two concentric circles
-qsiwua3-2hxfs3,Mathematics,Loci,True,pending,,The locus of points 2 cm from a fixed point O is ___.,a circle of radius 2 cm centred at O
-q1k24nin-129e8rv,Mathematics,Loci,True,pending,,The locus of points 3 cm from an infinite straight line is ___.,"two parallel lines, 3 cm on each side of the line"
-qjzsuf9-14l68gh,Mathematics,Loci,True,pending,,A and B are 9 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q4uvwtk-pydivw,Mathematics,Loci,True,pending,,A point moves so that it is always 14 cm from a fixed point. Find the circumference of its locus. (π = 22/7),88 cm
-qqfmbnx-ttdksr,Mathematics,Loci,True,pending,,The locus of points 6 cm from an infinite straight line is ___.,"two parallel lines, 6 cm on each side of the line"
-quorxuv-1h9rzap,Mathematics,Loci,True,pending,,A and B are 6 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-qds0l7m-1nx900i,Mathematics,Loci,True,pending,,A point moves so that it is always 28 cm from a fixed point. Find the circumference of its locus. (π = 22/7),176 cm
-q1wnul18-hysgl4,Mathematics,Loci,True,pending,,Points within 3 cm of a fixed point O and more than 2 cm from O lie in ___.,a ring (annulus) between two concentric circles
-qwqd67h-1mp913l,Mathematics,Loci,True,pending,,A and B are 5 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q10si5pf-4htl0v,Mathematics,Loci,True,pending,,A goat is tied to a post by a rope 42 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),5544 m²
-q1jnyown-7m6myz,Mathematics,Loci,True,pending,,The locus of points equidistant from two intersecting roads is ___.,the bisectors of the angles between them
-q1n5o6cc-1d9sd5y,Mathematics,Loci,True,pending,,A goat is tied to a post by a rope 14 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),616 m²
-qvfy0z6-xvf5py,Mathematics,Loci,True,pending,,Points within 8 cm of a fixed point O and more than 7 cm from O lie in ___.,a ring (annulus) between two concentric circles
-qxfks6y-1ytsmyu,Mathematics,Loci,True,pending,,The locus of points 7 cm from a fixed point O is ___.,a circle of radius 7 cm centred at O
-qr40hdp-knkwuj,Mathematics,Loci,True,pending,,The locus of points 12 cm from an infinite straight line is ___.,"two parallel lines, 12 cm on each side of the line"
-q1caujz3-1ogh1m3,Mathematics,Loci,True,pending,,The locus of points 11 cm from an infinite straight line is ___.,"two parallel lines, 11 cm on each side of the line"
-q1kb1b5a-fx1oi,Mathematics,Loci,True,pending,,The locus of points 3 cm from a fixed point O is ___.,a circle of radius 3 cm centred at O
-qfn1a27-ba7re9,Mathematics,Loci,True,pending,,A and B are 11 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q1arp5d4-1ai6kfk,Mathematics,Loci,True,pending,,The locus of points 10 cm from a fixed point O is ___.,a circle of radius 10 cm centred at O
-q1fhne4z-1dk61m9,Mathematics,Loci,True,pending,,A and B are 4 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-qazms7x-3vsitt,Mathematics,Loci,True,pending,,The locus of points 11 cm from a fixed point O is ___.,a circle of radius 11 cm centred at O
-q16u4tmf-jnyjjl,Mathematics,Loci,True,pending,,A and B are 15 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q2a5df1-1bk1wbp,Mathematics,Loci,True,pending,,The locus of points 4 cm from a fixed point O is ___.,a circle of radius 4 cm centred at O
-q1dukxrf-vg38z5,Mathematics,Loci,True,pending,,A and B are 8 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-qzvgo2m-4kj3u,Mathematics,Loci,True,pending,,Points within 2 cm of a fixed point O and more than 1 cm from O lie in ___.,a ring (annulus) between two concentric circles
-q1y67jtz-kz0969,Mathematics,Loci,True,pending,,A and B are 20 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q839xnz-1gc9xjn,Mathematics,Loci,True,pending,,The locus of points 13 cm from a fixed point O is ___.,a circle of radius 13 cm centred at O
-q1uspga7-lgap9t,Mathematics,Loci,True,pending,,A and B are 19 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-qvis633-7bdt9n,Mathematics,Loci,True,pending,,The locus of points 7 cm from an infinite straight line is ___.,"two parallel lines, 7 cm on each side of the line"
-q12b6lge-125pvyi,Mathematics,Loci,True,pending,,A goat is tied to a post by a rope 21 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),1386 m²
-qnzuytz-f9t2sx,Mathematics,Loci,True,pending,,A and B are 18 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
-q9f53yw-1178rd0,Mathematics,Loci,True,pending,,The locus of points 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
-q1uwtbnj-11wxd4b,Mathematics,Loci,True,pending,,The locus of points 9 cm from an infinite straight line is ___.,"two parallel lines, 9 cm on each side of the line"
+qwoe1o4-80egdw,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 14 cm from a fixed point O is ___.,a circle of radius 14 cm centred at O
+q17eue8x-1b4krij,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 4 cm from an infinite straight line is ___.,"two parallel lines, 4 cm on each side of the line"
+qas1npf-xpvii9,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 13 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q1a4o5ab-v134mv,Mathematics,Loci,True,calculated,M13-O01.5,A point moves so that it is always 21 cm from a fixed point. Find the circumference of its locus. (π = 22/7),132 cm
+qsdlipr-n7ng8l,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a post by a rope 28 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),2464 m²
+q1rrv6ow-1i2xq6u,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two infinite straight lines crossing at 60° is ___.,the bisectors of the angles between them
+qvaehdo-1oc1apk,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 9 cm of a fixed point O and more than 8 cm from O lie in ___.,a ring (annulus) between two concentric circles
+qf1ux7o-1qlaq6g,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 9 cm from a fixed point O is ___.,a circle of radius 9 cm centred at O
+q1vie5u1-maenrf,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 8 cm from an infinite straight line is ___.,"two parallel lines, 8 cm on each side of the line"
+qax9klf-1241301,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 16 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q4ezosr-u0wjcv,Mathematics,Loci,True,calculated,M13-O01.5,A point moves so that it is always 7 cm from a fixed point. Find the circumference of its locus. (π = 22/7),44 cm
+q14tk0ke-1gptxla,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a post by a rope 7 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),154 m²
+q1nmdsuj-ytpyil,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two intersecting lines is ___.,the bisectors of the angles between them
+qztbx8s-12awrqw,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 5 cm of a fixed point O and more than 4 cm from O lie in ___.,a ring (annulus) between two concentric circles
+qpqeifl-1wzt61,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 8 cm from a fixed point O is ___.,a circle of radius 8 cm centred at O
+q1s20mpb-1qr3gvf,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 5 cm from an infinite straight line is ___.,"two parallel lines, 5 cm on each side of the line"
+q187uui7-dhgx2p,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 14 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q1l34of7-p3tzc1,Mathematics,Loci,True,calculated,M13-O01.5,A point moves so that it is always 42 cm from a fixed point. Find the circumference of its locus. (π = 22/7),264 cm
+qot4464-5fhc6w,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 7 cm of a fixed point O and more than 6 cm from O lie in ___.,a ring (annulus) between two concentric circles
+q1kxngn1-rqkg0b,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 10 cm from an infinite straight line is ___.,"two parallel lines, 10 cm on each side of the line"
+qy3tli4-1uvll9c,Mathematics,Loci,True,calculated,M13-O01.5,A point moves so that it is always 35 cm from a fixed point. Find the circumference of its locus. (π = 22/7),220 cm
+qmq63uo-pqrqwe,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a post by a rope 35 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),3850 m²
+q1enafo2-1fzxmta,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 4 cm of a fixed point O and more than 3 cm from O lie in ___.,a ring (annulus) between two concentric circles
+q1tauae7-1uoz3b,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 6 cm from a fixed point O is ___.,a circle of radius 6 cm centred at O
+qklbbml-1ore0az,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 2 cm from an infinite straight line is ___.,"two parallel lines, 2 cm on each side of the line"
+q1xqoxif-53q4xd,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 10 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q1e9le1y-1mmdgoq,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 6 cm of a fixed point O and more than 5 cm from O lie in ___.,a ring (annulus) between two concentric circles
+qsiwua3-2hxfs3,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 2 cm from a fixed point O is ___.,a circle of radius 2 cm centred at O
+q1k24nin-129e8rv,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 3 cm from an infinite straight line is ___.,"two parallel lines, 3 cm on each side of the line"
+qjzsuf9-14l68gh,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 9 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q4uvwtk-pydivw,Mathematics,Loci,True,calculated,M13-O01.5,A point moves so that it is always 14 cm from a fixed point. Find the circumference of its locus. (π = 22/7),88 cm
+qqfmbnx-ttdksr,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 6 cm from an infinite straight line is ___.,"two parallel lines, 6 cm on each side of the line"
+quorxuv-1h9rzap,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 6 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+qds0l7m-1nx900i,Mathematics,Loci,True,calculated,M13-O01.5,A point moves so that it is always 28 cm from a fixed point. Find the circumference of its locus. (π = 22/7),176 cm
+q1wnul18-hysgl4,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 3 cm of a fixed point O and more than 2 cm from O lie in ___.,a ring (annulus) between two concentric circles
+qwqd67h-1mp913l,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 5 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q10si5pf-4htl0v,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a post by a rope 42 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),5544 m²
+q1jnyown-7m6myz,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two intersecting roads is ___.,the bisectors of the angles between them
+q1n5o6cc-1d9sd5y,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a post by a rope 14 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),616 m²
+qvfy0z6-xvf5py,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 8 cm of a fixed point O and more than 7 cm from O lie in ___.,a ring (annulus) between two concentric circles
+qxfks6y-1ytsmyu,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 7 cm from a fixed point O is ___.,a circle of radius 7 cm centred at O
+qr40hdp-knkwuj,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 12 cm from an infinite straight line is ___.,"two parallel lines, 12 cm on each side of the line"
+q1caujz3-1ogh1m3,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 11 cm from an infinite straight line is ___.,"two parallel lines, 11 cm on each side of the line"
+q1kb1b5a-fx1oi,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 3 cm from a fixed point O is ___.,a circle of radius 3 cm centred at O
+qfn1a27-ba7re9,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 11 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q1arp5d4-1ai6kfk,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 10 cm from a fixed point O is ___.,a circle of radius 10 cm centred at O
+q1fhne4z-1dk61m9,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 4 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+qazms7x-3vsitt,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 11 cm from a fixed point O is ___.,a circle of radius 11 cm centred at O
+q16u4tmf-jnyjjl,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 15 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q2a5df1-1bk1wbp,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 4 cm from a fixed point O is ___.,a circle of radius 4 cm centred at O
+q1dukxrf-vg38z5,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 8 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+qzvgo2m-4kj3u,Mathematics,Loci,True,geometry desk review,M13-O01.7,Points within 2 cm of a fixed point O and more than 1 cm from O lie in ___.,a ring (annulus) between two concentric circles
+q1y67jtz-kz0969,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 20 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q839xnz-1gc9xjn,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 13 cm from a fixed point O is ___.,a circle of radius 13 cm centred at O
+q1uspga7-lgap9t,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 19 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+qvis633-7bdt9n,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 7 cm from an infinite straight line is ___.,"two parallel lines, 7 cm on each side of the line"
+q12b6lge-125pvyi,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a post by a rope 21 m long. Find the area it can graze if it can reach all around the post. (π = 22/7),1386 m²
+qnzuytz-f9t2sx,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 18 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
+q9f53yw-1178rd0,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
+q1uwtbnj-11wxd4b,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 9 cm from an infinite straight line is ___.,"two parallel lines, 9 cm on each side of the line"
 q1vyajtk-1qb6gtg,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (4, −5) and (1, −6).","(2.5, −5.5)"
 q1c2je0g-nb17gc,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (4, 5) and (12, 20).",17
 q1i9leri-18mukei,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (−3, −3) and (−2, −1).",2
@@ -5820,11 +5820,11 @@ q1rovm39-1gb7wlz,Mathematics,Mensuration,True,pending,,"A cylinder of radius 3 c
 q1etjlor-rqqy67,Mathematics,Mensuration,True,pending,,"Earth has radius 6,400 km. Find the distance along a meridian for a 45° change in latitude.","1,600π km"
 qqtmqke-96yck,Mathematics,Mensuration,True,pending,,"At latitude 60°, two places differ by 30° longitude. If Earth’s radius is 6,400 km, find the distance along the parallel (π retained).",(1600π/3) km
 qg74g8-1ffgvv0,Mathematics,Mensuration,True,pending,,Which circle on Earth is a great circle?,The equator
-q3p5eap-1n5jma1,Mathematics,Loci,True,pending,,The locus of points equidistant from two fixed points is ___.,the perpendicular bisector of the line joining them
-qkqp9s1-1ie599t,Mathematics,Loci,True,pending,,Points equidistant from two intersecting lines lie on ___.,their angle bisectors
-q144zyul-xgf0b5,Mathematics,Loci,True,pending,,The locus of points at most 5 cm from O is ___.,the closed circular region of radius 5 cm centred at O
-qvr08oe-u8lgg2,Mathematics,Loci,True,pending,,The locus of points exactly 3 cm from a long straight line consists of ___.,"two parallel lines, each 3 cm from the given line"
-q1cyh5cd-gf0nen,Mathematics,Loci,True,pending,,The locus of points equidistant from two fixed points A and B is the:,perpendicular bisector of AB
+q3p5eap-1n5jma1,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points is ___.,the perpendicular bisector of the line joining them
+qkqp9s1-1ie599t,Mathematics,Loci,True,geometry desk review,M13-O01.3,Points equidistant from two intersecting lines lie on ___.,their angle bisectors
+q144zyul-xgf0b5,Mathematics,Loci,True,geometry desk review,M13-O01.7,The locus of points at most 5 cm from O is ___.,the closed circular region of radius 5 cm centred at O
+qvr08oe-u8lgg2,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points exactly 3 cm from a long straight line consists of ___.,"two parallel lines, each 3 cm from the given line"
+q1cyh5cd-gf0nen,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points A and B is the:,perpendicular bisector of AB
 qfays79-1x8iyh5,Mathematics,Coordinate geometry,True,pending,,"Gradient of the line through (2, 1) and (6, 9).",2
 q1at7buc-2v7rrm,Mathematics,Coordinate geometry,True,pending,,"Distance between (0, 0) and (6, 8).",10
 qsloqh4-1ppdre0,Mathematics,Coordinate geometry,True,pending,,A line has gradient 2/3. The gradient of a perpendicular line is ___.,−3/2
@@ -6440,6 +6440,12 @@ q126qrpc-11ws9wm,Mathematics,Number bases and modular arithmetic,True,calculated
 q1dsa5c6-1r1hohw,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.4,A roll of length 204₇ m is cut into equal pieces of 3₇ m. How many complete pieces result?,46₇
 qdzv8xs-fh6o44,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.5,"A duty roster repeats every 6 days. Ada works today, a Wednesday. On which weekday is her tenth subsequent duty?",Sunday
 qoa2bgb-6t5vdr,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.4,Which congruence has no integer solution?,4x ≡ 6 (mod 8)
+q1wutxxe-bl3wao,Mathematics,Loci,True,"new, author checked",,Two sensors A and B are 8 m apart. A marker must be 5 m from each. How far apart are its two possible positions?,6 m
+qvvvly7-1edz1gz,Mathematics,Loci,True,"new, author checked",,Which compass setting will produce two crossings when constructing the perpendicular bisector of a 12 cm segment using equal arcs from its ends?,7 cm
+q15qu7pc-13ef05w,Mathematics,Loci,True,"new, author checked",,A road follows y = 2. A pipe must run 3 units from it on the side containing the origin. Which line qualifies?,y = −1
+q7tginq-it1fpc,Mathematics,Loci,True,"new, author checked",,Which equation describes every point equally distant from the parallel lines x = −2 and x = 8?,x = 3
+q1fny8zu-1arxo1a,Mathematics,Loci,True,"new, author checked",,Which point inside the second quadrant is equally distant from the two coordinate axes?,"(−4, 4)"
+q1iocwj4-1pvt4xq,Mathematics,Loci,True,"new, author checked",,A point must satisfy 2 < OP ≤ 5 in centimetres. Which description gives the entire locus?,A ring including only its outer boundary
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
@@ -6460,7 +6466,7 @@ qvz3juq-p7ln5y,Mathematics,Trigonometric ratios in right-angled triangles,False,
 q1btppym-cprkss,Mathematics,Trigonometric ratios in right-angled triangles,False,pending,,The hypotenuse is opposite the ___.,right angle
 qwx2kh2-1bwbp7o,Mathematics,Inequalities,False,calculated,"rule 709, 5",How many integers satisfy −2 < x ≤ 3?,5
 q15p7ftz-1glo4cr,Mathematics,Euclidean geometry and construction,False,pending,,The exterior angle of a regular polygon is 24°. How many sides has it?,15
-q4rh8et-1raihnh,Mathematics,Loci,False,pending,,The locus of points 4 cm from a fixed point O is ___.,a circle of radius 4 cm
+q4rh8et-1raihnh,Mathematics,Loci,False,geometry desk review,M13-O01.4,The locus of points 4 cm from a fixed point O is ___.,a circle of radius 4 cm
 q1ev7a50-1u4tuhi,Physics,Physical quantities: scalars and vectors,False,pending,,Which quantity is a vector?,Force
 qoujrjp-20mcdn,Physics,Physical quantities: scalars and vectors,False,pending,,"A person walks 4 m east, then 4 m west. What is the displacement?",0 m
 q6heyin-18bmzcz,Physics,Physical quantities: scalars and vectors,False,pending,,Which statement describes a scalar?,Magnitude only
