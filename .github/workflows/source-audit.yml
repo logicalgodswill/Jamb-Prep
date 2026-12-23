@@ -2,7 +2,7 @@ name: PWA source audit
 
 on:
   push:
-    branches: [audit-and-completion, phase2-reliability]
+    branches: [audit-and-completion, phase2-reliability, phase3-curriculum]
   pull_request:
     branches: [main]
   workflow_dispatch:
