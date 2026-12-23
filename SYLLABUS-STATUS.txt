@@ -1,3 +1,5 @@
+Current local 2.8.0 evidence is in curriculum/README.md and curriculum/coverage.csv. The earlier audit follows for historical reference.
+
 SYLLABUS SOURCE AND VERIFICATION STATUS
 App build under audit: 2.6.1
 Verification date: 21 December 2026

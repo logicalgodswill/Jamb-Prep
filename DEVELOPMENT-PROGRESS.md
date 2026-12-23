@@ -1,4 +1,18 @@
 # JAMB Prep development progress
+## Phase 3 · local 2.8.0 · academic review in progress
+
+Publication remains on hold. Owner confirmed branch-root Pages on audit-and-completion, no webhooks or external hosting apps. Phase 2 recovery bundle preserves 9026072 and ancestors. Only phase2-reliability was pushed at f9408cb. Both [hosted jobs](https://github.com/logicalgodswill/Jamb-Prep/actions/runs/51406211897) passed. Latest Pages run 51390873124 remained at 21164b6. Main stayed at 34d113e. No Phase 3 push or hosted test.
+
+Local branch phase3-curriculum includes 1c211d8 source extraction, aee32b8 English feedback and credit migration, 898bb2d applied lessons, a17cb99 physics precision repairs, 150dd2f isotope and chemistry applications and a2a9ce8 evidence tools. Restore with the phase3-curriculum branch from the separate phase3-curriculum.bundle.
+
+[Coverage methodology](curriculum/README.md) and [matrix](curriculum/coverage.csv) cover 594 detailed statements plus 14 broad aims. Of the detailed statements, 3 meet the local full rubric, 8 have reviewed partial coverage and 583 have provisional matches. Actual uncovered count unknown. No 2027 edition confirmation. Added 18 checks for 11 detailed objectives. Fixed one ambiguous cloze, seven flux and four depth records. Replaced 45 generic explanations.
+
+6,436 practice and 1,008 lesson appearances yield 6,523 distinct IDs. The [review ledger](curriculum/verification.csv) records 1,644 independent calculations, 70 English desk checks, 18 author checks and 4,791 pending. Full academic validation remains outstanding. High priority screen flags include 30 near-equivalence findings. Also triage 2,355 short explanations, 2,603 numerical-template flags and 138 similar stems. These overlap and are not confirmed defect totals.
+
+Local tests passed for source audit, cache manifest, 6,425 historical IDs, legacy cloze credit, bank inventory, 1,000 seeded papers, splits, passage grouping, novel exclusion, offline startup with 18 core assets, navigation and swipe, scoring, storage, backup, interrupted update and recovery. Historical upgrades passed from 34d113e, d2a2cc8, bc1762d and 9026072. Chromium touch emulation at 360×720 does not measure physical itel A06 performance.
+
+**Next task** — adjudicate the 30 near-equivalence flags against original stems, precision and units, recording each decision by stable ID. Continue through unreviewed CBT reasoning, verify all candidate links against the PDFs and review compound requirements individually. Confirm the 2027 edition and blueprint, then expand by verified conceptual gaps. Require physical offline restart, interrupted upgrade, long CBT, memory and touch tests on itel A06 before release.
+
 
 ## Phase 2 · local 2.7.0 · 23 December 2026
 
