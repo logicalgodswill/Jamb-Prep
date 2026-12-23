@@ -1,5 +1,5 @@
-const CACHE_NAME='jamb350-v2.6.2';
-const CORE=['./','./index.html','./styles.css','./official.js','./more.js','./lessons-math.js','./lessons-phys.js','./lessons-chem-eng.js','./generated-2.6.js','./legacy-slots.js','./identity.js','./app.js','./calc.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
+const CACHE_NAME='jamb350-v2.7.0';
+const CORE=['./','./index.html','./styles.css','./official.js','./more.js','./lessons-math.js','./lessons-phys.js','./lessons-chem-eng.js','./generated-2.6.js','./legacy-slots.js','./identity.js','./progress.js','./app.js','./calc.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 // Installation is atomic: a missing or failed core asset prevents activation of this worker.
 self.addEventListener('install',event=>{event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);
   // Install only when every core asset is cached. A partial cache must not be

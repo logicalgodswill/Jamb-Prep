@@ -84,7 +84,7 @@ def check_browser(browser, url):
     p.goto(url)
     p.wait_for_function("navigator.serviceWorker.controller !== null")
     assets = p.evaluate("""async () => {
-      const cache=await caches.open('jamb350-v2.6.2');
+      const cache=await caches.open('jamb350-v2.7.0');
       return (await cache.keys()).map(r=>new URL(r.url).pathname.slice(1));
     }""")
     assert len(assets)==18 and all(icon['src'] in assets for icon in json.loads((ROOT/'manifest.webmanifest').read_text())['icons'])
@@ -118,11 +118,14 @@ def check_browser(browser, url):
     p.reload()
     assert p.evaluate("data.goal===180 && Object.values(topicDone).includes(true) && Object.values(loadAnalytics().subjects)[0].total===1")
     assert p.evaluate('startTest();run') == saved
+    p.evaluate((ROOT/'scripts/storage-tests.js').read_text())
+    p.reload()
+    assert p.evaluate('startTest();run') == saved
     assert p.evaluate("""() => {
       for (const corrupt of [r=>r.ids[1]=r.ids[0],r=>r.flags[0]=1,
           r=>r.order[1]=r.order[0],r=>r.picks[0]=4,r=>r.ids[0]=99999]){
         const copy=structuredClone(run); corrupt(copy);
-        localStorage.setItem(RUN_KEY,JSON.stringify(copy));
+        saveChanges({[RUN_KEY]:copy});
         if(savedRun()) return false;
       }
       const legacy=structuredClone(run);
@@ -132,7 +135,7 @@ def check_browser(browser, url):
       const pos=legacy.order.indexOf(60);
       for(const answer of [0,1,2,3,null]){
         legacy.picks[pos]=answer;
-        localStorage.setItem(RUN_KEY,JSON.stringify(legacy));
+        saveChanges({[RUN_KEY]:legacy});
         const restored=savedRun();
         if(restored.ids[100]!==2738 || restored.picks[pos]!==([0,2].includes(answer)?3:answer)) return false;
       }
@@ -147,8 +150,8 @@ def check_browser(browser, url):
     with p.expect_download() as event:
         p.evaluate('downloadBackup()')
     backup = event.value.path().read_bytes()
-    assert json.loads(backup)['version']=='2.6.2'
-    p.evaluate("localStorage.clear()")
+    assert json.loads(backup)['version']=='2.7.0'
+    p.evaluate("data.goal=240;save()")
     with p.expect_navigation():
         p.set_input_files('#importProgress', {'name':'backup.json','mimeType':'application/json','buffer':backup})
     assert p.evaluate('data.goal===180 && cbtRecord.runs===2 && Object.values(topicDone).includes(true)')

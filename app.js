@@ -2,12 +2,11 @@
 const $ = id => document.getElementById(id);
 const SUBJECTS = ['English','Mathematics','Physics','Chemistry'];
 const today = () => { const d=new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
-const safeRead = (key,fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
 let data = safeRead('jamb350v2', {date:today(),minutes:0,goal:120,completed:[],attempts:{}});
 if(data.date!==today()) data={...data,date:today(),minutes:0,goal:data.goal||120};
 data.completed=Array.isArray(data.completed)?data.completed:[]; data.attempts=data.attempts||{};
 let cbtRecord=safeRead('jamb350cbt-v15',{runs:0,best:0,last:0});
-const save=()=>{localStorage.setItem('jamb350v2',JSON.stringify(data));renderDashboard();renderProgress();};
+const save=()=>{saveChanges({jamb350v2:data});renderDashboard();renderProgress();};
 const fmt=m=>{const h=Math.floor(m/60),r=m%60;return h?`${h}h ${r}m`:`${r}m`;};
 function renderDashboard(){const pct=Math.min(100,Math.round(data.minutes/data.goal*100));$('studiedTime').textContent=fmt(data.minutes);$('goalTime').textContent=fmt(data.goal);$('remainingTime').textContent=fmt(Math.max(0,data.goal-data.minutes));$('progressPercent').textContent=pct+'%';$('progressBar').style.width=pct+'%';$('dailyGoal').value=String(data.goal);$('todayLabel').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric'});}
 function network(){ $('networkStatus').textContent=navigator.onLine?'Online':'Offline mode'; }
@@ -81,7 +80,7 @@ const syllabus=OFFICIAL_SYLLABUS;
 const SYL_KEY='jamb350syllabusv2';
 let topicDone=safeRead(SYL_KEY,null);
 const allTopicKeys=Object.entries(syllabus).flatMap(([s,groups])=>groups.flatMap(([g,topics])=>topics.map(t=>`${s}::${g}::${t}`)));
-if(!topicDone){topicDone={};const old=safeRead('jamb350syllabusv1',{});Object.keys(old).forEach(k=>{const p=k.split('::');if(p.length===3)allTopicKeys.filter(n=>{const q=n.split('::');return q[0]===p[0]&&q[2]===p[2];}).forEach(n=>topicDone[n]=true);});localStorage.setItem(SYL_KEY,JSON.stringify(topicDone));}
+if(!topicDone){topicDone={};const old=safeRead('jamb350syllabusv1',{});Object.keys(old).forEach(k=>{const p=k.split('::');if(p.length===3)allTopicKeys.filter(n=>{const q=n.split('::');return q[0]===p[0]&&q[2]===p[2];}).forEach(n=>topicDone[n]=true);});saveChanges({[SYL_KEY]:topicDone});}
 const subjectKey=name=>name==='Use of English'?'English':name;
 function topicQuestionCount(subject,topic){return practiceBank.filter(q=>q.subject===subjectKey(subject)&&q.topic===topic).length;}
 function renderSyllabus(filter=''){
@@ -97,7 +96,7 @@ function renderSyllabus(filter=''){
  }).join('')||'<p class="muted">No matching topics.</p>';
 }
 $('topicSearch').addEventListener('input',e=>renderSyllabus(e.target.value));
-$('syllabusGroups').addEventListener('change',e=>{const input=e.target.closest('[data-topic]');if(!input)return;const key=decodeURIComponent(input.dataset.topic);if(input.checked)topicDone[key]=true;else delete topicDone[key];localStorage.setItem(SYL_KEY,JSON.stringify(topicDone));renderSyllabus($('topicSearch').value);renderProgress();});
+$('syllabusGroups').addEventListener('change',e=>{const input=e.target.closest('[data-topic]');if(!input)return;const key=decodeURIComponent(input.dataset.topic);if(input.checked)topicDone[key]=true;else delete topicDone[key];saveChanges({[SYL_KEY]:topicDone});renderSyllabus($('topicSearch').value);renderProgress();});
 
 
 
@@ -252,7 +251,7 @@ function passageHTML(item){if(!item.p)return '';let p=esc(item.p);const m=/gap \
 const clockText=n=>`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`;
 let run=null,clock=null,finished=false,showAllReview=false;
 function makeOrder(){const order=[];SUBJECTS.forEach(s=>{const blocks=[],groups={};questionBank.forEach((q,i)=>{if(q.subject!==s)return;if(q.p){const key=q.p;if(!groups[key]){groups[key]=[];blocks.push(groups[key]);}groups[key].push(i);}else blocks.push([i]);});shuffle(blocks).forEach(b=>order.push(...b));});return order;}
-const saveRun=()=>localStorage.setItem(RUN_KEY,JSON.stringify(encodeRun(run,examSlots)));
+const saveRun=()=>saveChanges({[RUN_KEY]:encodeRun(run,examSlots)});
 function savedRun(){return decodeRun(safeRead(RUN_KEY,null),examSlots,slotIndex);}
 const qAt=pos=>questionBank[run.order[pos]];
 const sectionPositions=s=>{const r=[];run.order.forEach((qi,pos)=>{if(questionBank[qi].subject===s)r.push(pos);});return r;};
@@ -318,7 +317,9 @@ function startNewRun(){
  }
  run={bankVersion:'2.7.0',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
 }
-function startTest(){const saved=savedRun();if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
+function startTest(){const saved=savedRun();if(!saved && readSnapshot()[RUN_KEY]!==null){
+  storageNotice('This saved CBT cannot be read by this version. Keep the original data for recovery.');return;
+}if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}
 function drawTest(){if(finished||!run)return;
   const item=qAt(run.pos),range=sectionPositions(item.subject),local=range.indexOf(run.pos)+1,left=Math.max(0,Math.round((run.endAt-Date.now())/1000));
@@ -334,13 +335,19 @@ function drawTest(){if(finished||!run)return;
   $('cbtFlag').onclick=()=>{run.flags[run.pos]=!run.flags[run.pos];saveRun();drawTest();};
   $('cbtSubmitNow').onclick=confirmSubmit;}
 function confirmSubmit(){const unanswered=run.picks.filter(x=>x===null).length;if(confirm(`You have ${unanswered} unanswered question(s). Submit this ${run.order.length}-question test?`))submitTest(false);}
-function submitTest(auto){if(finished||!run)return;finished=true;clearInterval(clock);clock=null;localStorage.removeItem(RUN_KEY);
+function submitTest(auto){if(finished||!run)return;clearInterval(clock);clock=null;
   const per={};SUBJECTS.forEach(s=>per[s]={right:0,total:0,blank:0});const an=loadAnalytics();
   run.order.forEach((qi,pos)=>{const q=questionBank[qi],ok=run.picks[pos]===q.a;per[q.subject].total++;if(ok)per[q.subject].right++;if(run.picks[pos]===null)per[q.subject].blank++;recordAnalytics(an,q,ok);});
-  localStorage.setItem(AN_KEY,JSON.stringify(an));
   const scores=SUBJECTS.map(s=>Math.round(per[s].right/per[s].total*100)),total=scores.reduce((a,b)=>a+b,0),raw=SUBJECTS.reduce((n,s)=>n+per[s].right,0);
+  const previous={...cbtRecord};
   cbtRecord.runs++;cbtRecord.last=raw;cbtRecord.best=Math.max(cbtRecord.best||0,raw);cbtRecord.last400=total;cbtRecord.best400=Math.max(cbtRecord.best400||0,total);cbtRecord.history=[...(cbtRecord.history||[]),total].slice(-10);
-  localStorage.setItem('jamb350cbt-v15',JSON.stringify(cbtRecord));
+  if(!saveChanges({[AN_KEY]:an,'jamb350cbt-v15':cbtRecord,[RUN_KEY]:null})){
+    cbtRecord=previous;
+    $('cbtArea').innerHTML='<p>Result not saved. Free space, then retry submission.</p><button id="retrySave" class="primary">Retry saving</button>';
+    $('retrySave').onclick=()=>submitTest(auto);
+    return;
+  }
+  finished=true;
   const result=SUBJECTS.map((s,i)=>`<div class="progress-subject"><span>${s==='English'?'Use of English':s}</span><b>${scores[i]}/100 <small>(${per[s].right}/${per[s].total})</small></b></div>`).join('');
   run.summary={html:`<div class="lesson-meta">${auto?'TIME EXPIRED':'TEST SUBMITTED'}</div><h3>UTME-style score: ${total}/400</h3><p class="muted">${raw}/${run.order.length} correct · ${run.picks.filter(x=>x===null).length} unanswered. Each subject is converted to 100 and added up. This is an estimate for practice: JAMB’s official scaling can differ.</p><div class="bar"><div style="width:${total/4}%"></div></div>${result}`};
   drawResult();renderProgress();}
@@ -365,7 +372,7 @@ function drawPractice(){const area=$('practiceArea');area.hidden=false;
   if(practiceIndex>=practiceItems.length){const pct=Math.round(practiceScore/practiceItems.length*100);area.innerHTML=`<h3>Practice session complete</h3><p>${practiceLabel}: you scored ${practiceScore}/${practiceItems.length} (${pct}%).</p><button class="primary" id="restartPractice">Practise again</button>`;$('restartPractice').onclick=()=>{practiceItems=shuffle(practiceItems);practiceIndex=0;practiceScore=0;drawPractice();};return;}
   const q=practiceItems[practiceIndex];practiceAnswered=false;
   area.innerHTML=`<div class="lesson-meta">${q.subject.toUpperCase()} · ${q.topic.toUpperCase()} · QUESTION ${practiceIndex+1} OF ${practiceItems.length}</div>${passageHTML(q)}<h3>${q.q}</h3>${q.o.map((o,i)=>`<button class="quiz-option" data-pick="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join('')}<div id="practiceFeedback"></div><div class="lesson-actions"><button class="primary" id="practiceNext" hidden>Next question</button></div>`;
-  area.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{if(practiceAnswered)return;practiceAnswered=true;const n=Number(b.dataset.pick),ok=n===q.a;if(ok)practiceScore++;const an=loadAnalytics();recordAnalytics(an,q,ok);localStorage.setItem(AN_KEY,JSON.stringify(an));area.querySelectorAll('[data-pick]').forEach((x,i)=>{x.disabled=true;if(i===q.a)x.classList.add('correct');if(i===n&&!ok)x.classList.add('wrong');});$('practiceFeedback').className='feedback';$('practiceFeedback').textContent=(ok?'Correct. ':'Incorrect. ')+q.e;$('practiceNext').hidden=false;renderProgress();});
+  area.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{if(practiceAnswered)return;practiceAnswered=true;const n=Number(b.dataset.pick),ok=n===q.a;if(ok)practiceScore++;const an=loadAnalytics();recordAnalytics(an,q,ok);saveChanges({[AN_KEY]:an});area.querySelectorAll('[data-pick]').forEach((x,i)=>{x.disabled=true;if(i===q.a)x.classList.add('correct');if(i===n&&!ok)x.classList.add('wrong');});$('practiceFeedback').className='feedback';$('practiceFeedback').textContent=(ok?'Correct. ':'Incorrect. ')+q.e;$('practiceNext').hidden=false;renderProgress();});
   $('practiceNext').onclick=()=>{practiceIndex++;drawPractice();};}
 $('startPractice').onclick=startPractice;$('practiceSubject').onchange=fillTopicSelect;$('drillWeak').onclick=startWeakDrill;fillTopicSelect();
 document.addEventListener('click',e=>{const l=e.target.closest('[data-learn]');if(l){const [sub,topic]=decodeURIComponent(l.dataset.learn).split('::');openTopicLesson(sub,topic);return;}const b=e.target.closest('[data-drill]');if(!b)return;const [sub,topic]=decodeURIComponent(b.dataset.drill).split('::');startDrill(sub,topic);});
@@ -408,10 +415,26 @@ renderProgress();
 (()=>{const keys=['home','learn','practice','progress'],viewport=$('tabViewport'),track=$('tabTrack');let current=0,touchX=0,touchY=0,tracking=false;function paint(){track.style.transform=`translate3d(${-current*25}%,0,0)`;document.querySelectorAll('.nav-tab').forEach((b,i)=>{const active=i===current;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false');});}function activate(index,hash=true){current=Math.max(0,Math.min(3,index));paint();if(hash)history.replaceState(null,'','#'+keys[current]);}document.querySelectorAll('.nav-tab').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.tab))));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.go))));viewport.addEventListener('touchstart',e=>{tracking=false;if(e.touches.length!==1)return;touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;tracking=true;},{passive:true});viewport.addEventListener('touchcancel',()=>{tracking=false;},{passive:true});viewport.addEventListener('touchend',e=>{if(!tracking||!e.changedTouches.length)return;tracking=false;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));},{passive:true});document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);});addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));if(i>=0)activate(i,false);});const initial=keys.indexOf(location.hash.slice(1));activate(initial<0?0:initial,false);})();
 
 // Export/import keeps progress portable when changing browser or device.
-const BACKUP_KEYS=['jamb350v2','jamb350cbt-v15','jamb350syllabusv2','jamb350analytics-v3','jamb350syllabusv1','jamb350analytics-v2'];
-function downloadBackup(){const keys={};BACKUP_KEYS.forEach(k=>{keys[k]=localStorage.getItem(k);});const payload={app:'JAMB-350+',version:'2.6.2',createdAt:new Date().toISOString(),keys};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function downloadBackup(){
+  let payload;
+  try{payload=makeBackup();}catch(e){storageNotice('Backup failed. '+e.message);return;}
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='jamb-350-progress-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $('exportProgress')?.addEventListener('click',downloadBackup);
-$('importProgress')?.addEventListener('change',async e=>{const file=e.target.files?.[0];if(!file)return;try{const backup=JSON.parse(await file.text());if(backup.app!=='JAMB-350+'||!backup.keys||typeof backup.keys!=='object')throw new Error('This is not a JAMB 350+ backup file.');for(const key of BACKUP_KEYS){const v=backup.keys[key];if(typeof v==='string'){JSON.parse(v);localStorage.setItem(key,v);}}alert('Progress restored. The app will reload.');location.reload();}catch(err){alert('Could not restore backup: '+err.message);}finally{e.target.value='';}});
+$('importProgress')?.addEventListener('change',async e=>{
+  const file=e.target.files?.[0];
+  if(!file)return;
+  try{
+    const payload=JSON.parse(await file.text());
+    const message=payload.version==='2.7.0'?
+      'Replace all progress and your saved exam? The backup deadline stays unchanged.':
+      'Replace study progress? This older backup will keep your local saved exam.';
+    if(restoreBackup(payload,()=>confirm(message))){
+      clearInterval(clock);
+      location.reload();
+    }
+  }catch(err){alert('Restore failed. Your current progress was kept. '+err.message);}
+  finally{e.target.value='';}
+});
 
 if('serviceWorker' in navigator && location.protocol!=='file:') addEventListener('load',async()=>{try{sessionStorage.removeItem('jamb350-reloaded');const hadController=!!navigator.serviceWorker.controller;const reg=await navigator.serviceWorker.register('./sw.js');reg.update().catch(()=>{});$('updateStatus')&&($('updateStatus').textContent='App updates are checked automatically when you open it online.');$('checkUpdates')?.addEventListener('click',async()=>{if(!navigator.onLine){$('updateStatus').textContent='Connect to the internet to check for an update.';return;}$('updateStatus').textContent='Checking for updates…';try{await reg.update();$('updateStatus').textContent='Update check complete. If a new release is available, it will install automatically.';}catch{$('updateStatus').textContent='Update check failed. Try again when your connection is stable.';}});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!sessionStorage.getItem('jamb350-reloaded')){sessionStorage.setItem('jamb350-reloaded','1');location.reload();}});}catch(err){console.warn('Service worker registration failed',err);}});
 

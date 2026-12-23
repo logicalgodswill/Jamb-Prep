@@ -260,13 +260,13 @@ const versionText = read('VERSION.txt');
 const version = (versionText.match(/Version:\s*([0-9.]+)/) || [])[1];
 const html = read('index.html');
 const sw = read('sw.js');
-const app = read('app.js');
+const app = ['app.js','identity.js','progress.js'].map(read).join('\n');
 check(app.includes('const LESSON_BANK=[]'), 'Topic lesson checks are not added to the practice bank');
 check(app.includes('existingPracticeStems.has(stemKey)'), 'Lesson practice items are not deduplicated against existing practice items');
 check(app.includes('examSlots=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK)') && app.includes('practiceBank=examSlots.filter'), 'Practice bank assembly omits lesson checks');
-check(app.includes('buildGeneratedChemistry(60)') && app.includes('buildGeneratedEnglish(60)'), 'Practice bank does not include the Chemistry and English generators');
+check(app.includes('GENERATED=frozenRows.map') && html.includes('generated-2.6.js'), 'Frozen generator rows missing');
 const manifest = JSON.parse(read('manifest.webmanifest'));
-check(app.includes("function savedRun(){") && app.includes("!r.flags.every(x=>typeof x==='boolean')"), 'Saved CBT run validation is missing its flags/type guard');
+check(app.includes("function savedRun(){") && app.includes("!flags.every(x=>typeof x==='boolean')"), 'Saved CBT run validation is missing its flags/type guard');
 check(app.includes("split.English!==60||split.Mathematics!==40||split.Physics!==40||split.Chemistry!==40"), 'Saved CBT run validation does not enforce the 60/40/40/40 subject split');
 check(app.includes("new Set(ids).size!==180"), 'New CBT creation does not reject duplicate or incomplete 180-question papers');
 check(app.includes("order.length!==n||new Set(order).size!==n"), 'New CBT creation does not validate question ordering');
@@ -280,7 +280,7 @@ check(app.includes(`version:'${version}'`), 'Progress-backup metadata version do
 // Static CBT workflow contracts. These guards catch accidental removal of
 // core behaviours; browser-level interaction testing is still a release gate.
 const cbtContracts = {
-  persistsRun: app.includes("const saveRun=()=>{try{localStorage.setItem(RUN_KEY,JSON.stringify(run));}catch{}}"),
+  persistsRun: app.includes("const saveRun=()=>saveChanges({[RUN_KEY]:encodeRun(run,examSlots)})"),
   createsTimedPaper: app.includes("endAt:Date.now()+120*60*1000"),
   enforcesPaperSplit: app.includes("counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40"),
   validatesQuestionOrder: app.includes("order.length!==n||new Set(order).size!==n"),
@@ -288,9 +288,9 @@ const cbtContracts = {
   supportsNavigation: app.includes("area.querySelectorAll('[data-go]')") && app.includes("area.querySelectorAll('[data-sub]')"),
   resumesSavedRun: app.includes("function startTest(){const saved=savedRun();"),
   autoSubmitsOnExpiry: app.includes("if(left<=0)submitTest(true)"),
-  recordsResults: app.includes("localStorage.setItem(AN_KEY,JSON.stringify(an))") && app.includes("localStorage.setItem('jamb350cbt-v15',JSON.stringify(cbtRecord))"),
-  clearsCompletedRun: app.includes("localStorage.removeItem(RUN_KEY)"),
-  supportsBackupRestore: app.includes("function downloadBackup()") && app.includes("localStorage.setItem(key,v);") && app.includes("location.reload();")
+  recordsResults: app.includes("[AN_KEY]:an") && app.includes("'jamb350cbt-v15':cbtRecord"),
+  clearsCompletedRun: app.includes("[RUN_KEY]:null"),
+  supportsBackupRestore: app.includes("function downloadBackup()") && app.includes("commitSnapshot(next);") && app.includes("location.reload();")
 };
 for (const [name, ok] of Object.entries(cbtContracts)) check(ok, `CBT workflow contract missing: ${name}`);
 
