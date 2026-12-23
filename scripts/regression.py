@@ -26,6 +26,8 @@ def check_bank(page):
     page.evaluate("""() => {
       const check = (ok,msg) => {if(!ok) throw Error(msg)};
       const identity = q => JSON.stringify([q.subject,q.p,q.q,q.o.slice().sort()]);
+      check(examSlots.every((q,i)=>q.id===legacySlots[i].split(':')[0] &&
+        q.choices.map(c=>c[1]).join('')===legacySlots[i].split(':')[1]),'legacy slot map');
       const expected = {
         English:[28,158,856], Mathematics:[29,295,1723],
         Physics:[45,370,2626], Chemistry:[30,167,1213]
@@ -53,6 +55,7 @@ def check_bank(page):
           check(ids.length===180 && new Set(ids).size===180,'paper size');
           check(ids.every(i=>!retiredSlots.has(i)),'retired slot sampled');
           questionBank=ids.map(i=>examSlots[i]);
+          check(new Set(questionBank.map(q=>q.id)).size===180,'duplicate ID');
           const order=makeOrder(), paper=order.map(i=>questionBank[i]);
           check(new Set(order).size===180 && order.length===180,'order');
           for(const s of SUBJECTS) check(paper.filter(q=>q.subject===s).length===expectedSplit[s],'split');
@@ -131,13 +134,14 @@ def check_browser(browser, url):
       const legacy=structuredClone(run);
       delete legacy.bankVersion;
       legacy.ids=Array.from({length:180},(_,i)=>i);
+      legacy.ids[61]=5724; legacy.picks[legacy.order.indexOf(61)]=2;
       legacy.ids[60]=1412; legacy.ids[100]=2738;
       const pos=legacy.order.indexOf(60);
       for(const answer of [0,1,2,3,null]){
         legacy.picks[pos]=answer;
         saveChanges({[RUN_KEY]:legacy});
         const restored=savedRun();
-        if(restored.ids[100]!==2738 || restored.picks[pos]!==([0,2].includes(answer)?3:answer)) return false;
+        if(restored.picks[legacy.order.indexOf(61)]!==1 || restored.ids[100]!==2738 || restored.picks[pos]!==([0,2].includes(answer)?3:answer)) return false;
       }
       saveRun();
       run.picks=run.order.map(i=>questionBank[i].a);
@@ -147,6 +151,16 @@ def check_browser(browser, url):
     p.reload()
     assert p.evaluate('cbtRecord.last400===400')
     assert p.evaluate('startNewRun();run.endAt=Date.now()-1000;tick();cbtRecord.last400===0 && !savedRun()')
+    assert p.evaluate('''() => {
+      startNewRun();
+      run.picks=run.order.map(i=>(questionBank[i].a+1)%4);
+      submitTest(false);
+      if(cbtRecord.last400!==0||cbtRecord.last!==0)return false;
+      startNewRun();
+      run.picks=run.order.map((i,j)=>j%2===0?questionBank[i].a:null);
+      submitTest(false);
+      return cbtRecord.last400===200 && cbtRecord.last===90 && cbtRecord.best400===400;
+    }''')
     with p.expect_download() as event:
         p.evaluate('downloadBackup()')
     backup = event.value.path().read_bytes()
@@ -154,7 +168,7 @@ def check_browser(browser, url):
     p.evaluate("data.goal=240;save()")
     with p.expect_navigation():
         p.set_input_files('#importProgress', {'name':'backup.json','mimeType':'application/json','buffer':backup})
-    assert p.evaluate('data.goal===180 && cbtRecord.runs===2 && Object.values(topicDone).includes(true)')
+    assert p.evaluate('data.goal===180 && cbtRecord.runs===4 && Object.values(topicDone).includes(true)')
     assert not errors, errors
     print('PASS goal, syllabus, analytics, recovery, corrupt saves, legacy picks, scoring, timeout and backup round trip')
     ctx.close()

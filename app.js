@@ -308,7 +308,7 @@ function sampleTestIds(){const ids=sampleEnglishIds();
 function startNewRun(){
  const ids=sampleTestIds();
  const counts={};ids.forEach(i=>{const q=examSlots[i];if(q)counts[q.subject]=(counts[q.subject]||0)+1;});
- if(ids.length!==180||counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40||new Set(ids).size!==180){
+ if(ids.length!==180||counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40||new Set(ids).size!==180||new Set(ids.map(i=>examSlots[i]?.id)).size!==180){
   alert('The question bank could not produce a complete 180-question paper. Please update the app online and try again.');return;
  }
  questionBank=ids.map(i=>examSlots[i]);const n=questionBank.length,order=makeOrder();
@@ -317,9 +317,12 @@ function startNewRun(){
  }
  run={bankVersion:'2.7.0',ids,order,picks:Array(n).fill(null),flags:Array(n).fill(false),pos:0,endAt:Date.now()+120*60*1000};saveRun();openCbt();
 }
-function startTest(){const saved=savedRun();if(!saved && readSnapshot()[RUN_KEY]!==null){
+function startTest(){const saved=savedRun();
+let present;
+try{present=readSnapshot()[RUN_KEY]!==null;}catch(e){storageNotice(e.message);return;}
+if(!saved && present){
   storageNotice('This saved CBT cannot be read by this version. Keep the original data for recovery.');return;
-}if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
+}if(saved){questionBank=saved.ids.map(i=>examSlots[i]);if(saved.endAt<=Date.now()){finished=false;run=saved;$('startCbt').hidden=true;$('cbtArea').hidden=false;submitTest(true);return;}if(confirm('You have an unfinished CBT test. Press OK to resume it, or Cancel to discard it and start a new one.')){run=saved;openCbt();return;}}startNewRun();}
 function tick(){if(!run||finished)return;const left=Math.max(0,Math.round((run.endAt-Date.now())/1000));const el=$('cbtClock');if(el){el.textContent=clockText(left);el.classList.toggle('low',left<=300);}if(left<=0)submitTest(true);}
 function drawTest(){if(finished||!run)return;
   const item=qAt(run.pos),range=sectionPositions(item.subject),local=range.indexOf(run.pos)+1,left=Math.max(0,Math.round((run.endAt-Date.now())/1000));
