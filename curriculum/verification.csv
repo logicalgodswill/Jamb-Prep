@@ -2269,14 +2269,14 @@ q14w5pfp-1tf5k6t,Physics,Elasticity,True,calculated,"rule 2207, 100 N/m",A sprin
 qtjeuve-181x3ke,Physics,Pressure,True,calculated,"rule 253, 400 Pa",A force of 800 N acts on an area of 2 m². Find the pressure.,400 Pa
 qqdhqoh-lszljf,Physics,Pressure,True,calculated,"rule 2268, 100000 Pa",Find the pressure due to a column of liquid of density 1000 kg/m³ and depth 10 m. (g = 10 m/s²),100000 Pa
 q1454odt-vc39vp,Physics,Pressure,True,calculated,"rule 2269, 200 N","In a hydraulic press, a force of 10 N acts on a piston of area 2 cm². The output piston has an area of 40 cm². Find the output force.",200 N
-q115azy5-n4zn5x,Physics,Pressure,True,pending,,"The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 10 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)",200000 Pa
+q115azy5-n4zn5x,Physics,Pressure,True,calculated,"rule 2270, 200000 Pa","The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 10 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)",200000 Pa
 q1hf7j4n-q2baa9,Physics,Pressure,True,pending,,A mercury barometer column is 75 cm high. Express this pressure as a height of mercury in mm.,750 mm
 q1homzf4-k7up1i,Physics,Pressure,True,pending,,The atmospheric pressure ___ as altitude increases.,decreases
 q1n2pkqh-1evfitr,Physics,Pressure,True,pending,,The pressure on a surface of area 0.05 m² is 1000 Pa. Find the force.,50 N
 q18fwd2f-628env,Physics,Pressure,True,calculated,"rule 253, 12000 Pa",A force of 1200 N acts on an area of 0.1 m². Find the pressure.,12000 Pa
 q1apujw9-1cmmygv,Physics,Pressure,True,calculated,"rule 2268, 272000 Pa",Find the pressure due to a column of liquid of density 1360 kg/m³ and depth 20 m. (g = 10 m/s²),272000 Pa
 q9kih47-86dg4l,Physics,Pressure,True,calculated,"rule 2269, 2500 N","In a hydraulic press, a force of 50 N acts on a piston of area 5 cm². The output piston has an area of 250 cm². Find the output force.",2500 N
-qhboveo-1bfmi4,Physics,Pressure,True,pending,,"The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 2 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)",120000 Pa
+qhboveo-1bfmi4,Physics,Pressure,True,calculated,"rule 2270, 120000 Pa","The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 2 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)",120000 Pa
 q1pav626-1pij2za,Physics,Pressure,True,pending,,A mercury barometer column is 72 cm high. Express this pressure as a height of mercury in mm.,720 mm
 q1d3g319-1w6970b,Physics,Pressure,True,pending,,The pressure on a surface of area 0.01 m² is 1000 Pa. Find the force.,10 N
 q1taaizb-86tktd,Physics,Pressure,True,calculated,"rule 253, 800 Pa",A force of 200 N acts on an area of 0.25 m². Find the pressure.,800 Pa
@@ -2293,7 +2293,7 @@ qbyydde-b4xmbw,Physics,Pressure,True,calculated,"rule 2269, 100 N","In a hydraul
 q107yaf5-1jpj94j,Physics,Pressure,True,pending,,The pressure on a surface of area 0.1 m² is 1000 Pa. Find the force.,100 N
 q8snqrt-gjsfgl,Physics,Pressure,True,calculated,"rule 253, 3200 Pa",A force of 800 N acts on an area of 0.25 m². Find the pressure.,3200 Pa
 qannmdk-sqebsu,Physics,Pressure,True,calculated,"rule 2269, 1000 N","In a hydraulic press, a force of 20 N acts on a piston of area 5 cm². The output piston has an area of 250 cm². Find the output force.",1000 N
-q1bfzui9-1yu64oh,Physics,Pressure,True,pending,,"The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 5 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)",150000 Pa
+q1bfzui9-1yu64oh,Physics,Pressure,True,calculated,"rule 2270, 150000 Pa","The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 5 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)",150000 Pa
 qtzhvv4-ezfxk,Physics,Pressure,True,calculated,"rule 253, 6000 Pa",A force of 1200 N acts on an area of 0.2 m². Find the pressure.,6000 Pa
 q4p9675-1i6aed7,Physics,Pressure,True,calculated,"rule 2268, 40000 Pa",Find the pressure due to a column of liquid of density 800 kg/m³ and depth 5 m. (g = 10 m/s²),40000 Pa
 qebr3un-czcegr,Physics,Pressure,True,calculated,"rule 2269, 1000 N","In a hydraulic press, a force of 50 N acts on a piston of area 2 cm². The output piston has an area of 40 cm². Find the output force.",1000 N
@@ -2566,59 +2566,59 @@ q1eqyl1y-7gyrbc,Physics,Gas laws,True,calculated,"rule 2507, 2 atm",A gas at 300
 q1q2ix16-1lxbr5a,Physics,Gas laws,True,calculated,"rule 2511, 180 cm³","A gas occupies 300 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 5 atm?",180 cm³
 q1r7n80k-j0ihj8,Physics,Gas laws,True,calculated,"rule 2512, 1000 cm³","A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",1000 cm³
 q1ted8w4-1sxev74,Physics,Gas laws,True,calculated,"rule 2509, 3 atm","A gas has P₁ = 3 atm, V₁ = 2 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",3 atm
-q1c4oopw-qq1w2w,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 2 kg of water by 20 °C? (c = 4200 J/kg K),168000 J
-q1789ht-dvbmmv,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,9000 J
+q1c4oopw-qq1w2w,Physics,Quantity of heat,True,calculated,"rule 2584, 168000 J",How much heat raises the temperature of 2 kg of water by 20 °C? (c = 4200 J/kg K),168000 J
+q1789ht-dvbmmv,Physics,Quantity of heat,True,calculated,"rule 2611, 9000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,9000 J
 q16ysss2-1iqb31c,Physics,Quantity of heat,True,pending,,Equal masses of water at 20 °C and 100 °C are mixed. Find the final temperature.,60 °C
 q1y7hq0i-moryei,Physics,Quantity of heat,True,pending,,A 2000 W heater is used to heat 1 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),21 s
 q1sjgst-ixo70x,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 900 J/kg K.,180 J/K
 qwu9r3o-1uoxqjw,Physics,Quantity of heat,True,pending,,A body of mass 2 kg and specific heat capacity 2000 J/kg K absorbs 20000 J. Find the temperature rise.,5 K
-q1ejdnwp-hs78sr,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 0.5 kg of water by 40 °C? (c = 4200 J/kg K),84000 J
-q8mjise-4747k8,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 20 K.,4000 J
+q1ejdnwp-hs78sr,Physics,Quantity of heat,True,calculated,"rule 2584, 84000 J",How much heat raises the temperature of 0.5 kg of water by 40 °C? (c = 4200 J/kg K),84000 J
+q8mjise-4747k8,Physics,Quantity of heat,True,calculated,"rule 2611, 4000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 20 K.,4000 J
 q1k73331-dudhf7,Physics,Quantity of heat,True,pending,,Equal masses of water at 40 °C and 80 °C are mixed. Find the final temperature.,60 °C
 qd7jb0p-dhte3h,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 2 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),840 s
 q4cfto5-wf0403,Physics,Quantity of heat,True,pending,,Find the heat capacity of 1 kg of a substance of specific heat capacity 400 J/kg K.,400 J/K
 qe8n5oq-1b4edze,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 400 J/kg K absorbs 12000 J. Find the temperature rise.,60 K
-qqk2l14-oponiq,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 0.5 kg of water by 50 °C? (c = 4200 J/kg K),105000 J
-qs2nahc-tizevq,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,36000 J
+qqk2l14-oponiq,Physics,Quantity of heat,True,calculated,"rule 2584, 105000 J",How much heat raises the temperature of 0.5 kg of water by 50 °C? (c = 4200 J/kg K),105000 J
+qs2nahc-tizevq,Physics,Quantity of heat,True,calculated,"rule 2611, 36000 J",Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,36000 J
 q1jp9l5j-18sh50r,Physics,Quantity of heat,True,pending,,Equal masses of water at 30 °C and 10 °C are mixed. Find the final temperature.,20 °C
 q86tzqh-14vi771,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 2 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),168 s
 qbyvyak-105uq4y,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 400 J/kg K.,80 J/K
-q14w5tnl-es024h,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 1 kg of water by 10 °C? (c = 4200 J/kg K),42000 J
-q1nkd9kq-1w2lhcs,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,10000 J
+q14w5tnl-es024h,Physics,Quantity of heat,True,calculated,"rule 2584, 42000 J",How much heat raises the temperature of 1 kg of water by 10 °C? (c = 4200 J/kg K),42000 J
+q1nkd9kq-1w2lhcs,Physics,Quantity of heat,True,calculated,"rule 2611, 10000 J",Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,10000 J
 qt1ay3q-1mhc1ps,Physics,Quantity of heat,True,pending,,Equal masses of water at 80 °C and 10 °C are mixed. Find the final temperature.,45 °C
 qjix80z-1ytlq7l,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 1 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),210 s
 q1w79e06-1f8tqvo,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 800 J/kg K.,160 J/K
 q14l5xe7-smrwsj,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 8000 J. Find the temperature rise.,10 K
-qswqtrf-unmzk7,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 1 kg of water by 40 °C? (c = 4200 J/kg K),168000 J
-qj8vmwn-15elok5,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,5000 J
+qswqtrf-unmzk7,Physics,Quantity of heat,True,calculated,"rule 2584, 168000 J",How much heat raises the temperature of 1 kg of water by 40 °C? (c = 4200 J/kg K),168000 J
+qj8vmwn-15elok5,Physics,Quantity of heat,True,calculated,"rule 2611, 5000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,5000 J
 q12zmjib-b23v0r,Physics,Quantity of heat,True,pending,,Equal masses of water at 80 °C and 90 °C are mixed. Find the final temperature.,85 °C
 q1dnfy02-wplctk,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 1 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),420 s
 q88w6f3-wf0lzz,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 20000 J. Find the temperature rise.,10 K
-q1rm9z09-1ictut,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 10 K.,18000 J
+q1rm9z09-1ictut,Physics,Quantity of heat,True,calculated,"rule 2611, 18000 J",Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 10 K.,18000 J
 q1gg74qt-186o967,Physics,Quantity of heat,True,pending,,Equal masses of water at 20 °C and 90 °C are mixed. Find the final temperature.,55 °C
 q12t9ebt-dyvifj,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 2 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),336 s
 q14j2r4n-a60fy1,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.5 kg of a substance of specific heat capacity 900 J/kg K.,450 J/K
 q1a79nt3-1kzrtep,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 4000 J/kg K absorbs 8000 J. Find the temperature rise.,2 K
-q3w8w7u-11hqrp2,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 0.2 kg of water by 20 °C? (c = 4200 J/kg K),16800 J
-q1rvsti1-fa11pj,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 10 K.,2000 J
+q3w8w7u-11hqrp2,Physics,Quantity of heat,True,calculated,"rule 2584, 16800 J",How much heat raises the temperature of 0.2 kg of water by 20 °C? (c = 4200 J/kg K),16800 J
+q1rvsti1-fa11pj,Physics,Quantity of heat,True,calculated,"rule 2611, 2000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 10 K.,2000 J
 q1xt3r6v-db59qp,Physics,Quantity of heat,True,pending,,Equal masses of water at 40 °C and 10 °C are mixed. Find the final temperature.,25 °C
 q18vaxqn-pk84y5,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 1 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),84 s
 q1d7xcc9-1vi5arb,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 4000 J. Find the temperature rise.,2 K
-qzst1i4-7m1ema,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 1 kg of water by 80 °C? (c = 4200 J/kg K),336000 J
-qnoh104-14glin6,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 900 J/kg K) by 50 K.,45000 J
+qzst1i4-7m1ema,Physics,Quantity of heat,True,calculated,"rule 2584, 336000 J",How much heat raises the temperature of 1 kg of water by 80 °C? (c = 4200 J/kg K),336000 J
+qnoh104-14glin6,Physics,Quantity of heat,True,calculated,"rule 2611, 45000 J",Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 900 J/kg K) by 50 K.,45000 J
 q1xftq1i-9qtqbu,Physics,Quantity of heat,True,pending,,Equal masses of water at 40 °C and 100 °C are mixed. Find the final temperature.,70 °C
 q1t9dvun-3v4lrl,Physics,Quantity of heat,True,pending,,A 2000 W heater is used to heat 2 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),210 s
 qab6p4s-1eirbd8,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 400 J/kg K absorbs 8000 J. Find the temperature rise.,40 K
-qhdssby-1n07wk2,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 1 kg of water by 20 °C? (c = 4200 J/kg K),84000 J
-q1mvpdzt-10pyo51,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 50 K.,10000 J
+qhdssby-1n07wk2,Physics,Quantity of heat,True,calculated,"rule 2584, 84000 J",How much heat raises the temperature of 1 kg of water by 20 °C? (c = 4200 J/kg K),84000 J
+q1mvpdzt-10pyo51,Physics,Quantity of heat,True,calculated,"rule 2611, 10000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 50 K.,10000 J
 qh4anej-dp168j,Physics,Quantity of heat,True,pending,,Find the heat capacity of 2 kg of a substance of specific heat capacity 4200 J/kg K.,8400 J/K
 qo0zqhf-79nd8n,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 12000 J. Find the temperature rise.,15 K
-qxsl4lp-1k4ca6x,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 0.5 kg of water by 10 °C? (c = 4200 J/kg K),21000 J
-q14i02g-1rmr7gy,Physics,Quantity of heat,True,pending,,Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 10 K.,5000 J
+qxsl4lp-1k4ca6x,Physics,Quantity of heat,True,calculated,"rule 2584, 21000 J",How much heat raises the temperature of 0.5 kg of water by 10 °C? (c = 4200 J/kg K),21000 J
+q14i02g-1rmr7gy,Physics,Quantity of heat,True,calculated,"rule 2611, 5000 J",Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 10 K.,5000 J
 q6nkir2-h49t16,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 2 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),168 s
 q1hp4wsx-m7ksnp,Physics,Quantity of heat,True,pending,,Find the heat capacity of 1 kg of a substance of specific heat capacity 4200 J/kg K.,4200 J/K
 q1xafl47-1lgtknn,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 12000 J. Find the temperature rise.,6 K
-q16l35w8-nn7x1q,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 2 kg of water by 80 °C? (c = 4200 J/kg K),672000 J
+q16l35w8-nn7x1q,Physics,Quantity of heat,True,calculated,"rule 2584, 672000 J",How much heat raises the temperature of 2 kg of water by 80 °C? (c = 4200 J/kg K),672000 J
 q1nxnruy-iv7lc8,Physics,Quantity of heat,True,pending,,Equal masses of water at 60 °C and 90 °C are mixed. Find the final temperature.,75 °C
 q1y108c-hpauys,Physics,Quantity of heat,True,pending,,Find the heat capacity of 2 kg of a substance of specific heat capacity 800 J/kg K.,1600 J/K
 qu6nwmz-ttesyl,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 4000 J/kg K absorbs 12000 J. Find the temperature rise.,3 K
@@ -4442,21 +4442,21 @@ qaor9bb-wkrx9v,Chemistry,Electrolysis and electrochemical cells,True,pending,,Al
 q1arovy-14ujtei,Chemistry,Electrolysis and electrochemical cells,True,pending,,One faraday of electricity is the charge carried by ___.,one mole of electrons
 q16plcaj-1smuv8b,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Zn deposited when a current of 10 A flows for 1930 s through a solution of its ions. (Zn = 65; 1 F = 96,500 C; charge on the ion = 2+)",6.5 g
 qgm8pd6-vyr6ie,Chemistry,Electrolysis and electrochemical cells,True,pending,,"What volume of hydrogen at s.t.p. is liberated at the cathode when 10 A flows for 965 s through dilute H₂SO₄? (1 F = 96,500 C; molar volume = 22.4 dm³)",1.12 dm³
-q329999-pyok6r,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 2 A flow to deposit 0.05 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",4825 s
+q329999-pyok6r,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 4825 s","How long must a current of 2 A flow to deposit 0.05 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",4825 s
 q1w3b27x-xbz189,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Ni²⁺/Ni) = −0.25 V and E° (Pb²⁺/Pb) = −0.13 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",0.12 V
 qo01trw-9lh6dy,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Cu deposited when a current of 10 A flows for 4825 s through a solution of its ions. (Cu = 64; 1 F = 96,500 C; charge on the ion = 2+)",16 g
-qqen1nl-1yxzk6l,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 2 A flow to deposit 0.01 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",965 s
+qqen1nl-1yxzk6l,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 965 s","How long must a current of 2 A flow to deposit 0.01 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",965 s
 q6i3ptl-hztcjh,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Ni²⁺/Ni) = −0.25 V and E° (Mg²⁺/Mg) = −2.37 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",2.12 V
 q1ooyabf-u39u0r,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Ag deposited when a current of 2 A flows for 3860 s through a solution of its ions. (Ag = 108; 1 F = 96,500 C; charge on the ion = 1+)",8.64 g
 qr162y1-1p396v7,Chemistry,Electrolysis and electrochemical cells,True,pending,,"What volume of hydrogen at s.t.p. is liberated at the cathode when 10 A flows for 1930 s through dilute H₂SO₄? (1 F = 96,500 C; molar volume = 22.4 dm³)",2.24 dm³
-qpobs3l-s2dao5,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 1 A flow to deposit 0.1 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",19300 s
+qpobs3l-s2dao5,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 19300 s","How long must a current of 1 A flow to deposit 0.1 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",19300 s
 q1utpmvt-bdx6qj,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Ni²⁺/Ni) = −0.25 V and E° (Al³⁺/Al) = −1.66 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",1.41 V
 q6yopre-1g4ut1u,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Al deposited when a current of 10 A flows for 965 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",0.9 g
 q1xauf9-3qb2nj,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 5 A flow to deposit 0.01 mol of Cu from a solution of Cu²⁺ ions? (1 F = 96,500 C)",386 s
 qwkh8s5-147s4f3,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Pb²⁺/Pb) = −0.13 V and E° (Zn²⁺/Zn) = −0.76 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",0.63 V
 q1ipk7bz-ws5g49,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Al deposited when a current of 1 A flows for 3860 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",0.36 g
 qyk2hv6-1nnrz1c,Chemistry,Electrolysis and electrochemical cells,True,pending,,"What volume of hydrogen at s.t.p. is liberated at the cathode when 5 A flows for 965 s through dilute H₂SO₄? (1 F = 96,500 C; molar volume = 22.4 dm³)",0.56 dm³
-qdwc3b3-za8tsl,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 2 A flow to deposit 0.02 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",1930 s
+qdwc3b3-za8tsl,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 1930 s","How long must a current of 2 A flow to deposit 0.02 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",1930 s
 q7nwm2m-1ca5ecm,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Ni²⁺/Ni) = −0.25 V and E° (Ag²⁺/Ag) = 0.8 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",1.05 V
 q1wiwmcu-1lbuzva,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Mg deposited when a current of 2 A flows for 4825 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",1.2 g
 qu54qos-1bxqe1w,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 1 A flow to deposit 0.02 mol of Ag from a solution of Ag⁺ ions? (1 F = 96,500 C)",1930 s
@@ -4467,18 +4467,18 @@ qsvx85i-1hski3s,Chemistry,Electrolysis and electrochemical cells,True,pending,,"
 qlxzlg1-1ubi6nx,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Al³⁺/Al) = −1.66 V and E° (Zn²⁺/Zn) = −0.76 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",0.9 V
 qger06l-fj0b53,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Cu deposited when a current of 1 A flows for 965 s through a solution of its ions. (Cu = 64; 1 F = 96,500 C; charge on the ion = 2+)",0.32 g
 q1syzq1b-8hmfm9,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Ag deposited when a current of 3 A flows for 3860 s through a solution of its ions. (Ag = 108; 1 F = 96,500 C; charge on the ion = 1+)",12.96 g
-q16dtobm-18qtjyg,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 1 A flow to deposit 0.02 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",3860 s
+q16dtobm-18qtjyg,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 3860 s","How long must a current of 1 A flow to deposit 0.02 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",3860 s
 q9jq3le-1as0716,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Fe²⁺/Fe) = −0.44 V and E° (Mg²⁺/Mg) = −2.37 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",1.93 V
 qga38bl-1j4fvch,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Mg deposited when a current of 5 A flows for 1930 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",1.2 g
-q1ueacov-176vxj3,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 5 A flow to deposit 0.1 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",3860 s
+q1ueacov-176vxj3,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 3860 s","How long must a current of 5 A flow to deposit 0.1 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",3860 s
 q1v5xaiq-1w4r8zc,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Pb²⁺/Pb) = −0.13 V and E° (Cu²⁺/Cu) = 0.34 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",0.47 V
 qctellx-z1t7x7,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Al deposited when a current of 5 A flows for 965 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",0.45 g
-q14aucn9-1wjps33,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 5 A flow to deposit 0.01 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",386 s
+q14aucn9-1wjps33,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 386 s","How long must a current of 5 A flow to deposit 0.01 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",386 s
 q1i0eeuv-re0nuj,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Fe²⁺/Fe) = −0.44 V and E° (Ni²⁺/Ni) = −0.25 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",0.19 V
 q1j3de4w-1gp71r4,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Mg deposited when a current of 10 A flows for 3860 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",4.8 g
-q1e0jm8d-rwwjhx,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 1 A flow to deposit 0.01 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",1930 s
+q1e0jm8d-rwwjhx,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 1930 s","How long must a current of 1 A flow to deposit 0.01 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",1930 s
 q10q9tho-1jqhxhw,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Mg deposited when a current of 10 A flows for 965 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",1.2 g
-q1tfoail-x56trp,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 5 A flow to deposit 0.05 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",1930 s
+q1tfoail-x56trp,Chemistry,Electrolysis and electrochemical cells,True,calculated,"rule 4457, 1930 s","How long must a current of 5 A flow to deposit 0.05 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)",1930 s
 q1y4druu-178z3ee,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Al³⁺/Al) = −1.66 V and E° (Ag²⁺/Ag) = 0.8 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",2.46 V
 q1ba0rhj-12iy22f,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Al deposited when a current of 5 A flows for 1930 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",0.9 g
 qbqx1ey-bw678e,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Al³⁺/Al) = −1.66 V and E° (Pb²⁺/Pb) = −0.13 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",1.53 V
@@ -5935,7 +5935,7 @@ q13lagth-1by6fjj,Physics,Scalars and vectors,True,pending,,Two forces of 10 N an
 q17ad0a1-otakq5,Physics,Scalars and vectors,True,pending,,A vector of magnitude 10 N makes 30° with the horizontal. Its vertical component is ___.,5 N
 qlp20b7-yqwoct,Physics,Scalars and vectors,True,pending,,Two forces of 12 N east and 5 N west act on an object. The resultant is ___.,7 N east
 qpjv915-10jean,Physics,Scalars and vectors,True,pending,,A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.,5 m/s
-q1luy2z9-13etf0j,Physics,Scalars and vectors,True,pending,,A 10 N force acts at 30° above the horizontal. What is its vertical component?,5 N
+q1luy2z9-13etf0j,Physics,Scalars and vectors,True,calculated,"rule 5943, 5 N",A 10 N force acts at 30° above the horizontal. What is its vertical component?,5 N
 qhrofqs-1f6ox96,Physics,Scalars and vectors,True,pending,,A vector has components 6 units east and 8 units north. What is its direction north of east?,53.1°
 q2ljk82-1rhz1io,Physics,Motion,True,pending,,A car accelerates from rest at 3 m/s² for 4 s. The distance covered is ___.,24 m
 q18l0qvs-wddhdy,Physics,Motion,True,pending,,A 2 kg body moves at 5 m/s and hits a 3 kg body at rest; they stick. Their velocity is ___.,2 m/s

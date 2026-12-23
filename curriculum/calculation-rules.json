@@ -94,5 +94,10 @@
   "Find the variance of #, #, #, #. (Use Σ(x − mean)²/n.)": 1548,
   "Find #C#.": 1608,
   "A couple consists of two forces of # N, # m apart. Find the moment of the couple.": 1969,
-  "A transistor of current gain # has a collector current of # mA. Find the base current.": 3850
+  "A transistor of current gain # has a collector current of # mA. Find the base current.": 3850,
+  "How long must a current of # A flow to deposit # mol of Zn from a solution of Zn²⁺ ions? (# F = #,# C)": 4457,
+  "The atmospheric pressure is # × #⁵ Pa. Find the total pressure at a depth of # m in water. (ρ = # kg/m³, g = # m/s²)": 2270,
+  "How much heat raises the temperature of # kg of water by # °C? (c = # J/kg K)": 2584,
+  "Find the heat needed to raise the temperature of # kg of a metal (specific heat capacity # J/kg K) by # K.": 2611,
+  "A # N force acts at #° above the horizontal. What is its vertical component?": 5943
 }

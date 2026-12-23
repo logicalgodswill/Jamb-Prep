@@ -3,6 +3,10 @@ import math,re,statistics
 from fractions import Fraction
 # The numbers below select a frozen stem for each rule, not its key or solution.
 RULES={
+4457:('s',lambda i,n,f,a,b:2*n*(1000*a+b)/f/i),
+2270:('Pa',lambda a,b,h,r,g:a*b**5+r*g*h),
+2584:('J',lambda m,t,c:m*c*t),2611:('J',lambda m,c,t:m*c*t),
+5943:('N',lambda f,t:f*math.sin(math.radians(t))),
 2733:('W',lambda k,A,L,d:k*A*d/L),2954:('cm',lambda v,h,u:h*v/u),
 3782:('g',lambda m,t,x:m*2**(-x/t)),3540:('N',lambda L,I,B:B*I*L),
 2447:('mm',lambda L,a,b,d:L*a*b**-5*d*1000),2328:('N',lambda air,wet:air-wet),
