@@ -1,4 +1,19 @@
 ID,Parent,Objective page,Requirement IDs,Content pages,Skill,State
+P36-O01.1,P36-O01,16,P36-C01,16,left hand direction and reversal,local rubric met
+P36-O01.2,P36-O01,16,P36-C01,16,normal field force,local rubric met
+P36-O01.3,P36-O01,16,P36-C01,16,inclined wire force,local rubric met
+P36-O01.4,P36-O01,16,P36-C01,16,infer flux density from slope,local rubric met
+P36-O02.1,P36-O02,16,P36-C02,16,parallel current diagrams and reversal,local rubric met
+P36-O02.2,P36-O02,16,P36-C02,16,force per length,local rubric met
+P36-O03.1,P36-O03,16,P36-C03,16,transverse velocity and charge force,local rubric met
+P36-O03.2,P36-O03,16,P36-C03,16,parallel entry,local rubric met
+P36-O04.1,P36-O04,16,P36-C04,16,torque and commutation,local rubric met
+P36-O05.1,P36-O05,16,P36-C05,16,soft iron relay,local rubric met
+P36-O05.2,P36-O05,16,P36-C06,16,"carbon microphone (content only, outside parent assessment)",local rubric met
+P36-O06.1,P36-O06,16,P36-C07,16,compare moving iron and moving coil,local rubric met
+P36-O07.1,P36-O07,16,P36-C08,16,parallel shunt,local rubric met
+P36-O07.2,P36-O07,16,P36-C08,16,series multiplier,local rubric met
+P36-O08.1,P36-O08,16,P36-C09,16,current sensitivity and spring constant,local rubric met
 M13-O01.1,M13-O01,4,M13-C01,4,fixed distance from a line,local rubric met
 M13-O01.2,M13-O01,4,M13-C01,4,equal distance from two points,local rubric met
 M13-O01.3,M13-O01,4,M13-C01,4,bisect intersecting lines,local rubric met

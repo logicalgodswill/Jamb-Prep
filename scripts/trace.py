@@ -62,7 +62,7 @@ for s,l in d['expandedCourses'].items():
         for q in x['questions']:
             pool.setdefault(q['id'],dict(q,topic=t))
             if q.get('objective'):direct[q['id']]=q['objective']
-assert len(direct)==29 and direct.keys()<=bank.keys()
+assert len(direct)==40 and direct.keys()<=bank.keys()
 manual={d['examSlots'][i]['id'] for i in [*range(15),*range(5221,5236),*range(5486,5526)]}
 assert len(manual)==70 and manual<=bank.keys()
 templates=json.loads((base/'calculation-rules.json').read_text())
@@ -71,7 +71,7 @@ assert set(templates.values())==set(RULES)
 def digest(q):
     fields=[q.get(k) for k in ('q','p','o','a','e')]
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()
-fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
+fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if not direct[i].startswith('P36-') and direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
 from bases import assess
@@ -108,6 +108,17 @@ lrows.append([lesson_id,loci[lesson_id],lesson_q['o'][lesson_q['a']],'geometry d
 assert {i:digest(pool[i]) for i in loci}==json.loads((base/'M13-review.json').read_text())
 assert set(loci.values())=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('M13')}
 write('M13-evidence.csv','ID|Subskill|Expected choice|Key|Explanation|Options|Difficulty estimate',lrows)
+from force import force_review
+force={}
+frows=[]
+for pos,q in enumerate(d['examSlots']):
+    if q['topic']!='Force on a current-carrying conductor':continue
+    skill,status=force_review(pos,q)
+    force[q['id']]=skill,status
+    frows.append([q['id'],skill,q['o'][q['a']],status,'reviewed method','distinct choices','application' if pos>=6454 else 'procedure' if status=='calculated' else 'foundation'])
+assert {i:digest(pool[i]) for i in force}==json.loads((base/'P36-review.json').read_text())
+assert {s for s,_ in force.values()}=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('P36')}
+write('P36-evidence.csv','ID|Subskill|Key|Review|Explanation|Options|Difficulty estimate',frows)
 ledger=[]
 for id,q in pool.items():
     a=q['a']
@@ -132,6 +143,8 @@ for id,q in pool.items():
     if id in topic:
         status='calculated'
         detail='bases.py '+topic[id]
+    if id in force and id not in direct:
+        detail,status=force[id]
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644
 assert not any(r[4]=='inspect units or rounding' for r in ledger)
@@ -166,6 +179,9 @@ for r in read('objectives.csv')+read('general.csv'):
         status='full reviewed'
     if key=='M13-O01':
         ids=list(loci)
+        status='full reviewed'
+    if key.startswith('P36-'):
+        ids=[i for i,(k,_) in force.items() if k.startswith(key+'.') and k!='P36-O05.2']
         status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]

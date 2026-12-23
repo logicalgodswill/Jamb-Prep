@@ -133,7 +133,7 @@ q1lzgdk9-kined,Physics,Capacitors,True,pending,,Two capacitors of 4 μF and 12 �
 qi0pc8-2r9wn6,Physics,Electric cells,True,pending,,Which of the following is a secondary cell?,lead-acid accumulator
 q1c1614w-12curp6,Physics,Current electricity,True,pending,,A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the terminal potential difference.,5 V
 qtvi63l-121tdq7,Physics,Electrical energy and power,True,pending,,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
-qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,pending,,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
+qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
 qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,"rule 135, 60 V",An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,60 V
 q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,pending,,The peak value of an alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
 q646myq-1myed7u,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 4 days. What fraction remains after 12 days?,1/8
@@ -300,8 +300,8 @@ q18941z1-i3cjex,Physics,Electrical energy and power,True,pending,,A 2.2 kW kettl
 ql8k7ft-1cj8cvt,Physics,Magnets and magnetic fields,True,pending,,Which of these is a ferromagnetic material?,iron
 q11sht5-16y8xy5,Physics,Magnets and magnetic fields,True,pending,,Soft iron is used for the cores of electromagnets because it is ___.,easily magnetised and demagnetised
 qt4ctdq-18ebefm,Physics,Magnets and magnetic fields,True,pending,,The angle between the geographic meridian and the magnetic meridian at a place is called the ___.,angle of declination
-q1nzb5l7-1l76ckv,Physics,Force on a current-carrying conductor,True,pending,,"In Fleming’s left-hand rule, the thumb points in the direction of the ___.",force (motion)
-qf6l7b2-17f7i4y,Physics,Force on a current-carrying conductor,True,pending,,Two parallel wires carrying currents in the same direction ___.,attract each other
+q1nzb5l7-1l76ckv,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb points in the direction of the ___.",force (motion)
+qf6l7b2-17f7i4y,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O02.1,Two parallel wires carrying currents in the same direction ___.,attract each other
 q1wwn37t-159hz7r,Physics,Electromagnetic induction,True,pending,,Lenz’s law is an example of the conservation of ___.,energy
 qhybmsp-tx5mqd,Physics,Electromagnetic induction,True,pending,,A step-up transformer has ___.,more turns on the secondary coil than on the primary
 qre3tyn-1r3oan3,Physics,Simple a.c. circuits,True,pending,,Find the inductive reactance of a coil of inductance 0.1/π H at 50 Hz.,10 Ω
@@ -3534,66 +3534,66 @@ q114aeug-wfadpo,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 
 q4vl8rb-12z0rt5,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.025 Wb",A magnetic flux density of 0.5 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.025 Wb
 qubnupl-1y1613l,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 2 T",A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the flux density.,2 T
 q1rcb7qu-11w3bku,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 4 T",A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the flux density.,4 T
-q1diyw4k-1ypwmam,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.8 N",A wire 1 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.8 N
-qvf4j00-1t2lu98,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 380 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 20 V?,380 Ω
-q12ttd8u-itnfti,Physics,Force on a current-carrying conductor,True,pending,,"In Fleming’s left-hand rule, the thumb points in the direction of ___.",the force (motion)
-q1gf9ulv-1bd4hnz,Physics,Force on a current-carrying conductor,True,pending,,Two parallel wires carrying currents in the same direction ___.,attract each other
-q1lu0jy8-13qd3ls,Physics,Force on a current-carrying conductor,True,pending,,A d.c. motor changes direction of the current in the coil every half-turn using ___.,a split-ring commutator
-qaqcp5t-1ttbcg9,Physics,Force on a current-carrying conductor,True,pending,,The sensitivity of a moving-coil galvanometer is increased by ___.,increasing the number of turns of the coil
-q6v8xoo-139lx8w,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 480 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 5 V?,480 Ω
-qqee4k7-6ff8cb,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 2 N",A wire 2 m long carries 2 A at right angles to a field of 0.5 T. Find the force on it.,2 N
-qrxmzm5-1sxddjd,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 390 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 20 V?,390 Ω
-q1mw1myf-1g3lre1,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 1 N",A wire 0.5 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,1 N
-q1s14fc8-o8xwvq,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 1980 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 20 V?,1980 Ω
-qwt8aub-s7wf4j,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.25 N",A wire 0.5 m long carries 5 A at right angles to a field of 0.1 T. Find the force on it.,0.25 N
-qgqe1fc-1ogxjzm,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 230 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 5 V?,230 Ω
-q96l1u5-15o4jvh,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.8 N",A wire 2 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.8 N
-qypjvsd-1o4jh9j,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 90 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 5 V?,90 Ω
-q7cgpbu-1mia3sg,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 950 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 10 V?,950 Ω
-qs21925-a1br4d,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.4 N",A wire 0.2 m long carries 2 A at right angles to a field of 1 T. Find the force on it.,0.4 N
-qpvpq5b-1ezoj5z,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 480 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 10 V?,480 Ω
-qvmpkif-pi1fab,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 1 N",A wire 0.2 m long carries 5 A at right angles to a field of 1 T. Find the force on it.,1 N
-qxe2jn1-1thkjx7,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 980 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 20 V?,980 Ω
-qgq27hq-1ft8tuc,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.4 N",A wire 1 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.4 N
-q9froe2-1pt9qam,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 990 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 20 V?,990 Ω
-q1v39yzr-1rynqhv,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 2 N",A wire 0.5 m long carries 4 A at right angles to a field of 1 T. Find the force on it.,2 N
-qy8p5rf-83ybc3,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 1 N",A wire 1 m long carries 2 A at right angles to a field of 0.5 T. Find the force on it.,1 N
-qoud0go-8yixts,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 2.5 N",A wire 1 m long carries 5 A at right angles to a field of 0.5 T. Find the force on it.,2.5 N
-qlb72p-l84grb,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 200 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 5 V?,200 Ω
-q7avcuj-1lsndk3,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 5 N",A wire 0.5 m long carries 10 A at right angles to a field of 1 T. Find the force on it.,5 N
-q1a5gii6-1qmz24i,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 10 N",A wire 1 m long carries 10 A at right angles to a field of 1 T. Find the force on it.,10 N
-q4wi8j4-d4fjn8,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 5 N",A wire 1 m long carries 10 A at right angles to a field of 0.5 T. Find the force on it.,5 N
-q1g4ktd9-1a4lytv,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 1990 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 20 V?,1990 Ω
-qw6vx2w-1k2mejo,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 450 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 10 V?,450 Ω
-q1lckxfk-z04whc,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.08 N",A wire 0.2 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.08 N
-q1cfhokp-1mlggep,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 2 N",A wire 1 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,2 N
-q16exogn-1qxvzkt,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 190 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 10 V?,190 Ω
-q1cnqi6s-3rm20g,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 1 N",A wire 1 m long carries 10 A at right angles to a field of 0.1 T. Find the force on it.,1 N
-q1eidw64-3u6q6c,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 2 N",A wire 1 m long carries 4 A at right angles to a field of 0.5 T. Find the force on it.,2 N
-q1udmgpm-14kyg5s,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.5 N",A wire 0.5 m long carries 5 A at right angles to a field of 0.2 T. Find the force on it.,0.5 N
-qnjmf8v-kr255p,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 1950 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 20 V?,1950 Ω
-qozepbg-r50mo6,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.4 N",A wire 0.5 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.4 N
-q17wrmuw-1cpuu92,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.5 N",A wire 0.5 m long carries 2 A at right angles to a field of 0.5 T. Find the force on it.,0.5 N
-q1kfeh53-1is23f9,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 490 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 5 V?,490 Ω
-q1ni8oxv-1edm1xv,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.8 N",A wire 2 m long carries 4 A at right angles to a field of 0.1 T. Find the force on it.,0.8 N
-q1cmwy4p-1bb44ar,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 10 N",A wire 2 m long carries 5 A at right angles to a field of 1 T. Find the force on it.,10 N
-q12dlna7-12b4onx,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.1 N",A wire 0.5 m long carries 2 A at right angles to a field of 0.1 T. Find the force on it.,0.1 N
-qh2mudl-obqhxv,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 450 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 5 V?,450 Ω
-qulo013-1mpn6yd,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.4 N",A wire 0.2 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,0.4 N
-qxv493k-1raaevk,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 950 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 20 V?,950 Ω
-quxp076-khoyum,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 10 N",A wire 2 m long carries 10 A at right angles to a field of 0.5 T. Find the force on it.,10 N
-q55pegg-14grepq,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 990 Ω",A galvanometer of resistance 10 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 10 V?,990 Ω
-q1qkaz4z-127dshh,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 4 N",A wire 2 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,4 N
-q1mcyr6u-1omrcgs,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 50 Ω",A galvanometer of resistance 50 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 5 V?,50 Ω
-qxd7yar-1f8zwpv,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 20 N",A wire 2 m long carries 10 A at right angles to a field of 1 T. Find the force on it.,20 N
-q1iy7f8e-39mlko,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 180 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 10 V?,180 Ω
-qof6gow-1ni83yy,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.16 N",A wire 0.2 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.16 N
-q1k23o13-a0ab1j,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 1.25 N",A wire 0.5 m long carries 5 A at right angles to a field of 0.5 T. Find the force on it.,1.25 N
-q7goz7j-16e6lbv,Physics,Force on a current-carrying conductor,True,calculated,"rule 3541, 980 Ω",A galvanometer of resistance 20 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 10 V?,980 Ω
-qk91z2m-df10cs,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.2 N",A wire 0.5 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.2 N
-q1gnokd6-1h4aeuc,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 4 N",A wire 2 m long carries 2 A at right angles to a field of 1 T. Find the force on it.,4 N
-q1dsuvf0-1mttggy,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 0.2 N",A wire 0.2 m long carries 5 A at right angles to a field of 0.2 T. Find the force on it.,0.2 N
-q1fban0t-ra3k6r,Physics,Force on a current-carrying conductor,True,calculated,"rule 3540, 2 N",A wire 2 m long carries 10 A at right angles to a field of 0.1 T. Find the force on it.,2 N
+q1diyw4k-1ypwmam,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.8 N
+qvf4j00-1t2lu98,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 20 V?,380 Ω
+q12ttd8u-itnfti,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb points in the direction of ___.",the force (motion)
+q1gf9ulv-1bd4hnz,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O02.1,Two parallel wires carrying currents in the same direction ___.,attract each other
+q1lu0jy8-13qd3ls,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O04.1,A d.c. motor changes direction of the current in the coil every half-turn using ___.,a split-ring commutator
+qaqcp5t-1ttbcg9,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O08.1,The sensitivity of a moving-coil galvanometer is increased by ___.,increasing the number of turns of the coil
+q6v8xoo-139lx8w,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 5 V?,480 Ω
+qqee4k7-6ff8cb,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 2 A at right angles to a field of 0.5 T. Find the force on it.,2 N
+qrxmzm5-1sxddjd,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 20 V?,390 Ω
+q1mw1myf-1g3lre1,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,1 N
+q1s14fc8-o8xwvq,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 20 V?,1980 Ω
+qwt8aub-s7wf4j,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 5 A at right angles to a field of 0.1 T. Find the force on it.,0.25 N
+qgqe1fc-1ogxjzm,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 5 V?,230 Ω
+q96l1u5-15o4jvh,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.8 N
+qypjvsd-1o4jh9j,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 5 V?,90 Ω
+q7cgpbu-1mia3sg,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 10 V?,950 Ω
+qs21925-a1br4d,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 2 A at right angles to a field of 1 T. Find the force on it.,0.4 N
+qpvpq5b-1ezoj5z,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 10 V?,480 Ω
+qvmpkif-pi1fab,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 5 A at right angles to a field of 1 T. Find the force on it.,1 N
+qxe2jn1-1thkjx7,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 20 V?,980 Ω
+qgq27hq-1ft8tuc,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.4 N
+q9froe2-1pt9qam,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 20 V?,990 Ω
+q1v39yzr-1rynqhv,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 4 A at right angles to a field of 1 T. Find the force on it.,2 N
+qy8p5rf-83ybc3,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 2 A at right angles to a field of 0.5 T. Find the force on it.,1 N
+qoud0go-8yixts,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 5 A at right angles to a field of 0.5 T. Find the force on it.,2.5 N
+qlb72p-l84grb,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 5 V?,200 Ω
+q7avcuj-1lsndk3,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 10 A at right angles to a field of 1 T. Find the force on it.,5 N
+q1a5gii6-1qmz24i,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 10 A at right angles to a field of 1 T. Find the force on it.,10 N
+q4wi8j4-d4fjn8,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 10 A at right angles to a field of 0.5 T. Find the force on it.,5 N
+q1g4ktd9-1a4lytv,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 20 V?,1990 Ω
+qw6vx2w-1k2mejo,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 10 V?,450 Ω
+q1lckxfk-z04whc,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.08 N
+q1cfhokp-1mlggep,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,2 N
+q16exogn-1qxvzkt,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 10 V?,190 Ω
+q1cnqi6s-3rm20g,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 10 A at right angles to a field of 0.1 T. Find the force on it.,1 N
+q1eidw64-3u6q6c,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 4 A at right angles to a field of 0.5 T. Find the force on it.,2 N
+q1udmgpm-14kyg5s,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 5 A at right angles to a field of 0.2 T. Find the force on it.,0.5 N
+qnjmf8v-kr255p,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 20 V?,1950 Ω
+qozepbg-r50mo6,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.4 N
+q17wrmuw-1cpuu92,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 2 A at right angles to a field of 0.5 T. Find the force on it.,0.5 N
+q1kfeh53-1is23f9,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 5 V?,490 Ω
+q1ni8oxv-1edm1xv,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 4 A at right angles to a field of 0.1 T. Find the force on it.,0.8 N
+q1cmwy4p-1bb44ar,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 5 A at right angles to a field of 1 T. Find the force on it.,10 N
+q12dlna7-12b4onx,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 2 A at right angles to a field of 0.1 T. Find the force on it.,0.1 N
+qh2mudl-obqhxv,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 5 V?,450 Ω
+qulo013-1mpn6yd,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,0.4 N
+qxv493k-1raaevk,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.02 A. What series resistance converts it to a voltmeter reading 20 V?,950 Ω
+quxp076-khoyum,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 10 A at right angles to a field of 0.5 T. Find the force on it.,10 N
+q55pegg-14grepq,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 10 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 10 V?,990 Ω
+q1qkaz4z-127dshh,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 10 A at right angles to a field of 0.2 T. Find the force on it.,4 N
+q1mcyr6u-1omrcgs,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 50 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 5 V?,50 Ω
+qxd7yar-1f8zwpv,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 10 A at right angles to a field of 1 T. Find the force on it.,20 N
+q1iy7f8e-39mlko,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 10 V?,180 Ω
+qof6gow-1ni83yy,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.16 N
+q1k23o13-a0ab1j,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 5 A at right angles to a field of 0.5 T. Find the force on it.,1.25 N
+q7goz7j-16e6lbv,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.01 A. What series resistance converts it to a voltmeter reading 10 V?,980 Ω
+qk91z2m-df10cs,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.5 m long carries 2 A at right angles to a field of 0.2 T. Find the force on it.,0.2 N
+q1gnokd6-1h4aeuc,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 2 A at right angles to a field of 1 T. Find the force on it.,4 N
+q1dsuvf0-1mttggy,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 5 A at right angles to a field of 0.2 T. Find the force on it.,0.2 N
+q1fban0t-ra3k6r,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 10 A at right angles to a field of 0.1 T. Find the force on it.,2 N
 q1h19s7t-csll5d,Physics,Electromagnetic induction,True,calculated,"rule 135, 55 V",An ideal transformer has 200 primary turns and 100 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,55 V
 qjaivm5-fx6jsj,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 220 V down to 22 V. The secondary current is 10 A. Find the primary current.,1 A
 q1qo1udj-1av890x,Physics,Electromagnetic induction,True,calculated,"rule 3602, 2 V",A coil of 100 turns experiences a flux change of 0.01 Wb in 0.5 s. Find the induced e.m.f.,2 V
@@ -6205,16 +6205,16 @@ q1osmste-1to00lm,Physics,Magnets and magnetic fields,True,pending,,Two long para
 qgl1hz0-jwt50u,Physics,Magnets and magnetic fields,True,pending,,"Which change increases the strength of an electromagnet, all else being equal?",increasing the current through its coil
 q1jefpu0-3qtd7o,Physics,Magnets and magnetic fields,True,pending,,Two long parallel wires carry equal currents in opposite directions. What is the force between them?,They repel each other
 qpybygz-1trhbex,Physics,Magnets and magnetic fields,True,pending,,"Viewed from one end of a solenoid, the current around that end is anticlockwise. That end is the ___ pole.",north
-q14m662v-m2unpd,Physics,Force on a current-carrying conductor,True,pending,,"In Fleming’s left-hand rule, the thumb shows ___.",the force (motion)
-q1oguq0w-a2qtbi,Physics,Force on a current-carrying conductor,True,pending,,A shunt is connected in ___ with a galvanometer to make an ammeter.,parallel
-q6rvdin-102e2zh,Physics,Force on a current-carrying conductor,True,pending,,A 0.5 m wire carries 5 A at right angles to a 0.2 T magnetic field. The force is ___.,0.5 N
-qejvnrh-11h1h3x,Physics,Force on a current-carrying conductor,True,pending,,A 0.5 m wire carrying 4 A is perpendicular to a magnetic field of flux density 0.2 T. The force is ___.,0.4 N
-q2wema7-1gnzn9p,Physics,Force on a current-carrying conductor,True,pending,,The direction of force on a current-carrying wire in a magnetic field is determined by ___.,Fleming's left-hand rule
-qhy835d-kwlbqj,Physics,Force on a current-carrying conductor,True,pending,,A 0.4 m conductor carries 3 A perpendicular to a uniform 0.5 T magnetic field. The force is ___.,0.6 N
-qdmbgvi-alhj6,Physics,Force on a current-carrying conductor,True,pending,,A 0.2 m wire carrying 5 A is placed in a 0.4 T field at 30° to the field. The magnetic force is ___.,0.2 N
-q50yygp-9fmtpv,Physics,Force on a current-carrying conductor,True,pending,,A galvanometer has a full-scale current of 1 mA and resistance 100 Ω. The series resistance required to convert it to a 10 V voltmeter is approximately ___.,"9,900 Ω"
-q1u5vqsw-rghy30,Physics,Force on a current-carrying conductor,True,pending,,"Two long parallel wires 0.10 m apart carry currents of 5 A and 4 A in the same direction. Using μ₀/(2π)=2.0×10⁻⁷ N A⁻², the force per unit length is ___.",4.0×10⁻⁵ N/m
-q1hc607g-1tbl3og,Physics,Force on a current-carrying conductor,True,pending,,"A straight conductor of length 0.30 m carries 2 A in a 0.50 T field. If it makes an angle of 30° with the field, the force is ___.",0.15 N
+q14m662v-m2unpd,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb shows ___.",the force (motion)
+q1oguq0w-a2qtbi,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O07.1,A shunt is connected in ___ with a galvanometer to make an ammeter.,parallel
+q6rvdin-102e2zh,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A 0.5 m wire carries 5 A at right angles to a 0.2 T magnetic field. The force is ___.,0.5 N
+qejvnrh-11h1h3x,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A 0.5 m wire carrying 4 A is perpendicular to a magnetic field of flux density 0.2 T. The force is ___.,0.4 N
+q2wema7-1gnzn9p,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,The direction of force on a current-carrying wire in a magnetic field is determined by ___.,Fleming's left-hand rule
+qhy835d-kwlbqj,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A 0.4 m conductor carries 3 A perpendicular to a uniform 0.5 T magnetic field. The force is ___.,0.6 N
+qdmbgvi-alhj6,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.3,A 0.2 m wire carrying 5 A is placed in a 0.4 T field at 30° to the field. The magnetic force is ___.,0.2 N
+q50yygp-9fmtpv,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer has a full-scale current of 1 mA and resistance 100 Ω. The series resistance required to convert it to a 10 V voltmeter is approximately ___.,"9,900 Ω"
+q1u5vqsw-rghy30,Physics,Force on a current-carrying conductor,True,calculated,P36-O02.2,"Two long parallel wires 0.10 m apart carry currents of 5 A and 4 A in the same direction. Using μ₀/(2π)=2.0×10⁻⁷ N A⁻², the force per unit length is ___.",4.0×10⁻⁵ N/m
+q1hc607g-1tbl3og,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.3,"A straight conductor of length 0.30 m carries 2 A in a 0.50 T field. If it makes an angle of 30° with the field, the force is ___.",0.15 N
 qxm9tfo-ci5yim,Physics,Electromagnetic induction,True,pending,,Lenz’s law is an example of conservation of ___.,energy
 qmmbnqq-ompjtm,Physics,Electromagnetic induction,True,pending,,"According to Lenz’s law, an induced current flows in a direction that ___.",opposes the change producing it
 qp7d7f7-hxzo0b,Physics,Electromagnetic induction,True,pending,,A coil of 100 turns experiences a flux change of 0.02 Wb in 0.1 s. The magnitude of induced emf is ___.,20 V
@@ -6446,6 +6446,17 @@ q15qu7pc-13ef05w,Mathematics,Loci,True,"new, author checked",,A road follows y =
 q7tginq-it1fpc,Mathematics,Loci,True,"new, author checked",,Which equation describes every point equally distant from the parallel lines x = −2 and x = 8?,x = 3
 q1fny8zu-1arxo1a,Mathematics,Loci,True,"new, author checked",,Which point inside the second quadrant is equally distant from the two coordinate axes?,"(−4, 4)"
 q1iocwj4-1pvt4xq,Mathematics,Loci,True,"new, author checked",,A point must satisfy 2 < OP ≤ 5 in centimetres. Which description gives the entire locus?,A ring including only its outer boundary
+q1g9ce4r-vvmdj1,Physics,Force on a current-carrying conductor,True,"new, author checked",,Conventional current flows to the right and the field points into the page. The current alone is reversed. Where does the force now point?,Downwards
+qfs1a8o-1dpn9m2,Physics,Force on a current-carrying conductor,True,"new, author checked",,Two vertical wires carry currents ↑ ↑. The second current is reversed and the separation doubled. How does the force per metre change?,Repulsion halves in magnitude relative to the original attraction
+q12bc9az-6fgc1z,Physics,Force on a current-carrying conductor,True,"new, author checked",,A charge of magnitude 2 μC enters a 0.4 T field at 30° to the field at 500 m/s. Find the magnetic force magnitude.,0.0002 N
+qp655uq-lubbc8,Physics,Force on a current-carrying conductor,True,"new, author checked",,An electron travels parallel to a uniform magnetic field. Its speed doubles without changing direction. What is the new magnetic force?,Zero
+q93q5oe-1b8yi5g,Physics,Force on a current-carrying conductor,True,"new, author checked",,A perpendicular wire has 0.20 m in a uniform field. Force rises from 0.06 N at 1 A to 0.18 N at 3 A. Find the flux density.,0.30 T
+q1j9ncf2-106ekok,Physics,Force on a current-carrying conductor,True,"new, author checked",,"In a simple d.c. motor, continuous slip rings replace the split ring. What fails after the coil passes its first zero-torque position?",The current no longer reverses to maintain the turning sense
+q1i320vh-1oz4w0v,Physics,Force on a current-carrying conductor,True,"new, author checked",,A relay armature must release promptly after switch-off. Which change helps most?,Use a soft iron core with low remanence
+qbo1kuj-4k1okx,Physics,Force on a current-carrying conductor,True,"new, author checked",,A sound wave compresses the granules in a battery-powered carbon microphone. Why does the current increase during compression?,Contact resistance falls
+qrgoof5-1mkmpwl,Physics,Force on a current-carrying conductor,True,"new, author checked",,Which basic meter can respond directly to both steady current and alternating current without a rectifier?,Moving iron
+q1v43anv-1daqu0x,Physics,Force on a current-carrying conductor,True,"new, author checked",,A 20 Ω galvanometer takes 5 mA at full scale. What shunt extends its range to 105 mA?,1 Ω
+qj5llmv-v4zwu5,Physics,Force on a current-carrying conductor,True,"new, author checked",,"The number of turns of a moving coil doubles and the spring constant triples. With area and field unchanged, what is the new current sensitivity divided by the old?",2/3
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

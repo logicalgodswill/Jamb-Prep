@@ -138,6 +138,26 @@ if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSON
  ['M13-O01','Which point inside the second quadrant is equally distant from the two coordinate axes?',['(−4, 4)','(4, 4)','(−4, 0)','(−4, 2)'],0,'Distances to the axes are |y| and |x|. They must agree. Only the second quadrant requires x negative and y positive, so the point lies on the bisector y = −x.'],
  ['M13-O01','A point must satisfy 2 < OP ≤ 5 in centimetres. Which description gives the entire locus?',['A disk of radius 5','A ring including only its outer boundary','Two circles without the region between','A ring including both boundaries'],1,'The strict lower inequality removes the inner circle and its interior. The upper inequality includes the outer circle. All intermediate radii are allowed.']
  ]);
+ extend('Physics','Force on a current','Predict direction, then calculate',
+ 'Use the left hand with three mutually perpendicular fingers. Point the first finger along B from north to south, the second along conventional current and the thumb along force. With current to the right and field into the page the force is upward. Reverse either input to reverse the force. Reverse both and the original direction returns. For a charge use the velocity of a positive charge as the current direction and reverse the predicted force for a negative charge. The magnitude |q|vB sin θ depends only on the velocity component across the field. A magnetic force at right angles to motion changes direction without changing speed.<svg viewBox="0 0 300 128" width="100%" role="img" aria-label="Parallel currents both upward attract. Opposite currents repel."><g stroke="currentColor" stroke-width="2" fill="none"><path d="M36 90V22l-6 9m6-9 6 9 M110 90V22l-6 9m6-9 6 9 M45 59h21l-6-5m6 5-6 5 M101 59H80l6-5m-6 5 6 5 M190 90V22l-6 9m6-9 6 9 M255 22V90l-6-9m6 9 6-9 M182 59H160l6-5m-6 5 6 5 M263 59h22l-6-5m6 5-6 5"/></g><g fill="currentColor" font-size="13"><text x="45" y="113">Attract</text><text x="204" y="113">Repel</text><text x="42" y="16">I</text><text x="115" y="16">I</text><text x="48" y="51">F</text><text x="166" y="51">F</text></g></svg>For long parallel wires in air, the field of wire 1 at wire 2 is B₁ ≈ 2×10⁻⁷ I₁/d. Multiply by I₂ to get F/L in N/m. At 0.20 m separation, 2 A and 3 A give 6×10⁻⁶ N/m. Equal and opposite forces act on the two wires.',[
+ ['P36-O01','Conventional current flows to the right and the field points into the page. The current alone is reversed. Where does the force now point?',['Upwards','Downwards','Out of the page','To the right'],1,'The original force points up by the left-hand rule. Reversing only the current reverses the force. It remains perpendicular to both inputs.'],
+ ['P36-O02','Two vertical wires carry currents ↑ ↑. The second current is reversed and the separation doubled. How does the force per metre change?',['Attraction doubles','Attraction halves','Repulsion halves in magnitude relative to the original attraction','Repulsion falls to one quarter of the original force per metre'],2,'Opposite currents repel. The magnitude per metre is proportional to I₁I₂/d, so doubling d halves it. An inverse-square rule would give the incorrect quarter.'],
+ ['P36-O03','A charge of magnitude 2 μC enters a 0.4 T field at 30° to the field at 500 m/s. Find the magnetic force magnitude.',['0.0002 N','0.0004 N','0.2 N','200 N'],0,'The transverse speed is 500 sin 30° = 250 m/s. Multiply 2×10⁻⁶ C by 250 m/s and 0.4 T to get 2×10⁻⁴ N. The full speed would double the answer.'],
+ ['P36-O03','An electron travels parallel to a uniform magnetic field. Its speed doubles without changing direction. What is the new magnetic force?',['Twice its weight','Zero','Twice the force for perpendicular entry at the new speed','Half the force for perpendicular entry at the new speed'],1,'The transverse component stays zero because sin 0° = 0. The negative sign of the charge only reverses a nonzero force.']
+ ]);
+ extend('Physics','Force on a current','From a bench test to a motor',
+ 'Suspend a straight wire across the gap between magnet poles. Vary current in equal steps, keeping the field, angle and length inside the field fixed. A graph of force against current should pass through the origin after zeroing. Its gradient is BL for a perpendicular wire. If a coil replaces the wire, opposite currents on its two sides give a turning couple. The split ring reverses current each half-turn so the torque continues in the same rotational sense. A relay instead magnetises a soft iron core to attract an armature. Increasing turns per unit length or current strengthens an unsaturated solenoid. A spring restores the armature when the current stops. A carbon microphone works differently. Sound moves a diaphragm, changing compression of carbon granules and their contact resistance. A battery supplies a varying current that follows the sound.',[
+ ['P36-O01','A perpendicular wire has 0.20 m in a uniform field. Force rises from 0.06 N at 1 A to 0.18 N at 3 A. Find the flux density.',['0.06 T','0.012 T','0.90 T','0.30 T'],3,'The slope is (0.18 − 0.06)/(3 − 1) = 0.06 N/A. It equals BL. Divide by 0.20 m to obtain 0.30 T. The slope alone is not B.'],
+ ['P36-O04','In a simple d.c. motor, continuous slip rings replace the split ring. What fails after the coil passes its first zero-torque position?',['The field disappears','The current no longer reverses to maintain the turning sense','Both sides of the coil carry current in the same direction','The wire loses its resistance'],1,'Slip rings preserve the connections. As the coil sides exchange places the torque reverses, so continuous rotation in the original sense is no longer driven.'],
+ ['P36-O05','A relay armature must release promptly after switch-off. Which change helps most?',['Use a permanent magnet','Retain current in the winding','Use a soft iron core with low remanence','Replace the winding with a straight wire'],2,'Soft iron magnetises readily and loses most magnetism after switch-off. The return spring can then open the contact. A permanent magnet could hold it shut.'],
+ ['P36-O05','A sound wave compresses the granules in a battery-powered carbon microphone. Why does the current increase during compression?',['Contact resistance falls','The battery voltage reverses','The diaphragm generates a constant magnetic field','The granules become an open circuit'],0,'More effective contacts lower the resistance. At approximately fixed supply voltage the current therefore increases. An open circuit would instead stop current.']
+ ]);
+ extend('Physics','Force on a current','Choose a meter and extend its range',
+ 'A basic permanent-magnet moving-coil meter gives torque NBIA in a radial field. With spring torque kθ, current sensitivity θ/I = NBA/k. Voltage sensitivity also depends on the coil resistance. Alternating current reverses the torque, giving no sustained reading on a basic unrectified movement. Moving iron instruments magnetise soft iron and act in the same sense for either polarity. They can measure AC or DC and usually have a crowded lower scale. To measure 1 A with a 10 Ω movement rated at 0.010 A, the coil drop is 0.10 V. A parallel shunt must carry 0.990 A at that voltage, so its resistance is 0.10/0.990 ≈ 0.101 Ω. For a 5 V range, total resistance must be 5/0.010 = 500 Ω. Subtract the existing 10 Ω and connect 490 Ω in series.',[
+ ['P36-O06','Which basic meter can respond directly to both steady current and alternating current without a rectifier?',['Permanent-magnet moving coil only','Moving iron','Neither movement','A centre-zero permanent-magnet galvanometer only'],1,'In moving iron the deflection is independent of current polarity. In a permanent-magnet moving coil the torque reverses each half-cycle, giving zero mean for symmetric AC.'],
+ ['P36-O07','A 20 Ω galvanometer takes 5 mA at full scale. What shunt extends its range to 105 mA?',['0.95 Ω','20 Ω','1 Ω','400 Ω'],2,'The parallel branches share 0.005 × 20 = 0.10 V. The shunt carries 0.105 − 0.005 = 0.100 A. Dividing gives 1 Ω. Using total current instead gives about 0.95 Ω.'],
+ ['P36-O08','The number of turns of a moving coil doubles and the spring constant triples. With area and field unchanged, what is the new current sensitivity divided by the old?',['6','3/2','1/6','2/3'],3,'Balancing NBIA and kθ gives θ/I = NBA/k. Multiply by two for the turns and divide by three for the stiffer spring. Resistance only enters when relating current to voltage.']
+ ]);
 }
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
@@ -261,11 +281,11 @@ frozenRows.length=0;
 // lessons. Append reconciled questions after every original slot.
 const LESSON_BANK=[];let _ls=8000;
 const existingPracticeStems=new Set(CURATED.concat(EXTRA_BANK,GENERATED).map(q=>q.subject+'|'+q.topic+'|'+q.q.trim().toLowerCase()));
-for(const batch of [0,1,2,3,4]) for(const subject of SUBJECTS){
+for(const batch of [0,1,2,3,4,5]) for(const subject of SUBJECTS){
   for(const lesson of (expandedCourses[subject]||[])){
     if(!lesson||!lesson.topic||!Array.isArray(lesson.questions))continue;
     for(const q of lesson.questions){
-      if((q?.phase3?(q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
+      if((q?.phase3?(q.objective.startsWith('P36-')?5:q.objective==='M13-O01'?4:q.objective==='M01-O01'||q.objective==='M01-O03'?3:2):q?.reconciled?1:0)!==batch)continue;
       if(!q||!Array.isArray(q.o)||q.o.length!==4||!Number.isInteger(q.a)||q.a<0||q.a>3)continue;
       const stemKey=subject+'|'+lesson.topic+'|'+String(q.q).trim().toLowerCase();
       if(existingPracticeStems.has(stemKey))continue;
@@ -658,8 +678,124 @@ const locusSkills=[
   ]
 ];
 // Sample one variant per skill before taking another from the same family.
+const forceSkills=[
+  [
+    "qcyfx57-d9etrl",
+    "q1diyw4k-1ypwmam",
+    "qqee4k7-6ff8cb",
+    "q1mw1myf-1g3lre1",
+    "qwt8aub-s7wf4j",
+    "q96l1u5-15o4jvh",
+    "qs21925-a1br4d",
+    "qvmpkif-pi1fab",
+    "qgq27hq-1ft8tuc",
+    "q1v39yzr-1rynqhv",
+    "qy8p5rf-83ybc3",
+    "qoud0go-8yixts",
+    "q7avcuj-1lsndk3",
+    "q1a5gii6-1qmz24i",
+    "q4wi8j4-d4fjn8",
+    "q1lckxfk-z04whc",
+    "q1cfhokp-1mlggep",
+    "q1cnqi6s-3rm20g",
+    "q1eidw64-3u6q6c",
+    "q1udmgpm-14kyg5s",
+    "qozepbg-r50mo6",
+    "q17wrmuw-1cpuu92",
+    "q1ni8oxv-1edm1xv",
+    "q1cmwy4p-1bb44ar",
+    "q12dlna7-12b4onx",
+    "qulo013-1mpn6yd",
+    "quxp076-khoyum",
+    "q1qkaz4z-127dshh",
+    "qxd7yar-1f8zwpv",
+    "qof6gow-1ni83yy",
+    "q1k23o13-a0ab1j",
+    "qk91z2m-df10cs",
+    "q1gnokd6-1h4aeuc",
+    "q1dsuvf0-1mttggy",
+    "q1fban0t-ra3k6r",
+    "q6rvdin-102e2zh",
+    "qejvnrh-11h1h3x",
+    "qhy835d-kwlbqj"
+  ],
+  [
+    "q1nzb5l7-1l76ckv",
+    "q12ttd8u-itnfti",
+    "q14m662v-m2unpd",
+    "q2wema7-1gnzn9p",
+    "q1g9ce4r-vvmdj1"
+  ],
+  [
+    "qf6l7b2-17f7i4y",
+    "q1gf9ulv-1bd4hnz",
+    "qfs1a8o-1dpn9m2"
+  ],
+  [
+    "qvf4j00-1t2lu98",
+    "q6v8xoo-139lx8w",
+    "qrxmzm5-1sxddjd",
+    "q1s14fc8-o8xwvq",
+    "qgqe1fc-1ogxjzm",
+    "qypjvsd-1o4jh9j",
+    "q7cgpbu-1mia3sg",
+    "qpvpq5b-1ezoj5z",
+    "qxe2jn1-1thkjx7",
+    "q9froe2-1pt9qam",
+    "qlb72p-l84grb",
+    "q1g4ktd9-1a4lytv",
+    "qw6vx2w-1k2mejo",
+    "q16exogn-1qxvzkt",
+    "qnjmf8v-kr255p",
+    "q1kfeh53-1is23f9",
+    "qh2mudl-obqhxv",
+    "qxv493k-1raaevk",
+    "q55pegg-14grepq",
+    "q1mcyr6u-1omrcgs",
+    "q1iy7f8e-39mlko",
+    "q7goz7j-16e6lbv",
+    "q50yygp-9fmtpv"
+  ],
+  [
+    "q1lu0jy8-13qd3ls",
+    "q1j9ncf2-106ekok"
+  ],
+  [
+    "qaqcp5t-1ttbcg9",
+    "qj5llmv-v4zwu5"
+  ],
+  [
+    "q1oguq0w-a2qtbi",
+    "q1v43anv-1daqu0x"
+  ],
+  [
+    "qdmbgvi-alhj6",
+    "q1hc607g-1tbl3og"
+  ],
+  [
+    "q1u5vqsw-rghy30"
+  ],
+  [
+    "q12bc9az-6fgc1z"
+  ],
+  [
+    "qp655uq-lubbc8"
+  ],
+  [
+    "q93q5oe-1b8yi5g"
+  ],
+  [
+    "q1i320vh-1oz4w0v"
+  ],
+  [
+    "qbo1kuj-4k1okx"
+  ],
+  [
+    "qrgoof5-1mkmpwl"
+  ]
+];
 function skillQueue(topic,indices){
-  const groups=topic==='Loci'?locusSkills:topic==='Number bases and modular arithmetic'?baseSkills:null;
+  const groups=topic==='Force on a current-carrying conductor'?forceSkills:topic==='Loci'?locusSkills:topic==='Number bases and modular arithmetic'?baseSkills:null;
   if(!groups)return shuffle(indices.slice());
   const first=shuffle(groups.map(group=>slotIndex.get(group[Math.floor(Math.random()*group.length)])));
   const used=new Set(first);

@@ -19,7 +19,7 @@ with (base/'review-queue.csv').open('w') as out:
     for i in sorted(issues,key=lambda i:(checks[i]['Practice']!='True',-len(issues[i]),checks[i]['Topic'],i)):
         r=checks[i]
         action='Review within topic'
-        if r['Topic'] in ('Loci','Number bases and modular arithmetic') and issues[i]=={'repeated numerical template'}:
+        if r['Topic'] in ('Loci','Number bases and modular arithmetic','Force on a current-carrying conductor') and issues[i]<={'repeated numerical template','similar stem and key'}:
             action='Keep for fluency, limit CBT to one per skill'
         w.writerow([r['Subject'],r['Topic'],r['Practice'],i,' | '.join(sorted(issues[i])),r['Review'],action])
 for cat in totals:

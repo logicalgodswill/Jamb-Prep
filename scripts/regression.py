@@ -39,7 +39,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,163,861], Mathematics:[29,309,1737],
-        Physics:[45,374,2630], Chemistry:[30,173,1219]
+        Physics:[45,385,2641], Chemistry:[30,173,1219]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -47,7 +47,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,928','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,939','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -67,7 +67,7 @@ def check_bank(page):
           const ids=sampleTestIds();
           check(ids.length===180 && new Set(ids).size===180,'paper size');
           check(ids.every(i=>!retiredSlots.has(i)),'retired slot sampled');
-          for(const groups of [baseSkills,locusSkills]){
+          for(const groups of [baseSkills,locusSkills,forceSkills]){
             for(const group of groups)check(group.filter(id=>ids.includes(slotIndex.get(id))).length<=1,'same skill repeated');
           }
           questionBank=ids.map(i=>examSlots[i]);

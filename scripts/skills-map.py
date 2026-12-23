@@ -5,6 +5,14 @@ base=Path(__file__).resolve().parents[1]/'curriculum'
 source={r['ID']:r for r in csv.DictReader((base/'objectives.csv').open())}
 content={r['ID']:r for r in csv.DictReader((base/'requirements.csv').open())}
 groups={
+'P36-O01':'01:left hand direction and reversal|01:normal field force|01:inclined wire force|01:infer flux density from slope',
+'P36-O02':'02:parallel current diagrams and reversal|02:force per length',
+'P36-O03':'03:transverse velocity and charge force|03:parallel entry',
+'P36-O04':'04:torque and commutation',
+'P36-O05':'05:soft iron relay|06:carbon microphone (content only, outside parent assessment)',
+'P36-O06':'07:compare moving iron and moving coil',
+'P36-O07':'08:parallel shunt|08:series multiplier',
+'P36-O08':'09:current sensitivity and spring constant',
 'M13-O01':'01:fixed distance from a line|01:equal distance from two points|01:bisect intersecting lines|01:circle from fixed distance|01:path length|01:accessible area|01:boundary inequalities|01:intersect two loci|01:construct a bisector|01:midway parallel',
 'M01-O01':'02:add with carries|02:subtract across a zero|02:multiply with carries|02:divide and check the quotient',
 'M01-O02':'03:expand place values|03:convert decimal integers|03:convert across two nondecimal bases|03:convert terminating fractions|03:recognise a recurring fraction',
@@ -29,4 +37,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith(('M01','M13')) else 'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith(('M01','M13','P36')) else 'review pending'])

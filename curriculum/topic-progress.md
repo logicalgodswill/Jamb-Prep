@@ -17,3 +17,9 @@ Mathematical basis for the desk review includes Euclid, Elements, Book I, circle
 ## Repeat control
 
 The screen groups 108 numerical repetition flags across these two topics. Keep useful variants accessible for practice and saved exams. In CBT sample across skills before recycling a skill. The focused number-base activity uses the same principle, with independent answer calculations for every choice set. No full mock has been certified.
+
+## P36 · Force on a current-carrying conductor · Physics p. 16
+
+Local checks cover P36-C01–09 and P36-O01–08. Fifteen skills include a content-only carbon microphone unit adjacent to electromagnets, excluded from the electromagnet objective count. Of 84 items, 64 numerical keys were computed, nine concept keys desk-reviewed and eleven newly authored applications retained as author checks. Compare the SI force and meter calculations with OpenStax University Physics Volume 2 sections 10.4, 11.3–11.5 and 12.3. In particular V = Ig(Rg + Rseries), a shunt shares the coil voltage and the magnetic force depends on the transverse component of velocity. Diagram arrows show the directions of current and force separately.
+
+The 18 similar-stem flags include parameter permutations giving identical products and repeated parallel-wire recall. CBT draws one per skill before reuse. The other 21 close series-resistance distractors now test confusion between total and added resistance, retaining saved choice ranks. Twelve compact explanations were expanded. No physical lab measurements were made.
