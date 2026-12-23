@@ -1,0 +1,167 @@
+"""Run with Python 3, Playwright and Chromium. Uses disposable local origins only."""
+import hashlib
+import json
+import os
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from shutil import which
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+def check_bank(page):
+    # d2a2cc8 slot identities, including every answer index and passage.
+    slots = page.evaluate("examSlots.slice(0,6414).map(q=>[q.subject,q.topic,q.p,q.q,q.a])")
+    snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
+    assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
+    page.evaluate("""() => {
+      const check = (ok,msg) => {if(!ok) throw Error(msg)};
+      const identity = q => JSON.stringify([q.subject,q.p,q.q,q.o.slice().sort()]);
+      const expected = {
+        English:[28,158,856], Mathematics:[29,295,1723],
+        Physics:[45,370,2626], Chemistry:[30,167,1213]
+      };
+      for(const s of SUBJECTS){
+        const lessons=[courses[s],...expandedCourses[s]];
+        const counts=[lessons.length,lessons.reduce((n,x)=>n+x.questions.length,0),
+                      practiceBank.filter(q=>q.subject===s).length];
+        check(String(counts)===String(expected[s]),s+' inventory '+counts);
+      }
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,899','bank sizes');
+      check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
+      for(const i of retiredSlots){
+        const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
+        check(copy && copy.o[copy.a]===old.o[old.a],'retired slot '+i);
+      }
+      check(practiceBank.every(q=>new Set(q.o.map(o=>o.trim())).size===4 && q.o[q.a] && q.e),'options');
+      check(examSlots[1412].o[3]==='y = 2x²','legacy key');
+      const random=Math.random, original=questionBank, sets=new Set(), texts=new Set(), gaps=new Set();
+      let seed=123;
+      Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+      try {
+        for(let j=0;j<1000;j++){
+          const ids=sampleTestIds();
+          check(ids.length===180 && new Set(ids).size===180,'paper size');
+          check(ids.every(i=>!retiredSlots.has(i)),'retired slot sampled');
+          questionBank=ids.map(i=>examSlots[i]);
+          const order=makeOrder(), paper=order.map(i=>questionBank[i]);
+          check(new Set(order).size===180 && order.length===180,'order');
+          for(const s of SUBJECTS) check(paper.filter(q=>q.subject===s).length===expectedSplit[s],'split');
+          check(paper.every(q=>q.topic!=='Approved reading text'),'novel');
+          sets.add(ids.slice(0,60).sort().join());
+          const passages=paper.filter(q=>q.p);
+          check(passages.length===15,'passage count');
+          for(const size of [5,10]){
+            const block=passages.filter(q=>(q.topic==='Cloze test')===(size===10));
+            check(block.length===size && block.every((q,i)=>q.p===block[0].p &&
+              paper.indexOf(q)===paper.indexOf(block[0])+i),'split passage');
+            if(size===10) check(block.every((q,i)=>q.q.includes('['+(i+1)+']')),'cloze order');
+            (size===10?gaps:texts).add(block[0].p);
+          }
+        }
+      } finally { Math.random=random; questionBank=original; }
+      check(sets.size===1000 && gaps.size===2 && texts.size>=7,'rotation '+[sets.size,gaps.size,texts.size]);
+    }""")
+    print('PASS baseline slots, inventory, deduplication and 1,000 seeded papers')
+
+
+def check_browser(browser, url):
+    ctx = browser.new_context(viewport={'width':360,'height':720}, has_touch=True)
+    p = ctx.new_page()
+    errors = []
+    p.on('pageerror', lambda e: errors.append(str(e)))
+    p.on('dialog', lambda d: d.accept())
+    p.set_default_timeout(10000)
+    p.goto(url)
+    p.wait_for_function("navigator.serviceWorker.controller !== null")
+    assets = p.evaluate("""async () => {
+      const cache=await caches.open('jamb350-v2.6.2');
+      return (await cache.keys()).map(r=>new URL(r.url).pathname.slice(1));
+    }""")
+    assert len(assets)==18 and all(icon['src'] in assets for icon in json.loads((ROOT/'manifest.webmanifest').read_text())['icons'])
+    ctx.set_offline(True)
+    p.close()
+    p = ctx.new_page()
+    p.set_default_timeout(5000)
+    p.on('pageerror', lambda e: errors.append(str(e)))
+    p.on('dialog', lambda d: d.accept())
+    p.goto(url)
+    assert p.evaluate("async paths => (await Promise.all(paths.map(async x=>(await fetch('./'+x)).ok))).every(Boolean)",assets)
+    check_bank(p)
+    for tab in ['learn','practice','progress','home']:
+        p.click('[data-tab='+tab+']')
+        assert p.locator('.nav-tab.active').get_attribute('data-tab') == tab
+    session = ctx.new_cdp_session(p)
+    for start,end,tab in [(300,90,'learn'),(90,300,'home')]:
+        p.wait_for_timeout(400)
+        for event,x in [('touchStart',start),('touchMove',end),('touchEnd',None)]:
+            session.send('Input.dispatchTouchEvent',dict(type=event,touchPoints=[] if x is None else [dict(x=x,y=350)]))
+        p.wait_for_function("tab=>location.hash==='#'+tab",arg=tab)
+    print('PASS cold offline launch, 18 cached assets, tabs, left/right swipe')
+    p.evaluate("""() => {
+      $('dailyGoal').value='180'; $('dailyGoal').dispatchEvent(new Event('change'));
+      document.querySelector('input[data-topic]').click();
+      startPractice(); document.querySelector('[data-pick]').click();
+      startNewRun(); document.querySelector('[data-choice]').click(); $('cbtFlag').click();
+    }""")
+    saved = p.evaluate('run')
+    assert saved['flags'][0] and saved['picks'][0] == 0
+    p.reload()
+    assert p.evaluate("data.goal===180 && Object.values(topicDone).includes(true) && Object.values(loadAnalytics().subjects)[0].total===1")
+    assert p.evaluate('startTest();run') == saved
+    assert p.evaluate("""() => {
+      for (const corrupt of [r=>r.ids[1]=r.ids[0],r=>r.flags[0]=1,
+          r=>r.order[1]=r.order[0],r=>r.picks[0]=4,r=>r.ids[0]=99999]){
+        const copy=structuredClone(run); corrupt(copy);
+        localStorage.setItem(RUN_KEY,JSON.stringify(copy));
+        if(savedRun()) return false;
+      }
+      const legacy=structuredClone(run);
+      delete legacy.bankVersion;
+      legacy.ids=Array.from({length:180},(_,i)=>i);
+      legacy.ids[60]=1412; legacy.ids[100]=2738;
+      const pos=legacy.order.indexOf(60);
+      for(const answer of [0,1,2,3,null]){
+        legacy.picks[pos]=answer;
+        localStorage.setItem(RUN_KEY,JSON.stringify(legacy));
+        const restored=savedRun();
+        if(restored.ids[100]!==2738 || restored.picks[pos]!==([0,2].includes(answer)?3:answer)) return false;
+      }
+      saveRun();
+      run.picks=run.order.map(i=>questionBank[i].a);
+      submitTest(false);
+      return cbtRecord.last400===400 && !savedRun();
+    }""")
+    p.reload()
+    assert p.evaluate('cbtRecord.last400===400')
+    assert p.evaluate('startNewRun();run.endAt=Date.now()-1000;tick();cbtRecord.last400===0 && !savedRun()')
+    with p.expect_download() as event:
+        p.evaluate('downloadBackup()')
+    backup = event.value.path().read_bytes()
+    assert json.loads(backup)['version']=='2.6.2'
+    p.evaluate("localStorage.clear()")
+    with p.expect_navigation():
+        p.set_input_files('#importProgress', {'name':'backup.json','mimeType':'application/json','buffer':backup})
+    assert p.evaluate('data.goal===180 && cbtRecord.runs===2 && Object.values(topicDone).includes(true)')
+    assert not errors, errors
+    print('PASS goal, syllabus, analytics, recovery, corrupt saves, legacy picks, scoring, timeout and backup round trip')
+    ctx.close()
+
+
+if __name__ == '__main__':
+    with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) as http:
+        threading.Thread(target=http.serve_forever,daemon=True).start()
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(executable_path=os.getenv('CHROMIUM') or which('chromium'))
+            check_browser(browser, 'http://127.0.0.1:%d/' % http.server_port)
+            browser.close()
+        http.shutdown()
