@@ -1,5 +1,13 @@
 # JAMB Prep development progress
 
+## Joint electrolysis milestone after e1dc295
+
+P39 and C11 have local evidence for all sixteen objectives. Recomputed 93 bank keys, desk-reviewed forty, retained the retired duplicate at slot 3723 outside sampling and added ten provisional cases. The silver half-cell is Ag⁺/Ag at +0.80 V. Corrected two charge labels and removed stray aluminium annotations. Specified molten media for Mg and Al deposition and removed misleading intermediate rounding. Gas excitation now distinguishes photon emission from ion production.
+
+Corrected the five-minute charge key at slot 6353. The lesson and practice key is now 600 C rather than 300 C. Identity qhokxs-1ygn6c4 and all four text-to-choice IDs persist. Active saves preserve the response, with the corrected answer used for marking. Already completed scores are not rewritten. The old checksums remain pinned after validating the specific changed option order and key. Tested each historical choice. Source, prior slots, 2000 sampled papers, offline launch, progress, interrupted update and upgrades from 0165e5e and e1dc295 passed.
+
+Cumulative 340/594 detailed objectives, two partial and 252 candidate only. 661 mapped skills, 83 groups with 4747 standalone and 60 grouped slots. Across 6968 identities, 3780 computed, 1720 desk, 451 provisional, 1017 pending (755 Physics, 262 Chemistry). Next current electricity including bridge circuits, meter resistance and potential gradients. Physical itel measurements, 2027 authority and external academic moderation remain open.
+
 ## Acids, bases and salts after 0e17717
 
 69 existing bank and four lesson-only checks. Corrected four concentration choices to the exact 0.025 or 0.125 mol/dm³. Specified indicator pH and precipitation conditions, preserved question and choice mappings and added eleven applications. Added a weak-acid curve and explicit hydrolysis balances. Source, old identities, 2000 paper selections, offline diagrams, recovery and upgrades from 0165e5e and 0e17717 passed.

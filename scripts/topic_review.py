@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from electro_check import assess as electrolysis
 from acid_check import assess as acids
 from equilibrium_check import assess as equilibrium
 from plane_solid_check import assess as geometry
@@ -27,6 +28,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (electrolysis,('Conduction of electricity through liquids and gases','Electrolysis and electrochemical cells')),
     (acids,('Acids, bases and salts',)),
     (equilibrium,('Equilibrium of forces',)),
     (geometry,('Euclidean geometry and construction','Mensuration')),

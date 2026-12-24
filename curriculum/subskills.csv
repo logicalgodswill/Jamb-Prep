@@ -639,3 +639,24 @@ C09-O12.1,C09-O12,5,C09-C05,5,titration stoichiometry,local rubric met
 C09-O12.2,C09-O12,5,C09-C04 C09-C05,5,dilution and mass concentration,local rubric met
 C09-O13.1,C09-O13,5,C09-C06,5,balance ionic hydrolysis,local rubric met
 C09-O14.1,C09-O14,5,C09-C06,5,predict salt solution pH,local rubric met
+P39-O01.1,P39-O01,17,P39-C02 P39-C03,17,mobile ions and non-electrolytes,local rubric met
+P39-O02.1,P39-O02,17,P39-C04 P39-C06,17,electrode processes and plating,local rubric met
+P39-O02.2,P39-O02,17,P39-C06,17,ammeter calibration,local rubric met
+P39-O03.1,P39-O03,17,P39-C05,17,mass and charge,local rubric met
+P39-O03.2,P39-O03,17,P39-C05,17,equal charge and chemical equivalents,local rubric met
+P39-O04.1,P39-O04,17,P39-C07 P39-C08,17,gas ionisation excitation and light,local rubric met
+P39-O05.1,P39-O05,17,P39-C09,17,discharge applications,local rubric met
+C11-O01.1,C11-O01,5,C11-C02,5,identify charge carriers,local rubric met
+C11-O02.1,C11-O02,5,C11-C02,5,Faraday amount and charge,local rubric met
+C11-O03.1,C11-O03,5,C11-C03,5,inert versus active electrodes,local rubric met
+C11-O04.1,C11-O04,5,C11-C03,5,balance electrode equations,local rubric met
+C11-O05.1,C11-O05,5,C11-C03,5,predict products,local rubric met
+C11-O06.1,C11-O06,5,C11-C04,5,concentration and competing discharge,local rubric met
+C11-O07.1,C11-O07,6,C11-C05,6,refining and plating,local rubric met
+C11-O08.1,C11-O08,6,C11-C06,6,series and spontaneity,local rubric met
+C11-O08.2,C11-O08,6,C11-C06,6,classify cells,local rubric met
+C11-O09.1,C11-O09,6,C11-C06,6,standard cell voltage,local rubric met
+C11-O10.1,C11-O10,6,C11-C05,6,industrial extraction,local rubric met
+C11-O10.2,C11-O10,6,C11-C05,6,brine products,local rubric met
+C11-O11.1,C11-O11,6,C11-C07,6,corrosion and sacrificial protection,local rubric met
+C11-O11.2,C11-O11,6,C11-C07,6,barriers and plating,local rubric met

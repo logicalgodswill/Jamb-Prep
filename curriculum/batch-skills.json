@@ -1186,5 +1186,58 @@
   ],
   "C09-O14": [
     "06:predict salt solution pH"
+  ],
+  "P39-O01": [
+    "02+03:mobile ions and non-electrolytes"
+  ],
+  "P39-O02": [
+    "04+06:electrode processes and plating",
+    "06:ammeter calibration"
+  ],
+  "P39-O03": [
+    "05:mass and charge",
+    "05:equal charge and chemical equivalents"
+  ],
+  "P39-O04": [
+    "07+08:gas ionisation excitation and light"
+  ],
+  "P39-O05": [
+    "09:discharge applications"
+  ],
+  "C11-O01": [
+    "02:identify charge carriers"
+  ],
+  "C11-O02": [
+    "02:Faraday amount and charge"
+  ],
+  "C11-O03": [
+    "03:inert versus active electrodes"
+  ],
+  "C11-O04": [
+    "03:balance electrode equations"
+  ],
+  "C11-O05": [
+    "03:predict products"
+  ],
+  "C11-O06": [
+    "04:concentration and competing discharge"
+  ],
+  "C11-O07": [
+    "05:refining and plating"
+  ],
+  "C11-O08": [
+    "06:series and spontaneity",
+    "06:classify cells"
+  ],
+  "C11-O09": [
+    "06:standard cell voltage"
+  ],
+  "C11-O10": [
+    "05:industrial extraction",
+    "05:brine products"
+  ],
+  "C11-O11": [
+    "07:corrosion and sacrificial protection",
+    "07:barriers and plating"
   ]
 }

@@ -19,52 +19,59 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def check_bank(page):
-    prior=page.evaluate('examSlots.slice(0,6515).map(q=>[q.id,q.choices,q.a])')
+    # Only the 300 C and 600 C options changed positions at slot 6353.
+    # Check the new key first, then reconstruct the pre-correction snapshots.
+    historical=page.evaluate('examSlots.slice(0,6878).map(q=>[q.id,q.choices,q.a])')
+    assert historical[6353]==['qhokxs-1ygn6c4',['c3','c0','c2','c1'],0]
+    historical[6353][1]=['c1','c0','c2','c3']
+    prior=historical[:6515]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='0fc18e85aa8e2ab54110b0f71605fcf0af261a9c11f5d36c74631712ac73c532'
-    prior=page.evaluate('examSlots.slice(0,6561).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6561]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='491ba1bd14dcd1e4e2b2f39f33d20f9460ead3cc8ab42c8096a74efacd8e9813'
-    prior=page.evaluate('examSlots.slice(0,6597).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6597]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='a9ffbb2c5c53f8c00c013d666c3d101ace6d9b00baf3dbbf2feabc677485be79'
-    prior=page.evaluate('examSlots.slice(0,6605).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6605]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='2f79186a1621e1e6fab9df6f5bff73416db1a19ff4124019b969e057acce974f'
-    prior=page.evaluate('examSlots.slice(0,6620).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6620]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='e9ec9e23c57cd373e522df5f3c6d2261e99781581985c679139d2c8b50f62111'
-    prior=page.evaluate('examSlots.slice(0,6624).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6624]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='2260a44100d1ae1cfdc36e6378b573687f00da52bb07a164756ce950ee7595b7'
-    prior=page.evaluate('examSlots.slice(0,6637).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6637]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='a6e1bbf23deeb987ed8b36fbac0c39dfc866d1440037031b784ada356cf738de'
-    prior=page.evaluate('examSlots.slice(0,6655).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6655]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='92f3c213ed6e023292370e31b0a97908d17a6c6b8a83633a872b2d3b04685863'
-    prior=page.evaluate('examSlots.slice(0,6674).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6674]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='5c79c937a123d36cc55b0ad799effdae84cecf2173802fd00409c1faaa9ef87f'
-    prior=page.evaluate('examSlots.slice(0,6694).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6694]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='0411f0648540c2408a3e990e4f7b2e51b591f4490a7d2583327acd80fd45da35'
-    prior=page.evaluate('examSlots.slice(0,6713).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6713]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='8fd7d6b218ad5f462393624da4c89b1e5c220bcc8e873c97b5163502bccb15f1'
-    prior=page.evaluate('examSlots.slice(0,6748).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6748]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='c97a572d0650b4902956384e7a5958003e2a091bbe3b8a05187ce4b0da56f416'
-    prior=page.evaluate('examSlots.slice(0,6761).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6761]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='18e2df09c7db950498669652923721e89da65d04a050a120fca7e03e3d8ffa08'
-    prior=page.evaluate('examSlots.slice(0,6792).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6792]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='09325bdc346ff9e79846139e71c103f10133096f1b5364e861ef662878bc4c1d'
-    prior=page.evaluate('examSlots.slice(0,6807).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6807]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='fb378a08e6ccad1c5b86782c83216660510d8e1405372d6feb419c7efd158694'
-    prior=page.evaluate('examSlots.slice(0,6812).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6812]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d9ea7f306d9877a894dd13c094daab49a7bd52828d8ea20dd2984ef87e5cbb4b'
-    prior=page.evaluate('examSlots.slice(0,6820).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6820]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='c44a886ee7df8de4c7b8563bab554fac287d662b381ea2b2ecf32900dec1e8fa'
-    prior=page.evaluate('examSlots.slice(0,6836).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6836]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='de3fb1c204a8fc1af362be47d0392d5256d2a5e071fa16e0fc8aa5b4ce9e8aba'
-    prior=page.evaluate('examSlots.slice(0,6842).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6842]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='4b8444af9b78ee9f7a23ca42804666679cd56deebd729046d021c54b1446b9a5'
-    prior=page.evaluate('examSlots.slice(0,6861).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6861]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='40d309ef8728b3b7a8aab9ef82a6594e3ac382c009ad512915b50c8612d6b50c'
-    prior=page.evaluate('examSlots.slice(0,6867).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6867]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='54d9a277ca775d8a64de51fc57b74cb49ae28930842a08e54237eff9c1f78d46'
-    original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
+    prior=historical[:6878]
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='528874cacb1e30920a3d9ecdcbd47c6930b385b93c7ae9383f6400d7b83815bf'
+    original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
-    frozen = page.evaluate('examSlots.slice(0,6443).map(q=>[q.id,q.choices,q.a])')
+    frozen = historical[:6443]
     assert hashlib.sha256(json.dumps(frozen,separators=(',',':')).encode()).hexdigest() == '6be11e5623c02511b4f9f736a198e7c802c5fd56e84131dca1c5a096aa013840'
     # d2a2cc8 slot identities, including every answer index and passage.
     slots = page.evaluate('''legacySlots.slice(0,6414).map(code=>{
@@ -75,6 +82,8 @@ def check_bank(page):
     for index,(old,new) in json.loads((ROOT/'curriculum/legacy-stems.json').read_text()).items():
         assert slots[int(index)][3]==new
         slots[int(index)][3]=old
+    assert slots[6353][4]==3
+    slots[6353][4]=0
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
     assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
     page.evaluate("""() => {
@@ -87,7 +96,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,502,2758], Chemistry:[30,282,1328]
+        Physics:[45,506,2762], Chemistry:[30,288,1334]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -95,7 +104,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1352','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1362','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -138,6 +147,24 @@ def check_bank(page):
       for(const [name,groups] of Object.entries(reviewedGroups)){
         const actual=reviewedRound('All',name);
         check(actual.length===Object.keys(groups).length && actual.every(q=>q.topic===name),'review scope '+name);
+      }
+      // Preserve the actual response in unsubmitted papers, including
+      // non-key picks. Completed results remain unchanged in storage.
+      {
+        const ids=sampleTestIds().filter(i=>i!==6353);
+        if(ids.length===180)ids.splice(140,1);
+        ids.splice(140,0,6353);
+        const order=ids.map((_,i)=>179-i);
+        const item=examSlots[6353];
+        check(item.o[item.a]==='600 C','charge key');
+        for(const [oldPick,answer] of ['300 C','10 C','60 C','600 C'].entries()){
+          const picks=Array(180).fill(null);
+          picks[39]=item.o.indexOf(answer);
+          const save=encodeRun({ids,order,picks,pos:39,flags:Array(180).fill(false),endAt:Date.now()+50000},examSlots);
+          check(save.picks[39]===['c1','c0','c2','c3'][oldPick],'charge choice ID');
+          const restored=decodeRun(save,examSlots,slotIndex);
+          check(item.o[restored.picks[39]]===answer,'charge answer retained');
+        }
       }
       // The old cubic had three roots among the choices. The grouping
       // exercise offered an equivalent intermediate factorisation.
