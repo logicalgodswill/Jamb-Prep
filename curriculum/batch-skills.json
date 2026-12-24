@@ -1525,5 +1525,25 @@
   ],
   "P31-O06": [
     "07:energy and energy changes"
+  ],
+  "P30-O01": [
+    "02:charge signs and quantisation",
+    "03:friction contact and induction"
+  ],
+  "P30-O02": [
+    "04:detect and test charge"
+  ],
+  "P30-O03": [
+    "05:force direction and inverse square"
+  ],
+  "P30-O04": [
+    "05+06:force per charge and field gradient",
+    "06:potential and energy"
+  ],
+  "P30-O05": [
+    "05:superpose charge fields"
+  ],
+  "P30-O06": [
+    "07:surface distribution and lightning protection"
   ]
 }

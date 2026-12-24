@@ -778,3 +778,11 @@ P31-O04.2,P31-O04,14,P31-C05,14,permittivity,local rubric met
 P31-O05.1,P31-O05,14,P31-C06,14,series combinations,local rubric met
 P31-O05.2,P31-O05,14,P31-C06,14,parallel and mixed arrangements,local rubric met
 P31-O06.1,P31-O06,14,P31-C07,14,energy and energy changes,local rubric met
+P30-O01.1,P30-O01,13,P30-C02,13,charge signs and quantisation,local rubric met
+P30-O01.2,P30-O01,13,P30-C03,13,friction contact and induction,local rubric met
+P30-O02.1,P30-O02,13,P30-C04,13,detect and test charge,local rubric met
+P30-O03.1,P30-O03,13,P30-C05,13,force direction and inverse square,local rubric met
+P30-O04.1,P30-O04,13,P30-C05 P30-C06,13,force per charge and field gradient,local rubric met
+P30-O04.2,P30-O04,13,P30-C06,13,potential and energy,local rubric met
+P30-O05.1,P30-O05,13,P30-C05,13,superpose charge fields,local rubric met
+P30-O06.1,P30-O06,14,P30-C07,14,surface distribution and lightning protection,local rubric met

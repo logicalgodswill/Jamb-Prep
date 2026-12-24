@@ -15,6 +15,10 @@
     "The teacher suggested that the student ___ the form.",
     "Use the mandative subjunctive. The teacher suggested that the student ___ the form."
   ],
+  "288": [
+    "In charging by induction, the charge acquired by the body is ___ that of the inducing charge.",
+    "An initially neutral conductor is earthed near a charged rod. Earth is removed before the rod. Its final charge has a sign ___ that of the rod."
+  ],
   "331": [
     "Increasing the concentration of a reactant in an equilibrium mixture will ___.",
     "In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___."
@@ -466,6 +470,18 @@
   "2958": [
     "The shadow of an object is sharper when the source of light is ___.",
     "At fixed source and screen distances, the narrowest penumbra occurs when the source is ___."
+  ],
+  "3200": [
+    "Charging by induction leaves the body with charge ___ the inducing charge.",
+    "A negative rod is brought near a neutral metal sphere. The sphere is grounded briefly, disconnected from ground and then the rod is removed. Its final charge is ___ the inducing charge in sign."
+  ],
+  "3201": [
+    "Lightning conductors work because charge concentrates and leaks away at ___.",
+    "On the exposed surface of an irregular charged metal conductor, the highest surface charge density is usually found at ___."
+  ],
+  "3213": [
+    "A force of 6 N acts on a charge of 2 C placed in an electric field. Find the field intensity.",
+    "A charge of magnitude 2 C experiences a force of 6 N opposite to the field. Find the field magnitude."
   ],
   "3262": [
     "Inserting a dielectric between the plates of a capacitor ___ its capacitance.",
@@ -2282,6 +2298,18 @@
   "6096": [
     "Which is a luminous object?",
     "If incident visible light were blocked, which would still emit intense visible light of its own?"
+  ],
+  "6146": [
+    "Distance between two charges tripled. The force becomes ___.",
+    "At three times the original distance from an isolated point charge, the electric field becomes what fraction of its initial strength?"
+  ],
+  "6147": [
+    "Work to move 5 C through 20 V ___.",
+    "A positive 5 C charge moves from potential 10 V to 30 V. Its increase in potential energy is ___."
+  ],
+  "6148": [
+    "If the distance between two point charges is doubled, the electrostatic force becomes ___.",
+    "Each point charge doubles while their separation quadruples. Relative to the original force, the new magnitude is ___."
   ],
   "6156": [
     "2 μF and 3 μF in parallel give ___.",

@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Electrostatics after d082f46
+
+Hosted 51658024574 passed for capacitors. P30-O01–06 pages 13–14. Checked 68 calculations, including existing Coulomb, work and plate families, and five conceptual keys. Clarified grounding order, negative test charges, force scaling and lightning protection. Replaced the implication that point leakage alone protects buildings. Added field patterns and five provisional applications.
+
+Local identity, 2,000 papers, storage, offline cache and upgrade checks passed including d082f46. Cumulative 430/594 locally supported, two partial and 162 candidates. 787 local skills, 94 groups. 5466 standalone reviewed slots and 60 grouped passage slots. Of 7040 unique identities, 4003 arithmetic, 1958 desk, 523 author-only and 556 pending (453 Physics and 103 Chemistry). From be58705 this is 68 more locally supported objectives, 304 fewer pending and 56 new provisional questions. No external moderation or device validation implied. Next P37 electromagnetic induction, starting with the 45 outstanding keys and transformer ratios. Inorganic chemistry C15 and C16 remain open.
+
 ## Capacitors after b854755
 
 Hosted 51657721087 passed for cells. P31-O01–06 review includes 70 calculations and four conceptual decisions. Replaced repeated computations with inverse series, missing parallel capacitance, charge slope, mixed network, partial discharge and combined geometry changes. Preserved keys and choice identities. Added three provisional applications plus a field and charge diagram. Explicitly distinguish fixed charge from fixed voltage.
