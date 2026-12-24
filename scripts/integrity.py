@@ -68,7 +68,9 @@ def screen(rows):
         exact[group+(' '.join(q['q'].split()),tuple(sorted(x.strip() for x in o)))].append(i)
         words=re.findall(r'\w+',q['q'].lower())
         near[group+(t,tuple(sorted(w for w in words if w not in {'a','the','is','of','an','which','what'})),o[a].lower())].append(i)
-        if re.search(r'\d',q['q']):
+        # Gap labels are addresses in a passage, not numerical variations.
+        numeric_text=re.sub(r'gap \[\d+\]', 'gap', q['q'],flags=re.I) if t=='Cloze test' else q['q']
+        if re.search(r'\d',numeric_text):
             templates[group+(t,re.sub(r'[\d₀-₉.]+','#',q['q']))].append(i)
     for groups,n,severity,label in [(exact,2,'high','exact duplicate'),(near,2,'review','similar stem and key'),(templates,8,'review','repeated numerical template')]:
         for indices in groups.values():

@@ -123,6 +123,11 @@ from desk import review
 desk=review(pool,digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
+extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
+assert len(extended)==20 and not extended.keys() & reviewed
+assert all(q['skill'] in {r['ID'] for r in read('subskills.csv')} for q in extended.values())
+write('extended-reading.csv','ID|Skill|Source|Passage words|Key|Fingerprint|Review',
+      [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'author only'] for i,q in extended.items()])
 ledger=[]
 for id,q in pool.items():
     a=q['a']
@@ -156,6 +161,7 @@ for id,q in pool.items():
         rec=reviews[id]
         detail=rec['Skill']
         status={'desk':('English' if q['subject']=='English' else q['subject'].lower())+' desk review','calculated':'calculated','authored':'new, author checked'}[rec['Method']]
+    if id in extended:status,detail='new, author checked',extended[id]['skill']
     if id in reviewed:assert status not in ('pending','new, author checked') and id in bank,id
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644
@@ -180,7 +186,9 @@ for r in read('objectives.csv')+read('general.csv'):
             if '<svg' in p:images.append(t+' / '+h)
         if words(x['example'])&vocab:examples.append(t)
     for id,q in pool.items():
-        if id in direct:
+        if id in extended:
+            if extended[id]['skill'].startswith(key+'.'):ids.append(id)
+        elif id in direct:
             if key==direct[id]:ids.append(id)
         elif q['subject']==s and q['topic'] in scope and words(q['q'])&vocab:ids.append(id)
     status='partial candidate' if bodies or examples or ids else 'uncovered by scan'

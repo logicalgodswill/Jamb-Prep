@@ -66,7 +66,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,211,909], Mathematics:[29,375,1803],
+        English:[28,231,929], Mathematics:[29,375,1803],
         Physics:[45,455,2711], Chemistry:[30,252,1298]
       };
       for(const s of SUBJECTS){
@@ -75,7 +75,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1202','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1222','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -88,6 +88,18 @@ def check_bank(page):
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
       check(readingBlocks.length===9 && readingBlocks.flat().length===55,'complete reviewed blocks');
+      document.getElementById('extendedReading').click();
+      const longSet=extendedRound();
+      check(longSet.length===20 && new Set(longSet.map(q=>q.p)).size===3,'three reading texts');
+      for(let i=0;i<20;i++){
+        const q=longSet[i], words=q.p.split(' ').length;
+        check(q===practiceItems[i] && !reviewedSlots.has(slotIndex.get(q.id)),'provisional reading order');
+        check(words>=180 && words<=220 && q.p===longSet[i<5?0:i<10?5:10].p,'reading length and grouping');
+        if(i>=10)check(document.querySelector('#practiceArea mark')?.textContent==='['+(i-9)+']','gap focus');
+        practiceIndex++;drawPractice();
+      }
+      document.getElementById('restartPractice').click();
+      check(practiceItems[0]===longSet[0] && practiceIndex===0,'restart three passages');
       document.getElementById('readingPractice').click();
       const passageOrder=practiceItems.map(q=>q.id).join();
       for(let n=0;n<15;n++){
@@ -155,7 +167,7 @@ def check_bank(page):
         }
         check(checkedPapers.size===1000,'checked rotation');
       } finally { Math.random=random; questionBank=original; }
-      check(sets.size===1000 && gaps.size===2 && texts.size>=8,'rotation '+[sets.size,gaps.size,texts.size]);
+      check(sets.size===1000 && gaps.size===3 && texts.size>=8,'rotation '+[sets.size,gaps.size,texts.size]);
     }""")
     print('PASS baseline slots, inventory, deduplication and 1,000 seeded papers per pool')
 

@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Three-passage drill after 9d99dbf
+
+Hosted run 51535344367 passed. The offline provisional reading control now serves three complete texts in order. The ferry narrative has 197 whitespace-separated words, the municipal compost argument 209 and the community radio cloze 205 including ten numbered gaps. Five narrative, five argument and ten cloze questions carry E01 mappings in extended-reading.csv. All twenty are new author checks. The new drill addresses E01-C06 length and variety. It is not a completed E01 objective or a new mock blueprint. Individual blocks can also appear in ordinary practice and provisional mocks. No new items enter the reviewed pool. The two-block adapted CBT layout remains in place. The audit ignores cloze gap labels when looking for numerical templates.
+
+Local source and identity checks, both sets of 1,000 sampled papers, ordered reading, gap highlighting, restart, offline recovery from 37fb849 and 9d99dbf and failed-install recovery passed. Totals are 6,828 identities including 6,741 in practice, 3,043 calculated keys, 1,347 desk checks, 311 author-only and 2,127 pending. Topic acceptance remains 60. Coverage stays at 201 full, six partial, 387 provisional, with 435 of 455 mapped skills locally accepted. The 2027 syllabus year, physical device performance, independent moderation and full mock representativeness remain open.
+
+Next, work through the 75 pending English records against E01 and the introductory lessons. Check passage evidence and distractors, add references and phrase-function applications where missing and keep the new reading drill out of the reviewed pool pending separate review. Then continue M03, P04 and C02.
 ## Proportional reasoning and gas laws after 51d6391
 
 Hosted CI 51534609063 passed. Cumulative evidence now covers 60 locally accepted topics and 201/594 full detailed objectives, six partially reviewed and 387 provisional candidates. Of 455 defined subskills 435 meet the local rubric. This fraction is not whole-curriculum coverage. There are 6,808 distinct identities. 3,043 have computational key checks, 1,347 desk reviews, 291 author checks only and 2,127 pending. Topic practice has 3,519 checked records plus 55 separate passage records. CBT filters this set further. Neither the full bank nor the checked sampler is externally moderated.
