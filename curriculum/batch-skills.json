@@ -1068,5 +1068,43 @@
   ],
   "C07-O08": [
     "05:classify everyday dispersions"
+  ],
+  "M11-O01": [
+    "02:adjacent and opposite angles",
+    "02:parallel lines and transversal"
+  ],
+  "M11-O02": [
+    "03:triangle angle sums",
+    "03:quadrilateral properties",
+    "03:polygon sums exterior turns and diagonals"
+  ],
+  "M11-O03": [
+    "04:central and inscribed angles",
+    "04:cyclic quadrilaterals",
+    "04:intersecting chords",
+    "04:tangent angles"
+  ],
+  "M11-O04": [
+    "05:construct a perpendicular bisector",
+    "05:construct and bisect standard angles"
+  ],
+  "M12-O01": [
+    "02:plane figures",
+    "02:composite area and perimeter"
+  ],
+  "M12-O02": [
+    "03:arc length",
+    "04:sector area and boundary",
+    "03+04:chords and segments"
+  ],
+  "M12-O03": [
+    "05:cuboid faces and prism volume",
+    "05:round solids",
+    "05:pyramid volume and surface",
+    "05:composite solids"
+  ],
+  "M12-O04": [
+    "06+07:great circle and meridian",
+    "06+07:distance along a parallel"
   ]
 }

@@ -12,6 +12,17 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qo5q9xf-16i0zjb','q1biqjx-1dwho8n'],
+  ['q13azmdo-1k43ga0','q168ffp3-15z9pup'],
+  ['qhh5esw-15xccbi','q8l0ep-afeed7'],
+  ['q1llmmhh-1lnard5','q1drz01w-1czd9z0'],
+  ['qmjo09l-e9bdl3','qgz90cq-1n017ve'],
+  ['q3a7xfo-jxi374','q1ngulqk-xfp4q'],
+  ['q1wfe8gv-1qw109p','q1vpi9c3-qzuos5'],
+  ['qtjwk3s-hmx7fu','q1j1u2jb-8g2kwl'],
+  ['q1j06vmy-a8on78','qwci5t9-e04lsb'],
+  ['q1fwxjmf-18kmbel','qgqu2b8-16lyq4e'],
+  ['qh9a8ur-1cee7gr','q13dwe8i-t1hdy0'],
   ['qj2us72-q6ttpc','qyq80nr-3hq4p1'],
   ['qg2lr1u-1ski74','q19pwhgb-1ehewc9'],
   ['q114vpv2-1n647ro','qokqm3f-1hceosf'],
@@ -780,6 +791,14 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['q1biqjx-1dwho8n','1023'],
+  ['q168ffp3-15z9pup','1230'],
+  ['q8l0ep-afeed7','1023'],
+  ['q1drz01w-1czd9z0','1230'],
+  ['q1ngulqk-xfp4q','1203'],
+  ['q1vpi9c3-qzuos5','1230'],
+  ['qgqu2b8-16lyq4e','1230'],
+  ['q13dwe8i-t1hdy0','1230'],
   ['qyq80nr-3hq4p1','1023'],
   ['q18vulqk-uuamdq','2301'],
   ['q172z7ya-18u8wy8','3102'],

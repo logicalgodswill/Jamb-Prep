@@ -80,10 +80,10 @@ qj5feds-9puwv0,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O03.1
 q1iejpvm-7k65u4,Mathematics,Binary operations,True,calculated,M09-O02.1,A binary operation * is defined on the real numbers by a * b = a + b − ab. Find its identity element.,0
 q1bbyt23-92hxt9,Mathematics,Matrices and determinants,True,calculated,M10-O03.1,"Find the inverse of the matrix with rows (3, 1) and (5, 2).","[[2, −1], [−5, 3]]"
 qptjtp-3a5hqr,Mathematics,Matrices and determinants,True,calculated,M10-O01.3,"If A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], find AB.","[[2, 1], [4, 3]]"
-q1dvzc8j-p1kvsn,Mathematics,Euclidean geometry and construction,True,pending,,PQRS is a cyclic quadrilateral with ∠P = 78° and ∠Q = 105°. Find ∠R.,102°
-q51443v-1v22aoj,Mathematics,Euclidean geometry and construction,True,pending,,Each exterior angle of a regular polygon is 24°. How many sides has the polygon?,15
-q708dmy-l5l386,Mathematics,Mensuration,True,pending,,A sector of a circle of radius 12 cm subtends an angle of 60° at the centre. Find the length of its arc. (Take π = 22/7.),88/7 cm
-q49qg1w-149c876,Mathematics,Mensuration,True,pending,,A cone has base radius 7 cm and height 24 cm. Find its curved surface area. (Take π = 22/7.),550 cm²
+q1dvzc8j-p1kvsn,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O03.2,PQRS is a cyclic quadrilateral with ∠P = 78° and ∠Q = 105°. Find ∠R.,102°
+q51443v-1v22aoj,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O02.3,Each exterior angle of a regular polygon is 24°. How many sides has the polygon?,15
+q708dmy-l5l386,Mathematics,Mensuration,True,mathematics desk review,M12-O02.1,A sector of a circle of radius 12 cm subtends an angle of 60° at the centre. Find the length of its arc. (Take π = 22/7.),88/7 cm
+q49qg1w-149c876,Mathematics,Mensuration,True,mathematics desk review,M12-O03.2,A cone has base radius 7 cm and height 24 cm. Find its curved surface area. (Take π = 22/7.),550 cm²
 qrdyf29-12sy75b,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points A and B is ___.,the perpendicular bisector of AB
 q1dnata7-1dhfvfx,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O04.4,"Find the equation of the line through (1, 2) that is perpendicular to 2x + y = 5.",x − 2y + 3 = 0
 q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,mathematics desk review,M15-O03.1,"From a point 60 m from the base of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",20√3 m
@@ -215,8 +215,8 @@ qlx773s-vh23li,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O02.1
 q11jsoid-5m58r1,Mathematics,Binary operations,True,calculated,M09-O01.1,A binary operation is defined by a * b = 2a + b. Evaluate 3 * (2 * 1).,11
 qfrfy1a-12anfmi,Mathematics,Binary operations,True,calculated,M09-O02.2,"On the integers, a * b = a + b + 1 has identity −1. Find the inverse of 3.",−5
 q1kph5rf-45y9zl,Mathematics,Matrices and determinants,True,calculated,M10-O02.1,"If the determinant of the matrix with rows (x, 2) and (3, 4) is 2, find x.",2
-qy9ppi6-1cnoibg,Mathematics,Euclidean geometry and construction,True,pending,,"The interior angles of a pentagon are x, 2x, 3x, 100° and 110°. Find x.",55°
-qfblngf-17hzuxp,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 7 cm and height 10 cm. (π = 22/7),"1,540 cm³"
+qy9ppi6-1cnoibg,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O02.3,"The interior angles of a pentagon are x, 2x, 3x, 100° and 110°. Find x.",55°
+qfblngf-17hzuxp,Mathematics,Mensuration,True,mathematics desk review,M12-O03.2,Find the volume of a cylinder of radius 7 cm and height 10 cm. (π = 22/7),"1,540 cm³"
 q17rpked-l5esqz,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of a point that is 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
 qewy2bg-ioyajg,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two intersecting lines is ___.,the pair of angle bisectors
 q72ztou-bn1s16,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.1,"Find the midpoint of (−2, 5) and (6, −1).","(2, 2)"
@@ -946,126 +946,126 @@ qa6zaj4-ioqhzo,Mathematics,Matrices and determinants,True,calculated,M10-O01.3,"
 q1ku0k5l-1twcy6f,Mathematics,Matrices and determinants,True,calculated,M10-O01.2,"Given A = [[2, 1], [3, 4]] and B = [[5, 1], [6, 1]], find A + B.","[[7, 2], [9, 5]]"
 qgu57im-t3yvcy,Mathematics,Matrices and determinants,True,calculated,M10-O02.2,"Find the determinant of the 3 × 3 matrix with rows (3, 2, 1), (0, 1, 0), (1, 3, 2).",5
 qckzeob-1oxaa2r,Mathematics,Matrices and determinants,True,calculated,M10-O02.1,"Find the determinant of the matrix [[1, 4], [4, 3]].",−13
-q1qe0o4c-7vyopu,Mathematics,Euclidean geometry and construction,True,pending,,Find the sum of the interior angles of a polygon with 12 sides.,1800°
-q1tkc2tg-zz39sk,Mathematics,Euclidean geometry and construction,True,pending,,Find each interior angle of a regular polygon with 15 sides.,156°
-qcgt6zk-wu5h54,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 24°. How many sides has it?,15
-q17wac1e-zmq6zi,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 9 sides?,27
-qrj365l-61ssh5,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 35° and 57°. Find the third angle.,88°
-qv6l4nc-1xf3yuy,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 158°. Find the angle at the circumference subtended by the same arc.,79°
-q1biqjx-1dwho8n,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 115°. The opposite angle is ___.,65°
-qgz6rq8-1ajdpcs,Mathematics,Euclidean geometry and construction,True,pending,,"Angles on a straight line are x, 2x and 3x. Find x.",30°
-q6f0aad-5qkp77,Mathematics,Euclidean geometry and construction,True,pending,,In an isosceles triangle the two equal angles are each 73°. Find the third angle.,34°
-q11luvoq-17m0fv0,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 66° and B = 44°, the exterior angle at C is ___.",110°
-q1qki89h-khvpyh,Mathematics,Euclidean geometry and construction,True,pending,,Find the sum of the interior angles of a polygon with 5 sides.,540°
-q1s58tmo-47uu50,Mathematics,Euclidean geometry and construction,True,pending,,Find each interior angle of a regular polygon with 10 sides.,144°
-qga2r1n-jvzpd3,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 40°. How many sides has it?,9
-qrj6xtq-1s8j828,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 68° and 43°. Find the third angle.,69°
-qkivw6y-5r9bjw,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 122°. Find the angle at the circumference subtended by the same arc.,61°
-q1fuwkok-1i5vteu,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 57°. The opposite angle is ___.,123°
-q168ffp3-15z9pup,Mathematics,Euclidean geometry and construction,True,pending,,In an isosceles triangle the two equal angles are each 60°. Find the third angle.,60°
-q1vt3q3g-u5zjj8,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 42° and B = 49°, the exterior angle at C is ___.",91°
-q4j92j5-1cmi6ot,Mathematics,Euclidean geometry and construction,True,pending,,Find the sum of the interior angles of a polygon with 14 sides.,2160°
-qld4cg2-107i2q0,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 36°. How many sides has it?,10
-qemu39g-s8xqn8,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 15 sides?,90
-qomj1nq-1pub3ee,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 35° and 69°. Find the third angle.,76°
-qj27d-1xmzumd,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 198°. Find the angle at the circumference subtended by the same arc.,99°
-q8l0ep-afeed7,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 97°. The opposite angle is ___.,83°
-q8xjx7j-1uts6vx,Mathematics,Euclidean geometry and construction,True,pending,,In an isosceles triangle the two equal angles are each 79°. Find the third angle.,22°
-q1k3pduh-adu58h,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 68° and B = 45°, the exterior angle at C is ___.",113°
-q1rur3a1-1pu57mp,Mathematics,Euclidean geometry and construction,True,pending,,Find the sum of the interior angles of a polygon with 11 sides.,1620°
-q1eouog9-68llyf,Mathematics,Euclidean geometry and construction,True,pending,,Find each interior angle of a regular polygon with 8 sides.,135°
-q1et0i0j-7r6rur,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 10°. How many sides has it?,36
-qcfk9su-1bse6y8,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 13 sides?,65
-qdf5e62-1rd4n4g,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 80° and 34°. Find the third angle.,66°
-q113im10-6bvd12,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 80°. Find the angle at the circumference subtended by the same arc.,40°
-q184tyze-19qb7ac,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 59°. The opposite angle is ___.,121°
-q1we8wok-vx9y5y,Mathematics,Euclidean geometry and construction,True,pending,,In an isosceles triangle the two equal angles are each 35°. Find the third angle.,110°
-q93c9pc-1r2kr0q,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 48° and B = 83°, the exterior angle at C is ___.",131°
-qrzi3jw-9xjd0m,Mathematics,Euclidean geometry and construction,True,pending,,Find the sum of the interior angles of a polygon with 13 sides.,1980°
-q18cz87i-17m62eo,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 30°. How many sides has it?,12
-q142svzc-1st6xa6,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 14 sides?,77
-qc42skv-pygb1t,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 49° and 55°. Find the third angle.,76°
-q1ovqels-10sdgce,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 144°. Find the angle at the circumference subtended by the same arc.,72°
-qajn58p-a4c2wd,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 79°. The opposite angle is ___.,101°
-q17n2clp-1a2k48p,Mathematics,Euclidean geometry and construction,True,pending,,In an isosceles triangle the two equal angles are each 39°. Find the third angle.,102°
-q1kx5bdz-kyjfop,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 60° and B = 73°, the exterior angle at C is ___.",133°
-q1mr88g4-mcr6u0,Mathematics,Euclidean geometry and construction,True,pending,,Find each interior angle of a regular polygon with 18 sides.,160°
-q1sdzgbn-hkqm3x,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 60°. How many sides has it?,6
-qu1rqud-1e0gu8z,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 16 sides?,104
-q19u137-1h9b8uz,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 39° and 70°. Find the third angle.,71°
-qx8v3v0-16b72u0,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 102°. Find the angle at the circumference subtended by the same arc.,51°
-q1ql75h9-1ygl1af,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 62°. The opposite angle is ___.,118°
-q11z463i-50tcj2,Mathematics,Euclidean geometry and construction,True,pending,,In an isosceles triangle the two equal angles are each 44°. Find the third angle.,92°
-q4afl0t-1qbyh5r,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 75° and B = 71°, the exterior angle at C is ___.",146°
-qgqncop-1trverx,Mathematics,Euclidean geometry and construction,True,pending,,The exterior angle of a regular polygon is 12°. How many sides has it?,30
-q1csgszq-vfddxk,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 10 sides?,35
-q1d9egai-1sbbufs,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 56° and 71°. Find the third angle.,53°
-q96sp1k-1nku0ic,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre of a circle is 88°. Find the angle at the circumference subtended by the same arc.,44°
-q1ek49ps-10wdqr2,Mathematics,Euclidean geometry and construction,True,pending,,One angle of a cyclic quadrilateral is 69°. The opposite angle is ___.,111°
-q1b7ckbu-urbtim,Mathematics,Euclidean geometry and construction,True,pending,,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 43° and B = 43°, the exterior angle at C is ___.",86°
-ql3tlmr-1k515fd,Mathematics,Euclidean geometry and construction,True,pending,,Find the sum of the interior angles of a polygon with 9 sides.,1260°
-qfw7abz-1vktyrz,Mathematics,Euclidean geometry and construction,True,pending,,How many diagonals has a polygon with 5 sides?,5
-qw8etg1-826073,Mathematics,Euclidean geometry and construction,True,pending,,Two angles of a triangle are 46° and 61°. Find the third angle.,73°
-q15ghxxf-1f576ll,Mathematics,Mensuration,True,pending,,Find the area of a circle of radius 7 cm. (π = 22/7),154 cm²
-q1brutsm-1swfvtg,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 7 cm that subtends 90° at the centre. (π = 22/7),11 cm
-qjla2n9-k4fhun,Mathematics,Mensuration,True,pending,,Find the area of a sector of radius 7 cm and angle 90°. (π = 22/7),38.5 cm²
-qq8zrqp-1aovb8v,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 21 cm and height 8 cm. (π = 22/7),11088 cm³
-q1p6ngsd-phl00h,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 9 cm and height 20 cm, in terms of π.",540π cm³
-q1drz01w-1czd9z0,Mathematics,Mensuration,True,pending,,"Find the volume of a sphere of radius 3 cm, in terms of π.",36π cm³
-qzreaau-1qcnq0a,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 15 cm and 13 cm and height 4 cm.,56 cm²
-qhv22uj-6ayp4r,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 11 cm by 9 cm by 9 cm.,558 cm²
-q1wkos7d-170cl8r,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 17 cm and height 12 cm.,102 cm²
-q2ynp3c-gt12b0,Mathematics,Mensuration,True,pending,,Find the area of a circle of radius 28 cm. (π = 22/7),2464 cm²
-qrfzbnw-1gdhmso,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 21 cm that subtends 45° at the centre. (π = 22/7),16.5 cm
-qgz90cq-1n017ve,Mathematics,Mensuration,True,pending,,Find the area of a sector of radius 14 cm and angle 180°. (π = 22/7),308 cm²
-q8ogkxq-w3fp4c,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 7 cm and height 13 cm. (π = 22/7),2002 cm³
-q1ngulqk-xfp4q,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 3 cm and height 4 cm, in terms of π.",12π cm³
-qb6bvhk-r3cyd6,Mathematics,Mensuration,True,pending,,"Find the volume of a sphere of radius 9 cm, in terms of π.",972π cm³
-q1lpda30-9fymso,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 11 cm and 8 cm and height 10 cm.,95 cm²
-q1vpi9c3-qzuos5,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 6 cm by 6 cm by 6 cm.,216 cm²
-q13kp3um-oamtbq,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 18 cm and height 11 cm.,99 cm²
-qnew2qz-k6u9qb,Mathematics,Mensuration,True,pending,,Find the area of a circle of radius 14 cm. (π = 22/7),616 cm²
-q1o301j4-1hdh87k,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 28 cm that subtends 270° at the centre. (π = 22/7),132 cm
-q2alz8m-mv7tqu,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 21 cm and height 11 cm. (π = 22/7),15246 cm³
-q14n22kj-1jkagrf,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 12 cm and height 16 cm, in terms of π.",768π cm³
-q8tdrev-10ag3af,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 11 cm and 13 cm and height 3 cm.,36 cm²
-q1yl5fn8-roqb1c,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 10 cm by 11 cm by 7 cm.,514 cm²
-ql7ciz8-1gs8l8c,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 4 cm and height 7 cm.,14 cm²
-q1skvf2s-1ifkgmy,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 28 cm that subtends 45° at the centre. (π = 22/7),22 cm
-q12ui34u-vb04cu,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 9 cm and height 12 cm, in terms of π.",324π cm³
-q8h10ci-1f1fby8,Mathematics,Mensuration,True,pending,,"Find the volume of a sphere of radius 6 cm, in terms of π.",288π cm³
-qkavwwj-1uqfoex,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 5 cm and 8 cm and height 4 cm.,26 cm²
-qxz3h0l-2jlcop,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 13 cm by 4 cm by 3 cm.,206 cm²
-q476xbo-19yjase,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 8 cm and height 9 cm.,36 cm²
-q13bd18m-159f6bu,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 21 cm that subtends 90° at the centre. (π = 22/7),33 cm
-qbvy71g-1sdgrn6,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 21 cm and height 10 cm. (π = 22/7),13860 cm³
-q1j1u2jb-8g2kwl,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 3 cm and height 20 cm, in terms of π.",60π cm³
-q1y4b2nf-8ij82v,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 8 cm and 13 cm and height 5 cm.,52.5 cm²
-qjahlzu-1o93ej6,Mathematics,Mensuration,True,pending,,A cone has base radius 14 cm and height 48 cm. Find its curved surface area. (π = 22/7),2200 cm²
-q1awp30e-dtposk,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 6 cm by 7 cm by 5 cm.,214 cm²
-qw9bdri-1wqebfg,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 12 cm and height 16 cm.,96 cm²
-qwci5t9-e04lsb,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 7 cm that subtends 180° at the centre. (π = 22/7),22 cm
-q1xsro9c-481fcu,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 7 cm and height 9 cm. (π = 22/7),1386 cm³
-qgqu2b8-16lyq4e,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 3 cm and height 16 cm, in terms of π.",48π cm³
-q6lku1j-1n4d2ov,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 6 cm and 11 cm and height 11 cm.,93.5 cm²
-qhw5bwq-1j2ae9a,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 14 cm by 10 cm by 4 cm.,472 cm²
-qc5vycc-dmcid8,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 16 cm and height 10 cm.,80 cm²
-q1x359d1-1hpccn1,Mathematics,Mensuration,True,pending,,Find the area of a circle of radius 35 cm. (π = 22/7),3850 cm²
-q18n0mq-1cs859g,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 21 cm that subtends 30° at the centre. (π = 22/7),11 cm
-q1wh0ghi-88relg,Mathematics,Mensuration,True,pending,,Find the area of a sector of radius 14 cm and angle 45°. (π = 22/7),77 cm²
-qkiihxm-kil8ru,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 21 cm and height 9 cm. (π = 22/7),12474 cm³
-q1s14xvv-18hjs7x,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 4 cm and 17 cm and height 12 cm.,126 cm²
-qwe966p-1mpyhsn,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 12 cm by 5 cm by 8 cm.,392 cm²
-q1ch0aql-1rc8kwf,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 19 cm and height 6 cm.,57 cm²
-q1d43p2x-cwrbq7,Mathematics,Mensuration,True,pending,,Find the length of an arc of a circle of radius 21 cm that subtends 60° at the centre. (π = 22/7),22 cm
-q13dwe8i-t1hdy0,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 7 cm and height 3 cm. (π = 22/7),462 cm³
-q1oaufvr-1orxxvx,Mathematics,Mensuration,True,pending,,"Find the volume of a cone of radius 12 cm and height 12 cm, in terms of π.",576π cm³
-qhgn89s-14mjfjc,Mathematics,Mensuration,True,pending,,"Find the volume of a sphere of radius 12 cm, in terms of π.",2304π cm³
-q1ojtbrz-k3e0ux,Mathematics,Mensuration,True,pending,,Find the area of a trapezium with parallel sides 4 cm and 18 cm and height 5 cm.,55 cm²
-q1n1gjqz-12p62ql,Mathematics,Mensuration,True,pending,,Find the total surface area of a cuboid 12 cm by 9 cm by 4 cm.,384 cm²
-q1s9065-ocmv0r,Mathematics,Mensuration,True,pending,,Find the area of a triangle with base 14 cm and height 6 cm.,42 cm²
-q16r5hsm-1mnqnmy,Mathematics,Mensuration,True,pending,,Find the area of a circle of radius 21 cm. (π = 22/7),1386 cm²
-q1bj7ooh-i6ah0d,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 14 cm and height 14 cm. (π = 22/7),8624 cm³
+q1qe0o4c-7vyopu,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find the sum of the interior angles of a polygon with 12 sides.,1800°
+q1tkc2tg-zz39sk,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find each interior angle of a regular polygon with 15 sides.,156°
+qcgt6zk-wu5h54,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 24°. How many sides has it?,15
+q17wac1e-zmq6zi,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 9 sides?,27
+qrj365l-61ssh5,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 35° and 57°. Find the third angle.,88°
+qv6l4nc-1xf3yuy,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 158°. Find the angle at the circumference subtended by the same arc.,79°
+q1biqjx-1dwho8n,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 115°. The opposite angle is ___.,65°
+qgz6rq8-1ajdpcs,Mathematics,Euclidean geometry and construction,True,calculated,M11-O01.1,"Angles on a straight line are x, 2x and 3x. Find x.",30°
+q6f0aad-5qkp77,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,In an isosceles triangle the two equal angles are each 73°. Find the third angle.,34°
+q11luvoq-17m0fv0,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 66° and B = 44°, the exterior angle at C is ___.",110°
+q1qki89h-khvpyh,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find the sum of the interior angles of a polygon with 5 sides.,540°
+q1s58tmo-47uu50,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find each interior angle of a regular polygon with 10 sides.,144°
+qga2r1n-jvzpd3,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 40°. How many sides has it?,9
+qrj6xtq-1s8j828,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 68° and 43°. Find the third angle.,69°
+qkivw6y-5r9bjw,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 122°. Find the angle at the circumference subtended by the same arc.,61°
+q1fuwkok-1i5vteu,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 57°. The opposite angle is ___.,123°
+q168ffp3-15z9pup,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,In an isosceles triangle the two equal angles are each 60°. Find the third angle.,60°
+q1vt3q3g-u5zjj8,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 42° and B = 49°, the exterior angle at C is ___.",91°
+q4j92j5-1cmi6ot,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find the sum of the interior angles of a polygon with 14 sides.,2160°
+qld4cg2-107i2q0,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 36°. How many sides has it?,10
+qemu39g-s8xqn8,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 15 sides?,90
+qomj1nq-1pub3ee,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 35° and 69°. Find the third angle.,76°
+qj27d-1xmzumd,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 198°. Find the angle at the circumference subtended by the same arc.,99°
+q8l0ep-afeed7,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 97°. The opposite angle is ___.,83°
+q8xjx7j-1uts6vx,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,In an isosceles triangle the two equal angles are each 79°. Find the third angle.,22°
+q1k3pduh-adu58h,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 68° and B = 45°, the exterior angle at C is ___.",113°
+q1rur3a1-1pu57mp,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find the sum of the interior angles of a polygon with 11 sides.,1620°
+q1eouog9-68llyf,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find each interior angle of a regular polygon with 8 sides.,135°
+q1et0i0j-7r6rur,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 10°. How many sides has it?,36
+qcfk9su-1bse6y8,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 13 sides?,65
+qdf5e62-1rd4n4g,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 80° and 34°. Find the third angle.,66°
+q113im10-6bvd12,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 80°. Find the angle at the circumference subtended by the same arc.,40°
+q184tyze-19qb7ac,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 59°. The opposite angle is ___.,121°
+q1we8wok-vx9y5y,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,In an isosceles triangle the two equal angles are each 35°. Find the third angle.,110°
+q93c9pc-1r2kr0q,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 48° and B = 83°, the exterior angle at C is ___.",131°
+qrzi3jw-9xjd0m,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find the sum of the interior angles of a polygon with 13 sides.,1980°
+q18cz87i-17m62eo,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 30°. How many sides has it?,12
+q142svzc-1st6xa6,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 14 sides?,77
+qc42skv-pygb1t,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 49° and 55°. Find the third angle.,76°
+q1ovqels-10sdgce,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 144°. Find the angle at the circumference subtended by the same arc.,72°
+qajn58p-a4c2wd,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 79°. The opposite angle is ___.,101°
+q17n2clp-1a2k48p,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,In an isosceles triangle the two equal angles are each 39°. Find the third angle.,102°
+q1kx5bdz-kyjfop,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 60° and B = 73°, the exterior angle at C is ___.",133°
+q1mr88g4-mcr6u0,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find each interior angle of a regular polygon with 18 sides.,160°
+q1sdzgbn-hkqm3x,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 60°. How many sides has it?,6
+qu1rqud-1e0gu8z,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 16 sides?,104
+q19u137-1h9b8uz,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 39° and 70°. Find the third angle.,71°
+qx8v3v0-16b72u0,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 102°. Find the angle at the circumference subtended by the same arc.,51°
+q1ql75h9-1ygl1af,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 62°. The opposite angle is ___.,118°
+q11z463i-50tcj2,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,In an isosceles triangle the two equal angles are each 44°. Find the third angle.,92°
+q4afl0t-1qbyh5r,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 75° and B = 71°, the exterior angle at C is ___.",146°
+qgqncop-1trverx,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,The exterior angle of a regular polygon is 12°. How many sides has it?,30
+q1csgszq-vfddxk,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 10 sides?,35
+q1d9egai-1sbbufs,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 56° and 71°. Find the third angle.,53°
+q96sp1k-1nku0ic,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.1,An angle at the centre of a circle is 88°. Find the angle at the circumference subtended by the same arc.,44°
+q1ek49ps-10wdqr2,Mathematics,Euclidean geometry and construction,True,calculated,M11-O03.2,One angle of a cyclic quadrilateral is 69°. The opposite angle is ___.,111°
+q1b7ckbu-urbtim,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 43° and B = 43°, the exterior angle at C is ___.",86°
+ql3tlmr-1k515fd,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,Find the sum of the interior angles of a polygon with 9 sides.,1260°
+qfw7abz-1vktyrz,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.3,How many diagonals has a polygon with 5 sides?,5
+qw8etg1-826073,Mathematics,Euclidean geometry and construction,True,calculated,M11-O02.1,Two angles of a triangle are 46° and 61°. Find the third angle.,73°
+q15ghxxf-1f576ll,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a circle of radius 7 cm. (π = 22/7),154 cm²
+q1brutsm-1swfvtg,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 7 cm that subtends 90° at the centre. (π = 22/7),11 cm
+qjla2n9-k4fhun,Mathematics,Mensuration,True,calculated,M12-O02.2,Find the area of a sector of radius 7 cm and angle 90°. (π = 22/7),38.5 cm²
+qq8zrqp-1aovb8v,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 21 cm and height 8 cm. (π = 22/7),11088 cm³
+q1p6ngsd-phl00h,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 9 cm and height 20 cm, in terms of π.",540π cm³
+q1drz01w-1czd9z0,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a sphere of radius 3 cm, in terms of π.",36π cm³
+qzreaau-1qcnq0a,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 15 cm and 13 cm and height 4 cm.,56 cm²
+qhv22uj-6ayp4r,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 11 cm by 9 cm by 9 cm.,558 cm²
+q1wkos7d-170cl8r,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 17 cm and height 12 cm.,102 cm²
+q2ynp3c-gt12b0,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a circle of radius 28 cm. (π = 22/7),2464 cm²
+qrfzbnw-1gdhmso,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 21 cm that subtends 45° at the centre. (π = 22/7),16.5 cm
+qgz90cq-1n017ve,Mathematics,Mensuration,True,calculated,M12-O02.2,Find the area of a sector of radius 14 cm and angle 180°. (π = 22/7),308 cm²
+q8ogkxq-w3fp4c,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 7 cm and height 13 cm. (π = 22/7),2002 cm³
+q1ngulqk-xfp4q,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 3 cm and height 4 cm, in terms of π.",12π cm³
+qb6bvhk-r3cyd6,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a sphere of radius 9 cm, in terms of π.",972π cm³
+q1lpda30-9fymso,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 11 cm and 8 cm and height 10 cm.,95 cm²
+q1vpi9c3-qzuos5,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 6 cm by 6 cm by 6 cm.,216 cm²
+q13kp3um-oamtbq,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 18 cm and height 11 cm.,99 cm²
+qnew2qz-k6u9qb,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a circle of radius 14 cm. (π = 22/7),616 cm²
+q1o301j4-1hdh87k,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 28 cm that subtends 270° at the centre. (π = 22/7),132 cm
+q2alz8m-mv7tqu,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 21 cm and height 11 cm. (π = 22/7),15246 cm³
+q14n22kj-1jkagrf,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 12 cm and height 16 cm, in terms of π.",768π cm³
+q8tdrev-10ag3af,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 11 cm and 13 cm and height 3 cm.,36 cm²
+q1yl5fn8-roqb1c,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 10 cm by 11 cm by 7 cm.,514 cm²
+ql7ciz8-1gs8l8c,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 4 cm and height 7 cm.,14 cm²
+q1skvf2s-1ifkgmy,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 28 cm that subtends 45° at the centre. (π = 22/7),22 cm
+q12ui34u-vb04cu,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 9 cm and height 12 cm, in terms of π.",324π cm³
+q8h10ci-1f1fby8,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a sphere of radius 6 cm, in terms of π.",288π cm³
+qkavwwj-1uqfoex,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 5 cm and 8 cm and height 4 cm.,26 cm²
+qxz3h0l-2jlcop,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 13 cm by 4 cm by 3 cm.,206 cm²
+q476xbo-19yjase,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 8 cm and height 9 cm.,36 cm²
+q13bd18m-159f6bu,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 21 cm that subtends 90° at the centre. (π = 22/7),33 cm
+qbvy71g-1sdgrn6,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 21 cm and height 10 cm. (π = 22/7),13860 cm³
+q1j1u2jb-8g2kwl,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 3 cm and height 20 cm, in terms of π.",60π cm³
+q1y4b2nf-8ij82v,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 8 cm and 13 cm and height 5 cm.,52.5 cm²
+qjahlzu-1o93ej6,Mathematics,Mensuration,True,calculated,M12-O03.2,A cone has base radius 14 cm and height 48 cm. Find its curved surface area. (π = 22/7),2200 cm²
+q1awp30e-dtposk,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 6 cm by 7 cm by 5 cm.,214 cm²
+qw9bdri-1wqebfg,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 12 cm and height 16 cm.,96 cm²
+qwci5t9-e04lsb,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 7 cm that subtends 180° at the centre. (π = 22/7),22 cm
+q1xsro9c-481fcu,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 7 cm and height 9 cm. (π = 22/7),1386 cm³
+qgqu2b8-16lyq4e,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 3 cm and height 16 cm, in terms of π.",48π cm³
+q6lku1j-1n4d2ov,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 6 cm and 11 cm and height 11 cm.,93.5 cm²
+qhw5bwq-1j2ae9a,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 14 cm by 10 cm by 4 cm.,472 cm²
+qc5vycc-dmcid8,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 16 cm and height 10 cm.,80 cm²
+q1x359d1-1hpccn1,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a circle of radius 35 cm. (π = 22/7),3850 cm²
+q18n0mq-1cs859g,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 21 cm that subtends 30° at the centre. (π = 22/7),11 cm
+q1wh0ghi-88relg,Mathematics,Mensuration,True,calculated,M12-O02.2,Find the area of a sector of radius 14 cm and angle 45°. (π = 22/7),77 cm²
+qkiihxm-kil8ru,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 21 cm and height 9 cm. (π = 22/7),12474 cm³
+q1s14xvv-18hjs7x,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 4 cm and 17 cm and height 12 cm.,126 cm²
+qwe966p-1mpyhsn,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 12 cm by 5 cm by 8 cm.,392 cm²
+q1ch0aql-1rc8kwf,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 19 cm and height 6 cm.,57 cm²
+q1d43p2x-cwrbq7,Mathematics,Mensuration,True,calculated,M12-O02.1,Find the length of an arc of a circle of radius 21 cm that subtends 60° at the centre. (π = 22/7),22 cm
+q13dwe8i-t1hdy0,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 7 cm and height 3 cm. (π = 22/7),462 cm³
+q1oaufvr-1orxxvx,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a cone of radius 12 cm and height 12 cm, in terms of π.",576π cm³
+qhgn89s-14mjfjc,Mathematics,Mensuration,True,calculated,M12-O03.2,"Find the volume of a sphere of radius 12 cm, in terms of π.",2304π cm³
+q1ojtbrz-k3e0ux,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a trapezium with parallel sides 4 cm and 18 cm and height 5 cm.,55 cm²
+q1n1gjqz-12p62ql,Mathematics,Mensuration,True,calculated,M12-O03.1,Find the total surface area of a cuboid 12 cm by 9 cm by 4 cm.,384 cm²
+q1s9065-ocmv0r,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a triangle with base 14 cm and height 6 cm.,42 cm²
+q16r5hsm-1mnqnmy,Mathematics,Mensuration,True,calculated,M12-O01.1,Find the area of a circle of radius 21 cm. (π = 22/7),1386 cm²
+q1bj7ooh-i6ah0d,Mathematics,Mensuration,True,calculated,M12-O03.2,Find the volume of a cylinder of radius 14 cm and height 14 cm. (π = 22/7),8624 cm³
 qwoe1o4-80egdw,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 14 cm from a fixed point O is ___.,a circle of radius 14 cm centred at O
 q17eue8x-1b4krij,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 4 cm from an infinite straight line is ___.,"two parallel lines, 4 cm on each side of the line"
 qas1npf-xpvii9,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 13 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
@@ -5803,23 +5803,23 @@ q16a61r1-1lqdibx,Mathematics,Matrices and determinants,True,calculated,M10-O02.2
 q179zguy-1p3zety,Mathematics,Matrices and determinants,True,calculated,M10-O01.2,"Add [[1,2,0],[0,1,3],[2,0,1]] and [[2,0,1],[1,2,0],[0,1,2]].","[[3,2,1],[1,3,3],[2,1,3]]"
 q3konct-5ofjer,Mathematics,Matrices and determinants,True,mathematics desk review,M10-O02.3,A 3×3 matrix has determinant zero. Which statement is true?,It is singular and has no inverse.
 q1qzf9oe-1e8o6g,Mathematics,Matrices and determinants,True,calculated,M10-O01.1,"If A is 2×3 and B is 3×2, what is the order of AB?",2×2
-q1dfo0ry-1gkl618,Mathematics,Euclidean geometry and construction,True,pending,,Each interior angle of a regular hexagon is ___.,120°
-q1upje1b-14mq933,Mathematics,Euclidean geometry and construction,True,pending,,An angle at the centre is 80°. The angle at the circumference on the same arc is ___.,40°
-q13mqhc4-1o3d6jm,Mathematics,Euclidean geometry and construction,True,pending,,Opposite angles of a cyclic quadrilateral: one is 72°. The other is ___.,108°
-q8dmkte-1ta8q2i,Mathematics,Euclidean geometry and construction,True,pending,,Which property distinguishes a rhombus from a general rectangle?,All four sides are equal
-qblu5xj-6d29jh,Mathematics,Euclidean geometry and construction,True,pending,,The diagonals of a parallelogram:,Bisect each other
-q1sc37b8-y95jvg,Mathematics,Euclidean geometry and construction,True,pending,,"To construct the perpendicular bisector of a segment, the compass radius must be:",Greater than half the segment length
-qb48z5f-1dxrzyj,Mathematics,Euclidean geometry and construction,True,pending,,An angle of 60° and an angle of 90° are constructed from the same initial ray. Bisecting the angle between their terminal arms gives:,75°
-q1tdqxjc-19kwjdy,Mathematics,Euclidean geometry and construction,True,pending,,"In an isosceles trapezium, which pair is necessarily equal?",The non-parallel sides and the diagonals
-qegblc4-1opqkpk,Mathematics,Mensuration,True,pending,,Area of a circle of radius 14 cm (π = 22/7).,616 cm²
-q1oh67nc-3caes8,Mathematics,Mensuration,True,pending,,"Arc length for θ = 90°, r = 14 cm (π = 22/7).",22 cm
-q15ok2jq-1kurusy,Mathematics,Mensuration,True,pending,,"Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).","1,540 cm³"
-qzbamz9-14gttm7,Mathematics,Mensuration,True,pending,,A sector of radius 7 cm subtends 90° at the centre. Find its area (π=22/7).,38.5 cm²
-qlolru6-sfkgb4,Mathematics,Mensuration,True,pending,,A square-based pyramid has base side 6 cm and perpendicular height 4 cm. Find its volume.,48 cm³
-q1rovm39-1gb7wlz,Mathematics,Mensuration,True,pending,,"A cylinder of radius 3 cm and height 10 cm has a hemisphere of radius 3 cm on top. Find its exposed surface area, including the bottom (π retained).",87π cm²
-q1etjlor-rqqy67,Mathematics,Mensuration,True,pending,,"Earth has radius 6,400 km. Find the distance along a meridian for a 45° change in latitude.","1,600π km"
-qqtmqke-96yck,Mathematics,Mensuration,True,pending,,"At latitude 60°, two places differ by 30° longitude. If Earth’s radius is 6,400 km, find the distance along the parallel (π retained).",(1600π/3) km
-qg74g8-1ffgvv0,Mathematics,Mensuration,True,pending,,Which circle on Earth is a great circle?,The equator
+q1dfo0ry-1gkl618,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O02.3,Each interior angle of a regular hexagon is ___.,120°
+q1upje1b-14mq933,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O03.1,An angle at the centre is 80°. The angle at the circumference on the same arc is ___.,40°
+q13mqhc4-1o3d6jm,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O03.2,Opposite angles of a cyclic quadrilateral: one is 72°. The other is ___.,108°
+q8dmkte-1ta8q2i,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O02.2,Which property distinguishes a rhombus from a general rectangle?,All four sides are equal
+qblu5xj-6d29jh,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O02.2,The diagonals of a parallelogram:,Bisect each other
+q1sc37b8-y95jvg,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O04.1,"To construct the perpendicular bisector of a segment, the compass radius must be:",Greater than half the segment length
+qb48z5f-1dxrzyj,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O04.2,An angle of 60° and an angle of 90° are constructed from the same initial ray. Bisecting the angle between their terminal arms gives:,75°
+q1tdqxjc-19kwjdy,Mathematics,Euclidean geometry and construction,True,mathematics desk review,M11-O02.2,"In an isosceles trapezium, which pair is necessarily equal?",The non-parallel sides and the diagonals
+qegblc4-1opqkpk,Mathematics,Mensuration,True,mathematics desk review,M12-O01.1,Area of a circle of radius 14 cm (π = 22/7).,616 cm²
+q1oh67nc-3caes8,Mathematics,Mensuration,True,mathematics desk review,M12-O02.1,"Arc length for θ = 90°, r = 14 cm (π = 22/7).",22 cm
+q15ok2jq-1kurusy,Mathematics,Mensuration,True,mathematics desk review,M12-O03.2,"Volume of a cylinder r = 7 cm, h = 10 cm (π = 22/7).","1,540 cm³"
+qzbamz9-14gttm7,Mathematics,Mensuration,True,mathematics desk review,M12-O02.2,A sector of radius 7 cm subtends 90° at the centre. Find its area (π=22/7).,38.5 cm²
+qlolru6-sfkgb4,Mathematics,Mensuration,True,mathematics desk review,M12-O03.3,A square-based pyramid has base side 6 cm and perpendicular height 4 cm. Find its volume.,48 cm³
+q1rovm39-1gb7wlz,Mathematics,Mensuration,True,mathematics desk review,M12-O03.4,"A cylinder of radius 3 cm and height 10 cm has a hemisphere of radius 3 cm on top. Find its exposed surface area, including the bottom (π retained).",87π cm²
+q1etjlor-rqqy67,Mathematics,Mensuration,True,mathematics desk review,M12-O04.1,"Earth has radius 6,400 km. Find the distance along a meridian for a 45° change in latitude.","1,600π km"
+qqtmqke-96yck,Mathematics,Mensuration,True,mathematics desk review,M12-O04.2,"At latitude 60°, two places differ by 30° longitude. If Earth’s radius is 6,400 km, find the distance along the parallel (π retained).",(1600π/3) km
+qg74g8-1ffgvv0,Mathematics,Mensuration,True,mathematics desk review,M12-O04.1,Which circle on Earth is a great circle?,The equator
 q3p5eap-1n5jma1,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points is ___.,the perpendicular bisector of the line joining them
 qkqp9s1-1ie599t,Mathematics,Loci,True,geometry desk review,M13-O01.3,Points equidistant from two intersecting lines lie on ___.,their angle bisectors
 q144zyul-xgf0b5,Mathematics,Loci,True,geometry desk review,M13-O01.7,The locus of points at most 5 cm from O is ___.,the closed circular region of radius 5 cm centred at O
@@ -6834,26 +6834,45 @@ q1yfqd64-w1kv84,Chemistry,"Solubility, solutions and colloids",True,"new, author
 q1jqqhp9-h3i09v,Chemistry,"Solubility, solutions and colloids",True,"new, author checked",C07-O04.1,A salt dissolves to 28 g per 100 g water at 20 °C and 22 g at 50 °C. Heat a saturated 20 °C sample containing 100 g water without evaporation. What happens at equilibrium?,6 g separates.
 q1f3mreq-19pxcu8,Chemistry,"Solubility, solutions and colloids",True,"new, author checked",C07-O05.1,Why might water remove fresh water-based paint but fail on an oil-based paint stain?,The binders differ in their compatibility with water.
 q1ndm9jb-4supz3,Chemistry,"Solubility, solutions and colloids",True,"new, author checked",C07-O07.1,Sample X settles and leaves residue on ordinary filter paper. Y remains dispersed and shows a visible light path. Z is clear with no visible light path. Which order fits?,"Suspension, colloid, true solution"
-q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
-q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
-qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
-q19l99gf-ce4jfd,Mathematics,Linear equations and word problems,False,pending,,Solve 4x+3=19.,4
-q1evuuxr-1lfv33j,Mathematics,Linear equations and word problems,False,pending,,Three times a number is 27. Find the number.,9
-q1ih6ppl-1bod2yd,Mathematics,Linear equations and word problems,False,pending,,Solve 2(x−3)=10.,8
-q93hv7-16yflht,Mathematics,Indices and laws of exponents,False,pending,,Evaluate 2³×2².,2⁵
-qachd2n-dsy2dr,Mathematics,Indices and laws of exponents,False,pending,,Evaluate 3⁰.,1
-q1r6yu9z-2to0mf,Mathematics,Indices and laws of exponents,False,pending,,Simplify a⁷÷a⁴.,a³
-qeiq5fy-1hnk5i0,Mathematics,Quadratic equations and factorisation,False,pending,,Solve x²−7x+12=0.,3 or 4
-qbs9ngu-4k7lpk,Mathematics,Quadratic equations and factorisation,False,pending,,What is the coefficient of x in 3x²−8x+2=0?,−8
-qkkmkvu-1uu9qm4,Mathematics,Quadratic equations and factorisation,False,pending,,A quadratic equation has highest power ___.,2
-qatk0cf-ga6wwh,Mathematics,Logarithms and their laws,False,pending,,Evaluate log₁₀1000.,3
-qa7pptk-jxpusc,Mathematics,Logarithms and their laws,False,pending,,"If log₂x=4, find x.",16
-q1hzz9v6-1ti58pm,Mathematics,Logarithms and their laws,False,pending,,logₐ(MN) is equal to ___.,logₐM+logₐN
-q1i1mqc0-ua3gbc,Mathematics,Trigonometric ratios in right-angled triangles,False,pending,,Which ratio is opposite divided by hypotenuse?,sin θ
-qvz3juq-p7ln5y,Mathematics,Trigonometric ratios in right-angled triangles,False,pending,,"If opposite=6 and adjacent=8, tan θ is ___.",3/4
-q1btppym-cprkss,Mathematics,Trigonometric ratios in right-angled triangles,False,pending,,The hypotenuse is opposite the ___.,right angle
+q5lxb5k-1jy1z36,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O01.1,Two lines intersect. Vertically opposite angles measure (3x+12)° and (5x−16)°. What is the adjacent angle?,126°
+q1nuvtty-knfcoi,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O01.2,A transversal cuts two parallel lines. Interior angles on the same side are (2x+10)° and (3x−5)°. Find the smaller angle.,80°
+qfm1qap-rvg7q1,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O03.3,"Chords AB and CD intersect internally at P. AP=4 cm, PB=9 cm and CP=3 cm. Find PD.",12 cm
+qqy5xm6-2v8oaw,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O03.3,Chords AB and CD intersect at P inside a circle. Arcs AC and BD intercepted by angle APC and its vertically opposite angle measure 76° and 44°. Find angle APC.,60°
+qd185no-10azwxs,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O03.4,The acute angle between a tangent at A and chord AB is 52°. Point C lies on the major arc AB. Find angle ACB.,52°
+q12yxidk-3t7vje,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O04.2,"Using an unmarked ruler and compasses, construct an equilateral triangle on AB. Bisect its angle at A and then bisect the angle between the new ray and AB. What angle with AB results?",15°
+q1rewm4f-1mwkgpt,Mathematics,Euclidean geometry and construction,True,"new, author checked",M11-O04.2,Which construction gives a 45° angle at A on line AB?,Construct a perpendicular at A and bisect the right angle.
+q14hrnhf-mj0fjt,Mathematics,Mensuration,True,"new, author checked",M12-O01.2,A 10 m by 6 m rectangle has a semicircle attached externally along a 6 m side. Find its outer perimeter.,26+3π m
+qoh9cf4-we4vju,Mathematics,Mensuration,True,"new, author checked",M12-O01.2,A circular flower bed of radius 2 m is cut out of a square lawn of side 8 m. What area remains grassed?,(64−4π) m²
+qykwesb-b25njz,Mathematics,Mensuration,True,"new, author checked",M12-O02.2,A sector of radius 6 cm has central angle 120°. What is its perimeter?,(12+4π) cm
+q1yvkegw-1ehyllm,Mathematics,Mensuration,True,"new, author checked",M12-O02.3,A chord subtends 90° at the centre of a circle of radius 6 cm. Find the minor segment area.,(9π−18) cm²
+q1hp4id7-1qj6wz,Mathematics,Mensuration,True,"new, author checked",M12-O02.3,A chord is 5 cm from the centre of a circle of radius 13 cm. Find its length.,24 cm
+q1gtcoyk-ooqek8,Mathematics,Mensuration,True,"new, author checked",M12-O02.3,A chord subtends 60° at the centre of a circle of radius 9 cm. Find the perimeter of the minor segment.,(9+3π) cm
+qtvhdwx-1phq009,Mathematics,Mensuration,True,"new, author checked",M12-O03.1,A right prism 10 cm long has a right triangular cross section with legs 3 cm and 4 cm. Find its total surface area.,132 cm²
+q1al7ut-1ce8uu5,Mathematics,Mensuration,True,"new, author checked",M12-O03.1,A block 20 cm by 12 cm by 5 cm is recast without loss into a prism with cross section 30 cm². Find its length.,40 cm
+q136szqz-18gviql,Mathematics,Mensuration,True,"new, author checked",M12-O03.3,A right square pyramid has base edge 8 cm and vertical height 3 cm. Find its total surface area.,144 cm²
+qurayw7-13nfwdv,Mathematics,Mensuration,True,"new, author checked",M12-O03.2,"A closed cylinder of radius 3 cm and height 6 cm and a sphere of radius 3 cm have total surface areas in what ratio, cylinder first?",3 to 2
+q1ckimz9-cd0ulp,Mathematics,Mensuration,True,"new, author checked",M12-O03.4,A solid cone of radius 3 cm and vertical height 4 cm is joined at its base to a hemisphere of equal radius. Find the combined volume.,30π cm³
+qkbdwff-z0mi61,Mathematics,Mensuration,True,"new, author checked",M12-O04.2,A ship follows the equator from longitude 170° E to 160° W by the shorter route. Take Earth radius 6300 km. Find the distance.,1050π km
+q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
+q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
+qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9
+q19l99gf-ce4jfd,Mathematics,Linear equations and word problems,False,mathematics desk review,Foundation lesson only,Solve 4x+3=19.,4
+q1evuuxr-1lfv33j,Mathematics,Linear equations and word problems,False,mathematics desk review,Foundation lesson only,Three times a number is 27. Find the number.,9
+q1ih6ppl-1bod2yd,Mathematics,Linear equations and word problems,False,mathematics desk review,Foundation lesson only,Solve 2(x−3)=10.,8
+q93hv7-16yflht,Mathematics,Indices and laws of exponents,False,mathematics desk review,Foundation lesson only,Evaluate 2³×2².,2⁵
+qachd2n-dsy2dr,Mathematics,Indices and laws of exponents,False,mathematics desk review,Foundation lesson only,Evaluate 3⁰.,1
+q1r6yu9z-2to0mf,Mathematics,Indices and laws of exponents,False,mathematics desk review,Foundation lesson only,Simplify a⁷÷a⁴.,a³
+qeiq5fy-1hnk5i0,Mathematics,Quadratic equations and factorisation,False,mathematics desk review,Foundation lesson only,Solve x²−7x+12=0.,3 or 4
+qbs9ngu-4k7lpk,Mathematics,Quadratic equations and factorisation,False,mathematics desk review,Foundation lesson only,What is the coefficient of x in 3x²−8x+2=0?,−8
+qkkmkvu-1uu9qm4,Mathematics,Quadratic equations and factorisation,False,mathematics desk review,Foundation lesson only,A quadratic equation has highest power ___.,2
+qatk0cf-ga6wwh,Mathematics,Logarithms and their laws,False,mathematics desk review,Foundation lesson only,Evaluate log₁₀1000.,3
+qa7pptk-jxpusc,Mathematics,Logarithms and their laws,False,mathematics desk review,Foundation lesson only,"If log₂x=4, find x.",16
+q1hzz9v6-1ti58pm,Mathematics,Logarithms and their laws,False,mathematics desk review,Foundation lesson only,logₐ(MN) is equal to ___.,logₐM+logₐN
+q1i1mqc0-ua3gbc,Mathematics,Trigonometric ratios in right-angled triangles,False,mathematics desk review,Foundation lesson only,Which ratio is opposite divided by hypotenuse?,sin θ
+qvz3juq-p7ln5y,Mathematics,Trigonometric ratios in right-angled triangles,False,mathematics desk review,Foundation lesson only,"If opposite=6 and adjacent=8, tan θ is ___.",3/4
+q1btppym-cprkss,Mathematics,Trigonometric ratios in right-angled triangles,False,mathematics desk review,Foundation lesson only,The hypotenuse is opposite the ___.,right angle
 qwx2kh2-1bwbp7o,Mathematics,Inequalities,False,calculated,"rule 709, 5",How many integers satisfy −2 < x ≤ 3?,5
-q15p7ftz-1glo4cr,Mathematics,Euclidean geometry and construction,False,pending,,The exterior angle of a regular polygon is 24°. How many sides has it?,15
+q15p7ftz-1glo4cr,Mathematics,Euclidean geometry and construction,False,mathematics desk review,M11-O02.3,The exterior angle of a regular polygon is 24°. How many sides has it?,15
 q4rh8et-1raihnh,Mathematics,Loci,False,geometry desk review,M13-O01.4,The locus of points 4 cm from a fixed point O is ___.,a circle of radius 4 cm
 q1ev7a50-1u4tuhi,Physics,Physical quantities: scalars and vectors,False,pending,,Which quantity is a vector?,Force
 qoujrjp-20mcdn,Physics,Physical quantities: scalars and vectors,False,pending,,"A person walks 4 m east, then 4 m west. What is the displacement?",0 m

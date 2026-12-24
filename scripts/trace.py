@@ -72,6 +72,10 @@ def digest(q):
     fields=[q.get(k) for k in ('q','p','o','a','e')]
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()
 fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if not direct[i].startswith(('P36-','E02-','C05-')) and direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
+# Prerequisite drills are lesson-only and do not confer objective coverage.
+foundation=json.loads((base/'math-foundations.json').read_text())
+assert not foundation.keys() & bank.keys()
+assert {i:digest(pool[i]) for i in foundation}==foundation
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
 from bases import assess
@@ -144,6 +148,9 @@ for id,q in pool.items():
         assert want==(polynomial(q['o'][a]) if isinstance(want,tuple) else q['o'][a])
         status='calculated'
         detail='integrity.py independent arithmetic'
+    if id in foundation:
+        status='mathematics desk review'
+        detail='Foundation lesson only'
     if id in manual:status='English desk review'
     if id in direct:status='new, author checked'
     if id in loci and id not in direct:

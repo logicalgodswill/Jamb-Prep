@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Mathematics objective milestone after beecdc9
+
+Hosted audit 51611112668 passed. M11 and M12 cover all remaining eight Mathematics objectives under the local rubric. Verified 120 generated keys and 24 desk cases including a separate lesson-only exterior-angle identity. Reviewed all 18 prerequisite items in a separate fingerprint file. These do not contribute new official coverage. Replaced twelve bare placeholders on eleven items with dimensionally consistent distractors, preserving old identities. Added nineteen author-only questions on construction, chords, tangents, composite boundaries, solids and Earth distances. New equal-circle, intersecting-chord and segment drawings use inline SVG. The repeated exterior angle lesson is retained for saved progress.
+
+Mathematics now has 66/66 locally supported objectives, 1542 computed and 210 desk checks plus 112 author-only. Cumulative 300/594 detailed objectives with 2 partial and 292 candidates. 608 mapped skills, 79 groups, 4462 standalone and 60 grouped slots. Across 6941 identities, 3639 computed, 1635 desk checks, 424 provisional and 1243 pending. Source checks, prior 6842 slots, 2000 selections, cold offline lessons and upgrade from beecdc9 passed. Next P06 equilibrium of forces.
+
 ## Solubility and dispersed systems after a4f352e
 
 Hosted audit 51610369684 passed for ea2d2c0. C07 checked 69 bank keys, with a net reduction of 44 pending. Corrected five false intermediate equations at slots 4276, 4286, 4289, 4297 and 4303. Preserve 0.025 or 0.125 mol through multiplication and round only the final mass. Decimal recomputation now tests feedback too. C07-C05 distinguishes the working syllabus examples from variable real particle mixtures. Added six applications and a two-solute graph.
