@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Light energy after 18b4764
+
+P25-O01–05, pages 11–12. Reviewed 68 prior slots including 47 previously calculated camera variants. light_check.py tests 58 numerical predictions against every choice, including Snell’s law rounded to two decimal places. Ten conceptual decisions cover light sources, shadow zones and alignments. Revised five stems including the source-distance confound. Preserve the old distant-source answer through revision 16, verify new scoring at revision 17. Added five author-only applications and a mobile ray diagram. Local coverage counts can include authored evidence, particularly for aperture effects.
+
+Local checks passed for 2,000 papers, historical slots, saved credit, offline start and upgrades from a7c2f5e and 18b4764. Now 404/594 objectives locally supported, two partial and 188 candidates. 746 skills and 90 groups. 5189 standalone plus 60 grouped reviewed slots. 3940 calculated, 1917 desk, 497 author-only and 660 pending. Next P35 magnetism.
+
 ## Science prerequisites after a7c2f5e
 
 Hosted audit 51656758364 passed. Pages still showed 51539433821 on Study-release. Checked 20 Physics and nine Chemistry lesson-only records against definitions, units and arithmetic (including speed, acceleration, wave speed, resistance, neutron count and amount of substance). Improved six explanations including signed graph areas and dew point. Fingerprints protect stems, keys, options and feedback. No objective or CBT credit for these drills. Now 1907 desk, 681 pending. Local regression, identity, integrity and offline upgrades from a7c2f5e passed. Next P25 light.

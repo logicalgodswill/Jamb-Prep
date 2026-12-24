@@ -455,6 +455,18 @@
     "Which surface is the best absorber and emitter of radiation?",
     "For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?"
   ],
+  "2955": [
+    "A solar eclipse occurs when ___.",
+    "At a site inside the lunar umbra in daytime, which alignment explains the darkness?"
+  ],
+  "2957": [
+    "Which of the following is a luminous object?",
+    "Which natural source supplies the visible radiation reflected by the Moon?"
+  ],
+  "2958": [
+    "The shadow of an object is sharper when the source of light is ___.",
+    "At fixed source and screen distances, the narrowest penumbra occurs when the source is ___."
+  ],
   "3660": [
     "The r.m.s. value of an alternating voltage is 12 V. Its peak value is ___.",
     "The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___."
@@ -2102,6 +2114,14 @@
   "5971": [
     "A 20 N force acts 0.5 m from a pivot. Its moment is ___.",
     "The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___."
+  ],
+  "6095": [
+    "A solar eclipse happens when ___.",
+    "A satellite sees a small dark patch crossing Earth during an eclipse. Which arrangement casts that shadow?"
+  ],
+  "6096": [
+    "Which is a luminous object?",
+    "If incident visible light were blocked, which would still emit intense visible light of its own?"
   ],
   "6234": [
     "The r.m.s. value of a voltage with peak 200 V is ___.",

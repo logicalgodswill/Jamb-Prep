@@ -738,3 +738,10 @@ C17-O38.1,C17-O38,12,C17-C17,12,natural and synthetic polymers,local rubric met
 C17-O39.1,C17-O39,12,C17-C17,12,addition versus condensation,local rubric met
 C17-O40.1,C17-O40,12,C17-C17,12,materials and uses,local rubric met
 C17-O41.1,C17-O41,12,C17-C17,12,heat response and cross-links,local rubric met
+P25-O01.1,P25-O01,11,P25-C02 P25-C03,11 12,distinguish natural and artificial emitters,local rubric met
+P25-O02.1,P25-O02,12,P25-C04,12,distinguish reflection from emission,local rubric met
+P25-O03.1,P25-O03,12,P25-C05 P25-C06,12,calculate wave properties in different media,local rubric met
+P25-O04.1,P25-O04,12,P25-C07,12,explain eclipse alignments,local rubric met
+P25-O04.2,P25-O04,12,P25-C07,12,predict shadow zones,local rubric met
+P25-O05.1,P25-O05,12,P25-C08,12,calculate image dimensions,local rubric met
+P25-O05.2,P25-O05,12,P25-C08,12,explain image formation and aperture effects,local rubric met

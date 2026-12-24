@@ -123,7 +123,7 @@ qcbe064-1fg1iky,Physics,Heat transfer,True,physics desk review,P21-O05.1,"In a v
 q1cfm166-10bqux8,Physics,Waves,True,calculated,"rule 121, 330 m/s",A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.,330 m/s
 q1h6koyd-3gqh5d,Physics,Propagation of sound waves,True,pending,,A man 170 m from a cliff claps and hears the echo after 1 s. Find the speed of sound.,340 m/s
 qcpavs1-6ol49n,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
-qmtndi1-1evrmot,Physics,Light energy,True,pending,,Which of the following describes an eclipse of the Sun?,the Moon lies between the Sun and the Earth
+qmtndi1-1evrmot,Physics,Light energy,True,physics desk review,P25-O04.1,Which of the following describes an eclipse of the Sun?,the Moon lies between the Sun and the Earth
 q1yv0qok-1xrhbci,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
 q1xpj309-1wlgqfr,Physics,Refraction of light,True,pending,,Light passes from air into glass with an angle of incidence of 60° and an angle of refraction of 30°. Find the refractive index of the glass.,√3
 q1pbwd93-1ozjgvz,Physics,Optical instruments,True,pending,,A lens has a focal length of 25 cm. Its power is ___.,+4 D
@@ -277,8 +277,8 @@ q1ubzmem-1pua5cq,Physics,Propagation of sound waves,True,pending,,Sound cannot t
 q1fr3w00-129rmvi,Physics,Propagation of sound waves,True,pending,,Sound travels fastest in ___.,steel
 q1u7s6wt-txgbaz,Physics,Characteristics of sound waves,True,pending,,The pitch of a note depends on its ___.,frequency
 qqppc1s-1mpmle0,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s),340 Hz
-q12wexc6-18i114e,Physics,Light energy,True,pending,,Which of these is a luminous object?,the Sun
-qx03018-124a5rs,Physics,Light energy,True,pending,,A pin-hole camera is 10 cm long. An object 2 m tall is 4 m from the hole. Find the image height.,5 cm
+q12wexc6-18i114e,Physics,Light energy,True,physics desk review,P25-O02.1,Which of these is a luminous object?,the Sun
+qx03018-124a5rs,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera is 10 cm long. An object 2 m tall is 4 m from the hole. Find the image height.,5 cm
 qu3o3iq-14s25cm,Physics,Reflection of light,True,pending,,A ray strikes a plane mirror at an angle of incidence of 35°. The angle between the incident and reflected rays is ___.,70°
 qfoxcyt-qf9ym1,Physics,Reflection of light,True,pending,,The image formed by a convex mirror is always ___.,"virtual, erect and diminished"
 qn0ynh4-1p69kgm,Physics,Refraction of light,True,pending,,Find the critical angle for a medium of refractive index 2.,30°
@@ -2949,66 +2949,66 @@ q10ca6cs-19fdkjy,Physics,Characteristics of sound waves,True,pending,,Find the f
 q1kk64jq-q8gaya,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 256 Hz. Find the frequency of its 3rd harmonic.,768 Hz
 q1ad9pxj-mhcwtd,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 2.5 Hz","A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",2.5 Hz
 q1c5pzp7-2ztkx1,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 256 Hz. Find the frequency of its 4th harmonic.,1024 Hz
-qv6ppjl-14nkj6f,Physics,Light energy,True,pending,,Light has a frequency of 5 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),6 × 10⁻⁷ m
-qt4phlq-1ibeyi4,Physics,Light energy,True,calculated,"rule 2954, 2.5 cm",A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,2.5 cm
-q19okwlf-c14zzh,Physics,Light energy,True,pending,,A solar eclipse occurs when ___.,the Moon lies between the Sun and the Earth
-ql4ckig-bd6lyo,Physics,Light energy,True,pending,,A lunar eclipse occurs when ___.,the Earth lies between the Sun and the Moon
-q15nmijn-1q6jwtl,Physics,Light energy,True,pending,,Which of the following is a luminous object?,the Sun
-qdemqn0-1oz8boe,Physics,Light energy,True,pending,,The shadow of an object is sharper when the source of light is ___.,small (a point source)
-ql0ek4i-1504jhe,Physics,Light energy,True,pending,,Light travels in straight lines. This is shown by ___.,the formation of shadows
-q4yd325-1glmnop,Physics,Light energy,True,pending,,Light travels at 3 × 10⁸ m/s in air and 2 × 10⁸ m/s in glass. Find the refractive index of the glass.,1.5
-q1bdhk6y-10s1zti,Physics,Light energy,True,pending,,Light has a frequency of 4 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),7.5 × 10⁻⁷ m
-qwpbrek-2u5jtq,Physics,Light energy,True,calculated,"rule 2954, 15 cm",A pin-hole camera has a screen 20 cm from the hole. An object 3 m tall is 4 m from the hole. Find the height of the image.,15 cm
-q15qmxa-t6miuu,Physics,Light energy,True,pending,,Light travels at 3 × 10⁸ m/s in air and 2.25 × 10⁸ m/s in glass. Find the refractive index of the glass.,1.333
-qibpnw0-h3xsq8,Physics,Light energy,True,calculated,"rule 2954, 7.5 cm",A pin-hole camera has a screen 5 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,7.5 cm
-q1nsm2zy-1swt3ym,Physics,Light energy,True,pending,,Light has a frequency of 7.5 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),4 × 10⁻⁷ m
-q137hiqh-1u7xjcv,Physics,Light energy,True,calculated,"rule 2954, 6.25 cm",A pin-hole camera has a screen 25 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,6.25 cm
-q183eaxg-dun22a,Physics,Light energy,True,pending,,Light travels at 3 × 10⁸ m/s in air and 1.5 × 10⁸ m/s in glass. Find the refractive index of the glass.,2
-qi4tiap-md7ej,Physics,Light energy,True,calculated,"rule 2954, 15 cm",A pin-hole camera has a screen 10 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,15 cm
-q1jpemcu-vobk3s,Physics,Light energy,True,calculated,"rule 2954, 8 cm",A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 10 m from the hole. Find the height of the image.,8 cm
-q48rh5f-14dw04d,Physics,Light energy,True,pending,,Light has a frequency of 3 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),1 × 10⁻⁶ m
-q1hgy6ys-7rwqyg,Physics,Light energy,True,calculated,"rule 2954, 2.5 cm",A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 4 m from the hole. Find the height of the image.,2.5 cm
-qggk564-1pa1noe,Physics,Light energy,True,calculated,"rule 2954, 4 cm",A pin-hole camera has a screen 20 cm from the hole. An object 1 m tall is 5 m from the hole. Find the height of the image.,4 cm
-q274x3g-dfll3o,Physics,Light energy,True,pending,,Light has a frequency of 6 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),5 × 10⁻⁷ m
-q1jq70w3-1q1y64t,Physics,Light energy,True,calculated,"rule 2954, 5 cm",A pin-hole camera has a screen 25 cm from the hole. An object 1 m tall is 5 m from the hole. Find the height of the image.,5 cm
-qp8knuj-1v8wmgv,Physics,Light energy,True,calculated,"rule 2954, 8 cm",A pin-hole camera has a screen 10 cm from the hole. An object 4 m tall is 5 m from the hole. Find the height of the image.,8 cm
-q1jzusem-3nua6c,Physics,Light energy,True,calculated,"rule 2954, 2 cm",A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 5 m from the hole. Find the height of the image.,2 cm
-qx2s1mf-c9cg6b,Physics,Light energy,True,calculated,"rule 2954, 5 cm",A pin-hole camera has a screen 10 cm from the hole. An object 2 m tall is 4 m from the hole. Find the height of the image.,5 cm
-qzz0vn4-4hsct0,Physics,Light energy,True,calculated,"rule 2954, 1 cm",A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 10 m from the hole. Find the height of the image.,1 cm
-q1xw648o-1vky71s,Physics,Light energy,True,calculated,"rule 2954, 5 cm",A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 10 m from the hole. Find the height of the image.,5 cm
-q1nlnk9m-9ozsck,Physics,Light energy,True,calculated,"rule 2954, 1 cm",A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 10 m from the hole. Find the height of the image.,1 cm
-q17n515w-1bvi9e4,Physics,Light energy,True,calculated,"rule 2954, 5 cm",A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 2 m from the hole. Find the height of the image.,5 cm
-queife4-1orlcl8,Physics,Light energy,True,calculated,"rule 2954, 10 cm",A pin-hole camera has a screen 10 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,10 cm
-q1w26ht6-1au1c5c,Physics,Light energy,True,calculated,"rule 2954, 16 cm",A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 5 m from the hole. Find the height of the image.,16 cm
-qke0lsw-1lnsa6c,Physics,Light energy,True,calculated,"rule 2954, 37.5 cm",A pin-hole camera has a screen 25 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,37.5 cm
-q1gs74or-12wj9vx,Physics,Light energy,True,calculated,"rule 2954, 12.5 cm",A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 4 m from the hole. Find the height of the image.,12.5 cm
-q13hwy05-12obeq9,Physics,Light energy,True,calculated,"rule 2954, 7.5 cm",A pin-hole camera has a screen 25 cm from the hole. An object 3 m tall is 10 m from the hole. Find the height of the image.,7.5 cm
-qxqlm9a-f4z9la,Physics,Light energy,True,calculated,"rule 2954, 25 cm",A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,25 cm
-q384rd3-15t4el3,Physics,Light energy,True,calculated,"rule 2954, 1.25 cm",A pin-hole camera has a screen 5 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,1.25 cm
-qlsq7rq-1ejeab0,Physics,Light energy,True,calculated,"rule 2954, 18.75 cm",A pin-hole camera has a screen 25 cm from the hole. An object 3 m tall is 4 m from the hole. Find the height of the image.,18.75 cm
-q1l8qfm6-12g6ao4,Physics,Light energy,True,calculated,"rule 2954, 2 cm",A pin-hole camera has a screen 10 cm from the hole. An object 2 m tall is 10 m from the hole. Find the height of the image.,2 cm
-q2nx2io-d760f6,Physics,Light energy,True,calculated,"rule 2954, 7.5 cm",A pin-hole camera has a screen 10 cm from the hole. An object 3 m tall is 4 m from the hole. Find the height of the image.,7.5 cm
-qx6qjmz-69kf3f,Physics,Light energy,True,calculated,"rule 2954, 25 cm",A pin-hole camera has a screen 25 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,25 cm
-qw51qe7-1fwqhoh,Physics,Light energy,True,calculated,"rule 2954, 12.5 cm",A pin-hole camera has a screen 25 cm from the hole. An object 1 m tall is 2 m from the hole. Find the height of the image.,12.5 cm
-q1vzeklb-8jnmfb,Physics,Light energy,True,calculated,"rule 2954, 0.5 cm",A pin-hole camera has a screen 5 cm from the hole. An object 1 m tall is 10 m from the hole. Find the height of the image.,0.5 cm
-q15gr6z2-1d01ie0,Physics,Light energy,True,calculated,"rule 2954, 30 cm",A pin-hole camera has a screen 20 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,30 cm
-q1xw1jhw-i93nok,Physics,Light energy,True,calculated,"rule 2954, 1 cm",A pin-hole camera has a screen 5 cm from the hole. An object 1 m tall is 5 m from the hole. Find the height of the image.,1 cm
-q1nbw0iw-djlcye,Physics,Light energy,True,calculated,"rule 2954, 20 cm",A pin-hole camera has a screen 10 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,20 cm
-qnh9fi8-cnjnci,Physics,Light energy,True,calculated,"rule 2954, 1.5 cm",A pin-hole camera has a screen 5 cm from the hole. An object 3 m tall is 10 m from the hole. Find the height of the image.,1.5 cm
-q8py5vv-1ooznz5,Physics,Light energy,True,calculated,"rule 2954, 3 cm",A pin-hole camera has a screen 5 cm from the hole. An object 3 m tall is 5 m from the hole. Find the height of the image.,3 cm
-q1i67ojh-1emdfpb,Physics,Light energy,True,calculated,"rule 2954, 40 cm",A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,40 cm
-qtms8px-18aly6x,Physics,Light energy,True,calculated,"rule 2954, 6 cm",A pin-hole camera has a screen 20 cm from the hole. An object 3 m tall is 10 m from the hole. Find the height of the image.,6 cm
-q1lqv4r8-zcwbam,Physics,Light energy,True,calculated,"rule 2954, 10 cm",A pin-hole camera has a screen 5 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,10 cm
-q1u9yzkb-1ccu8ax,Physics,Light energy,True,calculated,"rule 2954, 5 cm",A pin-hole camera has a screen 20 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,5 cm
-q1361kkw-h4y06m,Physics,Light energy,True,calculated,"rule 2954, 50 cm",A pin-hole camera has a screen 25 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,50 cm
-q1pnfnmx-1jt98w3,Physics,Light energy,True,calculated,"rule 2954, 8 cm",A pin-hole camera has a screen 20 cm from the hole. An object 2 m tall is 5 m from the hole. Find the height of the image.,8 cm
-q1mi1dm8-jj5zx6,Physics,Light energy,True,calculated,"rule 2954, 10 cm",A pin-hole camera has a screen 20 cm from the hole. An object 1 m tall is 2 m from the hole. Find the height of the image.,10 cm
-q3k788t-hfq9un,Physics,Light energy,True,calculated,"rule 2954, 2 cm",A pin-hole camera has a screen 5 cm from the hole. An object 4 m tall is 10 m from the hole. Find the height of the image.,2 cm
-q1ewvqw-1d2u3ba,Physics,Light energy,True,calculated,"rule 2954, 4 cm",A pin-hole camera has a screen 5 cm from the hole. An object 4 m tall is 5 m from the hole. Find the height of the image.,4 cm
-qztkrqs-1q3kfby,Physics,Light energy,True,calculated,"rule 2954, 10 cm",A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 5 m from the hole. Find the height of the image.,10 cm
-qxbrtnd-1hl7pbn,Physics,Light energy,True,calculated,"rule 2954, 20 cm",A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,20 cm
-q1l7hngv-7crx81,Physics,Light energy,True,calculated,"rule 2954, 5 cm",A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,5 cm
-q1obsk9z-bpncs9,Physics,Light energy,True,calculated,"rule 2954, 20 cm",A pin-hole camera has a screen 20 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,20 cm
+qv6ppjl-14nkj6f,Physics,Light energy,True,calculated,P25-O03.1,Light has a frequency of 5 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),6 × 10⁻⁷ m
+qt4phlq-1ibeyi4,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,2.5 cm
+q19okwlf-c14zzh,Physics,Light energy,True,physics desk review,P25-O04.2,"At a site inside the lunar umbra in daytime, which alignment explains the darkness?",the Moon lies between the Sun and the Earth
+ql4ckig-bd6lyo,Physics,Light energy,True,physics desk review,P25-O04.1,A lunar eclipse occurs when ___.,the Earth lies between the Sun and the Moon
+q15nmijn-1q6jwtl,Physics,Light energy,True,physics desk review,P25-O01.1,Which natural source supplies the visible radiation reflected by the Moon?,the Sun
+qdemqn0-1oz8boe,Physics,Light energy,True,physics desk review,P25-O04.2,"At fixed source and screen distances, the narrowest penumbra occurs when the source is ___.",small (a point source)
+ql0ek4i-1504jhe,Physics,Light energy,True,physics desk review,P25-O04.2,Light travels in straight lines. This is shown by ___.,the formation of shadows
+q4yd325-1glmnop,Physics,Light energy,True,calculated,P25-O03.1,Light travels at 3 × 10⁸ m/s in air and 2 × 10⁸ m/s in glass. Find the refractive index of the glass.,1.5
+q1bdhk6y-10s1zti,Physics,Light energy,True,calculated,P25-O03.1,Light has a frequency of 4 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),7.5 × 10⁻⁷ m
+qwpbrek-2u5jtq,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 3 m tall is 4 m from the hole. Find the height of the image.,15 cm
+q15qmxa-t6miuu,Physics,Light energy,True,calculated,P25-O03.1,Light travels at 3 × 10⁸ m/s in air and 2.25 × 10⁸ m/s in glass. Find the refractive index of the glass.,1.333
+qibpnw0-h3xsq8,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,7.5 cm
+q1nsm2zy-1swt3ym,Physics,Light energy,True,calculated,P25-O03.1,Light has a frequency of 7.5 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),4 × 10⁻⁷ m
+q137hiqh-1u7xjcv,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,6.25 cm
+q183eaxg-dun22a,Physics,Light energy,True,calculated,P25-O03.1,Light travels at 3 × 10⁸ m/s in air and 1.5 × 10⁸ m/s in glass. Find the refractive index of the glass.,2
+qi4tiap-md7ej,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,15 cm
+q1jpemcu-vobk3s,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 10 m from the hole. Find the height of the image.,8 cm
+q48rh5f-14dw04d,Physics,Light energy,True,calculated,P25-O03.1,Light has a frequency of 3 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),1 × 10⁻⁶ m
+q1hgy6ys-7rwqyg,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 4 m from the hole. Find the height of the image.,2.5 cm
+qggk564-1pa1noe,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 1 m tall is 5 m from the hole. Find the height of the image.,4 cm
+q274x3g-dfll3o,Physics,Light energy,True,calculated,P25-O03.1,Light has a frequency of 6 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),5 × 10⁻⁷ m
+q1jq70w3-1q1y64t,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 1 m tall is 5 m from the hole. Find the height of the image.,5 cm
+qp8knuj-1v8wmgv,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 4 m tall is 5 m from the hole. Find the height of the image.,8 cm
+q1jzusem-3nua6c,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 5 m from the hole. Find the height of the image.,2 cm
+qx2s1mf-c9cg6b,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 2 m tall is 4 m from the hole. Find the height of the image.,5 cm
+qzz0vn4-4hsct0,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 10 m from the hole. Find the height of the image.,1 cm
+q1xw648o-1vky71s,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 10 m from the hole. Find the height of the image.,5 cm
+q1nlnk9m-9ozsck,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 10 m from the hole. Find the height of the image.,1 cm
+q17n515w-1bvi9e4,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 2 m from the hole. Find the height of the image.,5 cm
+queife4-1orlcl8,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,10 cm
+q1w26ht6-1au1c5c,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 5 m from the hole. Find the height of the image.,16 cm
+qke0lsw-1lnsa6c,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,37.5 cm
+q1gs74or-12wj9vx,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 4 m from the hole. Find the height of the image.,12.5 cm
+q13hwy05-12obeq9,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 3 m tall is 10 m from the hole. Find the height of the image.,7.5 cm
+qxqlm9a-f4z9la,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,25 cm
+q384rd3-15t4el3,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,1.25 cm
+qlsq7rq-1ejeab0,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 3 m tall is 4 m from the hole. Find the height of the image.,18.75 cm
+q1l8qfm6-12g6ao4,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 2 m tall is 10 m from the hole. Find the height of the image.,2 cm
+q2nx2io-d760f6,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 3 m tall is 4 m from the hole. Find the height of the image.,7.5 cm
+qx6qjmz-69kf3f,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,25 cm
+qw51qe7-1fwqhoh,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 1 m tall is 2 m from the hole. Find the height of the image.,12.5 cm
+q1vzeklb-8jnmfb,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 1 m tall is 10 m from the hole. Find the height of the image.,0.5 cm
+q15gr6z2-1d01ie0,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 3 m tall is 2 m from the hole. Find the height of the image.,30 cm
+q1xw1jhw-i93nok,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 1 m tall is 5 m from the hole. Find the height of the image.,1 cm
+q1nbw0iw-djlcye,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,20 cm
+qnh9fi8-cnjnci,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 3 m tall is 10 m from the hole. Find the height of the image.,1.5 cm
+q8py5vv-1ooznz5,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 3 m tall is 5 m from the hole. Find the height of the image.,3 cm
+q1i67ojh-1emdfpb,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,40 cm
+qtms8px-18aly6x,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 3 m tall is 10 m from the hole. Find the height of the image.,6 cm
+q1lqv4r8-zcwbam,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,10 cm
+q1u9yzkb-1ccu8ax,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,5 cm
+q1361kkw-h4y06m,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 4 m tall is 2 m from the hole. Find the height of the image.,50 cm
+q1pnfnmx-1jt98w3,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 2 m tall is 5 m from the hole. Find the height of the image.,8 cm
+q1mi1dm8-jj5zx6,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 1 m tall is 2 m from the hole. Find the height of the image.,10 cm
+q3k788t-hfq9un,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 4 m tall is 10 m from the hole. Find the height of the image.,2 cm
+q1ewvqw-1d2u3ba,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 4 m tall is 5 m from the hole. Find the height of the image.,4 cm
+qztkrqs-1q3kfby,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 25 cm from the hole. An object 2 m tall is 5 m from the hole. Find the height of the image.,10 cm
+qxbrtnd-1hl7pbn,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,20 cm
+q1l7hngv-7crx81,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,5 cm
+q1obsk9z-bpncs9,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,20 cm
 qjystqj-1w368v,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 20 cm. Find the image distance.,60 cm
 qqznpzi-wfnnk2,Physics,Reflection of light,True,calculated,"rule 3014, 1.5",A mirror forms an image 30 cm from it of an object 20 cm from it. Find the linear magnification.,1.5
 q14p493s-1r89luy,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 30°. The reflected ray turns through ___.,60°
@@ -6087,11 +6087,11 @@ qagvw20-1ah411a,Physics,Characteristics of sound waves,True,pending,,"If the amp
 q163cnyl-8fm45x,Physics,Characteristics of sound waves,True,pending,,A pipe closed at one end has a fundamental frequency of 170 Hz. What is its first overtone frequency?,510 Hz
 q3f8jnr-1ma7xon,Physics,Characteristics of sound waves,True,pending,,The tension in a stretched string is increased fourfold while its length and mass per unit length remain constant. Its fundamental frequency becomes,twice the original
 quuia3j-12clm0v,Physics,Characteristics of sound waves,True,pending,,Sound intensity increases from 10⁻⁸ W/m² to 10⁻⁵ W/m². What is the increase in sound level?,30 dB
-q1q7dclf-4jjt7p,Physics,Light energy,True,pending,,A solar eclipse happens when ___.,the Moon is between the Sun and Earth
-q9h9g1c-axm1mw,Physics,Light energy,True,pending,,Which is a luminous object?,the Sun
-qiem4hu-10s3vvo,Physics,Light energy,True,pending,,The speed of light in a vacuum is approximately ___.,3.0×10⁸ m/s
-q1fx3m0n-d9vkyb,Physics,Light energy,True,pending,,Light travels from air into glass of refractive index 1.5. Its speed in glass is approximately ___.,2.0×10⁸ m/s
-qll2l2j-1lzuhk5,Physics,Light energy,True,pending,,"A ray enters glass from air at an angle of incidence 30°. If the refracted angle is 19.5°, the refractive index is approximately ___.",1.50
+q1q7dclf-4jjt7p,Physics,Light energy,True,physics desk review,P25-O04.1,A satellite sees a small dark patch crossing Earth during an eclipse. Which arrangement casts that shadow?,the Moon is between the Sun and Earth
+q9h9g1c-axm1mw,Physics,Light energy,True,physics desk review,P25-O02.1,"If incident visible light were blocked, which would still emit intense visible light of its own?",the Sun
+qiem4hu-10s3vvo,Physics,Light energy,True,physics desk review,P25-O03.1,The speed of light in a vacuum is approximately ___.,3.0×10⁸ m/s
+q1fx3m0n-d9vkyb,Physics,Light energy,True,calculated,P25-O03.1,Light travels from air into glass of refractive index 1.5. Its speed in glass is approximately ___.,2.0×10⁸ m/s
+qll2l2j-1lzuhk5,Physics,Light energy,True,calculated,P25-O03.1,"A ray enters glass from air at an angle of incidence 30°. If the refracted angle is 19.5°, the refractive index is approximately ___.",1.50
 qeflbbc-hgh0gu,Physics,Reflection of light,True,pending,,Mirrors inclined at 60° form ___ images.,5
 q1n6dhh1-4vykcv,Physics,Reflection of light,True,pending,,A convex mirror always forms an image that is ___.,"virtual, erect and diminished"
 qrjq4br-1fa7ao7,Physics,Reflection of light,True,pending,,An object is 4 cm in front of a plane mirror. Its image is formed ___.,4 cm behind the mirror
@@ -6921,6 +6921,11 @@ qpub30m-8w0h4c,Chemistry,"Carbohydrates, proteins and polymers",True,"new, autho
 qyc3ysd-69xacn,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O40.1,"Which combination matches material, structural feature and use?","Nylon, polyamide chains, strong fibres"
 qjq1z6d-1efkul,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O41.1,Why can a polyethene article be remoulded on heating while a cured thermosetting resin cannot?,"Polyethene chains can slide when softened, but the resin has a permanent network."
 qsadhag-10bf0ck,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O34.1,A sugar solution gives no brick-red precipitate in a reducing-sugar test. After hydrolysis and neutralisation it gives a positive result. Which pure sugar fits?,Sucrose
+qtpfy26-1vfbkv0,Physics,Light energy,True,"new, author checked",P25-O01.1,Which pair consists of a natural emitter followed by an artificial emitter?,Lightning and a glowing LED
+qwxnopi-1w68nw6,Physics,Light energy,True,"new, author checked",P25-O04.2,Two small lamps cast overlapping shadows of a ball. At X only one lamp is visible. What region contains X?,Penumbra
+q1x8ouv9-18dwlsx,Physics,Light energy,True,"new, author checked",P25-O05.2,Why does greatly widening a small pinhole make a projected image brighter but less sharp?,More rays from each point reach different places on the screen
+q1xm4jjq-1wk0yqs,Physics,Light energy,True,"new, author checked",P25-O05.1,A projected pinhole image is 6 cm high. The screen distance is doubled while the object distance is tripled. Find the new height.,4 cm
+q16tscw7-1caay6p,Physics,Light energy,True,"new, author checked",P25-O03.1,A 600 nm wave in air enters glass of index 1.5. Which change occurs?,Wavelength falls to 400 nm
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

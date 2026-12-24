@@ -1435,5 +1435,22 @@
   ],
   "C17-O41": [
     "17:heat response and cross-links"
+  ],
+  "P25-O01": [
+    "02+03:distinguish natural and artificial emitters"
+  ],
+  "P25-O02": [
+    "04:distinguish reflection from emission"
+  ],
+  "P25-O03": [
+    "05+06:calculate wave properties in different media"
+  ],
+  "P25-O04": [
+    "07:explain eclipse alignments",
+    "07:predict shadow zones"
+  ],
+  "P25-O05": [
+    "08:calculate image dimensions",
+    "08:explain image formation and aperture effects"
   ]
 }

@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from light_check import assess as light
 from hydrocarbon_check import assess as hydrocarbons
 from ac_check import assess as ac
 from current_check import assess as circuits
@@ -31,6 +32,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (light,('Light energy',)),
     (hydrocarbons,('Organic compounds: nomenclature and hydrocarbons',)),
     (ac,('Simple a.c. circuits',)),
     (circuits,('Current electricity','Electrical energy and power')),

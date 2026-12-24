@@ -12,6 +12,11 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q3lody8-1qeynpi','q19okwlf-c14zzh'],
+  ['q12uznsu-1a9cpni','q15nmijn-1q6jwtl'],
+  ['qk1ynpk-101q4j4','qdemqn0-1oz8boe'],
+  ['qdgp4tu-1qbjwdy','q1q7dclf-4jjt7p'],
+  ['q1uj34jp-6d2hdx','q9h9g1c-axm1mw'],
   ['qbak103-197ivor','qte9e8a-1uzc1r2'],
   ['qtc6hgr-10gbk1h','qmyrwtz-113ufnv'],
   ['q7vshfk-195jxbq','q1h2uyke-xd8ow2'],
@@ -851,6 +856,7 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['qdemqn0-1oz8boe','1023'],
   ['qmyrwtz-113ufnv','1032'],
   ['q1ppl2ga-upmu20','2103'],
   ['q1r66rro-1nz04vc','0132'],
@@ -1179,7 +1185,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:16, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:17, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1411,6 +1417,11 @@ const batchFourteenCredit = {
     "c2"
   ]
 };
+const batchFifteenCredit = {
+  "qdemqn0-1oz8boe": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1525,6 +1536,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].includes(record.revision)) &&
        batchFourteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16].includes(record.revision)) &&
+       batchFifteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

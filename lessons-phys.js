@@ -142,8 +142,8 @@ LP('Light energy','Light energy',[
  ['Pin-hole camera','Image height/object height = image distance/object distance. The image is real, inverted and smaller for a distant object.'],
  ['Method','Draw straight rays and use similar triangles.']
 ],'Object 1 m tall, 4 m from the hole, screen 10 cm away: image = 1 m × 0.1/4 = 2.5 cm.',[
- ['A solar eclipse happens when ___.',['the Moon is between the Sun and Earth','the Earth is between the Sun and Moon','the Sun is between Earth and Moon','the Moon is far away'],0,'The Moon’s shadow falls on Earth.'],
- ['Which is a luminous object?',['the Sun','the Moon','a mirror','a planet'],0,'It makes its own light.'],
+ ['A satellite sees a small dark patch crossing Earth during an eclipse. Which arrangement casts that shadow?',['the Moon is between the Sun and Earth','the Earth is between the Sun and Moon','the Sun is between Earth and Moon','the Moon is far away'],0,'The nearer Moon intercepts sunlight before it reaches Earth. In a lunar eclipse the shadow falls on the Moon instead.'],
+ ['If incident visible light were blocked, which would still emit intense visible light of its own?',['the Sun','the Moon','a mirror','a planet'],0,'The hot Sun emits visible radiation. A mirror and the visible faces of the Moon and ordinary planets mainly reflect sunlight.'],
  ["The speed of light in a vacuum is approximately ___.",["3.0×10⁸ m/s","3.0×10⁶ m/s","3.0×10⁵ m/s","3.0×10¹⁰ m/s"],0,"The accepted vacuum speed is approximately 3.0×10⁸ m/s."],
  ["Light travels from air into glass of refractive index 1.5. Its speed in glass is approximately ___.",["2.0×10⁸ m/s","3.0×10⁸ m/s","4.5×10⁸ m/s","1.5×10⁸ m/s"],0,"n=c/v, so v=3×10⁸/1.5=2×10⁸ m/s."],
  ["A ray enters glass from air at an angle of incidence 30°. If the refracted angle is 19.5°, the refractive index is approximately ___.",["1.50","0.67","1.00","2.00"],0,"n=sin i/sin r=sin30°/sin19.5°≈0.5/0.333≈1.50."]]),
