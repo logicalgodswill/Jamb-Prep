@@ -1239,5 +1239,51 @@
   "C11-O11": [
     "07:corrosion and sacrificial protection",
     "07:barriers and plating"
+  ],
+  "P33-O01": [
+    "02:emf terminal voltage and lost volts"
+  ],
+  "P33-O02": [
+    "03+04:Ohm law and measurements"
+  ],
+  "P33-O03": [
+    "05:balance a metre bridge"
+  ],
+  "P33-O04": [
+    "06:series",
+    "06:parallel",
+    "06:combined networks"
+  ],
+  "P33-O05": [
+    "03:resistivity and dimensions",
+    "03:conductivity"
+  ],
+  "P33-O06": [
+    "07:compare emf",
+    "07:measure current",
+    "07:measure internal resistance"
+  ],
+  "P33-O07": [
+    "07:null method advantage"
+  ],
+  "P33-O08": [
+    "08:junction rule",
+    "08:loop rule"
+  ],
+  "P34-O01": [
+    "02:power current and resistance",
+    "03:energy and billing"
+  ],
+  "P34-O02": [
+    "04:transmission loss and voltage"
+  ],
+  "P34-O03": [
+    "05:Joule heating"
+  ],
+  "P34-O04": [
+    "06:parallel wiring"
+  ],
+  "P34-O05": [
+    "07:fuse placement and rating"
   ]
 }

@@ -660,3 +660,23 @@ C11-O10.1,C11-O10,6,C11-C05,6,industrial extraction,local rubric met
 C11-O10.2,C11-O10,6,C11-C05,6,brine products,local rubric met
 C11-O11.1,C11-O11,6,C11-C07,6,corrosion and sacrificial protection,local rubric met
 C11-O11.2,C11-O11,6,C11-C07,6,barriers and plating,local rubric met
+P33-O01.1,P33-O01,14,P33-C02,14,emf terminal voltage and lost volts,local rubric met
+P33-O02.1,P33-O02,14,P33-C03 P33-C04,14,Ohm law and measurements,local rubric met
+P33-O03.1,P33-O03,14,P33-C05,14,balance a metre bridge,local rubric met
+P33-O04.1,P33-O04,14,P33-C06,14,series,local rubric met
+P33-O04.2,P33-O04,14,P33-C06,14,parallel,local rubric met
+P33-O04.3,P33-O04,14,P33-C06,14,combined networks,local rubric met
+P33-O05.1,P33-O05,14,P33-C03,14,resistivity and dimensions,local rubric met
+P33-O05.2,P33-O05,14,P33-C03,14,conductivity,local rubric met
+P33-O06.1,P33-O06,14,P33-C07,14,compare emf,local rubric met
+P33-O06.2,P33-O06,14,P33-C07,14,measure current,local rubric met
+P33-O06.3,P33-O06,14,P33-C07,14,measure internal resistance,local rubric met
+P33-O07.1,P33-O07,15,P33-C07,14,null method advantage,local rubric met
+P33-O08.1,P33-O08,15,P33-C08,14,junction rule,local rubric met
+P33-O08.2,P33-O08,15,P33-C08,14,loop rule,local rubric met
+P34-O01.1,P34-O01,15,P34-C02,15,power current and resistance,local rubric met
+P34-O01.2,P34-O01,15,P34-C03,15,energy and billing,local rubric met
+P34-O02.1,P34-O02,15,P34-C04,15,transmission loss and voltage,local rubric met
+P34-O03.1,P34-O03,15,P34-C05,15,Joule heating,local rubric met
+P34-O04.1,P34-O04,15,P34-C06,15,parallel wiring,local rubric met
+P34-O05.1,P34-O05,15,P34-C07,15,fuse placement and rating,local rubric met

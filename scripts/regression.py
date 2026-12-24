@@ -68,6 +68,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='54d9a277ca775d8a64de51fc57b74cb49ae28930842a08e54237eff9c1f78d46'
     prior=historical[:6878]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='528874cacb1e30920a3d9ecdcbd47c6930b385b93c7ae9383f6400d7b83815bf'
+    prior=page.evaluate('examSlots.slice(0,6888).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='45963aebd77c90d36341f42fbb5f76aab19e5e5394dd756c985eb00429d3720f'
     original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -96,7 +98,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,506,2762], Chemistry:[30,288,1334]
+        Physics:[45,516,2772], Chemistry:[30,288,1334]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -104,7 +106,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1362','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1372','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -143,7 +145,7 @@ def check_bank(page):
       check(practiceItems.length===Object.values(reviewedGroups).reduce((n,g)=>n+Object.keys(g).length,0) && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
       for(const s of SUBJECTS)check(reviewedRound(s,'All').every(q=>q.subject===s),'reviewed subject');
       check(reviewedRound('English','Consonants and consonant clusters').length===2,'consonant review');
-      check(reviewedRound('Physics','Current electricity').length===0,'empty reviewed topic');
+      check(reviewedRound('Physics','Simple a.c. circuits').length===0,'empty reviewed topic');
       for(const [name,groups] of Object.entries(reviewedGroups)){
         const actual=reviewedRound('All',name);
         check(actual.length===Object.keys(groups).length && actual.every(q=>q.topic===name),'review scope '+name);
@@ -284,7 +286,7 @@ def check_browser(browser, url):
         document.querySelector('[data-answer]').click();
         if(!$('lessonFeedback').textContent)return false;
       }
-      for(const [subject,topic] of [['Mathematics','Euclidean geometry and construction'],['Mathematics','Mensuration'],['Mathematics','Coordinate geometry'],['Mathematics','Trigonometry'],['Physics','Motion'],['Physics','Equilibrium of forces'],
+      for(const [subject,topic] of [['Mathematics','Euclidean geometry and construction'],['Mathematics','Mensuration'],['Mathematics','Coordinate geometry'],['Mathematics','Trigonometry'],['Physics','Motion'],['Physics','Equilibrium of forces'],['Physics','Current electricity'],
           ['Chemistry','Acids, bases and salts'],['Chemistry','Solubility, solutions and colloids'],['Chemistry','Energy changes'],['Chemistry','Chemical combination and the mole']]){
         openCourse(subject,lessonIndex(subject,topic));
         const graph=$('learningPanel').querySelector('svg[role="img"][aria-label][viewBox="0 0 320 190"]');

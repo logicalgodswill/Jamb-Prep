@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Current and electrical power after abadefe
+
+Hosted joint electrolysis run 51613089224 passed. Recomputed 117 generated cases and desk-checked 36 records. Added ten provisional applications and a series-parallel network diagram. The syllabus wording “electromagnetic force” for emf is interpreted as electromotive force, measured in volts. Addressed potentiometer methods, conductivity, mesh equations, transmission losses and circuit protection. Passed 6888 previous slots, 2000 mock selections, offline network diagram, failed update and upgrade from abadefe.
+
+353/594 locally supported objectives, 2 partial and 239 candidate only. 680 skills mapped. 85 groups and 4900 standalone plus 60 grouped slots. Of 6978 records, 3843 calculated, 1755 desk, 461 author-only and 919 pending. Next P38 alternating current.
+
 ## Joint electrolysis milestone after e1dc295
 
 P39 and C11 have local evidence for all sixteen objectives. Recomputed 93 bank keys, desk-reviewed forty, retained the retired duplicate at slot 3723 outside sampling and added ten provisional cases. The silver half-cell is Ag⁺/Ag at +0.80 V. Corrected two charge labels and removed stray aluminium annotations. Specified molten media for Mg and Al deposition and removed misleading intermediate rounding. Gas excitation now distinguishes photon emission from ion production.

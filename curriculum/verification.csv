@@ -131,8 +131,8 @@ qodofx0-cw3n7s,Physics,Dispersion of light and electromagnetic spectrum,True,pen
 q1rvyycf-edgksp,Physics,Electrostatics,True,calculated,"rule 3196, 0.6 N",Two point charges of +2 μC and +3 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),0.6 N
 q1lzgdk9-kined,Physics,Capacitors,True,pending,,Two capacitors of 4 μF and 12 μF are connected in series. Their effective capacitance is ___.,3 μF
 qi0pc8-2r9wn6,Physics,Electric cells,True,pending,,Which of the following is a secondary cell?,lead-acid accumulator
-q1c1614w-12curp6,Physics,Current electricity,True,pending,,A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the terminal potential difference.,5 V
-qtvi63l-121tdq7,Physics,Electrical energy and power,True,pending,,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
+q1c1614w-12curp6,Physics,Current electricity,True,physics desk review,P33-O01.1,A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the terminal potential difference.,5 V
+qtvi63l-121tdq7,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
 qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
 qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,"rule 135, 60 V",An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,60 V
 q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,pending,,The peak value of an alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
@@ -293,10 +293,10 @@ q11qd2mn-1qavqwh,Physics,Capacitors,True,pending,,Capacitors of 2 μF and 3 μF 
 q10c1xzt-s2p6o9,Physics,Capacitors,True,calculated,"rule 291, 0.005 J",Find the energy stored in a 100 μF capacitor charged to 10 V.,5 × 10⁻³ J
 qhdfpde-1b0lwve,Physics,Electric cells,True,pending,,Local action in a simple cell is caused by ___.,impurities in the zinc plate
 q14jmt94-sn0pma,Physics,Electric cells,True,pending,,Polarisation in a simple cell is reduced by ___.,a depolariser such as manganese(IV) oxide
-q1d56zeb-fri901,Physics,Current electricity,True,pending,,Three 6 Ω resistors are connected in parallel. Their effective resistance is ___.,2 Ω
-qwbegk6-uiya9o,Physics,Current electricity,True,pending,,Find the current through a 12 Ω resistor connected to a 24 V supply.,2 A
-qsuaasf-165z55d,Physics,Electrical energy and power,True,pending,,A 60 W bulb operates on a 240 V supply. Find the current.,0.25 A
-q18941z1-i3cjex,Physics,Electrical energy and power,True,pending,,A 2.2 kW kettle is used on a 220 V mains supply. The current drawn is ___.,10 A
+q1d56zeb-fri901,Physics,Current electricity,True,physics desk review,P33-O04.2,Three 6 Ω resistors are connected in parallel. Their effective resistance is ___.,2 Ω
+qwbegk6-uiya9o,Physics,Current electricity,True,physics desk review,P33-O02.1,Find the current through a 12 Ω resistor connected to a 24 V supply.,2 A
+qsuaasf-165z55d,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 60 W bulb operates on a 240 V supply. Find the current.,0.25 A
+q18941z1-i3cjex,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 2.2 kW kettle is used on a 220 V mains supply. The current drawn is ___.,10 A
 ql8k7ft-1cj8cvt,Physics,Magnets and magnetic fields,True,pending,,Which of these is a ferromagnetic material?,iron
 q11sht5-16y8xy5,Physics,Magnets and magnetic fields,True,pending,,Soft iron is used for the cores of electromagnets because it is ___.,easily magnetised and demagnetised
 qt4ctdq-18ebefm,Physics,Magnets and magnetic fields,True,pending,,The angle between the geographic meridian and the magnetic meridian at a place is called the ___.,angle of declination
@@ -3370,126 +3370,126 @@ qotjw6w-1urnl8s,Physics,Electric cells,True,pending,,A cell of e.m.f. 6 V and in
 q42sajz-kkuav9,Physics,Electric cells,True,calculated,"rule 3325, 0.5 A",A cell of e.m.f. 3 V and internal resistance 2 Ω is connected to a 4 Ω resistor. Find the current.,0.5 A
 q1bk2zhj-j7etz7,Physics,Electric cells,True,calculated,"rule 3317, 0.2 Ω","5 identical cells, each of e.m.f. 6 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/5 Ω
 qemes1l-1bownd9,Physics,Electric cells,True,calculated,"rule 3325, 0.25 A",A cell of e.m.f. 1.5 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the current.,0.25 A
-q1nyrtba-1mb2l66,Physics,Current electricity,True,pending,,A current of 3 A flows through a 20 Ω resistor. Find the potential difference across it.,60 V
-q1rd6rpi-tvefoo,Physics,Current electricity,True,pending,,Resistors of 4 Ω and 12 Ω are connected in parallel. Find the effective resistance.,3 Ω
-qgr20w7-mctokh,Physics,Current electricity,True,pending,,5 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,2 Ω
-q14x7927-n1nxr3,Physics,Current electricity,True,calculated,"rule 3379, 21 Ω","Three resistors of 17 Ω, 2 Ω and 2 Ω are connected in series. The total resistance is ___.",21 Ω
-q1c02zk6-1rmigyc,Physics,Current electricity,True,pending,,A 6 Ω resistor is connected to a 60 V supply. Find the current.,10 A
-q62j071-xfpjm7,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 10 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",15 Ω
-q1fw44jo-b0bcs6,Physics,Current electricity,True,pending,,The resistivity of a wire depends on ___.,the material and temperature of the wire
-q1u74k2w-zv572y,Physics,Current electricity,True,pending,,A current of 2 A flows through a 12 Ω resistor. Find the potential difference across it.,24 V
-qm4g6mb-jmxpdl,Physics,Current electricity,True,pending,,Resistors of 30 Ω and 60 Ω are connected in parallel. Find the effective resistance.,20 Ω
-q1vjrfw2-i6ccxq,Physics,Current electricity,True,pending,,4 identical resistors of 6 Ω are connected in parallel. The total resistance is ___.,1.5 Ω
-q1vgaedt-ekqn55,Physics,Current electricity,True,calculated,"rule 3379, 15 Ω","Three resistors of 4 Ω, 8 Ω and 3 Ω are connected in series. The total resistance is ___.",15 Ω
-q1atbevy-18hq6my,Physics,Current electricity,True,pending,,A wire has its length multiplied by 2 and its cross-sectional area multiplied by 3. Its resistance is multiplied by ___.,2/3
-q1dkdw2m-1p30t7o,Physics,Current electricity,True,pending,,A 4 Ω resistor is connected to a 60 V supply. Find the current.,15 A
-q1ybxrbp-1wagekr,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 15 Ω balances at 40 cm from the end. Find the unknown resistance (it is in the gap with the 40 cm side: X/R = l/(100 − l)).",10 Ω
-q14lwg1j-wojfcf,Physics,Current electricity,True,pending,,A current of 2 A flows through a 20 Ω resistor. Find the potential difference across it.,40 V
-q1ht4hqj-1pqgr3r,Physics,Current electricity,True,pending,,Resistors of 3 Ω and 6 Ω are connected in parallel. Find the effective resistance.,2 Ω
-q1ig2rx8-xul1m0,Physics,Current electricity,True,pending,,4 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.,5 Ω
-q10u8fqo-1u1z6cg,Physics,Current electricity,True,calculated,"rule 3379, 35 Ω","Three resistors of 3 Ω, 16 Ω and 16 Ω are connected in series. The total resistance is ___.",35 Ω
-ql34j77-f193kb,Physics,Current electricity,True,pending,,A 8 Ω resistor is connected to a 12 V supply. Find the current.,1.5 A
-qitx1c0-vqneiq,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 15 Ω balances at 25 cm from the end. Find the unknown resistance (it is in the gap with the 25 cm side: X/R = l/(100 − l)).",5 Ω
-q773f6k-1iwnvek,Physics,Current electricity,True,pending,,A current of 0.5 A flows through a 4 Ω resistor. Find the potential difference across it.,2 V
-qkmav1f-i9tpc7,Physics,Current electricity,True,pending,,Resistors of 10 Ω and 15 Ω are connected in parallel. Find the effective resistance.,6 Ω
-q6h7y47-h1kmvf,Physics,Current electricity,True,pending,,4 identical resistors of 12 Ω are connected in parallel. The total resistance is ___.,3 Ω
-q1dslwp9-366pkf,Physics,Current electricity,True,calculated,"rule 3379, 13 Ω","Three resistors of 2 Ω, 9 Ω and 2 Ω are connected in series. The total resistance is ___.",13 Ω
-q2kwono-136ccl6,Physics,Current electricity,True,pending,,A wire has its length multiplied by 3 and its cross-sectional area multiplied by 2. Its resistance is multiplied by ___.,3/2
-q396nq0-pijam2,Physics,Current electricity,True,pending,,A 10 Ω resistor is connected to a 24 V supply. Find the current.,2.4 A
-q19c7y4w-7gghvs,Physics,Current electricity,True,pending,,3 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,3.33 Ω
-qbuusmm-8nzr7o,Physics,Current electricity,True,calculated,"rule 3379, 26 Ω","Three resistors of 7 Ω, 10 Ω and 9 Ω are connected in series. The total resistance is ___.",26 Ω
-qz2ot0b-18w0cpv,Physics,Current electricity,True,calculated,"rule 3379, 33 Ω","Three resistors of 7 Ω, 18 Ω and 8 Ω are connected in series. The total resistance is ___.",33 Ω
-qz1lv0b-404ecj,Physics,Current electricity,True,pending,,A wire has its length multiplied by 4 and its cross-sectional area multiplied by 2. Its resistance is multiplied by ___.,2
-q12xczz8-eqjoc4,Physics,Current electricity,True,pending,,A 6 Ω resistor is connected to a 48 V supply. Find the current.,8 A
-q132l91k-ik1pp0,Physics,Current electricity,True,calculated,"rule 3379, 16 Ω","Three resistors of 5 Ω, 5 Ω and 6 Ω are connected in series. The total resistance is ___.",16 Ω
-q113p158-1fdqqyc,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 20 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",30 Ω
-qf7qzs5-1gxdi1b,Physics,Current electricity,True,pending,,A current of 2 A flows through a 4 Ω resistor. Find the potential difference across it.,8 V
-q1hakkpl-2ghqkr,Physics,Current electricity,True,pending,,Resistors of 6 Ω and 12 Ω are connected in parallel. Find the effective resistance.,4 Ω
-q1u7vibc-esm7kg,Physics,Current electricity,True,pending,,2 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.,10 Ω
-qexn817-o3j75n,Physics,Current electricity,True,calculated,"rule 3379, 31 Ω","Three resistors of 13 Ω, 8 Ω and 10 Ω are connected in series. The total resistance is ___.",31 Ω
-q1i5tok5-aqu2gb,Physics,Current electricity,True,pending,,A 8 Ω resistor is connected to a 60 V supply. Find the current.,7.5 A
-q145zmfp-89j4kf,Physics,Current electricity,True,pending,,A current of 5 A flows through a 12 Ω resistor. Find the potential difference across it.,60 V
-q1v50gyn-1v6f587,Physics,Current electricity,True,pending,,Resistors of 6 Ω and 3 Ω are connected in parallel. Find the effective resistance.,2 Ω
-q1k3ewnu-1tdodu2,Physics,Current electricity,True,pending,,3 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.,6.67 Ω
-qf9yqgc-1lvscpa,Physics,Current electricity,True,calculated,"rule 3379, 53 Ω","Three resistors of 19 Ω, 19 Ω and 15 Ω are connected in series. The total resistance is ___.",53 Ω
-q16ak0th-1s2ih5b,Physics,Current electricity,True,pending,,A 4 Ω resistor is connected to a 24 V supply. Find the current.,6 A
-q1pvi2m0-13otkmi,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 15 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",22.5 Ω
-q19tbgxi-71rlt6,Physics,Current electricity,True,pending,,A current of 5 A flows through a 4 Ω resistor. Find the potential difference across it.,20 V
-qj1zf2a-1bc91xg,Physics,Current electricity,True,calculated,"rule 3379, 29 Ω","Three resistors of 7 Ω, 14 Ω and 8 Ω are connected in series. The total resistance is ___.",29 Ω
-q15wecyb-w7sxyt,Physics,Current electricity,True,pending,,A 6 Ω resistor is connected to a 36 V supply. Find the current.,6 A
-q1dr3y68-1ntvego,Physics,Current electricity,True,pending,,A current of 2 A flows through a 6 Ω resistor. Find the potential difference across it.,12 V
-q10w8z3v-1rgs7j1,Physics,Current electricity,True,pending,,2 identical resistors of 6 Ω are connected in parallel. The total resistance is ___.,3 Ω
-qzb9idn-js3q05,Physics,Current electricity,True,calculated,"rule 3379, 28 Ω","Three resistors of 4 Ω, 19 Ω and 5 Ω are connected in series. The total resistance is ___.",28 Ω
-q15dcncv-13e6pyb,Physics,Current electricity,True,pending,,A wire has its length multiplied by 2 and its cross-sectional area multiplied by 4. Its resistance is multiplied by ___.,1/2
-qmmivjb-hfqv4l,Physics,Current electricity,True,pending,,A 2 Ω resistor is connected to a 60 V supply. Find the current.,30 A
-q1kb5xwz-x1o2sb,Physics,Current electricity,True,pending,,4 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,2.5 Ω
-qahwb2t-1xwx21,Physics,Current electricity,True,calculated,"rule 3379, 18 Ω","Three resistors of 4 Ω, 12 Ω and 2 Ω are connected in series. The total resistance is ___.",18 Ω
-q10tmqoe-nhlfv4,Physics,Current electricity,True,pending,,A 8 Ω resistor is connected to a 24 V supply. Find the current.,3 A
-q1vopvm4-s5v4gk,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 5 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",7.5 Ω
-q1nxaxv5-1ktnnnr,Physics,Current electricity,True,pending,,A current of 1 A flows through a 12 Ω resistor. Find the potential difference across it.,12 V
-qh4z1tu-1hcp3mq,Physics,Current electricity,True,calculated,"rule 3379, 53 Ω","Three resistors of 17 Ω, 16 Ω and 20 Ω are connected in series. The total resistance is ___.",53 Ω
-qo36flt-155dijx,Physics,Current electricity,True,pending,,"In a metre bridge, a known resistance of 10 Ω balances at 20 cm from the end. Find the unknown resistance (it is in the gap with the 20 cm side: X/R = l/(100 − l)).",2.5 Ω
-qqvxbwa-a367q6,Physics,Current electricity,True,calculated,"rule 3379, 29 Ω","Three resistors of 10 Ω, 9 Ω and 10 Ω are connected in series. The total resistance is ___.",29 Ω
-qrjrmbg-1jj5sek,Physics,Electrical energy and power,True,pending,,A device on a 240 V supply draws a current of 5 A. Find its power.,1200 W
-qds1wis-3t7jrg,Physics,Electrical energy and power,True,calculated,"rule 3437, 2500 J",A current of 5 A flows through a 10 Ω resistor for 10 s. Find the heat produced.,2500 J
-q1e9xua7-13x1dcb,Physics,Electrical energy and power,True,pending,,"In household wiring, the fuse is placed in the ___ wire.",live
-qpjsptz-15sgol1,Physics,Electrical energy and power,True,pending,,Appliances in a house are connected in parallel so that ___.,each gets the full supply voltage and can work independently
-qulwb6t-153ur89,Physics,Electrical energy and power,True,pending,,A device on a 240 V supply draws a current of 10 A. Find its power.,2400 W
-q1evj98o-wxpwfe,Physics,Electrical energy and power,True,calculated,"rule 3441, 2205 ₦",A 1.5 kW heater is used for 3 hours daily. Find the cost of using it for 7 days at ₦70 per kWh.,"₦2,205"
-q3ab8lt-1dih1il,Physics,Electrical energy and power,True,pending,,A 100 W lamp is rated for 240 V. Find its resistance.,576 Ω
-q4vubhe-pzmtig,Physics,Electrical energy and power,True,calculated,"rule 3437, 25000 J",A current of 5 A flows through a 50 Ω resistor for 20 s. Find the heat produced.,25000 J
-q1anxrjl-1u3offp,Physics,Electrical energy and power,True,pending,,A device on a 110 V supply draws a current of 0.5 A. Find its power.,55 W
-q1u4gkpn-9vwfyh,Physics,Electrical energy and power,True,calculated,"rule 3441, 4410 ₦",A 3 kW heater is used for 3 hours daily. Find the cost of using it for 7 days at ₦70 per kWh.,"₦4,410"
-qx1da55-srl5c7,Physics,Electrical energy and power,True,pending,,A 100 W lamp is rated for 220 V. Find its resistance.,484 Ω
-qbk6ep9-13m5amx,Physics,Electrical energy and power,True,calculated,"rule 3437, 5000 J",A current of 5 A flows through a 10 Ω resistor for 20 s. Find the heat produced.,5000 J
-q5a20z6-vzj7lq,Physics,Electrical energy and power,True,calculated,"rule 3441, 560 ₦",A 1 kW heater is used for 2 hours daily. Find the cost of using it for 7 days at ₦40 per kWh.,₦560
-q1m3howt-vs0qtr,Physics,Electrical energy and power,True,calculated,"rule 3437, 2400 J",A current of 2 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,2400 J
-q19ej6u7-uqdx4l,Physics,Electrical energy and power,True,pending,,A device on a 110 V supply draws a current of 5 A. Find its power.,550 W
-qiv53su-1dmy2ng,Physics,Electrical energy and power,True,calculated,"rule 3441, 1575 ₦",A 1.5 kW heater is used for 3 hours daily. Find the cost of using it for 7 days at ₦50 per kWh.,"₦1,575"
-q1cp93hg-13tq7vy,Physics,Electrical energy and power,True,pending,,A 1000 W lamp is rated for 100 V. Find its resistance.,10 Ω
-q1jhcvf-x210kv,Physics,Electrical energy and power,True,calculated,"rule 3437, 5400 J",A current of 3 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,5400 J
-q6k8n48-al8cig,Physics,Electrical energy and power,True,calculated,"rule 3441, 2800 ₦",A 2 kW heater is used for 4 hours daily. Find the cost of using it for 5 days at ₦70 per kWh.,"₦2,800"
-qzugl6p-14iyu0d,Physics,Electrical energy and power,True,calculated,"rule 3437, 1600 J",A current of 4 A flows through a 10 Ω resistor for 10 s. Find the heat produced.,1600 J
-q1u9qhn2-1pd1pcg,Physics,Electrical energy and power,True,calculated,"rule 3437, 9600 J",A current of 4 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,9600 J
-q19jq65x-1lwa5hb,Physics,Electrical energy and power,True,pending,,A device on a 220 V supply draws a current of 1 A. Find its power.,220 W
-qt22vcp-rlzozx,Physics,Electrical energy and power,True,calculated,"rule 3441, 1600 ₦",A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦40 per kWh.,"₦1,600"
-q1khkpc0-1qa7126,Physics,Electrical energy and power,True,calculated,"rule 3437, 15000 J",A current of 5 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,15000 J
-qpmeutp-tbcy5b,Physics,Electrical energy and power,True,calculated,"rule 3441, 9000 ₦",A 1.5 kW heater is used for 5 hours daily. Find the cost of using it for 30 days at ₦40 per kWh.,"₦9,000"
-quf7du0-1q1wqvy,Physics,Electrical energy and power,True,pending,,A 1000 W lamp is rated for 220 V. Find its resistance.,48.4 Ω
-qfwb3qf-zjzx1l,Physics,Electrical energy and power,True,calculated,"rule 3437, 4000 J",A current of 2 A flows through a 50 Ω resistor for 20 s. Find the heat produced.,4000 J
-ql3761n-grhzn,Physics,Electrical energy and power,True,calculated,"rule 3441, 5040 ₦",A 3 kW heater is used for 4 hours daily. Find the cost of using it for 7 days at ₦60 per kWh.,"₦5,040"
-qvpum5t-1xs4wfh,Physics,Electrical energy and power,True,pending,,A 2000 W lamp is rated for 200 V. Find its resistance.,20 Ω
-q10w4tf-xr37gz,Physics,Electrical energy and power,True,calculated,"rule 3437, 16000 J",A current of 4 A flows through a 50 Ω resistor for 20 s. Find the heat produced.,16000 J
-qmbymsj-zgemgv,Physics,Electrical energy and power,True,calculated,"rule 3441, 2800 ₦",A 2 kW heater is used for 4 hours daily. Find the cost of using it for 7 days at ₦50 per kWh.,"₦2,800"
-qzm8sux-n61jzd,Physics,Electrical energy and power,True,calculated,"rule 3437, 8000 J",A current of 4 A flows through a 50 Ω resistor for 10 s. Find the heat produced.,8000 J
-q1p8ewwh-hty4zb,Physics,Electrical energy and power,True,pending,,A device on a 240 V supply draws a current of 1 A. Find its power.,240 W
-q1bkyxr9-t0wjjh,Physics,Electrical energy and power,True,calculated,"rule 3441, 6000 ₦",A 2 kW heater is used for 5 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦6,000"
-q1ox7s0g-5b471q,Physics,Electrical energy and power,True,pending,,A 1000 W lamp is rated for 200 V. Find its resistance.,40 Ω
-q1l9x0i7-snrxon,Physics,Electrical energy and power,True,calculated,"rule 3441, 1800 ₦",A 1 kW heater is used for 3 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦1,800"
-qcxldj1-n18d6j,Physics,Electrical energy and power,True,calculated,"rule 3437, 10000 J",A current of 5 A flows through a 20 Ω resistor for 20 s. Find the heat produced.,10000 J
-q80w9cd-xe78ov,Physics,Electrical energy and power,True,calculated,"rule 3441, 3000 ₦",A 2 kW heater is used for 3 hours daily. Find the cost of using it for 10 days at ₦50 per kWh.,"₦3,000"
-q3nt2ww-13chkti,Physics,Electrical energy and power,True,calculated,"rule 3441, 1470 ₦",A 1.5 kW heater is used for 2 hours daily. Find the cost of using it for 7 days at ₦70 per kWh.,"₦1,470"
-qqhulz5-no8hh9,Physics,Electrical energy and power,True,pending,,A 60 W lamp is rated for 240 V. Find its resistance.,960 Ω
-q10bieeb-1wll8pn,Physics,Electrical energy and power,True,calculated,"rule 3437, 4800 J",A current of 4 A flows through a 5 Ω resistor for 60 s. Find the heat produced.,4800 J
-q1adj828-12bka0a,Physics,Electrical energy and power,True,calculated,"rule 3441, 750 ₦",A 1 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦50 per kWh.,₦750
-q17qlpkn-e2gx7z,Physics,Electrical energy and power,True,calculated,"rule 3437, 5000 J",A current of 5 A flows through a 20 Ω resistor for 10 s. Find the heat produced.,5000 J
-qdffaks-1ivi926,Physics,Electrical energy and power,True,pending,,A 500 W lamp is rated for 220 V. Find its resistance.,96.8 Ω
-q15v7apg-sy1u4c,Physics,Electrical energy and power,True,calculated,"rule 3437, 75000 J",A current of 5 A flows through a 50 Ω resistor for 60 s. Find the heat produced.,75000 J
-qwg8pzn-i22z13,Physics,Electrical energy and power,True,pending,,A device on a 110 V supply draws a current of 10 A. Find its power.,1100 W
-q1n7u4lm-1nqogiy,Physics,Electrical energy and power,True,calculated,"rule 3441, 4500 ₦",A 1.5 kW heater is used for 2 hours daily. Find the cost of using it for 30 days at ₦50 per kWh.,"₦4,500"
-qcaq1ty-u4o4nq,Physics,Electrical energy and power,True,calculated,"rule 3441, 1200 ₦",A 2 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦40 per kWh.,"₦1,200"
-q7163ht-l9y1xz,Physics,Electrical energy and power,True,pending,,A 100 W lamp is rated for 200 V. Find its resistance.,400 Ω
-q1ipxypp-1m5oz7x,Physics,Electrical energy and power,True,calculated,"rule 3441, 4200 ₦",A 1.5 kW heater is used for 4 hours daily. Find the cost of using it for 10 days at ₦70 per kWh.,"₦4,200"
-qiqmage-1r5t77o,Physics,Electrical energy and power,True,calculated,"rule 3441, 2100 ₦",A 1 kW heater is used for 3 hours daily. Find the cost of using it for 10 days at ₦70 per kWh.,"₦2,100"
-q11rsx76-olgyeq,Physics,Electrical energy and power,True,calculated,"rule 3437, 900 J",A current of 3 A flows through a 5 Ω resistor for 20 s. Find the heat produced.,900 J
-qatdzy8-rtol18,Physics,Electrical energy and power,True,pending,,A device on a 240 V supply draws a current of 0.5 A. Find its power.,120 W
-qx34lcj-xpdf91,Physics,Electrical energy and power,True,calculated,"rule 3441, 2400 ₦",A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦2,400"
-qrulrs4-1pqbvvy,Physics,Electrical energy and power,True,calculated,"rule 3437, 3200 J",A current of 4 A flows through a 20 Ω resistor for 10 s. Find the heat produced.,3200 J
-q60d2r1-5x4qn1,Physics,Electrical energy and power,True,calculated,"rule 3441, 2800 ₦",A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦70 per kWh.,"₦2,800"
-q17fz6rk-wyfp3g,Physics,Electrical energy and power,True,calculated,"rule 3441, 9000 ₦",A 3 kW heater is used for 5 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦9,000"
-qt6zpp4-sgo2fq,Physics,Electrical energy and power,True,pending,,A 500 W lamp is rated for 240 V. Find its resistance.,115.2 Ω
-qcii8o4-bs75q0,Physics,Electrical energy and power,True,calculated,"rule 3437, 1600 J",A current of 2 A flows through a 20 Ω resistor for 20 s. Find the heat produced.,1600 J
-q598azw-exl7u2,Physics,Electrical energy and power,True,calculated,"rule 3441, 600 ₦",A 1 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦40 per kWh.,₦600
+q1nyrtba-1mb2l66,Physics,Current electricity,True,calculated,P33-O02.1,A current of 3 A flows through a 20 Ω resistor. Find the potential difference across it.,60 V
+q1rd6rpi-tvefoo,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 4 Ω and 12 Ω are connected in parallel. Find the effective resistance.,3 Ω
+qgr20w7-mctokh,Physics,Current electricity,True,calculated,P33-O04.2,5 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,2 Ω
+q14x7927-n1nxr3,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 17 Ω, 2 Ω and 2 Ω are connected in series. The total resistance is ___.",21 Ω
+q1c02zk6-1rmigyc,Physics,Current electricity,True,calculated,P33-O02.1,A 6 Ω resistor is connected to a 60 V supply. Find the current.,10 A
+q62j071-xfpjm7,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 10 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",15 Ω
+q1fw44jo-b0bcs6,Physics,Current electricity,True,physics desk review,P33-O05.1,The resistivity of a wire depends on ___.,the material and temperature of the wire
+q1u74k2w-zv572y,Physics,Current electricity,True,calculated,P33-O02.1,A current of 2 A flows through a 12 Ω resistor. Find the potential difference across it.,24 V
+qm4g6mb-jmxpdl,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 30 Ω and 60 Ω are connected in parallel. Find the effective resistance.,20 Ω
+q1vjrfw2-i6ccxq,Physics,Current electricity,True,calculated,P33-O04.2,4 identical resistors of 6 Ω are connected in parallel. The total resistance is ___.,1.5 Ω
+q1vgaedt-ekqn55,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 4 Ω, 8 Ω and 3 Ω are connected in series. The total resistance is ___.",15 Ω
+q1atbevy-18hq6my,Physics,Current electricity,True,calculated,P33-O05.1,A wire has its length multiplied by 2 and its cross-sectional area multiplied by 3. Its resistance is multiplied by ___.,2/3
+q1dkdw2m-1p30t7o,Physics,Current electricity,True,calculated,P33-O02.1,A 4 Ω resistor is connected to a 60 V supply. Find the current.,15 A
+q1ybxrbp-1wagekr,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 15 Ω balances at 40 cm from the end. Find the unknown resistance (it is in the gap with the 40 cm side: X/R = l/(100 − l)).",10 Ω
+q14lwg1j-wojfcf,Physics,Current electricity,True,calculated,P33-O02.1,A current of 2 A flows through a 20 Ω resistor. Find the potential difference across it.,40 V
+q1ht4hqj-1pqgr3r,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 3 Ω and 6 Ω are connected in parallel. Find the effective resistance.,2 Ω
+q1ig2rx8-xul1m0,Physics,Current electricity,True,calculated,P33-O04.2,4 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.,5 Ω
+q10u8fqo-1u1z6cg,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 3 Ω, 16 Ω and 16 Ω are connected in series. The total resistance is ___.",35 Ω
+ql34j77-f193kb,Physics,Current electricity,True,calculated,P33-O02.1,A 8 Ω resistor is connected to a 12 V supply. Find the current.,1.5 A
+qitx1c0-vqneiq,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 15 Ω balances at 25 cm from the end. Find the unknown resistance (it is in the gap with the 25 cm side: X/R = l/(100 − l)).",5 Ω
+q773f6k-1iwnvek,Physics,Current electricity,True,calculated,P33-O02.1,A current of 0.5 A flows through a 4 Ω resistor. Find the potential difference across it.,2 V
+qkmav1f-i9tpc7,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 10 Ω and 15 Ω are connected in parallel. Find the effective resistance.,6 Ω
+q6h7y47-h1kmvf,Physics,Current electricity,True,calculated,P33-O04.2,4 identical resistors of 12 Ω are connected in parallel. The total resistance is ___.,3 Ω
+q1dslwp9-366pkf,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 2 Ω, 9 Ω and 2 Ω are connected in series. The total resistance is ___.",13 Ω
+q2kwono-136ccl6,Physics,Current electricity,True,calculated,P33-O05.1,A wire has its length multiplied by 3 and its cross-sectional area multiplied by 2. Its resistance is multiplied by ___.,3/2
+q396nq0-pijam2,Physics,Current electricity,True,calculated,P33-O02.1,A 10 Ω resistor is connected to a 24 V supply. Find the current.,2.4 A
+q19c7y4w-7gghvs,Physics,Current electricity,True,calculated,P33-O04.2,3 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,3.33 Ω
+qbuusmm-8nzr7o,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 7 Ω, 10 Ω and 9 Ω are connected in series. The total resistance is ___.",26 Ω
+qz2ot0b-18w0cpv,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 7 Ω, 18 Ω and 8 Ω are connected in series. The total resistance is ___.",33 Ω
+qz1lv0b-404ecj,Physics,Current electricity,True,calculated,P33-O05.1,A wire has its length multiplied by 4 and its cross-sectional area multiplied by 2. Its resistance is multiplied by ___.,2
+q12xczz8-eqjoc4,Physics,Current electricity,True,calculated,P33-O02.1,A 6 Ω resistor is connected to a 48 V supply. Find the current.,8 A
+q132l91k-ik1pp0,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 5 Ω, 5 Ω and 6 Ω are connected in series. The total resistance is ___.",16 Ω
+q113p158-1fdqqyc,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 20 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",30 Ω
+qf7qzs5-1gxdi1b,Physics,Current electricity,True,calculated,P33-O02.1,A current of 2 A flows through a 4 Ω resistor. Find the potential difference across it.,8 V
+q1hakkpl-2ghqkr,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 6 Ω and 12 Ω are connected in parallel. Find the effective resistance.,4 Ω
+q1u7vibc-esm7kg,Physics,Current electricity,True,calculated,P33-O04.2,2 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.,10 Ω
+qexn817-o3j75n,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 13 Ω, 8 Ω and 10 Ω are connected in series. The total resistance is ___.",31 Ω
+q1i5tok5-aqu2gb,Physics,Current electricity,True,calculated,P33-O02.1,A 8 Ω resistor is connected to a 60 V supply. Find the current.,7.5 A
+q145zmfp-89j4kf,Physics,Current electricity,True,calculated,P33-O02.1,A current of 5 A flows through a 12 Ω resistor. Find the potential difference across it.,60 V
+q1v50gyn-1v6f587,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 6 Ω and 3 Ω are connected in parallel. Find the effective resistance.,2 Ω
+q1k3ewnu-1tdodu2,Physics,Current electricity,True,calculated,P33-O04.2,3 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.,6.67 Ω
+qf9yqgc-1lvscpa,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 19 Ω, 19 Ω and 15 Ω are connected in series. The total resistance is ___.",53 Ω
+q16ak0th-1s2ih5b,Physics,Current electricity,True,calculated,P33-O02.1,A 4 Ω resistor is connected to a 24 V supply. Find the current.,6 A
+q1pvi2m0-13otkmi,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 15 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",22.5 Ω
+q19tbgxi-71rlt6,Physics,Current electricity,True,calculated,P33-O02.1,A current of 5 A flows through a 4 Ω resistor. Find the potential difference across it.,20 V
+qj1zf2a-1bc91xg,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 7 Ω, 14 Ω and 8 Ω are connected in series. The total resistance is ___.",29 Ω
+q15wecyb-w7sxyt,Physics,Current electricity,True,calculated,P33-O02.1,A 6 Ω resistor is connected to a 36 V supply. Find the current.,6 A
+q1dr3y68-1ntvego,Physics,Current electricity,True,calculated,P33-O02.1,A current of 2 A flows through a 6 Ω resistor. Find the potential difference across it.,12 V
+q10w8z3v-1rgs7j1,Physics,Current electricity,True,calculated,P33-O04.2,2 identical resistors of 6 Ω are connected in parallel. The total resistance is ___.,3 Ω
+qzb9idn-js3q05,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 4 Ω, 19 Ω and 5 Ω are connected in series. The total resistance is ___.",28 Ω
+q15dcncv-13e6pyb,Physics,Current electricity,True,calculated,P33-O05.1,A wire has its length multiplied by 2 and its cross-sectional area multiplied by 4. Its resistance is multiplied by ___.,1/2
+qmmivjb-hfqv4l,Physics,Current electricity,True,calculated,P33-O02.1,A 2 Ω resistor is connected to a 60 V supply. Find the current.,30 A
+q1kb5xwz-x1o2sb,Physics,Current electricity,True,calculated,P33-O04.2,4 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,2.5 Ω
+qahwb2t-1xwx21,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 4 Ω, 12 Ω and 2 Ω are connected in series. The total resistance is ___.",18 Ω
+q10tmqoe-nhlfv4,Physics,Current electricity,True,calculated,P33-O02.1,A 8 Ω resistor is connected to a 24 V supply. Find the current.,3 A
+q1vopvm4-s5v4gk,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 5 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l)).",7.5 Ω
+q1nxaxv5-1ktnnnr,Physics,Current electricity,True,calculated,P33-O02.1,A current of 1 A flows through a 12 Ω resistor. Find the potential difference across it.,12 V
+qh4z1tu-1hcp3mq,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 17 Ω, 16 Ω and 20 Ω are connected in series. The total resistance is ___.",53 Ω
+qo36flt-155dijx,Physics,Current electricity,True,calculated,P33-O03.1,"In a metre bridge, a known resistance of 10 Ω balances at 20 cm from the end. Find the unknown resistance (it is in the gap with the 20 cm side: X/R = l/(100 − l)).",2.5 Ω
+qqvxbwa-a367q6,Physics,Current electricity,True,calculated,P33-O04.1,"Three resistors of 10 Ω, 9 Ω and 10 Ω are connected in series. The total resistance is ___.",29 Ω
+qrjrmbg-1jj5sek,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 240 V supply draws a current of 5 A. Find its power.,1200 W
+qds1wis-3t7jrg,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 10 Ω resistor for 10 s. Find the heat produced.,2500 J
+q1e9xua7-13x1dcb,Physics,Electrical energy and power,True,physics desk review,P34-O05.1,"In household wiring, the fuse is placed in the ___ wire.",live
+qpjsptz-15sgol1,Physics,Electrical energy and power,True,physics desk review,P34-O04.1,Appliances in a house are connected in parallel so that ___.,each gets the full supply voltage and can work independently
+qulwb6t-153ur89,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 240 V supply draws a current of 10 A. Find its power.,2400 W
+q1evj98o-wxpwfe,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1.5 kW heater is used for 3 hours daily. Find the cost of using it for 7 days at ₦70 per kWh.,"₦2,205"
+q3ab8lt-1dih1il,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 100 W lamp is rated for 240 V. Find its resistance.,576 Ω
+q4vubhe-pzmtig,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 50 Ω resistor for 20 s. Find the heat produced.,25000 J
+q1anxrjl-1u3offp,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 110 V supply draws a current of 0.5 A. Find its power.,55 W
+q1u4gkpn-9vwfyh,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 3 kW heater is used for 3 hours daily. Find the cost of using it for 7 days at ₦70 per kWh.,"₦4,410"
+qx1da55-srl5c7,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 100 W lamp is rated for 220 V. Find its resistance.,484 Ω
+qbk6ep9-13m5amx,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 10 Ω resistor for 20 s. Find the heat produced.,5000 J
+q5a20z6-vzj7lq,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1 kW heater is used for 2 hours daily. Find the cost of using it for 7 days at ₦40 per kWh.,₦560
+q1m3howt-vs0qtr,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 2 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,2400 J
+q19ej6u7-uqdx4l,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 110 V supply draws a current of 5 A. Find its power.,550 W
+qiv53su-1dmy2ng,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1.5 kW heater is used for 3 hours daily. Find the cost of using it for 7 days at ₦50 per kWh.,"₦1,575"
+q1cp93hg-13tq7vy,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 1000 W lamp is rated for 100 V. Find its resistance.,10 Ω
+q1jhcvf-x210kv,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 3 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,5400 J
+q6k8n48-al8cig,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 4 hours daily. Find the cost of using it for 5 days at ₦70 per kWh.,"₦2,800"
+qzugl6p-14iyu0d,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 4 A flows through a 10 Ω resistor for 10 s. Find the heat produced.,1600 J
+q1u9qhn2-1pd1pcg,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 4 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,9600 J
+q19jq65x-1lwa5hb,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 220 V supply draws a current of 1 A. Find its power.,220 W
+qt22vcp-rlzozx,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦40 per kWh.,"₦1,600"
+q1khkpc0-1qa7126,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 10 Ω resistor for 60 s. Find the heat produced.,15000 J
+qpmeutp-tbcy5b,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1.5 kW heater is used for 5 hours daily. Find the cost of using it for 30 days at ₦40 per kWh.,"₦9,000"
+quf7du0-1q1wqvy,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 1000 W lamp is rated for 220 V. Find its resistance.,48.4 Ω
+qfwb3qf-zjzx1l,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 2 A flows through a 50 Ω resistor for 20 s. Find the heat produced.,4000 J
+ql3761n-grhzn,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 3 kW heater is used for 4 hours daily. Find the cost of using it for 7 days at ₦60 per kWh.,"₦5,040"
+qvpum5t-1xs4wfh,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 2000 W lamp is rated for 200 V. Find its resistance.,20 Ω
+q10w4tf-xr37gz,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 4 A flows through a 50 Ω resistor for 20 s. Find the heat produced.,16000 J
+qmbymsj-zgemgv,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 4 hours daily. Find the cost of using it for 7 days at ₦50 per kWh.,"₦2,800"
+qzm8sux-n61jzd,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 4 A flows through a 50 Ω resistor for 10 s. Find the heat produced.,8000 J
+q1p8ewwh-hty4zb,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 240 V supply draws a current of 1 A. Find its power.,240 W
+q1bkyxr9-t0wjjh,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 5 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦6,000"
+q1ox7s0g-5b471q,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 1000 W lamp is rated for 200 V. Find its resistance.,40 Ω
+q1l9x0i7-snrxon,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1 kW heater is used for 3 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦1,800"
+qcxldj1-n18d6j,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 20 Ω resistor for 20 s. Find the heat produced.,10000 J
+q80w9cd-xe78ov,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 3 hours daily. Find the cost of using it for 10 days at ₦50 per kWh.,"₦3,000"
+q3nt2ww-13chkti,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1.5 kW heater is used for 2 hours daily. Find the cost of using it for 7 days at ₦70 per kWh.,"₦1,470"
+qqhulz5-no8hh9,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 60 W lamp is rated for 240 V. Find its resistance.,960 Ω
+q10bieeb-1wll8pn,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 4 A flows through a 5 Ω resistor for 60 s. Find the heat produced.,4800 J
+q1adj828-12bka0a,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦50 per kWh.,₦750
+q17qlpkn-e2gx7z,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 20 Ω resistor for 10 s. Find the heat produced.,5000 J
+qdffaks-1ivi926,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 500 W lamp is rated for 220 V. Find its resistance.,96.8 Ω
+q15v7apg-sy1u4c,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 5 A flows through a 50 Ω resistor for 60 s. Find the heat produced.,75000 J
+qwg8pzn-i22z13,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 110 V supply draws a current of 10 A. Find its power.,1100 W
+q1n7u4lm-1nqogiy,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1.5 kW heater is used for 2 hours daily. Find the cost of using it for 30 days at ₦50 per kWh.,"₦4,500"
+qcaq1ty-u4o4nq,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦40 per kWh.,"₦1,200"
+q7163ht-l9y1xz,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 100 W lamp is rated for 200 V. Find its resistance.,400 Ω
+q1ipxypp-1m5oz7x,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1.5 kW heater is used for 4 hours daily. Find the cost of using it for 10 days at ₦70 per kWh.,"₦4,200"
+qiqmage-1r5t77o,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1 kW heater is used for 3 hours daily. Find the cost of using it for 10 days at ₦70 per kWh.,"₦2,100"
+q11rsx76-olgyeq,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 3 A flows through a 5 Ω resistor for 20 s. Find the heat produced.,900 J
+qatdzy8-rtol18,Physics,Electrical energy and power,True,calculated,P34-O01.1,A device on a 240 V supply draws a current of 0.5 A. Find its power.,120 W
+qx34lcj-xpdf91,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦2,400"
+qrulrs4-1pqbvvy,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 4 A flows through a 20 Ω resistor for 10 s. Find the heat produced.,3200 J
+q60d2r1-5x4qn1,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦70 per kWh.,"₦2,800"
+q17fz6rk-wyfp3g,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 3 kW heater is used for 5 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.,"₦9,000"
+qt6zpp4-sgo2fq,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 500 W lamp is rated for 240 V. Find its resistance.,115.2 Ω
+qcii8o4-bs75q0,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 2 A flows through a 20 Ω resistor for 20 s. Find the heat produced.,1600 J
+q598azw-exl7u2,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦40 per kWh.,₦600
 qi5zvvr-jifcpx,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.02 Wb",A magnetic flux density of 1 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.02 Wb
 q1fnt0bi-xg26fo,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 10 T",A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the flux density.,10 T
 q197wo5j-155nzpn,Physics,Magnets and magnetic fields,True,pending,,Which of these materials is ferromagnetic?,iron
@@ -6168,32 +6168,32 @@ q1pjyzo7-1022ro7,Physics,Electric cells,True,pending,,"For a cell delivering cur
 qjdcyz6-9p0pq8,Physics,Electric cells,True,pending,,Two identical cells connected in parallel with the same polarity have a combined e.m.f. that is ___.,equal to the e.m.f. of one cell
 qk72q1r-12zd1rr,Physics,Electric cells,True,pending,,A cell has e.m.f. 1.5 V and terminal voltage 1.2 V while supplying 0.6 A. Its internal resistance is ___.,0.5 Ω
 qr427hk-19oph4,Physics,Electric cells,True,pending,,Which change most directly reduces the internal resistance of a simple cell?,increasing the effective area of the electrodes immersed in the electrolyte
-qxkmvt-1nj982l,Physics,Current electricity,True,pending,,Three 6 Ω resistors in parallel give ___.,2 Ω
-qguz65r-eb0gpf,Physics,Current electricity,True,pending,,A wire is doubled in length with the same area. Its resistance is ___.,doubled
-q2ldwn4-v2qgp6,Physics,Current electricity,True,pending,,A 12 V battery is connected across a 4 Ω resistor. The current is ___.,3 A
-qkrq4hn-12f9unj,Physics,Current electricity,True,pending,,"A cell has emf 2 V and internal resistance 0.5 Ω. When it supplies 2 A, terminal voltage is ___.",1 V
-q18chs3k-sbk6wq,Physics,Current electricity,True,pending,,A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is ___.,2 Ω
-q9mbpyy-12tjuli,Physics,Current electricity,True,pending,,A 2 Ω resistor and a 4 Ω resistor are connected in series to a 12 V battery of negligible internal resistance. The current is ___.,2 A
-q6474x3-12bvoxf,Physics,Current electricity,True,pending,,A 6 Ω resistor and a 3 Ω resistor are connected in parallel across 12 V. The total current supplied is ___.,6 A
-qo8yqdn-1h67nyx,Physics,Current electricity,True,pending,,"At a junction, 5 A and 2 A enter while one current leaves. The outgoing current is ___.",7 A
-qkybrba-12u7usm,Physics,Current electricity,True,pending,,"A wire has resistance 8 Ω. If its length is doubled and its cross-sectional area is also doubled, its new resistance is ___.",8 Ω
-q1fy7q84-1eba4vw,Physics,Current electricity,True,pending,,"In a metre bridge, an unknown resistance X is in the left gap, a 6 Ω standard resistance is in the right gap, and the balance length from the left end is 40 cm. X is ___.",4 Ω
-q3quuxk-1k75n94,Physics,Current electricity,True,pending,,"A potentiometer gives balance lengths of 75 cm and 50 cm for two cells in the same circuit. If the first cell has an e.m.f. of 1.5 V, the second cell's e.m.f. is ___.",1.0 V
-q1x0ese-1gkxmz2,Physics,Current electricity,True,pending,,"A cell has an open-circuit e.m.f. of 1.5 V. When connected to a 5 Ω resistor, its terminal voltage is 1.25 V. Its internal resistance is ___.",1.0 Ω
-quxqd8z-1cr0yd,Physics,Current electricity,True,pending,,Two mesh currents I₁ and I₂ in a two-loop circuit obey 4I₁−2I₂=12 and −2I₁+6I₂=6. The current I₁ is ___.,4.2 A
-q12tt0uh-1gr95gd,Physics,Current electricity,True,pending,,A metre bridge has an unknown resistance X in the left gap and a 4 Ω standard in the right gap. The balance point is 60 cm from the left end. X is ___.,6 Ω
-qxreq65-hvub4v,Physics,Electrical energy and power,True,pending,,A 60 W bulb on 240 V draws ___.,0.25 A
-q1vtcq5i-d12p66,Physics,Electrical energy and power,True,pending,,The fuse is placed in the ___ wire.,live
-q1qpsnqd-1sgmefz,Physics,Electrical energy and power,True,pending,,A 100 W lamp operates for 2 hours. Energy used is ___.,0.2 kWh
-qi532e7-ms58in,Physics,Electrical energy and power,True,pending,,A 2 kW heater is used for 3 hours. The electrical energy consumed is ___.,6 kWh
-qnm2xil-s7h6g9,Physics,Electrical energy and power,True,pending,,A 100 W lamp operates for 5 hours. Energy consumed is ___.,0.5 kWh
-qdhwdl4-3nv7g2,Physics,Electrical energy and power,True,pending,,"A 1.5 kW electric iron is used for 2 hours. If electricity costs ₦80 per kWh, the cost is ___.",₦240
-q1tlsagv-1wr66hx,Physics,Electrical energy and power,True,pending,,A 60 W lamp is connected to a 240 V supply. Its resistance when operating normally is ___.,960 Ω
-q1fpddp6-u7gqfo,Physics,Electrical energy and power,True,pending,,A 2 kW heater is connected to a 200 V supply. The approximate current drawn is ___.,10 A
-q1f5dbuk-p1yvwc,Physics,Electrical energy and power,True,pending,,A fuse is rated at 13 A. Which appliance is most suitable for this fuse on a 230 V supply?,a 2.5 kW heater
-q1wep7zb-6mxnlp,Physics,Electrical energy and power,True,pending,,Why is electrical power transmitted over long distances at very high voltage?,to reduce current and hence I²R power loss
-q1bhh89q-l7er6m,Physics,Electrical energy and power,True,pending,,A transmission line has a resistance of 2 Ω and carries 10 A. What power is lost as heat in the line?,200 W
-q13llaou-1acos70,Physics,Electrical energy and power,True,pending,,"A load requires 12 kW at 240 V. If the same power is transmitted at 2,400 V, what happens to the current?",It falls from 50 A to 5 A
+qxkmvt-1nj982l,Physics,Current electricity,True,physics desk review,P33-O04.2,Three 6 Ω resistors in parallel give ___.,2 Ω
+qguz65r-eb0gpf,Physics,Current electricity,True,physics desk review,P33-O05.1,A wire is doubled in length with the same area. Its resistance is ___.,doubled
+q2ldwn4-v2qgp6,Physics,Current electricity,True,physics desk review,P33-O02.1,A 12 V battery is connected across a 4 Ω resistor. The current is ___.,3 A
+qkrq4hn-12f9unj,Physics,Current electricity,True,physics desk review,P33-O01.1,"A cell has emf 2 V and internal resistance 0.5 Ω. When it supplies 2 A, terminal voltage is ___.",1 V
+q18chs3k-sbk6wq,Physics,Current electricity,True,physics desk review,P33-O04.2,A 6 Ω resistor and a 3 Ω resistor are connected in parallel. Their equivalent resistance is ___.,2 Ω
+q9mbpyy-12tjuli,Physics,Current electricity,True,physics desk review,P33-O04.1,A 2 Ω resistor and a 4 Ω resistor are connected in series to a 12 V battery of negligible internal resistance. The current is ___.,2 A
+q6474x3-12bvoxf,Physics,Current electricity,True,physics desk review,P33-O04.2,A 6 Ω resistor and a 3 Ω resistor are connected in parallel across 12 V. The total current supplied is ___.,6 A
+qo8yqdn-1h67nyx,Physics,Current electricity,True,physics desk review,P33-O08.1,"At a junction, 5 A and 2 A enter while one current leaves. The outgoing current is ___.",7 A
+qkybrba-12u7usm,Physics,Current electricity,True,physics desk review,P33-O05.1,"A wire has resistance 8 Ω. If its length is doubled and its cross-sectional area is also doubled, its new resistance is ___.",8 Ω
+q1fy7q84-1eba4vw,Physics,Current electricity,True,physics desk review,P33-O03.1,"In a metre bridge, an unknown resistance X is in the left gap, a 6 Ω standard resistance is in the right gap, and the balance length from the left end is 40 cm. X is ___.",4 Ω
+q3quuxk-1k75n94,Physics,Current electricity,True,physics desk review,P33-O06.1,"A potentiometer gives balance lengths of 75 cm and 50 cm for two cells in the same circuit. If the first cell has an e.m.f. of 1.5 V, the second cell's e.m.f. is ___.",1.0 V
+q1x0ese-1gkxmz2,Physics,Current electricity,True,physics desk review,P33-O01.1,"A cell has an open-circuit e.m.f. of 1.5 V. When connected to a 5 Ω resistor, its terminal voltage is 1.25 V. Its internal resistance is ___.",1.0 Ω
+quxqd8z-1cr0yd,Physics,Current electricity,True,physics desk review,P33-O08.2,Two mesh currents I₁ and I₂ in a two-loop circuit obey 4I₁−2I₂=12 and −2I₁+6I₂=6. The current I₁ is ___.,4.2 A
+q12tt0uh-1gr95gd,Physics,Current electricity,True,physics desk review,P33-O03.1,A metre bridge has an unknown resistance X in the left gap and a 4 Ω standard in the right gap. The balance point is 60 cm from the left end. X is ___.,6 Ω
+qxreq65-hvub4v,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 60 W bulb on 240 V draws ___.,0.25 A
+q1vtcq5i-d12p66,Physics,Electrical energy and power,True,physics desk review,P34-O05.1,The fuse is placed in the ___ wire.,live
+q1qpsnqd-1sgmefz,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,A 100 W lamp operates for 2 hours. Energy used is ___.,0.2 kWh
+qi532e7-ms58in,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,A 2 kW heater is used for 3 hours. The electrical energy consumed is ___.,6 kWh
+qnm2xil-s7h6g9,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,A 100 W lamp operates for 5 hours. Energy consumed is ___.,0.5 kWh
+qdhwdl4-3nv7g2,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,"A 1.5 kW electric iron is used for 2 hours. If electricity costs ₦80 per kWh, the cost is ___.",₦240
+q1tlsagv-1wr66hx,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 60 W lamp is connected to a 240 V supply. Its resistance when operating normally is ___.,960 Ω
+q1fpddp6-u7gqfo,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 2 kW heater is connected to a 200 V supply. The approximate current drawn is ___.,10 A
+q1f5dbuk-p1yvwc,Physics,Electrical energy and power,True,physics desk review,P34-O05.1,A fuse is rated at 13 A. Which appliance is most suitable for this fuse on a 230 V supply?,a 2.5 kW heater
+q1wep7zb-6mxnlp,Physics,Electrical energy and power,True,physics desk review,P34-O02.1,Why is electrical power transmitted over long distances at very high voltage?,to reduce current and hence I²R power loss
+q1bhh89q-l7er6m,Physics,Electrical energy and power,True,physics desk review,P34-O02.1,A transmission line has a resistance of 2 Ω and carries 10 A. What power is lost as heat in the line?,200 W
+q13llaou-1acos70,Physics,Electrical energy and power,True,physics desk review,P34-O02.1,"A load requires 12 kW at 240 V. If the same power is transmitted at 2,400 V, what happens to the current?",It falls from 50 A to 5 A
 q1estp4y-1911bbk,Physics,Magnets and magnetic fields,True,pending,,Which material is used for an electromagnet core?,soft iron
 q66061z-1p39hm5,Physics,Magnets and magnetic fields,True,pending,,The angle between the geographic and magnetic meridians is the angle of ___.,declination
 q181v4tv-4wgmmn,Physics,Magnets and magnetic fields,True,pending,,"Outside a bar magnet, magnetic field lines run from the ___.",north pole to the south pole
@@ -6880,6 +6880,16 @@ q8r1a7x-wbf53r,Chemistry,Electrolysis and electrochemical cells,True,"new, autho
 qp4ncel-3lub2t,Chemistry,Electrolysis and electrochemical cells,True,"new, author checked",C11-O08.2,"A zinc–copper cell runs a lamp, while a second cell uses an external power supply to plate copper. Which classification is correct?",Galvanic then electrolytic
 qjlp1vl-1t5uisj,Chemistry,Electrolysis and electrochemical cells,True,"new, author checked",C11-O10.2,"In a membrane chlor-alkali cell, which useful product remains in the cathode compartment when hydrogen is released?",Sodium hydroxide solution
 q1arlecr-1vulgnn,Chemistry,Electrolysis and electrochemical cells,True,"new, author checked",C11-O11.2,A scratch exposes iron under zinc and under tin in moist air. Which coating can still protect exposed iron sacrificially?,"Zinc, because it oxidises preferentially"
+q4amy6g-3fgkti,Physics,Current electricity,True,"new, author checked",P33-O02.1,"A plot of voltage vertically against current is a straight line through the origin and (0.25 A, 3.0 V). Which resistance does it show?",12 Ω
+qu07wnr-1a7u4ux,Physics,Current electricity,True,"new, author checked",P33-O04.3,A 4 Ω resistor is in series with a parallel pair of 6 Ω and 3 Ω. A 12 V ideal supply feeds the network. Find the current in the 3 Ω branch.,4/3 A
+qp6goax-dyugjp,Physics,Current electricity,True,"new, author checked",P33-O05.2,A 2 m wire of area 0.50 mm² has resistance 0.08 Ω. What is its conductivity?,5×10⁷ S/m
+q33k418-yhq3v8,Physics,Current electricity,True,"new, author checked",P33-O06.2,A potentiometer wire has a potential gradient of 0.010 V/cm. A 0.50 Ω standard resistor balances at 35 cm. What current flows in the resistor?,0.70 A
+qnffwta-4r0jts,Physics,Current electricity,True,"new, author checked",P33-O06.3,A cell balances at 80 cm on open circuit and 64 cm with a 4 Ω resistor connected. The wire gradient is unchanged. Find the internal resistance.,1 Ω
+q1l2fdul-1bu3ab9,Physics,Current electricity,True,"new, author checked",P33-O07.1,Why can a balanced potentiometer measure a cell emf more accurately than a low-resistance voltmeter?,The test cell supplies no detector current at balance.
+qfvlquk-18p0yqk,Physics,Current electricity,True,"new, author checked",P33-O08.2,A single loop contains opposing 12 V and 3 V ideal cells and series resistors of 2 Ω and 4 Ω. Find the current magnitude.,1.5 A
+q1564aio-dcx89s,Physics,Electrical energy and power,True,"new, author checked",P34-O02.1,A transmission line carries constant power at unity power factor. Its voltage is increased fivefold without changing line resistance. What fraction of the original heating loss remains?,1/25
+q71u7m3-1r7iqhb,Physics,Electrical energy and power,True,"new, author checked",P34-O03.1,At fixed voltage a heater element is replaced by one with twice the resistance. How does the heat produced in the same time change?,It halves.
+q10xsdaq-1mvu1t8,Physics,Electrical energy and power,True,"new, author checked",P34-O05.1,"A 1.84 kW resistive load operates at 230 V with negligible surge. The cable is rated 12 A. Among these ratings, which smallest fuse exceeds operating current without exceeding the cable rating?",10 A
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9
