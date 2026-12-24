@@ -1452,5 +1452,40 @@
   "P25-O05": [
     "08:calculate image dimensions",
     "08:explain image formation and aperture effects"
+  ],
+  "P35-O01": [
+    "02:natural and manufactured magnets"
+  ],
+  "P35-O02": [
+    "03:magnetic materials and retention"
+  ],
+  "P35-O03": [
+    "04:magnetisation",
+    "04:randomising domains"
+  ],
+  "P35-O04": [
+    "04:keeper and storage"
+  ],
+  "P35-O05": [
+    "05+06:map poles and field lines",
+    "06:superpose facing pole fields"
+  ],
+  "P35-O06": [
+    "07:straight current and parallel wires",
+    "07:loop and solenoid polarity",
+    "09:compute flux and linkage"
+  ],
+  "P35-O07": [
+    "06+08:locate horizontal neutral points"
+  ],
+  "P35-O08": [
+    "08:declination dip and horizontal component"
+  ],
+  "P35-O09": [
+    "10:variation with latitude"
+  ],
+  "P35-O10": [
+    "11:navigation corrections",
+    "11:magnetic surveys"
   ]
 }

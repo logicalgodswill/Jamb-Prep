@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Magnets and magnetic fields after 06a8a60
+
+Hosted run 51657175947 passed for Light Energy. P35-O01–10, page 15. Rechecked 38 calculations including prior flux variants plus 20 conceptual records. Specified normal field in 16 inverse flux problems. Reworked six recall stems to include relay release, bearings and domain disruption. Added ten provisional items, facing pole diagram, neutral point reasoning and field survey interpretation. The 36 earlier numerical variants represent two methods, not 36 different skills.
+
+Local source, identity, integrity, 2000 paper, recovery and offline upgrade checks passed from 06a8a60. 414/594 local objectives, two partial, 178 candidates. 761 skills, 91 groups, 5247 standalone plus 60 grouped reviewed slots. 3942 calculated, 1937 desk, 507 author-only, 638 pending. Next P32 electric cells.
+
 ## Light energy after 18b4764
 
 P25-O01–05, pages 11–12. Reviewed 68 prior slots including 47 previously calculated camera variants. light_check.py tests 58 numerical predictions against every choice, including Snell’s law rounded to two decimal places. Ten conceptual decisions cover light sources, shadow zones and alignments. Revised five stems including the source-distance confound. Preserve the old distant-source answer through revision 16, verify new scoring at revision 17. Added five author-only applications and a mobile ray diagram. Local coverage counts can include authored evidence, particularly for aperture effects.

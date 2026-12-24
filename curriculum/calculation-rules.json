@@ -31,7 +31,7 @@
   "An ideal transformer has # primary turns and # secondary turns. The primary voltage is # V. Find the secondary voltage.": 135,
   "A gas occupies # cm³ at a pressure of # atm. At constant temperature, what is its volume at # atm?": 2511,
   "Sound travels at # m/s in a medium. How far does it travel in # s?": 2861,
-  "A magnetic flux of # Wb passes through an area of # m². Find the flux density.": 3497,
+  "A magnetic flux of # Wb passes through an area of # m². Find the uniform flux density normal to the area.": 3497,
   "An a.c. circuit has V(rms) = # V, I(rms) = # A and power factor #. Find the average power.": 3670,
   "For a reaction ΔH = # kJ/mol and ΔS = # J/mol/K. Calculate ΔG at # K.": 4494,
   "A radioactive sample has a half-life of # days. What fraction remains after # days?": 137,

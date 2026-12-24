@@ -297,9 +297,9 @@ q1d56zeb-fri901,Physics,Current electricity,True,physics desk review,P33-O04.2,T
 qwbegk6-uiya9o,Physics,Current electricity,True,physics desk review,P33-O02.1,Find the current through a 12 Ω resistor connected to a 24 V supply.,2 A
 qsuaasf-165z55d,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 60 W bulb operates on a 240 V supply. Find the current.,0.25 A
 q18941z1-i3cjex,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 2.2 kW kettle is used on a 220 V mains supply. The current drawn is ___.,10 A
-ql8k7ft-1cj8cvt,Physics,Magnets and magnetic fields,True,pending,,Which of these is a ferromagnetic material?,iron
-q11sht5-16y8xy5,Physics,Magnets and magnetic fields,True,pending,,Soft iron is used for the cores of electromagnets because it is ___.,easily magnetised and demagnetised
-qt4ctdq-18ebefm,Physics,Magnets and magnetic fields,True,pending,,The angle between the geographic meridian and the magnetic meridian at a place is called the ___.,angle of declination
+ql8k7ft-1cj8cvt,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,Which of these is a ferromagnetic material?,iron
+q11sht5-16y8xy5,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,Soft iron is used for the cores of electromagnets because it is ___.,easily magnetised and demagnetised
+qt4ctdq-18ebefm,Physics,Magnets and magnetic fields,True,physics desk review,P35-O08.1,The angle between the geographic meridian and the magnetic meridian at a place is called the ___.,angle of declination
 q1nzb5l7-1l76ckv,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb points in the direction of the ___.",force (motion)
 qf6l7b2-17f7i4y,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O02.1,Two parallel wires carrying currents in the same direction ___.,attract each other
 q1wwn37t-159hz7r,Physics,Electromagnetic induction,True,pending,,Lenz’s law is an example of the conservation of ___.,energy
@@ -3490,50 +3490,50 @@ q17fz6rk-wyfp3g,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 
 qt6zpp4-sgo2fq,Physics,Electrical energy and power,True,calculated,P34-O01.1,A 500 W lamp is rated for 240 V. Find its resistance.,115.2 Ω
 qcii8o4-bs75q0,Physics,Electrical energy and power,True,calculated,P34-O03.1,A current of 2 A flows through a 20 Ω resistor for 20 s. Find the heat produced.,1600 J
 q598azw-exl7u2,Physics,Electrical energy and power,True,calculated,P34-O01.2,A 1 kW heater is used for 3 hours daily. Find the cost of using it for 5 days at ₦40 per kWh.,₦600
-qi5zvvr-jifcpx,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.02 Wb",A magnetic flux density of 1 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.02 Wb
-q1fnt0bi-xg26fo,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 10 T",A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the flux density.,10 T
-q197wo5j-155nzpn,Physics,Magnets and magnetic fields,True,pending,,Which of these materials is ferromagnetic?,iron
-q7zje13-154ny1d,Physics,Magnets and magnetic fields,True,pending,,Soft iron is used for the core of an electromagnet because it ___.,is easily magnetised and demagnetised
-q9mnr1e-12q0fy6,Physics,Magnets and magnetic fields,True,pending,,Steel is used for permanent magnets because it ___.,retains its magnetism
-q1pja0hd-o8xg8p,Physics,Magnets and magnetic fields,True,pending,,The angle between the geographic meridian and the magnetic meridian at a place is the angle of ___.,declination
-q1of6qpt-1q9a6gj,Physics,Magnets and magnetic fields,True,pending,,The angle of dip at the magnetic equator is ___.,0°
-q12nfgqt-wmh9h1,Physics,Magnets and magnetic fields,True,pending,,A magnet can be demagnetised by ___.,heating it strongly or hammering it
-q1bhvzo4-mi6c7i,Physics,Magnets and magnetic fields,True,pending,,Magnetic field lines emerge from the ___ pole of a magnet.,north
-q7iknwl-1k7bw5j,Physics,Magnets and magnetic fields,True,pending,,Magnetic field lines around a straight current-carrying wire are ___.,concentric circles about the wire
-q17byxzv-45ppiv,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.05 Wb",A magnetic flux density of 0.5 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.05 Wb
-q1jb8jkw-6wtzpg,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 1 T",A magnetic flux of 0.02 Wb passes through an area of 0.02 m². Find the flux density.,1 T
-q13xfrl8-8iqwim,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.01 Wb",A magnetic flux density of 0.5 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.01 Wb
-q2zui1w-x4hs8c,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 5 T",A magnetic flux of 0.1 Wb passes through an area of 0.02 m². Find the flux density.,5 T
-q1d23xa4-1se37ps,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.05 Wb",A magnetic flux density of 1 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.05 Wb
-q1dmuhd0-hjv5m0,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 1 T",A magnetic flux of 0.1 Wb passes through an area of 0.1 m². Find the flux density.,1 T
-q1dqef3i-yifiqc,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 10 T",A magnetic flux of 0.2 Wb passes through an area of 0.02 m². Find the flux density.,10 T
-qcopffb-1t5udyd,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.005 Wb",A magnetic flux density of 0.5 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.005 Wb
-q5ny3jq-exnooe,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 0.4 T",A magnetic flux of 0.02 Wb passes through an area of 0.05 m². Find the flux density.,0.4 T
-qgtivr0-1grtvfi,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.002 Wb",A magnetic flux density of 0.2 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.002 Wb
-q16uc5h9-8ix18z,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 20 T",A magnetic flux of 0.2 Wb passes through an area of 0.01 m². Find the flux density.,20 T
-q1fhfezo-1qukezi,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.1 Wb",A magnetic flux density of 2 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.1 Wb
-qisoa07-1i31jwb,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 2 T",A magnetic flux of 0.04 Wb passes through an area of 0.02 m². Find the flux density.,2 T
-q10hqsf5-1c31smp,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.1 Wb",A magnetic flux density of 1 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.1 Wb
-qjndkme-5l58n2,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.001 Wb",A magnetic flux density of 0.1 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.001 Wb
-qybqowv-18vv5ud,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 0.8 T",A magnetic flux of 0.04 Wb passes through an area of 0.05 m². Find the flux density.,0.8 T
-q134fzz8-15n2m0w,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 0.2 T",A magnetic flux of 0.02 Wb passes through an area of 0.1 m². Find the flux density.,0.2 T
-q18h8p49-crmpcz,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.01 Wb",A magnetic flux density of 1 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.01 Wb
-q1fjkxy-1t2252e,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.005 Wb",A magnetic flux density of 0.1 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.005 Wb
-q748879-1ouhe95,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.002 Wb",A magnetic flux density of 0.1 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.002 Wb
-q1nxesp0-w8ogkc,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 0.4 T",A magnetic flux of 0.04 Wb passes through an area of 0.1 m². Find the flux density.,0.4 T
-q131b4nz-3q9mcz,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.01 Wb",A magnetic flux density of 0.1 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.01 Wb
-q1v4v1cr-1tq132z,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.004 Wb",A magnetic flux density of 0.2 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.004 Wb
-qnwhykz-17zqpk5,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.04 Wb",A magnetic flux density of 2 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.04 Wb
-qwo4eor-ofzqf7,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.02 Wb",A magnetic flux density of 2 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.02 Wb
-qzv7xd0-1913y0i,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.02 Wb",A magnetic flux density of 0.2 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.02 Wb
-q17sk0u0-179fm0i,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.2 Wb",A magnetic flux density of 2 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.2 Wb
-q1hk5fsy-e66r4u,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 2 T",A magnetic flux of 0.02 Wb passes through an area of 0.01 m². Find the flux density.,2 T
-qc5r7pu-1rzoaf2,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.01 Wb",A magnetic flux density of 0.2 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.01 Wb
-q1p2e2if-1m8m5tx,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 2 T",A magnetic flux of 0.1 Wb passes through an area of 0.05 m². Find the flux density.,2 T
-q114aeug-wfadpo,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 4 T",A magnetic flux of 0.04 Wb passes through an area of 0.01 m². Find the flux density.,4 T
-q4vl8rb-12z0rt5,Physics,Magnets and magnetic fields,True,calculated,"rule 3496, 0.025 Wb",A magnetic flux density of 0.5 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.025 Wb
-qubnupl-1y1613l,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 2 T",A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the flux density.,2 T
-q1rcb7qu-11w3bku,Physics,Magnets and magnetic fields,True,calculated,"rule 3497, 4 T",A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the flux density.,4 T
+qi5zvvr-jifcpx,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 1 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.02 Wb
+q1fnt0bi-xg26fo,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area.,10 T
+q197wo5j-155nzpn,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,Which material would be strongly attracted to a bar magnet at room temperature?,iron
+q7zje13-154ny1d,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,A relay armature must release promptly after power is cut. Soft iron suits its core because it ___.,is easily magnetised and demagnetised
+q9mnr1e-12q0fy6,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,Steel is used for permanent magnets because it ___.,retains its magnetism
+q1pja0hd-o8xg8p,Physics,Magnets and magnetic fields,True,physics desk review,P35-O08.1,A compass points east of true north away from nearby metal. Which angle measures this horizontal offset?,declination
+q1of6qpt-1q9a6gj,Physics,Magnets and magnetic fields,True,physics desk review,P35-O09.1,The angle of dip at the magnetic equator is ___.,0°
+q12nfgqt-wmh9h1,Physics,Magnets and magnetic fields,True,physics desk review,P35-O03.2,"In a negligible external field, which treatment can disrupt domain alignment in a steel magnet?",heating it strongly or hammering it
+q1bhvzo4-mi6c7i,Physics,Magnets and magnetic fields,True,physics desk review,P35-O05.1,Magnetic field lines emerge from the ___ pole of a magnet.,north
+q7iknwl-1k7bw5j,Physics,Magnets and magnetic fields,True,physics desk review,P35-O06.1,Magnetic field lines around a straight current-carrying wire are ___.,concentric circles about the wire
+q17byxzv-45ppiv,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.5 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.05 Wb
+q1jb8jkw-6wtzpg,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.02 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area.,1 T
+q13xfrl8-8iqwim,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.5 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.01 Wb
+q2zui1w-x4hs8c,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.1 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area.,5 T
+q1d23xa4-1se37ps,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 1 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.05 Wb
+q1dmuhd0-hjv5m0,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.1 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area.,1 T
+q1dqef3i-yifiqc,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.2 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area.,10 T
+qcopffb-1t5udyd,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.5 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.005 Wb
+q5ny3jq-exnooe,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.02 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area.,0.4 T
+qgtivr0-1grtvfi,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.2 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.002 Wb
+q16uc5h9-8ix18z,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.2 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area.,20 T
+q1fhfezo-1qukezi,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 2 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.1 Wb
+qisoa07-1i31jwb,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.04 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area.,2 T
+q10hqsf5-1c31smp,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 1 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.1 Wb
+qjndkme-5l58n2,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.1 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.001 Wb
+qybqowv-18vv5ud,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.04 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area.,0.8 T
+q134fzz8-15n2m0w,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.02 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area.,0.2 T
+q18h8p49-crmpcz,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 1 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.01 Wb
+q1fjkxy-1t2252e,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.1 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.005 Wb
+q748879-1ouhe95,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.1 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.002 Wb
+q1nxesp0-w8ogkc,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.04 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area.,0.4 T
+q131b4nz-3q9mcz,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.1 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.01 Wb
+q1v4v1cr-1tq132z,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.2 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.004 Wb
+qnwhykz-17zqpk5,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 2 T acts perpendicular to an area of 0.02 m². Find the magnetic flux.,0.04 Wb
+qwo4eor-ofzqf7,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 2 T acts perpendicular to an area of 0.01 m². Find the magnetic flux.,0.02 Wb
+qzv7xd0-1913y0i,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.2 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.02 Wb
+q17sk0u0-179fm0i,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 2 T acts perpendicular to an area of 0.1 m². Find the magnetic flux.,0.2 Wb
+q1hk5fsy-e66r4u,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.02 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area.,2 T
+qc5r7pu-1rzoaf2,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.2 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.01 Wb
+q1p2e2if-1m8m5tx,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.1 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area.,2 T
+q114aeug-wfadpo,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.04 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area.,4 T
+q4vl8rb-12z0rt5,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.5 T acts perpendicular to an area of 0.05 m². Find the magnetic flux.,0.025 Wb
+qubnupl-1y1613l,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area.,2 T
+q1rcb7qu-11w3bku,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area.,4 T
 q1diyw4k-1ypwmam,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 1 m long carries 4 A at right angles to a field of 0.2 T. Find the force on it.,0.8 N
 qvf4j00-1t2lu98,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer of resistance 20 Ω gives full-scale deflection at 0.05 A. What series resistance converts it to a voltmeter reading 20 V?,380 Ω
 q12ttd8u-itnfti,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb points in the direction of ___.",the force (motion)
@@ -6194,17 +6194,17 @@ q1f5dbuk-p1yvwc,Physics,Electrical energy and power,True,physics desk review,P34
 q1wep7zb-6mxnlp,Physics,Electrical energy and power,True,physics desk review,P34-O02.1,Why is electrical power transmitted over long distances at very high voltage?,to reduce current and hence I²R power loss
 q1bhh89q-l7er6m,Physics,Electrical energy and power,True,physics desk review,P34-O02.1,A transmission line has a resistance of 2 Ω and carries 10 A. What power is lost as heat in the line?,200 W
 q13llaou-1acos70,Physics,Electrical energy and power,True,physics desk review,P34-O02.1,"A load requires 12 kW at 240 V. If the same power is transmitted at 2,400 V, what happens to the current?",It falls from 50 A to 5 A
-q1estp4y-1911bbk,Physics,Magnets and magnetic fields,True,pending,,Which material is used for an electromagnet core?,soft iron
-q66061z-1p39hm5,Physics,Magnets and magnetic fields,True,pending,,The angle between the geographic and magnetic meridians is the angle of ___.,declination
-q181v4tv-4wgmmn,Physics,Magnets and magnetic fields,True,pending,,"Outside a bar magnet, magnetic field lines run from the ___.",north pole to the south pole
-q1vmjcui-18r1org,Physics,Magnets and magnetic fields,True,pending,,A material commonly used for making a permanent magnet should have ___.,high retentivity and high coercivity
-q1d731d6-17yj4fw,Physics,Magnets and magnetic fields,True,pending,,"A straight vertical wire carries current upwards. Viewed from above, the magnetic field around it is ___.",anticlockwise
-qmtzgh5-17sfcz7,Physics,Magnets and magnetic fields,True,pending,,A magnetic flux density of 0.4 T passes normally through an area of 0.25 m². The magnetic flux is ___.,0.10 Wb
-q6zazld-g16enj,Physics,Magnets and magnetic fields,True,pending,,A coil has 200 turns and a flux of 0.005 Wb through each turn. Its flux linkage is ___.,1 Wb-turn
-q1osmste-1to00lm,Physics,Magnets and magnetic fields,True,pending,,Two long parallel wires carry currents in the same direction. The wires ___.,attract each other
-qgl1hz0-jwt50u,Physics,Magnets and magnetic fields,True,pending,,"Which change increases the strength of an electromagnet, all else being equal?",increasing the current through its coil
-q1jefpu0-3qtd7o,Physics,Magnets and magnetic fields,True,pending,,Two long parallel wires carry equal currents in opposite directions. What is the force between them?,They repel each other
-qpybygz-1trhbex,Physics,Magnets and magnetic fields,True,pending,,"Viewed from one end of a solenoid, the current around that end is anticlockwise. That end is the ___ pole.",north
+q1estp4y-1911bbk,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,Which core is best for a lifting electromagnet that must release scrap immediately when switched off?,soft iron
+q66061z-1p39hm5,Physics,Magnets and magnetic fields,True,physics desk review,P35-O08.1,Which local magnetic element must a navigator obtain to convert a magnetic bearing to a true bearing after correcting instrument deviation?,declination
+q181v4tv-4wgmmn,Physics,Magnets and magnetic fields,True,physics desk review,P35-O05.1,"Outside a bar magnet, magnetic field lines run from the ___.",north pole to the south pole
+q1vmjcui-18r1org,Physics,Magnets and magnetic fields,True,physics desk review,P35-O02.1,A material commonly used for making a permanent magnet should have ___.,high retentivity and high coercivity
+q1d731d6-17yj4fw,Physics,Magnets and magnetic fields,True,physics desk review,P35-O06.1,"A straight vertical wire carries current upwards. Viewed from above, the magnetic field around it is ___.",anticlockwise
+qmtzgh5-17sfcz7,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A magnetic flux density of 0.4 T passes normally through an area of 0.25 m². The magnetic flux is ___.,0.10 Wb
+q6zazld-g16enj,Physics,Magnets and magnetic fields,True,calculated,P35-O06.3,A coil has 200 turns and a flux of 0.005 Wb through each turn. Its flux linkage is ___.,1 Wb-turn
+q1osmste-1to00lm,Physics,Magnets and magnetic fields,True,physics desk review,P35-O06.1,Two long parallel wires carry currents in the same direction. The wires ___.,attract each other
+qgl1hz0-jwt50u,Physics,Magnets and magnetic fields,True,physics desk review,P35-O06.2,"Which change increases the strength of an electromagnet, all else being equal?",increasing the current through its coil
+q1jefpu0-3qtd7o,Physics,Magnets and magnetic fields,True,physics desk review,P35-O06.1,Two long parallel wires carry equal currents in opposite directions. What is the force between them?,They repel each other
+qpybygz-1trhbex,Physics,Magnets and magnetic fields,True,physics desk review,P35-O06.2,"Viewed from one end of a solenoid, the current around that end is anticlockwise. That end is the ___ pole.",north
 q14m662v-m2unpd,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb shows ___.",the force (motion)
 q1oguq0w-a2qtbi,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O07.1,A shunt is connected in ___ with a galvanometer to make an ammeter.,parallel
 q6rvdin-102e2zh,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A 0.5 m wire carries 5 A at right angles to a 0.2 T magnetic field. The force is ___.,0.5 N
@@ -6926,6 +6926,16 @@ qwxnopi-1w68nw6,Physics,Light energy,True,"new, author checked",P25-O04.2,Two sm
 q1x8ouv9-18dwlsx,Physics,Light energy,True,"new, author checked",P25-O05.2,Why does greatly widening a small pinhole make a projected image brighter but less sharp?,More rays from each point reach different places on the screen
 q1xm4jjq-1wk0yqs,Physics,Light energy,True,"new, author checked",P25-O05.1,A projected pinhole image is 6 cm high. The screen distance is doubled while the object distance is tripled. Find the new height.,4 cm
 q16tscw7-1caay6p,Physics,Light energy,True,"new, author checked",P25-O03.1,A 600 nm wave in air enters glass of index 1.5. Which change occurs?,Wavelength falls to 400 nm
+q5uar6p-1uekr1j,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O01.1,Which pair gives a natural magnet followed by an artificial one?,Lodestone and a magnetised steel needle
+q14qy0li-16gsbua,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O03.1,Which procedure gives a steel needle a consistent magnetic direction by stroking?,Use one pole in one direction and lift it well clear on return
+qg9jr08-1u1lag6,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O04.1,Why is a soft-iron keeper fitted across the poles of a horseshoe magnet?,To complete a low-reluctance magnetic path
+q1cosktr-1r8s2n,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O05.2,Equal north poles face each other. Ignore other fields. What happens at the midpoint of the gap?,Equal opposite fields cancel
+qg7fgni-1ljqz92,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O07.1,A horizontal bar magnet points its north end towards magnetic north. Where can its field cancel the horizontal Earth field?,On the perpendicular bisector in the horizontal plane
+qhaqhlw-1dcaidi,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O08.1,A local field of 50 μT dips at 60° to the horizontal. Find its horizontal component.,25 μT
+q104d1yd-12b6ph5,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O09.1,Why is an ordinary horizontal compass unreliable near a magnetic dip pole?,The horizontal field is nearly zero
+quqwqva-1hymhyy,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O10.1,Magnetic north is 7° west of true north. A corrected magnetic bearing is 004°. Find the true bearing.,357°
+qfetyu2-1g1czq,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O10.2,A survey finds a persistent narrow magnetic anomaly. Which conclusion is justified first?,Magnetic rocks or buried metal warrant investigation
+qshxxcm-glqmnm,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O06.2,Conventional current runs clockwise round a circular loop as you face it. Which way is the field at its centre?,Away from you
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

@@ -745,3 +745,18 @@ P25-O04.1,P25-O04,12,P25-C07,12,explain eclipse alignments,local rubric met
 P25-O04.2,P25-O04,12,P25-C07,12,predict shadow zones,local rubric met
 P25-O05.1,P25-O05,12,P25-C08,12,calculate image dimensions,local rubric met
 P25-O05.2,P25-O05,12,P25-C08,12,explain image formation and aperture effects,local rubric met
+P35-O01.1,P35-O01,15,P35-C02,15,natural and manufactured magnets,local rubric met
+P35-O02.1,P35-O02,15,P35-C03,15,magnetic materials and retention,local rubric met
+P35-O03.1,P35-O03,15,P35-C04,15,magnetisation,local rubric met
+P35-O03.2,P35-O03,15,P35-C04,15,randomising domains,local rubric met
+P35-O04.1,P35-O04,15,P35-C04,15,keeper and storage,local rubric met
+P35-O05.1,P35-O05,15,P35-C05 P35-C06,15,map poles and field lines,local rubric met
+P35-O05.2,P35-O05,15,P35-C06,15,superpose facing pole fields,local rubric met
+P35-O06.1,P35-O06,15,P35-C07,15,straight current and parallel wires,local rubric met
+P35-O06.2,P35-O06,15,P35-C07,15,loop and solenoid polarity,local rubric met
+P35-O06.3,P35-O06,15,P35-C09,15,compute flux and linkage,local rubric met
+P35-O07.1,P35-O07,15,P35-C06 P35-C08,15,locate horizontal neutral points,local rubric met
+P35-O08.1,P35-O08,15,P35-C08,15,declination dip and horizontal component,local rubric met
+P35-O09.1,P35-O09,15,P35-C10,15,variation with latitude,local rubric met
+P35-O10.1,P35-O10,15,P35-C11,15,navigation corrections,local rubric met
+P35-O10.2,P35-O10,15,P35-C11,15,magnetic surveys,local rubric met

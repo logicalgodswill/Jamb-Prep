@@ -467,6 +467,86 @@
     "The shadow of an object is sharper when the source of light is ___.",
     "At fixed source and screen distances, the narrowest penumbra occurs when the source is ___."
   ],
+  "3497": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3498": [
+    "Which of these materials is ferromagnetic?",
+    "Which material would be strongly attracted to a bar magnet at room temperature?"
+  ],
+  "3499": [
+    "Soft iron is used for the core of an electromagnet because it ___.",
+    "A relay armature must release promptly after power is cut. Soft iron suits its core because it ___."
+  ],
+  "3501": [
+    "The angle between the geographic meridian and the magnetic meridian at a place is the angle of ___.",
+    "A compass points east of true north away from nearby metal. Which angle measures this horizontal offset?"
+  ],
+  "3503": [
+    "A magnet can be demagnetised by ___.",
+    "In a negligible external field, which treatment can disrupt domain alignment in a steel magnet?"
+  ],
+  "3507": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3509": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3511": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3512": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3514": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3516": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3518": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3521": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3522": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3526": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3533": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3535": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3536": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3538": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3539": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
   "3660": [
     "The r.m.s. value of an alternating voltage is 12 V. Its peak value is ___.",
     "The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___."
@@ -2122,6 +2202,14 @@
   "6096": [
     "Which is a luminous object?",
     "If incident visible light were blocked, which would still emit intense visible light of its own?"
+  ],
+  "6202": [
+    "Which material is used for an electromagnet core?",
+    "Which core is best for a lifting electromagnet that must release scrap immediately when switched off?"
+  ],
+  "6203": [
+    "The angle between the geographic and magnetic meridians is the angle of ___.",
+    "Which local magnetic element must a navigator obtain to convert a magnetic bearing to a true bearing after correcting instrument deviation?"
   ],
   "6234": [
     "The r.m.s. value of a voltage with peak 200 V is ___.",
