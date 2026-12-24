@@ -109,7 +109,7 @@ const MORE_PHYSICS=[
  ['Waves','Which of these is a transverse wave?','light',['sound','a compression wave in a spring','ultrasound'],'Electromagnetic waves are transverse.'],
  ['Waves','A wave has a period of 0.05 s. Its frequency is ___.','20 Hz',['0.05 Hz','5 Hz','200 Hz'],'f = 1/T = 1/0.05 = 20 Hz.'],
  ['Propagation of sound waves','Sound cannot travel through ___.','a vacuum',['water','steel','air'],'Sound needs a material medium.'],
- ['Propagation of sound waves','Sound travels fastest in ___.','steel',['air','water','a vacuum'],'Speed is greatest in solids, then liquids, then gases.'],
+ ['Propagation of sound waves','Sound travels fastest in ___.','steel',['air','water','a vacuum'],'Among these materials steel normally has the highest sound speed. Its high elastic stiffness more than compensates for its density.'],
  ['Characteristics of sound waves','The pitch of a note depends on its ___.','frequency',['amplitude','waveform','intensity'],'Higher frequency gives a higher pitch.'],
  ['Characteristics of sound waves','Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s)','340 Hz',['170 Hz','680 Hz','85 Hz'],'For an open pipe, f = v/2L = 340/1.'],
  ['Light energy','Which of these is a luminous object?','the Sun',['the Moon','a mirror','a planet'],'A luminous object produces its own light.'],

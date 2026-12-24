@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Waves and sound after fe0fac9
+
+Hosted 51660991241 passed for machines. Reviewed 196 records across P22–24 (194 in reviewed rotation). Corrected four period options and solutions at 2913, 2919, 2927 and 2948. Early rounding in seconds gave 0.01 or 0. Calculate 1000/f in milliseconds before rounding to three significant figures. Retained historical IDs and answer positions. Specified in-phase sources for path tests and controlled amplitude conditions. Restricted numerical Doppler extensions 6073 and 6077 to practice because P22-C19 is qualitative. Added 16 provisional items, stationary wave and echo diagrams. Local regression passed for 2,000 papers with extension exclusions, old answer identifiers and offline upgrades from fe0fac9.
+
+567/594 local objectives, 27 candidates. 943 skills and 104 groups. 6116 standalone plus 60 grouped slots. 4257 calculated, 2120 desk, 614 provisional, 142 pending. Next P26–27 mirrors and refraction.
+
 ## Machines after aaa8bcc
 
 Hosted 51660748683 passed for measurement. P10-O01–02. Recomputed all 68 historical machine records, made lever geometry explicit, distinguished ideal efficiency and added five provisional applications plus a lever diagram. Local checks passed including 2,000 papers, saved data and offline upgrade from aaa8bcc.

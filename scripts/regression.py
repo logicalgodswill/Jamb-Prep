@@ -100,6 +100,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='02eca45db311f3e6196df4a5100718cc8904183c7440a0fca070e78034cda3a9'
     prior=page.evaluate('examSlots.slice(0,7030).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='eeeebeb551e2c89f8c902bb881a07379a9f0259cf1dc8d797c8268951ca06420'
+    prior=page.evaluate('examSlots.slice(0,7035).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d62cc66653f052fd42a073746d3d669502f9a1984ee377960bffd5de47bd6b53'
     original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -128,7 +130,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,596,2852], Chemistry:[30,345,1391]
+        Physics:[45,612,2868], Chemistry:[30,345,1391]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -136,7 +138,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1509','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1525','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -175,7 +177,7 @@ def check_bank(page):
       check(practiceItems.length===Object.values(reviewedGroups).reduce((n,g)=>n+Object.keys(g).length,0) && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
       for(const s of SUBJECTS)check(reviewedRound(s,'All').every(q=>q.subject===s),'reviewed subject');
       check(reviewedRound('English','Consonants and consonant clusters').length===2,'consonant review');
-      check(reviewedRound('Physics','Waves').length===0,'empty reviewed topic');
+      check(reviewedRound('Physics','Unknown topic').length===0,'empty reviewed topic');
       for(const [name,groups] of Object.entries(reviewedGroups)){
         const actual=reviewedRound('All',name);
         check(actual.length===Object.keys(groups).length && actual.every(q=>q.topic===name),'review scope '+name);
@@ -221,7 +223,7 @@ def check_bank(page):
       try {
         for(let j=0;j<1000;j++){
           const ids=sampleTestIds();
-          check(!ids.includes(4762),'seven-carbon extension in CBT');
+          check(![4762,6073,6077].some(i=>ids.includes(i)),'extension in CBT');
           check(ids.length===180 && new Set(ids).size===180,'paper size');
           check(ids.every(i=>!retiredSlots.has(i)),'retired slot sampled');
           for(const groups of [baseSkills,locusSkills,forceSkills,airSkills]){
@@ -260,7 +262,7 @@ def check_bank(page):
   };
         for(let n=0;n<1000;n++){
           const ids=sampleTestIds(true);
-          check(!ids.includes(4762),'seven-carbon extension in CBT');
+          check(![4762,6073,6077].some(i=>ids.includes(i)),'extension in CBT');
           check(ids.length===180 && ids.every(i=>reviewedSlots.has(i)&&!retiredSlots.has(i)),'unchecked item');
           const qs=ids.map(i=>examSlots[i]);
           check(new Set(qs.map(q=>q.id)).size===180,'duplicate checked key');

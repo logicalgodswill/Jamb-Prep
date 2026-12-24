@@ -543,6 +543,46 @@
     "Which surface is the best absorber and emitter of radiation?",
     "For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?"
   ],
+  "2798": [
+    "Which of these is a transverse wave?",
+    "Which of these has oscillating electric and magnetic fields perpendicular to its direction of travel?"
+  ],
+  "2858": [
+    "The speed of sound in air ___ when the temperature rises.",
+    "For the same composition of air, the speed of sound ___ as absolute temperature increases."
+  ],
+  "2865": [
+    "The speed of sound in a gas is greater when the gas is ___.",
+    "At constant composition, which description of a gas corresponds to higher sound speed?"
+  ],
+  "2908": [
+    "The pitch of a sound note depends on its ___.",
+    "A string gives more cycles per second after tightening. Which physical quantity has increased to give the higher pitch?"
+  ],
+  "2909": [
+    "The loudness of a sound depends mainly on its ___.",
+    "At fixed frequency, medium and listener position, which wave property most directly increases perceived loudness when increased?"
+  ],
+  "2913": [
+    "A note has a frequency of 200 Hz. Find its period.",
+    "A note has a frequency of 200 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2914": [
+    "A siren produces a note of higher pitch when it ___.",
+    "For a rotating disc siren with a fixed number of holes, the pitch rises when it ___."
+  ],
+  "2919": [
+    "A note has a frequency of 440 Hz. Find its period.",
+    "A note has a frequency of 440 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2927": [
+    "A note has a frequency of 256 Hz. Find its period.",
+    "A note has a frequency of 256 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2948": [
+    "A note has a frequency of 512 Hz. Find its period.",
+    "A note has a frequency of 512 Hz. Find its period in milliseconds to three significant figures."
+  ],
   "2955": [
     "A solar eclipse occurs when ___.",
     "At a site inside the lunar umbra in daytime, which alignment explains the darkness?"
@@ -2802,6 +2842,26 @@
   "5992": [
     "A pulley system has 4 supporting ropes. Its V.R. is ___.",
     "A pulley system lifts its load by 0.50 m when 2.0 m of rope is pulled. Its velocity ratio is ___."
+  ],
+  "6068": [
+    "Which is a transverse wave?",
+    "Which wave can a polarising filter select by orientation in air?"
+  ],
+  "6076": [
+    "Two coherent waves meet with a path difference of 2λ. The interference is ___.",
+    "Two coherent sources start in phase. At a point the path difference is 2λ. The interference is ___."
+  ],
+  "6080": [
+    "Two coherent waves interfere destructively when their path difference is",
+    "Two coherent sources start in phase. For integer n, destructive interference occurs at a path difference of ___."
+  ],
+  "6089": [
+    "The pitch of a musical note depends mainly on its ___.",
+    "Two notes have equal intensity but different pitch. Which physical quantity necessarily differs in the simple pure-tone model?"
+  ],
+  "6091": [
+    "If the amplitude of a sound wave is doubled, its intensity becomes ___.",
+    "For a sinusoidal sound of fixed frequency in the same medium, doubling the displacement amplitude makes the intensity ___ its original value."
   ],
   "6095": [
     "A solar eclipse happens when ___.",

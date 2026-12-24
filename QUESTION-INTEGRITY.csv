@@ -6852,18 +6852,11 @@ Physics,Characteristics of sound waves,review,repeated numerical template x12,pr
 Physics,Characteristics of sound waves,review,repeated numerical template x12,practice,qwx5fuf-dmn7k5,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency."
 Physics,Characteristics of sound waves,review,short explanation,lesson,q17ssika-1ajcowc,The intensity of a sound is increased by a factor of 100. The increase in sound level is ___.
 Physics,Characteristics of sound waves,review,short explanation,lesson,q1un5jwz-ees5tf,The fundamental frequency of an open pipe 0.5 m long (v = 340 m/s) is ___.
-Physics,Characteristics of sound waves,review,short explanation,lesson,qm3r0xb-112omix,The pitch of a musical note depends mainly on its ___.
 Physics,Characteristics of sound waves,review,short explanation,practice,q17ssika-1ajcowc,The intensity of a sound is increased by a factor of 100. The increase in sound level is ___.
-Physics,Characteristics of sound waves,review,short explanation,practice,q1n1zssq-1l10m72,A note has a frequency of 512 Hz. Find its period.
-Physics,Characteristics of sound waves,review,short explanation,practice,q1ng8lq9-1vgerex,A note has a frequency of 256 Hz. Find its period.
 Physics,Characteristics of sound waves,review,short explanation,practice,q1u7s6wt-txgbaz,The pitch of a note depends on its ___.
 Physics,Characteristics of sound waves,review,short explanation,practice,q1un5jwz-ees5tf,The fundamental frequency of an open pipe 0.5 m long (v = 340 m/s) is ___.
-Physics,Characteristics of sound waves,review,short explanation,practice,q1vbi6ag-76aghc,The pitch of a sound note depends on its ___.
-Physics,Characteristics of sound waves,review,short explanation,practice,qeyh2f0-1rw7pik,A note has a frequency of 200 Hz. Find its period.
-Physics,Characteristics of sound waves,review,short explanation,practice,qm3r0xb-112omix,The pitch of a musical note depends mainly on its ___.
+Physics,Characteristics of sound waves,review,short explanation,practice,q1vbi6ag-76aghc,A string gives more cycles per second after tightening. Which physical quantity has increased to give the higher pitch?
 Physics,Characteristics of sound waves,review,short explanation,practice,qniiwdb-3u3vtd,The quality (timbre) of a note depends on ___.
-Physics,Characteristics of sound waves,review,short explanation,practice,qtdrar9-4koabv,The loudness of a sound depends mainly on its ___.
-Physics,Characteristics of sound waves,review,short explanation,practice,qw5xbyl-73lond,A note has a frequency of 440 Hz. Find its period.
 Physics,Characteristics of sound waves,review,similar stem and key x2,practice,q18v7ijv-141nhoz,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,review,similar stem and key x2,practice,q1n9xug1-6o2el7,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,review,similar stem and key x2,practice,qcpavs1-6ol49n,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s)
@@ -6872,8 +6865,10 @@ Physics,Characteristics of sound waves,unverified,independent review pending,les
 Physics,Characteristics of sound waves,unverified,independent review pending,lesson,q17ssika-1ajcowc,The intensity of a sound is increased by a factor of 100. The increase in sound level is ___.
 Physics,Characteristics of sound waves,unverified,independent review pending,lesson,q1un5jwz-ees5tf,The fundamental frequency of an open pipe 0.5 m long (v = 340 m/s) is ___.
 Physics,Characteristics of sound waves,unverified,independent review pending,lesson,q3f8jnr-1ma7xon,The tension in a stretched string is increased fourfold while its length and mass per unit length remain constant. Its fundamental frequency becomes
-Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qagvw20-1ah411a,"If the amplitude of a sound wave is doubled, its intensity becomes ___."
-Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qm3r0xb-112omix,The pitch of a musical note depends mainly on its ___.
+Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qagvw20-1ah411a,"For a sinusoidal sound of fixed frequency in the same medium, doubling the displacement amplitude makes the intensity ___ its original value."
+Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qhjfw8t-616c6p,Which trace most strongly indicates a steady musical note rather than broadband noise?
+Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qib1n0w-oh0d9u,A tuning fork makes an identical nearby fork vibrate strongly. Which explanation fits?
+Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qm3r0xb-112omix,Two notes have equal intensity but different pitch. Which physical quantity necessarily differs in the simple pure-tone model?
 Physics,Characteristics of sound waves,unverified,independent review pending,lesson,qu0j8e3-ubwyxf,The pitch of a note depends on its ___.
 Physics,Characteristics of sound waves,unverified,independent review pending,lesson,quuia3j-12clm0v,Sound intensity increases from 10⁻⁸ W/m² to 10⁻⁵ W/m². What is the increase in sound level?
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q10ca6cs-19fdkjy,Find the frequency of the second overtone of a closed pipe 0.17 m long. (speed of sound = 340 m/s)
@@ -6895,15 +6890,15 @@ Physics,Characteristics of sound waves,unverified,independent review pending,pra
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1kk64jq-q8gaya,The fundamental frequency of a string is 256 Hz. Find the frequency of its 3rd harmonic.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1l7jfpj-axwwhb,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency."
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1mzlfj9-ois1t7,"A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency."
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1n1zssq-1l10m72,A note has a frequency of 512 Hz. Find its period.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1n1zssq-1l10m72,A note has a frequency of 512 Hz. Find its period in milliseconds to three significant figures.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1n9xug1-6o2el7,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s)
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1ng8lq9-1vgerex,A note has a frequency of 256 Hz. Find its period.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1ng8lq9-1vgerex,A note has a frequency of 256 Hz. Find its period in milliseconds to three significant figures.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1ohkcga-6ijazo,Find the frequency of the second overtone of a closed pipe 1 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1r74id9-1gds99d,Find the frequency of the first overtone of a closed pipe 0.17 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1rixf1j-1qospsl,The fundamental frequency of a string is 200 Hz. Find the frequency of its 4th harmonic.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1u7s6wt-txgbaz,The pitch of a note depends on its ___.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1un5jwz-ees5tf,The fundamental frequency of an open pipe 0.5 m long (v = 340 m/s) is ___.
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1vbi6ag-76aghc,The pitch of a sound note depends on its ___.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1vbi6ag-76aghc,A string gives more cycles per second after tightening. Which physical quantity has increased to give the higher pitch?
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1w5tvnl-teqyer,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency."
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1xp9izm-1rhu5qy,Find the fundamental frequency of a closed pipe 0.5 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q1xxysfb-fuiq8n,Find the frequency of the first overtone of a closed pipe 0.5 m long. (speed of sound = 340 m/s)
@@ -6914,26 +6909,28 @@ Physics,Characteristics of sound waves,unverified,independent review pending,pra
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q5x0cwk-uys8x4,The fundamental frequency of a string is 300 Hz. Find the frequency of its 4th harmonic.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,q8202xq-1iijwk2,Find the fundamental frequency of an open pipe 1 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qa1arfy-bi3gd4,The fundamental frequency of a string is 300 Hz. Find the frequency of its 2nd harmonic.
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,qagvw20-1ah411a,"If the amplitude of a sound wave is doubled, its intensity becomes ___."
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qagvw20-1ah411a,"For a sinusoidal sound of fixed frequency in the same medium, doubling the displacement amplitude makes the intensity ___ its original value."
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qal5v7c-mqnqz8,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency."
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qbva10m-1417f7e,The fundamental frequency of a string is 100 Hz. Find the frequency of its 2nd harmonic.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qcpavs1-6ol49n,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qe8rpa3-5zzct7,Find the fundamental frequency of a closed pipe 0.17 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qea4i1s-dmx8xa,The fundamental frequency of a string is 100 Hz. Find the frequency of its 3rd harmonic.
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,qeyh2f0-1rw7pik,A note has a frequency of 200 Hz. Find its period.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qeyh2f0-1rw7pik,A note has a frequency of 200 Hz. Find its period in milliseconds to three significant figures.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qf4aqg4-1r0rfco,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency."
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qfella2-13w04uq,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency."
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,qm3r0xb-112omix,The pitch of a musical note depends mainly on its ___.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qhjfw8t-616c6p,Which trace most strongly indicates a steady musical note rather than broadband noise?
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qib1n0w-oh0d9u,A tuning fork makes an identical nearby fork vibrate strongly. Which explanation fits?
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qm3r0xb-112omix,Two notes have equal intensity but different pitch. Which physical quantity necessarily differs in the simple pure-tone model?
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qniiwdb-3u3vtd,The quality (timbre) of a note depends on ___.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qo1yxt8-v9nz5e,Find the fundamental frequency of an open pipe 0.17 m long. (speed of sound = 340 m/s)
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,qoi0t03-y695vp,A siren produces a note of higher pitch when it ___.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qoi0t03-y695vp,"For a rotating disc siren with a fixed number of holes, the pitch rises when it ___."
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qq01pgn-3dfmzj,The fundamental frequency of a string is 200 Hz. Find the frequency of its 3rd harmonic.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qqppc1s-1mpmle0,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s)
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,qtdrar9-4koabv,The loudness of a sound depends mainly on its ___.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qtdrar9-4koabv,"At fixed frequency, medium and listener position, which wave property most directly increases perceived loudness when increased?"
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qudm148-e7if2e,Find the frequency of the first overtone of a closed pipe 1 m long. (speed of sound = 340 m/s)
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,quuia3j-12clm0v,Sound intensity increases from 10⁻⁸ W/m² to 10⁻⁵ W/m². What is the increase in sound level?
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qvx7zoo-1ljub96,Find the frequency of the second overtone of a closed pipe 0.34 m long. (speed of sound = 340 m/s)
-Physics,Characteristics of sound waves,unverified,independent review pending,practice,qw5xbyl-73lond,A note has a frequency of 440 Hz. Find its period.
+Physics,Characteristics of sound waves,unverified,independent review pending,practice,qw5xbyl-73lond,A note has a frequency of 440 Hz. Find its period in milliseconds to three significant figures.
 Physics,Characteristics of sound waves,unverified,independent review pending,practice,qwx5fuf-dmn7k5,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency."
 Physics,Conduction of electricity through liquids and gases,review,repeated numerical template x10,practice,q127rjfp-m5dmfl,A charge of 200 C passes through an electrolyte in 100 s. Find the average current.
 Physics,Conduction of electricity through liquids and gases,review,repeated numerical template x10,practice,q17o4ue0-7dzt7c,A charge of 200 C passes through an electrolyte in 10 s. Find the average current.
@@ -10509,7 +10506,6 @@ Physics,Propagation of sound waves,review,repeated numerical template x16,practi
 Physics,Propagation of sound waves,review,short explanation,lesson,q1dhmdf7-wbtik9,An echo returns after 1 s and v = 330 m/s. The wall is ___ away.
 Physics,Propagation of sound waves,review,short explanation,lesson,q1ubzmem-1pua5cq,Sound cannot travel through ___.
 Physics,Propagation of sound waves,review,short explanation,lesson,qf339lt-cnykiv,A sound wave travels 660 m in 2 s. Its speed is ___.
-Physics,Propagation of sound waves,review,short explanation,practice,q1atxbou-s9jac2,The speed of sound in air ___ when the temperature rises.
 Physics,Propagation of sound waves,review,short explanation,practice,q1dhmdf7-wbtik9,An echo returns after 1 s and v = 330 m/s. The wall is ___ away.
 Physics,Propagation of sound waves,review,short explanation,practice,q1ubzmem-1pua5cq,Sound cannot travel through ___.
 Physics,Propagation of sound waves,review,short explanation,practice,qf339lt-cnykiv,A sound wave travels 660 m in 2 s. Its speed is ___.
@@ -10517,20 +10513,23 @@ Physics,Propagation of sound waves,review,short explanation,practice,qontnyg-4tk
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,q131cm3p-1ny4bit,"Using v = 331 + 0.6θ, estimate the speed of sound in air at 20 °C."
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,q1904bsv-1s1vuq7,"An echo is heard 0.6 s after a sound is produced. If sound speed is 340 m/s, the reflecting wall is ___."
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,q1dhmdf7-wbtik9,An echo returns after 1 s and v = 330 m/s. The wall is ___ away.
+Physics,Propagation of sound waves,unverified,independent review pending,lesson,q1nncapg-1rj79ea,Dry air is compressed while temperature remains constant. In the ideal gas model the speed of sound is approximately ___.
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,q1ubzmem-1pua5cq,Sound cannot travel through ___.
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,q9hchzs-1d67wjw,"An echo returns after 0.4 s. If sound travels at 340 m/s, how far away is the reflecting wall?"
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,qa8utrm-372k6c,"A sonar pulse returns from the seabed after 1.6 s. If sound travels in water at 1,500 m/s, what is the water depth?"
 Physics,Propagation of sound waves,unverified,independent review pending,lesson,qf339lt-cnykiv,A sound wave travels 660 m in 2 s. Its speed is ___.
+Physics,Propagation of sound waves,unverified,independent review pending,lesson,qhdwwg5-pv8s5v,Speech is blurred in a hall with hard walls. Which change shortens the reverberation time?
+Physics,Propagation of sound waves,unverified,independent review pending,lesson,qow62h0-1lrczi2,In a bell jar the hammer remains visible in motion but the sound fades as air is withdrawn. Why?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q102dj9m-1g5kn4s,An echo from a cliff 680 m away returns after 4 s. Find the speed of sound.
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q107j854-1mmrlu,Sound travels at 5000 m/s in a medium. How far does it travel in 0.5 s?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q12j3hcc-1iavwee,How long does sound take to travel 1020 m in air? (speed of sound = 340 m/s)
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q131cm3p-1ny4bit,"Using v = 331 + 0.6θ, estimate the speed of sound in air at 20 °C."
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q14z65m-18ksl38,Sound travels at 1500 m/s in a medium. How far does it travel in 0.5 s?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q16fm5n0-3ibmw8,Sound travels at 5000 m/s in a medium. How far does it travel in 1 s?
-Physics,Propagation of sound waves,unverified,independent review pending,practice,q16ge7s2-1v7lyl0,The speed of sound in a gas is greater when the gas is ___.
+Physics,Propagation of sound waves,unverified,independent review pending,practice,q16ge7s2-1v7lyl0,"At constant composition, which description of a gas corresponds to higher sound speed?"
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1904bsv-1s1vuq7,"An echo is heard 0.6 s after a sound is produced. If sound speed is 340 m/s, the reflecting wall is ___."
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q19ubzi-1xokn9o,"A man claps and hears an echo 4 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?"
-Physics,Propagation of sound waves,unverified,independent review pending,practice,q1atxbou-s9jac2,The speed of sound in air ___ when the temperature rises.
+Physics,Propagation of sound waves,unverified,independent review pending,practice,q1atxbou-s9jac2,"For the same composition of air, the speed of sound ___ as absolute temperature increases."
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1dhmdf7-wbtik9,An echo returns after 1 s and v = 330 m/s. The wall is ___ away.
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1dnhqn1-13uqj1f,Sound travels at 330 m/s in a medium. How far does it travel in 0.5 s?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1eyspns-vzbxqw,The flash of lightning is seen 3 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s)
@@ -10540,6 +10539,7 @@ Physics,Propagation of sound waves,unverified,independent review pending,practic
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1kesig-vqete8,The flash of lightning is seen 6 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s)
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1lks929-1uqtm3f,"A ship sends a sound pulse to the sea bed, and the echo returns after 2 s. The speed of sound in sea water is 1500 m/s. Find the depth."
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1n6lduj-lkfal1,Sound travels at 5000 m/s in a medium. How far does it travel in 2 s?
+Physics,Propagation of sound waves,unverified,independent review pending,practice,q1nncapg-1rj79ea,Dry air is compressed while temperature remains constant. In the ideal gas model the speed of sound is approximately ___.
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1p41wlp-q94oxt,Sound travels at 340 m/s in a medium. How far does it travel in 1 s?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1ubzmem-1pua5cq,Sound cannot travel through ___.
 Physics,Propagation of sound waves,unverified,independent review pending,practice,q1up9sph-sf4bav,"A man claps and hears an echo 2 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?"
@@ -10558,6 +10558,7 @@ Physics,Propagation of sound waves,unverified,independent review pending,practic
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qebz5d3-1imw6jt,Sound travels at 330 m/s in a medium. How far does it travel in 1 s?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qf339lt-cnykiv,A sound wave travels 660 m in 2 s. Its speed is ___.
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qhdn7xv-belz5z,Reverberation is ___.
+Physics,Propagation of sound waves,unverified,independent review pending,practice,qhdwwg5-pv8s5v,Speech is blurred in a hall with hard walls. Which change shortens the reverberation time?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qhiqvpk-zxlhoo,"For an echo to be heard distinctly, the reflector should be at least about ___ from the source (speed of sound 340 m/s, minimum delay 0.1 s)."
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qhp1wiz-17vodv7,Sound travels at 330 m/s in a medium. How far does it travel in 2 s?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qhu7pcu-1nqlp24,"A man claps and hears an echo 4 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?"
@@ -10568,6 +10569,7 @@ Physics,Propagation of sound waves,unverified,independent review pending,practic
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qnyzw2o-ylnra2,"A man claps and hears an echo 4 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?"
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qogx8an-10hbzcb,"A man claps and hears an echo 1 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?"
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qontnyg-4tk1ki,Echoes are used in ___.
+Physics,Propagation of sound waves,unverified,independent review pending,practice,qow62h0-1lrczi2,In a bell jar the hammer remains visible in motion but the sound fades as air is withdrawn. Why?
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qrg0rds-10wx0ga,How long does sound take to travel 680 m in air? (speed of sound = 340 m/s)
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qs7c75a-r9x0c,An echo from a cliff 510 m away returns after 3 s. Find the speed of sound.
 Physics,Propagation of sound waves,unverified,independent review pending,practice,qv9tqc1-jmu0ol,Sound travels at 1500 m/s in a medium. How far does it travel in 4 s?
@@ -11994,7 +11996,6 @@ Physics,Waves,review,short explanation,lesson,qt7xldt-k3hsg3,A wave has frequenc
 Physics,Waves,review,short explanation,practice,q173uhju-x8q94c,Two sources of frequencies 512 Hz and 515 Hz sound together. Find the beat frequency.
 Physics,Waves,review,short explanation,practice,q18mfx6a-grtl1y,Two sources of frequencies 300 Hz and 308 Hz sound together. Find the beat frequency.
 Physics,Waves,review,short explanation,practice,q197nt3y-1ltz78w,Two sources of frequencies 260 Hz and 268 Hz sound together. Find the beat frequency.
-Physics,Waves,review,short explanation,practice,q1a00j30-19m6uoo,Interference of waves is evidence that light ___.
 Physics,Waves,review,short explanation,practice,q1eqt1z9-u9puev,A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.
 Physics,Waves,review,short explanation,practice,q1ffs4jn-1cwbsod,Two sources of frequencies 512 Hz and 520 Hz sound together. Find the beat frequency.
 Physics,Waves,review,short explanation,practice,q1ghpwgh-1m0gb3r,Water waves of wavelength 3 m travel at 12 m/s. How many waves pass a point per second?
@@ -12028,32 +12029,44 @@ Physics,Waves,review,short explanation,practice,qrnnjbe-1tf5heo,Water waves of w
 Physics,Waves,review,short explanation,practice,qsumco1-rib4fp,Two sources of frequencies 260 Hz and 262 Hz sound together. Find the beat frequency.
 Physics,Waves,review,short explanation,practice,qt7hdij-s91m97,Two sources of frequencies 300 Hz and 305 Hz sound together. Find the beat frequency.
 Physics,Waves,review,short explanation,practice,qt7xldt-k3hsg3,A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.
-Physics,Waves,review,similar stem and key x2,practice,q5qp26c-1l4ml50,Which of these is a transverse wave?
-Physics,Waves,review,similar stem and key x2,practice,qrokgq9-1620crd,Which of these is a transverse wave?
-Physics,Waves,unverified,independent review pending,lesson,q109h4dj-1qio16n,Which is a transverse wave?
+Physics,Waves,unverified,independent review pending,lesson,q109h4dj-1qio16n,Which wave can a polarising filter select by orientation in air?
+Physics,Waves,unverified,independent review pending,lesson,q15irkax-8eyksf,Which action produces a longitudinal pulse in a spring stretched horizontally?
+Physics,Waves,unverified,independent review pending,lesson,q19ppt4-t4l34i,An unknown source beats twice per second with 256 Hz. Slightly increasing its frequency reduces the beats. What was its initial frequency?
+Physics,Waves,unverified,independent review pending,lesson,q1dw7xsl-mhjerh,Pulses of +6 cm and −4 cm coincide on a string. Find the instantaneous displacement.
 Physics,Waves,unverified,independent review pending,lesson,q1eqt1z9-u9puev,A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.
 Physics,Waves,unverified,independent review pending,lesson,q1hvdv8x-nwdwun,Adjacent nodes in a stationary wave are 0.30 m apart. What is the wavelength?
+Physics,Waves,unverified,independent review pending,lesson,q1i3ptdc-1blwxbs,A water wave crosses into shallower water obliquely and slows. What happens?
 Physics,Waves,unverified,independent review pending,lesson,q1i92cqw-upum5c,A progressive wave has frequency 5 Hz and wavelength 2 m. Its speed is ___.
-Physics,Waves,unverified,independent review pending,lesson,q1j4t4q0-ggdmr8,Two coherent waves interfere destructively when their path difference is
+Physics,Waves,unverified,independent review pending,lesson,q1j4t4q0-ggdmr8,"Two coherent sources start in phase. For integer n, destructive interference occurs at a path difference of ___."
 Physics,Waves,unverified,independent review pending,lesson,q1kjdmy3-1c57kuv,"A 500 Hz sound source moves away from a stationary listener at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___."
 Physics,Waves,unverified,independent review pending,lesson,q1kmyjq9-rdru0z,"In a stationary wave, the distance between a node and its nearest antinode is"
 Physics,Waves,unverified,independent review pending,lesson,q1l4va2u-9dulwu,"For a progressive wave y=A sin(ωt−kx), the wave travels in the ___."
-Physics,Waves,unverified,independent review pending,lesson,q1rpuxe6-ypgty8,Two coherent waves meet with a path difference of 2λ. The interference is ___.
+Physics,Waves,unverified,independent review pending,lesson,q1rpuxe6-ypgty8,Two coherent sources start in phase. At a point the path difference is 2λ. The interference is ___.
+Physics,Waves,unverified,independent review pending,lesson,q1urqzc3-rqlj7r,A sinusoidal wave travels west with wavelength 0.50 m. What is its angular wave vector?
+Physics,Waves,unverified,independent review pending,lesson,q1xt3dow-1rjc1go,Which barrier opening gives pronounced spreading of incident plane waves of wavelength 2 cm?
 Physics,Waves,unverified,independent review pending,lesson,q1ydl58w-1bsqmpw,A wave has a period of 0.05 s. Its frequency is ___.
+Physics,Waves,unverified,independent review pending,lesson,q61me9w-b7l69s,A transverse pulse travels east along a taut horizontal string. A marked point rises and returns. Which displacement describes the marked point during the pulse?
+Physics,Waves,unverified,independent review pending,lesson,q66mg0x-hk6nwj,A siren emitting a steady frequency passes a stationary listener. Why does the pitch fall as it recedes?
+Physics,Waves,unverified,independent review pending,lesson,qabk69q-1qf2syi,"For y = 0.04 sin(20πt − 5πx) in SI units, what is the wave speed?"
+Physics,Waves,unverified,independent review pending,lesson,qc8562d-1evo6rj,A pulse reaches a light flag on a long rope and briefly lifts it. Which conclusion follows?
 Physics,Waves,unverified,independent review pending,lesson,qcp3086-lcx3hs,A wave has a path difference of one-quarter wavelength between two points. Their phase difference is ___.
 Physics,Waves,unverified,independent review pending,lesson,qicv6vv-1v46z8t,A wave completes 20 oscillations in 5 s. Its frequency is ___.
+Physics,Waves,unverified,independent review pending,lesson,qlwc2ow-1htjdgy,A ripple tank dipper is driven twice as fast in the same depth. What changes first at the source?
 Physics,Waves,unverified,independent review pending,lesson,qpa84rq-wctl44,Two tuning forks have frequencies 256 Hz and 260 Hz. The beat frequency is ___.
 Physics,Waves,unverified,independent review pending,lesson,qqctgwc-1cdqxrs,"A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___."
 Physics,Waves,unverified,independent review pending,lesson,qt7xldt-k3hsg3,A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.
-Physics,Waves,unverified,independent review pending,practice,q109h4dj-1qio16n,Which is a transverse wave?
+Physics,Waves,unverified,independent review pending,practice,q109h4dj-1qio16n,Which wave can a polarising filter select by orientation in air?
 Physics,Waves,unverified,independent review pending,practice,q11rf6mu-1oqd73q,A wave has a frequency of 250 Hz and a wavelength of 0.5 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,q14tjmxh-xvzsqr,A wave has a frequency of 500 Hz and a wavelength of 2 m. Find its speed.
+Physics,Waves,unverified,independent review pending,practice,q15irkax-8eyksf,Which action produces a longitudinal pulse in a spring stretched horizontally?
 Physics,Waves,unverified,independent review pending,practice,q173uhju-x8q94c,Two sources of frequencies 512 Hz and 515 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,q18mfx6a-grtl1y,Two sources of frequencies 300 Hz and 308 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,q197nt3y-1ltz78w,Two sources of frequencies 260 Hz and 268 Hz sound together. Find the beat frequency.
+Physics,Waves,unverified,independent review pending,practice,q19ppt4-t4l34i,An unknown source beats twice per second with 256 Hz. Slightly increasing its frequency reduces the beats. What was its initial frequency?
 Physics,Waves,unverified,independent review pending,practice,q1a00j30-19m6uoo,Interference of waves is evidence that light ___.
 Physics,Waves,unverified,independent review pending,practice,q1bkc0b1-p5ithl,A wave travels at 340 m/s with a frequency of 100 Hz. Find its wavelength.
 Physics,Waves,unverified,independent review pending,practice,q1cfm166-10bqux8,A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.
+Physics,Waves,unverified,independent review pending,practice,q1dw7xsl-mhjerh,Pulses of +6 cm and −4 cm coincide on a string. Find the instantaneous displacement.
 Physics,Waves,unverified,independent review pending,practice,q1eqt1z9-u9puev,A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.
 Physics,Waves,unverified,independent review pending,practice,q1fa2elr-m4is81,A wave travels at 330 m/s with a frequency of 200 Hz. Find its wavelength.
 Physics,Waves,unverified,independent review pending,practice,q1ffs4jn-1cwbsod,Two sources of frequencies 512 Hz and 520 Hz sound together. Find the beat frequency.
@@ -12061,11 +12074,12 @@ Physics,Waves,unverified,independent review pending,practice,q1fsv4yc-1yc0v1e,A 
 Physics,Waves,unverified,independent review pending,practice,q1ghpwgh-1m0gb3r,Water waves of wavelength 3 m travel at 12 m/s. How many waves pass a point per second?
 Physics,Waves,unverified,independent review pending,practice,q1gqzqtw-157gb36,A wave has a frequency of 1000 Hz and a wavelength of 0.2 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,q1hvdv8x-nwdwun,Adjacent nodes in a stationary wave are 0.30 m apart. What is the wavelength?
+Physics,Waves,unverified,independent review pending,practice,q1i3ptdc-1blwxbs,A water wave crosses into shallower water obliquely and slows. What happens?
 Physics,Waves,unverified,independent review pending,practice,q1i92cqw-upum5c,A progressive wave has frequency 5 Hz and wavelength 2 m. Its speed is ___.
 Physics,Waves,unverified,independent review pending,practice,q1igs58l-bxjhyl,A wave has a frequency of 250 Hz and a wavelength of 3 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,q1il8afi-1wah29g,Two sources of frequencies 300 Hz and 302 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,q1iricvu-szq88g,Two sources of frequencies 300 Hz and 304 Hz sound together. Find the beat frequency.
-Physics,Waves,unverified,independent review pending,practice,q1j4t4q0-ggdmr8,Two coherent waves interfere destructively when their path difference is
+Physics,Waves,unverified,independent review pending,practice,q1j4t4q0-ggdmr8,"Two coherent sources start in phase. For integer n, destructive interference occurs at a path difference of ___."
 Physics,Waves,unverified,independent review pending,practice,q1jl5tqk-117h2ga,Water waves of wavelength 4 m travel at 20 m/s. How many waves pass a point per second?
 Physics,Waves,unverified,independent review pending,practice,q1kfdoyg-1wyr4vi,Two sources of frequencies 260 Hz and 263 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,q1kjdmy3-1c57kuv,"A 500 Hz sound source moves away from a stationary listener at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___."
@@ -12075,11 +12089,13 @@ Physics,Waves,unverified,independent review pending,practice,q1osmfm7-16fpwrr,Wa
 Physics,Waves,unverified,independent review pending,practice,q1pb9490-1k57nda,A wave has a frequency of 100 Hz and a wavelength of 2 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,q1pf7j7-o7nrv1,A wave has a frequency of 1000 Hz and a wavelength of 1 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,q1quina8-w2l3ri,Water waves of wavelength 6 m travel at 6 m/s. How many waves pass a point per second?
-Physics,Waves,unverified,independent review pending,practice,q1rpuxe6-ypgty8,Two coherent waves meet with a path difference of 2λ. The interference is ___.
+Physics,Waves,unverified,independent review pending,practice,q1rpuxe6-ypgty8,Two coherent sources start in phase. At a point the path difference is 2λ. The interference is ___.
 Physics,Waves,unverified,independent review pending,practice,q1tziqh3-1rp4prx,A wave has a frequency of 250 Hz and a wavelength of 1 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,q1um3y7g-1v4z14u,Which of these cannot travel through a vacuum?
 Physics,Waves,unverified,independent review pending,practice,q1um7haz-yozq1j,Two sources of frequencies 512 Hz and 517 Hz sound together. Find the beat frequency.
+Physics,Waves,unverified,independent review pending,practice,q1urqzc3-rqlj7r,A sinusoidal wave travels west with wavelength 0.50 m. What is its angular wave vector?
 Physics,Waves,unverified,independent review pending,practice,q1vliyix-1str783,Two sources of frequencies 400 Hz and 402 Hz sound together. Find the beat frequency.
+Physics,Waves,unverified,independent review pending,practice,q1xt3dow-1rjc1go,Which barrier opening gives pronounced spreading of incident plane waves of wavelength 2 cm?
 Physics,Waves,unverified,independent review pending,practice,q1ydl58w-1bsqmpw,A wave has a period of 0.05 s. Its frequency is ___.
 Physics,Waves,unverified,independent review pending,practice,q1yl86qy-sm79so,A wave travels at 3000 m/s with a frequency of 100 Hz. Find its wavelength.
 Physics,Waves,unverified,independent review pending,practice,q1ynzzn3-1pslltl,A wave travels at 360 m/s with a frequency of 600 Hz. Find its wavelength.
@@ -12090,9 +12106,13 @@ Physics,Waves,unverified,independent review pending,practice,q2ppami-1ygojkm,A w
 Physics,Waves,unverified,independent review pending,practice,q3byvnd-1sni5u7,A wave has a period of 0.2 s. Find its frequency.
 Physics,Waves,unverified,independent review pending,practice,q46cr57-6r7jg1,Water waves of wavelength 2 m travel at 20 m/s. How many waves pass a point per second?
 Physics,Waves,unverified,independent review pending,practice,q5qp26c-1l4ml50,Which of these is a transverse wave?
+Physics,Waves,unverified,independent review pending,practice,q61me9w-b7l69s,A transverse pulse travels east along a taut horizontal string. A marked point rises and returns. Which displacement describes the marked point during the pulse?
+Physics,Waves,unverified,independent review pending,practice,q66mg0x-hk6nwj,A siren emitting a steady frequency passes a stationary listener. Why does the pitch fall as it recedes?
 Physics,Waves,unverified,independent review pending,practice,q7ivjny-svxs0s,Water waves of wavelength 3 m travel at 30 m/s. How many waves pass a point per second?
 Physics,Waves,unverified,independent review pending,practice,q7vj75f-1332t21,Two sources of frequencies 400 Hz and 404 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,q9bsf85-gn9p4b,A wave has a frequency of 1000 Hz and a wavelength of 0.34 m. Find its speed.
+Physics,Waves,unverified,independent review pending,practice,qabk69q-1qf2syi,"For y = 0.04 sin(20πt − 5πx) in SI units, what is the wave speed?"
+Physics,Waves,unverified,independent review pending,practice,qc8562d-1evo6rj,A pulse reaches a light flag on a long rope and briefly lifts it. Which conclusion follows?
 Physics,Waves,unverified,independent review pending,practice,qchbqrw-1mjvx64,Two sources of frequencies 512 Hz and 516 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,qcp3086-lcx3hs,A wave has a path difference of one-quarter wavelength between two points. Their phase difference is ___.
 Physics,Waves,unverified,independent review pending,practice,qdc0by3-1biy8qn,A wave has a frequency of 200 Hz and a wavelength of 2 m. Find its speed.
@@ -12105,6 +12125,7 @@ Physics,Waves,unverified,independent review pending,practice,qhmp1h9-wcxf01,A wa
 Physics,Waves,unverified,independent review pending,practice,qicv6vv-1v46z8t,A wave completes 20 oscillations in 5 s. Its frequency is ___.
 Physics,Waves,unverified,independent review pending,practice,qklwqdr-l6oft9,Two sources of frequencies 260 Hz and 265 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,qkpwmyt-5287a3,Water waves of wavelength 4 m travel at 6 m/s. How many waves pass a point per second?
+Physics,Waves,unverified,independent review pending,practice,qlwc2ow-1htjdgy,A ripple tank dipper is driven twice as fast in the same depth. What changes first at the source?
 Physics,Waves,unverified,independent review pending,practice,qlyp49l-t40kf,Two sources of frequencies 400 Hz and 408 Hz sound together. Find the beat frequency.
 Physics,Waves,unverified,independent review pending,practice,qn05eo9-10kx18l,A wave travels at 360 m/s with a frequency of 200 Hz. Find its wavelength.
 Physics,Waves,unverified,independent review pending,practice,qo2hdst-16ur0zz,A wave travels at 300 m/s with a frequency of 300 Hz. Find its wavelength.
@@ -12112,7 +12133,7 @@ Physics,Waves,unverified,independent review pending,practice,qpa84rq-wctl44,Two 
 Physics,Waves,unverified,independent review pending,practice,qpuvs0x-ezt5xz,A wave has a period of 0.02 s. Find its frequency.
 Physics,Waves,unverified,independent review pending,practice,qqctgwc-1cdqxrs,"A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___."
 Physics,Waves,unverified,independent review pending,practice,qrnnjbe-1tf5heo,Water waves of wavelength 2 m travel at 30 m/s. How many waves pass a point per second?
-Physics,Waves,unverified,independent review pending,practice,qrokgq9-1620crd,Which of these is a transverse wave?
+Physics,Waves,unverified,independent review pending,practice,qrokgq9-1620crd,Which of these has oscillating electric and magnetic fields perpendicular to its direction of travel?
 Physics,Waves,unverified,independent review pending,practice,qrqt9jp-u8bt7v,A wave has a frequency of 1000 Hz and a wavelength of 3 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,qssf8yg-13ctobm,A wave has a frequency of 100 Hz and a wavelength of 0.2 m. Find its speed.
 Physics,Waves,unverified,independent review pending,practice,qsumco1-rib4fp,Two sources of frequencies 260 Hz and 262 Hz sound together. Find the beat frequency.

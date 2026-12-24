@@ -915,3 +915,30 @@ P10-O02.2,P10-O02,6,P10-C04,6,pulley travel,local rubric met
 P10-O02.3,P10-O02,6,P10-C04,6,geometry and velocity ratio,local rubric met
 P10-O02.4,P10-O02,6,P10-C04,6,efficiency and energy losses,local rubric met
 P10-O02.5,P10-O02,6,P10-C03 P10-C04,6,rotating machines,local rubric met
+P22-O01.1,P22-O01,10,P22-C03,10,frequency and period,local rubric met
+P22-O02.1,P22-O02,10,P22-C04,10,vibrating sources,local rubric met
+P22-O03.1,P22-O03,10,P22-C05,10,energy transport,local rubric met
+P22-O04.1,P22-O04,10,P22-C06,10,particle versus wave motion,local rubric met
+P22-O05.1,P22-O05,10,P22-C07,10,wave speed,local rubric met
+P22-O06.1,P22-O06,10,P22-C08,10,phase and wave vector,local rubric met
+P22-O07.1,P22-O07,10,P22-C09,10,progressive equation,local rubric met
+P22-O08.1,P22-O08,10,P22-C11,10,medium requirement,local rubric met
+P22-O09.1,P22-O09,10,P22-C12,10,orientation,local rubric met
+P22-O10.1,P22-O10,10,P22-C13,10,nodes and antinodes,local rubric met
+P22-O11.1,P22-O11,10,P22-C14,10,demonstrations,local rubric met
+P22-O12.1,P22-O12,10,P22-C16,11,wave effects,local rubric met
+P22-O13.1,P22-O13,11,P22-C17,11,superposition,local rubric met
+P22-O14.1,P22-O14,11,P22-C18,11,beats,local rubric met
+P22-O15.1,P22-O15,11,P22-C19,11,qualitative Doppler,local rubric met
+P23-O01.1,P23-O01,11,P23-C02,11,medium,local rubric met
+P23-O02.1,P23-O02,11,P23-C03,11,material speeds,local rubric met
+P23-O03.1,P23-O03,11,P23-C03,11,temperature and pressure,local rubric met
+P23-O04.1,P23-O04,11,P23-C04,11,reflection and persistence,local rubric met
+P23-O05.1,P23-O05,11,P23-C05,11,benefits and limitations,local rubric met
+P23-O06.1,P23-O06,11,P23-C04 P23-C05,11,travel times,local rubric met
+P24-O01.1,P24-O01,11,P24-C02,11,periodicity and noise,local rubric met
+P24-O02.1,P24-O02,11,P24-C03,11,frequency quality intensity and perception,local rubric met
+P24-O03.1,P24-O03,11,P24-C03,11,instrument design,local rubric met
+P24-O04.1,P24-O04,11,P24-C04,11,harmonics and overtones,local rubric met
+P24-O05.1,P24-O05,11,P24-C05,11,resonance examples,local rubric met
+P24-O06.1,P24-O06,11,P24-C06 P24-C07,11,pipe frequencies,local rubric met

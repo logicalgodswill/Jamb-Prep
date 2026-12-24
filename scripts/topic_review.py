@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from wave_check import assess as acoustic
 from machine_check import assess as machines
 from measurement_check import assess as measurement
 from gas_check import assess as gases
@@ -42,6 +43,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (acoustic,('Waves','Propagation of sound waves','Characteristics of sound waves')),
     (machines,('Simple machines',)),
     (measurement,('Measurements and units',)),
     (gases,('Non-metals and their compounds',)),

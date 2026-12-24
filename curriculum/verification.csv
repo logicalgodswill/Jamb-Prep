@@ -120,9 +120,9 @@ qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat i
 qoab9it-r9vip7,Physics,Vapours,True,physics desk review,P19-O04.1,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
 q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of its molecules with the walls of the container
 qcbe064-1fg1iky,Physics,Heat transfer,True,physics desk review,P21-O05.1,"In a vacuum flask, heat loss by radiation is reduced by ___.",the silvered walls
-q1cfm166-10bqux8,Physics,Waves,True,calculated,"rule 121, 330 m/s",A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.,330 m/s
-q1h6koyd-3gqh5d,Physics,Propagation of sound waves,True,pending,,A man 170 m from a cliff claps and hears the echo after 1 s. Find the speed of sound.,340 m/s
-qcpavs1-6ol49n,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
+q1cfm166-10bqux8,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.,330 m/s
+q1h6koyd-3gqh5d,Physics,Propagation of sound waves,True,calculated,P23-O06.1,A man 170 m from a cliff claps and hears the echo after 1 s. Find the speed of sound.,340 m/s
+qcpavs1-6ol49n,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
 qmtndi1-1evrmot,Physics,Light energy,True,physics desk review,P25-O04.1,Which of the following describes an eclipse of the Sun?,the Moon lies between the Sun and the Earth
 q1yv0qok-1xrhbci,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
 q1xpj309-1wlgqfr,Physics,Refraction of light,True,pending,,Light passes from air into glass with an angle of incidence of 60° and an angle of refraction of 30°. Find the refractive index of the glass.,√3
@@ -271,12 +271,12 @@ qv220j0-mbermo,Physics,Structure of matter and kinetic theory,True,physics desk 
 qvb81p5-161gsjb,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,A rise in temperature of a gas increases the ___ of its molecules.,average kinetic energy
 qdeoq53-1d3drkj,Physics,Heat transfer,True,physics desk review,P21-O06.1,A land breeze blows ___.,from land to sea at night
 qv95zdt-1xq85w9,Physics,Heat transfer,True,physics desk review,P21-O04.1,Which of these is the best conductor of heat?,copper
-q5qp26c-1l4ml50,Physics,Waves,True,pending,,Which of these is a transverse wave?,light
-q1ydl58w-1bsqmpw,Physics,Waves,True,pending,,A wave has a period of 0.05 s. Its frequency is ___.,20 Hz
-q1ubzmem-1pua5cq,Physics,Propagation of sound waves,True,pending,,Sound cannot travel through ___.,a vacuum
-q1fr3w00-129rmvi,Physics,Propagation of sound waves,True,pending,,Sound travels fastest in ___.,steel
-q1u7s6wt-txgbaz,Physics,Characteristics of sound waves,True,pending,,The pitch of a note depends on its ___.,frequency
-qqppc1s-1mpmle0,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s),340 Hz
+q5qp26c-1l4ml50,Physics,Waves,True,physics desk review,P22-O09.1,Which of these is a transverse wave?,light
+q1ydl58w-1bsqmpw,Physics,Waves,True,calculated,P22-O01.1,A wave has a period of 0.05 s. Its frequency is ___.,20 Hz
+q1ubzmem-1pua5cq,Physics,Propagation of sound waves,True,physics desk review,P23-O01.1,Sound cannot travel through ___.,a vacuum
+q1fr3w00-129rmvi,Physics,Propagation of sound waves,True,physics desk review,P23-O02.1,Sound travels fastest in ___.,steel
+q1u7s6wt-txgbaz,Physics,Characteristics of sound waves,True,physics desk review,P24-O02.1,The pitch of a note depends on its ___.,frequency
+qqppc1s-1mpmle0,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s),340 Hz
 q12wexc6-18i114e,Physics,Light energy,True,physics desk review,P25-O02.1,Which of these is a luminous object?,the Sun
 qx03018-124a5rs,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera is 10 cm long. An object 2 m tall is 4 m from the hole. Find the image height.,5 cm
 qu3o3iq-14s25cm,Physics,Reflection of light,True,pending,,A ray strikes a plane mirror at an angle of incidence of 35°. The angle between the incident and reflected rays is ___.,70°
@@ -2791,164 +2791,164 @@ qhlp5s3-103ie5j,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate o
 q3q9kap-5qcktv,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 20 K.",80 W
 q1v4vmxd-fwdmd3,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 20 K.",100 W
 qe4o7an-1yifq4z,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 100 K.",400 W
-qgew35z-cz8975,Physics,Waves,True,calculated,"rule 121, 50 m/s",A wave has a frequency of 50 Hz and a wavelength of 1 m. Find its speed.,50 m/s
-q1ynzzn3-1pslltl,Physics,Waves,True,pending,,A wave travels at 360 m/s with a frequency of 600 Hz. Find its wavelength.,0.6 m
-qxq5dic-bu0dqy,Physics,Waves,True,pending,,A wave has a period of 0.01 s. Find its frequency.,100 Hz
-q1osmfm7-16fpwrr,Physics,Waves,True,pending,,Water waves of wavelength 3 m travel at 6 m/s. How many waves pass a point per second?,2
-q1iricvu-szq88g,Physics,Waves,True,calculated,"rule 2797, 4 Hz",Two sources of frequencies 300 Hz and 304 Hz sound together. Find the beat frequency.,4 Hz
-qrokgq9-1620crd,Physics,Waves,True,pending,,Which of these is a transverse wave?,light
-q1um3y7g-1v4z14u,Physics,Waves,True,pending,,Which of these cannot travel through a vacuum?,sound
-q1a00j30-19m6uoo,Physics,Waves,True,pending,,Interference of waves is evidence that light ___.,behaves as a wave
-q1igs58l-bxjhyl,Physics,Waves,True,calculated,"rule 121, 750 m/s",A wave has a frequency of 250 Hz and a wavelength of 3 m. Find its speed.,750 m/s
-qe7c2xq-hrfqo,Physics,Waves,True,pending,,A wave travels at 3000 m/s with a frequency of 300 Hz. Find its wavelength.,10 m
-qhmp1h9-wcxf01,Physics,Waves,True,pending,,A wave has a period of 0.05 s. Find its frequency.,20 Hz
-q46cr57-6r7jg1,Physics,Waves,True,pending,,Water waves of wavelength 2 m travel at 20 m/s. How many waves pass a point per second?,10
-q18mfx6a-grtl1y,Physics,Waves,True,calculated,"rule 2797, 8 Hz",Two sources of frequencies 300 Hz and 308 Hz sound together. Find the beat frequency.,8 Hz
-qdc0by3-1biy8qn,Physics,Waves,True,calculated,"rule 121, 400 m/s",A wave has a frequency of 200 Hz and a wavelength of 2 m. Find its speed.,400 m/s
-quc3olp-1v40zdz,Physics,Waves,True,pending,,A wave travels at 300 m/s with a frequency of 200 Hz. Find its wavelength.,1.5 m
-qpuvs0x-ezt5xz,Physics,Waves,True,pending,,A wave has a period of 0.02 s. Find its frequency.,50 Hz
-qkpwmyt-5287a3,Physics,Waves,True,pending,,Water waves of wavelength 4 m travel at 6 m/s. How many waves pass a point per second?,1.5
-q1tziqh3-1rp4prx,Physics,Waves,True,calculated,"rule 121, 250 m/s",A wave has a frequency of 250 Hz and a wavelength of 1 m. Find its speed.,250 m/s
-q1bkc0b1-p5ithl,Physics,Waves,True,pending,,A wave travels at 340 m/s with a frequency of 100 Hz. Find its wavelength.,3.4 m
-q7vj75f-1332t21,Physics,Waves,True,calculated,"rule 2797, 4 Hz",Two sources of frequencies 400 Hz and 404 Hz sound together. Find the beat frequency.,4 Hz
-q2dhrv6-1ede4bq,Physics,Waves,True,calculated,"rule 121, 68 m/s",A wave has a frequency of 200 Hz and a wavelength of 0.34 m. Find its speed.,68 m/s
-q1yl86qy-sm79so,Physics,Waves,True,pending,,A wave travels at 3000 m/s with a frequency of 100 Hz. Find its wavelength.,30 m
-qg45saq-123bwas,Physics,Waves,True,pending,,A wave has a period of 0.1 s. Find its frequency.,10 Hz
-q1quina8-w2l3ri,Physics,Waves,True,pending,,Water waves of wavelength 6 m travel at 6 m/s. How many waves pass a point per second?,1
-qchbqrw-1mjvx64,Physics,Waves,True,calculated,"rule 2797, 4 Hz",Two sources of frequencies 512 Hz and 516 Hz sound together. Find the beat frequency.,4 Hz
-q9bsf85-gn9p4b,Physics,Waves,True,calculated,"rule 121, 340 m/s",A wave has a frequency of 1000 Hz and a wavelength of 0.34 m. Find its speed.,340 m/s
-q2ppami-1ygojkm,Physics,Waves,True,pending,,A wave travels at 340 m/s with a frequency of 300 Hz. Find its wavelength.,1.13 m
-q3byvnd-1sni5u7,Physics,Waves,True,pending,,A wave has a period of 0.2 s. Find its frequency.,5 Hz
-qdy5f3p-pbtuez,Physics,Waves,True,pending,,Water waves of wavelength 6 m travel at 30 m/s. How many waves pass a point per second?,5
-q1il8afi-1wah29g,Physics,Waves,True,calculated,"rule 2797, 2 Hz",Two sources of frequencies 300 Hz and 302 Hz sound together. Find the beat frequency.,2 Hz
-qssf8yg-13ctobm,Physics,Waves,True,calculated,"rule 121, 20 m/s",A wave has a frequency of 100 Hz and a wavelength of 0.2 m. Find its speed.,20 m/s
-qn05eo9-10kx18l,Physics,Waves,True,pending,,A wave travels at 360 m/s with a frequency of 200 Hz. Find its wavelength.,1.8 m
-q261pg5-1bhp6xl,Physics,Waves,True,pending,,Water waves of wavelength 2 m travel at 6 m/s. How many waves pass a point per second?,3
-q1vliyix-1str783,Physics,Waves,True,calculated,"rule 2797, 2 Hz",Two sources of frequencies 400 Hz and 402 Hz sound together. Find the beat frequency.,2 Hz
-q1gqzqtw-157gb36,Physics,Waves,True,calculated,"rule 121, 200 m/s",A wave has a frequency of 1000 Hz and a wavelength of 0.2 m. Find its speed.,200 m/s
-q1fa2elr-m4is81,Physics,Waves,True,pending,,A wave travels at 330 m/s with a frequency of 200 Hz. Find its wavelength.,1.65 m
-q173uhju-x8q94c,Physics,Waves,True,calculated,"rule 2797, 3 Hz",Two sources of frequencies 512 Hz and 515 Hz sound together. Find the beat frequency.,3 Hz
-qzcc296-8758le,Physics,Waves,True,calculated,"rule 121, 500 m/s",A wave has a frequency of 1000 Hz and a wavelength of 0.5 m. Find its speed.,500 m/s
-q1jl5tqk-117h2ga,Physics,Waves,True,pending,,Water waves of wavelength 4 m travel at 20 m/s. How many waves pass a point per second?,5
-q197nt3y-1ltz78w,Physics,Waves,True,calculated,"rule 2797, 8 Hz",Two sources of frequencies 260 Hz and 268 Hz sound together. Find the beat frequency.,8 Hz
-q1pb9490-1k57nda,Physics,Waves,True,calculated,"rule 121, 200 m/s",A wave has a frequency of 100 Hz and a wavelength of 2 m. Find its speed.,200 m/s
-qrnnjbe-1tf5heo,Physics,Waves,True,pending,,Water waves of wavelength 2 m travel at 30 m/s. How many waves pass a point per second?,15
-qsumco1-rib4fp,Physics,Waves,True,calculated,"rule 2797, 2 Hz",Two sources of frequencies 260 Hz and 262 Hz sound together. Find the beat frequency.,2 Hz
-q1fsv4yc-1yc0v1e,Physics,Waves,True,calculated,"rule 121, 2000 m/s",A wave has a frequency of 1000 Hz and a wavelength of 2 m. Find its speed.,2000 m/s
-qt7hdij-s91m97,Physics,Waves,True,calculated,"rule 2797, 5 Hz",Two sources of frequencies 300 Hz and 305 Hz sound together. Find the beat frequency.,5 Hz
-q11rf6mu-1oqd73q,Physics,Waves,True,calculated,"rule 121, 125 m/s",A wave has a frequency of 250 Hz and a wavelength of 0.5 m. Find its speed.,125 m/s
-qo2hdst-16ur0zz,Physics,Waves,True,pending,,A wave travels at 300 m/s with a frequency of 300 Hz. Find its wavelength.,1 m
-q1znatf-kxost3,Physics,Waves,True,pending,,Water waves of wavelength 2 m travel at 12 m/s. How many waves pass a point per second?,6
-q1ffs4jn-1cwbsod,Physics,Waves,True,calculated,"rule 2797, 8 Hz",Two sources of frequencies 512 Hz and 520 Hz sound together. Find the beat frequency.,8 Hz
-qrqt9jp-u8bt7v,Physics,Waves,True,calculated,"rule 121, 3000 m/s",A wave has a frequency of 1000 Hz and a wavelength of 3 m. Find its speed.,3000 m/s
-qklwqdr-l6oft9,Physics,Waves,True,calculated,"rule 2797, 5 Hz",Two sources of frequencies 260 Hz and 265 Hz sound together. Find the beat frequency.,5 Hz
-q1pf7j7-o7nrv1,Physics,Waves,True,calculated,"rule 121, 1000 m/s",A wave has a frequency of 1000 Hz and a wavelength of 1 m. Find its speed.,1000 m/s
-q1um7haz-yozq1j,Physics,Waves,True,calculated,"rule 2797, 5 Hz",Two sources of frequencies 512 Hz and 517 Hz sound together. Find the beat frequency.,5 Hz
-qvp2j1c-1fpirog,Physics,Waves,True,calculated,"rule 121, 34 m/s",A wave has a frequency of 100 Hz and a wavelength of 0.34 m. Find its speed.,34 m/s
-q1ghpwgh-1m0gb3r,Physics,Waves,True,pending,,Water waves of wavelength 3 m travel at 12 m/s. How many waves pass a point per second?,4
-qlyp49l-t40kf,Physics,Waves,True,calculated,"rule 2797, 8 Hz",Two sources of frequencies 400 Hz and 408 Hz sound together. Find the beat frequency.,8 Hz
-qhmbvm0-ajpfnk,Physics,Waves,True,calculated,"rule 121, 1500 m/s",A wave has a frequency of 500 Hz and a wavelength of 3 m. Find its speed.,1500 m/s
-q7ivjny-svxs0s,Physics,Waves,True,pending,,Water waves of wavelength 3 m travel at 30 m/s. How many waves pass a point per second?,10
-q1kfdoyg-1wyr4vi,Physics,Waves,True,calculated,"rule 2797, 3 Hz",Two sources of frequencies 260 Hz and 263 Hz sound together. Find the beat frequency.,3 Hz
-q14tjmxh-xvzsqr,Physics,Waves,True,calculated,"rule 121, 1000 m/s",A wave has a frequency of 500 Hz and a wavelength of 2 m. Find its speed.,1000 m/s
-qz8613r-7sx36v,Physics,Propagation of sound waves,True,calculated,"rule 2853, 170 m","A man claps and hears an echo 1 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",170 m
-qs7c75a-r9x0c,Physics,Propagation of sound waves,True,pending,,An echo from a cliff 510 m away returns after 3 s. Find the speed of sound.,340 m/s
-q1eyspns-vzbxqw,Physics,Propagation of sound waves,True,pending,,The flash of lightning is seen 3 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),990 m
-q1atxbou-s9jac2,Physics,Propagation of sound waves,True,pending,,The speed of sound in air ___ when the temperature rises.,increases
-qhiqvpk-zxlhoo,Physics,Propagation of sound waves,True,pending,,"For an echo to be heard distinctly, the reflector should be at least about ___ from the source (speed of sound 340 m/s, minimum delay 0.1 s).",17 m
-qhdn7xv-belz5z,Physics,Propagation of sound waves,True,pending,,Reverberation is ___.,the persistence of sound by repeated reflections
-q16fm5n0-3ibmw8,Physics,Propagation of sound waves,True,calculated,"rule 2861, 5000 m",Sound travels at 5000 m/s in a medium. How far does it travel in 1 s?,5000 m
-q12j3hcc-1iavwee,Physics,Propagation of sound waves,True,pending,,How long does sound take to travel 1020 m in air? (speed of sound = 340 m/s),3 s
-q1lks929-1uqtm3f,Physics,Propagation of sound waves,True,pending,,"A ship sends a sound pulse to the sea bed, and the echo returns after 2 s. The speed of sound in sea water is 1500 m/s. Find the depth.",1500 m
-qontnyg-4tk1ki,Physics,Propagation of sound waves,True,pending,,Echoes are used in ___.,sonar to measure the depth of the sea
-q16ge7s2-1v7lyl0,Physics,Propagation of sound waves,True,pending,,The speed of sound in a gas is greater when the gas is ___.,hotter
-qz2f9b5-ogfwu5,Physics,Propagation of sound waves,True,pending,,The flash of lightning is seen 5 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),1650 m
-q1p41wlp-q94oxt,Physics,Propagation of sound waves,True,calculated,"rule 2861, 340 m",Sound travels at 340 m/s in a medium. How far does it travel in 1 s?,340 m
-q9h0mrk-w1d94y,Physics,Propagation of sound waves,True,pending,,How long does sound take to travel 1700 m in air? (speed of sound = 340 m/s),5 s
-qw7aayo-44jzya,Physics,Propagation of sound waves,True,pending,,"A ship sends a sound pulse to the sea bed, and the echo returns after 6 s. The speed of sound in sea water is 1500 m/s. Find the depth.",4500 m
-q1uvwvkl-4be74l,Physics,Propagation of sound waves,True,calculated,"rule 2853, 320 m","A man claps and hears an echo 2 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",320 m
-qrg0rds-10wx0ga,Physics,Propagation of sound waves,True,pending,,How long does sound take to travel 680 m in air? (speed of sound = 340 m/s),2 s
-q1up9sph-sf4bav,Physics,Propagation of sound waves,True,calculated,"rule 2853, 340 m","A man claps and hears an echo 2 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",340 m
-q102dj9m-1g5kn4s,Physics,Propagation of sound waves,True,pending,,An echo from a cliff 680 m away returns after 4 s. Find the speed of sound.,340 m/s
-qiohzjb-1mxi1mn,Physics,Propagation of sound waves,True,calculated,"rule 2861, 1360 m",Sound travels at 340 m/s in a medium. How far does it travel in 4 s?,1360 m
-qxatbop-1rv8flt,Physics,Propagation of sound waves,True,calculated,"rule 2853, 510 m","A man claps and hears an echo 3 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",510 m
-q1kesig-vqete8,Physics,Propagation of sound waves,True,pending,,The flash of lightning is seen 6 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),1980 m
-q1n6lduj-lkfal1,Physics,Propagation of sound waves,True,calculated,"rule 2861, 10000 m",Sound travels at 5000 m/s in a medium. How far does it travel in 2 s?,10000 m
-qymcpl4-1igs53m,Physics,Propagation of sound waves,True,calculated,"rule 2853, 495 m","A man claps and hears an echo 3 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",495 m
-q1vcdx0i-4x79ci,Physics,Propagation of sound waves,True,pending,,The flash of lightning is seen 2 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),660 m
-qx36djz-1xts0mx,Physics,Propagation of sound waves,True,pending,,How long does sound take to travel 340 m in air? (speed of sound = 340 m/s),1 s
-qhu7pcu-1nqlp24,Physics,Propagation of sound waves,True,calculated,"rule 2853, 640 m","A man claps and hears an echo 4 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",640 m
-q1dnhqn1-13uqj1f,Physics,Propagation of sound waves,True,calculated,"rule 2861, 165 m",Sound travels at 330 m/s in a medium. How far does it travel in 0.5 s?,165 m
-qyb558k-1j278we,Physics,Propagation of sound waves,True,pending,,"A ship sends a sound pulse to the sea bed, and the echo returns after 4 s. The speed of sound in sea water is 1500 m/s. Find the depth.",3000 m
-q1yqhti8-6aq96s,Physics,Propagation of sound waves,True,pending,,An echo from a cliff 170 m away returns after 1 s. Find the speed of sound.,340 m/s
-qebz5d3-1imw6jt,Physics,Propagation of sound waves,True,calculated,"rule 2861, 330 m",Sound travels at 330 m/s in a medium. How far does it travel in 1 s?,330 m
-qnyzw2o-ylnra2,Physics,Propagation of sound waves,True,calculated,"rule 2853, 680 m","A man claps and hears an echo 4 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",680 m
-qa345d3-rqehvl,Physics,Propagation of sound waves,True,pending,,An echo from a cliff 340 m away returns after 2 s. Find the speed of sound.,340 m/s
-qwzp1w7-1xrsf41,Physics,Propagation of sound waves,True,pending,,The flash of lightning is seen 4 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),1320 m
-qhp1wiz-17vodv7,Physics,Propagation of sound waves,True,calculated,"rule 2861, 660 m",Sound travels at 330 m/s in a medium. How far does it travel in 2 s?,660 m
-qv9tqc1-jmu0ol,Physics,Propagation of sound waves,True,calculated,"rule 2861, 6000 m",Sound travels at 1500 m/s in a medium. How far does it travel in 4 s?,6000 m
-q1gdawh9-1bfmp1n,Physics,Propagation of sound waves,True,calculated,"rule 2853, 165 m","A man claps and hears an echo 1 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",165 m
-q107j854-1mmrlu,Physics,Propagation of sound waves,True,calculated,"rule 2861, 2500 m",Sound travels at 5000 m/s in a medium. How far does it travel in 0.5 s?,2500 m
-q19ubzi-1xokn9o,Physics,Propagation of sound waves,True,calculated,"rule 2853, 660 m","A man claps and hears an echo 4 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",660 m
-q8pc7kp-15si38x,Physics,Propagation of sound waves,True,calculated,"rule 2861, 20000 m",Sound travels at 5000 m/s in a medium. How far does it travel in 4 s?,20000 m
-qjjqnq7-1dqwfsj,Physics,Propagation of sound waves,True,calculated,"rule 2861, 1500 m",Sound travels at 1500 m/s in a medium. How far does it travel in 1 s?,1500 m
-q1y7fzj5-15ef74p,Physics,Propagation of sound waves,True,calculated,"rule 2853, 330 m","A man claps and hears an echo 2 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",330 m
-qogx8an-10hbzcb,Physics,Propagation of sound waves,True,calculated,"rule 2853, 160 m","A man claps and hears an echo 1 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",160 m
-qmr22c7-hys4yl,Physics,Propagation of sound waves,True,calculated,"rule 2861, 680 m",Sound travels at 340 m/s in a medium. How far does it travel in 2 s?,680 m
-q40f190-1g1cubk,Physics,Propagation of sound waves,True,calculated,"rule 2861, 1320 m",Sound travels at 330 m/s in a medium. How far does it travel in 4 s?,1320 m
-qiu4514-6xe7lm,Physics,Propagation of sound waves,True,calculated,"rule 2853, 480 m","A man claps and hears an echo 3 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",480 m
-q14z65m-18ksl38,Physics,Propagation of sound waves,True,calculated,"rule 2861, 750 m",Sound travels at 1500 m/s in a medium. How far does it travel in 0.5 s?,750 m
-qbi4m2w-1vt1lc6,Physics,Propagation of sound waves,True,calculated,"rule 2861, 3000 m",Sound travels at 1500 m/s in a medium. How far does it travel in 2 s?,3000 m
-qa18n56-12arcmm,Physics,Propagation of sound waves,True,calculated,"rule 2861, 170 m",Sound travels at 340 m/s in a medium. How far does it travel in 0.5 s?,170 m
-q1n9xug1-6o2el7,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
-q8202xq-1iijwk2,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of an open pipe 1 m long. (speed of sound = 340 m/s),170 Hz
-q1h7rkgf-11rzb4v,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 256 Hz. Find the frequency of its 2nd harmonic.,512 Hz
-q1bwm4f2-1wx6wf6,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 5 Hz","A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",5 Hz
-q1vbi6ag-76aghc,Physics,Characteristics of sound waves,True,pending,,The pitch of a sound note depends on its ___.,frequency
-qtdrar9-4koabv,Physics,Characteristics of sound waves,True,pending,,The loudness of a sound depends mainly on its ___.,amplitude
-qniiwdb-3u3vtd,Physics,Characteristics of sound waves,True,pending,,The quality (timbre) of a note depends on ___.,the number and strength of its overtones
-q1crpg89-26b60j,Physics,Characteristics of sound waves,True,pending,,The overtones of a closed pipe are ___.,odd multiples of the fundamental
-q3s3b4t-1ui09gx,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the second overtone of a closed pipe 0.5 m long. (speed of sound = 340 m/s),850 Hz
-qeyh2f0-1rw7pik,Physics,Characteristics of sound waves,True,pending,,A note has a frequency of 200 Hz. Find its period.,0.01 s
-qoi0t03-y695vp,Physics,Characteristics of sound waves,True,pending,,A siren produces a note of higher pitch when it ___.,rotates faster
-q2v2e4u-q4do68,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 1 m long. (speed of sound = 340 m/s),85 Hz
-q18v7ijv-141nhoz,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s),340 Hz
-qal5v7c-mqnqz8,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 5 Hz","A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency.",5 Hz
-q1r74id9-1gds99d,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the first overtone of a closed pipe 0.17 m long. (speed of sound = 340 m/s),1500 Hz
-qw5xbyl-73lond,Physics,Characteristics of sound waves,True,pending,,A note has a frequency of 440 Hz. Find its period.,0 s
-q1f1a6rh-1we50kn,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of an open pipe 0.34 m long. (speed of sound = 340 m/s),500 Hz
-q5x0cwk-uys8x4,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 300 Hz. Find the frequency of its 4th harmonic.,1200 Hz
-q1l7jfpj-axwwhb,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 20 Hz","A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency.",20 Hz
-q1ohkcga-6ijazo,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the second overtone of a closed pipe 1 m long. (speed of sound = 340 m/s),425 Hz
-qe8rpa3-5zzct7,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 0.17 m long. (speed of sound = 340 m/s),500 Hz
-qq01pgn-3dfmzj,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 200 Hz. Find the frequency of its 3rd harmonic.,600 Hz
-qvx7zoo-1ljub96,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the second overtone of a closed pipe 0.34 m long. (speed of sound = 340 m/s),1250 Hz
-q1ng8lq9-1vgerex,Physics,Characteristics of sound waves,True,pending,,A note has a frequency of 256 Hz. Find its period.,0 s
-q1eet1q0-bwtfic,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 200 Hz. Find the frequency of its 2nd harmonic.,400 Hz
-qfella2-13w04uq,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 7.5 Hz","A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency.",7.5 Hz
-q1rixf1j-1qospsl,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 200 Hz. Find the frequency of its 4th harmonic.,800 Hz
-qwx5fuf-dmn7k5,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 30 Hz","A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency.",30 Hz
-q1xp9izm-1rhu5qy,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 0.5 m long. (speed of sound = 340 m/s),170 Hz
-q16yjojx-fxylkp,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 15 Hz","A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency.",15 Hz
-q1xxysfb-fuiq8n,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the first overtone of a closed pipe 0.5 m long. (speed of sound = 340 m/s),510 Hz
-q12jrj2q-ziiuro,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 100 Hz. Find the frequency of its 4th harmonic.,400 Hz
-q1getfkb-1mzpr67,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 20 Hz","A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency.",20 Hz
-q1yi23g5-1rgavbb,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the first overtone of a closed pipe 0.34 m long. (speed of sound = 340 m/s),750 Hz
-qo1yxt8-v9nz5e,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of an open pipe 0.17 m long. (speed of sound = 340 m/s),1000 Hz
-q1mzlfj9-ois1t7,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 10 Hz","A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency.",10 Hz
-qbva10m-1417f7e,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 100 Hz. Find the frequency of its 2nd harmonic.,200 Hz
-q1w5tvnl-teqyer,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 40 Hz","A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency.",40 Hz
-qa1arfy-bi3gd4,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 300 Hz. Find the frequency of its 2nd harmonic.,600 Hz
-q1k1aipk-1hmtsy2,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 10 Hz","A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency.",10 Hz
-qudm148-e7if2e,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the first overtone of a closed pipe 1 m long. (speed of sound = 340 m/s),255 Hz
-qf4aqg4-1r0rfco,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 10 Hz","A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",10 Hz
-qea4i1s-dmx8xa,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 100 Hz. Find the frequency of its 3rd harmonic.,300 Hz
-q1eios5q-1a24n44,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 300 Hz. Find the frequency of its 3rd harmonic.,900 Hz
-q1n1zssq-1l10m72,Physics,Characteristics of sound waves,True,pending,,A note has a frequency of 512 Hz. Find its period.,0 s
-q10ca6cs-19fdkjy,Physics,Characteristics of sound waves,True,pending,,Find the frequency of the second overtone of a closed pipe 0.17 m long. (speed of sound = 340 m/s),2500 Hz
-q1kk64jq-q8gaya,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 256 Hz. Find the frequency of its 3rd harmonic.,768 Hz
-q1ad9pxj-mhcwtd,Physics,Characteristics of sound waves,True,calculated,"rule 2907, 2.5 Hz","A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",2.5 Hz
-q1c5pzp7-2ztkx1,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of a string is 256 Hz. Find the frequency of its 4th harmonic.,1024 Hz
+qgew35z-cz8975,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 50 Hz and a wavelength of 1 m. Find its speed.,50 m/s
+q1ynzzn3-1pslltl,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 360 m/s with a frequency of 600 Hz. Find its wavelength.,0.6 m
+qxq5dic-bu0dqy,Physics,Waves,True,calculated,P22-O01.1,A wave has a period of 0.01 s. Find its frequency.,100 Hz
+q1osmfm7-16fpwrr,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 3 m travel at 6 m/s. How many waves pass a point per second?,2
+q1iricvu-szq88g,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 300 Hz and 304 Hz sound together. Find the beat frequency.,4 Hz
+qrokgq9-1620crd,Physics,Waves,True,physics desk review,P22-O09.1,Which of these has oscillating electric and magnetic fields perpendicular to its direction of travel?,light
+q1um3y7g-1v4z14u,Physics,Waves,True,physics desk review,P22-O08.1,Which of these cannot travel through a vacuum?,sound
+q1a00j30-19m6uoo,Physics,Waves,True,physics desk review,P22-O13.1,Interference of waves is evidence that light ___.,behaves as a wave
+q1igs58l-bxjhyl,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 250 Hz and a wavelength of 3 m. Find its speed.,750 m/s
+qe7c2xq-hrfqo,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 3000 m/s with a frequency of 300 Hz. Find its wavelength.,10 m
+qhmp1h9-wcxf01,Physics,Waves,True,calculated,P22-O01.1,A wave has a period of 0.05 s. Find its frequency.,20 Hz
+q46cr57-6r7jg1,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 2 m travel at 20 m/s. How many waves pass a point per second?,10
+q18mfx6a-grtl1y,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 300 Hz and 308 Hz sound together. Find the beat frequency.,8 Hz
+qdc0by3-1biy8qn,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 200 Hz and a wavelength of 2 m. Find its speed.,400 m/s
+quc3olp-1v40zdz,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 300 m/s with a frequency of 200 Hz. Find its wavelength.,1.5 m
+qpuvs0x-ezt5xz,Physics,Waves,True,calculated,P22-O01.1,A wave has a period of 0.02 s. Find its frequency.,50 Hz
+qkpwmyt-5287a3,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 4 m travel at 6 m/s. How many waves pass a point per second?,1.5
+q1tziqh3-1rp4prx,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 250 Hz and a wavelength of 1 m. Find its speed.,250 m/s
+q1bkc0b1-p5ithl,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 340 m/s with a frequency of 100 Hz. Find its wavelength.,3.4 m
+q7vj75f-1332t21,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 400 Hz and 404 Hz sound together. Find the beat frequency.,4 Hz
+q2dhrv6-1ede4bq,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 200 Hz and a wavelength of 0.34 m. Find its speed.,68 m/s
+q1yl86qy-sm79so,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 3000 m/s with a frequency of 100 Hz. Find its wavelength.,30 m
+qg45saq-123bwas,Physics,Waves,True,calculated,P22-O01.1,A wave has a period of 0.1 s. Find its frequency.,10 Hz
+q1quina8-w2l3ri,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 6 m travel at 6 m/s. How many waves pass a point per second?,1
+qchbqrw-1mjvx64,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 512 Hz and 516 Hz sound together. Find the beat frequency.,4 Hz
+q9bsf85-gn9p4b,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 1000 Hz and a wavelength of 0.34 m. Find its speed.,340 m/s
+q2ppami-1ygojkm,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 340 m/s with a frequency of 300 Hz. Find its wavelength.,1.13 m
+q3byvnd-1sni5u7,Physics,Waves,True,calculated,P22-O01.1,A wave has a period of 0.2 s. Find its frequency.,5 Hz
+qdy5f3p-pbtuez,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 6 m travel at 30 m/s. How many waves pass a point per second?,5
+q1il8afi-1wah29g,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 300 Hz and 302 Hz sound together. Find the beat frequency.,2 Hz
+qssf8yg-13ctobm,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 100 Hz and a wavelength of 0.2 m. Find its speed.,20 m/s
+qn05eo9-10kx18l,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 360 m/s with a frequency of 200 Hz. Find its wavelength.,1.8 m
+q261pg5-1bhp6xl,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 2 m travel at 6 m/s. How many waves pass a point per second?,3
+q1vliyix-1str783,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 400 Hz and 402 Hz sound together. Find the beat frequency.,2 Hz
+q1gqzqtw-157gb36,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 1000 Hz and a wavelength of 0.2 m. Find its speed.,200 m/s
+q1fa2elr-m4is81,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 330 m/s with a frequency of 200 Hz. Find its wavelength.,1.65 m
+q173uhju-x8q94c,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 512 Hz and 515 Hz sound together. Find the beat frequency.,3 Hz
+qzcc296-8758le,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 1000 Hz and a wavelength of 0.5 m. Find its speed.,500 m/s
+q1jl5tqk-117h2ga,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 4 m travel at 20 m/s. How many waves pass a point per second?,5
+q197nt3y-1ltz78w,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 260 Hz and 268 Hz sound together. Find the beat frequency.,8 Hz
+q1pb9490-1k57nda,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 100 Hz and a wavelength of 2 m. Find its speed.,200 m/s
+qrnnjbe-1tf5heo,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 2 m travel at 30 m/s. How many waves pass a point per second?,15
+qsumco1-rib4fp,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 260 Hz and 262 Hz sound together. Find the beat frequency.,2 Hz
+q1fsv4yc-1yc0v1e,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 1000 Hz and a wavelength of 2 m. Find its speed.,2000 m/s
+qt7hdij-s91m97,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 300 Hz and 305 Hz sound together. Find the beat frequency.,5 Hz
+q11rf6mu-1oqd73q,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 250 Hz and a wavelength of 0.5 m. Find its speed.,125 m/s
+qo2hdst-16ur0zz,Physics,Waves,True,calculated,P22-O05.1,A wave travels at 300 m/s with a frequency of 300 Hz. Find its wavelength.,1 m
+q1znatf-kxost3,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 2 m travel at 12 m/s. How many waves pass a point per second?,6
+q1ffs4jn-1cwbsod,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 512 Hz and 520 Hz sound together. Find the beat frequency.,8 Hz
+qrqt9jp-u8bt7v,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 1000 Hz and a wavelength of 3 m. Find its speed.,3000 m/s
+qklwqdr-l6oft9,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 260 Hz and 265 Hz sound together. Find the beat frequency.,5 Hz
+q1pf7j7-o7nrv1,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 1000 Hz and a wavelength of 1 m. Find its speed.,1000 m/s
+q1um7haz-yozq1j,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 512 Hz and 517 Hz sound together. Find the beat frequency.,5 Hz
+qvp2j1c-1fpirog,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 100 Hz and a wavelength of 0.34 m. Find its speed.,34 m/s
+q1ghpwgh-1m0gb3r,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 3 m travel at 12 m/s. How many waves pass a point per second?,4
+qlyp49l-t40kf,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 400 Hz and 408 Hz sound together. Find the beat frequency.,8 Hz
+qhmbvm0-ajpfnk,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 500 Hz and a wavelength of 3 m. Find its speed.,1500 m/s
+q7ivjny-svxs0s,Physics,Waves,True,calculated,P22-O05.1,Water waves of wavelength 3 m travel at 30 m/s. How many waves pass a point per second?,10
+q1kfdoyg-1wyr4vi,Physics,Waves,True,calculated,P22-O14.1,Two sources of frequencies 260 Hz and 263 Hz sound together. Find the beat frequency.,3 Hz
+q14tjmxh-xvzsqr,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency of 500 Hz and a wavelength of 2 m. Find its speed.,1000 m/s
+qz8613r-7sx36v,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 1 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",170 m
+qs7c75a-r9x0c,Physics,Propagation of sound waves,True,calculated,P23-O06.1,An echo from a cliff 510 m away returns after 3 s. Find the speed of sound.,340 m/s
+q1eyspns-vzbxqw,Physics,Propagation of sound waves,True,calculated,P23-O06.1,The flash of lightning is seen 3 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),990 m
+q1atxbou-s9jac2,Physics,Propagation of sound waves,True,physics desk review,P23-O03.1,"For the same composition of air, the speed of sound ___ as absolute temperature increases.",increases
+qhiqvpk-zxlhoo,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"For an echo to be heard distinctly, the reflector should be at least about ___ from the source (speed of sound 340 m/s, minimum delay 0.1 s).",17 m
+qhdn7xv-belz5z,Physics,Propagation of sound waves,True,physics desk review,P23-O04.1,Reverberation is ___.,the persistence of sound by repeated reflections
+q16fm5n0-3ibmw8,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 5000 m/s in a medium. How far does it travel in 1 s?,5000 m
+q12j3hcc-1iavwee,Physics,Propagation of sound waves,True,calculated,P23-O06.1,How long does sound take to travel 1020 m in air? (speed of sound = 340 m/s),3 s
+q1lks929-1uqtm3f,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A ship sends a sound pulse to the sea bed, and the echo returns after 2 s. The speed of sound in sea water is 1500 m/s. Find the depth.",1500 m
+qontnyg-4tk1ki,Physics,Propagation of sound waves,True,physics desk review,P23-O05.1,Echoes are used in ___.,sonar to measure the depth of the sea
+q16ge7s2-1v7lyl0,Physics,Propagation of sound waves,True,physics desk review,P23-O03.1,"At constant composition, which description of a gas corresponds to higher sound speed?",hotter
+qz2f9b5-ogfwu5,Physics,Propagation of sound waves,True,calculated,P23-O06.1,The flash of lightning is seen 5 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),1650 m
+q1p41wlp-q94oxt,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 340 m/s in a medium. How far does it travel in 1 s?,340 m
+q9h0mrk-w1d94y,Physics,Propagation of sound waves,True,calculated,P23-O06.1,How long does sound take to travel 1700 m in air? (speed of sound = 340 m/s),5 s
+qw7aayo-44jzya,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A ship sends a sound pulse to the sea bed, and the echo returns after 6 s. The speed of sound in sea water is 1500 m/s. Find the depth.",4500 m
+q1uvwvkl-4be74l,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 2 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",320 m
+qrg0rds-10wx0ga,Physics,Propagation of sound waves,True,calculated,P23-O06.1,How long does sound take to travel 680 m in air? (speed of sound = 340 m/s),2 s
+q1up9sph-sf4bav,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 2 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",340 m
+q102dj9m-1g5kn4s,Physics,Propagation of sound waves,True,calculated,P23-O06.1,An echo from a cliff 680 m away returns after 4 s. Find the speed of sound.,340 m/s
+qiohzjb-1mxi1mn,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 340 m/s in a medium. How far does it travel in 4 s?,1360 m
+qxatbop-1rv8flt,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 3 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",510 m
+q1kesig-vqete8,Physics,Propagation of sound waves,True,calculated,P23-O06.1,The flash of lightning is seen 6 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),1980 m
+q1n6lduj-lkfal1,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 5000 m/s in a medium. How far does it travel in 2 s?,10000 m
+qymcpl4-1igs53m,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 3 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",495 m
+q1vcdx0i-4x79ci,Physics,Propagation of sound waves,True,calculated,P23-O06.1,The flash of lightning is seen 2 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),660 m
+qx36djz-1xts0mx,Physics,Propagation of sound waves,True,calculated,P23-O06.1,How long does sound take to travel 340 m in air? (speed of sound = 340 m/s),1 s
+qhu7pcu-1nqlp24,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 4 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",640 m
+q1dnhqn1-13uqj1f,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 330 m/s in a medium. How far does it travel in 0.5 s?,165 m
+qyb558k-1j278we,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A ship sends a sound pulse to the sea bed, and the echo returns after 4 s. The speed of sound in sea water is 1500 m/s. Find the depth.",3000 m
+q1yqhti8-6aq96s,Physics,Propagation of sound waves,True,calculated,P23-O06.1,An echo from a cliff 170 m away returns after 1 s. Find the speed of sound.,340 m/s
+qebz5d3-1imw6jt,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 330 m/s in a medium. How far does it travel in 1 s?,330 m
+qnyzw2o-ylnra2,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 4 s later. If the speed of sound is 340 m/s, how far away is the reflecting wall?",680 m
+qa345d3-rqehvl,Physics,Propagation of sound waves,True,calculated,P23-O06.1,An echo from a cliff 340 m away returns after 2 s. Find the speed of sound.,340 m/s
+qwzp1w7-1xrsf41,Physics,Propagation of sound waves,True,calculated,P23-O06.1,The flash of lightning is seen 4 s before the thunder is heard. How far away is the storm? (speed of sound = 330 m/s),1320 m
+qhp1wiz-17vodv7,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 330 m/s in a medium. How far does it travel in 2 s?,660 m
+qv9tqc1-jmu0ol,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 1500 m/s in a medium. How far does it travel in 4 s?,6000 m
+q1gdawh9-1bfmp1n,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 1 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",165 m
+q107j854-1mmrlu,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 5000 m/s in a medium. How far does it travel in 0.5 s?,2500 m
+q19ubzi-1xokn9o,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 4 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",660 m
+q8pc7kp-15si38x,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 5000 m/s in a medium. How far does it travel in 4 s?,20000 m
+qjjqnq7-1dqwfsj,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 1500 m/s in a medium. How far does it travel in 1 s?,1500 m
+q1y7fzj5-15ef74p,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 2 s later. If the speed of sound is 330 m/s, how far away is the reflecting wall?",330 m
+qogx8an-10hbzcb,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 1 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",160 m
+qmr22c7-hys4yl,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 340 m/s in a medium. How far does it travel in 2 s?,680 m
+q40f190-1g1cubk,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 330 m/s in a medium. How far does it travel in 4 s?,1320 m
+qiu4514-6xe7lm,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A man claps and hears an echo 3 s later. If the speed of sound is 320 m/s, how far away is the reflecting wall?",480 m
+q14z65m-18ksl38,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 1500 m/s in a medium. How far does it travel in 0.5 s?,750 m
+qbi4m2w-1vt1lc6,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 1500 m/s in a medium. How far does it travel in 2 s?,3000 m
+qa18n56-12arcmm,Physics,Propagation of sound waves,True,calculated,P23-O06.1,Sound travels at 340 m/s in a medium. How far does it travel in 0.5 s?,170 m
+q1n9xug1-6o2el7,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
+q8202xq-1iijwk2,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of an open pipe 1 m long. (speed of sound = 340 m/s),170 Hz
+q1h7rkgf-11rzb4v,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 256 Hz. Find the frequency of its 2nd harmonic.,512 Hz
+q1bwm4f2-1wx6wf6,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",5 Hz
+q1vbi6ag-76aghc,Physics,Characteristics of sound waves,True,physics desk review,P24-O02.1,A string gives more cycles per second after tightening. Which physical quantity has increased to give the higher pitch?,frequency
+qtdrar9-4koabv,Physics,Characteristics of sound waves,True,physics desk review,P24-O02.1,"At fixed frequency, medium and listener position, which wave property most directly increases perceived loudness when increased?",amplitude
+qniiwdb-3u3vtd,Physics,Characteristics of sound waves,True,physics desk review,P24-O02.1,The quality (timbre) of a note depends on ___.,the number and strength of its overtones
+q1crpg89-26b60j,Physics,Characteristics of sound waves,True,physics desk review,P24-O04.1,The overtones of a closed pipe are ___.,odd multiples of the fundamental
+q3s3b4t-1ui09gx,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the second overtone of a closed pipe 0.5 m long. (speed of sound = 340 m/s),850 Hz
+qeyh2f0-1rw7pik,Physics,Characteristics of sound waves,True,calculated,P24-O02.1,A note has a frequency of 200 Hz. Find its period in milliseconds to three significant figures.,5.00 ms
+qoi0t03-y695vp,Physics,Characteristics of sound waves,True,physics desk review,P24-O03.1,"For a rotating disc siren with a fixed number of holes, the pitch rises when it ___.",rotates faster
+q2v2e4u-q4do68,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of a closed pipe 1 m long. (speed of sound = 340 m/s),85 Hz
+q18v7ijv-141nhoz,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s),340 Hz
+qal5v7c-mqnqz8,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency.",5 Hz
+q1r74id9-1gds99d,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the first overtone of a closed pipe 0.17 m long. (speed of sound = 340 m/s),1500 Hz
+qw5xbyl-73lond,Physics,Characteristics of sound waves,True,calculated,P24-O02.1,A note has a frequency of 440 Hz. Find its period in milliseconds to three significant figures.,2.27 ms
+q1f1a6rh-1we50kn,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of an open pipe 0.34 m long. (speed of sound = 340 m/s),500 Hz
+q5x0cwk-uys8x4,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 300 Hz. Find the frequency of its 4th harmonic.,1200 Hz
+q1l7jfpj-axwwhb,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency.",20 Hz
+q1ohkcga-6ijazo,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the second overtone of a closed pipe 1 m long. (speed of sound = 340 m/s),425 Hz
+qe8rpa3-5zzct7,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of a closed pipe 0.17 m long. (speed of sound = 340 m/s),500 Hz
+qq01pgn-3dfmzj,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 200 Hz. Find the frequency of its 3rd harmonic.,600 Hz
+qvx7zoo-1ljub96,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the second overtone of a closed pipe 0.34 m long. (speed of sound = 340 m/s),1250 Hz
+q1ng8lq9-1vgerex,Physics,Characteristics of sound waves,True,calculated,P24-O02.1,A note has a frequency of 256 Hz. Find its period in milliseconds to three significant figures.,3.91 ms
+q1eet1q0-bwtfic,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 200 Hz. Find the frequency of its 2nd harmonic.,400 Hz
+qfella2-13w04uq,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency.",7.5 Hz
+q1rixf1j-1qospsl,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 200 Hz. Find the frequency of its 4th harmonic.,800 Hz
+qwx5fuf-dmn7k5,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency.",30 Hz
+q1xp9izm-1rhu5qy,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of a closed pipe 0.5 m long. (speed of sound = 340 m/s),170 Hz
+q16yjojx-fxylkp,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency.",15 Hz
+q1xxysfb-fuiq8n,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the first overtone of a closed pipe 0.5 m long. (speed of sound = 340 m/s),510 Hz
+q12jrj2q-ziiuro,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 100 Hz. Find the frequency of its 4th harmonic.,400 Hz
+q1getfkb-1mzpr67,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency.",20 Hz
+q1yi23g5-1rgavbb,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the first overtone of a closed pipe 0.34 m long. (speed of sound = 340 m/s),750 Hz
+qo1yxt8-v9nz5e,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of an open pipe 0.17 m long. (speed of sound = 340 m/s),1000 Hz
+q1mzlfj9-ois1t7,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 4 N. Find its fundamental frequency.",10 Hz
+qbva10m-1417f7e,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 100 Hz. Find the frequency of its 2nd harmonic.,200 Hz
+q1w5tvnl-teqyer,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency.",40 Hz
+qa1arfy-bi3gd4,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 300 Hz. Find the frequency of its 2nd harmonic.,600 Hz
+q1k1aipk-1hmtsy2,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 16 N. Find its fundamental frequency.",10 Hz
+qudm148-e7if2e,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the first overtone of a closed pipe 1 m long. (speed of sound = 340 m/s),255 Hz
+qf4aqg4-1r0rfco,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 0.5 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",10 Hz
+qea4i1s-dmx8xa,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 100 Hz. Find the frequency of its 3rd harmonic.,300 Hz
+q1eios5q-1a24n44,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 300 Hz. Find the frequency of its 3rd harmonic.,900 Hz
+q1n1zssq-1l10m72,Physics,Characteristics of sound waves,True,calculated,P24-O02.1,A note has a frequency of 512 Hz. Find its period in milliseconds to three significant figures.,1.95 ms
+q10ca6cs-19fdkjy,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the frequency of the second overtone of a closed pipe 0.17 m long. (speed of sound = 340 m/s),2500 Hz
+q1kk64jq-q8gaya,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 256 Hz. Find the frequency of its 3rd harmonic.,768 Hz
+q1ad9pxj-mhcwtd,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency.",2.5 Hz
+q1c5pzp7-2ztkx1,Physics,Characteristics of sound waves,True,calculated,P24-O04.1,The fundamental frequency of a string is 256 Hz. Find the frequency of its 4th harmonic.,1024 Hz
 qv6ppjl-14nkj6f,Physics,Light energy,True,calculated,P25-O03.1,Light has a frequency of 5 × 10¹⁴ Hz. Find its wavelength. (c = 3 × 10⁸ m/s),6 × 10⁻⁷ m
 qt4phlq-1ibeyi4,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 10 cm from the hole. An object 1 m tall is 4 m from the hole. Find the height of the image.,2.5 cm
 q19okwlf-c14zzh,Physics,Light energy,True,physics desk review,P25-O04.2,"At a site inside the lunar umbra in daytime, which alignment explains the darkness?",the Moon lies between the Sun and the Earth
@@ -6060,33 +6060,33 @@ qfy0i1n-kemii7,Physics,Heat transfer,True,calculated,P21-O02.1,"A wall has area 
 qkgtfw6-1bu14by,Physics,Heat transfer,True,physics desk review,P21-O05.1,Heat transfer through a vacuum flask's vacuum space is reduced mainly by limiting ___.,conduction and convection
 qitzzjs-mj8wf6,Physics,Heat transfer,True,physics desk review,P21-O02.1,Two slabs have the same material and thickness. Slab X has twice the cross-sectional area of slab Y and the same temperature difference. Compare their conduction rates.,X is twice Y
 q1mvbvz3-36w9ep,Physics,Heat transfer,True,physics desk review,P21-O04.1,Why is a cooking-pot handle commonly made from wood or heat-resistant plastic?,They are poor thermal conductors
-q109h4dj-1qio16n,Physics,Waves,True,pending,,Which is a transverse wave?,light
-q1eqt1z9-u9puev,Physics,Waves,True,pending,,A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.,20 m/s
-qt7xldt-k3hsg3,Physics,Waves,True,pending,,A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.,40 m/s
-qicv6vv-1v46z8t,Physics,Waves,True,pending,,A wave completes 20 oscillations in 5 s. Its frequency is ___.,4 Hz
-qpa84rq-wctl44,Physics,Waves,True,pending,,Two tuning forks have frequencies 256 Hz and 260 Hz. The beat frequency is ___.,4 Hz
-qqctgwc-1cdqxrs,Physics,Waves,True,pending,,"A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",531 Hz
-qcp3086-lcx3hs,Physics,Waves,True,pending,,A wave has a path difference of one-quarter wavelength between two points. Their phase difference is ___.,π/2 rad (90°)
-q1i92cqw-upum5c,Physics,Waves,True,pending,,A progressive wave has frequency 5 Hz and wavelength 2 m. Its speed is ___.,10 m/s
-q1rpuxe6-ypgty8,Physics,Waves,True,pending,,Two coherent waves meet with a path difference of 2λ. The interference is ___.,constructive
-q1kjdmy3-1c57kuv,Physics,Waves,True,pending,,"A 500 Hz sound source moves away from a stationary listener at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",472 Hz
-q1l4va2u-9dulwu,Physics,Waves,True,pending,,"For a progressive wave y=A sin(ωt−kx), the wave travels in the ___.",positive x-direction
-q1kmyjq9-rdru0z,Physics,Waves,True,pending,,"In a stationary wave, the distance between a node and its nearest antinode is",λ/4
-q1j4t4q0-ggdmr8,Physics,Waves,True,pending,,Two coherent waves interfere destructively when their path difference is,(n + ½)λ
-q1hvdv8x-nwdwun,Physics,Waves,True,pending,,Adjacent nodes in a stationary wave are 0.30 m apart. What is the wavelength?,0.60 m
-q1dhmdf7-wbtik9,Physics,Propagation of sound waves,True,pending,,An echo returns after 1 s and v = 330 m/s. The wall is ___ away.,165 m
-q9hchzs-1d67wjw,Physics,Propagation of sound waves,True,pending,,"An echo returns after 0.4 s. If sound travels at 340 m/s, how far away is the reflecting wall?",68 m
-qf339lt-cnykiv,Physics,Propagation of sound waves,True,pending,,A sound wave travels 660 m in 2 s. Its speed is ___.,330 m/s
-q1904bsv-1s1vuq7,Physics,Propagation of sound waves,True,pending,,"An echo is heard 0.6 s after a sound is produced. If sound speed is 340 m/s, the reflecting wall is ___.",102 m away
-qa8utrm-372k6c,Physics,Propagation of sound waves,True,pending,,"A sonar pulse returns from the seabed after 1.6 s. If sound travels in water at 1,500 m/s, what is the water depth?","1,200 m"
-q131cm3p-1ny4bit,Physics,Propagation of sound waves,True,pending,,"Using v = 331 + 0.6θ, estimate the speed of sound in air at 20 °C.",343 m/s
-q1un5jwz-ees5tf,Physics,Characteristics of sound waves,True,pending,,The fundamental frequency of an open pipe 0.5 m long (v = 340 m/s) is ___.,340 Hz
-qm3r0xb-112omix,Physics,Characteristics of sound waves,True,pending,,The pitch of a musical note depends mainly on its ___.,frequency
-q17ssika-1ajcowc,Physics,Characteristics of sound waves,True,pending,,The intensity of a sound is increased by a factor of 100. The increase in sound level is ___.,20 dB
-qagvw20-1ah411a,Physics,Characteristics of sound waves,True,pending,,"If the amplitude of a sound wave is doubled, its intensity becomes ___.",four times
-q163cnyl-8fm45x,Physics,Characteristics of sound waves,True,pending,,A pipe closed at one end has a fundamental frequency of 170 Hz. What is its first overtone frequency?,510 Hz
-q3f8jnr-1ma7xon,Physics,Characteristics of sound waves,True,pending,,The tension in a stretched string is increased fourfold while its length and mass per unit length remain constant. Its fundamental frequency becomes,twice the original
-quuia3j-12clm0v,Physics,Characteristics of sound waves,True,pending,,Sound intensity increases from 10⁻⁸ W/m² to 10⁻⁵ W/m². What is the increase in sound level?,30 dB
+q109h4dj-1qio16n,Physics,Waves,True,physics desk review,P22-O12.1,Which wave can a polarising filter select by orientation in air?,light
+q1eqt1z9-u9puev,Physics,Waves,True,calculated,P22-O05.1,A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.,20 m/s
+qt7xldt-k3hsg3,Physics,Waves,True,calculated,P22-O05.1,A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.,40 m/s
+qicv6vv-1v46z8t,Physics,Waves,True,calculated,P22-O01.1,A wave completes 20 oscillations in 5 s. Its frequency is ___.,4 Hz
+qpa84rq-wctl44,Physics,Waves,True,calculated,P22-O14.1,Two tuning forks have frequencies 256 Hz and 260 Hz. The beat frequency is ___.,4 Hz
+qqctgwc-1cdqxrs,Physics,Waves,True,calculated,P22-O15.1,"A stationary listener hears a 500 Hz source approaching at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",531 Hz
+qcp3086-lcx3hs,Physics,Waves,True,physics desk review,P22-O06.1,A wave has a path difference of one-quarter wavelength between two points. Their phase difference is ___.,π/2 rad (90°)
+q1i92cqw-upum5c,Physics,Waves,True,calculated,P22-O05.1,A progressive wave has frequency 5 Hz and wavelength 2 m. Its speed is ___.,10 m/s
+q1rpuxe6-ypgty8,Physics,Waves,True,physics desk review,P22-O13.1,Two coherent sources start in phase. At a point the path difference is 2λ. The interference is ___.,constructive
+q1kjdmy3-1c57kuv,Physics,Waves,True,calculated,P22-O15.1,"A 500 Hz sound source moves away from a stationary listener at 20 m/s. If sound speed is 340 m/s, the observed frequency is approximately ___.",472 Hz
+q1l4va2u-9dulwu,Physics,Waves,True,physics desk review,P22-O07.1,"For a progressive wave y=A sin(ωt−kx), the wave travels in the ___.",positive x-direction
+q1kmyjq9-rdru0z,Physics,Waves,True,physics desk review,P22-O10.1,"In a stationary wave, the distance between a node and its nearest antinode is",λ/4
+q1j4t4q0-ggdmr8,Physics,Waves,True,physics desk review,P22-O13.1,"Two coherent sources start in phase. For integer n, destructive interference occurs at a path difference of ___.",(n + ½)λ
+q1hvdv8x-nwdwun,Physics,Waves,True,calculated,P22-O10.1,Adjacent nodes in a stationary wave are 0.30 m apart. What is the wavelength?,0.60 m
+q1dhmdf7-wbtik9,Physics,Propagation of sound waves,True,calculated,P23-O04.1,An echo returns after 1 s and v = 330 m/s. The wall is ___ away.,165 m
+q9hchzs-1d67wjw,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"An echo returns after 0.4 s. If sound travels at 340 m/s, how far away is the reflecting wall?",68 m
+qf339lt-cnykiv,Physics,Propagation of sound waves,True,calculated,P23-O06.1,A sound wave travels 660 m in 2 s. Its speed is ___.,330 m/s
+q1904bsv-1s1vuq7,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"An echo is heard 0.6 s after a sound is produced. If sound speed is 340 m/s, the reflecting wall is ___.",102 m away
+qa8utrm-372k6c,Physics,Propagation of sound waves,True,calculated,P23-O04.1,"A sonar pulse returns from the seabed after 1.6 s. If sound travels in water at 1,500 m/s, what is the water depth?","1,200 m"
+q131cm3p-1ny4bit,Physics,Propagation of sound waves,True,calculated,P23-O03.1,"Using v = 331 + 0.6θ, estimate the speed of sound in air at 20 °C.",343 m/s
+q1un5jwz-ees5tf,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,The fundamental frequency of an open pipe 0.5 m long (v = 340 m/s) is ___.,340 Hz
+qm3r0xb-112omix,Physics,Characteristics of sound waves,True,physics desk review,P24-O02.1,Two notes have equal intensity but different pitch. Which physical quantity necessarily differs in the simple pure-tone model?,frequency
+q17ssika-1ajcowc,Physics,Characteristics of sound waves,True,calculated,P24-O02.1,The intensity of a sound is increased by a factor of 100. The increase in sound level is ___.,20 dB
+qagvw20-1ah411a,Physics,Characteristics of sound waves,True,physics desk review,P24-O02.1,"For a sinusoidal sound of fixed frequency in the same medium, doubling the displacement amplitude makes the intensity ___ its original value.",four times
+q163cnyl-8fm45x,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,A pipe closed at one end has a fundamental frequency of 170 Hz. What is its first overtone frequency?,510 Hz
+q3f8jnr-1ma7xon,Physics,Characteristics of sound waves,True,physics desk review,P24-O03.1,The tension in a stretched string is increased fourfold while its length and mass per unit length remain constant. Its fundamental frequency becomes,twice the original
+quuia3j-12clm0v,Physics,Characteristics of sound waves,True,calculated,P24-O02.1,Sound intensity increases from 10⁻⁸ W/m² to 10⁻⁵ W/m². What is the increase in sound level?,30 dB
 q1q7dclf-4jjt7p,Physics,Light energy,True,physics desk review,P25-O04.1,A satellite sees a small dark patch crossing Earth during an eclipse. Which arrangement casts that shadow?,the Moon is between the Sun and Earth
 q9h9g1c-axm1mw,Physics,Light energy,True,physics desk review,P25-O02.1,"If incident visible light were blocked, which would still emit intense visible light of its own?",the Sun
 qiem4hu-10s3vvo,Physics,Light energy,True,physics desk review,P25-O03.1,The speed of light in a vacuum is approximately ___.,3.0×10⁸ m/s
@@ -7027,6 +7027,22 @@ q1bhgb7q-37qru,Physics,Simple machines,True,"new, author checked",P10-O01.1,What
 q1e5lrtg-171h5x2,Physics,Simple machines,True,"new, author checked",P10-O02.5,A wheel of radius 30 cm drives an axle of radius 5 cm. An effort of 40 N lifts 180 N. Find the efficiency.,75%
 q1sz0lmk-s0yucc,Physics,Simple machines,True,"new, author checked",P10-O02.5,A single-start screw advances 2 mm per turn. Its handle tip describes a circle of radius 14 cm. Use π = 22/7. Find the velocity ratio.,440
 q7f5zys-1o022rw,Physics,Simple machines,True,"new, author checked",P10-O02.4,An effort of 60 N acts through 5 m while a 200 N load rises 1.2 m at steady speed. Find the energy dissipated if no other energy is stored.,60 J
+qlwc2ow-1htjdgy,Physics,Waves,True,"new, author checked",P22-O02.1,A ripple tank dipper is driven twice as fast in the same depth. What changes first at the source?,Frequency doubles
+qc8562d-1evo6rj,Physics,Waves,True,"new, author checked",P22-O03.1,A pulse reaches a light flag on a long rope and briefly lifts it. Which conclusion follows?,Energy reaches the flag
+q61me9w-b7l69s,Physics,Waves,True,"new, author checked",P22-O04.1,A transverse pulse travels east along a taut horizontal string. A marked point rises and returns. Which displacement describes the marked point during the pulse?,Vertical with zero final displacement
+q1urqzc3-rqlj7r,Physics,Waves,True,"new, author checked",P22-O06.1,A sinusoidal wave travels west with wavelength 0.50 m. What is its angular wave vector?,4π rad/m west
+qabk69q-1qf2syi,Physics,Waves,True,"new, author checked",P22-O07.1,"For y = 0.04 sin(20πt − 5πx) in SI units, what is the wave speed?",4 m/s
+q15irkax-8eyksf,Physics,Waves,True,"new, author checked",P22-O11.1,Which action produces a longitudinal pulse in a spring stretched horizontally?,Push one end briefly along its axis
+q1i3ptdc-1blwxbs,Physics,Waves,True,"new, author checked",P22-O12.1,A water wave crosses into shallower water obliquely and slows. What happens?,Wavelength shortens and it bends towards the normal
+q1xt3dow-1rjc1go,Physics,Waves,True,"new, author checked",P22-O12.1,Which barrier opening gives pronounced spreading of incident plane waves of wavelength 2 cm?,2 cm
+q1dw7xsl-mhjerh,Physics,Waves,True,"new, author checked",P22-O13.1,Pulses of +6 cm and −4 cm coincide on a string. Find the instantaneous displacement.,+2 cm
+q19ppt4-t4l34i,Physics,Waves,True,"new, author checked",P22-O14.1,An unknown source beats twice per second with 256 Hz. Slightly increasing its frequency reduces the beats. What was its initial frequency?,254 Hz
+q66mg0x-hk6nwj,Physics,Waves,True,"new, author checked",P22-O15.1,A siren emitting a steady frequency passes a stationary listener. Why does the pitch fall as it recedes?,Successive wavefronts arrive farther apart in time
+qow62h0-1lrczi2,Physics,Propagation of sound waves,True,"new, author checked",P23-O01.1,In a bell jar the hammer remains visible in motion but the sound fades as air is withdrawn. Why?,Less gas transmits the vibration
+q1nncapg-1rj79ea,Physics,Propagation of sound waves,True,"new, author checked",P23-O03.1,Dry air is compressed while temperature remains constant. In the ideal gas model the speed of sound is approximately ___.,unchanged
+qhdwwg5-pv8s5v,Physics,Propagation of sound waves,True,"new, author checked",P23-O05.1,Speech is blurred in a hall with hard walls. Which change shortens the reverberation time?,Add absorbent panels
+qhjfw8t-616c6p,Physics,Characteristics of sound waves,True,"new, author checked",P24-O01.1,Which trace most strongly indicates a steady musical note rather than broadband noise?,A repeating waveform with a stable period
+qib1n0w-oh0d9u,Physics,Characteristics of sound waves,True,"new, author checked",P24-O05.1,A tuning fork makes an identical nearby fork vibrate strongly. Which explanation fits?,Resonance
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

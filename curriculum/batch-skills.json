@@ -1894,5 +1894,86 @@
     "04:geometry and velocity ratio",
     "04:efficiency and energy losses",
     "03+04:rotating machines"
+  ],
+  "P22-O01": [
+    "03:frequency and period"
+  ],
+  "P22-O02": [
+    "04:vibrating sources"
+  ],
+  "P22-O03": [
+    "05:energy transport"
+  ],
+  "P22-O04": [
+    "06:particle versus wave motion"
+  ],
+  "P22-O05": [
+    "07:wave speed"
+  ],
+  "P22-O06": [
+    "08:phase and wave vector"
+  ],
+  "P22-O07": [
+    "09:progressive equation"
+  ],
+  "P22-O08": [
+    "11:medium requirement"
+  ],
+  "P22-O09": [
+    "12:orientation"
+  ],
+  "P22-O10": [
+    "13:nodes and antinodes"
+  ],
+  "P22-O11": [
+    "14:demonstrations"
+  ],
+  "P22-O12": [
+    "16:wave effects"
+  ],
+  "P22-O13": [
+    "17:superposition"
+  ],
+  "P22-O14": [
+    "18:beats"
+  ],
+  "P22-O15": [
+    "19:qualitative Doppler"
+  ],
+  "P23-O01": [
+    "02:medium"
+  ],
+  "P23-O02": [
+    "03:material speeds"
+  ],
+  "P23-O03": [
+    "03:temperature and pressure"
+  ],
+  "P23-O04": [
+    "04:reflection and persistence"
+  ],
+  "P23-O05": [
+    "05:benefits and limitations"
+  ],
+  "P23-O06": [
+    "04+05:travel times"
+  ],
+  "P24-O01": [
+    "02:periodicity and noise"
+  ],
+  "P24-O02": [
+    "03:frequency quality intensity and perception"
+  ],
+  "P24-O03": [
+    "03:instrument design"
+  ],
+  "P24-O04": [
+    "04:harmonics and overtones"
+  ],
+  "P24-O05": [
+    "05:resonance examples"
+  ],
+  "P24-O06": [
+    "06+07:pipe frequencies"
   ]
 }
