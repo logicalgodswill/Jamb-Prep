@@ -783,6 +783,22 @@
     "The r.m.s. value of an alternating voltage is 110 V. Its peak value is ___.",
     "The r.m.s. value of a sinusoidal alternating voltage is 110 V. Its peak value is ___."
   ],
+  "3841": [
+    "In a p-type semiconductor the majority charge carriers are ___.",
+    "Silicon is doped with a small amount of boron. Which mobile carriers now predominate?"
+  ],
+  "3844": [
+    "The main use of a diode in a power supply is ___.",
+    "A power supply uses four diodes in a bridge just before a smoothing capacitor. What operation does the bridge perform?"
+  ],
+  "3848": [
+    "The band gap of an insulator is ___ that of a semiconductor.",
+    "In the elementary band model the forbidden energy gap of a typical electrical insulator is ___ that of silicon."
+  ],
+  "3854": [
+    "In a half-wave rectifier, current flows during ___.",
+    "In an ideal single-diode half-wave rectifier with a resistive load and sinusoidal input, current flows during ___."
+  ],
   "3901": [
     "The best method of separating common salt from salt solution is ___.",
     "Which method recovers salt crystals from brine without collecting the solvent?"
@@ -2466,6 +2482,22 @@
   "6237": [
     "An alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.",
     "A sinusoidal alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___."
+  ],
+  "6262": [
+    "The majority carriers in a p-type semiconductor are ___.",
+    "Which mobile carriers in silicon correspond to missing electrons in otherwise filled bonds?"
+  ],
+  "6263": [
+    "A transistor is used mainly for ___.",
+    "A microphone supplies a weak signal to a biased transistor which drives a stronger copy into a load. This function is ___."
+  ],
+  "6264": [
+    "A conventional semiconductor diode allows substantial current most readily when it is ___.",
+    "The p side of a silicon diode is held 0.8 V above its n side through a current-limiting circuit. How is the diode biased?"
+  ],
+  "6268": [
+    "A solar panel is connected to a battery through a charge controller. The main purpose of the controller is to ___.",
+    "A solar panel feeds a battery and a load through a controller with low-voltage disconnect. The purpose of this controller is to ___."
   ],
   "6282": [
     "How many molecules are in 0.25 mol of a substance?",

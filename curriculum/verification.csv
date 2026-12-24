@@ -138,7 +138,7 @@ qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An id
 q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,The peak value of a sinusoidal alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
 q646myq-1myed7u,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 4 days. What fraction remains after 12 days?,1/8
 q1pv5yjc-ghm4l0,Physics,Elementary modern physics,True,pending,,Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
-qt75f28-196g5ii,Physics,Introductory electronics,True,pending,,"In a p-type semiconductor, the majority charge carriers are ___.",holes
+qt75f28-196g5ii,Physics,Introductory electronics,True,physics desk review,P41-O03.1,"In a p-type semiconductor, the majority charge carriers are ___.",holes
 qal94ia-t1bmi8,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.3,Which technique is most suitable for separating two miscible liquids with boiling points of 78 °C and 100 °C?,fractional distillation
 q14oqzcm-10u2ime,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O02.1,A pure solid substance is characterised by ___.,"a sharp, fixed melting point"
 q1avpy9f-dqs5q7,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.2,"Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",25 g
@@ -310,8 +310,8 @@ q7zd750-4a1xoq,Physics,Conduction of electricity through liquids and gases,True,
 q1hyra6e-7rs2ws,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O01.1,Which of these is a non-electrolyte?,sugar solution
 qynxpdx-1xt4bit,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O05.1,Which device uses the conduction of electricity through a gas at low pressure?,fluorescent tube
 q1f5h0wh-i0wjdv,Physics,Elementary modern physics,True,pending,,Which radiation is not deflected by electric or magnetic fields?,gamma rays
-qstcu3x-ccsj0j,Physics,Introductory electronics,True,pending,,A p-n junction diode allows current to flow mainly in ___.,one direction
-q12krb92-1dkh0qm,Physics,Introductory electronics,True,pending,,A transistor is mainly used for ___.,amplification
+qstcu3x-ccsj0j,Physics,Introductory electronics,True,physics desk review,P41-O04.1,A p-n junction diode allows current to flow mainly in ___.,one direction
+q12krb92-1dkh0qm,Physics,Introductory electronics,True,physics desk review,P41-O05.2,A transistor is mainly used for ___.,amplification
 qsgb1a9-3g83f7,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.5,Chromatography separates substances according to their ___.,different rates of movement through a solvent
 q1ddomkv-1i2x5sh,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,How many neutrons are in an atom of ²⁷₁₃Al?,14
 q1q47hsp-1sq9539,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O11.1,Which of these is a noble gas?,argon
@@ -3832,66 +3832,66 @@ qd8a9el-18wzvl9,Physics,Elementary modern physics,True,calculated,"rule 3782, 8 
 q152engh-1gk5hh,Physics,Elementary modern physics,True,calculated,"rule 3782, 40 g",A sample of mass 160 g has a half-life of 5 h. What mass remains after 10 h?,40 g
 q1dptymp-1jraeqx,Physics,Elementary modern physics,True,calculated,"rule 3782, 10 g",A sample of mass 80 g has a half-life of 4 h. What mass remains after 12 h?,10 g
 q1deca1d-17sexp1,Physics,Elementary modern physics,True,calculated,"rule 3782, 5 g",A sample of mass 80 g has a half-life of 2 h. What mass remains after 8 h?,5 g
-q6sk0z-lnhejf,Physics,Introductory electronics,True,pending,,A transistor has a base current of 40 μA and a current gain of 20. Find the collector current.,0.8 mA
-q1yappin-11y9nzp,Physics,Introductory electronics,True,pending,,In a p-type semiconductor the majority charge carriers are ___.,holes
-q4tsqgp-3gkvqd,Physics,Introductory electronics,True,pending,,In an n-type semiconductor the majority carriers are ___.,electrons
-q2ak2xr-c32ran,Physics,Introductory electronics,True,pending,,A p-n junction diode conducts mainly when it is ___.,forward-biased
-q1sr9qsa-h7smas,Physics,Introductory electronics,True,pending,,The main use of a diode in a power supply is ___.,rectification
-q6ixqc7-kdrwdx,Physics,Introductory electronics,True,pending,,A transistor can be used as ___.,an amplifier or a switch
-qpm0v9e-1ijra52,Physics,Introductory electronics,True,pending,,Doping silicon with phosphorus produces ___.,an n-type semiconductor
-q1tqbihq-1p7bs20,Physics,Introductory electronics,True,pending,,A pure semiconductor with no impurities is called ___.,intrinsic
-qhvwi0r-1700m8p,Physics,Introductory electronics,True,pending,,The band gap of an insulator is ___ that of a semiconductor.,much larger than
-q1wigyl4-1u9vie,Physics,Introductory electronics,True,calculated,"rule 3849, 20",A transistor has a collector current of 2 mA and a base current of 100 μA. Find its current gain.,20
-qs106b0-1czlytq,Physics,Introductory electronics,True,calculated,"rule 3850, 50 μA",A transistor of current gain 100 has a collector current of 5 mA. Find the base current.,50 μA
-q1y7pm6x-1b4y4yb,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 5 mA and Ib = 20 μA. Find the emitter current.",5.02 mA
-q1azttqs-18p8yga,Physics,Introductory electronics,True,pending,,A collector current of 10 mA flows through a 1 kΩ load. Find the voltage across the load.,10 V
-q1t5xszt-7y609z,Physics,Introductory electronics,True,pending,,A full-wave rectifier ___.,converts both halves of the a.c. cycle into d.c. pulses
-q1gaepuu-1nwfhpi,Physics,Introductory electronics,True,pending,,"In a half-wave rectifier, current flows during ___.",one half of each cycle
-q1hm3p1k-1bg0pf0,Physics,Introductory electronics,True,pending,,The depletion layer of a p-n junction ___ when the junction is reverse-biased.,widens
-qhb8efj-1udfc21,Physics,Introductory electronics,True,pending,,A transistor has a base current of 50 μA and a current gain of 50. Find the collector current.,2.5 mA
-qazrk52-6s6cjk,Physics,Introductory electronics,True,calculated,"rule 3849, 250",A transistor has a collector current of 5 mA and a base current of 20 μA. Find its current gain.,250
-q686f4p-1ksn99j,Physics,Introductory electronics,True,calculated,"rule 3850, 400 μA",A transistor of current gain 50 has a collector current of 20 mA. Find the base current.,400 μA
-q1vnc1e5-qazdvx,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 4 mA and Ib = 20 μA. Find the emitter current.",4.02 mA
-q15no8h9-18w3cen,Physics,Introductory electronics,True,pending,,A collector current of 4 mA flows through a 1 kΩ load. Find the voltage across the load.,4 V
-qwtt688-1ztgkg,Physics,Introductory electronics,True,pending,,A transistor has a base current of 50 μA and a current gain of 100. Find the collector current.,5 mA
-q132wukp-1e1533t,Physics,Introductory electronics,True,calculated,"rule 3849, 200",A transistor has a collector current of 4 mA and a base current of 20 μA. Find its current gain.,200
-q7b0joy-emt2z6,Physics,Introductory electronics,True,calculated,"rule 3850, 200 μA",A transistor of current gain 50 has a collector current of 10 mA. Find the base current.,200 μA
-qj2xyt7-tlsshv,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 2 mA and Ib = 20 μA. Find the emitter current.",2.02 mA
-q1eag0vq-jtb7ua,Physics,Introductory electronics,True,pending,,A collector current of 5 mA flows through a 5 kΩ load. Find the voltage across the load.,25 V
-q1w6wda0-wubvjw,Physics,Introductory electronics,True,pending,,A transistor has a base current of 100 μA and a current gain of 20. Find the collector current.,2 mA
-qobs5sq-4zyhgw,Physics,Introductory electronics,True,calculated,"rule 3850, 25 μA",A transistor of current gain 200 has a collector current of 5 mA. Find the base current.,25 μA
-qa5ov8y-m5mycy,Physics,Introductory electronics,True,pending,,A collector current of 5 mA flows through a 1 kΩ load. Find the voltage across the load.,5 V
-q1n64e6m-thsg82,Physics,Introductory electronics,True,pending,,A transistor has a base current of 50 μA and a current gain of 20. Find the collector current.,1 mA
-q1rtixvv-1f6ngtd,Physics,Introductory electronics,True,calculated,"rule 3849, 50",A transistor has a collector current of 5 mA and a base current of 100 μA. Find its current gain.,50
-q1tp1p7j-1d0x96b,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 10 mA and Ib = 40 μA. Find the emitter current.",10.04 mA
-q5ssd5j-8t8wrd,Physics,Introductory electronics,True,pending,,A collector current of 5 mA flows through a 2 kΩ load. Find the voltage across the load.,10 V
-q1uoo41j-12p5k6d,Physics,Introductory electronics,True,pending,,A transistor has a base current of 20 μA and a current gain of 100. Find the collector current.,2 mA
-q1c5xraa-s0rlg6,Physics,Introductory electronics,True,calculated,"rule 3849, 200",A transistor has a collector current of 10 mA and a base current of 50 μA. Find its current gain.,200
-qemio5k-vqup0y,Physics,Introductory electronics,True,calculated,"rule 3850, 200 μA",A transistor of current gain 100 has a collector current of 20 mA. Find the base current.,200 μA
-q2df8b8-h3ad94,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 5 mA and Ib = 40 μA. Find the emitter current.",5.04 mA
-q1kutiyt-1elisn,Physics,Introductory electronics,True,pending,,A transistor has a base current of 40 μA and a current gain of 50. Find the collector current.,2 mA
-quzfe36-vwps1g,Physics,Introductory electronics,True,calculated,"rule 3849, 100",A transistor has a collector current of 4 mA and a base current of 40 μA. Find its current gain.,100
-q1ay0ipt-1baorzx,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 10 mA and Ib = 20 μA. Find the emitter current.",10.02 mA
-q1exh728-1o0aale,Physics,Introductory electronics,True,pending,,A collector current of 4 mA flows through a 2 kΩ load. Find the voltage across the load.,8 V
-qjwyw7f-19bz1ix,Physics,Introductory electronics,True,pending,,A transistor has a base current of 100 μA and a current gain of 50. Find the collector current.,5 mA
-qvgfg75-s4rkt,Physics,Introductory electronics,True,calculated,"rule 3849, 400",A transistor has a collector current of 20 mA and a base current of 50 μA. Find its current gain.,400
-qh14h2s-29o28y,Physics,Introductory electronics,True,pending,,A collector current of 2 mA flows through a 2 kΩ load. Find the voltage across the load.,4 V
-q1vl6aee-1vkbkra,Physics,Introductory electronics,True,calculated,"rule 3849, 200",A transistor has a collector current of 20 mA and a base current of 100 μA. Find its current gain.,200
-q1ebepem-18vzwf2,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 2 mA and Ib = 100 μA. Find the emitter current.",2.1 mA
-q1se5fmf-5kb56t,Physics,Introductory electronics,True,pending,,A collector current of 10 mA flows through a 2 kΩ load. Find the voltage across the load.,20 V
-qs53myd-r3n7fv,Physics,Introductory electronics,True,calculated,"rule 3849, 125",A transistor has a collector current of 5 mA and a base current of 40 μA. Find its current gain.,125
-quvym8q-13d6wk,Physics,Introductory electronics,True,calculated,"rule 3849, 100",A transistor has a collector current of 5 mA and a base current of 50 μA. Find its current gain.,100
-qff90ag-zcpcze,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 4 mA and Ib = 100 μA. Find the emitter current.",4.1 mA
-q196guso-1494ste,Physics,Introductory electronics,True,pending,,A collector current of 10 mA flows through a 5 kΩ load. Find the voltage across the load.,50 V
-q1uadxvs-mg5nym,Physics,Introductory electronics,True,calculated,"rule 3849, 50",A transistor has a collector current of 2 mA and a base current of 40 μA. Find its current gain.,50
-q13k93lr-zxqsqv,Physics,Introductory electronics,True,calculated,"rule 3849, 100",A transistor has a collector current of 2 mA and a base current of 20 μA. Find its current gain.,100
-q115zwfs-1f550r2,Physics,Introductory electronics,True,calculated,"rule 3850, 50 μA",A transistor of current gain 200 has a collector current of 10 mA. Find the base current.,50 μA
-q9c7f3a-1xfua70,Physics,Introductory electronics,True,pending,,A transistor has a base current of 20 μA and a current gain of 20. Find the collector current.,0.4 mA
-qykig5c-jts50c,Physics,Introductory electronics,True,pending,,"In a transistor, Ic = 5 mA and Ib = 100 μA. Find the emitter current.",5.1 mA
-qoviqvl-irqu2v,Physics,Introductory electronics,True,pending,,A collector current of 2 mA flows through a 1 kΩ load. Find the voltage across the load.,2 V
-q11pejw9-lmc0s5,Physics,Introductory electronics,True,calculated,"rule 3850, 100 μA",A transistor of current gain 50 has a collector current of 5 mA. Find the base current.,100 μA
-q1rtclyu-1n8hlm,Physics,Introductory electronics,True,pending,,A collector current of 2 mA flows through a 5 kΩ load. Find the voltage across the load.,10 V
-qqhk6sr-1faa1l5,Physics,Introductory electronics,True,calculated,"rule 3849, 80",A transistor has a collector current of 4 mA and a base current of 50 μA. Find its current gain.,80
+q6sk0z-lnhejf,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 40 μA and a current gain of 20. Find the collector current.,0.8 mA
+q1yappin-11y9nzp,Physics,Introductory electronics,True,physics desk review,P41-O03.1,Silicon is doped with a small amount of boron. Which mobile carriers now predominate?,holes
+q4tsqgp-3gkvqd,Physics,Introductory electronics,True,physics desk review,P41-O03.1,In an n-type semiconductor the majority carriers are ___.,electrons
+q2ak2xr-c32ran,Physics,Introductory electronics,True,physics desk review,P41-O04.1,A p-n junction diode conducts mainly when it is ___.,forward-biased
+q1sr9qsa-h7smas,Physics,Introductory electronics,True,physics desk review,P41-O05.1,A power supply uses four diodes in a bridge just before a smoothing capacitor. What operation does the bridge perform?,rectification
+q6ixqc7-kdrwdx,Physics,Introductory electronics,True,physics desk review,P41-O05.2,A transistor can be used as ___.,an amplifier or a switch
+qpm0v9e-1ijra52,Physics,Introductory electronics,True,physics desk review,P41-O02.1,Doping silicon with phosphorus produces ___.,an n-type semiconductor
+q1tqbihq-1p7bs20,Physics,Introductory electronics,True,physics desk review,P41-O02.1,A pure semiconductor with no impurities is called ___.,intrinsic
+qhvwi0r-1700m8p,Physics,Introductory electronics,True,physics desk review,P41-O01.1,In the elementary band model the forbidden energy gap of a typical electrical insulator is ___ that of silicon.,much larger than
+q1wigyl4-1u9vie,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 2 mA and a base current of 100 μA. Find its current gain.,20
+qs106b0-1czlytq,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 100 has a collector current of 5 mA. Find the base current.,50 μA
+q1y7pm6x-1b4y4yb,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 5 mA and Ib = 20 μA. Find the emitter current.",5.02 mA
+q1azttqs-18p8yga,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 10 mA flows through a 1 kΩ load. Find the voltage across the load.,10 V
+q1t5xszt-7y609z,Physics,Introductory electronics,True,physics desk review,P41-O05.1,A full-wave rectifier ___.,converts both halves of the a.c. cycle into d.c. pulses
+q1gaepuu-1nwfhpi,Physics,Introductory electronics,True,physics desk review,P41-O05.1,"In an ideal single-diode half-wave rectifier with a resistive load and sinusoidal input, current flows during ___.",one half of each cycle
+q1hm3p1k-1bg0pf0,Physics,Introductory electronics,True,physics desk review,P41-O04.1,The depletion layer of a p-n junction ___ when the junction is reverse-biased.,widens
+qhb8efj-1udfc21,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 50 μA and a current gain of 50. Find the collector current.,2.5 mA
+qazrk52-6s6cjk,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 5 mA and a base current of 20 μA. Find its current gain.,250
+q686f4p-1ksn99j,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 50 has a collector current of 20 mA. Find the base current.,400 μA
+q1vnc1e5-qazdvx,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 4 mA and Ib = 20 μA. Find the emitter current.",4.02 mA
+q15no8h9-18w3cen,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 4 mA flows through a 1 kΩ load. Find the voltage across the load.,4 V
+qwtt688-1ztgkg,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 50 μA and a current gain of 100. Find the collector current.,5 mA
+q132wukp-1e1533t,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 4 mA and a base current of 20 μA. Find its current gain.,200
+q7b0joy-emt2z6,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 50 has a collector current of 10 mA. Find the base current.,200 μA
+qj2xyt7-tlsshv,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 2 mA and Ib = 20 μA. Find the emitter current.",2.02 mA
+q1eag0vq-jtb7ua,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 5 mA flows through a 5 kΩ load. Find the voltage across the load.,25 V
+q1w6wda0-wubvjw,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 100 μA and a current gain of 20. Find the collector current.,2 mA
+qobs5sq-4zyhgw,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 200 has a collector current of 5 mA. Find the base current.,25 μA
+qa5ov8y-m5mycy,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 5 mA flows through a 1 kΩ load. Find the voltage across the load.,5 V
+q1n64e6m-thsg82,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 50 μA and a current gain of 20. Find the collector current.,1 mA
+q1rtixvv-1f6ngtd,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 5 mA and a base current of 100 μA. Find its current gain.,50
+q1tp1p7j-1d0x96b,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 10 mA and Ib = 40 μA. Find the emitter current.",10.04 mA
+q5ssd5j-8t8wrd,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 5 mA flows through a 2 kΩ load. Find the voltage across the load.,10 V
+q1uoo41j-12p5k6d,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 20 μA and a current gain of 100. Find the collector current.,2 mA
+q1c5xraa-s0rlg6,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 10 mA and a base current of 50 μA. Find its current gain.,200
+qemio5k-vqup0y,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 100 has a collector current of 20 mA. Find the base current.,200 μA
+q2df8b8-h3ad94,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 5 mA and Ib = 40 μA. Find the emitter current.",5.04 mA
+q1kutiyt-1elisn,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 40 μA and a current gain of 50. Find the collector current.,2 mA
+quzfe36-vwps1g,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 4 mA and a base current of 40 μA. Find its current gain.,100
+q1ay0ipt-1baorzx,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 10 mA and Ib = 20 μA. Find the emitter current.",10.02 mA
+q1exh728-1o0aale,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 4 mA flows through a 2 kΩ load. Find the voltage across the load.,8 V
+qjwyw7f-19bz1ix,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 100 μA and a current gain of 50. Find the collector current.,5 mA
+qvgfg75-s4rkt,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 20 mA and a base current of 50 μA. Find its current gain.,400
+qh14h2s-29o28y,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 2 mA flows through a 2 kΩ load. Find the voltage across the load.,4 V
+q1vl6aee-1vkbkra,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 20 mA and a base current of 100 μA. Find its current gain.,200
+q1ebepem-18vzwf2,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 2 mA and Ib = 100 μA. Find the emitter current.",2.1 mA
+q1se5fmf-5kb56t,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 10 mA flows through a 2 kΩ load. Find the voltage across the load.,20 V
+qs53myd-r3n7fv,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 5 mA and a base current of 40 μA. Find its current gain.,125
+quvym8q-13d6wk,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 5 mA and a base current of 50 μA. Find its current gain.,100
+qff90ag-zcpcze,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 4 mA and Ib = 100 μA. Find the emitter current.",4.1 mA
+q196guso-1494ste,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 10 mA flows through a 5 kΩ load. Find the voltage across the load.,50 V
+q1uadxvs-mg5nym,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 2 mA and a base current of 40 μA. Find its current gain.,50
+q13k93lr-zxqsqv,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 2 mA and a base current of 20 μA. Find its current gain.,100
+q115zwfs-1f550r2,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 200 has a collector current of 10 mA. Find the base current.,50 μA
+q9c7f3a-1xfua70,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 20 μA and a current gain of 20. Find the collector current.,0.4 mA
+qykig5c-jts50c,Physics,Introductory electronics,True,calculated,P41-O04.2,"In a transistor, Ic = 5 mA and Ib = 100 μA. Find the emitter current.",5.1 mA
+qoviqvl-irqu2v,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 2 mA flows through a 1 kΩ load. Find the voltage across the load.,2 V
+q11pejw9-lmc0s5,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor of current gain 50 has a collector current of 5 mA. Find the base current.,100 μA
+q1rtclyu-1n8hlm,Physics,Introductory electronics,True,calculated,P41-O05.2,A collector current of 2 mA flows through a 5 kΩ load. Find the voltage across the load.,10 V
+qqhk6sr-1faa1l5,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a collector current of 4 mA and a base current of 50 μA. Find its current gain.,80
 q1q69kl0-mqvc7k,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.1,The best method of separating sand and water is ___.,filtration
 q1espme7-9uyt7b,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.2,Which method recovers salt crystals from brine without collecting the solvent?,evaporation to crystallisation
 q1enk2jm-1yoe7cu,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.3,Which listed method enriches ethanol from its aqueous solution by repeated vaporisation and condensation?,fractional distillation
@@ -6254,15 +6254,15 @@ qt0ggxc-4vhz1c,Physics,Elementary modern physics,True,pending,,Gamma rays are __
 qxdu3xv-1bk1wfp,Physics,Elementary modern physics,True,pending,,A radioactive sample has a half-life of 4 hours. What mass remains from 80 g after 8 hours?,20 g
 qmv842f-1n036pr,Physics,Elementary modern physics,True,pending,,"A photon has frequency 6×10¹⁴ Hz. Taking h=6.6×10⁻³⁴ J s, its energy is ___.",3.96×10⁻¹⁹ J
 q6nqlqa-qij45s,Physics,Elementary modern physics,True,pending,,"In the photoelectric effect, increasing the frequency of incident light above the threshold frequency increases the maximum kinetic energy of emitted electrons because ___.",photon energy increases
-q16m6m0t-cgg8un,Physics,Introductory electronics,True,pending,,The majority carriers in a p-type semiconductor are ___.,holes
-q1o5rgbw-1bee1yi,Physics,Introductory electronics,True,pending,,A transistor is used mainly for ___.,amplification
-qawqtb6-1ej70wo,Physics,Introductory electronics,True,pending,,A conventional semiconductor diode allows substantial current most readily when it is ___.,forward biased
-quvq89k-11nbc00,Physics,Introductory electronics,True,pending,,"In a transistor operating as an amplifier, the emitter-base junction is usually ___.",forward biased
-q1se2t87-1vmg7ux,Physics,Introductory electronics,True,pending,,A transistor in the active region has its collector-base junction ___.,reverse biased
-qdniji3-vbv5v,Physics,Introductory electronics,True,pending,,A solar cell produces electrical energy mainly by ___.,the photovoltaic effect in a semiconductor junction
-qy3lodk-prom0i,Physics,Introductory electronics,True,pending,,A solar panel is connected to a battery through a charge controller. The main purpose of the controller is to ___.,regulate charging and help prevent overcharging or excessive discharge
-q1mhbnaz-13qivax,Physics,Introductory electronics,True,pending,,"When light intensity on a solar cell increases while temperature and load are held approximately constant, its output current generally ___.",increases
-qiuh8if-6kylbv,Physics,Introductory electronics,True,pending,,A silicon solar cell is classified as a ___.,semiconductor device
+q16m6m0t-cgg8un,Physics,Introductory electronics,True,physics desk review,P41-O03.1,Which mobile carriers in silicon correspond to missing electrons in otherwise filled bonds?,holes
+q1o5rgbw-1bee1yi,Physics,Introductory electronics,True,physics desk review,P41-O05.2,A microphone supplies a weak signal to a biased transistor which drives a stronger copy into a load. This function is ___.,amplification
+qawqtb6-1ej70wo,Physics,Introductory electronics,True,physics desk review,P41-O04.1,The p side of a silicon diode is held 0.8 V above its n side through a current-limiting circuit. How is the diode biased?,forward biased
+quvq89k-11nbc00,Physics,Introductory electronics,True,physics desk review,P41-O04.2,"In a transistor operating as an amplifier, the emitter-base junction is usually ___.",forward biased
+q1se2t87-1vmg7ux,Physics,Introductory electronics,True,physics desk review,P41-O04.2,A transistor in the active region has its collector-base junction ___.,reverse biased
+qdniji3-vbv5v,Physics,Introductory electronics,True,physics desk review,P41-O04.3,A solar cell produces electrical energy mainly by ___.,the photovoltaic effect in a semiconductor junction
+qy3lodk-prom0i,Physics,Introductory electronics,True,physics desk review,P41-O04.3,A solar panel feeds a battery and a load through a controller with low-voltage disconnect. The purpose of this controller is to ___.,regulate charging and help prevent overcharging or excessive discharge
+q1mhbnaz-13qivax,Physics,Introductory electronics,True,physics desk review,P41-O04.3,"When light intensity on a solar cell increases while temperature and load are held approximately constant, its output current generally ___.",increases
+qiuh8if-6kylbv,Physics,Introductory electronics,True,physics desk review,P41-O04.3,A silicon solar cell is classified as a ___.,semiconductor device
 qwnt3tg-6bevws,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.1,Which method separates an insoluble solid from a liquid?,filtration
 q12lttxf-1jw5fhn,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.3,Fractional distillation is useful for separating ___.,miscible liquids with close boiling points
 q1u72pbb-1gyntw3,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.5,Paper chromatography separates substances mainly because they ___.,move at different rates
@@ -6960,6 +6960,10 @@ qkmg37o-zraglg,Physics,Electromagnetic induction,True,"new, author checked",P37-
 q6sca07-5qvr8p,Physics,Electromagnetic induction,True,"new, author checked",P37-O13.1,Why can a choke reduce alternating ripple in a DC supply with little steady power loss?,It opposes current changes while having low winding resistance
 q5kn4ws-bs7kao,Physics,Electromagnetic induction,True,"new, author checked",P37-O15.1,A conducting disc slows between magnetic poles without touching them. Slots cut through the disc weaken the braking. Why?,Slots interrupt circulating current paths
 q2ao3r6-18ddcgm,Physics,Electromagnetic induction,True,"new, author checked",P37-O02.1,"The flux change per turn is unchanged, but turns double and the time taken halves. How does average induced emf magnitude change?",It quadruples
+q9xmu2n-1wisuaj,Physics,Introductory electronics,True,"new, author checked",P41-O01.1,Which band picture best explains why a metal can conduct even at low temperature?,A partly filled band has nearby available states
+q196x6q1-xruih9,Physics,Introductory electronics,True,"new, author checked",P41-O03.1,Why is a piece of n-type silicon normally neutral despite the excess of mobile electrons over holes?,Fixed positive donor ions balance the additional electrons
+qyfpr2o-v7r8zo,Physics,Introductory electronics,True,"new, author checked",P41-O05.1,"A full-wave bridge fed at 50 Hz develops one open diode. With a resistive load and no filter, what pulse rate remains?",50 pulses per second
+qrd1rxj-1ao1zh9,Physics,Introductory electronics,True,"new, author checked",P41-O05.2,A common-emitter amplifier has a 2 kΩ collector resistor to a fixed positive supply. Collector current rises by 0.5 mA in the active region. How does the collector voltage change?,Falls by 1 V
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

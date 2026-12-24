@@ -801,3 +801,11 @@ P37-O12.1,P37-O12,16,P37-C11,16,stored magnetic energy,local rubric met
 P37-O13.1,P37-O13,16,P37-C12,16,inductor applications,local rubric met
 P37-O14.1,P37-O14,17,P37-C14,16,limit eddy current losses,local rubric met
 P37-O15.1,P37-O15,17,P37-C15,16,use eddy currents,local rubric met
+P41-O01.1,P41-O01,18,P41-C02,18,compare band occupancy and gaps,local rubric met
+P41-O02.1,P41-O02,18,P41-C03,18,distinguish intrinsic and doped material,local rubric met
+P41-O03.1,P41-O03,18,P41-C03,18,identify mobile charge carriers,local rubric met
+P41-O04.1,P41-O04,18,P41-C05 P41-C06,18,junction bias and depletion,local rubric met
+P41-O04.2,P41-O04,18,P41-C05 P41-C06,18,transistor junctions and current balance,local rubric met
+P41-O04.3,P41-O04,18,P41-C04,18,solar junction applications,local rubric met
+P41-O05.1,P41-O05,18,P41-C04,18,analyse rectification,local rubric met
+P41-O05.2,P41-O05,18,P41-C04,18,transistor gain and load,local rubric met

@@ -1590,5 +1590,23 @@
   ],
   "P37-O15": [
     "15:use eddy currents"
+  ],
+  "P41-O01": [
+    "02:compare band occupancy and gaps"
+  ],
+  "P41-O02": [
+    "03:distinguish intrinsic and doped material"
+  ],
+  "P41-O03": [
+    "03:identify mobile charge carriers"
+  ],
+  "P41-O04": [
+    "05+06:junction bias and depletion",
+    "05+06:transistor junctions and current balance",
+    "04:solar junction applications"
+  ],
+  "P41-O05": [
+    "04:analyse rectification",
+    "04:transistor gain and load"
   ]
 }

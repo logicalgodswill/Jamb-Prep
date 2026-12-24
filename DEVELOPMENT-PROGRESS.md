@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Introductory electronics after b8a0d97
+
+Hosted 51658664720 passed for induction. Checked 49 BJT and load calculations, 23 conceptual keys. Changed carrier recall into bond and doping scenarios. Distinguished controller low-voltage disconnect from charging alone. Added four provisional problems, rectifier waveforms and an amplifier saturation check. Local slot preservation, 2000 mock selections, storage and offline checks including upgrade from b8a0d97 passed.
+
+Now 450/594 locally supported objectives, two partial and 142 candidates. 810 mapped skills, 96 groups and 5612 standalone plus 60 grouped reviewed slots. 4069 calculated, 1989 desk, 535 provisional and 459 pending. Next P40, preserving the existing isotope assessment.
+
 ## Electromagnetic induction after 8683081
 
 Hosted 51658308896 passed for electrostatics. P37-O01–15. Checked 66 calculations and eight conceptual records. Specified per-turn flux, average emf magnitudes and mutually perpendicular rod geometry. Separated generator torque and falling magnet energy applications. Revision 18 keeps prior credit for removing a transformer core where the old question did not require retaining an iron path. Added eight provisional applications and a slip-ring diagram.
