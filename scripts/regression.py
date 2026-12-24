@@ -29,6 +29,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='2f79186a1621e1e6fab9df6f5bff73416db1a19ff4124019b969e057acce974f'
     prior=page.evaluate('examSlots.slice(0,6620).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='e9ec9e23c57cd373e522df5f3c6d2261e99781581985c679139d2c8b50f62111'
+    prior=page.evaluate('examSlots.slice(0,6624).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='2260a44100d1ae1cfdc36e6378b573687f00da52bb07a164756ce950ee7595b7'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -54,7 +56,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,198,896], Mathematics:[29,345,1773],
+        English:[28,211,909], Mathematics:[29,345,1773],
         Physics:[45,423,2679], Chemistry:[30,223,1269]
       };
       for(const s of SUBJECTS){
@@ -63,7 +65,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1098','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1111','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -126,10 +128,26 @@ def check_bank(page):
             (size===10?gaps:texts).add(block[0].p);
           }
         }
+        const checkedPapers=new Set();
+        for(let n=0;n<1000;n++){
+          const ids=sampleTestIds(true);
+          check(ids.length===180 && ids.every(i=>reviewedSlots.has(i)&&!retiredSlots.has(i)),'unchecked item');
+          const qs=ids.map(i=>examSlots[i]);
+          check(new Set(qs.map(q=>q.id)).size===180,'duplicate checked key');
+          for(const subject of SUBJECTS)check(qs.filter(q=>q.subject===subject).length===expectedSplit[subject],'checked split');
+          for(const size of [5,10]){
+            const block=ids.slice(size===5?0:5,size===5?5:15);
+            check(readingBlocks.some(g=>g.join()===block.join()),'checked passage');
+          }
+          check(qs.filter(q=>q.topic==='Sentence interpretation').length===9,'checked interpretation');
+          check(qs.every(q=>q.topic!=='Approved reading text'),'novel');
+          checkedPapers.add(ids.join());
+        }
+        check(checkedPapers.size===1000,'checked rotation');
       } finally { Math.random=random; questionBank=original; }
       check(sets.size===1000 && gaps.size===2 && texts.size>=8,'rotation '+[sets.size,gaps.size,texts.size]);
     }""")
-    print('PASS baseline slots, inventory, deduplication and 1,000 seeded papers')
+    print('PASS baseline slots, inventory, deduplication and 1,000 seeded papers per pool')
 
 
 def check_browser(browser, url):
@@ -193,7 +211,10 @@ def check_browser(browser, url):
       $('dailyGoal').value='180'; $('dailyGoal').dispatchEvent(new Event('change'));
       document.querySelector('input[data-topic]').click();
       startPractice(); document.querySelector('[data-pick]').click();
-      startNewRun(); document.querySelector('[data-choice]').click(); $('cbtFlag').click();
+      $('cbtPool').value='checked';
+      $('startCbt').click();
+      if(!run.ids.every(i=>reviewedSlots.has(i)))throw Error('reviewed pool control');
+      document.querySelector('[data-choice]').click(); $('cbtFlag').click();
     }""")
     saved = p.evaluate('run')
     assert saved['flags'][0] and saved['picks'][0] == 0

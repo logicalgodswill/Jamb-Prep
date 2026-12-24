@@ -1,5 +1,14 @@
 # JAMB Prep development progress
 
+## English CBT milestone after 37fb849
+
+42 locally accepted topics. The five additions are Mood, tense, aspect and number (31 earlier items), Degree and question tags (45), Word classes (27), Clause and sentence patterns (24), and Ordinary, figurative and idiomatic usage (63). E02-O01 and E02-O04 on p. 2 bring the local total to 125/594, with 285/305 defined skills met. The E02-O04 check combines the existing punctuation ledger with topic-review.csv. The 13 new items are author checks, including plural forms and formal conditional expressions. English E01 reading objectives still need fuller review.
+
+Of 6,717 identities, 2,479 keys are calculated, 1,139 desk reviewed, 202 author checked and 2,897 pending. Reviewed practice contains 2,366 entries plus 55 in separate passage rounds. The optional 180-item pool intersects eligible topics with previously reviewed slots and uses complete ordered passage groups. It uses fewer topics, excludes conversational idiom drills and does not imply independent moderation or representative score prediction. Older runs retain their exact paper. The full bank remains the default.
+
+Revision 9 records answer exceptions and prompt changes, including the formal subjunctive, competing comparative forms, the ambiguous demonstrative tag, overlapping secret-disclosure alternatives and multiple devices in a direct address. See legacy-stems.json, identity.js and topic-review.csv. Grammar conventions follow the distinctions in Cambridge English Grammar Today on question tags, comparison, clauses and wish. Traditional school labels are qualified where modern usage differs. No external sign-off.
+
+Local source, identity, cache, integrity, coverage, browser and recovery tests passed. The browser now samples 1,000 papers per mode and resumes a checked paper offline. Upgrade and failed-install recovery passed from 37fb849. Next are M17 applications, P20 kinetic theory and C17-O26–29.
 ## Sentence interpretation and reviewed passage practice after ae535ed
 
 Hosted science CI 51529686424 passed. E02-O05 (English p. 2) now has evidence for both meaning preservation and implied meaning. The 15 previously fingerprinted sentence items retain their earlier review. Nine more keys were checked against concession, event order, conditional logic, degree and implied judgement. Four new applications on quantifiers, timing, regret and qualified possibility await another review. The CBT sampler separates six families of near-duplicate sentences before filling the nine slots. No historical identities were retired.

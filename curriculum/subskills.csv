@@ -66,23 +66,23 @@ E01-O04.1,E01-O04,1,E01-C05,1,infer intention,review pending
 E01-O04.2,E01-O04,1,E01-C08,1,recognise mood,review pending
 E01-O04.3,E01-O04,1,E01-C08,1,infer attitude,review pending
 E01-O04.4,E01-O04,1,E01-C08,1,separate opinion from evidence,review pending
-E02-O01.1,E02-O01,2,E02-C08,2,ordinary usage,review pending
-E02-O01.2,E02-O01,2,E02-C08,2,figurative usage,review pending
-E02-O01.3,E02-O01,2,E02-C08 E02-C09,2,formal idioms,review pending
+E02-O01.1,E02-O01,2,E02-C08,2,ordinary usage,local rubric met
+E02-O01.2,E02-O01,2,E02-C08,2,figurative usage,local rubric met
+E02-O01.3,E02-O01,2,E02-C08 E02-C09,2,formal idioms,local rubric met
 E02-O02.1,E02-O02,2,E02-C02,2,contextual synonyms,local rubric met
 E02-O02.2,E02-O02,2,E02-C03,2,contextual antonyms,local rubric met
 E02-O03.1,E02-O03,2,E02-C07,2,recognise correct spelling,local rubric met
 E02-O03.2,E02-O03,2,E02-C07,2,correct misspellings,local rubric met
-E02-O04.1,E02-O04,2,E02-C04,2,clause structure,review pending
-E02-O04.2,E02-O04,2,E02-C04,2,sentence patterns,review pending
-E02-O04.3,E02-O04,2,E02-C05,2,word classes and functions,review pending
-E02-O04.4,E02-O04,2,E02-C06,2,mood,review pending
-E02-O04.5,E02-O04,2,E02-C06,2,tense,review pending
-E02-O04.6,E02-O04,2,E02-C06,2,aspect,review pending
-E02-O04.7,E02-O04,2,E02-C06,2,number,review pending
+E02-O04.1,E02-O04,2,E02-C04,2,clause structure,local rubric met
+E02-O04.2,E02-O04,2,E02-C04,2,sentence patterns,local rubric met
+E02-O04.3,E02-O04,2,E02-C05,2,word classes and functions,local rubric met
+E02-O04.4,E02-O04,2,E02-C06,2,mood,local rubric met
+E02-O04.5,E02-O04,2,E02-C06,2,tense,local rubric met
+E02-O04.6,E02-O04,2,E02-C06,2,aspect,local rubric met
+E02-O04.7,E02-O04,2,E02-C06,2,number,local rubric met
 E02-O04.8,E02-O04,2,E02-C06,2,agreement,local rubric met
-E02-O04.9,E02-O04,2,E02-C06,2,degrees of comparison,review pending
-E02-O04.10,E02-O04,2,E02-C06,2,question tags,review pending
+E02-O04.9,E02-O04,2,E02-C06,2,degrees of comparison,local rubric met
+E02-O04.10,E02-O04,2,E02-C06,2,question tags,local rubric met
 E02-O04.11,E02-O04,2,E02-C07,2,punctuation,local rubric met
 E02-O05.1,E02-O05,2,E02-C04,2,preserve meaning in paraphrase,local rubric met
 E02-O05.2,E02-O05,2,E02-C08,2,interpret implied sentence meaning,local rubric met

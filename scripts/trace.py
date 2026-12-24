@@ -198,7 +198,10 @@ for r in read('objectives.csv')+read('general.csv'):
     if key in ('E02-O03','E02-O04'):
         exact=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
         ids=list(dict.fromkeys(exact+([i for i,r in reviews.items() if r['Skill'].startswith(key+'.')] if key=='E02-O04' else [])))
-        status='full reviewed' if key=='E02-O03' else 'partial reviewed'
+        if key=='E02-O04':
+            covered={r['Skill'] for r in reviews.values()} | {skill for skill,_ in desk.values()}
+            assert {s['ID'] for s in read('subskills.csv') if s['Parent']==key} <= covered
+        status='full reviewed'
     if key.startswith('C05-'):
         ids=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
         assert ids

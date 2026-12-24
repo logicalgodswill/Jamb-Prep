@@ -204,7 +204,7 @@ const ENGLISH_ITEMS = [
  ['Concord (agreement)', 'Neither the principal nor the teachers ___ aware of the change.', 'were', ['was', 'is', 'has been'], 'With neither … nor, the verb agrees with the nearer subject, “teachers”, which is plural.'],
  ['Concord (agreement)', 'One of the boys who ___ late was punished.', 'were', ['was', 'is', 'has been'], 'The relative pronoun “who” refers to the plural “boys”, so the verb is plural.'],
  ['Concord (agreement)', 'The furniture in the rooms ___ new.', 'is', ['are', 'were', 'have'], '“Furniture” is an uncountable noun and takes a singular verb.'],
- ['Mood, tense, aspect and number', 'By the time the rescue team arrived, the villagers ___ the flood.', 'had escaped', ['have escaped', 'escape', 'were escaping'], 'The past perfect shows an action completed before another past action (the arrival).'],
+ ['Mood, tense, aspect and number', 'Choose the form showing completed escape before rescue. By the time the rescue team arrived, the villagers ___ the flood.', 'had escaped', ['have escaped', 'escape', 'were escaping'], 'The past perfect shows an action completed before another past action (the arrival).'],
  ['Mood, tense, aspect and number', 'I ___ him since 2019.', 'have known', ['know', 'knew', 'am knowing'], '“Since” with a point in time needs the present perfect; “know” is a stative verb and is not used in the continuous form.'],
  ['Degree and question tags', 'Let’s go home, ___?', 'shall we', ['will we', 'don’t we', 'can’t we'], 'The tag for “Let’s …” is “shall we?”.'],
  ['Degree and question tags', 'She hardly ever visits us, ___?', 'does she', ['doesn’t she', 'hasn’t she', 'is she'], '“Hardly ever” makes the statement negative in meaning, so the tag is positive.'],

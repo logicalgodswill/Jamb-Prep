@@ -428,5 +428,10 @@
   "E02-O05": [
     "04:preserve meaning in paraphrase",
     "08:interpret implied sentence meaning"
+  ],
+  "E02-O01": [
+    "08:ordinary usage",
+    "08:figurative usage",
+    "08+09:formal idioms"
   ]
 }
