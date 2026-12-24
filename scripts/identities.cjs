@@ -203,3 +203,37 @@ for(const [slot,option] of [[4406,0],[4429,3]]){
   }
   assert.equal(decodeRun(save,slots,indexFor(slots)).picks[179-j],option);
 }
+
+for(const [slot,option] of [[412,0],[423,1],[433,0],[452,0]]){
+  if(slot<347||slot>=5526)continue;
+  const r={...run,ids:ids.slice(),picks:run.picks.slice()};
+  const j=61;
+  r.ids[j]=slot-347;
+  r.picks[179-j]=option;
+  const save=encodeRun(r,slots);
+  for(const raw of [{...save,revision:12},{...r,ids:r.ids.map(i=>i+347),bankVersion:'2.6.2'}]){
+    const restored=decodeRun(raw,reversed,indexFor(reversed));
+    assert.equal(restored.picks[179-j],reversed[restored.ids[j]].a);
+  }
+  assert.equal(decodeRun(save,slots,indexFor(slots)).picks[179-j],option);
+}
+
+// Exercise every ratio and unit value supported by the source generator.
+{
+  const make=vm.runInNewContext(fs.readFileSync(root+'/gen-math.js','utf8')+
+    "\nGEN_MATHS['Fractions, decimals, approximations and percentages'][5]");
+  const amount=s=>Number(s.replace(/[₦,]/g,''));
+  let count=0;
+  for(let a=1;a<=5;a++)for(let b=2;b<=6;b++)for(let c=3;c<=7;c++){
+    for(const unit of [200,300,400,500,600,800,1000]){
+      const parts=[a,b,c];
+      const [,key,wrong,explanation]=make({int:()=>parts.shift(),pick:()=>unit});
+      const target=unit*Math.max(a,b,c);
+      assert.equal(amount(key),target);
+      assert.equal(new Set([key,...wrong.slice(0,3)].map(amount)).size,4);
+      assert(explanation.includes('largest share = '+Math.max(a,b,c)+'/'));
+      count++;
+    }
+  }
+  console.log('PASS',count,'largest-share cases');
+}

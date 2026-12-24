@@ -39,6 +39,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='5c79c937a123d36cc55b0ad799effdae84cecf2173802fd00409c1faaa9ef87f'
     prior=page.evaluate('examSlots.slice(0,6694).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='0411f0648540c2408a3e990e4f7b2e51b591f4490a7d2583327acd80fd45da35'
+    prior=page.evaluate('examSlots.slice(0,6713).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='8fd7d6b218ad5f462393624da4c89b1e5c220bcc8e873c97b5163502bccb15f1'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -64,8 +66,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,211,909], Mathematics:[29,370,1798],
-        Physics:[45,451,2707], Chemistry:[30,246,1292]
+        English:[28,211,909], Mathematics:[29,375,1803],
+        Physics:[45,455,2711], Chemistry:[30,252,1298]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -73,7 +75,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1187','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1202','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));

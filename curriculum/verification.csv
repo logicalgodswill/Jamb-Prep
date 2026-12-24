@@ -62,10 +62,10 @@ q89b4a8-k386su,English,"Mood, tense, aspect and number",True,English desk review
 q52bs88-1b3tymi,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 321₅ + 43₅, giving your answer in base five.",414₅
 q1nd16h2-1x2ogw,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 6 × 5 (mod 7).,2
 q19jy0qw-hqqedy,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 110101₂ to a number in base ten.,53
-q1ji4rlb-wtfmr1,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader sold a phone for ₦72,000 at a loss of 10%. Find the cost price.","₦80,000"
-q1e8k91g-gat4g8,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 yield ₦2,880 simple interest in 4 years?",6%
-q13k3m4h-1xs12dt,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦9,600 among A, B and C in the ratio 2 : 3 : 7. How much does C receive?","₦5,600"
-qt1jifu-1ok3nt6,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A VAT of 7.5% is added to a bill of ₦40,000. Find the total amount payable.","₦43,000"
+q1ji4rlb-wtfmr1,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader sold a phone for ₦72,000 at a loss of 10%. Find the cost price.","₦80,000"
+q1e8k91g-gat4g8,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 yield ₦2,880 simple interest in 4 years?",6%
+q13k3m4h-1xs12dt,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦9,600 among A, B and C in the ratio 2 : 3 : 7. How much does C receive?","₦5,600"
+qt1jifu-1ok3nt6,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"A VAT of 7.5% is added to a bill of ₦40,000. Find the total amount payable.","₦43,000"
 q1lmj9vx-1ikwkxp,Mathematics,"Indices, logarithms and surds",True,pending,,"If log₂ x = 5 − log₂ 4, find x.",8
 qdkeg4b-j8bodv,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 6/(√5 − √2).,2(√5 + √2)
 q17tct55-l24tld,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 81 + log₂ 8 − log₁₀ 100.,5
@@ -114,7 +114,7 @@ q1jzvp38-lr2q1i,Physics,Pressure,True,calculated,P12-O05.1,"Find the pressure du
 q1fgij7t-dqke9l,Physics,Liquids at rest,True,calculated,P13-O03.1,A block of density 600 kg/m³ floats in water of density 1000 kg/m³. What fraction of its volume is submerged?,3/5
 q19bqcd-8ezkjr,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A mercury column is 25 mm long at the ice point and 175 mm long at the steam point. Find the temperature when the column is 70 mm long.,30 °C
 q1x9su1p-nbbteb,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod 2 m long expands by 1.2 mm when heated through 50 °C. Find its linear expansivity.,1.2 × 10⁻⁵ K⁻¹
-qyity5f-n9mlbv,Physics,Gas laws,True,pending,,A gas occupies 600 cm³ at 27 °C and 1 atm. Find its volume at 127 °C and the same pressure.,800 cm³
+qyity5f-n9mlbv,Physics,Gas laws,True,calculated,P16-O02.2,A gas occupies 600 cm³ at 27 °C and 1 atm. Find its volume at 127 °C and the same pressure.,800 cm³
 qse5bgn-wo9b79,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water from 20 °C to 60 °C? (c = 4200 J/kg K),8.4 × 10⁴ J
 qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
 qoab9it-r9vip7,Physics,Vapours,True,physics desk review,P19-O04.1,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
@@ -144,9 +144,9 @@ q14oqzcm-10u2ime,Chemistry,Separation of mixtures and purification,True,chemistr
 q1avpy9f-dqs5q7,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",25 g
 q19uu9d-1piiqb7,Chemistry,Chemical combination and the mole,True,pending,,Carbon and oxygen form CO and CO₂. The masses of oxygen that combine with a fixed mass of carbon are in the ratio 1 : 2. This illustrates the law of ___.,multiple proportions
 qg20fdv-1yarlch,Chemistry,Chemical combination and the mole,True,pending,,What volume of oxygen at s.t.p. is needed to burn 2 mol of hydrogen completely? (2H₂ + O₂ → 2H₂O; molar volume = 22.4 dm³),22.4 dm³
-qf8jgca-ocvly0,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"A gas occupies 500 cm³ at 2 atm. At constant temperature, what is its volume at 5 atm?",200 cm³
-q1m8ogom-dquu6a,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, hydrogen (M = 2) diffuses ___ times as fast as oxygen (M = 32).",4
-q1xb676x-1wfg1t9,Chemistry,Kinetic theory of matter and gas laws,True,pending,,How many moles of gas are present in 4.48 dm³ at s.t.p.?,0.2 mol
+qf8jgca-ocvly0,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,"A gas occupies 500 cm³ at 2 atm. At constant temperature, what is its volume at 5 atm?",200 cm³
+q1m8ogom-dquu6a,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, hydrogen (M = 2) diffuses ___ times as fast as oxygen (M = 32).",4
+q1xb676x-1wfg1t9,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,How many moles of gas are present in 4.48 dm³ at s.t.p.?,0.2 mol
 q8zxrwr-g2lhf7,Chemistry,Atomic structure and isotopes,True,chemistry desk review,C04-O04.2,"An element X has the electronic configuration 2, 8, 3. Its ion is ___.",X³⁺
 q5vfhh-1if2j3x,Chemistry,Atomic structure and isotopes,True,calculated,C04-O07.1,Chlorine consists of 75% ³⁵Cl and 25% ³⁷Cl. Calculate its relative atomic mass.,35.5
 q146qd90-15kg9hy,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O12.1,Which property decreases across Period 3 from sodium to chlorine?,atomic radius
@@ -259,8 +259,8 @@ qzpjkz8-1ppbbna,Physics,Temperature and its measurement,True,calculated,P14-O05.
 q12jhr21-10ar249,Physics,Temperature and its measurement,True,physics desk review,P14-O04.1,Which thermometer is suitable for measuring very high temperatures?,optical pyrometer
 q1y96nrw-mxcuko,Physics,Thermal expansion,True,physics desk review,P15-O05.1,Water has its maximum density at ___.,4 °C
 q122nm7u-1yro3vu,Physics,Thermal expansion,True,calculated,P15-O03.1,The area expansivity of a solid is approximately ___ times its linear expansivity.,2
-q11vy873-1hpcf71,Physics,Gas laws,True,pending,,A gas at 300 K and 2 atm is heated at constant volume to 600 K. Find its new pressure.,4 atm
-q10q4yow-1n7g3p0,Physics,Gas laws,True,pending,,Absolute zero of temperature is ___.,−273 °C
+q11vy873-1hpcf71,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 2 atm is heated at constant volume to 600 K. Find its new pressure.,4 atm
+q10q4yow-1n7g3p0,Physics,Gas laws,True,physics desk review,P16-O01.1,Absolute zero of temperature is ___.,−273 °C
 q1phj629-4ergwz,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 2 kg of a substance of specific heat capacity 400 J/kg K.,800 J/K
 qcvmarr-1nt1a2z,Physics,Quantity of heat,True,calculated,P17-O02.1,100 g of water at 80 °C is mixed with 100 g of water at 20 °C. Find the final temperature.,50 °C
 qkfg5lf-jhjlml,Physics,Change of state,True,physics desk review,P18-O03.1,The boiling point of a liquid rises when the pressure on it ___.,increases
@@ -406,66 +406,66 @@ q1tz4s18-3n3j5c,Mathematics,Number bases and modular arithmetic,True,calculated,
 q6p74p1-7aiefh,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.2,Find the value of 8 − 9 (mod 10).,9
 q1obbtqo-jyilk6,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.1,Convert 1507₈ to a number in base ten.,839
 qxub4ux-19serqx,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O02.2,Express 194 in base 3.,21012₃
-q1mtgsf8-oed3x8,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Find 25% of ₦200.,₦50
-q4ykthp-yi1z89,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦50,000 and sells it at a profit of 30%. Find the selling price.","₦65,000"
-q1jhv4ha-1f8q726,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦27,000 at a loss of 50%. Find its cost price.","₦54,000"
-q17g6pfn-1wdas1p,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦5,000 at 8% per annum for 4 years.","₦1,600"
-qeunuaz-yoou5r,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 earn ₦1,440 simple interest in 2 years?",6%
-q18vulqk-uuamdq,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦2,400 in the ratio 2 : 6 : 4. Find the largest share.",₦800
-qhaoz3k-1j4hd8w,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Value added tax of 7.5% is charged on goods costing ₦20,000. Find the VAT.","₦1,500"
-q15rou8j-fde10z,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 5888.5 correct to 2 significant figures.,5900
-q1kt4lt2-1mf5p5m,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A length is measured as 201 cm when the true length is 200 cm. Find the percentage error.,0.5%
-q488lm8-ce23re,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 3/3 + 1/4.,5/4
-qowakwe-b2phzc,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A shop offers a discount of 20% on an item marked ₦8,000. Find the amount a customer pays.","₦6,400"
-q12i7o02-12l9aui,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find 40% of ₦3,600.","₦1,440"
-q46l30a-cxy5y0,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦8,000 and sells it at a profit of 30%. Find the selling price.","₦10,400"
-q93cz3s-fbyj0y,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦72,000 at a loss of 25%. Find its cost price.","₦96,000"
-q1ny95bi-1uuk76,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦15,000 at 6% per annum for 5 years.","₦4,500"
-q35mdpf-ytuahr,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 earn ₦1,920 simple interest in 4 years?",4%
-q172z7ya-18u8wy8,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦4,000 in the ratio 1 : 4 : 3. Find the largest share.","₦1,500"
-qczsh00-aafc5s,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Value added tax of 7.5% is charged on goods costing ₦80,000. Find the VAT.","₦6,000"
-qqwe2p6-dl6cw6,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A length is measured as 42 cm when the true length is 40 cm. Find the percentage error.,5%
-qoduvin-kwc8gp,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 3/5 + 1/2.,11/10
-qufdpoi-1gt3fq,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A shop offers a discount of 25% on an item marked ₦20,000. Find the amount a customer pays.","₦15,000"
-qkkweee-5in1sw,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Find 40% of ₦800.,₦320
-q142iwzc-1fh4v3m,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦5,000 and sells it at a profit of 15%. Find the selling price.","₦5,750"
-q1omld23-xnhbiv,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦63,000 at a loss of 50%. Find its cost price.","₦126,000"
-q13wx8f9-15b3ao5,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦5,000 at 4% per annum for 3 years.",₦600
-q177vawd-mkjwcn,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 earn ₦1,800 simple interest in 3 years?",5%
-q1f15c8o-17ledmg,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦4,800 in the ratio 5 : 4 : 3. Find the largest share.","₦1,200"
-q1md7o71-cnw5kt,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 3418.4 correct to 2 significant figures.,3400
-qlwjnr8-wqcelm,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A length is measured as 27 cm when the true length is 25 cm. Find the percentage error.,8%
-qyi5jyi-yrpxb2,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 2/3 + 2/2.,5/3
-q1dxd8dp-yjhgqd,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Find 35% of ₦800.,₦280
-qfwudxt-1yjk7aj,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦4,000 and sells it at a profit of 5%. Find the selling price.","₦4,200"
-q18wj71h-1vzheq9,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦72,000 at a loss of 20%. Find its cost price.","₦90,000"
-q1gpo7ma-16xzors,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦8,000 at 10% per annum for 4 years.","₦3,200"
-q1po15xo-1m0nc6o,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦5,000 earn ₦1,500 simple interest in 3 years?",10%
-qtv5gpx-5s06xf,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦10,400 in the ratio 4 : 3 : 6. Find the largest share.","₦4,800"
-qv1hp5e-1sfbb1s,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Value added tax of 7.5% is charged on goods costing ₦60,000. Find the VAT.","₦4,500"
-q1ksim2x-1imgzeh,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 6526.5 correct to 3 significant figures.,6530
-qmzez8k-17l2x8a,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 4/3 + 2/4.,11/6
-q15qxacq-11y68ky,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A shop offers a discount of 40% on an item marked ₦4,000. Find the amount a customer pays.","₦2,400"
-q1e1i7so-1ije8jg,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find 75% of ₦5,000.","₦3,750"
-qc6vm5y-i2oi0y,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦12,000 and sells it at a profit of 10%. Find the selling price.","₦13,200"
-qyyeql8-1h2z4l0,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦18,000 at a loss of 25%. Find its cost price.","₦24,000"
-q1oi7fxz-14v5ddj,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦20,000 at 8% per annum for 5 years.","₦8,000"
-qd6gaz0-qgnsss,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 earn ₦1,200 simple interest in 2 years?",5%
-qhjue1h-qztdz3,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦4,500 in the ratio 4 : 6 : 5. Find the largest share.","₦1,500"
-qfw7ab0-bxguts,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Value added tax of 7.5% is charged on goods costing ₦120,000. Find the VAT.","₦9,000"
-qbebzpk-5rp0,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A length is measured as 22 cm when the true length is 20 cm. Find the percentage error.,10%
-q1e4ffe0-s9o7fw,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 3/3 + 2/6.,4/3
-qczl7ey-1edpjzy,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A shop offers a discount of 10% on an item marked ₦8,000. Find the amount a customer pays.","₦7,200"
-q16qmytx-kvupr,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find 60% of ₦2,000.","₦1,200"
-q1g826rs-1xxu85k,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader buys an item for ₦12,000 and sells it at a profit of 15%. Find the selling price.","₦13,800"
-qkf7sal-10xfoph,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article sold for ₦18,000 at a loss of 10%. Find its cost price.","₦20,000"
-quqgtp9-1m5eie1,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦12,000 at 5% per annum for 4 years.","₦2,400"
-q4k7ao9-15ospu3,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"At what rate per annum will ₦12,000 earn ₦2,880 simple interest in 3 years?",8%
-q4jm8i-1vjwz0s,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦3,900 in the ratio 5 : 2 : 6. Find the largest share.","₦1,800"
-q1eix4l2-kk0vao,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Value added tax of 7.5% is charged on goods costing ₦100,000. Find the VAT.","₦7,500"
-qmn66hz-1rkfpb9,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 9584.7 correct to 2 significant figures.,9600
-q1dmqw6k-hut3je,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A length is measured as 54 cm when the true length is 50 cm. Find the percentage error.,8%
-q6e51n0-1uk9ada,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 2/7 + 3/6.,11/14
+q1mtgsf8-oed3x8,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,Find 25% of ₦200.,₦50
+q4ykthp-yi1z89,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader buys an item for ₦50,000 and sells it at a profit of 30%. Find the selling price.","₦65,000"
+q1jhv4ha-1f8q726,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article sold for ₦27,000 at a loss of 50%. Find its cost price.","₦54,000"
+q17g6pfn-1wdas1p,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦5,000 at 8% per annum for 4 years.","₦1,600"
+qeunuaz-yoou5r,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 earn ₦1,440 simple interest in 2 years?",6%
+q18vulqk-uuamdq,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦2,400 in the ratio 2 : 6 : 4. How much is the largest share?","₦1,200"
+qhaoz3k-1j4hd8w,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"Value added tax of 7.5% is charged on goods costing ₦20,000. Find the VAT.","₦1,500"
+q15rou8j-fde10z,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.1,Express 5888.5 correct to 2 significant figures.,5900
+q1kt4lt2-1mf5p5m,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,A length is measured as 201 cm when the true length is 200 cm. Find the percentage error.,0.5%
+q488lm8-ce23re,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 3/3 + 1/4.,5/4
+qowakwe-b2phzc,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A shop offers a discount of 20% on an item marked ₦8,000. Find the amount a customer pays.","₦6,400"
+q12i7o02-12l9aui,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"Find 40% of ₦3,600.","₦1,440"
+q46l30a-cxy5y0,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader buys an item for ₦8,000 and sells it at a profit of 30%. Find the selling price.","₦10,400"
+q93cz3s-fbyj0y,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article sold for ₦72,000 at a loss of 25%. Find its cost price.","₦96,000"
+q1ny95bi-1uuk76,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦15,000 at 6% per annum for 5 years.","₦4,500"
+q35mdpf-ytuahr,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 earn ₦1,920 simple interest in 4 years?",4%
+q172z7ya-18u8wy8,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦4,000 in the ratio 1 : 4 : 3. How much is the largest share?","₦2,000"
+qczsh00-aafc5s,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"Value added tax of 7.5% is charged on goods costing ₦80,000. Find the VAT.","₦6,000"
+qqwe2p6-dl6cw6,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,A length is measured as 42 cm when the true length is 40 cm. Find the percentage error.,5%
+qoduvin-kwc8gp,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 3/5 + 1/2.,11/10
+qufdpoi-1gt3fq,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A shop offers a discount of 25% on an item marked ₦20,000. Find the amount a customer pays.","₦15,000"
+qkkweee-5in1sw,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,Find 40% of ₦800.,₦320
+q142iwzc-1fh4v3m,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader buys an item for ₦5,000 and sells it at a profit of 15%. Find the selling price.","₦5,750"
+q1omld23-xnhbiv,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article sold for ₦63,000 at a loss of 50%. Find its cost price.","₦126,000"
+q13wx8f9-15b3ao5,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦5,000 at 4% per annum for 3 years.",₦600
+q177vawd-mkjwcn,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 earn ₦1,800 simple interest in 3 years?",5%
+q1f15c8o-17ledmg,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦4,800 in the ratio 5 : 4 : 3. How much is the largest share?","₦2,000"
+q1md7o71-cnw5kt,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.1,Express 3418.4 correct to 2 significant figures.,3400
+qlwjnr8-wqcelm,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,A length is measured as 27 cm when the true length is 25 cm. Find the percentage error.,8%
+qyi5jyi-yrpxb2,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 2/3 + 2/2.,5/3
+q1dxd8dp-yjhgqd,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,Find 35% of ₦800.,₦280
+qfwudxt-1yjk7aj,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader buys an item for ₦4,000 and sells it at a profit of 5%. Find the selling price.","₦4,200"
+q18wj71h-1vzheq9,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article sold for ₦72,000 at a loss of 20%. Find its cost price.","₦90,000"
+q1gpo7ma-16xzors,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦8,000 at 10% per annum for 4 years.","₦3,200"
+q1po15xo-1m0nc6o,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦5,000 earn ₦1,500 simple interest in 3 years?",10%
+qtv5gpx-5s06xf,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦10,400 in the ratio 4 : 3 : 6. How much is the largest share?","₦4,800"
+qv1hp5e-1sfbb1s,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"Value added tax of 7.5% is charged on goods costing ₦60,000. Find the VAT.","₦4,500"
+q1ksim2x-1imgzeh,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.1,Express 6526.5 correct to 3 significant figures.,6530
+qmzez8k-17l2x8a,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 4/3 + 2/4.,11/6
+q15qxacq-11y68ky,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A shop offers a discount of 40% on an item marked ₦4,000. Find the amount a customer pays.","₦2,400"
+q1e1i7so-1ije8jg,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"Find 75% of ₦5,000.","₦3,750"
+qc6vm5y-i2oi0y,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader buys an item for ₦12,000 and sells it at a profit of 10%. Find the selling price.","₦13,200"
+qyyeql8-1h2z4l0,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article sold for ₦18,000 at a loss of 25%. Find its cost price.","₦24,000"
+q1oi7fxz-14v5ddj,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦20,000 at 8% per annum for 5 years.","₦8,000"
+qd6gaz0-qgnsss,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 earn ₦1,200 simple interest in 2 years?",5%
+qhjue1h-qztdz3,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦4,500 in the ratio 4 : 6 : 5. How much is the largest share?","₦1,800"
+qfw7ab0-bxguts,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"Value added tax of 7.5% is charged on goods costing ₦120,000. Find the VAT.","₦9,000"
+qbebzpk-5rp0,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,A length is measured as 22 cm when the true length is 20 cm. Find the percentage error.,10%
+q1e4ffe0-s9o7fw,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 3/3 + 2/6.,4/3
+qczl7ey-1edpjzy,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A shop offers a discount of 10% on an item marked ₦8,000. Find the amount a customer pays.","₦7,200"
+q16qmytx-kvupr,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"Find 60% of ₦2,000.","₦1,200"
+q1g826rs-1xxu85k,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader buys an item for ₦12,000 and sells it at a profit of 15%. Find the selling price.","₦13,800"
+qkf7sal-10xfoph,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article sold for ₦18,000 at a loss of 10%. Find its cost price.","₦20,000"
+quqgtp9-1m5eie1,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦12,000 at 5% per annum for 4 years.","₦2,400"
+q4k7ao9-15ospu3,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 earn ₦2,880 simple interest in 3 years?",8%
+q4jm8i-1vjwz0s,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦3,900 in the ratio 5 : 2 : 6. How much is the largest share?","₦1,800"
+q1eix4l2-kk0vao,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"Value added tax of 7.5% is charged on goods costing ₦100,000. Find the VAT.","₦7,500"
+qmn66hz-1rkfpb9,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.1,Express 9584.7 correct to 2 significant figures.,9600
+q1dmqw6k-hut3je,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,A length is measured as 54 cm when the true length is 50 cm. Find the percentage error.,8%
+q6e51n0-1uk9ada,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 2/7 + 3/6.,11/14
 qd42sow-6y4h1y,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^7 × x^8) ÷ x^6.,x^9
 q1qrrql8-bah91m,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 5^(x + 1) = 125.,x = 2
 q18ebdw2-1xzw8zy,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 10 of 100000.,5
@@ -2506,66 +2506,66 @@ q1uomxe2-1gw6rv2,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod
 q1fogp7g-1fpsm84,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,1.2 mm
 q85whnf-si4xrt,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,2.4 mm
 qg9m6d6-369hw2,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.24 mm
-qttthn8-sgxxjm,Physics,Gas laws,True,calculated,"rule 2507, 6 atm",A gas at 400 K and 4 atm is heated at constant volume to 600 K. Find the new pressure.,6 atm
-q4pync6-szuwtk,Physics,Gas laws,True,pending,,How many litres does 3 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),67.2 dm³
-qu5sidt-1myirjb,Physics,Gas laws,True,calculated,"rule 2509, 4 atm","A gas has P₁ = 2 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",4 atm
-qlt1b61-12gm05h,Physics,Gas laws,True,pending,,"Boyle’s law states that, for a fixed mass of gas at constant temperature, ___.",the pressure is inversely proportional to the volume
-qb3qeni-1d362xu,Physics,Gas laws,True,calculated,"rule 2511, 480 cm³","A gas occupies 600 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 5 atm?",480 cm³
-q17zulpu-8bp5ug,Physics,Gas laws,True,calculated,"rule 2512, 1200 cm³","A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C.",1200 cm³
-q1d4voen-j0td1t,Physics,Gas laws,True,calculated,"rule 2507, 12 atm",A gas at 300 K and 4 atm is heated at constant volume to 900 K. Find the new pressure.,12 atm
-q1fo2bxj-1vbtyvv,Physics,Gas laws,True,pending,,How many litres does 4 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),89.6 dm³
-q3jk2bt-168qwib,Physics,Gas laws,True,calculated,"rule 2509, 8 atm","A gas has P₁ = 2 atm, V₁ = 6 L and T₁ = 300 K. Find P₂ when V₂ = 3 L and T₂ = 600 K.",8 atm
-qlm08w8-1q0ra98,Physics,Gas laws,True,calculated,"rule 2511, 40 cm³","A gas occupies 100 cm³ at a pressure of 2 atm. At constant temperature, what is its volume at 5 atm?",40 cm³
-q1636hci-ohrtzk,Physics,Gas laws,True,calculated,"rule 2512, 1600 cm³","A gas occupies 1200 cm³ at 27 °C. At constant pressure, find its volume at 127 °C.",1600 cm³
-q1xw2cdf-1rj2ld1,Physics,Gas laws,True,calculated,"rule 2507, 6 atm",A gas at 300 K and 2 atm is heated at constant volume to 900 K. Find the new pressure.,6 atm
-qa31jdy-xw1abw,Physics,Gas laws,True,calculated,"rule 2511, 100 cm³","A gas occupies 200 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 8 atm?",100 cm³
-qmbu7b1-1gnc51l,Physics,Gas laws,True,calculated,"rule 2512, 700 cm³","A gas occupies 600 cm³ at 327 °C. At constant pressure, find its volume at 427 °C.",700 cm³
-q1kgy70w-3rl7qy,Physics,Gas laws,True,calculated,"rule 2507, 1.5 atm",A gas at 250 K and 1 atm is heated at constant volume to 375 K. Find the new pressure.,1.5 atm
-q1r5cbrg-191e6ni,Physics,Gas laws,True,pending,,How many litres does 2 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),44.8 dm³
-q1wbmggy-9krmlg,Physics,Gas laws,True,calculated,"rule 2509, 12 atm","A gas has P₁ = 2 atm, V₁ = 6 L and T₁ = 300 K. Find P₂ when V₂ = 2 L and T₂ = 600 K.",12 atm
-q2csz64-7816yk,Physics,Gas laws,True,calculated,"rule 2511, 75 cm³","A gas occupies 100 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 4 atm?",75 cm³
-qsz5yoe-f2esbi,Physics,Gas laws,True,calculated,"rule 2507, 1.5 atm",A gas at 300 K and 1 atm is heated at constant volume to 450 K. Find the new pressure.,1.5 atm
-q1o1nz24-u05tec,Physics,Gas laws,True,calculated,"rule 2509, 3 atm","A gas has P₁ = 1 atm, V₁ = 6 L and T₁ = 400 K. Find P₂ when V₂ = 4 L and T₂ = 800 K.",3 atm
-q4woxcj-igejlz,Physics,Gas laws,True,calculated,"rule 2511, 75 cm³","A gas occupies 600 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 8 atm?",75 cm³
-qbxst5l-usla01,Physics,Gas laws,True,calculated,"rule 2512, 250 cm³","A gas occupies 300 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",250 cm³
-q1wflirm-mbbs18,Physics,Gas laws,True,calculated,"rule 2507, 9 atm",A gas at 300 K and 3 atm is heated at constant volume to 900 K. Find the new pressure.,9 atm
-q11exafg-1s6rbeu,Physics,Gas laws,True,calculated,"rule 2511, 400 cm³","A gas occupies 600 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 6 atm?",400 cm³
-qutwe0x-vbgrfv,Physics,Gas laws,True,calculated,"rule 2507, 3 atm",A gas at 400 K and 1 atm is heated at constant volume to 1200 K. Find the new pressure.,3 atm
-q11o7tww-1mn4z06,Physics,Gas laws,True,pending,,How many litres does 0.5 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),11.2 dm³
-q3c9ytq-ptnzm,Physics,Gas laws,True,calculated,"rule 2509, 12 atm","A gas has P₁ = 3 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 2 L and T₂ = 600 K.",12 atm
-qfyed8b-16u066b,Physics,Gas laws,True,calculated,"rule 2511, 25 cm³","A gas occupies 100 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 4 atm?",25 cm³
-q11yr73-1v3regj,Physics,Gas laws,True,calculated,"rule 2512, 1400 cm³","A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 427 °C.",1400 cm³
-q1797e4q-1n4eyce,Physics,Gas laws,True,calculated,"rule 2507, 6 atm",A gas at 300 K and 3 atm is heated at constant volume to 600 K. Find the new pressure.,6 atm
-q1wergzf-1bpdfq5,Physics,Gas laws,True,calculated,"rule 2509, 3 atm","A gas has P₁ = 1 atm, V₁ = 6 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",3 atm
-qoufwjy-1qcuf20,Physics,Gas laws,True,calculated,"rule 2511, 25 cm³","A gas occupies 200 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 8 atm?",25 cm³
-q1efxedm-1yo9nqy,Physics,Gas laws,True,calculated,"rule 2507, 4 atm",A gas at 250 K and 2 atm is heated at constant volume to 500 K. Find the new pressure.,4 atm
-qv9s2ce-46hzmq,Physics,Gas laws,True,calculated,"rule 2509, 2 atm","A gas has P₁ = 1 atm, V₁ = 4 L and T₁ = 400 K. Find P₂ when V₂ = 4 L and T₂ = 800 K.",2 atm
-q1w8jy2q-tcjhys,Physics,Gas laws,True,calculated,"rule 2511, 150 cm³","A gas occupies 600 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 4 atm?",150 cm³
-q10kgchs-k3yg94,Physics,Gas laws,True,calculated,"rule 2507, 8 atm",A gas at 300 K and 4 atm is heated at constant volume to 600 K. Find the new pressure.,8 atm
-q1b482z7-1mxl1n9,Physics,Gas laws,True,calculated,"rule 2509, 6 atm","A gas has P₁ = 3 atm, V₁ = 4 L and T₁ = 400 K. Find P₂ when V₂ = 4 L and T₂ = 800 K.",6 atm
-qtbzq9u-1vpf1wm,Physics,Gas laws,True,calculated,"rule 2511, 200 cm³","A gas occupies 100 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 2 atm?",200 cm³
-q1q3yale-1o0jdcq,Physics,Gas laws,True,calculated,"rule 2512, 1800 cm³","A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 327 °C.",1800 cm³
-q7ff617-ynesvt,Physics,Gas laws,True,calculated,"rule 2507, 4.5 atm",A gas at 300 K and 3 atm is heated at constant volume to 450 K. Find the new pressure.,4.5 atm
-qkftlx7-uw2ks7,Physics,Gas laws,True,calculated,"rule 2511, 300 cm³","A gas occupies 600 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 2 atm?",300 cm³
-q1rfshtl-imjusl,Physics,Gas laws,True,calculated,"rule 2512, 1200 cm³","A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 127 °C.",1200 cm³
-q16y08m9-1wezg0h,Physics,Gas laws,True,calculated,"rule 2507, 6 atm",A gas at 200 K and 4 atm is heated at constant volume to 300 K. Find the new pressure.,6 atm
-qp7vjyt-1uhi1cf,Physics,Gas laws,True,calculated,"rule 2511, 120 cm³","A gas occupies 200 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 5 atm?",120 cm³
-q1tpl8gt-riue2j,Physics,Gas laws,True,calculated,"rule 2512, 1125 cm³","A gas occupies 900 cm³ at 127 °C. At constant pressure, find its volume at 227 °C.",1125 cm³
-qw8ywgm-en5yi2,Physics,Gas laws,True,calculated,"rule 2507, 6 atm",A gas at 250 K and 2 atm is heated at constant volume to 750 K. Find the new pressure.,6 atm
-q1d6uijo-f8gevw,Physics,Gas laws,True,calculated,"rule 2509, 6 atm","A gas has P₁ = 3 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",6 atm
-qilgs86-i0u7q6,Physics,Gas laws,True,calculated,"rule 2511, 150 cm³","A gas occupies 600 cm³ at a pressure of 2 atm. At constant temperature, what is its volume at 8 atm?",150 cm³
-q1h6kv0l-244ssd,Physics,Gas laws,True,calculated,"rule 2512, 800 cm³","A gas occupies 300 cm³ at 27 °C. At constant pressure, find its volume at 527 °C.",800 cm³
-qjm4j5u-pknqis,Physics,Gas laws,True,calculated,"rule 2509, 18 atm","A gas has P₁ = 3 atm, V₁ = 6 L and T₁ = 400 K. Find P₂ when V₂ = 2 L and T₂ = 800 K.",18 atm
-q1erou96-1moyelm,Physics,Gas laws,True,calculated,"rule 2511, 400 cm³","A gas occupies 200 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 2 atm?",400 cm³
-qjal4vq-m2t0li,Physics,Gas laws,True,calculated,"rule 2512, 1600 cm³","A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 527 °C.",1600 cm³
-q1vm3xut-1p3yjv3,Physics,Gas laws,True,pending,,How many litres does 1 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),22.4 dm³
-q1219wup-4nn8fh,Physics,Gas laws,True,calculated,"rule 2509, 12 atm","A gas has P₁ = 2 atm, V₁ = 6 L and T₁ = 400 K. Find P₂ when V₂ = 2 L and T₂ = 800 K.",12 atm
-q1g54vmh-1hpekmx,Physics,Gas laws,True,calculated,"rule 2511, 50 cm³","A gas occupies 200 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 4 atm?",50 cm³
-q11v7yf8-4dcet8,Physics,Gas laws,True,calculated,"rule 2512, 720 cm³","A gas occupies 900 cm³ at 227 °C. At constant pressure, find its volume at 127 °C.",720 cm³
-q1eqyl1y-7gyrbc,Physics,Gas laws,True,calculated,"rule 2507, 2 atm",A gas at 300 K and 1 atm is heated at constant volume to 600 K. Find the new pressure.,2 atm
-q1q2ix16-1lxbr5a,Physics,Gas laws,True,calculated,"rule 2511, 180 cm³","A gas occupies 300 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 5 atm?",180 cm³
-q1r7n80k-j0ihj8,Physics,Gas laws,True,calculated,"rule 2512, 1000 cm³","A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",1000 cm³
-q1ted8w4-1sxev74,Physics,Gas laws,True,calculated,"rule 2509, 3 atm","A gas has P₁ = 3 atm, V₁ = 2 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",3 atm
+qttthn8-sgxxjm,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 400 K and 4 atm is heated at constant volume to 600 K. Find the new pressure.,6 atm
+q4pync6-szuwtk,Physics,Gas laws,True,calculated,P16-O02.5,How many litres does 3 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),67.2 dm³
+qu5sidt-1myirjb,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 2 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",4 atm
+qlt1b61-12gm05h,Physics,Gas laws,True,physics desk review,P16-O01.1,"Boyle’s law states that, for a fixed mass of gas at constant temperature, ___.",the pressure is inversely proportional to the volume
+qb3qeni-1d362xu,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 600 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 5 atm?",480 cm³
+q17zulpu-8bp5ug,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C.",1200 cm³
+q1d4voen-j0td1t,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 4 atm is heated at constant volume to 900 K. Find the new pressure.,12 atm
+q1fo2bxj-1vbtyvv,Physics,Gas laws,True,calculated,P16-O02.5,How many litres does 4 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),89.6 dm³
+q3jk2bt-168qwib,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 2 atm, V₁ = 6 L and T₁ = 300 K. Find P₂ when V₂ = 3 L and T₂ = 600 K.",8 atm
+qlm08w8-1q0ra98,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 100 cm³ at a pressure of 2 atm. At constant temperature, what is its volume at 5 atm?",40 cm³
+q1636hci-ohrtzk,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 27 °C. At constant pressure, find its volume at 127 °C.",1600 cm³
+q1xw2cdf-1rj2ld1,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 2 atm is heated at constant volume to 900 K. Find the new pressure.,6 atm
+qa31jdy-xw1abw,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 200 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 8 atm?",100 cm³
+qmbu7b1-1gnc51l,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 600 cm³ at 327 °C. At constant pressure, find its volume at 427 °C.",700 cm³
+q1kgy70w-3rl7qy,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 250 K and 1 atm is heated at constant volume to 375 K. Find the new pressure.,1.5 atm
+q1r5cbrg-191e6ni,Physics,Gas laws,True,calculated,P16-O02.5,How many litres does 2 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),44.8 dm³
+q1wbmggy-9krmlg,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 2 atm, V₁ = 6 L and T₁ = 300 K. Find P₂ when V₂ = 2 L and T₂ = 600 K.",12 atm
+q2csz64-7816yk,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 100 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 4 atm?",75 cm³
+qsz5yoe-f2esbi,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 1 atm is heated at constant volume to 450 K. Find the new pressure.,1.5 atm
+q1o1nz24-u05tec,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 1 atm, V₁ = 6 L and T₁ = 400 K. Find P₂ when V₂ = 4 L and T₂ = 800 K.",3 atm
+q4woxcj-igejlz,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 600 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 8 atm?",75 cm³
+qbxst5l-usla01,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 300 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",250 cm³
+q1wflirm-mbbs18,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 3 atm is heated at constant volume to 900 K. Find the new pressure.,9 atm
+q11exafg-1s6rbeu,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 600 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 6 atm?",400 cm³
+qutwe0x-vbgrfv,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 400 K and 1 atm is heated at constant volume to 1200 K. Find the new pressure.,3 atm
+q11o7tww-1mn4z06,Physics,Gas laws,True,calculated,P16-O02.5,How many litres does 0.5 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),11.2 dm³
+q3c9ytq-ptnzm,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 3 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 2 L and T₂ = 600 K.",12 atm
+qfyed8b-16u066b,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 100 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 4 atm?",25 cm³
+q11yr73-1v3regj,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 427 °C.",1400 cm³
+q1797e4q-1n4eyce,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 3 atm is heated at constant volume to 600 K. Find the new pressure.,6 atm
+q1wergzf-1bpdfq5,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 1 atm, V₁ = 6 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",3 atm
+qoufwjy-1qcuf20,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 200 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 8 atm?",25 cm³
+q1efxedm-1yo9nqy,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 250 K and 2 atm is heated at constant volume to 500 K. Find the new pressure.,4 atm
+qv9s2ce-46hzmq,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 1 atm, V₁ = 4 L and T₁ = 400 K. Find P₂ when V₂ = 4 L and T₂ = 800 K.",2 atm
+q1w8jy2q-tcjhys,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 600 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 4 atm?",150 cm³
+q10kgchs-k3yg94,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 4 atm is heated at constant volume to 600 K. Find the new pressure.,8 atm
+q1b482z7-1mxl1n9,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 3 atm, V₁ = 4 L and T₁ = 400 K. Find P₂ when V₂ = 4 L and T₂ = 800 K.",6 atm
+qtbzq9u-1vpf1wm,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 100 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 2 atm?",200 cm³
+q1q3yale-1o0jdcq,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 327 °C.",1800 cm³
+q7ff617-ynesvt,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 3 atm is heated at constant volume to 450 K. Find the new pressure.,4.5 atm
+qkftlx7-uw2ks7,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 600 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 2 atm?",300 cm³
+q1rfshtl-imjusl,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 127 °C.",1200 cm³
+q16y08m9-1wezg0h,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 200 K and 4 atm is heated at constant volume to 300 K. Find the new pressure.,6 atm
+qp7vjyt-1uhi1cf,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 200 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 5 atm?",120 cm³
+q1tpl8gt-riue2j,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 127 °C. At constant pressure, find its volume at 227 °C.",1125 cm³
+qw8ywgm-en5yi2,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 250 K and 2 atm is heated at constant volume to 750 K. Find the new pressure.,6 atm
+q1d6uijo-f8gevw,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 3 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",6 atm
+qilgs86-i0u7q6,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 600 cm³ at a pressure of 2 atm. At constant temperature, what is its volume at 8 atm?",150 cm³
+q1h6kv0l-244ssd,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 300 cm³ at 27 °C. At constant pressure, find its volume at 527 °C.",800 cm³
+qjm4j5u-pknqis,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 3 atm, V₁ = 6 L and T₁ = 400 K. Find P₂ when V₂ = 2 L and T₂ = 800 K.",18 atm
+q1erou96-1moyelm,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 200 cm³ at a pressure of 4 atm. At constant temperature, what is its volume at 2 atm?",400 cm³
+qjal4vq-m2t0li,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 527 °C.",1600 cm³
+q1vm3xut-1p3yjv3,Physics,Gas laws,True,calculated,P16-O02.5,How many litres does 1 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),22.4 dm³
+q1219wup-4nn8fh,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 2 atm, V₁ = 6 L and T₁ = 400 K. Find P₂ when V₂ = 2 L and T₂ = 800 K.",12 atm
+q1g54vmh-1hpekmx,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 200 cm³ at a pressure of 1 atm. At constant temperature, what is its volume at 4 atm?",50 cm³
+q11v7yf8-4dcet8,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 227 °C. At constant pressure, find its volume at 127 °C.",720 cm³
+q1eqyl1y-7gyrbc,Physics,Gas laws,True,calculated,P16-O02.3,A gas at 300 K and 1 atm is heated at constant volume to 600 K. Find the new pressure.,2 atm
+q1q2ix16-1lxbr5a,Physics,Gas laws,True,calculated,P16-O02.1,"A gas occupies 300 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 5 atm?",180 cm³
+q1r7n80k-j0ihj8,Physics,Gas laws,True,calculated,P16-O02.2,"Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",1000 cm³
+q1ted8w4-1sxev74,Physics,Gas laws,True,calculated,P16-O02.4,"A gas has P₁ = 3 atm, V₁ = 2 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",3 atm
 q1c4oopw-qq1w2w,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 2 kg of water by 20 °C? (c = 4200 J/kg K),168000 J
 q1789ht-dvbmmv,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,9000 J
 q16ysss2-1iqb31c,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 20 °C and 100 °C are mixed. Find the final temperature.,60 °C
@@ -3972,66 +3972,66 @@ q6yof51-1c9gqy5,Chemistry,Chemical combination and the mole,True,pending,,"How m
 qv47uk5-yzfyzj,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 3 mol of FeSO₄. (Fe = 56, S = 32, O = 16)",456 g
 qykuntb-oiwpax,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of K₂CO₃. (K = 39, C = 12, O = 16)",138
 q16rghtu-dh5tb4,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 24 g of the metal and 16 g of oxygen. Find its empirical formula. (Mg = 24, O = 16)",MgO
-qkocpzh-1qf70j,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 4 dm³ at 2 atm. What is its volume at 8 atm at constant temperature?,1 dm³
-qzf06yr-14orb3r,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 2 atm and 400 K occupies 4 dm³. Find its volume at 2 atm and 800 K.,8 dm³
-q5ky8ad-11q225l,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, a gas of molar mass 64 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.71
-qntytod-1dag56b,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 20 s. The same volume of gas X takes 80 s. Find the molar mass of X.,512 g/mol
-q5xlvdg-kkqrdc,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the density of a gas of molar mass 32 g/mol at s.t.p. (molar volume = 22.4 dm³),1.43 g/dm³
-qgfxdog-5w9kdq,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The vapour density of a gas is 1. Find its relative molecular mass.,2
-qlhl568-1ccneps,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 1000 mmHg. Gas A forms 50% of the mixture by moles. Find the partial pressure of A.,500 mmHg
-qjhnvi2-tlo3d8,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the volume of 1 mol of an ideal gas at 300 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),24.6 dm³
-q1sn2fwv-azpe8z,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Which of the following gases has the greatest rate of diffusion at the same temperature?,hydrogen
-qhde4ro-pxrtp0,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The pressure of a gas increases when its temperature rises at constant volume because the molecules ___.,collide with the walls more frequently and with greater force
-q1ji86n5-1fc4fmb,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Brownian motion is evidence for ___.,the random motion of particles
-q1srx0l3-rf3x9t,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 12 dm³ at 2 atm. What is its volume at 6 atm at constant temperature?,4 dm³
-q1is0jau-b9enao,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, a gas of molar mass 2 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",4
-qvyflzi-151k09o,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 30 s. The same volume of gas X takes 60 s. Find the molar mass of X.,128 g/mol
-q1dkgetn-1qb9y1h,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the density of a gas of molar mass 64 g/mol at s.t.p. (molar volume = 22.4 dm³),2.86 g/dm³
-q9v37u0-qw6cdq,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The vapour density of a gas is 35.5. Find its relative molecular mass.,71
-qgwdzhq-25fsim,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 100 mmHg. Gas A forms 60% of the mixture by moles. Find the partial pressure of A.,60 mmHg
-qdnjdyi-1eos5dk,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 2 dm³ at 1 atm. What is its volume at 4 atm at constant temperature?,0.5 dm³
-q1hz035m-jnvs9e,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 1 atm and 300 K occupies 4 dm³. Find its volume at 2 atm and 546 K.,3.64 dm³
-q198qjm8-1eawok4,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, a gas of molar mass 44 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.85
-q1mevpky-2x2896,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 40 s. The same volume of gas X takes 160 s. Find the molar mass of X.,512 g/mol
-qr5k6hf-1l1m3y7,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the density of a gas of molar mass 2 g/mol at s.t.p. (molar volume = 22.4 dm³),0.09 g/dm³
-q1lt6js9-xtxdjl,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The vapour density of a gas is 14. Find its relative molecular mass.,28
-qnfle48-1xyuv3o,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 1000 mmHg. Gas A forms 25% of the mixture by moles. Find the partial pressure of A.,250 mmHg
-qy06kw7-ntasuf,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the volume of 1 mol of an ideal gas at 400 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),32.8 dm³
-q10rhcfg-1x6octc,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 4 dm³ at 3 atm. What is its volume at 4 atm at constant temperature?,3 dm³
-q1p2r6yv-hnm0kd,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 1 atm and 300 K occupies 6 dm³. Find its volume at 4 atm and 546 K.,2.73 dm³
-q8f9ce1-zpxit,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, a gas of molar mass 28 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",1.07
-qjjg36w-vmbre0,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 40 s. The same volume of gas X takes 120 s. Find the molar mass of X.,288 g/mol
-qcjocft-ke85b3,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the density of a gas of molar mass 28 g/mol at s.t.p. (molar volume = 22.4 dm³),1.25 g/dm³
-q1vifba3-gnj13z,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The vapour density of a gas is 16. Find its relative molecular mass.,32
-qekga9y-1p4rdse,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 100 mmHg. Gas A forms 40% of the mixture by moles. Find the partial pressure of A.,40 mmHg
-q1qewmax-o09kir,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the volume of 2 mol of an ideal gas at 300 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),49.2 dm³
-q87110b-14z88b,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 12 dm³ at 2 atm. What is its volume at 4 atm at constant temperature?,6 dm³
-qmp7m7m-11x7222,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 150 cm³ at 27 °C. Find its volume at 327 °C and constant pressure.,300 cm³
-qh5qnvv-1ndgzf7,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 1 atm and 273 K occupies 6 dm³. Find its volume at 4 atm and 546 K.,3 dm³
-qmwp0iu-xf9xfc,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, a gas of molar mass 71 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.67
-q1js5mqc-1x9xsbi,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 1000 mmHg. Gas A forms 20% of the mixture by moles. Find the partial pressure of A.,200 mmHg
-q11pm2q6-pa0paa,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 4 dm³ at 2 atm. What is its volume at 4 atm at constant temperature?,2 dm³
-qcjrwpz-mw11jl,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 600 cm³ at 27 °C. Find its volume at 127 °C and constant pressure.,800 cm³
-qikg8v7-uzvwrb,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 1 atm and 300 K occupies 6 dm³. Find its volume at 4 atm and 600 K.,3 dm³
-qw1fa2q-17y3v70,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"Under the same conditions, a gas of molar mass 16 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",1.41
-q1cvcm1r-1xzeo9h,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 30 s. The same volume of gas X takes 90 s. Find the molar mass of X.,288 g/mol
-q1t2lnjf-1gca82x,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the density of a gas of molar mass 16 g/mol at s.t.p. (molar volume = 22.4 dm³),0.71 g/dm³
-q1ba5j13-adggjr,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 760 mmHg. Gas A forms 60% of the mixture by moles. Find the partial pressure of A.,456 mmHg
-q3eo17a-91144s,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the volume of 0.5 mol of an ideal gas at 400 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),16.4 dm³
-q1h6v0u0-pj8onc,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 2 dm³ at 2 atm. What is its volume at 4 atm at constant temperature?,1 dm³
-q100oddl-1u4kj3d,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Find the density of a gas of molar mass 71 g/mol at s.t.p. (molar volume = 22.4 dm³),3.17 g/dm³
-q1yr05hi-13r4hna,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 760 mmHg. Gas A forms 75% of the mixture by moles. Find the partial pressure of A.,570 mmHg
-qsaswi8-cuds0o,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 6 dm³ at 2 atm. What is its volume at 8 atm at constant temperature?,1.5 dm³
-q1fp94fu-6ov85y,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 1 atm and 400 K occupies 6 dm³. Find its volume at 4 atm and 600 K.,2.25 dm³
-q7yy8zn-1rbslob,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 20 s. The same volume of gas X takes 60 s. Find the molar mass of X.,288 g/mol
-q8k6op0-1vhelv8,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The vapour density of a gas is 8. Find its relative molecular mass.,16
-q1ai1ein-1x8hs1x,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas mixture has a total pressure of 800 mmHg. Gas A forms 50% of the mixture by moles. Find the partial pressure of A.,400 mmHg
-q16pwanj-zc470p,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 30 s. The same volume of gas X takes 120 s. Find the molar mass of X.,512 g/mol
-q18rdoug-43iqjm,Chemistry,Kinetic theory of matter and gas laws,True,pending,,The vapour density of a gas is 32. Find its relative molecular mass.,64
-q1ruy7dp-jjvks1,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 300 cm³ at 27 °C. Find its volume at 127 °C and constant pressure.,400 cm³
-q15v98g2-1qjzvk2,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas at 2 atm and 273 K occupies 6 dm³. Find its volume at 4 atm and 546 K.,6 dm³
-qptrz2t-1gk90jj,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A given volume of oxygen (M = 32) diffuses through a porous plug in 20 s. The same volume of gas X takes 40 s. Find the molar mass of X.,128 g/mol
-qm202oy-s88ov4,Chemistry,Kinetic theory of matter and gas laws,True,pending,,A gas occupies 4 dm³ at 3 atm. What is its volume at 6 atm at constant temperature?,2 dm³
+qkocpzh-1qf70j,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 4 dm³ at 2 atm. What is its volume at 8 atm at constant temperature?,1 dm³
+qzf06yr-14orb3r,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 2 atm and 400 K occupies 4 dm³. Find its volume at 2 atm and 800 K.,8 dm³
+q5ky8ad-11q225l,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 64 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.71
+qntytod-1dag56b,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 20 s. The same volume of gas X takes 80 s. Find the molar mass of X.,512 g/mol
+q5xlvdg-kkqrdc,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,Find the density of a gas of molar mass 32 g/mol at s.t.p. (molar volume = 22.4 dm³),1.43 g/dm³
+qgfxdog-5w9kdq,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,The vapour density relative to hydrogen of a gas is 1. Find its relative molecular mass.,2
+qlhl568-1ccneps,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 1000 mmHg. Gas A forms 50% of the mixture by moles. Find the partial pressure of A.,500 mmHg
+qjhnvi2-tlo3d8,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.5,Find the volume of 1 mol of an ideal gas at 300 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),24.6 dm³
+q1sn2fwv-azpe8z,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O04.2,Which of the following gases has the greatest rate of diffusion at the same temperature?,hydrogen
+qhde4ro-pxrtp0,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O03.1,The pressure of a gas increases when its temperature rises at constant volume because the molecules ___.,collide with the walls more frequently and with greater force
+q1ji86n5-1fc4fmb,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O03.1,Brownian motion is evidence for ___.,the random motion of particles
+q1srx0l3-rf3x9t,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 12 dm³ at 2 atm. What is its volume at 6 atm at constant temperature?,4 dm³
+q1is0jau-b9enao,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 2 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",4
+qvyflzi-151k09o,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 30 s. The same volume of gas X takes 60 s. Find the molar mass of X.,128 g/mol
+q1dkgetn-1qb9y1h,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,Find the density of a gas of molar mass 64 g/mol at s.t.p. (molar volume = 22.4 dm³),2.86 g/dm³
+q9v37u0-qw6cdq,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,The vapour density relative to hydrogen of a gas is 35.5. Find its relative molecular mass.,71
+qgwdzhq-25fsim,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 100 mmHg. Gas A forms 60% of the mixture by moles. Find the partial pressure of A.,60 mmHg
+qdnjdyi-1eos5dk,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 2 dm³ at 1 atm. What is its volume at 4 atm at constant temperature?,0.5 dm³
+q1hz035m-jnvs9e,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 1 atm and 300 K occupies 4 dm³. Find its volume at 2 atm and 546 K.,3.64 dm³
+q198qjm8-1eawok4,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 44 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.85
+q1mevpky-2x2896,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 40 s. The same volume of gas X takes 160 s. Find the molar mass of X.,512 g/mol
+qr5k6hf-1l1m3y7,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,Find the density of a gas of molar mass 2 g/mol at s.t.p. (molar volume = 22.4 dm³),0.09 g/dm³
+q1lt6js9-xtxdjl,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,The vapour density relative to hydrogen of a gas is 14. Find its relative molecular mass.,28
+qnfle48-1xyuv3o,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 1000 mmHg. Gas A forms 25% of the mixture by moles. Find the partial pressure of A.,250 mmHg
+qy06kw7-ntasuf,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.5,Find the volume of 1 mol of an ideal gas at 400 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),32.8 dm³
+q10rhcfg-1x6octc,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 4 dm³ at 3 atm. What is its volume at 4 atm at constant temperature?,3 dm³
+q1p2r6yv-hnm0kd,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 1 atm and 300 K occupies 6 dm³. Find its volume at 4 atm and 546 K.,2.73 dm³
+q8f9ce1-zpxit,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 28 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",1.07
+qjjg36w-vmbre0,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 40 s. The same volume of gas X takes 120 s. Find the molar mass of X.,288 g/mol
+qcjocft-ke85b3,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,Find the density of a gas of molar mass 28 g/mol at s.t.p. (molar volume = 22.4 dm³),1.25 g/dm³
+q1vifba3-gnj13z,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,The vapour density relative to hydrogen of a gas is 16. Find its relative molecular mass.,32
+qekga9y-1p4rdse,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 100 mmHg. Gas A forms 40% of the mixture by moles. Find the partial pressure of A.,40 mmHg
+q1qewmax-o09kir,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.5,Find the volume of 2 mol of an ideal gas at 300 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),49.2 dm³
+q87110b-14z88b,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 12 dm³ at 2 atm. What is its volume at 4 atm at constant temperature?,6 dm³
+qmp7m7m-11x7222,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 150 cm³ at 27 °C. Find its volume at 327 °C and constant pressure.,300 cm³
+qh5qnvv-1ndgzf7,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 1 atm and 273 K occupies 6 dm³. Find its volume at 4 atm and 546 K.,3 dm³
+qmwp0iu-xf9xfc,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 71 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.67
+q1js5mqc-1x9xsbi,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 1000 mmHg. Gas A forms 20% of the mixture by moles. Find the partial pressure of A.,200 mmHg
+q11pm2q6-pa0paa,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 4 dm³ at 2 atm. What is its volume at 4 atm at constant temperature?,2 dm³
+qcjrwpz-mw11jl,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 600 cm³ at 27 °C. Find its volume at 127 °C and constant pressure.,800 cm³
+qikg8v7-uzvwrb,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 1 atm and 300 K occupies 6 dm³. Find its volume at 4 atm and 600 K.,3 dm³
+qw1fa2q-17y3v70,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 16 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",1.41
+q1cvcm1r-1xzeo9h,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 30 s. The same volume of gas X takes 90 s. Find the molar mass of X.,288 g/mol
+q1t2lnjf-1gca82x,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,Find the density of a gas of molar mass 16 g/mol at s.t.p. (molar volume = 22.4 dm³),0.71 g/dm³
+q1ba5j13-adggjr,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 760 mmHg. Gas A forms 60% of the mixture by moles. Find the partial pressure of A.,456 mmHg
+q3eo17a-91144s,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.5,Find the volume of 0.5 mol of an ideal gas at 400 K and 1 atm. (R = 0.082 atm dm³ mol⁻¹ K⁻¹),16.4 dm³
+q1h6v0u0-pj8onc,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 2 dm³ at 2 atm. What is its volume at 4 atm at constant temperature?,1 dm³
+q100oddl-1u4kj3d,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,Find the density of a gas of molar mass 71 g/mol at s.t.p. (molar volume = 22.4 dm³),3.17 g/dm³
+q1yr05hi-13r4hna,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 760 mmHg. Gas A forms 75% of the mixture by moles. Find the partial pressure of A.,570 mmHg
+qsaswi8-cuds0o,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 6 dm³ at 2 atm. What is its volume at 8 atm at constant temperature?,1.5 dm³
+q1fp94fu-6ov85y,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 1 atm and 400 K occupies 6 dm³. Find its volume at 4 atm and 600 K.,2.25 dm³
+q7yy8zn-1rbslob,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 20 s. The same volume of gas X takes 60 s. Find the molar mass of X.,288 g/mol
+q8k6op0-1vhelv8,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,The vapour density relative to hydrogen of a gas is 8. Find its relative molecular mass.,16
+q1ai1ein-1x8hs1x,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.4,A gas mixture has a total pressure of 800 mmHg. Gas A forms 50% of the mixture by moles. Find the partial pressure of A.,400 mmHg
+q16pwanj-zc470p,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 30 s. The same volume of gas X takes 120 s. Find the molar mass of X.,512 g/mol
+q18rdoug-43iqjm,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,The vapour density relative to hydrogen of a gas is 32. Find its relative molecular mass.,64
+q1ruy7dp-jjvks1,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 300 cm³ at 27 °C. Find its volume at 127 °C and constant pressure.,400 cm³
+q15v98g2-1qjzvk2,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 2 atm and 273 K occupies 6 dm³. Find its volume at 4 atm and 546 K.,6 dm³
+qptrz2t-1gk90jj,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,A given volume of oxygen (M = 32) diffuses through a porous plug in 20 s. The same volume of gas X takes 40 s. Find the molar mass of X.,128 g/mol
+qm202oy-s88ov4,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 4 dm³ at 3 atm. What is its volume at 6 atm at constant temperature?,2 dm³
 q10f75qj-1gpr8kl,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,An atom has atomic number 19 and mass number 43. The number of neutrons is ___.,24
 q1va27rb-1u88ax1,Chemistry,Atomic structure and isotopes,True,calculated,C04-O07.1,An element has two isotopes of mass numbers 63 and 65 with abundances 25% and 75% respectively. Calculate its relative atomic mass.,64.5
 q1a69e4b-e60mbx,Chemistry,Atomic structure and isotopes,True,calculated,C04-O04.1,The electronic configuration of the element with atomic number 11 is ___.,"2,8,1"
@@ -5661,37 +5661,37 @@ qf1pm14-8ubxem,Mathematics,Number bases and modular arithmetic,True,calculated,b
 qtws7ux-hk1lt1,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.3,Evaluate 7×11 modulo 5.,2
 q1qakp7z-vq90ur,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.4,Find the least positive solution of 3x≡6 (mod 9).,2
 qhkb83b-gm0yqf,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O03.4,Solve 5x≡3 (mod 7).,x≡2 (mod 7)
-qflbuyu-1u3jivs,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 0.0072458 to 3 significant figures.,0.00725
-q1u59g9q-xw6l9q,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the simple interest on ₦20,000 at 5% for 3 years.","₦3,000"
-q1k2vr8p-bz7nvf,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.","₦3,600"
-qreldip-m9n4vj,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A price is increased by 20% and then reduced by 20%. The net change is:,4% decrease
-q14ks3wv-y41jpj,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Calculate 3/4−2/5.,7/20
-qx4ireq-1mqomhc,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 7/8÷14/15.,15/16
-qx1s71e-164ymhe,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Calculate 2.4÷0.06.,40
-q1q93jd4-1lgk1rq,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Measured length is 9.8 cm; true length is 10 cm. Find percentage error.,2%
-qcee4vi-vvu5g4,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A ₦50,000 item attracts 7.5% VAT. Find the total price.","₦53,750"
-qr7bo07-12wybo1,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 12.48 + 3.7 − 0.965.,15.215
-qfa53bh-q1u4rh,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 2.4 × 0.35.,0.84
-qtv974d-1iif937,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Express 0.363636… as a fraction in its lowest terms.,4/11
-q30q9e2-1vvin9y,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A length is 4.7 cm when measured to the nearest 0.1 cm. Which interval contains its actual value?,4.65≤L<4.75
-qsnvb33-1bqwozv,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Round 18.746 to 2 decimal places.,18.75
-qo46b30-12qucds,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A price of ₦8,000 is reduced by 15%. Find the new price.","₦6,800"
-q1gnav14-l3rajo,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A marked price of ₦24,000 is reduced by 10% and then by a further 15%. Find the final price.","₦18,360"
-qperdak-1tl6gay,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A quantity increases from 480 to 540. Find the percentage increase.,12.5%
-q1lzruov-hq6ylb,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Share ₦8,400 in the ratio 2:3:7. Find the largest share.","₦4,900"
-qj1j0fv-ssnbcf,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Five identical notebooks cost ₦750. What is the cost of eight notebooks at the same rate?,"₦1,200"
-q1h0hool-cbiq4n,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Six workers complete a job in 15 days. How long would 10 equally productive workers take?,9 days
-qb8dwtv-pnx5rp,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"Find the amount on ₦36,000 invested at 7.5% simple interest for 2 years.","₦41,400"
-q6pwn6d-1uu9uu1,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A bill of ₦43,000 includes VAT at 7.5%. Find the price before VAT.","₦40,000"
-q1484g72-njrday,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A person buys 200 shares at ₦15 each and receives an annual dividend of ₦1.20 per share. Find the dividend yield.,8%
-q98a77b-58dent,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"An article bought for ₦7,500 is sold for ₦8,625. Find the percentage profit.",15%
-q1uqc7ku-ef0txe,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"After a 12% discount, a radio sells for ₦17,600. Find its marked price.","₦20,000"
-q5r9mss-yh5k9s,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Simplify the ratio 1.5 kg : 600 g.,5:2
-q1x7ev6i-16gjix6,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 5/6+7/9. Give the answer in its lowest terms.,29/18
-q1doeedt-i7sx9r,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,Evaluate 0.804−0.0675.,0.7365
-qdsbavj-crqvmr,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,A vehicle travels 150 km in 2.5 hours. Find its average speed in m/s.,16⅔ m/s
-q1qkb1zl-1svay7p,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"The simple interest on ₦12,000 for 4 years is ₦2,400. Find the annual rate.",5%
-q1n7mhe7-wsz38z,Mathematics,"Fractions, decimals, approximations and percentages",True,pending,,"A trader sells an item for ₦9,600 at a loss of 20%. Find the cost price.","₦12,000"
+qflbuyu-1u3jivs,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.1,Express 0.0072458 to 3 significant figures.,0.00725
+q1u59g9q-xw6l9q,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the simple interest on ₦20,000 at 5% for 3 years.","₦3,000"
+q1k2vr8p-bz7nvf,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦7,200 in the ratio 1 : 2 : 3. The largest share is ___.","₦3,600"
+qreldip-m9n4vj,Mathematics,"Fractions, decimals, approximations and percentages",True,mathematics desk review,M02-O03.2,A price is increased by 20% and then reduced by 20%. The net change is:,4% decrease
+q14ks3wv-y41jpj,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Calculate 3/4−2/5.,7/20
+qx4ireq-1mqomhc,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 7/8÷14/15.,15/16
+qx1s71e-164ymhe,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.2,Calculate 2.4÷0.06.,40
+q1q93jd4-1lgk1rq,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,Measured length is 9.8 cm; true length is 10 cm. Find percentage error.,2%
+qcee4vi-vvu5g4,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"A ₦50,000 item attracts 7.5% VAT. Find the total price.","₦53,750"
+qr7bo07-12wybo1,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.2,Evaluate 12.48 + 3.7 − 0.965.,15.215
+qfa53bh-q1u4rh,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.2,Evaluate 2.4 × 0.35.,0.84
+qtv974d-1iif937,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Express 0.363636… as a fraction in its lowest terms.,4/11
+q30q9e2-1vvin9y,Mathematics,"Fractions, decimals, approximations and percentages",True,mathematics desk review,M02-O02.2,A length is 4.7 cm when measured to the nearest 0.1 cm. Which interval contains its actual value?,4.65≤L<4.75
+qsnvb33-1bqwozv,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.2,Round 18.746 to 2 decimal places.,18.75
+qo46b30-12qucds,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A price of ₦8,000 is reduced by 15%. Find the new price.","₦6,800"
+q1gnav14-l3rajo,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A marked price of ₦24,000 is reduced by 10% and then by a further 15%. Find the final price.","₦18,360"
+qperdak-1tl6gay,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,A quantity increases from 480 to 540. Find the percentage increase.,12.5%
+q1lzruov-hq6ylb,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦8,400 in the ratio 2:3:7. Find the largest share.","₦4,900"
+qj1j0fv-ssnbcf,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,Five identical notebooks cost ₦750. What is the cost of eight notebooks at the same rate?,"₦1,200"
+q1h0hool-cbiq4n,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,Six workers complete a job in 15 days. How long would 10 equally productive workers take?,9 days
+qb8dwtv-pnx5rp,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"Find the amount on ₦36,000 invested at 7.5% simple interest for 2 years.","₦41,400"
+q6pwn6d-1uu9uu1,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"A bill of ₦43,000 includes VAT at 7.5%. Find the price before VAT.","₦40,000"
+q1484g72-njrday,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.2,A person buys 200 shares at ₦15 each and receives an annual dividend of ₦1.20 per share. Find the dividend yield.,8%
+q98a77b-58dent,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"An article bought for ₦7,500 is sold for ₦8,625. Find the percentage profit.",15%
+q1uqc7ku-ef0txe,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"After a 12% discount, a radio sells for ₦17,600. Find its marked price.","₦20,000"
+q5r9mss-yh5k9s,Mathematics,"Fractions, decimals, approximations and percentages",True,mathematics desk review,M02-O03.3,Simplify the ratio 1.5 kg : 600 g.,5:2
+q1x7ev6i-16gjix6,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 5/6+7/9. Give the answer in its lowest terms.,29/18
+q1doeedt-i7sx9r,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.2,Evaluate 0.804−0.0675.,0.7365
+qdsbavj-crqvmr,Mathematics,"Fractions, decimals, approximations and percentages",True,mathematics desk review,M02-O03.3,A vehicle travels 150 km in 2.5 hours. Find its average speed in m/s.,16⅔ m/s
+q1qkb1zl-1svay7p,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"The simple interest on ₦12,000 for 4 years is ₦2,400. Find the annual rate.",5%
+q1n7mhe7-wsz38z,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader sells an item for ₦9,600 at a loss of 20%. Find the cost price.","₦12,000"
 q1tku354-10ioshe,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x³ × x⁵) ÷ x⁴.,x⁴
 q1ucf76r-7398tv,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 27.,3
 qyol2ip-1ob42u7,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √75.,5√3
@@ -6017,13 +6017,13 @@ q6nahcu-lf92l0,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod o
 qac1ldh-rb3zar,Physics,Thermal expansion,True,calculated,P15-O01.1,A brass rod expands by 0.2 mm when heated through 50 K. Its expansion for 100 K (same conditions) is ___.,0.4 mm
 qzvz67s-vzal7c,Physics,Thermal expansion,True,calculated,P15-O01.1,A 1.5 m rod has linear expansivity 2.0 × 10⁻⁵ K⁻¹. Its temperature rises by 40 K. Find its increase in length.,1.2 mm
 qdm5d1f-1rwpn13,Physics,Thermal expansion,True,physics desk review,P15-O02.1,"A metal plate has a circular hole. When heated uniformly, the hole's diameter",increases
-q1y2v20x-xkmjkh,Physics,Gas laws,True,pending,,A gas at 2 atm is compressed isothermally from 600 cm³ to 300 cm³. The new pressure is ___.,4 atm
-qs4zipu-1k3t3p6,Physics,Gas laws,True,pending,,"At constant volume, a gas at 300 K and 1 atm is heated to 600 K. The pressure is ___.",2 atm
-qcxie8x-1rcxi8h,Physics,Gas laws,True,pending,,A gas at 100 kPa occupies 2 L at constant temperature. What pressure will it exert at 1 L?,200 kPa
-q1h81v3m-a482tw,Physics,Gas laws,True,pending,,"A gas occupies 500 cm³ at 27°C. At constant pressure, its volume at 127°C is ___.",666.7 cm³
-qgmgmtv-1y58i4f,Physics,Gas laws,True,pending,,"A gas at 27°C is heated at constant volume to 127°C. If its initial pressure is 90 kPa, the final pressure is ___.",120 kPa
-q110a7nz-qz44vp,Physics,Gas laws,True,pending,,"A gas occupies 450 cm³ at 27 °C. At constant pressure, find the temperature when its volume is 600 cm³.",127 °C
-q1l3xuql-18nctdv,Physics,Gas laws,True,pending,,A gas at 1.2 × 10⁵ Pa occupies 500 cm³. It is compressed to 300 cm³ at constant temperature. Find its final pressure.,2.0 × 10⁵ Pa
+q1y2v20x-xkmjkh,Physics,Gas laws,True,calculated,P16-O02.1,A gas at 2 atm is compressed isothermally from 600 cm³ to 300 cm³. The new pressure is ___.,4 atm
+qs4zipu-1k3t3p6,Physics,Gas laws,True,calculated,P16-O02.3,"At constant volume, a gas at 300 K and 1 atm is heated to 600 K. The pressure is ___.",2 atm
+qcxie8x-1rcxi8h,Physics,Gas laws,True,calculated,P16-O02.1,A gas at 100 kPa occupies 2 L at constant temperature. What pressure will it exert at 1 L?,200 kPa
+q1h81v3m-a482tw,Physics,Gas laws,True,calculated,P16-O02.2,"A gas occupies 500 cm³ at 27°C. At constant pressure, its volume at 127°C is ___.",666.7 cm³
+qgmgmtv-1y58i4f,Physics,Gas laws,True,calculated,P16-O02.3,"A gas at 27°C is heated at constant volume to 127°C. If its initial pressure is 90 kPa, the final pressure is ___.",120 kPa
+q110a7nz-qz44vp,Physics,Gas laws,True,calculated,P16-O02.2,"A gas occupies 450 cm³ at 27 °C. At constant pressure, find the temperature when its volume is 600 cm³.",127 °C
+q1l3xuql-18nctdv,Physics,Gas laws,True,calculated,P16-O02.1,A gas at 1.2 × 10⁵ Pa occupies 500 cm³. It is compressed to 300 cm³ at constant temperature. Find its final pressure.,2.0 × 10⁵ Pa
 q1y7vbik-igb6i0,Physics,Quantity of heat,True,calculated,P17-O03.1,Heat needed to raise 0.5 kg of water by 40 °C (c = 4200 J/kg K) is ___.,"84,000 J"
 q1h6b7wf-x4djvb,Physics,Quantity of heat,True,calculated,P17-O02.1,100 g of water at 80 °C is mixed with 100 g at 20 °C. The final temperature is ___.,50 °C
 qcq9jje-siu35q,Physics,Quantity of heat,True,calculated,P17-O03.1,"How much heat raises 0.5 kg of water by 10 K? (c=4,200 J kg⁻¹ K⁻¹)","21,000 J"
@@ -6275,12 +6275,12 @@ q1oyk02w-nck9c,Chemistry,Chemical combination and the mole,True,pending,,The app
 q14vnpj4-1pupzem,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 11 g of carbon dioxide? (C=12, O=16)",0.25 mol
 q6fi90o-cclq32,Chemistry,Chemical combination and the mole,True,pending,,What mass of oxygen is present in 0.5 mol of O₂? (O=16),16 g
 q1k3rsza-c1jthg,Chemistry,Chemical combination and the mole,True,pending,,How many molecules are in 0.25 mol of a substance?,1.505 × 10²³
-q217t7v-if4zwf,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Boyle’s law applies at constant ___.,temperature
-q6srtn3-1lso0z,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Convert 27°C to kelvin.,300 K
-q1rz7lcp-1o4wh4b,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"At constant pressure, doubling the kelvin temperature of a gas doubles its ___.",volume
-qii3m66-1ghtvdy,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"At constant temperature, a gas occupies 600 cm³ at 100 kPa. What pressure will reduce its volume to 400 cm³?",150 kPa
-q7rzws0-17rsijw,Chemistry,Kinetic theory of matter and gas laws,True,pending,,"At constant pressure, a fixed mass of gas has volume 300 cm³ at 27°C. What is its volume at 127°C?",400 cm³
-qk50uw3-nwdlbd,Chemistry,Kinetic theory of matter and gas laws,True,pending,,Which gas law relates the rate of diffusion of a gas to the square root of its molar mass?,Graham’s law
+q217t7v-if4zwf,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O04.1,Boyle’s law applies at constant ___.,temperature
+q6srtn3-1lso0z,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,Convert 27°C to kelvin.,300 K
+q1rz7lcp-1o4wh4b,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O04.1,"At constant pressure, doubling the kelvin temperature of a gas doubles its ___.",volume
+qii3m66-1ghtvdy,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,"At constant temperature, a gas occupies 600 cm³ at 100 kPa. What pressure will reduce its volume to 400 cm³?",150 kPa
+q7rzws0-17rsijw,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,"At constant pressure, a fixed mass of gas has volume 300 cm³ at 27°C. What is its volume at 127°C?",400 cm³
+qk50uw3-nwdlbd,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O04.2,Which gas law relates the rate of diffusion of a gas to the square root of its molar mass?,Graham’s law
 qcrhjft-1f9b3lb,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O11.2,Elements in the same group often have similar chemical properties because they have similar ___.,outer-electron configurations
 qip4p19-1hb1omx,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O12.1,Atomic radius generally increases down a group because ___.,new electron shells are added
 q1wu7ivj-15i5nvl,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O10.2,The modern periodic table is arranged by increasing ___.,atomic number
@@ -6431,8 +6431,8 @@ qb42dqz-1o4kp6d,Physics,Elementary modern physics,True,"new, author checked",,"P
 q1ams4gi-7njqge,Physics,Elementary modern physics,True,"new, author checked",,Nuclei X and Y have mass numbers 39 and 41 and neutron counts 20 and 22 respectively. What follows?,They are isotopes
 q1f2l7d8-mim2z8,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O02.1,A reference solid melts at 122 °C. Which melting range best supports successful purification at the same pressure?,121.8–122.2 °C
 qlw3pbk-1uaudo6,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O02.2,At fixed pressure a water sample starts boiling slightly above the local boiling point of pure water. Its temperature rises as water escapes. Which explanation fits both observations?,Dissolved nonvolatile salt becomes more concentrated
-q1icfk4v-1ynznv7,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",,Two equal heaters warm pure ice at its melting point and liquid water well below boiling. Why does only the water initially rise in temperature at constant pressure?,Heat supplied to the ice changes its state
-qo7zfwx-1hc4d4r,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",,A warm liquid suddenly boils when the pressure above it is reduced. What explains the observation?,Vapour bubbles can now persist against the lower external pressure
+q1icfk4v-1ynznv7,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O02.1,Two equal heaters warm pure ice at its melting point and liquid water well below boiling. Why does only the water initially rise in temperature at constant pressure?,Heat supplied to the ice changes its state
+qo7zfwx-1hc4d4r,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O02.1,A warm liquid suddenly boils when the pressure above it is reduced. What explains the observation?,Vapour bubbles can now persist against the lower external pressure
 qm4dip0-1gq6csk,Chemistry,Non-metals and their compounds,True,"new, author checked",,"Which pairing best suits a power station beside a brown-coal mine and a plant producing metallurgical coke, respectively?",Lignite and coking bituminous coal
 qv2ij0a-1euxpok,Chemistry,Non-metals and their compounds,True,"new, author checked",,A steelworks needs a porous blast-furnace fuel and a nearby factory needs a gas feed for methanol. Which pair meets these needs in order?,Coke and synthesis gas
 q1xfbyey-1b87xa8,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.2,"A counter in base nine reads 1000₉. After subtracting 28₉, what does it display?",861₉
@@ -6705,6 +6705,21 @@ q48p3o1-b4imy7,Chemistry,Oxidation and reduction,True,"new, author checked",C10-
 qozw9ew-c9zk5k,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O09.1,An aqueous reagent turns iodide into iodine. A fresh sample turns moist blue litmus red. Which observation establishes oxidising ability?,The formation of iodine
 qzu3oq2-4p1tmc,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O02.1,Which reaction involves no change in oxidation number?,HCl + NaOH → NaCl + H₂O
 qlarnb5-hv72mj,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O06.1,"In 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂, which species is oxidised?",I⁻
+q1c9px57-14689vp,Mathematics,"Fractions, decimals, approximations and percentages",True,"new, author checked",M02-O01.1,Evaluate (2/3 − 1/4) ÷ 5/8.,2/3
+q1p5nq17-1vdugxr,Mathematics,"Fractions, decimals, approximations and percentages",True,"new, author checked",M02-O02.1,Which expression gives 0.004056 to two significant figures without ambiguity?,4.1 × 10⁻³
+qkpzt5w-1265she,Mathematics,"Fractions, decimals, approximations and percentages",True,"new, author checked",M02-O03.3,"A fund of ₦18,000 is divided in the ratio 7 : 2 : 3. The largest recipient gives 20% of that share to the smallest recipient. How much does the latter now hold?","₦5,100"
+qmikklq-1ik6atg,Mathematics,"Fractions, decimals, approximations and percentages",True,"new, author checked",M02-O04.2,A company declares a dividend of 12% on shares with nominal value ₦5. An investor paid ₦8 per share. Find the dividend yield on cost.,7.5%
+qyida4p-1mxuvx5,Mathematics,"Fractions, decimals, approximations and percentages",True,"new, author checked",M02-O04.1,"An invoice includes 5% VAT and totals ₦25,200. How much is the VAT alone?","₦1,200"
+q1jcns90-nhu96a,Physics,Gas laws,True,"new, author checked",P16-O03.1,"In the one-mole equation (P + a/V²)(V − b) = RT, why is a/V² added to the measured pressure?",Attraction reduces the measured wall pressure.
+qa0qd1c-11j1vag,Physics,Gas laws,True,"new, author checked",P16-O03.1,"For one mole of a real gas, which change makes the excluded volume correction b least important relative to V?",A large increase in volume
+qore2e4-13qgrky,Physics,Gas laws,True,"new, author checked",P16-O02.5,"A vessel of volume 0.0249 m³ contains gas at 300 K and 100 kPa. Using R = 8.30 J mol⁻¹ K⁻¹, estimate the amount.",1 mol
+qeu01ai-qk1pag,Physics,Gas laws,True,"new, author checked",P16-O01.1,A sealed rigid gas thermometer has a straight pressure versus Celsius-temperature plot. Extrapolating the ideal line to zero pressure gives approximately ___.,−273°C
+q1hbnml9-gjnxfr,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",C03-O01.1,Which description explains why a liquid flows but is hard to compress?,Its particles are close but move past one another.
+qae2me9-1rj7uzx,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",C03-O02.1,Why does steam release energy when it condenses at constant temperature?,Attractions lower the potential energy of the particles.
+qud14t3-1vkfukv,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",C03-O04.3,A pure elemental gas has molar mass 48 g/mol and consists only of oxygen atoms of relative mass 16. What is its atomicity?,3
+q1ib49kh-7jbs6n,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",C03-O05.1,Which plot is a straight line through the origin for a fixed amount of ideal gas at constant temperature?,P against 1/V
+q1m9p4uf-1qb4fxn,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",C03-O05.1,At fixed pressure the volume of a gas is plotted against kelvin temperature. The line passes through the origin. What does its slope represent?,V/T
+q1bhwq4f-6huzot,Chemistry,Kinetic theory of matter and gas laws,True,"new, author checked",C03-O06.4,A gas is collected over water at 755 mmHg. Water vapour contributes 23 mmHg. Find the pressure of the dry gas.,732 mmHg
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

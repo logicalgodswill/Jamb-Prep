@@ -425,3 +425,32 @@ C10-O06.1,C10-O06,5,C10-C04,5,identify changing species,local rubric met
 C10-O07.1,C10-O07,5,C10-C04 C10-C07,5,identify agents,local rubric met
 C10-O08.1,C10-O08,5,C10-C06,5,name compounds by oxidation state,local rubric met
 C10-O09.1,C10-O09,5,C10-C07,5,interpret reagent tests,local rubric met
+M02-O01.1,M02-O01,2,M02-C02,2,fraction operations and recurring decimals,local rubric met
+M02-O01.2,M02-O01,2,M02-C02,2,decimal arithmetic,local rubric met
+M02-O02.1,M02-O02,2,M02-C03,2,significant figures,local rubric met
+M02-O02.2,M02-O02,2,M02-C04,2,decimal places and rounding bounds,local rubric met
+M02-O03.1,M02-O03,2,M02-C06,2,simple interest,local rubric met
+M02-O03.2,M02-O03,2,M02-C07,2,profit loss and percentage change,local rubric met
+M02-O03.3,M02-O03,2,M02-C08,2,ratio proportion and rate,local rubric met
+M02-O03.4,M02-O03,2,M02-C05,2,percentage error,local rubric met
+M02-O04.1,M02-O04,2,M02-C09,2,VAT inclusive and exclusive,local rubric met
+M02-O04.2,M02-O04,2,M02-C09,2,share income and yield,local rubric met
+P16-O01.1,P16-O01,8,P16-C02 P16-C03 P16-C04 P16-C05,8,identify constant conditions and absolute zero,local rubric met
+P16-O02.1,P16-O02,8,P16-C02,8,Boyle law,local rubric met
+P16-O02.2,P16-O02,8,P16-C03,8,Charles law,local rubric met
+P16-O02.3,P16-O02,8,P16-C04,8,pressure law,local rubric met
+P16-O02.4,P16-O02,8,P16-C06,8,combined gas equation,local rubric met
+P16-O02.5,P16-O02,8,P16-C07,8,molar volume and ideal gas equation,local rubric met
+P16-O03.1,P16-O03,8,P16-C08,8,interpret one-mole van der Waals corrections,local rubric met
+C03-O01.1,C03-O01,1,C03-C02,1,compare particle arrangements,local rubric met
+C03-O02.1,C03-O02,1,C03-C03 C03-C04 C03-C05 C03-C06 C03-C07,2,explain physical changes,local rubric met
+C03-O03.1,C03-O03,2,C03-C07 C03-C08,2,infer molecular motion,local rubric met
+C03-O04.1,C03-O04,2,C03-C09,2,deduce gas relationships,local rubric met
+C03-O04.2,C03-O04,2,C03-C09,2,identify diffusion laws,local rubric met
+C03-O04.3,C03-O04,2,C03-C09 C03-C10,2,deduce atomicity,local rubric met
+C03-O05.1,C03-O05,2,C03-C09,2,interpret gas plots,local rubric met
+C03-O06.1,C03-O06,2,C03-C09,2,combine state variables,local rubric met
+C03-O06.2,C03-O06,2,C03-C09,2,diffusion ratios,local rubric met
+C03-O06.3,C03-O06,2,C03-C09 C03-C12,2,molar volume and vapour density,local rubric met
+C03-O06.4,C03-O06,2,C03-C09,2,partial pressures,local rubric met
+C03-O06.5,C03-O06,2,C03-C11,2,ideal gas calculation,local rubric met

@@ -1,5 +1,16 @@
 # JAMB Prep development progress
 
+## Proportional reasoning and gas laws after 51d6391
+
+Hosted CI 51534609063 passed. Cumulative evidence now covers 60 locally accepted topics and 201/594 full detailed objectives, six partially reviewed and 387 provisional candidates. Of 455 defined subskills 435 meet the local rubric. This fraction is not whole-curriculum coverage. There are 6,808 distinct identities. 3,043 have computational key checks, 1,347 desk reviews, 291 author checks only and 2,127 pending. Topic practice has 3,519 checked records plus 55 separate passage records. CBT filters this set further. Neither the full bank nor the checked sampler is externally moderated.
+
+M02 p. 2 had four wrong ratio keys. Slots 412, 423, 433 and 452 should award ₦1,200, ₦2,000, ₦2,000 and ₦1,800 respectively. The old template used the third entry even when another was larger. Corrected the template, rebuilt six frozen choice sets, and exhaustively tested the 125 ratios at all seven unit amounts. Revision 13 retains credit for earlier mathematically correct selections and keeps the previously credited option position. The ledger distinguishes the four desk checks from 91 numerical checks. Interest, ratio and VAT evidence uses the stated rates, with no current tax-policy assumption.
+
+P16 p. 8 and C03 pp. 1–2 use scripts/ratio_check.py to check kelvin conversions, gas relationships, partial pressures, density and diffusion. The inverse-volume plot distinguishes linearisation from proportionality. One-mole real-gas corrections and atomicity have new applications. See OpenStax Chemistry 2e ch. 9. Of the 141 earlier gas records, 131 were computed and ten reviewed by reasoning. The 15 additions remain author checked. The two earlier chemistry phase-change applications received a fresh conceptual review.
+
+Since 37fb849, 104 new items and 1,046 edited records across 6,624 preserved original slots. The 1,039 explanations, 127 prompts and 90 option sets overlap. The original question and answer IDs and key positions were checked against browser exports. Source, ledger, worker, 875 generator cases, both sets of 1,000 papers, touch, offline, storage and recovery tests passed.
+
+Next priority is E01-C06. The current adapted CBT uses a single comprehension and a cloze block. The reference specifies three passages including one cloze, each about 200 words. Existing reviewed texts are shorter. Keep current mocks available and develop full-length passage sets with separate review before expanding checked selection. Continue M03 indices, P04 motion and C02 chemical combination. UTME 2027 confirmation and physical itel A06 tests remain open.
 ## Inequalities, temperature, expansion and redox after a173ab0
 
 The previous hosted run 51533905936 passed. Local acceptance now covers 57 topics, 188/594 full objectives and 406/426 defined skills. There are 2,875 calculated keys, 1,333 desk reviews, 278 author checks and 2,307 pending across 6,793 identities. The topic pool contains 3,283 entries and passage practice contains 55 more.

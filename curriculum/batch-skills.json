@@ -680,5 +680,60 @@
   ],
   "C10-O09": [
     "07:interpret reagent tests"
+  ],
+  "M02-O01": [
+    "02:fraction operations and recurring decimals",
+    "02:decimal arithmetic"
+  ],
+  "M02-O02": [
+    "03:significant figures",
+    "04:decimal places and rounding bounds"
+  ],
+  "M02-O03": [
+    "06:simple interest",
+    "07:profit loss and percentage change",
+    "08:ratio proportion and rate",
+    "05:percentage error"
+  ],
+  "M02-O04": [
+    "09:VAT inclusive and exclusive",
+    "09:share income and yield"
+  ],
+  "P16-O01": [
+    "02+03+04+05:identify constant conditions and absolute zero"
+  ],
+  "P16-O02": [
+    "02:Boyle law",
+    "03:Charles law",
+    "04:pressure law",
+    "06:combined gas equation",
+    "07:molar volume and ideal gas equation"
+  ],
+  "P16-O03": [
+    "08:interpret one-mole van der Waals corrections"
+  ],
+  "C03-O01": [
+    "02:compare particle arrangements"
+  ],
+  "C03-O02": [
+    "03+04+05+06+07:explain physical changes"
+  ],
+  "C03-O03": [
+    "07+08:infer molecular motion"
+  ],
+  "C03-O04": [
+    "09:deduce gas relationships",
+    "09:identify diffusion laws",
+    "09+10:deduce atomicity"
+  ],
+  "C03-O05": [
+    "09:interpret gas plots"
+  ],
+  "C03-O06": [
+    "09:combine state variables",
+    "09:diffusion ratios",
+    "09+12:molar volume and vapour density",
+    "09:partial pressures",
+    "11:ideal gas calculation"
   ]
 }

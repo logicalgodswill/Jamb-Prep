@@ -11,6 +11,30 @@
     "Increasing the concentration of a reactant in an equilibrium mixture will ___.",
     "In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___."
   ],
+  "412": [
+    "Share ₦2,400 in the ratio 2 : 6 : 4. Find the largest share.",
+    "Share ₦2,400 in the ratio 2 : 6 : 4. How much is the largest share?"
+  ],
+  "423": [
+    "Share ₦4,000 in the ratio 1 : 4 : 3. Find the largest share.",
+    "Share ₦4,000 in the ratio 1 : 4 : 3. How much is the largest share?"
+  ],
+  "433": [
+    "Share ₦4,800 in the ratio 5 : 4 : 3. Find the largest share.",
+    "Share ₦4,800 in the ratio 5 : 4 : 3. How much is the largest share?"
+  ],
+  "442": [
+    "Share ₦10,400 in the ratio 4 : 3 : 6. Find the largest share.",
+    "Share ₦10,400 in the ratio 4 : 3 : 6. How much is the largest share?"
+  ],
+  "452": [
+    "Share ₦4,500 in the ratio 4 : 6 : 5. Find the largest share.",
+    "Share ₦4,500 in the ratio 4 : 6 : 5. How much is the largest share?"
+  ],
+  "462": [
+    "Share ₦3,900 in the ratio 5 : 2 : 6. Find the largest share.",
+    "Share ₦3,900 in the ratio 5 : 2 : 6. How much is the largest share?"
+  ],
   "689": [
     "y varies inversely as x. y = 6 when x = 4. Find y when x = 4.",
     "y varies inversely as x. y = 3 when x = 8. Find y when x = 4."
@@ -291,6 +315,54 @@
     "A force of 80 N just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)",
     "A force of 80 N acts horizontally and just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)"
   ],
+  "2512": [
+    "A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C."
+  ],
+  "2517": [
+    "A gas occupies 1200 cm³ at 27 °C. At constant pressure, find its volume at 127 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 27 °C. At constant pressure, find its volume at 127 °C."
+  ],
+  "2520": [
+    "A gas occupies 600 cm³ at 327 °C. At constant pressure, find its volume at 427 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 600 cm³ at 327 °C. At constant pressure, find its volume at 427 °C."
+  ],
+  "2528": [
+    "A gas occupies 300 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 300 cm³ at 327 °C. At constant pressure, find its volume at 227 °C."
+  ],
+  "2535": [
+    "A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 427 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 427 °C."
+  ],
+  "2545": [
+    "A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 327 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 327 °C."
+  ],
+  "2548": [
+    "A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 127 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 27 °C. At constant pressure, find its volume at 127 °C."
+  ],
+  "2551": [
+    "A gas occupies 900 cm³ at 127 °C. At constant pressure, find its volume at 227 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 127 °C. At constant pressure, find its volume at 227 °C."
+  ],
+  "2555": [
+    "A gas occupies 300 cm³ at 27 °C. At constant pressure, find its volume at 527 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 300 cm³ at 27 °C. At constant pressure, find its volume at 527 °C."
+  ],
+  "2558": [
+    "A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 527 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 527 °C."
+  ],
+  "2562": [
+    "A gas occupies 900 cm³ at 227 °C. At constant pressure, find its volume at 127 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 900 cm³ at 227 °C. At constant pressure, find its volume at 127 °C."
+  ],
+  "2565": [
+    "A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",
+    "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 227 °C."
+  ],
   "2671": [
     "The saturated vapour pressure of a liquid depends on ___.",
     "For a fixed pure liquid with both phases present in equilibrium, its saturated vapour pressure in the usual school model depends on ___."
@@ -334,6 +406,30 @@
   "3918": [
     "In fractional distillation, the component with the lowest boiling point ___.",
     "In ordinary fractional distillation of an ideal binary mixture, the more volatile component preferentially ___."
+  ],
+  "3985": [
+    "The vapour density of a gas is 1. Find its relative molecular mass.",
+    "The vapour density relative to hydrogen of a gas is 1. Find its relative molecular mass."
+  ],
+  "3995": [
+    "The vapour density of a gas is 35.5. Find its relative molecular mass.",
+    "The vapour density relative to hydrogen of a gas is 35.5. Find its relative molecular mass."
+  ],
+  "4002": [
+    "The vapour density of a gas is 14. Find its relative molecular mass.",
+    "The vapour density relative to hydrogen of a gas is 14. Find its relative molecular mass."
+  ],
+  "4010": [
+    "The vapour density of a gas is 16. Find its relative molecular mass.",
+    "The vapour density relative to hydrogen of a gas is 16. Find its relative molecular mass."
+  ],
+  "4032": [
+    "The vapour density of a gas is 8. Find its relative molecular mass.",
+    "The vapour density relative to hydrogen of a gas is 8. Find its relative molecular mass."
+  ],
+  "4035": [
+    "The vapour density of a gas is 32. Find its relative molecular mass.",
+    "The vapour density relative to hydrogen of a gas is 32. Find its relative molecular mass."
   ],
   "4056": [
     "An ion has 10 protons and a charge of −2. The number of electrons is ___.",
