@@ -27,6 +27,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='a9ffbb2c5c53f8c00c013d666c3d101ace6d9b00baf3dbbf2feabc677485be79'
     prior=page.evaluate('examSlots.slice(0,6605).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='2f79186a1621e1e6fab9df6f5bff73416db1a19ff4124019b969e057acce974f'
+    prior=page.evaluate('examSlots.slice(0,6620).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='e9ec9e23c57cd373e522df5f3c6d2261e99781581985c679139d2c8b50f62111'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -52,7 +54,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,194,892], Mathematics:[29,345,1773],
+        English:[28,198,896], Mathematics:[29,345,1773],
         Physics:[45,423,2679], Chemistry:[30,223,1269]
       };
       for(const s of SUBJECTS){
@@ -61,7 +63,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1094','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1098','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -73,6 +75,17 @@ def check_bank(page):
       check(baseSkills.flat().every(id=>slotIndex.has(id)),'review pool identity');
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
+      check(readingBlocks.length===9 && readingBlocks.flat().length===55,'complete reviewed blocks');
+      document.getElementById('readingPractice').click();
+      const passageOrder=practiceItems.map(q=>q.id).join();
+      for(let n=0;n<15;n++){
+        check(practiceItems.length===15 && practiceItems[n].p===practiceItems[n<5?0:5].p,'passage placement');
+        check(practiceItems.map(q=>q.id).join()===passageOrder,'ordered reading');
+        practiceIndex++;
+        drawPractice();
+      }
+      document.getElementById('restartPractice').click();
+      check(practiceIndex===0 && practiceItems.length===15 && practiceItems[5].topic==='Cloze test','restart reading');
       document.getElementById('reviewedPractice').click();
       check(practiceItems.length===Object.values(reviewedGroups).reduce((n,g)=>n+Object.keys(g).length,0) && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
       for(const s of SUBJECTS)check(reviewedRound(s,'All').every(q=>q.subject===s),'reviewed subject');
@@ -100,6 +113,9 @@ def check_bank(page):
           for(const s of SUBJECTS) check(paper.filter(q=>q.subject===s).length===expectedSplit[s],'split');
           check(paper.every(q=>q.topic!=='Approved reading text'),'novel');
           sets.add(ids.slice(0,60).sort().join());
+          for(const family of [[25,5221,5602],[26,5222,5224,5605],[27,5223],[5225,5227,5604],[5233,5601],[5603,5606]]){
+            check(family.filter(i=>paper.includes(examSlots[i])).length<=1,'repeated interpretation family');
+          }
           const passages=paper.filter(q=>q.p);
           check(passages.length===15,'passage count');
           for(const size of [5,10]){

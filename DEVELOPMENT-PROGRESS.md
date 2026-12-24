@@ -1,5 +1,14 @@
 # JAMB Prep development progress
 
+## Sentence interpretation and reviewed passage practice after ae535ed
+
+Hosted science CI 51529686424 passed. E02-O05 (English p. 2) now has evidence for both meaning preservation and implied meaning. The 15 previously fingerprinted sentence items retain their earlier review. Nine more keys were checked against concession, event order, conditional logic, degree and implied judgement. Four new applications on quantifiers, timing, regret and qualified possibility await another review. The CBT sampler separates six families of near-duplicate sentences before filling the nine slots. No historical identities were retired.
+
+The new English practice control draws an intact five-item comprehension set and ten-item cloze set from seven and two previously reviewed blocks respectively. All 55 records come from the fingerprinted desk pool, with no additional review claimed. Offline browser regression checks block order, restart and 1,000 seeded papers for repeated sentence families. Source, trace, storage and offline upgrade tests passed from 865f6b3 and 09f2076 including interrupted update recovery.
+
+37 topics meet the local rubric. Of 594 objectives, 123 meet it, eight are partial and 463 remain provisional. 273 of 305 defined skills meet it. Of 6,704 identities, 2,479 have computed keys and 949 have desk checks. Another 189 are author checked and 3,087 are pending. The 2,176 records in Reviewed practice and 55 separate passage records are distinct. Full CBT remains provisional. No change to novel exclusion or publication settings.
+
+Next, review the 31 Mood, tense, aspect and number records against E02-O04.4–7. Also required for the English quotas are Degree and question tags, Word classes, Clause and sentence patterns, and Ordinary, figurative and idiomatic usage. Full mock certification requires checking eligibility and subject breadth as well as the key ledger.
 ## Science milestone after 09f2076
 
 36 topics, 122/594 local full statements and 271/305 mapped skills. Of 6,700 identities there are 2,479 calculated keys, 940 desk checks, 185 author checks and 3,096 pending. Reviewed practice has 2,152 records. The previous hosted run 51529041325 passed. Local source and browser regression passed including 1,000 papers and recovery from 865f6b3, 09f2076 and failed installation.

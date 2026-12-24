@@ -424,5 +424,9 @@
   ],
   "C04-O22": [
     "10:match isotope uses to properties"
+  ],
+  "E02-O05": [
+    "04:preserve meaning in paraphrase",
+    "08:interpret implied sentence meaning"
   ]
 }

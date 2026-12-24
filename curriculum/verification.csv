@@ -24,9 +24,9 @@ qx8rot3-oapehj,English,Antonyms,True,English desk review,E02-O02.2,Choose the wo
 q1q9e0qt-dnu5wn,English,Antonyms,True,English desk review,E02-O02.2,Choose the word opposite in meaning to “diminish”.,augment
 qql18ts-1itord8,English,Antonyms,True,English desk review,E02-O02.2,Choose the word opposite in meaning to “taciturn”.,talkative
 q12ijqnc-udsrig,English,Antonyms,True,English desk review,E02-O02.2,Choose the word opposite in meaning to “ephemeral”.,permanent
-q9jw893-1w4btrr,English,Sentence interpretation,True,pending,,"Despite his wealth, Mr. Bello lives modestly. This means that Mr. Bello ___.",lives more simply than his income would suggest
-q18s2h7m-1fj8q7q,English,Sentence interpretation,True,pending,,No sooner had the teacher entered than the noise stopped. This means that ___.,the noise stopped immediately after the teacher entered
-qzo4wtu-vl6j8w,English,Sentence interpretation,True,pending,,Only a fool would reject such an offer. This implies that ___.,any sensible person would accept the offer
+q9jw893-1w4btrr,English,Sentence interpretation,True,English desk review,E02-O05.1,"Despite his wealth, Mr. Bello lives modestly. This means that Mr. Bello ___.",lives more simply than his income would suggest
+q18s2h7m-1fj8q7q,English,Sentence interpretation,True,English desk review,E02-O05.1,No sooner had the teacher entered than the noise stopped. This means that ___.,the noise stopped immediately after the teacher entered
+qzo4wtu-vl6j8w,English,Sentence interpretation,True,English desk review,E02-O05.2,Only a fool would reject such an offer. This implies that ___.,any sensible person would accept the offer
 qglhnu4-1r2p8f6,English,"Ordinary, figurative and idiomatic usage",True,pending,,The expression “she bit off more than she could chew” means that she ___.,attempted more than she could manage
 q17rd1ir-17r15dv,English,"Ordinary, figurative and idiomatic usage",True,pending,,The manager “burnt the midnight oil” before the audit. This means that he ___.,worked late into the night
 qx5kgxp-lpk12j,English,Concord (agreement),True,English desk review,E02-O04.8,Neither the principal nor the teachers ___ aware of the change.,were
@@ -5213,21 +5213,21 @@ q13lusqu-13fnxm6,English,Clause and sentence patterns,True,pending,,"In “She c
 q1q7e4re-1rwrnqq,English,Clause and sentence patterns,True,pending,,"In “If you study, you will pass.”, the clause “If you study” is ___.",an adverbial clause of condition
 q9pzpcs-4rlpte,English,Clause and sentence patterns,True,pending,,"In “Where he went is a mystery.”, the clause “Where he went” is ___.",a noun clause
 q1l5y5ov-1sz162r,English,Clause and sentence patterns,True,pending,,"In “The book that I bought is on the table.”, the clause “that I bought” is ___.",a relative (adjectival) clause
-qnlc8un-1mjhl9b,English,Sentence interpretation,True,English desk review,,"Which of the following best interprets the sentence: “Despite his wealth, Mr. Bello lives modestly.”",He lives more simply than his income would suggest.
-q5i07lc-ny393u,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “No sooner had the teacher entered than the noise stopped.”,The noise stopped as soon as the teacher entered.
-q1uj55ko-1ag9mhe,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “Only a fool would reject such an offer.”,Any sensible person would accept the offer.
-qful7vd-n7j13j,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “Hardly had she sat down when the bell rang.”,The bell rang almost immediately after she sat down.
-q87a3xv-1yecdvz,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “The principal would have approved the plan had he been informed.”,"The principal was not informed, so he did not approve."
-q1o2eeuv-axya9f,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “She is not so much a teacher as a friend.”,She behaves more like a friend than a teacher.
-q1hawwyb-18lvq7l,English,Sentence interpretation,True,English desk review,,"Which of the following best interprets the sentence: “Had I known, I would have come earlier.”","I did not know, so I did not come earlier."
-q1xr004c-wzyyma,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “He is too weak to lift the box.”,He cannot lift the box because he is weak.
-qvba17h-klit53,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “Seldom does he complain about the food.”,He rarely complains about the food.
-q61sak8-be6yqo,English,Sentence interpretation,True,English desk review,,"Which of the following best interprets the sentence: “The more he studied, the less he understood.”",His understanding decreased as his studying increased.
-q1mjxmoa-1l67kme,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “It is high time we left.”,We should have left already.
-q1nx8048-qgi6g2,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “I would rather you stayed.”,The speaker prefers that you stay.
-q12scbd6-19z9982,English,Sentence interpretation,True,English desk review,,"Which of the following best interprets the sentence: “Unless you work hard, you will fail.”","If you do not work hard, you will fail."
-q1sw0ndt-1k8x2u1,English,Sentence interpretation,True,English desk review,,"Which of the following best interprets the sentence: “The thief, as well as his accomplices, was arrested.”",The thief and his accomplices were all arrested.
-ql96hkr-1opbw2l,English,Sentence interpretation,True,English desk review,,Which of the following best interprets the sentence: “He could not but laugh.”,He had to laugh.
+qnlc8un-1mjhl9b,English,Sentence interpretation,True,English desk review,E02-O05.1,"Which of the following best interprets the sentence: “Despite his wealth, Mr. Bello lives modestly.”",He lives more simply than his income would suggest.
+q5i07lc-ny393u,English,Sentence interpretation,True,English desk review,E02-O05.1,Which of the following best interprets the sentence: “No sooner had the teacher entered than the noise stopped.”,The noise stopped as soon as the teacher entered.
+q1uj55ko-1ag9mhe,English,Sentence interpretation,True,English desk review,E02-O05.2,Which of the following best interprets the sentence: “Only a fool would reject such an offer.”,Any sensible person would accept the offer.
+qful7vd-n7j13j,English,Sentence interpretation,True,English desk review,E02-O05.1,Which of the following best interprets the sentence: “Hardly had she sat down when the bell rang.”,The bell rang almost immediately after she sat down.
+q87a3xv-1yecdvz,English,Sentence interpretation,True,English desk review,E02-O05.2,Which of the following best interprets the sentence: “The principal would have approved the plan had he been informed.”,"The principal was not informed, so he did not approve."
+q1o2eeuv-axya9f,English,Sentence interpretation,True,English desk review,E02-O05.1,Which of the following best interprets the sentence: “She is not so much a teacher as a friend.”,She behaves more like a friend than a teacher.
+q1hawwyb-18lvq7l,English,Sentence interpretation,True,English desk review,E02-O05.2,"Which of the following best interprets the sentence: “Had I known, I would have come earlier.”","I did not know, so I did not come earlier."
+q1xr004c-wzyyma,English,Sentence interpretation,True,English desk review,E02-O05.1,Which of the following best interprets the sentence: “He is too weak to lift the box.”,He cannot lift the box because he is weak.
+qvba17h-klit53,English,Sentence interpretation,True,English desk review,E02-O05.1,Which of the following best interprets the sentence: “Seldom does he complain about the food.”,He rarely complains about the food.
+q61sak8-be6yqo,English,Sentence interpretation,True,English desk review,E02-O05.1,"Which of the following best interprets the sentence: “The more he studied, the less he understood.”",His understanding decreased as his studying increased.
+q1mjxmoa-1l67kme,English,Sentence interpretation,True,English desk review,E02-O05.2,Which of the following best interprets the sentence: “It is high time we left.”,We should have left already.
+q1nx8048-qgi6g2,English,Sentence interpretation,True,English desk review,E02-O05.2,Which of the following best interprets the sentence: “I would rather you stayed.”,The speaker prefers that you stay.
+q12scbd6-19z9982,English,Sentence interpretation,True,English desk review,E02-O05.1,"Which of the following best interprets the sentence: “Unless you work hard, you will fail.”","If you do not work hard, you will fail."
+q1sw0ndt-1k8x2u1,English,Sentence interpretation,True,English desk review,E02-O05.1,"Which of the following best interprets the sentence: “The thief, as well as his accomplices, was arrested.”",The thief and his accomplices were all arrested.
+ql96hkr-1opbw2l,English,Sentence interpretation,True,English desk review,E02-O05.2,Which of the following best interprets the sentence: “He could not but laugh.”,He had to laugh.
 q1yucf4n-17vdoy3,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,English desk review,E03-O01.1,"In careful British speech, which word has the same stressed vowel as “seat”?",field
 qw0b0m4-14umu7i,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,English desk review,E03-O01.1,"In careful British speech, which word has the same stressed vowel as “field”?",receive
 q1lyl0ht-1c8b5jb,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,English desk review,E03-O01.1,"In careful British speech, which word has the same stressed vowel as “key”?",receive
@@ -5593,12 +5593,12 @@ q1937r7h-17w7w9d,English,Antonyms,True,English desk review,E02-O02.2,Choose the 
 q1afdokr-lmbo3n,English,Antonyms,True,English desk review,E02-O02.2,The antonym of “expand” is ___.,contract
 q1etmhl9-jh6u3,English,Antonyms,True,English desk review,E02-O02.2,Choose the opposite of “transparent” as used to describe a material.,opaque
 q4nn7gp-pyl2xn,English,Antonyms,True,English desk review,E02-O02.2,Choose the opposite of “hostile”.,Friendly
-q8nty5u-dsbrfe,English,Sentence interpretation,True,pending,,"“Unless you hurry, you will miss the bus” means ___.",You will miss the bus if you do not hurry.
-q1hkt6hk-u74buq,English,Sentence interpretation,True,pending,,"“Despite the heavy rain, the match continued” means ___.",The match continued although it rained heavily.
-q1f4xhrc-egs1oi,English,Sentence interpretation,True,pending,,“He is too proud to apologise” means ___.,He is so proud that he will not apologise.
-qxtvbiw-15b7lby,English,Sentence interpretation,True,pending,,"“Had I known about the delay, I would have left later” means that the speaker:",did not know about the delay
-quwkqce-18huyt8,English,Sentence interpretation,True,pending,,“No sooner had the bell rung than the pupils left” means:,the pupils left immediately after the bell rang
-qq0y5ry-1026xaa,English,Sentence interpretation,True,pending,,“He is too proud to apologise” means that he:,is so proud that he will not apologise
+q8nty5u-dsbrfe,English,Sentence interpretation,True,English desk review,E02-O05.1,"“Unless you hurry, you will miss the bus” means ___.",You will miss the bus if you do not hurry.
+q1hkt6hk-u74buq,English,Sentence interpretation,True,English desk review,E02-O05.1,"“Despite the heavy rain, the match continued” means ___.",The match continued although it rained heavily.
+q1f4xhrc-egs1oi,English,Sentence interpretation,True,English desk review,E02-O05.1,“He is too proud to apologise” means ___.,He is so proud that he will not apologise.
+qxtvbiw-15b7lby,English,Sentence interpretation,True,English desk review,E02-O05.2,"“Had I known about the delay, I would have left later” means that the speaker:",did not know about the delay
+quwkqce-18huyt8,English,Sentence interpretation,True,English desk review,E02-O05.1,“No sooner had the bell rung than the pupils left” means:,the pupils left immediately after the bell rang
+qq0y5ry-1026xaa,English,Sentence interpretation,True,English desk review,E02-O05.1,“He is too proud to apologise” means that he:,is so proud that he will not apologise
 qbnbeor-yecatd,English,Degree and question tags,True,pending,,Choose the correct comparative form: “This road is ___ than that one.”,narrower
 qh1gfmz-13o7ttf,English,Degree and question tags,True,pending,,"“They did not arrive early, ___?”",did they
 q1y4xobi-u77g9c,English,Degree and question tags,True,pending,,Choose the correct sentence.,"Of the three, Ada is the tallest."
@@ -6612,6 +6612,10 @@ qcfywia-1kxx3xu,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O21.2
 q1ra8duz-115vyd7,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O19.1,"A source gives three beams. Paper stops X, a few millimetres of aluminium stop Y, and thick lead attenuates Z. Which is the typical order X, Y, Z?","α, β, γ"
 q1jnk8uj-1honqel,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O22.1,A factory monitors paper thickness with a source and detector on opposite sides. The corrected count falls as paper gets thicker. Why choose a suitable beta source?,Paper absorbs a measurable fraction of the beam
 q1qp8t2o-qj355k,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O20.2,A detector reads 260 counts/min initially and 50 counts/min after 9 hours. Background is 20 counts/min. Find the half-life.,3 hours
+qvx0df7-1kuhwat,English,Sentence interpretation,True,"new, author checked",E02-O05.1,“Not all the witnesses agreed” is closest in meaning to which statement?,At least one witness did not agree.
+q1c1iuye-1iln6cc,English,Sentence interpretation,True,"new, author checked",E02-O05.1,“The editor approved the report only after the figures were checked.” Which statement preserves the timing?,The check came before approval.
+q6abxtq-1dxxsb0,English,Sentence interpretation,True,"new, author checked",E02-O05.2,“If only I had kept the receipt!” What does the speaker convey?,Regret about failing to keep it
+q1lzmced-b8rn7h,English,Sentence interpretation,True,"new, author checked",E02-O05.2,"A manager says, “I would not rule out a second interview.” What is the safest interpretation?",Another interview remains possible.
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
