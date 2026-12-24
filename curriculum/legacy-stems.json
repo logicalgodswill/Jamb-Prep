@@ -167,6 +167,62 @@
     "A card is drawn from a pack of 52. Find the probability of getting a heart.",
     "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a heart."
   ],
+  "1730": [
+    "A length of 40 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 40 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1735": [
+    "A length of 20 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 20 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
+  "1739": [
+    "A length of 50 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 50 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1743": [
+    "A length of 200 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 200 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1746": [
+    "A length of 80 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 80 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1749": [
+    "A length of 100 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 100 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
+  "1754": [
+    "A length of 200 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 200 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1758": [
+    "A length of 40 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 40 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
+  "1760": [
+    "A length of 100 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 100 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1764": [
+    "A length of 40 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 40 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1770": [
+    "A length of 20 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 20 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1776": [
+    "A length of 20 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 20 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1779": [
+    "A length of 100 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 100 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1781": [
+    "A length of 50 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 50 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
   "1788": [
     "Two forces of 6 N and 17 N act in opposite directions along the same line. The resultant is ___.",
     "Two forces of 6 N and 17 N act in opposite directions along the same line. The magnitude of the resultant is ___."

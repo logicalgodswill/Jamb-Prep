@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Measurements and position after e8912c4
+
+Hosted 51660310464 passed for non-metals. Rechecked P01–02 with 69 calculations or dimensional derivations plus two desk decisions. Preserved existing position graph items. Fixed uncertainty terminology, instrument resolution and redundant numerical distractors. Integrity caught equivalent decimal representations in an unpublished significant-figure exercise. Replaced it with a rounding problem that distinguishes answers numerically. Added 11 provisional records and a labelled position plot. All local checks passed after correction including 2,000 papers, storage and offline upgrade from e8912c4.
+
+538/594 local objectives, 56 candidates. 910 mapped skills and 100 groups. 5854 standalone and 60 grouped slots. 4128 calculated, 2093 desk, 593 author-only and 296 pending. Next P10 machines followed by wave and optical topics.
+
 ## Non-metals after c958814
 
 Hosted 51659848056 passed for metals. Closed C15-O01–26 with 40 desk decisions, nine volume-ratio checks and 17 provisional applications. Corrected graphite conduction along sheets, specified theoretical ammonia yield and distinguished observation from proof of identity. The source wording for nitric acid conflates laboratory preparation with the ammonia route. Instruction distinguishes nitrate displacement from industrial Ostwald oxidation. Retained existing coke and synthesis-gas work.

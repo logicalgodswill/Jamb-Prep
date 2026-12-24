@@ -886,3 +886,26 @@ C15-O23.1,C15-O23,9,C15-C18 C15-C19,9,haemoglobin and incomplete combustion,loca
 C15-O24.1,C15-O24,9,C15-C20,9,coal rank,local rubric met
 C15-O25.1,C15-O25,9,C15-C20,9,coal uses,local rubric met
 C15-O26.1,C15-O26,9,C15-C20,9,wood and coal products,local rubric met
+P01-O01.1,P01-O01,1,P01-C02,1,linear and powered units,local rubric met
+P01-O02.1,P01-O02,1,P01-C02,1,select and read a scale,local rubric met
+P01-O03.1,P01-O03,1,P01-C02,1,displacement volume,local rubric met
+P01-O03.2,P01-O03,1,P01-C02,1,geometry and grid estimates,local rubric met
+P01-O04.1,P01-O04,1,P01-C03 P01-C04,1,mass conversion,local rubric met
+P01-O05.1,P01-O05,1,P01-C05 P01-C06,1,balance and tare,local rubric met
+P01-O06.1,P01-O06,1,P01-C07 P01-C08,1,time units,local rubric met
+P01-O07.1,P01-O07,1,P01-C09,1,period timing,local rubric met
+P01-O08.1,P01-O08,1,P01-C10,1,base SI pairs,local rubric met
+P01-O09.1,P01-O09,2,P01-C11 P01-C12,2,derived units,local rubric met
+P01-O10.1,P01-O10,2,P01-C13 P01-C14 P01-C15,2,dimensional exponents,local rubric met
+P01-O11.1,P01-O11,2,P01-C15,2,dimension to unit,local rubric met
+P01-O12.1,P01-O12,2,P01-C15,2,homogeneity,local rubric met
+P01-O13.1,P01-O13,2,P01-C16 P01-C17,2,zero error and resolution,local rubric met
+P01-O14.1,P01-O14,2,P01-C18,2,percentage uncertainty,local rubric met
+P01-O14.2,P01-O14,2,P01-C19,2,significant figures,local rubric met
+P01-O15.1,P01-O15,2,P01-C20,2,scientific notation,local rubric met
+P02-O01.1,P02-O01,2,P02-C01,2,curves and calipers,local rubric met
+P02-O02.1,P02-O02,2,P02-C01,2,micrometer correction,local rubric met
+P02-O03.1,P02-O03,2,P02-C02 P02-C03,2,distance versus displacement,local rubric met
+P02-O04.1,P02-O04,2,P02-C04 P02-C05,2,bearing and direction,local rubric met
+P02-O05.1,P02-O05,2,P02-C04 P02-C05,2,coordinates and frame,local rubric met
+P02-O06.1,P02-O06,2,P02-C04,2,graph gradients,local rubric met

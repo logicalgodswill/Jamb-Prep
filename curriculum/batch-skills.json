@@ -1819,5 +1819,70 @@
   ],
   "C15-O26": [
     "20:wood and coal products"
+  ],
+  "P01-O01": [
+    "02:linear and powered units"
+  ],
+  "P01-O02": [
+    "02:select and read a scale"
+  ],
+  "P01-O03": [
+    "02:displacement volume",
+    "02:geometry and grid estimates"
+  ],
+  "P01-O04": [
+    "03+04:mass conversion"
+  ],
+  "P01-O05": [
+    "05+06:balance and tare"
+  ],
+  "P01-O06": [
+    "07+08:time units"
+  ],
+  "P01-O07": [
+    "09:period timing"
+  ],
+  "P01-O08": [
+    "10:base SI pairs"
+  ],
+  "P01-O09": [
+    "11+12:derived units"
+  ],
+  "P01-O10": [
+    "13+14+15:dimensional exponents"
+  ],
+  "P01-O11": [
+    "15:dimension to unit"
+  ],
+  "P01-O12": [
+    "15:homogeneity"
+  ],
+  "P01-O13": [
+    "16+17:zero error and resolution"
+  ],
+  "P01-O14": [
+    "18:percentage uncertainty",
+    "19:significant figures"
+  ],
+  "P01-O15": [
+    "20:scientific notation"
+  ],
+  "P02-O01": [
+    "01:curves and calipers"
+  ],
+  "P02-O02": [
+    "01:micrometer correction"
+  ],
+  "P02-O03": [
+    "02+03:distance versus displacement"
+  ],
+  "P02-O04": [
+    "04+05:bearing and direction"
+  ],
+  "P02-O05": [
+    "04+05:coordinates and frame"
+  ],
+  "P02-O06": [
+    "04:graph gradients"
   ]
 }
