@@ -694,3 +694,24 @@ P38-O07.1,P38-O07,17,P38-C11,17,series resonance,local rubric met
 P38-O08.1,P38-O08,17,P38-C11,17,resonant frequency,local rubric met
 P38-O09.1,P38-O09,17,P38-C08,17,power factor and average power,local rubric met
 P38-O09.2,P38-O09,17,P38-C08,17,instantaneous power,local rubric met
+C17-O01.1,C17-O01,10,C17-C01 C17-C03,10,homologues and formulae,local rubric met
+C17-O02.1,C17-O02,10,C17-C01,10,locate parent chain and number branches,local rubric met
+C17-O03.1,C17-O03,10,C17-C01,10,carbon valence and catenation,local rubric met
+C17-O04.1,C17-O04,10,C17-C01,10,identify functional groups,local rubric met
+C17-O05.1,C17-O05,10,C17-C01,10,empirical ratios,local rubric met
+C17-O05.2,C17-O05,10,C17-C01,10,derive molecular formula,local rubric met
+C17-O06.1,C17-O06,10,C17-C03,10,physical trends,local rubric met
+C17-O07.1,C17-O07,10,C17-C04,11,enumerate carbon skeletons,local rubric met
+C17-O08.1,C17-O08,11,C17-C04 C17-C05,11,structural versus geometric isomerism,local rubric met
+C17-O09.1,C17-O09,11,C17-C02 C17-C05 C17-C06,10 11,classify hydrocarbons,local rubric met
+C17-O10.1,C17-O10,11,C17-C03 C17-C05 C17-C06,10 11,substitution versus addition,local rubric met
+C17-O10.2,C17-O10,11,C17-C03,10,combustion ratios,local rubric met
+C17-O11.1,C17-O11,11,C17-C03 C17-C06 C17-C07,10 11,uses and production,local rubric met
+C17-O12.1,C17-O12,11,C17-C04,11,crude oil composition,local rubric met
+C17-O13.1,C17-O13,11,C17-C04,11,fractions and uses,local rubric met
+C17-O14.1,C17-O14,11,C17-C04,11,cracking reforming and octane,local rubric met
+C17-O15.1,C17-O15,11,C17-C05,11,addition and condensation,local rubric met
+C17-O16.1,C17-O16,11,C17-C05,11,sulphur cross-links,local rubric met
+C17-O17.1,C17-O17,11,C17-C06,11,terminal alkyne observation,local rubric met
+C17-O18.1,C17-O18,11,C17-C02 C17-C07,10 11,aromatic versus aliphatic,local rubric met
+C17-O19.1,C17-O19,11,C17-C07,11,benzene bonding and reactivity,local rubric met

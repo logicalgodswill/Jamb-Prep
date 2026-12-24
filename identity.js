@@ -12,6 +12,11 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qpoenwk-fkd61o','q1ppl2ga-upmu20'],
+  ['q1sjhst-1pouf6t','qwgf8ez-13wq6kf'],
+  ['q1ejfw5u-tn7ty4','q1r66rro-1nz04vc'],
+  ['q1sra8n0-6wbz7k','qn9bzns-glwksa'],
+  ['q1ysauuy-1x5avem','q15inl6e-ety284'],
   ['qbsdekf-1wuk5yz','q16xico8-17fwjk8'],
   ['qu0ykeu-gt0c3q','q1p9g41h-19rachh'],
   ['q1sakwtz-cxqn1','q4m2apw-ybp1im'],
@@ -839,6 +844,10 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['q1ppl2ga-upmu20','2103'],
+  ['q1r66rro-1nz04vc','0132'],
+  ['qn9bzns-glwksa','0132'],
+  ['q15inl6e-ety284','0132'],
   ['q1biqjx-1dwho8n','1023'],
   ['q168ffp3-15z9pup','1230'],
   ['q8l0ep-afeed7','1023'],
@@ -1162,7 +1171,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:14, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:15, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1371,6 +1380,11 @@ const batchTwelveCredit = {
     "c0"
   ]
 };
+const batchThirteenCredit = {
+  "qn9bzns-glwksa": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1477,6 +1491,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13].includes(record.revision)) &&
        batchTwelveCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14].includes(record.revision)) &&
+       batchThirteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

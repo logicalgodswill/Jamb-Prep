@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## C17 hydrocarbons after be58705
+
+Hosted run 51613909390 passed. Checked 69 bank records and three prerequisites. Identified LPG as primarily propane and butane. Separated spark ignition and compression ignition options, retaining old credit for the broad vehicle answer in the diesel record. Revision 15 and both mock samplers are tested. The seven-carbon isomer count is an extension outside C17-C04 and excluded from new exams and the reviewed rotation. Added 13 author-only items plus a chain and benzene diagram. Terminal alkyne tests are interpreted only as written observations.
+
+Local source and identity checks, 2000 papers, offline graphs and upgrade from be58705 passed. Cumulative 381/594 objectives locally supported, two partial and 211 candidate only. 716 skills, 87 groups, 5043 standalone and 60 grouped slots. Of 6997 records, 3929 calculated, 1800 desk, 480 author-only and 788 pending. Next C17-O20 to O25 and O30 to O41. Keep the accepted O26 to O29 work.
+
 ## Alternating current after 8ff6b68
 
 Hosted run 51613089224 passed for abadefe. P38 now has 14 mapped skills with desk or calculation evidence plus six provisional applications. Qualified peak-to-rms conversions as sinusoidal, included phasor addition, phase sign, average versus instantaneous power and the resonance condition. The working PDF’s broken frequency layout is interpreted by solving 2πfL=1/(2πfC). The retired duplicate at 3665 remains excluded. Prior slots, 2000 papers, mobile offline diagrams, failure recovery and upgrades from abadefe and 8ff6b68 passed.

@@ -1317,5 +1317,64 @@
   "P38-O09": [
     "08:power factor and average power",
     "08:instantaneous power"
+  ],
+  "C17-O01": [
+    "01+03:homologues and formulae"
+  ],
+  "C17-O02": [
+    "01:locate parent chain and number branches"
+  ],
+  "C17-O03": [
+    "01:carbon valence and catenation"
+  ],
+  "C17-O04": [
+    "01:identify functional groups"
+  ],
+  "C17-O05": [
+    "01:empirical ratios",
+    "01:derive molecular formula"
+  ],
+  "C17-O06": [
+    "03:physical trends"
+  ],
+  "C17-O07": [
+    "04:enumerate carbon skeletons"
+  ],
+  "C17-O08": [
+    "04+05:structural versus geometric isomerism"
+  ],
+  "C17-O09": [
+    "02+05+06:classify hydrocarbons"
+  ],
+  "C17-O10": [
+    "03+05+06:substitution versus addition",
+    "03:combustion ratios"
+  ],
+  "C17-O11": [
+    "03+06+07:uses and production"
+  ],
+  "C17-O12": [
+    "04:crude oil composition"
+  ],
+  "C17-O13": [
+    "04:fractions and uses"
+  ],
+  "C17-O14": [
+    "04:cracking reforming and octane"
+  ],
+  "C17-O15": [
+    "05:addition and condensation"
+  ],
+  "C17-O16": [
+    "05:sulphur cross-links"
+  ],
+  "C17-O17": [
+    "06:terminal alkyne observation"
+  ],
+  "C17-O18": [
+    "02+07:aromatic versus aliphatic"
+  ],
+  "C17-O19": [
+    "07:benzene bonding and reactivity"
   ]
 }

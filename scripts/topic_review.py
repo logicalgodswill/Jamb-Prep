@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from hydrocarbon_check import assess as hydrocarbons
 from ac_check import assess as ac
 from current_check import assess as circuits
 from electro_check import assess as electrolysis
@@ -30,6 +31,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (hydrocarbons,('Organic compounds: nomenclature and hydrocarbons',)),
     (ac,('Simple a.c. circuits',)),
     (circuits,('Current electricity','Electrical energy and power')),
     (electrolysis,('Conduction of electricity through liquids and gases','Electrolysis and electrochemical cells')),
