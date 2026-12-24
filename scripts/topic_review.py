@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from induction_check import assess as induction
 from static_check import assess as static_field
 from capacitor_check import assess as capacitors
 from cell_check import assess as cells
@@ -36,6 +37,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (induction,('Electromagnetic induction',)),
     (static_field,('Electrostatics',)),
     (capacitors,('Capacitors',)),
     (cells,('Electric cells',)),

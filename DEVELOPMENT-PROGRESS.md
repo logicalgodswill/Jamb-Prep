@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Electromagnetic induction after 8683081
+
+Hosted 51658308896 passed for electrostatics. P37-O01–15. Checked 66 calculations and eight conceptual records. Specified per-turn flux, average emf magnitudes and mutually perpendicular rod geometry. Separated generator torque and falling magnet energy applications. Revision 18 keeps prior credit for removing a transformer core where the old question did not require retaining an iron path. Added eight provisional applications and a slip-ring diagram.
+
+Local checks passed including saved credit, 2,000 papers and offline upgrades from 8683081. 445/594 objectives locally supported, two partial and 147 candidates. 802 skills, 95 groups, 5540 standalone and 60 passage slots. 4040 calculated, 1966 desk, 531 author-only and 511 pending. Next P41 electronics.
+
 ## Electrostatics after d082f46
 
 Hosted 51658024574 passed for capacitors. P30-O01–06 pages 13–14. Checked 68 calculations, including existing Coulomb, work and plate families, and five conceptual keys. Clarified grounding order, negative test charges, force scaling and lightning protection. Replaced the implication that point leakage alone protects buildings. Added field patterns and five provisional applications.

@@ -786,3 +786,18 @@ P30-O04.1,P30-O04,13,P30-C05 P30-C06,13,force per charge and field gradient,loca
 P30-O04.2,P30-O04,13,P30-C06,13,potential and energy,local rubric met
 P30-O05.1,P30-O05,13,P30-C05,13,superpose charge fields,local rubric met
 P30-O06.1,P30-O06,14,P30-C07,14,surface distribution and lightning protection,local rubric met
+P37-O01.1,P37-O01,16,P37-C02,16,changing linkage and induced emf,local rubric met
+P37-O02.1,P37-O02,16,P37-C03,16,flux rate and motional geometry,local rubric met
+P37-O03.1,P37-O03,16,P37-C04,16,mechanical work and opposition,local rubric met
+P37-O04.1,P37-O04,16,P37-C05,16,generator rings and output,local rubric met
+P37-O05.1,P37-O05,16,P37-C06,16,turns and type,local rubric met
+P37-O06.1,P37-O06,16,P37-C06,16,transformer voltage current and power,local rubric met
+P37-O07.1,P37-O07,16,P37-C07,16,induction coil function,local rubric met
+P37-O08.1,P37-O08,16,P37-C07,16,interrupted current and voltage pulses,local rubric met
+P37-O09.1,P37-O09,16,P37-C08 P37-C09,16,self and mutual induction,local rubric met
+P37-O10.1,P37-O10,16,P37-C10,16,henry definition,local rubric met
+P37-O11.1,P37-O11,16,P37-C09,16,uncoupled series and parallel inductors,local rubric met
+P37-O12.1,P37-O12,16,P37-C11,16,stored magnetic energy,local rubric met
+P37-O13.1,P37-O13,16,P37-C12,16,inductor applications,local rubric met
+P37-O14.1,P37-O14,17,P37-C14,16,limit eddy current losses,local rubric met
+P37-O15.1,P37-O15,17,P37-C15,16,use eddy currents,local rubric met

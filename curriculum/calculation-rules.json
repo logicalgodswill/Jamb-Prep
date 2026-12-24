@@ -66,7 +66,7 @@
   "Convert # K to degrees Celsius.": 2388,
   "An object is # cm from a converging lens of focal length # cm. Find the image distance.": 3076,
   "A potential difference of # V is applied across parallel plates # m apart. Find the electric field intensity between them.": 3198,
-  "A coil of # turns experiences a flux change of # Wb in # s. Find the induced e.m.f.": 3602,
+  "A coil of # turns experiences a flux change per turn of # Wb in # s. Find the magnitude of the average induced e.m.f.": 3602,
   "A transistor has a collector current of # mA and a base current of # μA. Find its current gain.": 3849,
   "The solubility of a salt is # g/# g water at # °C and # g/# g water at # °C. What mass crystallises out when a saturated solution containing # g of water is cooled from # °C to # °C?": 4257,
   "Find the sum of the first # terms of the A.P. #, #, #, …": 212,

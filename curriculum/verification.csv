@@ -134,7 +134,7 @@ qi0pc8-2r9wn6,Physics,Electric cells,True,physics desk review,P32-O02.1,Which of
 q1c1614w-12curp6,Physics,Current electricity,True,physics desk review,P33-O01.1,A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the terminal potential difference.,5 V
 qtvi63l-121tdq7,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
 qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
-qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,"rule 135, 60 V",An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,60 V
+qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,60 V
 q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,The peak value of a sinusoidal alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
 q646myq-1myed7u,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 4 days. What fraction remains after 12 days?,1/8
 q1pv5yjc-ghm4l0,Physics,Elementary modern physics,True,pending,,Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
@@ -302,8 +302,8 @@ q11sht5-16y8xy5,Physics,Magnets and magnetic fields,True,physics desk review,P35
 qt4ctdq-18ebefm,Physics,Magnets and magnetic fields,True,physics desk review,P35-O08.1,The angle between the geographic meridian and the magnetic meridian at a place is called the ___.,angle of declination
 q1nzb5l7-1l76ckv,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O01.1,"In Fleming’s left-hand rule, the thumb points in the direction of the ___.",force (motion)
 qf6l7b2-17f7i4y,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O02.1,Two parallel wires carrying currents in the same direction ___.,attract each other
-q1wwn37t-159hz7r,Physics,Electromagnetic induction,True,pending,,Lenz’s law is an example of the conservation of ___.,energy
-qhybmsp-tx5mqd,Physics,Electromagnetic induction,True,pending,,A step-up transformer has ___.,more turns on the secondary coil than on the primary
+q1wwn37t-159hz7r,Physics,Electromagnetic induction,True,physics desk review,P37-O03.1,Lenz’s law is an example of the conservation of ___.,energy
+qhybmsp-tx5mqd,Physics,Electromagnetic induction,True,physics desk review,P37-O05.1,A step-up transformer has ___.,more turns on the secondary coil than on the primary
 qre3tyn-1r3oan3,Physics,Simple a.c. circuits,True,physics desk review,P38-O06.1,Find the inductive reactance of a coil of inductance 0.1/π H at 50 Hz.,10 Ω
 qithyek-1w4yteo,Physics,Simple a.c. circuits,True,physics desk review,P38-O07.1,"In a series R-L-C circuit at resonance, the impedance is ___.",a minimum (equal to R)
 q7zd750-4a1xoq,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O03.1,"According to Faraday’s first law, the mass deposited during electrolysis is proportional to ___.",the quantity of charge passed
@@ -3594,66 +3594,66 @@ qk91z2m-df10cs,Physics,Force on a current-carrying conductor,True,calculated,P36
 q1gnokd6-1h4aeuc,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 2 A at right angles to a field of 1 T. Find the force on it.,4 N
 q1dsuvf0-1mttggy,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 0.2 m long carries 5 A at right angles to a field of 0.2 T. Find the force on it.,0.2 N
 q1fban0t-ra3k6r,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A wire 2 m long carries 10 A at right angles to a field of 0.1 T. Find the force on it.,2 N
-q1h19s7t-csll5d,Physics,Electromagnetic induction,True,calculated,"rule 135, 55 V",An ideal transformer has 200 primary turns and 100 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,55 V
-qjaivm5-fx6jsj,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 220 V down to 22 V. The secondary current is 10 A. Find the primary current.,1 A
-q1qo1udj-1av890x,Physics,Electromagnetic induction,True,calculated,"rule 3602, 2 V",A coil of 100 turns experiences a flux change of 0.01 Wb in 0.5 s. Find the induced e.m.f.,2 V
-qwlcpb6-1nv6n56,Physics,Electromagnetic induction,True,pending,,A conductor 0.5 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.,0.1 V
-q1bwgrd6-hlent8,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 1 H carrying a current of 2 A.,2 J
-q1faew96-84iroc,Physics,Electromagnetic induction,True,pending,,Lenz’s law is a consequence of the conservation of ___.,energy
-qhmy764-439j4e,Physics,Electromagnetic induction,True,pending,,A step-up transformer has ___.,more turns on the secondary coil than on the primary
-qscac9p-1s9fpr9,Physics,Electromagnetic induction,True,pending,,Eddy current losses in a transformer core are reduced by ___.,laminating the core
-qmdvqg3-15midev,Physics,Electromagnetic induction,True,calculated,"rule 135, 60 V",An ideal transformer has 400 primary turns and 2000 secondary turns. The primary voltage is 12 V. Find the secondary voltage.,60 V
-q1231h0k-1smstq8,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 200 V down to 12 V. The secondary current is 10 A. Find the primary current.,0.6 A
-qzivcuy-1uhlono,Physics,Electromagnetic induction,True,calculated,"rule 3602, 125 V",A coil of 500 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.,125 V
-qfthrqh-1eol0ar,Physics,Electromagnetic induction,True,pending,,A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.,1 V
-q10fr2gh-163li3j,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 0.5 H carrying a current of 10 A.,25 J
-ql19vdz-tqbfdv,Physics,Electromagnetic induction,True,calculated,"rule 3602, 20 V",A coil of 200 turns experiences a flux change of 0.01 Wb in 0.1 s. Find the induced e.m.f.,20 V
-q12rqvaq-1w04urk,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 2 H carrying a current of 2 A.,4 J
-q1fzfj7p-o0n6d5,Physics,Electromagnetic induction,True,calculated,"rule 135, 2200 V",An ideal transformer has 100 primary turns and 2000 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,2200 V
-q1upzgs8-yc5tyg,Physics,Electromagnetic induction,True,calculated,"rule 3602, 12.5 V",A coil of 50 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.,12.5 V
-qcc5ysi-yx02x2,Physics,Electromagnetic induction,True,pending,,A conductor 0.5 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.,0.5 V
-q1ut9wih-1ckqvin,Physics,Electromagnetic induction,True,calculated,"rule 135, 12 V",An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,12 V
-q18ny7ri-1xj9eo,Physics,Electromagnetic induction,True,calculated,"rule 3602, 2 V",A coil of 50 turns experiences a flux change of 0.02 Wb in 0.5 s. Find the induced e.m.f.,2 V
-q16hqkkk-1c0ojae,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 0.2 H carrying a current of 10 A.,10 J
-qa0pj75-1q4hngb,Physics,Electromagnetic induction,True,calculated,"rule 135, 30 V",An ideal transformer has 400 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,30 V
-q1mqtjvg-2vx9o4,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 240 V down to 12 V. The secondary current is 2 A. Find the primary current.,0.1 A
-qzayem0-7i1gxs,Physics,Electromagnetic induction,True,calculated,"rule 3602, 40 V",A coil of 200 turns experiences a flux change of 0.02 Wb in 0.1 s. Find the induced e.m.f.,40 V
-q3hl24n-r3gbkn,Physics,Electromagnetic induction,True,pending,,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.,0.2 V
-qe2piig-1btdgje,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 2 H carrying a current of 5 A.,25 J
-q1mo9esx-u6geun,Physics,Electromagnetic induction,True,calculated,"rule 135, 440 V",An ideal transformer has 500 primary turns and 1000 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,440 V
-q1cm4i70-6rfn78,Physics,Electromagnetic induction,True,calculated,"rule 3602, 5 V",A coil of 100 turns experiences a flux change of 0.01 Wb in 0.2 s. Find the induced e.m.f.,5 V
-q1m2dsqx-q5ynw3,Physics,Electromagnetic induction,True,pending,,A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.,0.2 V
-q1rhix0x-1wchfn1,Physics,Electromagnetic induction,True,calculated,"rule 135, 6 V",An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,6 V
-q10m54j9-1lx6wup,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 200 V down to 24 V. The secondary current is 5 A. Find the primary current.,0.6 A
-qqpqa0c-1bxs546,Physics,Electromagnetic induction,True,pending,,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.,0.4 V
-q3hwiar-15cbxmv,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 2 H carrying a current of 4 A.,16 J
-qg0tn7s-1j5i7o2,Physics,Electromagnetic induction,True,calculated,"rule 135, 120 V",An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 12 V. Find the secondary voltage.,120 V
-q1t6sg1v-1eosfg1,Physics,Electromagnetic induction,True,calculated,"rule 3602, 50 V",A coil of 500 turns experiences a flux change of 0.02 Wb in 0.2 s. Find the induced e.m.f.,50 V
-q1l00eed-1h3w2vb,Physics,Electromagnetic induction,True,pending,,A conductor 0.2 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.,0.08 V
-q1oj0kty-1mqop2y,Physics,Electromagnetic induction,True,calculated,"rule 135, 240 V",An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,240 V
-q1l749i9-xndywt,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 200 V down to 24 V. The secondary current is 2 A. Find the primary current.,0.24 A
-qeppdlr-orvlqr,Physics,Electromagnetic induction,True,calculated,"rule 3602, 100 V",A coil of 500 turns experiences a flux change of 0.02 Wb in 0.1 s. Find the induced e.m.f.,100 V
-q1c1vawy-1fsr1l8,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 1 H carrying a current of 5 A.,12.5 J
-qo4v6rm-1folayu,Physics,Electromagnetic induction,True,calculated,"rule 135, 55 V",An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,55 V
-q7apo5p-1081d0z,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 240 V down to 24 V. The secondary current is 10 A. Find the primary current.,1 A
-q1hw7hku-o6ygr8,Physics,Electromagnetic induction,True,calculated,"rule 3602, 5 V",A coil of 50 turns experiences a flux change of 0.02 Wb in 0.2 s. Find the induced e.m.f.,5 V
-q15ekf2f-x9hgxh,Physics,Electromagnetic induction,True,pending,,A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.,0.4 V
-qudszw1-zpdgbp,Physics,Electromagnetic induction,True,calculated,"rule 135, 55 V",An ideal transformer has 400 primary turns and 100 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,55 V
-q1yvflba-j682rm,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 220 V down to 22 V. The secondary current is 2 A. Find the primary current.,0.2 A
-qrjtjkz-yvenr9,Physics,Electromagnetic induction,True,calculated,"rule 3602, 10 V",A coil of 100 turns experiences a flux change of 0.05 Wb in 0.5 s. Find the induced e.m.f.,10 V
-q10q3r0f-8372tr,Physics,Electromagnetic induction,True,pending,,A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.,1 V
-q3308d2-195qkuo,Physics,Electromagnetic induction,True,calculated,"rule 135, 120 V",An ideal transformer has 200 primary turns and 1000 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,120 V
-qs2tdv-19p7j09,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 0.2 H carrying a current of 4 A.,1.6 J
-q1q4vxo6-z5owdw,Physics,Electromagnetic induction,True,calculated,"rule 135, 2400 V",An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,2400 V
-q1v34ujq-1dugdqa,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 240 V down to 24 V. The secondary current is 2 A. Find the primary current.,0.2 A
-q1l6ykwb-htt4lb,Physics,Electromagnetic induction,True,calculated,"rule 3602, 25 V",A coil of 100 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.,25 V
-q1z0hssk-18aa0wm,Physics,Electromagnetic induction,True,pending,,A conductor 0.2 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.,0.2 V
-q1xw4lsz-1qs4ref,Physics,Electromagnetic induction,True,pending,,Find the energy stored in an inductor of 1 H carrying a current of 4 A.,8 J
-qh04e1j-1obk27l,Physics,Electromagnetic induction,True,calculated,"rule 135, 44 V",An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,44 V
-qwjo6f5-3wjstb,Physics,Electromagnetic induction,True,calculated,"rule 3602, 50 V",A coil of 100 turns experiences a flux change of 0.05 Wb in 0.1 s. Find the induced e.m.f.,50 V
-qd79hzs-6f1oly,Physics,Electromagnetic induction,True,calculated,"rule 135, 110 V",An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,110 V
-q6ytg1p-18zwwfn,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 200 V down to 20 V. The secondary current is 10 A. Find the primary current.,1 A
-q1f1e9jo-1sqhfsw,Physics,Electromagnetic induction,True,pending,,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.,1 V
+q1h19s7t-csll5d,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 200 primary turns and 100 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,55 V
+qjaivm5-fx6jsj,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 220 V down to 22 V. The secondary current is 10 A. Find the primary current.,1 A
+q1qo1udj-1av890x,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 100 turns experiences a flux change per turn of 0.01 Wb in 0.5 s. Find the magnitude of the average induced e.m.f.,2 V
+qwlcpb6-1nv6n56,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.5 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.1 V
+q1bwgrd6-hlent8,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 1 H carrying a current of 2 A.,2 J
+q1faew96-84iroc,Physics,Electromagnetic induction,True,physics desk review,P37-O03.1,A magnet falling down a copper tube slows as the tube warms. Which quantity is conserved as mechanical work becomes heat?,energy
+qhmy764-439j4e,Physics,Electromagnetic induction,True,physics desk review,P37-O05.1,An ideal transformer raises the voltage from the primary to the secondary. Which winding arrangement does this require?,more turns on the secondary coil than on the primary
+qscac9p-1s9fpr9,Physics,Electromagnetic induction,True,physics desk review,P37-O14.1,Which change reduces eddy-current heating while retaining an iron flux path in a transformer?,laminating the core
+qmdvqg3-15midev,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 400 primary turns and 2000 secondary turns. The primary voltage is 12 V. Find the secondary voltage.,60 V
+q1231h0k-1smstq8,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 200 V down to 12 V. The secondary current is 10 A. Find the primary current.,0.6 A
+qzivcuy-1uhlono,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 500 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f.,125 V
+qfthrqh-1eol0ar,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,1 V
+q10fr2gh-163li3j,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 0.5 H carrying a current of 10 A.,25 J
+ql19vdz-tqbfdv,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 200 turns experiences a flux change per turn of 0.01 Wb in 0.1 s. Find the magnitude of the average induced e.m.f.,20 V
+q12rqvaq-1w04urk,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 2 H carrying a current of 2 A.,4 J
+q1fzfj7p-o0n6d5,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 2000 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,2200 V
+q1upzgs8-yc5tyg,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 50 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f.,12.5 V
+qcc5ysi-yx02x2,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.5 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.5 V
+q1ut9wih-1ckqvin,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,12 V
+q18ny7ri-1xj9eo,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 50 turns experiences a flux change per turn of 0.02 Wb in 0.5 s. Find the magnitude of the average induced e.m.f.,2 V
+q16hqkkk-1c0ojae,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 0.2 H carrying a current of 10 A.,10 J
+qa0pj75-1q4hngb,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 400 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,30 V
+q1mqtjvg-2vx9o4,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 240 V down to 12 V. The secondary current is 2 A. Find the primary current.,0.1 A
+qzayem0-7i1gxs,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 200 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f.,40 V
+q3hl24n-r3gbkn,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.2 V
+qe2piig-1btdgje,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 2 H carrying a current of 5 A.,25 J
+q1mo9esx-u6geun,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 500 primary turns and 1000 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,440 V
+q1cm4i70-6rfn78,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 100 turns experiences a flux change per turn of 0.01 Wb in 0.2 s. Find the magnitude of the average induced e.m.f.,5 V
+q1m2dsqx-q5ynw3,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.2 V
+q1rhix0x-1wchfn1,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,6 V
+q10m54j9-1lx6wup,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 200 V down to 24 V. The secondary current is 5 A. Find the primary current.,0.6 A
+qqpqa0c-1bxs546,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.4 V
+q3hwiar-15cbxmv,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 2 H carrying a current of 4 A.,16 J
+qg0tn7s-1j5i7o2,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 12 V. Find the secondary voltage.,120 V
+q1t6sg1v-1eosfg1,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.2 s. Find the magnitude of the average induced e.m.f.,50 V
+q1l00eed-1h3w2vb,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.2 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.08 V
+q1oj0kty-1mqop2y,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,240 V
+q1l749i9-xndywt,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 200 V down to 24 V. The secondary current is 2 A. Find the primary current.,0.24 A
+qeppdlr-orvlqr,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f.,100 V
+q1c1vawy-1fsr1l8,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 1 H carrying a current of 5 A.,12.5 J
+qo4v6rm-1folayu,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 110 V. Find the secondary voltage.,55 V
+q7apo5p-1081d0z,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 240 V down to 24 V. The secondary current is 10 A. Find the primary current.,1 A
+q1hw7hku-o6ygr8,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 50 turns experiences a flux change per turn of 0.02 Wb in 0.2 s. Find the magnitude of the average induced e.m.f.,5 V
+q15ekf2f-x9hgxh,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.4 V
+qudszw1-zpdgbp,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 400 primary turns and 100 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,55 V
+q1yvflba-j682rm,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 220 V down to 22 V. The secondary current is 2 A. Find the primary current.,0.2 A
+qrjtjkz-yvenr9,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.5 s. Find the magnitude of the average induced e.m.f.,10 V
+q10q3r0f-8372tr,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.5 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,1 V
+q3308d2-195qkuo,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 200 primary turns and 1000 secondary turns. The primary voltage is 24 V. Find the secondary voltage.,120 V
+qs2tdv-19p7j09,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 0.2 H carrying a current of 4 A.,1.6 J
+q1q4vxo6-z5owdw,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,2400 V
+q1v34ujq-1dugdqa,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 240 V down to 24 V. The secondary current is 2 A. Find the primary current.,0.2 A
+q1l6ykwb-htt4lb,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f.,25 V
+q1z0hssk-18aa0wm,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 0.2 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,0.2 V
+q1xw4lsz-1qs4ref,Physics,Electromagnetic induction,True,calculated,P37-O12.1,Find the energy stored in an inductor of 1 H carrying a current of 4 A.,8 J
+qh04e1j-1obk27l,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,44 V
+qwjo6f5-3wjstb,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.1 s. Find the magnitude of the average induced e.m.f.,50 V
+qd79hzs-6f1oly,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,110 V
+q6ytg1p-18zwwfn,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer steps 200 V down to 20 V. The secondary current is 10 A. Find the primary current.,1 A
+q1f1e9jo-1sqhfsw,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.,1 V
 q1p9g41h-19rachh,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___.,12√2 V
 q1nhc4y2-1wq3m82,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.1 H inductor at 50 Hz, in terms of π.",10π Ω
 qnt7cbm-13vl7si,Physics,Simple a.c. circuits,True,calculated,P38-O06.2,A resistor of 6 Ω is in series with a net reactance of 8 Ω. Find the impedance.,10 Ω
@@ -6215,17 +6215,17 @@ qdmbgvi-alhj6,Physics,Force on a current-carrying conductor,True,calculated,P36-
 q50yygp-9fmtpv,Physics,Force on a current-carrying conductor,True,calculated,P36-O07.2,A galvanometer has a full-scale current of 1 mA and resistance 100 Ω. The series resistance required to convert it to a 10 V voltmeter is approximately ___.,"9,900 Ω"
 q1u5vqsw-rghy30,Physics,Force on a current-carrying conductor,True,calculated,P36-O02.2,"Two long parallel wires 0.10 m apart carry currents of 5 A and 4 A in the same direction. Using μ₀/(2π)=2.0×10⁻⁷ N A⁻², the force per unit length is ___.",4.0×10⁻⁵ N/m
 q1hc607g-1tbl3og,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.3,"A straight conductor of length 0.30 m carries 2 A in a 0.50 T field. If it makes an angle of 30° with the field, the force is ___.",0.15 N
-qxm9tfo-ci5yim,Physics,Electromagnetic induction,True,pending,,Lenz’s law is an example of conservation of ___.,energy
-qmmbnqq-ompjtm,Physics,Electromagnetic induction,True,pending,,"According to Lenz’s law, an induced current flows in a direction that ___.",opposes the change producing it
-qp7d7f7-hxzo0b,Physics,Electromagnetic induction,True,pending,,A coil of 100 turns experiences a flux change of 0.02 Wb in 0.1 s. The magnitude of induced emf is ___.,20 V
-q1u17imj-14twhiv,Physics,Electromagnetic induction,True,pending,,"A transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",48 V
-qtphf4o-15js9aq,Physics,Electromagnetic induction,True,pending,,A 0.5 H inductor carries a current that increases uniformly from 2 A to 6 A in 0.2 s. The magnitude of its induced emf is ___.,10 V
-q8nsfxv-1mhla6r,Physics,Electromagnetic induction,True,pending,,A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___.,0.3 V
-q1homkm8-eitdrs,Physics,Electromagnetic induction,True,pending,,"An ideal transformer has 400 primary turns and 100 secondary turns. If the primary current is 0.5 A, the secondary current is ___.",2.0 A
-q1v7evbn-1360onl,Physics,Electromagnetic induction,True,pending,,A transformer has an efficiency of 80% and receives 500 W of electrical power. Its output power is ___.,400 W
-q1w8qw17-eyhu9r,Physics,Electromagnetic induction,True,pending,,A 0.4 H inductor carries a current that falls uniformly from 3 A to 1 A in 0.2 s. The magnitude of the induced e.m.f. is ___.,4 V
-q1lpokyn-1qcmc47,Physics,Electromagnetic induction,True,pending,,An inductor of 0.5 H carries a current of 4 A. The energy stored in its magnetic field is ___.,4 J
-q1nz00l4-kovofw,Physics,Electromagnetic induction,True,pending,,The current in a primary coil changes and induces an e.m.f. in a nearby secondary coil. This is an example of ___.,mutual induction
+qxm9tfo-ci5yim,Physics,Electromagnetic induction,True,physics desk review,P37-O03.1,A generator becomes harder to turn when a lamp is connected. Which conserved quantity explains why the lamp needs extra mechanical input?,energy
+qmmbnqq-ompjtm,Physics,Electromagnetic induction,True,physics desk review,P37-O01.1,"According to Lenz’s law, an induced current flows in a direction that ___.",opposes the change producing it
+qp7d7f7-hxzo0b,Physics,Electromagnetic induction,True,calculated,P37-O01.1,A coil of 100 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. The magnitude of the average induced emf is ___.,20 V
+q1u17imj-14twhiv,Physics,Electromagnetic induction,True,calculated,P37-O06.1,"An ideal transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",48 V
+qtphf4o-15js9aq,Physics,Electromagnetic induction,True,calculated,P37-O09.1,A 0.5 H inductor carries a current that increases uniformly from 2 A to 6 A in 0.2 s. The magnitude of its induced emf is ___.,10 V
+q8nsfxv-1mhla6r,Physics,Electromagnetic induction,True,calculated,P37-O02.1,A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___. The rod is perpendicular to both the field and the velocity.,0.3 V
+q1homkm8-eitdrs,Physics,Electromagnetic induction,True,calculated,P37-O06.1,"An ideal transformer has 400 primary turns and 100 secondary turns. If the primary current is 0.5 A, the secondary current is ___.",2.0 A
+q1v7evbn-1360onl,Physics,Electromagnetic induction,True,calculated,P37-O06.1,A transformer has an efficiency of 80% and receives 500 W of electrical power. Its output power is ___.,400 W
+q1w8qw17-eyhu9r,Physics,Electromagnetic induction,True,calculated,P37-O09.1,A 0.4 H inductor carries a current that falls uniformly from 3 A to 1 A in 0.2 s. The magnitude of the induced e.m.f. is ___.,4 V
+q1lpokyn-1qcmc47,Physics,Electromagnetic induction,True,calculated,P37-O12.1,An inductor of 0.5 H carries a current of 4 A. The energy stored in its magnetic field is ___.,4 J
+q1nz00l4-kovofw,Physics,Electromagnetic induction,True,physics desk review,P37-O09.1,The current in a primary coil changes and induces an e.m.f. in a nearby secondary coil. This is an example of ___.,mutual induction
 qsh16nc-5i3wm8,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,The r.m.s. value of a sinusoidal voltage with peak 200 V is ___.,100√2 V
 q13apigg-m414v8,Physics,Simple a.c. circuits,True,physics desk review,P38-O07.1,"At resonance in a series R-L-C circuit, the impedance is ___.",a minimum
 qgmf30y-bc8anw,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,A sinusoidal alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.,70.7 V
@@ -6952,6 +6952,14 @@ q1prdb9z-17owowr,Physics,Electrostatics,True,"new, author checked",P30-O02.1,A k
 q13o9b0t-1osqkgf,Physics,Electrostatics,True,"new, author checked",P30-O04.2,A point charge creates potential +80 V at 0.30 m relative to infinity. Find the potential at 0.60 m.,40 V
 qufvb61-bi7nhn,Physics,Electrostatics,True,"new, author checked",P30-O05.1,"At the midpoint between equal and opposite point charges, which statement holds with zero potential at infinity?",Potential vanishes and field points to the negative charge
 qah9vau-selyf4,Physics,Electrostatics,True,"new, author checked",P30-O06.1,Why must a rooftop lightning terminal have a continuous conducting path to earth?,To carry surge current away from vulnerable parts of the building
+qlii7me-1mcs69g,Physics,Electromagnetic induction,True,"new, author checked",P37-O04.1,A rotating coil has each end connected to its own continuous metal ring. What reaches the stationary brushes in a uniform magnetic field when the coil rotates about a diameter perpendicular to the field?,Alternating emf
+qh11d3m-x2whaq,Physics,Electromagnetic induction,True,"new, author checked",P37-O07.1,What is the purpose of an induction coil in a traditional spark ignition circuit?,To supply a brief high voltage across a gap
+qjd785l-1wr8zgn,Physics,Electromagnetic induction,True,"new, author checked",P37-O08.1,A coil interrupter sticks closed. Why do repeated sparks cease once primary current settles?,Core flux no longer changes
+q1pinoba-rl9kum,Physics,Electromagnetic induction,True,"new, author checked",P37-O10.1,A current changes at 4 A per second and induces 12 V in the same coil. Find its inductance.,3 H
+qkmg37o-zraglg,Physics,Electromagnetic induction,True,"new, author checked",P37-O11.1,Uncoupled inductors of 3 H and 6 H are in parallel. This pair is in series with an uncoupled 1 H inductor. Find the total.,3 H
+q6sca07-5qvr8p,Physics,Electromagnetic induction,True,"new, author checked",P37-O13.1,Why can a choke reduce alternating ripple in a DC supply with little steady power loss?,It opposes current changes while having low winding resistance
+q5kn4ws-bs7kao,Physics,Electromagnetic induction,True,"new, author checked",P37-O15.1,A conducting disc slows between magnetic poles without touching them. Slots cut through the disc weaken the braking. Why?,Slots interrupt circulating current paths
+q2ao3r6-18ddcgm,Physics,Electromagnetic induction,True,"new, author checked",P37-O02.1,"The flux change per turn is unchanged, but turns double and the time taken halves. How does average induced emf magnitude change?",It quadruples
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

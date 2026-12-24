@@ -1545,5 +1545,50 @@
   ],
   "P30-O06": [
     "07:surface distribution and lightning protection"
+  ],
+  "P37-O01": [
+    "02:changing linkage and induced emf"
+  ],
+  "P37-O02": [
+    "03:flux rate and motional geometry"
+  ],
+  "P37-O03": [
+    "04:mechanical work and opposition"
+  ],
+  "P37-O04": [
+    "05:generator rings and output"
+  ],
+  "P37-O05": [
+    "06:turns and type"
+  ],
+  "P37-O06": [
+    "06:transformer voltage current and power"
+  ],
+  "P37-O07": [
+    "07:induction coil function"
+  ],
+  "P37-O08": [
+    "07:interrupted current and voltage pulses"
+  ],
+  "P37-O09": [
+    "08+09:self and mutual induction"
+  ],
+  "P37-O10": [
+    "10:henry definition"
+  ],
+  "P37-O11": [
+    "09:uncoupled series and parallel inductors"
+  ],
+  "P37-O12": [
+    "11:stored magnetic energy"
+  ],
+  "P37-O13": [
+    "12:inductor applications"
+  ],
+  "P37-O14": [
+    "14:limit eddy current losses"
+  ],
+  "P37-O15": [
+    "15:use eddy currents"
   ]
 }

@@ -12,6 +12,37 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q19ky4oy-v2tl5g','q1qo1udj-1av890x'],
+  ['qafa422-wp52b6','qwlcpb6-1nv6n56'],
+  ['q11ezdgx-1ryfl7l','q1faew96-84iroc'],
+  ['qwlgr2n-tgyunv','qhmy764-439j4e'],
+  ['qi5a706-1xbcfdg','qscac9p-1s9fpr9'],
+  ['q13k67ah-13r08lt','qzivcuy-1uhlono'],
+  ['q1twqje5-1h1m8d7','qfthrqh-1eol0ar'],
+  ['q1fnmrac-ggojhi','ql19vdz-tqbfdv'],
+  ['q13276r5-1e6k6kt','q1upzgs8-yc5tyg'],
+  ['q1t3o7xs-ejbs1q','qcc5ysi-yx02x2'],
+  ['q1wujs9x-bcd9yd','q18ny7ri-1xj9eo'],
+  ['qex9xs1-z6276t','qzayem0-7i1gxs'],
+  ['q1g3tyqz-1eujvrj','q3hl24n-r3gbkn'],
+  ['q1rnwn37-1aykwvl','q1cm4i70-6rfn78'],
+  ['q1e89r3t-pwcq7f','q1m2dsqx-q5ynw3'],
+  ['q1bgacmy-1e00xni','qqpqa0c-1bxs546'],
+  ['q1tpbg46-1fst68k','q1t6sg1v-1eosfg1'],
+  ['q1l97jh1-1n0i2qn','q1l00eed-1h3w2vb'],
+  ['qooan1w-1x294ie','qeppdlr-orvlqr'],
+  ['qbz7jmt-35hmvl','q1hw7hku-o6ygr8'],
+  ['q11f9s15-tnyxl9','q15ekf2f-x9hgxh'],
+  ['q1faecxs-13y8ncw','qrjtjkz-yvenr9'],
+  ['qx607w7-1991qdz','q10q3r0f-8372tr'],
+  ['q1c5mi6u-10h01ui','q1l6ykwb-htt4lb'],
+  ['q17p8hhy-1oyos4u','q1z0hssk-18aa0wm'],
+  ['q1jrx8iu-wyse1m','qwjo6f5-3wjstb'],
+  ['q1ejk76g-1h9kt08','q1f1e9jo-1sqhfsw'],
+  ['qbqbbmv-1i9mod9','qxm9tfo-ci5yim'],
+  ['q1r22c6d-1ljqo3v','qp7d7f7-hxzo0b'],
+  ['qhunvqc-j5nm0s','q1u17imj-14twhiv'],
+  ['qscw4h7-1ssgubv','q8nsfxv-1mhla6r'],
   ['qgefx6e-gq69x0','q1a5iklr-1wjablb'],
   ['q14sfrp1-1mgvaex','q5pcici-o4gnes'],
   ['q35dhcc-mntxjc','qkhmws-1pp44q8'],
@@ -1237,7 +1268,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:17, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:18, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1474,6 +1505,11 @@ const batchFifteenCredit = {
     "c1"
   ]
 };
+const batchSixteenCredit = {
+  "qscac9p-1s9fpr9": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1592,6 +1628,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16].includes(record.revision)) &&
        batchFifteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17].includes(record.revision)) &&
+       batchSixteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

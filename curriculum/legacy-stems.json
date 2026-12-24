@@ -643,6 +643,114 @@
     "A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the flux density.",
     "A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
   ],
+  "3602": [
+    "A coil of 100 turns experiences a flux change of 0.01 Wb in 0.5 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.01 Wb in 0.5 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3603": [
+    "A conductor 0.5 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 0.5 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3605": [
+    "Lenz’s law is a consequence of the conservation of ___.",
+    "A magnet falling down a copper tube slows as the tube warms. Which quantity is conserved as mechanical work becomes heat?"
+  ],
+  "3606": [
+    "A step-up transformer has ___.",
+    "An ideal transformer raises the voltage from the primary to the secondary. Which winding arrangement does this require?"
+  ],
+  "3607": [
+    "Eddy current losses in a transformer core are reduced by ___.",
+    "Which change reduces eddy-current heating while retaining an iron flux path in a transformer?"
+  ],
+  "3610": [
+    "A coil of 500 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 500 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3611": [
+    "A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3613": [
+    "A coil of 200 turns experiences a flux change of 0.01 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 200 turns experiences a flux change per turn of 0.01 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3616": [
+    "A coil of 50 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 50 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3617": [
+    "A conductor 0.5 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 0.5 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3619": [
+    "A coil of 50 turns experiences a flux change of 0.02 Wb in 0.5 s. Find the induced e.m.f.",
+    "A coil of 50 turns experiences a flux change per turn of 0.02 Wb in 0.5 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3623": [
+    "A coil of 200 turns experiences a flux change of 0.02 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 200 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3624": [
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3627": [
+    "A coil of 100 turns experiences a flux change of 0.01 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.01 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3628": [
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3631": [
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3634": [
+    "A coil of 500 turns experiences a flux change of 0.02 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3635": [
+    "A conductor 0.2 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3638": [
+    "A coil of 500 turns experiences a flux change of 0.02 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3642": [
+    "A coil of 50 turns experiences a flux change of 0.02 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 50 turns experiences a flux change per turn of 0.02 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3643": [
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3646": [
+    "A coil of 100 turns experiences a flux change of 0.05 Wb in 0.5 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.5 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3647": [
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.5 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3652": [
+    "A coil of 100 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3653": [
+    "A conductor 0.2 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3656": [
+    "A coil of 100 turns experiences a flux change of 0.05 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3659": [
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
   "3660": [
     "The r.m.s. value of an alternating voltage is 12 V. Its peak value is ___.",
     "The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___."
@@ -2330,6 +2438,22 @@
   "6203": [
     "The angle between the geographic and magnetic meridians is the angle of ___.",
     "Which local magnetic element must a navigator obtain to convert a magnetic bearing to a true bearing after correcting instrument deviation?"
+  ],
+  "6223": [
+    "Lenz’s law is an example of conservation of ___.",
+    "A generator becomes harder to turn when a lamp is connected. Which conserved quantity explains why the lamp needs extra mechanical input?"
+  ],
+  "6225": [
+    "A coil of 100 turns experiences a flux change of 0.02 Wb in 0.1 s. The magnitude of induced emf is ___.",
+    "A coil of 100 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. The magnitude of the average induced emf is ___."
+  ],
+  "6226": [
+    "A transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",
+    "An ideal transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___."
+  ],
+  "6228": [
+    "A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___.",
+    "A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___. The rod is perpendicular to both the field and the velocity."
   ],
   "6234": [
     "The r.m.s. value of a voltage with peak 200 V is ___.",
