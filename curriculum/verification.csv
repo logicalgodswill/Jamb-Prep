@@ -86,8 +86,8 @@ q708dmy-l5l386,Mathematics,Mensuration,True,pending,,A sector of a circle of rad
 q49qg1w-149c876,Mathematics,Mensuration,True,pending,,A cone has base radius 7 cm and height 24 cm. Find its curved surface area. (Take π = 22/7.),550 cm²
 qrdyf29-12sy75b,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points A and B is ___.,the perpendicular bisector of AB
 q1dnata7-1dhfvfx,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O04.4,"Find the equation of the line through (1, 2) that is perpendicular to 2x + y = 5.",x − 2y + 3 = 0
-q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,pending,,"From a point 60 m from the base of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",20√3 m
-qizs200-1ps1jbo,Mathematics,Trigonometry,True,pending,,A ship sails 8 km due north and then 6 km due east. Find its bearing from the starting point.,037°
+q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,mathematics desk review,M15-O03.1,"From a point 60 m from the base of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",20√3 m
+qizs200-1ps1jbo,Mathematics,Trigonometry,True,mathematics desk review,M15-O04.1,A ship sails 8 km due north and then 6 km due east. Find its bearing from the starting point.,037°
 q1v2jvo6-bqn34k,Mathematics,Differentiation,True,calculated,M16-O02.1,Find dy/dx if y = (2x + 1)³.,6(2x + 1)²
 qc29vmi-wmanqi,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = x³ − 3x² + 2 at x = 3.,9
 qeqhyrl-19xo31,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = x² − 6x + 11.,2
@@ -221,7 +221,7 @@ q17rpked-l5esqz,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus o
 qewy2bg-ioyajg,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two intersecting lines is ___.,the pair of angle bisectors
 q72ztou-bn1s16,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.1,"Find the midpoint of (−2, 5) and (6, −1).","(2, 2)"
 q1d029aw-1bwmb9y,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O02.1,"Find the distance between (1, 2) and (4, 6).",5
-q14tde8l-wq5no1,Mathematics,Trigonometry,True,pending,,Find the value of sin 150°.,1/2
+q14tde8l-wq5no1,Mathematics,Trigonometry,True,mathematics desk review,M15-O02.1,Find the value of sin 150°.,1/2
 q1adk6gp-1ghjdlh,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 5x⁴ − 3x² + 7 with respect to x.,20x³ − 6x
 q172waie-l4rsm,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = t³ − 6t² + 9t. Find its velocity when t = 2.,−3
 q11p7jtf-nohehr,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = 8x − x².,16
@@ -1186,66 +1186,66 @@ qfd2o8g-ishv1k,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find t
 qaa7wwz-176e6h7,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (4, −3) and (9, 9).",13
 qz8b88q-xra2q6,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (0, 3) and (1, 5).",2
 qfkmakx-zreuxl,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (2, 2) and (3, 1).",y = −x + 4
-q1mfk572-144rtjo,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 150°.,−√3/2
-qgddshp-t98dj1,Mathematics,Trigonometry,True,pending,,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",3√3 m
-q1e3qhxs-rzk3ko,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 7, 24 and 25 (hypotenuse). If θ is opposite the side 7, find cos θ.",24/25
-qmwo0db-1d95din,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 7 cm and 13 cm and an included angle of 30°.,22.75 cm²
-q1dxb3vq-1a7j3im,Mathematics,Trigonometry,True,calculated,"rule 1191, 21","In a triangle, sides a = 4 and b = 5 enclose an angle of 60°. Find c² (cosine rule).",21
-q1y935fc-18mgsj2,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 60°.,1/2
-qcuid3g-13wuag,Mathematics,Trigonometry,True,pending,,"From a point 30 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",30 m
-q1ulciie-nmegxg,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 5, 12 and 13 (hypotenuse). If θ is opposite the side 5, find sin θ.",5/13
-q43zkmd-1bn6ei5,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 4 cm and 4 cm and an included angle of 30°.,4 cm²
-q7bpuxh-107k8b3,Mathematics,Trigonometry,True,calculated,"rule 1191, 19","In a triangle, sides a = 3 and b = 5 enclose an angle of 60°. Find c² (cosine rule).",19
-q105dqwr-tso0qn,Mathematics,Trigonometry,True,pending,,A man 24 m from a wall looks up at a window at an angle of elevation of 60°. How high is the window above his eye level?,24√3 m
-q1osznmw-1f69zcq,Mathematics,Trigonometry,True,pending,,Find the exact value of sin 60°.,√3/2
-qjewse4-1oert7g,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 7, 24 and 25 (hypotenuse). If θ is opposite the side 7, find tan θ.",7/24
-qwptter-1f1xf7z,Mathematics,Trigonometry,True,pending,,The bearing of B from A is 050°. Find the bearing of A from B.,230°
-q111bx9g-2imutw,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 5 cm and 10 cm and an included angle of 30°.,12.5 cm²
-q23fy9s-14xf29a,Mathematics,Trigonometry,True,calculated,"rule 1191, 52","In a triangle, sides a = 8 and b = 6 enclose an angle of 60°. Find c² (cosine rule).",52
-ql126ls-1d0qcdo,Mathematics,Trigonometry,True,pending,,"In triangle ABC, a = 4 cm, A = 30° and B = 90°. Find b.",8 cm
-q1xykc50-10s8bog,Mathematics,Trigonometry,True,pending,,A man 60 m from a wall looks up at a window at an angle of elevation of 60°. How high is the window above his eye level?,60√3 m
-q16r7vwk-1m68lv4,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 135°.,−1/√2
-q1yutq6j-qx606h,Mathematics,Trigonometry,True,pending,,"From a point 24 m from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",24√3 m
-qgv34ej-34hzpb,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 5, 12 and 13 (hypotenuse). If θ is opposite the side 5, find cos θ.",12/13
-q1fd5nn2-1m8qce0,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 6 cm and 13 cm and an included angle of 30°.,19.5 cm²
-q1nywfqg-pc88ti,Mathematics,Trigonometry,True,calculated,"rule 1191, 91","In a triangle, sides a = 6 and b = 11 enclose an angle of 60°. Find c² (cosine rule).",91
-qrjg3i5-npdt95,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 180°.,−1
-q7vyhw4-1y8a32,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 3, 4 and 5 (hypotenuse). If θ is opposite the side 3, find cos θ.",4/5
-qx0j8cm-u6f7l0,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 4 cm and 8 cm and an included angle of 30°.,8 cm²
-q18eumvt-182jdvz,Mathematics,Trigonometry,True,calculated,"rule 1191, 73","In a triangle, sides a = 9 and b = 8 enclose an angle of 60°. Find c² (cosine rule).",73
-q18etosp-islry9,Mathematics,Trigonometry,True,pending,,A man 60 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,20√3 m
-q1ex2kiu-zbp9h2,Mathematics,Trigonometry,True,pending,,Find the exact value of tan 135°.,−1
-q19avx36-cjdx1g,Mathematics,Trigonometry,True,pending,,"From a point 18 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",6√3 m
-qi3iwco-1qfc7pm,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 3, 4 and 5 (hypotenuse). If θ is opposite the side 3, find tan θ.",3/4
-q1okw9r9-1649p2h,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 12 cm and 16 cm and an included angle of 30°.,48 cm²
-q1vai1xy-v6s4ea,Mathematics,Trigonometry,True,calculated,"rule 1191, 48","In a triangle, sides a = 4 and b = 8 enclose an angle of 60°. Find c² (cosine rule).",48
-q6pw5mj-g6cfrt,Mathematics,Trigonometry,True,pending,,A man 18 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,6√3 m
-q16do52b-155nzjn,Mathematics,Trigonometry,True,pending,,Find the exact value of sin 90°.,1
-q1yhv7ft-13ud5y7,Mathematics,Trigonometry,True,pending,,"From a point 30 m from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",30√3 m
-qeiu1kz-18vytwl,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 3, 4 and 5 (hypotenuse). If θ is opposite the side 3, find sin θ.",3/5
-qtoseax-n8i8b1,Mathematics,Trigonometry,True,pending,,The bearing of B from A is 120°. Find the bearing of A from B.,300°
-q1wa4uqc-uqe75s,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 4 cm and 6 cm and an included angle of 30°.,6 cm²
-qt71fyi-xxaxo6,Mathematics,Trigonometry,True,calculated,"rule 1191, 117","In a triangle, sides a = 3 and b = 12 enclose an angle of 60°. Find c² (cosine rule).",117
-q1l78vdd-1442nh5,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 0°.,1
-q10nofye-9982m0,Mathematics,Trigonometry,True,pending,,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",9√3 m
-ql9py9d-1j5ryip,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 20, 21 and 29 (hypotenuse). If θ is opposite the side 20, find cos θ.",21/29
-q10y3ity-1xah2uk,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 11 cm and 12 cm and an included angle of 30°.,33 cm²
-q1wcjuxx-1nyq3gb,Mathematics,Trigonometry,True,calculated,"rule 1191, 37","In a triangle, sides a = 3 and b = 7 enclose an angle of 60°. Find c² (cosine rule).",37
-q17s16p0-72953q,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 120°.,−1/2
-q1qu0xaz-11jf2vj,Mathematics,Trigonometry,True,pending,,"From a point 12 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",4√3 m
-qv40j8y-imj2y2,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 20, 21 and 29 (hypotenuse). If θ is opposite the side 20, find sin θ.",20/29
-qg51hyf-ogvh0b,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 15 cm and 8 cm and an included angle of 30°.,30 cm²
-qqv0v20-1i3s5jc,Mathematics,Trigonometry,True,calculated,"rule 1191, 37","In a triangle, sides a = 7 and b = 4 enclose an angle of 60°. Find c² (cosine rule).",37
-q12rw654-m082lo,Mathematics,Trigonometry,True,pending,,"From a point 15 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",5√3 m
-qm5p2c-f7ugug,Mathematics,Trigonometry,True,calculated,"rule 1191, 13","In a triangle, sides a = 4 and b = 3 enclose an angle of 60°. Find c² (cosine rule).",13
-q1eirdv9-8rqs9d,Mathematics,Trigonometry,True,pending,,Find the exact value of sin 150°.,1/2
-q1fo47z0-1y2li8e,Mathematics,Trigonometry,True,pending,,"From a point 24 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",24 m
-qg3akta-1sjw8x6,Mathematics,Trigonometry,True,pending,,The bearing of B from A is 060°. Find the bearing of A from B.,240°
-q188mogj-1ad1iyf,Mathematics,Trigonometry,True,pending,,Find the area of a triangle with sides 5 cm and 14 cm and an included angle of 30°.,17.5 cm²
-qobj6kb-1lw8yaz,Mathematics,Trigonometry,True,calculated,"rule 1191, 75","In a triangle, sides a = 5 and b = 10 enclose an angle of 60°. Find c² (cosine rule).",75
-q1vn711j-sp7yrb,Mathematics,Trigonometry,True,pending,,A man 12 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,4√3 m
-q1ov9jcg-svgqdq,Mathematics,Trigonometry,True,pending,,Find the exact value of tan 120°.,−√3
-q1xi84ip-vvjsf3,Mathematics,Trigonometry,True,pending,,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",9 m
+q1mfk572-144rtjo,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of cos 150°.,−√3/2
+qgddshp-t98dj1,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",3√3 m
+q1e3qhxs-rzk3ko,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 7, 24 and 25 (hypotenuse). If θ is opposite the side 7, find cos θ.",24/25
+qmwo0db-1d95din,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 7 cm and 13 cm and an included angle of 30°.,22.75 cm²
+q1dxb3vq-1a7j3im,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 4 and b = 5 enclose an angle of 60°. Find c² (cosine rule).",21
+q1y935fc-18mgsj2,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of cos 60°.,1/2
+qcuid3g-13wuag,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 30 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",30 m
+q1ulciie-nmegxg,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 5, 12 and 13 (hypotenuse). If θ is opposite the side 5, find sin θ.",5/13
+q43zkmd-1bn6ei5,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 4 cm and 4 cm and an included angle of 30°.,4 cm²
+q7bpuxh-107k8b3,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 3 and b = 5 enclose an angle of 60°. Find c² (cosine rule).",19
+q105dqwr-tso0qn,Mathematics,Trigonometry,True,calculated,M15-O03.1,A man 24 m from a wall looks up at a window at an angle of elevation of 60°. How high is the window above his eye level?,24√3 m
+q1osznmw-1f69zcq,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of sin 60°.,√3/2
+qjewse4-1oert7g,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 7, 24 and 25 (hypotenuse). If θ is opposite the side 7, find tan θ.",7/24
+qwptter-1f1xf7z,Mathematics,Trigonometry,True,calculated,M15-O04.1,The bearing of B from A is 050°. Find the bearing of A from B.,230°
+q111bx9g-2imutw,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 5 cm and 10 cm and an included angle of 30°.,12.5 cm²
+q23fy9s-14xf29a,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 8 and b = 6 enclose an angle of 60°. Find c² (cosine rule).",52
+ql126ls-1d0qcdo,Mathematics,Trigonometry,True,calculated,M15-O05.2,"In triangle ABC, a = 4 cm, A = 30° and B = 90°. Find b.",8 cm
+q1xykc50-10s8bog,Mathematics,Trigonometry,True,calculated,M15-O03.1,A man 60 m from a wall looks up at a window at an angle of elevation of 60°. How high is the window above his eye level?,60√3 m
+q16r7vwk-1m68lv4,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of cos 135°.,−1/√2
+q1yutq6j-qx606h,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 24 m from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",24√3 m
+qgv34ej-34hzpb,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 5, 12 and 13 (hypotenuse). If θ is opposite the side 5, find cos θ.",12/13
+q1fd5nn2-1m8qce0,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 6 cm and 13 cm and an included angle of 30°.,19.5 cm²
+q1nywfqg-pc88ti,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 6 and b = 11 enclose an angle of 60°. Find c² (cosine rule).",91
+qrjg3i5-npdt95,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of cos 180°.,−1
+q7vyhw4-1y8a32,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 3, 4 and 5 (hypotenuse). If θ is opposite the side 3, find cos θ.",4/5
+qx0j8cm-u6f7l0,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 4 cm and 8 cm and an included angle of 30°.,8 cm²
+q18eumvt-182jdvz,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 9 and b = 8 enclose an angle of 60°. Find c² (cosine rule).",73
+q18etosp-islry9,Mathematics,Trigonometry,True,calculated,M15-O03.1,A man 60 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,20√3 m
+q1ex2kiu-zbp9h2,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of tan 135°.,−1
+q19avx36-cjdx1g,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 18 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",6√3 m
+qi3iwco-1qfc7pm,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 3, 4 and 5 (hypotenuse). If θ is opposite the side 3, find tan θ.",3/4
+q1okw9r9-1649p2h,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 12 cm and 16 cm and an included angle of 30°.,48 cm²
+q1vai1xy-v6s4ea,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 4 and b = 8 enclose an angle of 60°. Find c² (cosine rule).",48
+q6pw5mj-g6cfrt,Mathematics,Trigonometry,True,calculated,M15-O03.1,A man 18 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,6√3 m
+q16do52b-155nzjn,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of sin 90°.,1
+q1yhv7ft-13ud5y7,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 30 m from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",30√3 m
+qeiu1kz-18vytwl,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 3, 4 and 5 (hypotenuse). If θ is opposite the side 3, find sin θ.",3/5
+qtoseax-n8i8b1,Mathematics,Trigonometry,True,calculated,M15-O04.1,The bearing of B from A is 120°. Find the bearing of A from B.,300°
+q1wa4uqc-uqe75s,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 4 cm and 6 cm and an included angle of 30°.,6 cm²
+qt71fyi-xxaxo6,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 3 and b = 12 enclose an angle of 60°. Find c² (cosine rule).",117
+q1l78vdd-1442nh5,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of cos 0°.,1
+q10nofye-9982m0,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 60°. Find the height of the tower.",9√3 m
+ql9py9d-1j5ryip,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 20, 21 and 29 (hypotenuse). If θ is opposite the side 20, find cos θ.",21/29
+q10y3ity-1xah2uk,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 11 cm and 12 cm and an included angle of 30°.,33 cm²
+q1wcjuxx-1nyq3gb,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 3 and b = 7 enclose an angle of 60°. Find c² (cosine rule).",37
+q17s16p0-72953q,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of cos 120°.,−1/2
+q1qu0xaz-11jf2vj,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 12 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",4√3 m
+qv40j8y-imj2y2,Mathematics,Trigonometry,True,calculated,M15-O01.1,"In a right-angled triangle the sides are 20, 21 and 29 (hypotenuse). If θ is opposite the side 20, find sin θ.",20/29
+qg51hyf-ogvh0b,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 15 cm and 8 cm and an included angle of 30°.,30 cm²
+qqv0v20-1i3s5jc,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 7 and b = 4 enclose an angle of 60°. Find c² (cosine rule).",37
+q12rw654-m082lo,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 15 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",5√3 m
+qm5p2c-f7ugug,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 4 and b = 3 enclose an angle of 60°. Find c² (cosine rule).",13
+q1eirdv9-8rqs9d,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of sin 150°.,1/2
+q1fo47z0-1y2li8e,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 24 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",24 m
+qg3akta-1sjw8x6,Mathematics,Trigonometry,True,calculated,M15-O04.1,The bearing of B from A is 060°. Find the bearing of A from B.,240°
+q188mogj-1ad1iyf,Mathematics,Trigonometry,True,calculated,M15-O05.1,Find the area of a triangle with sides 5 cm and 14 cm and an included angle of 30°.,17.5 cm²
+qobj6kb-1lw8yaz,Mathematics,Trigonometry,True,calculated,M15-O05.3,"In a triangle, sides a = 5 and b = 10 enclose an angle of 60°. Find c² (cosine rule).",75
+q1vn711j-sp7yrb,Mathematics,Trigonometry,True,calculated,M15-O03.1,A man 12 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,4√3 m
+q1ov9jcg-svgqdq,Mathematics,Trigonometry,True,calculated,M15-O02.1,Find the exact value of tan 120°.,−√3
+q1xi84ip-vvjsf3,Mathematics,Trigonometry,True,calculated,M15-O03.1,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",9 m
 q1cfcp6x-1upqtu7,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 3x² − 3x + 6 with respect to x.,6x − 3
 qmxpt6y-tvndo6,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 5x² at x = 3.,138
 q1sy9f38-g239ry,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (5x + 2)^4.,20(5x + 2)^3
@@ -5835,21 +5835,21 @@ q1mf8sxb-lfg23t,Mathematics,Coordinate geometry,True,mathematics desk review,M14
 qql1a5q-1kw5bde,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.4,"Find the area of the triangle with vertices (0,0), (4,0) and (1,3).",6 square units
 q1ck611g-1wheqxe,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.4,Which condition shows that three distinct points are collinear?,The area of the triangle they form is zero
 quhb710-1x2j1o2,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.3,"Find the point that divides A(2,1) and B(8,7) internally in the ratio 1:2.","(4,3)"
-q1qw7x37-1ou4y7x,Mathematics,Trigonometry,True,pending,,Find the value of cos 120°.,−1/2
-q1t02al2-1jkqzwu,Mathematics,Trigonometry,True,pending,,"In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.",5/13
-q1dpij82-zvaewo,Mathematics,Trigonometry,True,pending,,Area of a triangle with sides 8 and 10 and included angle 30°.,20
-q1kyvz2u-1rz74d8,Mathematics,Trigonometry,True,pending,,"In a triangle, two sides are 5 cm and 7 cm and the included angle is 60°. Find the area.",35√3/4 cm²
-q1qyc3yp-b93nwr,Mathematics,Trigonometry,True,pending,,What is the period of y=sin 2x when x is measured in degrees?,180°
-qej4hig-1u6t278,Mathematics,Trigonometry,True,pending,,"In triangle ABC, A=30°, B=45° and a=8 cm. Find b.",8√2 cm
-qpnd409-q5vaxd,Mathematics,Trigonometry,True,pending,,Two sides of a triangle are 7 cm and 8 cm with included angle 60°. Find the opposite side.,√57 cm
-qsfomnc-1lmz6w0,Mathematics,Trigonometry,True,pending,,"A triangle has sides 5 cm, 6 cm and 7 cm. Find the angle opposite the 7 cm side (nearest degree).",78°
-q14ncn9x-10p3r0l,Mathematics,Trigonometry,True,pending,,"A ship travels 12 km east and then 5 km north. What is its bearing from the starting point, to the nearest degree?",067°
-q1q0fezl-1hq6kb,Mathematics,Trigonometry,True,pending,,"For y=2sin(3x), with x in degrees, what are the amplitude and period?",2 and 120°
-qjx3tca-106lqwm,Mathematics,Trigonometry,True,pending,,A vertical tower is observed from a point 20 m away at an angle of elevation 30°. Find its height.,20/√3 m
-qsg7jq9-cwasvx,Mathematics,Trigonometry,True,pending,,"If sin θ=3/5 and θ is acute, find cos θ.",4/5
-q12ir7d2-haokfe,Mathematics,Trigonometry,True,pending,,Solve sin θ=1/2 for 0°≤θ≤360°.,30° and 150°
-qxsldwo-obsh72,Mathematics,Trigonometry,True,pending,,"If tan θ=3/4 and θ is acute, what is sin θ?",3/5
-qgz8uk3-raeczb,Mathematics,Trigonometry,True,pending,,Which identity is equivalent to 1+tan²θ=sec²θ?,sin²θ+cos²θ=1
+q1qw7x37-1ou4y7x,Mathematics,Trigonometry,True,mathematics desk review,M15-O02.1,Find the value of cos 120°.,−1/2
+q1t02al2-1jkqzwu,Mathematics,Trigonometry,True,mathematics desk review,M15-O01.1,"In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.",5/13
+q1dpij82-zvaewo,Mathematics,Trigonometry,True,mathematics desk review,M15-O05.1,Area of a triangle with sides 8 and 10 and included angle 30°.,20
+q1kyvz2u-1rz74d8,Mathematics,Trigonometry,True,mathematics desk review,M15-O05.1,"In a triangle, two sides are 5 cm and 7 cm and the included angle is 60°. Find the area.",35√3/4 cm²
+q1qyc3yp-b93nwr,Mathematics,Trigonometry,True,mathematics desk review,M15-O06.1,What is the period of y=sin 2x when x is measured in degrees?,180°
+qej4hig-1u6t278,Mathematics,Trigonometry,True,mathematics desk review,M15-O05.2,"In triangle ABC, A=30°, B=45° and a=8 cm. Find b.",8√2 cm
+qpnd409-q5vaxd,Mathematics,Trigonometry,True,mathematics desk review,M15-O05.3,Two sides of a triangle are 7 cm and 8 cm with included angle 60°. Find the opposite side.,√57 cm
+qsfomnc-1lmz6w0,Mathematics,Trigonometry,True,mathematics desk review,M15-O05.3,"A triangle has sides 5 cm, 6 cm and 7 cm. Find the angle opposite the 7 cm side (nearest degree).",78°
+q14ncn9x-10p3r0l,Mathematics,Trigonometry,True,mathematics desk review,M15-O04.1,"A ship travels 12 km east and then 5 km north. What is its bearing from the starting point, to the nearest degree?",067°
+q1q0fezl-1hq6kb,Mathematics,Trigonometry,True,mathematics desk review,M15-O06.1,"For y=2sin(3x), with x in degrees, what are the amplitude and period?",2 and 120°
+qjx3tca-106lqwm,Mathematics,Trigonometry,True,mathematics desk review,M15-O03.1,A vertical tower is observed from a point 20 m away at an angle of elevation 30°. Find its height.,20/√3 m
+qsg7jq9-cwasvx,Mathematics,Trigonometry,True,mathematics desk review,M15-O01.1,"If sin θ=3/5 and θ is acute, find cos θ.",4/5
+q12ir7d2-haokfe,Mathematics,Trigonometry,True,mathematics desk review,M15-O01.2,Solve sin θ=1/2 for 0°≤θ≤360°.,30° and 150°
+qxsldwo-obsh72,Mathematics,Trigonometry,True,mathematics desk review,M15-O01.1,"If tan θ=3/4 and θ is acute, what is sin θ?",3/5
+qgz8uk3-raeczb,Mathematics,Trigonometry,True,mathematics desk review,M15-O01.1,Which identity is equivalent to 1+tan²θ=sec²θ?,sin²θ+cos²θ=1
 qj575k7-jsqtop,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 4x³ − 5x.,12x² − 5
 q1qimutx-1zwbx9,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (3x − 1)².,6(3x − 1)
 q1mqgobg-1aeev3u,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y=3x⁴−2x²+5 with respect to x.,12x³−4x
@@ -6804,6 +6804,14 @@ q1aocwaa-9qpaug,Mathematics,Coordinate geometry,True,"new, author checked",M14-O
 qcxegvt-1oazbab,Mathematics,Coordinate geometry,True,"new, author checked",M14-O04.4,"A pipeline joins (−2,1) to (4,4). Which general equation represents it?",x−2y+4=0
 qcqmjmp-o93c5n,Mathematics,Coordinate geometry,True,"new, author checked",M14-O02.1,"Two stations are at (−1,3) and (5,11) on a grid where one unit represents 250 m. How far apart are they in a straight line?",2.5 km
 q18hru8b-gcsynp,Mathematics,Coordinate geometry,True,"new, author checked",M14-O03.1,Which value of k makes 2x−3y=6 and 4x−ky=9 distinct parallel lines?,6
+qp4ti7p-sqrycv,Mathematics,Trigonometry,True,"new, author checked",M15-O01.2,Evaluate sin(−210°) + cos(−300°).,1
+qs5qk1v-1ugkwrz,Mathematics,Trigonometry,True,"new, author checked",M15-O01.2,At which of these angles is tangent undefined?,−270°
+qj18dyd-misp4f,Mathematics,Trigonometry,True,"new, author checked",M15-O02.2,"Without tables, find the exact value of cos 105°.",(√2−√6)/4
+q1bf2qhh-1djqfrj,Mathematics,Trigonometry,True,"new, author checked",M15-O02.2,A ramp 8 m long rises at 75° to level ground. What is the vertical rise?,2(√6+√2) m
+qafu8w-h4gjeg,Mathematics,Trigonometry,True,"new, author checked",M15-O03.2,"From the top of a 30 m vertical cliff, angles of depression to two boats on the same side and in line with the foot are 30° and 60°. How far apart are they?",20√3 m
+q1o0jds0-oxbnds,Mathematics,Trigonometry,True,"new, author checked",M15-O04.1,A walker ends 4 km west and 4 km south of camp. What is the bearing of the walker from camp?,225°
+q1gzh11c-1k2504u,Mathematics,Trigonometry,True,"new, author checked",M15-O06.2,"A cosine curve has a peak of 3 at 0°, a trough of −3 at 90° and the next peak at 180°. Which rule fits?",y=3cos(2x)
+q1iexghi-1dw8vb2,Mathematics,Trigonometry,True,"new, author checked",M15-O06.2,"For 0° ≤ x ≤ 360°, where does y=cos x lie strictly below the horizontal axis?",90° < x < 270°
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

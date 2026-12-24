@@ -49,6 +49,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='09325bdc346ff9e79846139e71c103f10133096f1b5364e861ef662878bc4c1d'
     prior=page.evaluate('examSlots.slice(0,6807).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='fb378a08e6ccad1c5b86782c83216660510d8e1405372d6feb419c7efd158694'
+    prior=page.evaluate('examSlots.slice(0,6812).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d9ea7f306d9877a894dd13c094daab49a7bd52828d8ea20dd2984ef87e5cbb4b'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -74,7 +76,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,388,1816],
+        English:[28,244,942], Mathematics:[29,396,1824],
         Physics:[45,480,2736], Chemistry:[30,265,1311]
       };
       for(const s of SUBJECTS){
@@ -83,7 +85,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1286','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1294','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -245,7 +247,7 @@ def check_browser(browser, url):
         document.querySelector('[data-answer]').click();
         if(!$('lessonFeedback').textContent)return false;
       }
-      for(const [subject,topic] of [['Mathematics','Coordinate geometry'],['Physics','Motion'],
+      for(const [subject,topic] of [['Mathematics','Coordinate geometry'],['Mathematics','Trigonometry'],['Physics','Motion'],
           ['Chemistry','Energy changes'],['Chemistry','Chemical combination and the mole']]){
         openCourse(subject,lessonIndex(subject,topic));
         const graph=$('learningPanel').querySelector('svg[role="img"][aria-label][viewBox="0 0 320 190"]');

@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Trigonometry after 14ad6c6
+
+Checked 60 numerical variants against all options and 18 desk keys. Added eight author-only applications, including a two-boat depression problem and 75° and 105° compound angles. The source rendering “1050” is interpreted as 105° in the sequence of degree measures. Added degree-labelled sine and cosine curves, differentiating traces with dashes as well as colour. Both M14 and M15 have cold offline graph checks.
+
+75 groups with 4182 standalone and 60 grouped keys. Current evidence is 268/594 detailed objectives, 2 partial and 324 candidate. Of 6900 records, 3437 computational, 1560 desk, 383 author-only and 1520 pending. Local identity tests and 2000 seeded mocks passed, along with offline upgrades from 25e3d81 and 14ad6c6. Next P07 and P08 including energy sources, environment, transformations and safe use.
+
 ## Coordinate geometry after 25e3d81
 
 Hosted audit 51609611090 passed. Checked 60 generated items by reconstructing parameters and evaluating all four choices, plus 13 desk keys. Added five provisional applications. Section ratios and collinearity are extensions, not extra official objectives. Added four responsive inline graphs covering coordinate slopes, signed velocity area, limiting volumes and reaction pathways. Cold offline lesson loading and graph presence, all 6807 previous slots, 2000 mock selections, recovery from 25e3d81 and interrupted installation passed.

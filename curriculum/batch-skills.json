@@ -967,5 +967,29 @@
     "05:point and slope",
     "05:intercepts",
     "05:general equation"
+  ],
+  "M15-O01": [
+    "02:right triangles and identities",
+    "02:quadrants and negative angles"
+  ],
+  "M15-O02": [
+    "02:exact standard ratios",
+    "02:compound angles"
+  ],
+  "M15-O03": [
+    "03:elevation",
+    "03:depression"
+  ],
+  "M15-O04": [
+    "04:bearings and reverse directions"
+  ],
+  "M15-O05": [
+    "05:area from included angle",
+    "05+07:sine rule",
+    "05+07:cosine rule"
+  ],
+  "M15-O06": [
+    "06:sine period and amplitude",
+    "06:cosine graph readings"
   ]
 }
