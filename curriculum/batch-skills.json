@@ -735,5 +735,33 @@
     "09+12:molar volume and vapour density",
     "09:partial pressures",
     "11:ideal gas calculation"
+  ],
+  "E01-O01": [
+    "02:locate descriptive focus",
+    "03:sequence narrative events",
+    "04:extract an expository thesis",
+    "05:identify a persuasive claim",
+    "08:separate main point from supporting detail",
+    "08:locate a topic sentence",
+    "12+13+14:synthesise ideas into a summary"
+  ],
+  "E01-O02": [
+    "09:infer word meaning from context",
+    "10:deduce an unstated conclusion",
+    "10:resolve a reference",
+    "06+10:restore logical cloze connections"
+  ],
+  "E01-O03": [
+    "09:identify word function",
+    "09:identify phrase function",
+    "09:identify clause function",
+    "09:interpret a figure of speech",
+    "09:interpret an idiom"
+  ],
+  "E01-O04": [
+    "05:infer intention",
+    "08:recognise mood",
+    "08:infer attitude",
+    "08:separate opinion from evidence"
   ]
 }

@@ -1787,6 +1787,14 @@
     "This is the man who helped us, ___?",
     "He is the man who helped us, ___?"
   ],
+  "5620": [
+    "Which option is an unsupported assumption?",
+    "A power cut forced the shop to close two hours early. Frozen stock spoiled and cost the owner ₦8,000. Which option is an unsupported assumption?"
+  ],
+  "5627": [
+    "A clause contains a subject and a ___.",
+    "In a standard finite declarative clause, the subject normally combines with a predicate containing a ___."
+  ],
   "5746": [
     "Using the same data, how many elements belong to C only?",
     "If n(C)=25, n(A∩C)=10, n(B∩C)=9 and n(A∩B∩C)=4, how many elements belong to C only?"

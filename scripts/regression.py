@@ -41,6 +41,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='0411f0648540c2408a3e990e4f7b2e51b591f4490a7d2583327acd80fd45da35'
     prior=page.evaluate('examSlots.slice(0,6713).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='8fd7d6b218ad5f462393624da4c89b1e5c220bcc8e873c97b5163502bccb15f1'
+    prior=page.evaluate('examSlots.slice(0,6748).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='c97a572d0650b4902956384e7a5958003e2a091bbe3b8a05187ce4b0da56f416'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -66,7 +68,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,231,929], Mathematics:[29,375,1803],
+        English:[28,244,942], Mathematics:[29,375,1803],
         Physics:[45,455,2711], Chemistry:[30,252,1298]
       };
       for(const s of SUBJECTS){
@@ -75,7 +77,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1222','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1235','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -87,7 +89,7 @@ def check_bank(page):
       check(baseSkills.flat().every(id=>slotIndex.has(id)),'review pool identity');
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
-      check(readingBlocks.length===9 && readingBlocks.flat().length===55,'complete reviewed blocks');
+      check(readingBlocks.length===10 && readingBlocks.flat().length===60,'complete reviewed blocks');
       document.getElementById('extendedReading').click();
       const longSet=extendedRound();
       check(longSet.length===20 && new Set(longSet.map(q=>q.p)).size===3,'three reading texts');
@@ -150,7 +152,17 @@ def check_bank(page):
             (size===10?gaps:texts).add(block[0].p);
           }
         }
-        const checkedPapers=new Set();
+        const checkedPapers=new Set(), rotations=new Map(), readings=new Set();
+        const expectedEnglish={
+    'Synonyms':5, 'Antonyms':5, 'Sentence interpretation':9,
+    'Concord (agreement)':3, 'Mood, tense, aspect and number':2,
+    'Degree and question tags':2, 'Word classes and their functions':1,
+    'Clause and sentence patterns':1, 'Mechanics: spelling and punctuation':1,
+    'Vowels (monophthongs, diphthongs, triphthongs)':2,
+    'Consonants and consonant clusters':2, 'Rhymes and homophones':2,
+    'Word stress':2, 'Emphatic stress':2,
+    'Ordinary, figurative and idiomatic usage':6
+  };
         for(let n=0;n<1000;n++){
           const ids=sampleTestIds(true);
           check(ids.length===180 && ids.every(i=>reviewedSlots.has(i)&&!retiredSlots.has(i)),'unchecked item');
@@ -163,8 +175,17 @@ def check_bank(page):
           }
           check(qs.filter(q=>q.topic==='Sentence interpretation').length===9,'checked interpretation');
           check(qs.every(q=>q.topic!=='Approved reading text'),'novel');
+          for(const [topic,count] of Object.entries(expectedEnglish)){
+            const picks=ids.slice(15,60).filter(i=>examSlots[i].topic===topic);
+            check(picks.length===count,'English quota '+topic);
+            if(!rotations.has(topic))rotations.set(topic,new Set());
+            rotations.get(topic).add(picks.sort().join());
+          }
+          readings.add(ids[0]); readings.add(ids[5]);
           checkedPapers.add(ids.join());
         }
+        check(readings.size===readingBlocks.length,'reading variety');
+        for(const [t,v] of rotations)check(v.size>1,'fixed category '+t);
         check(checkedPapers.size===1000,'checked rotation');
       } finally { Math.random=random; questionBank=original; }
       check(sets.size===1000 && gaps.size===3 && texts.size>=8,'rotation '+[sets.size,gaps.size,texts.size]);

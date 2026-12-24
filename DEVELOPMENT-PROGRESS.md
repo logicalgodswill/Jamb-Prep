@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## English reading and foundation review after 4a17891
+
+Reviewed all 75 pending records against alternatives, explanations and passage clues. Water contrasts visibility with conservation, Ngozi’s sigh and continued search support mixed mood, and the homework conclusion qualifies the opening objection. Restored missing shop evidence and qualified the finite clause rule with stable aliases. Improved the argument prompt feedback. Added 13 author-checked applications including paired-source synthesis, reference, clause substitution and evaluative language. The ledger distinguishes 879 English desk reviews from 86 author-only records. No pending English rows. E01-C11 excluded by request. E01-C06 uses the separate long drill. Timed CBT still adapts passage length and count.
+
+Seven additional practice groups (67 total), 3566 reviewed standalone slots plus 60 grouped slots including the five market items. Checked 1000 reviewed papers for every one of the 15 non-passage quotas and changing selections within each category, all ten passage blocks reached. Another 1000 ordinary papers, identities including 6748 prior slots, offline and upgrade from 4a17891 passed. English 12/12 detailed parents and 51/51 mapped skills meet local evidence criteria. This does not certify independent moderation, official 2027 alignment or item difficulty. Overall 205/594 detailed parents, 455 mapped skills met, 4465 calculated or desk checked, 324 author-only, 2052 pending. Next M03, P04 and C02.
+
 ## Three-passage drill after 9d99dbf
 
 Hosted run 51535344367 passed. The offline provisional reading control now serves three complete texts in order. The ferry narrative has 197 whitespace-separated words, the municipal compost argument 209 and the community radio cloze 205 including ten numbered gaps. Five narrative, five argument and ten cloze questions carry E01 mappings in extended-reading.csv. All twenty are new author checks. The new drill addresses E01-C06 length and variety. It is not a completed E01 objective or a new mock blueprint. Individual blocks can also appear in ordinary practice and provisional mocks. No new items enter the reviewed pool. The two-block adapted CBT layout remains in place. The audit ignores cloze gap labels when looking for numerical templates.
