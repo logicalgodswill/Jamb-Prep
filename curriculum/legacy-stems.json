@@ -291,6 +291,10 @@
     "A force of 80 N just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)",
     "A force of 80 N acts horizontally and just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)"
   ],
+  "2671": [
+    "The saturated vapour pressure of a liquid depends on ___.",
+    "For a fixed pure liquid with both phases present in equilibrium, its saturated vapour pressure in the usual school model depends on ___."
+  ],
   "2717": [
     "The spreading of a gas to fill its container is called ___.",
     "Perfume vapour spreads through still air from a region of high concentration to regions of low concentration. This process is called ___."
@@ -638,6 +642,54 @@
   "4322": [
     "The major effect of chlorofluorocarbons on the environment is ___.",
     "Which effect follows directly from chlorine radicals released by CFCs reacting with stratospheric ozone?"
+  ],
+  "4552": [
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 50 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4559": [
+    "Rate increases on increasing the pressure of a gaseous reaction because it ___.",
+    "For a typical gas reaction, compression at fixed temperature can increase rate because it ___."
+  ],
+  "4565": [
+    "The concentration of a reactant falls by 2 mol/dm³ in 10 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 2 mol/dm³ in 10 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4568": [
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 25 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 25 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4575": [
+    "The concentration of a reactant falls by 3 mol/dm³ in 10 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 3 mol/dm³ in 10 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4576": [
+    "The concentration of a reactant falls by 2 mol/dm³ in 20 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 2 mol/dm³ in 20 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4578": [
+    "The concentration of a reactant falls by 2 mol/dm³ in 50 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 2 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4589": [
+    "The concentration of a reactant falls by 3 mol/dm³ in 50 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 3 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4591": [
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 10 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 10 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4600": [
+    "The concentration of a reactant falls by 2 mol/dm³ in 25 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 2 mol/dm³ in 25 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4602": [
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 20 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 0.5 mol/dm³ in 20 s. Find the average rate of disappearance of this reactant."
+  ],
+  "4606": [
+    "The concentration of a reactant falls by 3 mol/dm³ in 25 s. Find the average rate of reaction.",
+    "The concentration of a reactant falls by 3 mol/dm³ in 25 s. Find the average rate of disappearance of this reactant."
   ],
   "4612": [
     "For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?",

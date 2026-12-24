@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Calculus, vapours and rates after c8a9c6c
+
+Hosted CI 51533205225 passed. Local total 53 topics, 166/594 full statements, seven partial reviews and 421 provisional matches. The defined skills are 377 met out of 397. The 6,774 distinct identities include 2,768 computed keys, 1,295 desk checks, 259 author checks and 2,452 pending. Reviewed practice now contains 1,087 mathematics, 741 English, 695 physics and 503 chemistry items, with a separate 55 passage items. CBT enforces additional eligibility filters.
+
+M16 and M18 pp. 4–5 add 135 computational and seven desk checks. scripts/calculus_check.py compares polynomial coefficients and differentiates proposed primitives to detect constant-only differences. Trigonometric entries use radian identities. The radical limit uses the conjugate and the cosecant primitive follows from the negative derivative of cotangent. P19 p. 9 covers 42 calculated and 13 conceptual keys. Barometer readings use height differences with both tubes at one pressure. Wet bulb depression requires a supplied table. C13 pp. 6–7 covers 50 calculations and 20 desk checks. Rates of disappearance are distinct from stoichiometric reaction rates. A single volume-time trace does not supply activation energy. The supplied Arrhenius slope is enrichment. Reference conventions include OpenStax Calculus vol. 1 chs. 2–5, College Physics 2e §13.6 and Chemistry 2e ch. 12. Twenty applications await second review.
+
+Across four batches since 37fb849, 70 new identities and 670 edited historical exam records, with 663 explanations, 87 stems and 84 option changes overlapping. All 6,624 original slots retain IDs, choice codes and key indices. Source and browser regressions passed including two modes with 1,000 papers each and interrupted exam recovery. Next are M07 inequalities, P14–15 thermometry and expansion and C10 redox.
 ## Counting, heat and equilibrium after 46a5f7b
 
 49 topics, 145 full and seven partially reviewed statements out of 594. The remaining 442 have provisional matches only. 341/361 mapped skills meet the local rubric. 2,654 keys were calculated and 1,255 desk checked out of 6,754 distinct identities. Another 239 are author checked and 2,606 pending. The topic pool contains 2,758 slots plus separate passage practice. CI 51532433744 passed for the preceding milestone.

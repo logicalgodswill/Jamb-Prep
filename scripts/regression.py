@@ -35,6 +35,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='a6e1bbf23deeb987ed8b36fbac0c39dfc866d1440037031b784ada356cf738de'
     prior=page.evaluate('examSlots.slice(0,6655).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='92f3c213ed6e023292370e31b0a97908d17a6c6b8a83633a872b2d3b04685863'
+    prior=page.evaluate('examSlots.slice(0,6674).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='5c79c937a123d36cc55b0ad799effdae84cecf2173802fd00409c1faaa9ef87f'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -60,8 +62,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,211,909], Mathematics:[29,358,1786],
-        Physics:[45,437,2693], Chemistry:[30,233,1279]
+        English:[28,211,909], Mathematics:[29,366,1794],
+        Physics:[45,442,2698], Chemistry:[30,240,1286]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -69,7 +71,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1148','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1168','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -96,7 +98,7 @@ def check_bank(page):
       check(practiceItems.length===Object.values(reviewedGroups).reduce((n,g)=>n+Object.keys(g).length,0) && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
       for(const s of SUBJECTS)check(reviewedRound(s,'All').every(q=>q.subject===s),'reviewed subject');
       check(reviewedRound('English','Consonants and consonant clusters').length===2,'consonant review');
-      check(reviewedRound('Mathematics','Integration').length===0,'empty reviewed topic');
+      check(reviewedRound('Mathematics','Inequalities').length===0,'empty reviewed topic');
       for(const [name,groups] of Object.entries(reviewedGroups)){
         const actual=reviewedRound('All',name);
         check(actual.length===Object.keys(groups).length && actual.every(q=>q.topic===name),'review scope '+name);

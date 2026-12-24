@@ -531,5 +531,83 @@
     "02:distinguish K from position",
     "02:write K expressions",
     "02:predict temperature effect on K"
+  ],
+  "M16-O01": [
+    "02:factor and cancel near a limit",
+    "02:rationalise a radical",
+    "02:compare one-sided limits"
+  ],
+  "M16-O02": [
+    "03:power and chain rules",
+    "03:gradient at a point",
+    "03:tangent equation",
+    "03:trigonometric derivatives"
+  ],
+  "M18-O01": [
+    "02:algebraic primitives",
+    "02:trigonometric primitives",
+    "02:evaluate between limits",
+    "02:recover an integration constant"
+  ],
+  "M18-O02": [
+    "03:area above the axis",
+    "03:split at axis crossings"
+  ],
+  "P19-O01": [
+    "02:saturation at fixed temperature"
+  ],
+  "P19-O02": [
+    "03:boiling and pressure"
+  ],
+  "P19-O03": [
+    "04:barometer comparison"
+  ],
+  "P19-O04": [
+    "06:dew point and relative humidity",
+    "05:condensation and precipitation"
+  ],
+  "P19-O05": [
+    "07+08:interpret wet-bulb depression",
+    "07+08:use a hygrometric table"
+  ],
+  "P19-O06": [
+    "06:calculate relative humidity",
+    "06:recover partial pressure"
+  ],
+  "C13-O01": [
+    "02+03+04:identify factors and controls"
+  ],
+  "C13-O02": [
+    "03:explain temperature effects",
+    "03:apply an empirical doubling rule"
+  ],
+  "C13-O03": [
+    "04:concentration and gas compression"
+  ],
+  "C13-O04": [
+    "05+06+07:surface area at equal mass"
+  ],
+  "C13-O05": [
+    "08:select and explain catalysts"
+  ],
+  "C13-O06": [
+    "02+10:moderate rate"
+  ],
+  "C13-O07": [
+    "09:interpret slopes and plateaux"
+  ],
+  "C13-O08": [
+    "09:mean disappearance rate",
+    "09:time to a fixed endpoint"
+  ],
+  "C13-O09": [
+    "10:collision frequency orientation and energy"
+  ],
+  "C13-O10": [
+    "10+11:energy barriers and initiation by light"
+  ],
+  "C13-O11": [
+    "09+10:read activation energy from an energy profile",
+    "09+10:infer activation energy from an Arrhenius slope"
   ]
 }

@@ -3,6 +3,8 @@ from science_check import assess as science
 from applications_check import assess as applications
 from counting_check import assess as counting
 from transfer_check import assess as transfer
+from calculus_check import assess as calculus
+from vapour_rates_check import assess as rates
 from sets_check import assess as sets
 from math_check import assess as stats, topics
 from physics_check import assess as thermal
@@ -15,6 +17,7 @@ calculators={name:method for method,names in (
     (science,('Scalars and vectors','Chemical bonding and shapes of molecules','Nuclear chemistry')),
     (applications,('Application of differentiation','Structure of matter and kinetic theory')),
     (counting,('Permutation and combination','Probability')),(transfer,('Heat transfer','Chemical equilibria')),
+    (calculus,('Differentiation','Integration')),(rates,('Vapours','Rates of chemical reaction')),
     (sets,('Sets and Venn diagrams',)),(stats,topics),(thermal,('Quantity of heat','Change of state')),
     (matrices,matrix_topics),(mechanics,('Friction','Elasticity')),
     (sequences,algebra),(fluids,('Pressure','Liquids at rest'))

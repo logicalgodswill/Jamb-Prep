@@ -360,3 +360,39 @@ C14-O02.3,C14-O02,7,C14-C02,7,concentration changes,local rubric met
 C14-O03.1,C14-O03,7,C14-C02,7,distinguish K from position,local rubric met
 C14-O03.2,C14-O03,7,C14-C02,7,write K expressions,local rubric met
 C14-O03.3,C14-O03,7,C14-C02,7,predict temperature effect on K,local rubric met
+M16-O01.1,M16-O01,4,M16-C02,4,factor and cancel near a limit,local rubric met
+M16-O01.2,M16-O01,4,M16-C02,4,rationalise a radical,local rubric met
+M16-O01.3,M16-O01,4,M16-C02,4,compare one-sided limits,local rubric met
+M16-O02.1,M16-O02,4,M16-C03,4,power and chain rules,local rubric met
+M16-O02.2,M16-O02,4,M16-C03,4,gradient at a point,local rubric met
+M16-O02.3,M16-O02,4,M16-C03,4,tangent equation,local rubric met
+M16-O02.4,M16-O02,4,M16-C03,4,trigonometric derivatives,local rubric met
+M18-O01.1,M18-O01,5,M18-C02,5,algebraic primitives,local rubric met
+M18-O01.2,M18-O01,5,M18-C02,5,trigonometric primitives,local rubric met
+M18-O01.3,M18-O01,5,M18-C02,5,evaluate between limits,local rubric met
+M18-O01.4,M18-O01,5,M18-C02,5,recover an integration constant,local rubric met
+M18-O02.1,M18-O02,5,M18-C03,5,area above the axis,local rubric met
+M18-O02.2,M18-O02,5,M18-C03,5,split at axis crossings,local rubric met
+P19-O01.1,P19-O01,9,P19-C02,9,saturation at fixed temperature,local rubric met
+P19-O02.1,P19-O02,9,P19-C03,9,boiling and pressure,local rubric met
+P19-O03.1,P19-O03,9,P19-C04,9,barometer comparison,local rubric met
+P19-O04.1,P19-O04,9,P19-C06,9,dew point and relative humidity,local rubric met
+P19-O04.2,P19-O04,9,P19-C05,9,condensation and precipitation,local rubric met
+P19-O05.1,P19-O05,9,P19-C07 P19-C08,9,interpret wet-bulb depression,local rubric met
+P19-O05.2,P19-O05,9,P19-C07 P19-C08,9,use a hygrometric table,local rubric met
+P19-O06.1,P19-O06,9,P19-C06,9,calculate relative humidity,local rubric met
+P19-O06.2,P19-O06,9,P19-C06,9,recover partial pressure,local rubric met
+C13-O01.1,C13-O01,6,C13-C02 C13-C03 C13-C04,6 7,identify factors and controls,local rubric met
+C13-O02.1,C13-O02,6,C13-C03,6,explain temperature effects,local rubric met
+C13-O02.2,C13-O02,6,C13-C03,6,apply an empirical doubling rule,local rubric met
+C13-O03.1,C13-O03,7,C13-C04,7,concentration and gas compression,local rubric met
+C13-O04.1,C13-O04,7,C13-C05 C13-C06 C13-C07,7,surface area at equal mass,local rubric met
+C13-O05.1,C13-O05,7,C13-C08,7,select and explain catalysts,local rubric met
+C13-O06.1,C13-O06,7,C13-C02 C13-C10,6 7,moderate rate,local rubric met
+C13-O07.1,C13-O07,7,C13-C09,7,interpret slopes and plateaux,local rubric met
+C13-O08.1,C13-O08,7,C13-C09,7,mean disappearance rate,local rubric met
+C13-O08.2,C13-O08,7,C13-C09,7,time to a fixed endpoint,local rubric met
+C13-O09.1,C13-O09,7,C13-C10,7,collision frequency orientation and energy,local rubric met
+C13-O10.1,C13-O10,7,C13-C10 C13-C11,7,energy barriers and initiation by light,local rubric met
+C13-O11.1,C13-O11,7,C13-C09 C13-C10,7,read activation energy from an energy profile,local rubric met
+C13-O11.2,C13-O11,7,C13-C09 C13-C10,7,infer activation energy from an Arrhenius slope,local rubric met

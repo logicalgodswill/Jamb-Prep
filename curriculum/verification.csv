@@ -88,10 +88,10 @@ qrdyf29-12sy75b,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus o
 q1dnata7-1dhfvfx,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (1, 2) that is perpendicular to 2x + y = 5.",x − 2y + 3 = 0
 q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,pending,,"From a point 60 m from the base of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",20√3 m
 qizs200-1ps1jbo,Mathematics,Trigonometry,True,pending,,A ship sails 8 km due north and then 6 km due east. Find its bearing from the starting point.,037°
-q1v2jvo6-bqn34k,Mathematics,Differentiation,True,pending,,Find dy/dx if y = (2x + 1)³.,6(2x + 1)²
-qc29vmi-wmanqi,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = x³ − 3x² + 2 at x = 3.,9
+q1v2jvo6-bqn34k,Mathematics,Differentiation,True,calculated,M16-O02.1,Find dy/dx if y = (2x + 1)³.,6(2x + 1)²
+qc29vmi-wmanqi,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = x³ − 3x² + 2 at x = 3.,9
 qeqhyrl-19xo31,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = x² − 6x + 11.,2
-q1bvyer6-el5clq,Mathematics,Integration,True,pending,,Evaluate the integral of (3x² + 2x) dx from x = 1 to x = 2.,10
+q1bvyer6-el5clq,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (3x² + 2x) dx from x = 1 to x = 2.,10
 q1r1b72s-11hwb1m,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, Mathematics is represented by a sector of angle 72°. What percentage of the total does it represent?",20%
 q1uykbfr-2eyiqn,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 9, 4, 7, 5, 8, 6, 10.",6.5
 q1xhpomz-1fz2f4x,Mathematics,Measures of location,True,calculated,M20-O01.4,"Find the mean of x = 1, 2, 3, 4 with frequencies 2, 3, 4, 1 respectively.",2.4
@@ -117,7 +117,7 @@ q1x9su1p-nbbteb,Physics,Thermal expansion,True,pending,,A metal rod 2 m long exp
 qyity5f-n9mlbv,Physics,Gas laws,True,pending,,A gas occupies 600 cm³ at 27 °C and 1 atm. Find its volume at 127 °C and the same pressure.,800 cm³
 qse5bgn-wo9b79,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water from 20 °C to 60 °C? (c = 4200 J/kg K),8.4 × 10⁴ J
 qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
-qoab9it-r9vip7,Physics,Vapours,True,pending,,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
+qoab9it-r9vip7,Physics,Vapours,True,physics desk review,P19-O04.1,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
 q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of its molecules with the walls of the container
 qcbe064-1fg1iky,Physics,Heat transfer,True,physics desk review,P21-O05.1,"In a vacuum flask, heat loss by radiation is reduced by ___.",the silvered walls
 q1cfm166-10bqux8,Physics,Waves,True,calculated,"rule 121, 330 m/s",A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.,330 m/s
@@ -171,7 +171,7 @@ qkav6vn-16mmdf1,Chemistry,Electrolysis and electrochemical cells,True,pending,,"
 q1bfq3dp-c15iib,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V, the standard e.m.f. of the Zn–Cu cell is ___.",1.10 V
 q1dfb8kd-tn5a1r,Chemistry,Electrolysis and electrochemical cells,True,pending,,Attaching a block of magnesium to an iron pipe protects the pipe from rusting by ___.,cathodic (sacrificial) protection
 qdkffdn-1gdx7hb,Chemistry,Energy changes,True,pending,,"For a reaction, ΔH = −50 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K.",−20 kJ/mol
-qhgwhdq-1wteaaq,Chemistry,Rates of chemical reaction,True,pending,,Which change would NOT increase the rate of reaction between marble chips and dilute hydrochloric acid?,using larger lumps of marble
+qhgwhdq-1wteaaq,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O01.1,Which change would NOT increase the rate of reaction between marble chips and dilute hydrochloric acid?,using larger lumps of marble
 q1kauv3j-17os9qd,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For N₂O₄(g) ⇌ 2NO₂(g), the forward reaction is endothermic. Raising the temperature will ___.",shift the equilibrium to the right
 q13jv9jg-1yuj6wa,Chemistry,Non-metals and their compounds,True,pending,,Which catalyst is used in the Haber process for ammonia?,finely divided iron
 q1a3q312-1neqoiy,Chemistry,Non-metals and their compounds,True,pending,,Concentrated tetraoxosulphate(VI) acid turns sugar black because it acts as a ___.,dehydrating agent
@@ -222,11 +222,11 @@ qewy2bg-ioyajg,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of
 q72ztou-bn1s16,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of (−2, 5) and (6, −1).","(2, 2)"
 q1d029aw-1bwmb9y,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (1, 2) and (4, 6).",5
 q14tde8l-wq5no1,Mathematics,Trigonometry,True,pending,,Find the value of sin 150°.,1/2
-q1adk6gp-1ghjdlh,Mathematics,Differentiation,True,pending,,Differentiate y = 5x⁴ − 3x² + 7 with respect to x.,20x³ − 6x
+q1adk6gp-1ghjdlh,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 5x⁴ − 3x² + 7 with respect to x.,20x³ − 6x
 q172waie-l4rsm,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = t³ − 6t² + 9t. Find its velocity when t = 2.,−3
 q11p7jtf-nohehr,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = 8x − x².,16
-q1a1gn13-1lm5iat,Mathematics,Integration,True,pending,,Find the integral of (4x³ − 2x) dx.,x⁴ − x² + c
-q1o4vphf-1bo3y89,Mathematics,Integration,True,pending,,Find the area under y = 2x from x = 0 to x = 3.,9
+q1a1gn13-1lm5iat,Mathematics,Integration,True,calculated,M18-O01.1,Find the integral of (4x³ − 2x) dx.,x⁴ − x² + c
+q1o4vphf-1bo3y89,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under y = 2x from x = 0 to x = 3.,9
 q1dd1h8i-ab1cva,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows 12, 18, 30 and 20 students in four classes. What fraction of all students are in the third class?",3/8
 qsnjcl7-f2j4h,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector represents 45 out of 120 items. Find its angle.",135°
 qfbiiee-wlmdz0,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 2, 3, 3, 4, 5, 3, 6, 5.",3
@@ -265,8 +265,8 @@ q1phj629-4ergwz,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat
 qcvmarr-1nt1a2z,Physics,Quantity of heat,True,calculated,P17-O02.1,100 g of water at 80 °C is mixed with 100 g of water at 20 °C. Find the final temperature.,50 °C
 qkfg5lf-jhjlml,Physics,Change of state,True,physics desk review,P18-O03.1,The boiling point of a liquid rises when the pressure on it ___.,increases
 qbt50sb-53ed1j,Physics,Change of state,True,physics desk review,P18-O03.2,Dissolved impurities ___ the freezing point of water.,lower
-qbm778n-1sq5jal,Physics,Vapours,True,pending,,The dew point is the temperature at which air becomes ___.,saturated with water vapour
-q156257n-j3i79n,Physics,Vapours,True,pending,,An instrument used to measure humidity is the ___.,hygrometer
+qbm778n-1sq5jal,Physics,Vapours,True,physics desk review,P19-O04.1,The dew point is the temperature at which air becomes ___.,saturated with water vapour
+q156257n-j3i79n,Physics,Vapours,True,physics desk review,P19-O05.1,An instrument used to measure humidity is the ___.,hygrometer
 qv220j0-mbermo,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,Brownian motion provides evidence for ___.,the random motion of molecules
 qvb81p5-161gsjb,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,A rise in temperature of a gas increases the ___ of its molecules.,average kinetic energy
 qdeoq53-1d3drkj,Physics,Heat transfer,True,physics desk review,P21-O06.1,A land breeze blows ___.,from land to sea at night
@@ -328,8 +328,8 @@ qd80o7s-5srow,Chemistry,Environmental pollution,True,chemistry desk review,C08-O
 qfm2odt-bipwbl,Chemistry,Oxidation and reduction,True,pending,,Oxidation in terms of electrons is ___.,loss of electrons
 q1akp4uk-sdkq22,Chemistry,Energy changes,True,pending,,Dissolving ammonium chloride in water is ___.,endothermic
 q1bet9a4-1wt4hvu,Chemistry,Energy changes,True,pending,,An exothermic reaction has a ΔH that is ___.,negative
-q18vkxaw-e5fuw8,Chemistry,Rates of chemical reaction,True,pending,,A catalyst increases the rate of a reaction by ___.,lowering the activation energy
-q7rgad3-1f7zow5,Chemistry,Rates of chemical reaction,True,pending,,The rate of a reaction rises with temperature mainly because ___.,a larger fraction of collisions has enough energy to react
+q18vkxaw-e5fuw8,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst increases the rate of a reaction by ___.,lowering the activation energy
+q7rgad3-1f7zow5,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O02.1,The rate of a reaction rises with temperature mainly because ___.,a larger fraction of collisions has enough energy to react
 q2886xq-sol4mc,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.3,"In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___.",shift the equilibrium towards the products
 qrp4tz8-1nz1kz8,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,A catalyst has ___ on the position of equilibrium.,no effect
 qw3tkx3-1m4y0qh,Chemistry,Metals and their compounds,True,pending,,Iron is extracted from its ores in a ___.,blast furnace
@@ -1246,66 +1246,66 @@ qobj6kb-1lw8yaz,Mathematics,Trigonometry,True,calculated,"rule 1191, 75","In a t
 q1vn711j-sp7yrb,Mathematics,Trigonometry,True,pending,,A man 12 m from a wall looks up at a window at an angle of elevation of 30°. How high is the window above his eye level?,4√3 m
 q1ov9jcg-svgqdq,Mathematics,Trigonometry,True,pending,,Find the exact value of tan 120°.,−√3
 q1xi84ip-vvjsf3,Mathematics,Trigonometry,True,pending,,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height of the tower.",9 m
-q1cfcp6x-1upqtu7,Mathematics,Differentiation,True,pending,,Differentiate y = 3x² − 3x + 6 with respect to x.,6x − 3
-qmxpt6y-tvndo6,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 5x² at x = 3.,138
-q1sy9f38-g239ry,Mathematics,Differentiation,True,pending,,Differentiate y = (5x + 2)^4.,20(5x + 2)^3
-q1pr6hop-12i0v09,Mathematics,Differentiation,True,pending,,Differentiate y = 2cos x.,−2sin x
-qzlgni7-1g4xorx,Mathematics,Differentiation,True,pending,,Find the limit of (x² − 4)/(x − 2) as x → 2.,4
-q7cdj52-i32vfk,Mathematics,Differentiation,True,calculated,"rule 1252, 9","Find the gradient of y = 3x³ at the point (1, 3).",9
-q1u21oad-dk3civ,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 2x² at x = 1.,y = 4x − 2
-qert4w4-1fl0o8o,Mathematics,Differentiation,True,pending,,Differentiate y = 2x⁴ − 9x + 1 with respect to x.,8x³ − 9
-q1foohr4-yrfmeo,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 2x² at x = 4.,208
-q7208oy-7gqyj6,Mathematics,Differentiation,True,pending,,Differentiate y = 4sin x.,4cos x
-q1paaxnm-zhw8h2,Mathematics,Differentiation,True,pending,,Find the limit of (x² − 16)/(x − 4) as x → 4.,8
-q1gzo2mo-1136c20,Mathematics,Differentiation,True,calculated,"rule 1252, 81","Find the gradient of y = 3x³ at the point (3, 81).",81
-qr5bmwr-1i0stkn,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 4x² at x = 3.,y = 24x − 36
-q1squqvu-9l12zg,Mathematics,Differentiation,True,pending,,Differentiate y = 5x² − 7x + 1 with respect to x.,10x − 7
-q12jjwtb-1snmjo3,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = x³ + 2x² at x = 4.,64
-q19cggs7-1q855md,Mathematics,Differentiation,True,pending,,Differentiate y = (5x + 2)^2.,10(5x + 2)
-q15tq6ik-z6srjm,Mathematics,Differentiation,True,pending,,Differentiate y = 3sin x.,3cos x
-qnzecp0-xfzuym,Mathematics,Differentiation,True,pending,,Find the limit of (x² − 25)/(x − 5) as x → 5.,10
-q1ln35ci-y6ijt2,Mathematics,Differentiation,True,calculated,"rule 1252, 144","Find the gradient of y = 3x³ at the point (4, 192).",144
-qp5qhje-1aysvzk,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 5x² at x = 3.,y = 30x − 45
-q15vs0fq-19c5gqm,Mathematics,Differentiation,True,pending,,Differentiate y = 7x² − x + 5 with respect to x.,14x − 1
-q5ocqi2-14jhntc,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 3x² at x = 1.,18
-q1bud0vx-1yb89j1,Mathematics,Differentiation,True,pending,,Differentiate y = (2x + 1)^4.,8(2x + 1)^3
-qrg02mm-d25sia,Mathematics,Differentiation,True,pending,,Differentiate y = 2sin x.,2cos x
-qdrah4k-1x81z04,Mathematics,Differentiation,True,calculated,"rule 1252, 24","Find the gradient of y = 2x³ at the point (2, 16).",24
-qinub59-v10kg1,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 1x² at x = 2.,y = 4x − 4
-qxzxeir-vwgq5n,Mathematics,Differentiation,True,pending,,Differentiate y = 4x⁵ − 7x + 7 with respect to x.,20x⁴ − 7
-qu0x8xt-f8v5tn,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = x³ + 2x² at x = 2.,20
-q1qu00zy-1w1co5q,Mathematics,Differentiation,True,calculated,"rule 1252, 288","Find the gradient of y = 6x³ at the point (4, 384).",288
-q1l298ez-1ykce99,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 2x² at x = 3.,y = 12x − 18
-qpefam7-9y3ran,Mathematics,Differentiation,True,pending,,Differentiate y = 5x³ − 3x + 2 with respect to x.,15x² − 3
-qikekpd-1q5q793,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 5x² at x = 1.,22
-q1uhcr1e-1vndpbm,Mathematics,Differentiation,True,pending,,Differentiate y = (4x + 5)^2.,8(4x + 5)
-qcr5f4n-19h1uc9,Mathematics,Differentiation,True,pending,,Differentiate y = 9cos x.,−9sin x
-quwmj3n-p7a1p3,Mathematics,Differentiation,True,calculated,"rule 1252, 6","Find the gradient of y = 2x³ at the point (1, 2).",6
-q1eg5siz-l1acpx,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 3x² at x = 3.,y = 18x − 27
-qw7p5fg-16m4hnu,Mathematics,Differentiation,True,pending,,Differentiate y = 4x² − 8x + 9 with respect to x.,8x − 8
-qedxc2f-i0i7z3,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 2x³ + 6x² at x = 4.,144
-q1x5dpx0-1x6yiom,Mathematics,Differentiation,True,pending,,Differentiate y = (5x + 1)^2.,10(5x + 1)
-q1rrw8w9-qhibs5,Mathematics,Differentiation,True,calculated,"rule 1252, 18","Find the gradient of y = 6x³ at the point (1, 6).",18
-q1i098qr-1gm05z9,Mathematics,Differentiation,True,pending,,Differentiate y = 7x⁴ − 6x + 3 with respect to x.,28x³ − 6
-qdt8trj-11mrd1l,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 3x³ + 2x² at x = 3.,93
-qn9k4uk-nq601a,Mathematics,Differentiation,True,calculated,"rule 1252, 135","Find the gradient of y = 5x³ at the point (3, 135).",135
-q1p29ezf-vqz2rr,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 3x² at x = 2.,y = 12x − 12
-qwdvq2i-kaz810,Mathematics,Differentiation,True,pending,,Differentiate y = 3x² − 8x + 4 with respect to x.,6x − 8
-qf3vqln-15aqzkp,Mathematics,Differentiation,True,pending,,Differentiate y = 3cos x.,−3sin x
-q2vyqn1-15enxyn,Mathematics,Differentiation,True,pending,,Find the limit of (x² − 9)/(x − 3) as x → 3.,6
-q1dyx2uy-ll93vs,Mathematics,Differentiation,True,calculated,"rule 1252, 192","Find the gradient of y = 4x³ at the point (4, 256).",192
-qx5c9cz-57gsfh,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 4x² at x = 1.,y = 8x − 4
-q18ty1th-12yqgcj,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 2x³ + 4x² at x = 3.,78
-q1tm00v3-uebcmz,Mathematics,Differentiation,True,pending,,Differentiate y = (2x + 1)^3.,6(2x + 1)^2
-qy8f4c0-1dfco4i,Mathematics,Differentiation,True,calculated,"rule 1252, 54","Find the gradient of y = 2x³ at the point (3, 54).",54
-q1r8eqfu-1hohs1w,Mathematics,Differentiation,True,pending,,Find the equation of the tangent to y = 3x² at x = 1.,y = 6x − 3
-qxw02vt-1bo15t5,Mathematics,Differentiation,True,pending,,Differentiate y = 8x⁵ − 3x + 8 with respect to x.,40x⁴ − 3
-q199rmvu-mqvqmm,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 3x² at x = 2.,60
-q14tf4pn-1gsoz3l,Mathematics,Differentiation,True,pending,,Differentiate y = (4x + 6)^2.,8(4x + 6)
-q1i23set-193k11n,Mathematics,Differentiation,True,calculated,"rule 1252, 108","Find the gradient of y = 4x³ at the point (3, 108).",108
-qon233o-c62kug,Mathematics,Differentiation,True,pending,,Differentiate y = 3x⁴ − 2x + 5 with respect to x.,12x³ − 2
-qe1hou6-5t4ari,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 3x² at x = 3.,126
-q1j78ukb-15sggt5,Mathematics,Differentiation,True,pending,,Differentiate y = (5x + 5)^4.,20(5x + 5)^3
+q1cfcp6x-1upqtu7,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 3x² − 3x + 6 with respect to x.,6x − 3
+qmxpt6y-tvndo6,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 5x² at x = 3.,138
+q1sy9f38-g239ry,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (5x + 2)^4.,20(5x + 2)^3
+q1pr6hop-12i0v09,Mathematics,Differentiation,True,calculated,M16-O02.4,Differentiate y = 2cos x.,−2sin x
+qzlgni7-1g4xorx,Mathematics,Differentiation,True,calculated,M16-O01.1,Find the limit of (x² − 4)/(x − 2) as x → 2.,4
+q7cdj52-i32vfk,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 3x³ at the point (1, 3).",9
+q1u21oad-dk3civ,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 2x² at x = 1.,y = 4x − 2
+qert4w4-1fl0o8o,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 2x⁴ − 9x + 1 with respect to x.,8x³ − 9
+q1foohr4-yrfmeo,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 2x² at x = 4.,208
+q7208oy-7gqyj6,Mathematics,Differentiation,True,calculated,M16-O02.4,Differentiate y = 4sin x.,4cos x
+q1paaxnm-zhw8h2,Mathematics,Differentiation,True,calculated,M16-O01.1,Find the limit of (x² − 16)/(x − 4) as x → 4.,8
+q1gzo2mo-1136c20,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 3x³ at the point (3, 81).",81
+qr5bmwr-1i0stkn,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 4x² at x = 3.,y = 24x − 36
+q1squqvu-9l12zg,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 5x² − 7x + 1 with respect to x.,10x − 7
+q12jjwtb-1snmjo3,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = x³ + 2x² at x = 4.,64
+q19cggs7-1q855md,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (5x + 2)^2.,10(5x + 2)
+q15tq6ik-z6srjm,Mathematics,Differentiation,True,calculated,M16-O02.4,Differentiate y = 3sin x.,3cos x
+qnzecp0-xfzuym,Mathematics,Differentiation,True,calculated,M16-O01.1,Find the limit of (x² − 25)/(x − 5) as x → 5.,10
+q1ln35ci-y6ijt2,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 3x³ at the point (4, 192).",144
+qp5qhje-1aysvzk,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 5x² at x = 3.,y = 30x − 45
+q15vs0fq-19c5gqm,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 7x² − x + 5 with respect to x.,14x − 1
+q5ocqi2-14jhntc,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 3x² at x = 1.,18
+q1bud0vx-1yb89j1,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (2x + 1)^4.,8(2x + 1)^3
+qrg02mm-d25sia,Mathematics,Differentiation,True,calculated,M16-O02.4,Differentiate y = 2sin x.,2cos x
+qdrah4k-1x81z04,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 2x³ at the point (2, 16).",24
+qinub59-v10kg1,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 1x² at x = 2.,y = 4x − 4
+qxzxeir-vwgq5n,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 4x⁵ − 7x + 7 with respect to x.,20x⁴ − 7
+qu0x8xt-f8v5tn,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = x³ + 2x² at x = 2.,20
+q1qu00zy-1w1co5q,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 6x³ at the point (4, 384).",288
+q1l298ez-1ykce99,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 2x² at x = 3.,y = 12x − 18
+qpefam7-9y3ran,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 5x³ − 3x + 2 with respect to x.,15x² − 3
+qikekpd-1q5q793,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 5x² at x = 1.,22
+q1uhcr1e-1vndpbm,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (4x + 5)^2.,8(4x + 5)
+qcr5f4n-19h1uc9,Mathematics,Differentiation,True,calculated,M16-O02.4,Differentiate y = 9cos x.,−9sin x
+quwmj3n-p7a1p3,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 2x³ at the point (1, 2).",6
+q1eg5siz-l1acpx,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 3x² at x = 3.,y = 18x − 27
+qw7p5fg-16m4hnu,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 4x² − 8x + 9 with respect to x.,8x − 8
+qedxc2f-i0i7z3,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 2x³ + 6x² at x = 4.,144
+q1x5dpx0-1x6yiom,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (5x + 1)^2.,10(5x + 1)
+q1rrw8w9-qhibs5,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 6x³ at the point (1, 6).",18
+q1i098qr-1gm05z9,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 7x⁴ − 6x + 3 with respect to x.,28x³ − 6
+qdt8trj-11mrd1l,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 3x³ + 2x² at x = 3.,93
+qn9k4uk-nq601a,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 5x³ at the point (3, 135).",135
+q1p29ezf-vqz2rr,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 3x² at x = 2.,y = 12x − 12
+qwdvq2i-kaz810,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 3x² − 8x + 4 with respect to x.,6x − 8
+qf3vqln-15aqzkp,Mathematics,Differentiation,True,calculated,M16-O02.4,Differentiate y = 3cos x.,−3sin x
+q2vyqn1-15enxyn,Mathematics,Differentiation,True,calculated,M16-O01.1,Find the limit of (x² − 9)/(x − 3) as x → 3.,6
+q1dyx2uy-ll93vs,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 4x³ at the point (4, 256).",192
+qx5c9cz-57gsfh,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 4x² at x = 1.,y = 8x − 4
+q18ty1th-12yqgcj,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 2x³ + 4x² at x = 3.,78
+q1tm00v3-uebcmz,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (2x + 1)^3.,6(2x + 1)^2
+qy8f4c0-1dfco4i,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 2x³ at the point (3, 54).",54
+q1r8eqfu-1hohs1w,Mathematics,Differentiation,True,calculated,M16-O02.3,Find the equation of the tangent to y = 3x² at x = 1.,y = 6x − 3
+qxw02vt-1bo15t5,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 8x⁵ − 3x + 8 with respect to x.,40x⁴ − 3
+q199rmvu-mqvqmm,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 3x² at x = 2.,60
+q14tf4pn-1gsoz3l,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (4x + 6)^2.,8(4x + 6)
+q1i23set-193k11n,Mathematics,Differentiation,True,calculated,M16-O02.2,"Find the gradient of y = 4x³ at the point (3, 108).",108
+qon233o-c62kug,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 3x⁴ − 2x + 5 with respect to x.,12x³ − 2
+qe1hou6-5t4ari,Mathematics,Differentiation,True,calculated,M16-O02.2,Find the gradient of the curve y = 4x³ + 3x² at x = 3.,126
+q1j78ukb-15sggt5,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (5x + 5)^4.,20(5x + 5)^3
 qttgh7a-cuwy4c,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = x² − 10x − 1.,5
 qkhstr7-ddw035,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 3x² − 12x + 2.,−10
 qn48qyg-3v431m,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 4x + 7.,11
@@ -1366,66 +1366,66 @@ qhnv0hk-1okajlw,Mathematics,Application of differentiation,True,calculated,M17-O
 q1gymnlo-15thloe,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = 2x² − 12x − 6.,3
 q1xy9qx-1rmmzmz,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 2x² − 16x + 5.,−27
 qwz7z18-gb92p2,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 8x + 8.,24
-q353pfe-wygaf8,Mathematics,Integration,True,pending,,Find ∫ (5x⁴ + 4) dx.,x⁵ + 4x + c
-q1ck1tq6-11v3jmk,Mathematics,Integration,True,calculated,"rule 1368, 32",Evaluate the integral of 8x^3 from x = 0 to x = 2.,32
-q1j0oeei-p1u428,Mathematics,Integration,True,pending,,Find the area under the curve y = 2x from x = 0 to x = 1.,1
-q4akf3i-i7bibu,Mathematics,Integration,True,pending,,Find ∫ 5sin x dx.,−5cos x + c
-q1oyl95h-ik41vr,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 6x and the curve passes through (1, 6). Find y.",y = 3x² + 3
-q1o490lf-nodrtz,Mathematics,Integration,True,pending,,Evaluate the integral of (2x + 1) dx from 0 to 3.,12
-q1ht5zw8-yeum46,Mathematics,Integration,True,pending,,Find ∫ (6x² + 2) dx.,2x³ + 2x + c
-q12ejx4s-bj6zwc,Mathematics,Integration,True,calculated,"rule 1368, 510",Evaluate the integral of 8x^3 from x = 1 to x = 4.,510
-qjumvy0-1h9yyje,Mathematics,Integration,True,pending,,Find the area under the curve y = 3x from x = 0 to x = 4.,24
-q1avcbuh-6vfuj7,Mathematics,Integration,True,pending,,Find ∫ 4cos x dx.,4sin x + c
-q13rn12o-1rber86,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 2x and the curve passes through (2, 5). Find y.",y = x² + 1
-q19c7r2i-1tao1u8,Mathematics,Integration,True,pending,,Evaluate the integral of (6x + 3) dx from 0 to 3.,36
-q1vv5qek-17zwkws,Mathematics,Integration,True,pending,,Find ∫ (9x² + 6) dx.,3x³ + 6x + c
-qdongh3-a7qx15,Mathematics,Integration,True,calculated,"rule 1368, 16",Evaluate the integral of 6x^2 from x = 0 to x = 2.,16
-q1pf0p0q-1peaxhm,Mathematics,Integration,True,pending,,Find ∫ 3sin x dx.,−3cos x + c
-qs6w22d-1q2bp6z,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 8x and the curve passes through (3, 2). Find y.",y = 4x² − 34
-qe3j3v4-1akitqu,Mathematics,Integration,True,pending,,Evaluate the integral of (4x + 2) dx from 0 to 1.,4
-q15yn3zo-1i1n3ku,Mathematics,Integration,True,calculated,"rule 1368, 162",Evaluate the integral of 8x^3 from x = 0 to x = 3.,162
-q1gvoxbc-1bot4k,Mathematics,Integration,True,pending,,Find the area under the curve y = 1x from x = 0 to x = 2.,2
-q1nq3b6i-1smpk0a,Mathematics,Integration,True,pending,,Find ∫ 6sin x dx.,−6cos x + c
-q1mvzc4u-1ckjxck,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 6x and the curve passes through (2, 4). Find y.",y = 3x² − 8
-q1uej74k-12n7sho,Mathematics,Integration,True,pending,,Evaluate the integral of (8x + 4) dx from 0 to 1.,8
-q15zei3h-uw56xf,Mathematics,Integration,True,pending,,Find ∫ (12x² + 4) dx.,4x³ + 4x + c
-q1qtfbdr-1xvvz8v,Mathematics,Integration,True,calculated,"rule 1368, 195",Evaluate the integral of 12x^3 from x = 2 to x = 3.,195
-qr2uxa4-1qym58y,Mathematics,Integration,True,pending,,Find the area under the curve y = 4x from x = 0 to x = 1.,2
-q14yq3ho-1lrtwzs,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 4x and the curve passes through (2, 9). Find y.",y = 2x² + 1
-q1vcc3h3-49w51z,Mathematics,Integration,True,pending,,Evaluate the integral of (8x + 4) dx from 0 to 3.,48
-qqtri9s-7wqapu,Mathematics,Integration,True,pending,,Find ∫ (4x³ + 6) dx.,x⁴ + 6x + c
-qx7yz6t-l3k9jf,Mathematics,Integration,True,pending,,Find the area under the curve y = 3x² from x = 0 to x = 3.,27
-q149bgd0-iqlj94,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 4x and the curve passes through (3, 9). Find y.",y = 2x² − 9
-q11s14vu-ctkrqe,Mathematics,Integration,True,pending,,Find ∫ (8x + 4) dx.,4x² + 4x + c
-q71sm1z-utsjab,Mathematics,Integration,True,calculated,"rule 1368, 12",Evaluate the integral of 2x^1 from x = 2 to x = 4.,12
-qh6uwav-zailar,Mathematics,Integration,True,pending,,Find the area under the curve y = 4x from x = 0 to x = 3.,18
-qtwmse8-tmme6g,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 8x and the curve passes through (2, 6). Find y.",y = 4x² − 10
-qlne1of-qgf8cn,Mathematics,Integration,True,pending,,Find ∫ (8x³ + 6) dx.,2x⁴ + 6x + c
-q1e3cklj-k91gn5,Mathematics,Integration,True,calculated,"rule 1368, 8",Evaluate the integral of 4x^1 from x = 0 to x = 2.,8
-qkpg3sk-p8dn60,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 8x and the curve passes through (2, 4). Find y.",y = 4x² − 12
-q1qf04ag-10t93ue,Mathematics,Integration,True,pending,,Find ∫ (6x² + 4) dx.,2x³ + 4x + c
-qnuk4l5-1nxm39b,Mathematics,Integration,True,calculated,"rule 1368, 26",Evaluate the integral of 3x^2 from x = 1 to x = 3.,26
-q1fxahht-veagyb,Mathematics,Integration,True,pending,,Find ∫ 8cos x dx.,8sin x + c
-qdepcf1-1o0vsen,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 2x and the curve passes through (3, 2). Find y.",y = x² − 7
-q1we4trq-1413ijq,Mathematics,Integration,True,pending,,Find ∫ (8x + 6) dx.,4x² + 6x + c
-q19i4kbn-wmc27b,Mathematics,Integration,True,calculated,"rule 1368, 9",Evaluate the integral of 2x^1 from x = 0 to x = 3.,9
-q2u88st-yyy0qf,Mathematics,Integration,True,pending,,Find the area under the curve y = 4x from x = 0 to x = 4.,32
-q1neomft-15fabpv,Mathematics,Integration,True,pending,,Find ∫ 6cos x dx.,6sin x + c
-q1twr8qc-4svzlm,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 4x and the curve passes through (1, 2). Find y.",y = 2x²
-qq2nfgi-14saasq,Mathematics,Integration,True,pending,,Find ∫ (4x + 2) dx.,2x² + 2x + c
-q146thbm-1g1yqvk,Mathematics,Integration,True,calculated,"rule 1368, 609",Evaluate the integral of 4x^3 from x = 2 to x = 5.,609
-qp4djra-1ucxoi8,Mathematics,Integration,True,pending,,Find the area under the curve y = 3x² from x = 0 to x = 4.,64
-q1gq60p9-mpdl03,Mathematics,Integration,True,pending,,Find ∫ 9cos x dx.,9sin x + c
-q123vcve-15m3eii,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 6x and the curve passes through (2, 5). Find y.",y = 3x² − 7
-q1kxvqd1-1i8sw8v,Mathematics,Integration,True,pending,,Evaluate the integral of (2x + 1) dx from 0 to 1.,2
-qxyi9oa-1xrunr4,Mathematics,Integration,True,pending,,Find ∫ (15x⁴ + 2) dx.,3x⁵ + 2x + c
-q1sb8vn4-tq5pm,Mathematics,Integration,True,calculated,"rule 1368, 80",Evaluate the integral of 4x^3 from x = 1 to x = 3.,80
-qkzy0gr-1i4u45h,Mathematics,Integration,True,pending,,Find the area under the curve y = 3x² from x = 0 to x = 2.,8
-q1w92365-p3z5eb,Mathematics,Integration,True,pending,,Find ∫ 7cos x dx.,7sin x + c
-q14tgmrr-16aa7pl,Mathematics,Integration,True,calculated,integrity.py independent arithmetic,"dy/dx = 6x and the curve passes through (3, 9). Find y.",y = 3x² − 18
-q1df1qhe-1pgv7da,Mathematics,Integration,True,pending,,Evaluate the integral of (2x + 1) dx from 0 to 2.,6
-qk1t406-lc6tvo,Mathematics,Integration,True,pending,,Find ∫ (5x⁴ + 2) dx.,x⁵ + 2x + c
-q1jr6kws-5z6h9m,Mathematics,Integration,True,calculated,"rule 1368, 57",Evaluate the integral of 9x^2 from x = 2 to x = 3.,57
+q353pfe-wygaf8,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (5x⁴ + 4) dx.,x⁵ + 4x + c
+q1ck1tq6-11v3jmk,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 8x^3 from x = 0 to x = 2.,32
+q1j0oeei-p1u428,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 2x from x = 0 to x = 1.,1
+q4akf3i-i7bibu,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 5sin x dx.,−5cos x + c
+q1oyl95h-ik41vr,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 6x and the curve passes through (1, 6). Find y.",y = 3x² + 3
+q1o490lf-nodrtz,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (2x + 1) dx from 0 to 3.,12
+q1ht5zw8-yeum46,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (6x² + 2) dx.,2x³ + 2x + c
+q12ejx4s-bj6zwc,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 8x^3 from x = 1 to x = 4.,510
+qjumvy0-1h9yyje,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 3x from x = 0 to x = 4.,24
+q1avcbuh-6vfuj7,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 4cos x dx.,4sin x + c
+q13rn12o-1rber86,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 2x and the curve passes through (2, 5). Find y.",y = x² + 1
+q19c7r2i-1tao1u8,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (6x + 3) dx from 0 to 3.,36
+q1vv5qek-17zwkws,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (9x² + 6) dx.,3x³ + 6x + c
+qdongh3-a7qx15,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 6x^2 from x = 0 to x = 2.,16
+q1pf0p0q-1peaxhm,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 3sin x dx.,−3cos x + c
+qs6w22d-1q2bp6z,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 8x and the curve passes through (3, 2). Find y.",y = 4x² − 34
+qe3j3v4-1akitqu,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (4x + 2) dx from 0 to 1.,4
+q15yn3zo-1i1n3ku,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 8x^3 from x = 0 to x = 3.,162
+q1gvoxbc-1bot4k,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 1x from x = 0 to x = 2.,2
+q1nq3b6i-1smpk0a,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 6sin x dx.,−6cos x + c
+q1mvzc4u-1ckjxck,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 6x and the curve passes through (2, 4). Find y.",y = 3x² − 8
+q1uej74k-12n7sho,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (8x + 4) dx from 0 to 1.,8
+q15zei3h-uw56xf,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (12x² + 4) dx.,4x³ + 4x + c
+q1qtfbdr-1xvvz8v,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 12x^3 from x = 2 to x = 3.,195
+qr2uxa4-1qym58y,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 4x from x = 0 to x = 1.,2
+q14yq3ho-1lrtwzs,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 4x and the curve passes through (2, 9). Find y.",y = 2x² + 1
+q1vcc3h3-49w51z,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (8x + 4) dx from 0 to 3.,48
+qqtri9s-7wqapu,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (4x³ + 6) dx.,x⁴ + 6x + c
+qx7yz6t-l3k9jf,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 3x² from x = 0 to x = 3.,27
+q149bgd0-iqlj94,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 4x and the curve passes through (3, 9). Find y.",y = 2x² − 9
+q11s14vu-ctkrqe,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (8x + 4) dx.,4x² + 4x + c
+q71sm1z-utsjab,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 2x^1 from x = 2 to x = 4.,12
+qh6uwav-zailar,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 4x from x = 0 to x = 3.,18
+qtwmse8-tmme6g,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 8x and the curve passes through (2, 6). Find y.",y = 4x² − 10
+qlne1of-qgf8cn,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (8x³ + 6) dx.,2x⁴ + 6x + c
+q1e3cklj-k91gn5,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 4x^1 from x = 0 to x = 2.,8
+qkpg3sk-p8dn60,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 8x and the curve passes through (2, 4). Find y.",y = 4x² − 12
+q1qf04ag-10t93ue,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (6x² + 4) dx.,2x³ + 4x + c
+qnuk4l5-1nxm39b,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 3x^2 from x = 1 to x = 3.,26
+q1fxahht-veagyb,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 8cos x dx.,8sin x + c
+qdepcf1-1o0vsen,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 2x and the curve passes through (3, 2). Find y.",y = x² − 7
+q1we4trq-1413ijq,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (8x + 6) dx.,4x² + 6x + c
+q19i4kbn-wmc27b,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 2x^1 from x = 0 to x = 3.,9
+q2u88st-yyy0qf,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 4x from x = 0 to x = 4.,32
+q1neomft-15fabpv,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 6cos x dx.,6sin x + c
+q1twr8qc-4svzlm,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 4x and the curve passes through (1, 2). Find y.",y = 2x²
+qq2nfgi-14saasq,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (4x + 2) dx.,2x² + 2x + c
+q146thbm-1g1yqvk,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 4x^3 from x = 2 to x = 5.,609
+qp4djra-1ucxoi8,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 3x² from x = 0 to x = 4.,64
+q1gq60p9-mpdl03,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 9cos x dx.,9sin x + c
+q123vcve-15m3eii,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 6x and the curve passes through (2, 5). Find y.",y = 3x² − 7
+q1kxvqd1-1i8sw8v,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (2x + 1) dx from 0 to 1.,2
+qxyi9oa-1xrunr4,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (15x⁴ + 2) dx.,3x⁵ + 2x + c
+q1sb8vn4-tq5pm,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 4x^3 from x = 1 to x = 3.,80
+qkzy0gr-1i4u45h,Mathematics,Integration,True,calculated,M18-O02.1,Find the area under the curve y = 3x² from x = 0 to x = 2.,8
+q1w92365-p3z5eb,Mathematics,Integration,True,calculated,M18-O01.2,Find ∫ 7cos x dx.,7sin x + c
+q14tgmrr-16aa7pl,Mathematics,Integration,True,calculated,M18-O01.4,"dy/dx = 6x and the curve passes through (3, 9). Find y.",y = 3x² − 18
+q1df1qhe-1pgv7da,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of (2x + 1) dx from 0 to 2.,6
+qk1t406-lc6tvo,Mathematics,Integration,True,calculated,M18-O01.1,Find ∫ (5x⁴ + 2) dx.,x⁵ + 2x + c
+q1jr6kws-5z6h9m,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate the integral of 9x^2 from x = 2 to x = 3.,57
 qbdr7iq-bxj0gq,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 60 items, a category has 20 items. Find its sector angle.",120°
 qk0wod5-1mtdh05,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 60° represents some pupils out of 60. How many pupils is this?",10
 qm0knug-12u0wiq,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 6, 9, 6, 17. What fraction of the total does the fourth bar represent?",17/38
@@ -2666,50 +2666,50 @@ qvogm46-7vjere,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat 
 q139lqa3-122itfl,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",6.76 × 10⁴ J
 q13r463l-zsqe1b,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.12 × 10⁵ J
 qrgzyte-6ms03q,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",8.48 × 10⁴ J
-q1mwiy1e-1rowfni,Physics,Vapours,True,calculated,"rule 2667, 60 %",The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,60%
-q185w1wb-zdetvd,Physics,Vapours,True,calculated,"rule 2668, 8 mmHg",The relative humidity is 80% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,8 mmHg
-q1blgbll-h2p2mf,Physics,Vapours,True,pending,,The dew point is the temperature at which ___.,air becomes saturated with water vapour
-qsqii8f-6z6kxl,Physics,Vapours,True,pending,,An instrument used to estimate the humidity of the atmosphere is the ___.,wet-and-dry bulb hygrometer
-q1wwv4p6-1q3os3c,Physics,Vapours,True,pending,,The saturated vapour pressure of a liquid depends on ___.,its temperature only
-qda1pgt-135yu65,Physics,Vapours,True,pending,,A liquid boils when its saturated vapour pressure equals ___.,the external pressure
-q1jze194-1sr3t8w,Physics,Vapours,True,pending,,"Mist, fog and clouds form when ___.",air is cooled below its dew point
-qxux996-1vc5k9i,Physics,Vapours,True,calculated,"rule 2667, 50 %",The vapour pressure in the air is 6 mmHg and the saturated vapour pressure at that temperature is 12 mmHg. Find the relative humidity.,50%
-q741jwb-vseewb,Physics,Vapours,True,calculated,"rule 2668, 20 mmHg",The relative humidity is 50% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,20 mmHg
-q1apm7nu-158b7i6,Physics,Vapours,True,calculated,"rule 2668, 10 mmHg",The relative humidity is 40% and the saturated vapour pressure is 25 mmHg. Find the actual vapour pressure.,10 mmHg
-qy6b8io-apud0o,Physics,Vapours,True,calculated,"rule 2667, 50 %",The vapour pressure in the air is 10 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,50%
-q6949x4-15nsiak,Physics,Vapours,True,calculated,"rule 2668, 16 mmHg",The relative humidity is 40% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,16 mmHg
-q1blsjln-ug5ecv,Physics,Vapours,True,calculated,"rule 2668, 10 mmHg",The relative humidity is 50% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,10 mmHg
-qtbiug9-1orfx01,Physics,Vapours,True,calculated,"rule 2668, 32 mmHg",The relative humidity is 80% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,32 mmHg
-qzsj2tc-1m6eb0w,Physics,Vapours,True,calculated,"rule 2668, 4 mmHg",The relative humidity is 20% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,4 mmHg
-qiwqfsi-aaqevw,Physics,Vapours,True,calculated,"rule 2668, 4 mmHg",The relative humidity is 40% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,4 mmHg
-q1ab65i5-g8sux3,Physics,Vapours,True,calculated,"rule 2668, 16 mmHg",The relative humidity is 80% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,16 mmHg
-q3bl3rl-1ghfxx5,Physics,Vapours,True,calculated,"rule 2667, 80 %",The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,80%
-qvbj75v-16wxu3v,Physics,Vapours,True,calculated,"rule 2668, 5 mmHg",The relative humidity is 50% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,5 mmHg
-qbvl6bh-1cfdzmh,Physics,Vapours,True,calculated,"rule 2668, 5 mmHg",The relative humidity is 20% and the saturated vapour pressure is 25 mmHg. Find the actual vapour pressure.,5 mmHg
-q1aciz7w-4qjwr4,Physics,Vapours,True,calculated,"rule 2667, 50 %",The vapour pressure in the air is 15 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,50%
-q17ed918-1fg37ww,Physics,Vapours,True,calculated,"rule 2667, 40 %",The vapour pressure in the air is 4 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,40%
-q1civci8-jk5gci,Physics,Vapours,True,calculated,"rule 2667, 50 %",The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 16 mmHg. Find the relative humidity.,50%
-q1yflvn0-1qb9u9a,Physics,Vapours,True,calculated,"rule 2668, 2 mmHg",The relative humidity is 20% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,2 mmHg
-q1u68oli-n89ttm,Physics,Vapours,True,calculated,"rule 2667, 75 %",The vapour pressure in the air is 15 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,75%
-q1kq4h79-11lo7uj,Physics,Vapours,True,calculated,"rule 2667, 60 %",The vapour pressure in the air is 15 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,60%
-qirsgij-xv7rjr,Physics,Vapours,True,calculated,"rule 2668, 8 mmHg",The relative humidity is 20% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,8 mmHg
-q9bvo8s-1d8womm,Physics,Vapours,True,calculated,"rule 2668, 8 mmHg",The relative humidity is 40% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,8 mmHg
-qkl2lv5-1yhf8ah,Physics,Vapours,True,calculated,"rule 2667, 80 %",The vapour pressure in the air is 24 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,80%
-qbiaub1-1i03s4j,Physics,Vapours,True,calculated,"rule 2667, 40 %",The vapour pressure in the air is 10 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,40%
-q134cad6-8w7d6q,Physics,Vapours,True,calculated,"rule 2668, 20 mmHg",The relative humidity is 80% and the saturated vapour pressure is 25 mmHg. Find the actual vapour pressure.,20 mmHg
-qa0puh2-u5w5po,Physics,Vapours,True,calculated,"rule 2667, 75 %",The vapour pressure in the air is 9 mmHg and the saturated vapour pressure at that temperature is 12 mmHg. Find the relative humidity.,75%
-q5nbbhq-1m5i3c6,Physics,Vapours,True,calculated,"rule 2667, 20 %",The vapour pressure in the air is 6 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,20%
-qkjuj5j-73otr1,Physics,Vapours,True,calculated,"rule 2667, 80 %",The vapour pressure in the air is 16 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,80%
-quz61h7-1woybx1,Physics,Vapours,True,calculated,"rule 2667, 40 %",The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,40%
-qdh03nf-1g1ojnd,Physics,Vapours,True,calculated,"rule 2667, 60 %",The vapour pressure in the air is 6 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,60%
-q19cljd2-pwlyhm,Physics,Vapours,True,calculated,"rule 2667, 20 %",The vapour pressure in the air is 2 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,20%
-qczg349-135m7kh,Physics,Vapours,True,calculated,"rule 2667, 75 %",The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 16 mmHg. Find the relative humidity.,75%
-q7h81u8-1pw2b0u,Physics,Vapours,True,calculated,"rule 2667, 20 %",The vapour pressure in the air is 5 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,20%
-qu6d0pr-zt8cih,Physics,Vapours,True,calculated,"rule 2667, 80 %",The vapour pressure in the air is 20 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,80%
-q500kfz-aq1cjj,Physics,Vapours,True,calculated,"rule 2667, 50 %",The vapour pressure in the air is 5 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,50%
-qplztep-1j6efil,Physics,Vapours,True,calculated,"rule 2667, 40 %",The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,40%
-qh66ak1-17beof3,Physics,Vapours,True,calculated,"rule 2667, 20 %",The vapour pressure in the air is 4 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,20%
-q1qr1hho-tnw3pu,Physics,Vapours,True,calculated,"rule 2667, 60 %",The vapour pressure in the air is 18 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,60%
+q1mwiy1e-1rowfni,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,60%
+q185w1wb-zdetvd,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 80% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,8 mmHg
+q1blgbll-h2p2mf,Physics,Vapours,True,physics desk review,P19-O04.1,The dew point is the temperature at which ___.,air becomes saturated with water vapour
+qsqii8f-6z6kxl,Physics,Vapours,True,physics desk review,P19-O05.1,An instrument used to estimate the humidity of the atmosphere is the ___.,wet-and-dry bulb hygrometer
+q1wwv4p6-1q3os3c,Physics,Vapours,True,physics desk review,P19-O01.1,"For a fixed pure liquid with both phases present in equilibrium, its saturated vapour pressure in the usual school model depends on ___.",its temperature only
+qda1pgt-135yu65,Physics,Vapours,True,physics desk review,P19-O02.1,A liquid boils when its saturated vapour pressure equals ___.,the external pressure
+q1jze194-1sr3t8w,Physics,Vapours,True,physics desk review,P19-O04.2,"Mist, fog and clouds form when ___.",air is cooled below its dew point
+qxux996-1vc5k9i,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 6 mmHg and the saturated vapour pressure at that temperature is 12 mmHg. Find the relative humidity.,50%
+q741jwb-vseewb,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 50% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,20 mmHg
+q1apm7nu-158b7i6,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 40% and the saturated vapour pressure is 25 mmHg. Find the actual vapour pressure.,10 mmHg
+qy6b8io-apud0o,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 10 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,50%
+q6949x4-15nsiak,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 40% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,16 mmHg
+q1blsjln-ug5ecv,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 50% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,10 mmHg
+qtbiug9-1orfx01,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 80% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,32 mmHg
+qzsj2tc-1m6eb0w,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 20% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,4 mmHg
+qiwqfsi-aaqevw,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 40% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,4 mmHg
+q1ab65i5-g8sux3,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 80% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,16 mmHg
+q3bl3rl-1ghfxx5,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,80%
+qvbj75v-16wxu3v,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 50% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,5 mmHg
+qbvl6bh-1cfdzmh,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 20% and the saturated vapour pressure is 25 mmHg. Find the actual vapour pressure.,5 mmHg
+q1aciz7w-4qjwr4,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 15 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,50%
+q17ed918-1fg37ww,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 4 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,40%
+q1civci8-jk5gci,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 16 mmHg. Find the relative humidity.,50%
+q1yflvn0-1qb9u9a,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 20% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,2 mmHg
+q1u68oli-n89ttm,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 15 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,75%
+q1kq4h79-11lo7uj,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 15 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,60%
+qirsgij-xv7rjr,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 20% and the saturated vapour pressure is 40 mmHg. Find the actual vapour pressure.,8 mmHg
+q9bvo8s-1d8womm,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 40% and the saturated vapour pressure is 20 mmHg. Find the actual vapour pressure.,8 mmHg
+qkl2lv5-1yhf8ah,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 24 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,80%
+qbiaub1-1i03s4j,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 10 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,40%
+q134cad6-8w7d6q,Physics,Vapours,True,calculated,P19-O06.2,The relative humidity is 80% and the saturated vapour pressure is 25 mmHg. Find the actual vapour pressure.,20 mmHg
+qa0puh2-u5w5po,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 9 mmHg and the saturated vapour pressure at that temperature is 12 mmHg. Find the relative humidity.,75%
+q5nbbhq-1m5i3c6,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 6 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,20%
+qkjuj5j-73otr1,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 16 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,80%
+quz61h7-1woybx1,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,40%
+qdh03nf-1g1ojnd,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 6 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,60%
+q19cljd2-pwlyhm,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 2 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,20%
+qczg349-135m7kh,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 16 mmHg. Find the relative humidity.,75%
+q7h81u8-1pw2b0u,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 5 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,20%
+qu6d0pr-zt8cih,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 20 mmHg and the saturated vapour pressure at that temperature is 25 mmHg. Find the relative humidity.,80%
+q500kfz-aq1cjj,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 5 mmHg and the saturated vapour pressure at that temperature is 10 mmHg. Find the relative humidity.,50%
+qplztep-1j6efil,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,40%
+qh66ak1-17beof3,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 4 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,20%
+q1qr1hho-tnw3pu,Physics,Vapours,True,calculated,P19-O06.1,The vapour pressure in the air is 18 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,60%
 qt460cl-cipjij,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 2. The average kinetic energy of its molecules is multiplied by ___.,2
 q1mbi756-53mura,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 9. The r.m.s. speed of its molecules is multiplied by ___.,3
 q1id6v01-y2pvsl,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of molecules with the walls of the container
@@ -4544,66 +4544,66 @@ q1nfmk6m-10fibd8,Chemistry,Energy changes,True,calculated,"rule 4494, 40 kJ/mol"
 q1ep32tw-1lyuii,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 20 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",−10 kJ
 qv9vdvu-12jfte4,Chemistry,Energy changes,True,calculated,"rule 4493, -20 kJ/mol",The combustion of 0.25 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−20 kJ/mol
 q1crx5xh-if7qnt,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = −100 kJ and B → C, ΔH = 120 kJ, find ΔH for A → C.",20 kJ
-q1u5vj82-1yngrf0,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 0.5 mol/dm³ in 50 s. Find the average rate of reaction.,0.01 mol/dm³/s
-q13jo44w-113vyk4,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 32 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 25 °C, what is the rate at 65 °C?",32 units
-q135v4md-x3mxr3,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 30 s","A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",30 s
-qk1o4ri-1um90p2,Chemistry,Rates of chemical reaction,True,pending,,Rate increases on raising the temperature because it ___.,increases the fraction of molecules with energy equal to or greater than the activation energy
-q1u6ihv1-diaie7,Chemistry,Rates of chemical reaction,True,pending,,Rate increases on adding a catalyst because it ___.,provides an alternative path with lower activation energy
-qoc9dvn-1j08jfl,Chemistry,Rates of chemical reaction,True,pending,,Rate increases on increasing the concentration of a reactant because it ___.,increases the frequency of effective collisions
-qsxl1rp-13gyhrb,Chemistry,Rates of chemical reaction,True,pending,,Rate increases on powdering a solid reactant because it ___.,increases the surface area available for collision
-q1wpml0q-1ooz6ra,Chemistry,Rates of chemical reaction,True,pending,,Rate increases on increasing the pressure of a gaseous reaction because it ___.,brings the molecules closer together so collisions are more frequent
-qe0f94k-1p9vfos,Chemistry,Rates of chemical reaction,True,pending,,The activation energy is ___.,the minimum energy needed for a collision to result in a reaction
-qmjox4w-qv91tc,Chemistry,Rates of chemical reaction,True,pending,,A catalyst ___.,is chemically unchanged at the end of the reaction
-qykxow5-1bzfwmf,Chemistry,Rates of chemical reaction,True,pending,,Which of the following reactions is catalysed by manganese(IV) oxide?,decomposition of hydrogen peroxide
-q1vxn1xc-aqez4y,Chemistry,Rates of chemical reaction,True,pending,,The reaction between sodium thiosulphate and hydrochloric acid is used to study ___.,the effect of concentration and temperature on the rate
-q1qgyum3-1kzg9ql,Chemistry,Rates of chemical reaction,True,pending,,Halogenation of alkanes in the presence of light shows that ___.,light can supply the activation energy for some reactions
-q1042twk-1vishq6,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 2 mol/dm³ in 10 s. Find the average rate of reaction.,0.2 mol/dm³/s
-qbdsdw7-19q0tfx,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 20 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 20 °C, what is the rate at 30 °C?",20 units
-qmrf3xx-lmtdgr,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 30 s","A reaction takes 120 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",30 s
-q1ce9qcb-1xjhls5,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 0.5 mol/dm³ in 25 s. Find the average rate of reaction.,0.02 mol/dm³/s
-qbkmz5g-z828dw,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 16 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 30 °C, what is the rate at 60 °C?",16 units
-qf7ptue-1xi4qv6,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 10 s","A reaction takes 80 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",10 s
-q6hnh0x-1jlnhuh,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 40 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 30 °C, what is the rate at 60 °C?",40 units
-q1trvziq-bwn8oa,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 60 s","A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",60 s
-qb2hlul-52zm3,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 80 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 60 °C?",80 units
-qa94meh-hkbd39,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 80 s","A reaction takes 160 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",80 s
-qjnh7kg-12sig9i,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 3 mol/dm³ in 10 s. Find the average rate of reaction.,0.3 mol/dm³/s
-q11e2u2x-ovphrj,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 2 mol/dm³ in 20 s. Find the average rate of reaction.,0.1 mol/dm³/s
-q1gsm49f-1gtsb4r,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 40 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 55 °C?",40 units
-qd8wsc9-itu4yd,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 2 mol/dm³ in 50 s. Find the average rate of reaction.,0.04 mol/dm³/s
-q1fl7mmi-1koctgo,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 64 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 70 °C?",64 units
-q1o643bp-6pn0yz,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 120 s","A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",120 s
-q1svaz9p-b0gnzv,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 80 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 55 °C?",80 units
-q1xat914-wzs5jm,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 8 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 20 °C, what is the rate at 40 °C?",8 units
-qxvgvra-1pnuxqs,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 20 s","A reaction takes 160 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",20 s
-qff6l12-1vvytvq,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 15 s","A reaction takes 120 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",15 s
-q9gdofv-q9bwiz,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 80 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 65 °C?",80 units
-q15cv95z-7501zn,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 32 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 60 °C?",32 units
-q1qan9z3-egw1pt,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 20 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 40 °C?",20 units
-qhri745-1jacm5j,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 40 s","A reaction takes 160 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",40 s
-q1ecoxz2-jmdmji,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 3 mol/dm³ in 50 s. Find the average rate of reaction.,0.06 mol/dm³/s
-qyy44e2-cem32o,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 8 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 40 °C?",8 units
-qdf37tf-19txlgp,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 0.5 mol/dm³ in 10 s. Find the average rate of reaction.,0.05 mol/dm³/s
-qma58ot-1efjull,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 4 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 20 °C, what is the rate at 30 °C?",4 units
-q1095v51-1u0qgld,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 60 s","A reaction takes 120 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",60 s
-q15syynl-rzp4i9,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 20 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 45 °C?",20 units
-q118a7re-6g5q7q,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 8 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 20 °C, what is the rate at 30 °C?",8 units
-q1rwsvwi-1geaq1m,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 40 s","A reaction takes 80 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",40 s
-qba42e6-1eng04y,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 8 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 25 °C, what is the rate at 45 °C?",8 units
-qs6lo47-1w5tslp,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 40 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 45 °C?",40 units
-q17nqveh-u3diul,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 20 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 35 °C?",20 units
-q9fijia-1slt6yk,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 2 mol/dm³ in 25 s. Find the average rate of reaction.,0.08 mol/dm³/s
-q1tg9279-12vp1d9,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 40 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 20 °C, what is the rate at 40 °C?",40 units
-q1fdyepu-1vjlabc,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 0.5 mol/dm³ in 20 s. Find the average rate of reaction.,0.025 mol/dm³/s
-qu81ja6-1f33st0,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 16 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 25 °C, what is the rate at 45 °C?",16 units
-qozsxyu-24ermw,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 64 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 25 °C, what is the rate at 65 °C?",64 units
-q165y99l-1esqh1r,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 4 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 30 °C, what is the rate at 40 °C?",4 units
-q11aph96-xym4vo,Chemistry,Rates of chemical reaction,True,pending,,The concentration of a reactant falls by 3 mol/dm³ in 25 s. Find the average rate of reaction.,0.12 mol/dm³/s
-q1q14rd3-iq6pcj,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 10 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 30 °C?",10 units
-q1yf8u24-1azxxjs,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554, 20 s","A reaction takes 80 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",20 s
-qcjimf4-m2hbzi,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 160 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 65 °C?",160 units
-q10fqkna-1cmai50,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 16 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 50 °C?",16 units
-qczame1-13zykaj,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 40 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 50 °C?",40 units
+q1u5vj82-1yngrf0,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 0.5 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant.,0.01 mol/dm³/s
+q13jo44w-113vyk4,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 25 °C, what is the rate at 65 °C?",32 units
+q135v4md-x3mxr3,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",30 s
+qk1o4ri-1um90p2,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O02.1,Rate increases on raising the temperature because it ___.,increases the fraction of molecules with energy equal to or greater than the activation energy
+q1u6ihv1-diaie7,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,Rate increases on adding a catalyst because it ___.,provides an alternative path with lower activation energy
+qoc9dvn-1j08jfl,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O03.1,Rate increases on increasing the concentration of a reactant because it ___.,increases the frequency of effective collisions
+qsxl1rp-13gyhrb,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O04.1,Rate increases on powdering a solid reactant because it ___.,increases the surface area available for collision
+q1wpml0q-1ooz6ra,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O03.1,"For a typical gas reaction, compression at fixed temperature can increase rate because it ___.",brings the molecules closer together so collisions are more frequent
+qe0f94k-1p9vfos,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O10.1,The activation energy is ___.,the minimum energy needed for a collision to result in a reaction
+qmjox4w-qv91tc,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst ___.,is chemically unchanged at the end of the reaction
+qykxow5-1bzfwmf,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,Which of the following reactions is catalysed by manganese(IV) oxide?,decomposition of hydrogen peroxide
+q1vxn1xc-aqez4y,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O01.1,The reaction between sodium thiosulphate and hydrochloric acid is used to study ___.,the effect of concentration and temperature on the rate
+q1qgyum3-1kzg9ql,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O10.1,Halogenation of alkanes in the presence of light shows that ___.,light can supply the activation energy for some reactions
+q1042twk-1vishq6,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 2 mol/dm³ in 10 s. Find the average rate of disappearance of this reactant.,0.2 mol/dm³/s
+qbdsdw7-19q0tfx,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 20 °C, what is the rate at 30 °C?",20 units
+qmrf3xx-lmtdgr,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 120 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",30 s
+q1ce9qcb-1xjhls5,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 0.5 mol/dm³ in 25 s. Find the average rate of disappearance of this reactant.,0.02 mol/dm³/s
+qbkmz5g-z828dw,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 30 °C, what is the rate at 60 °C?",16 units
+qf7ptue-1xi4qv6,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 80 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",10 s
+q6hnh0x-1jlnhuh,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 30 °C, what is the rate at 60 °C?",40 units
+q1trvziq-bwn8oa,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",60 s
+qb2hlul-52zm3,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 60 °C?",80 units
+qa94meh-hkbd39,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 160 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",80 s
+qjnh7kg-12sig9i,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 3 mol/dm³ in 10 s. Find the average rate of disappearance of this reactant.,0.3 mol/dm³/s
+q11e2u2x-ovphrj,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 2 mol/dm³ in 20 s. Find the average rate of disappearance of this reactant.,0.1 mol/dm³/s
+q1gsm49f-1gtsb4r,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 55 °C?",40 units
+qd8wsc9-itu4yd,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 2 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant.,0.04 mol/dm³/s
+q1fl7mmi-1koctgo,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 70 °C?",64 units
+q1o643bp-6pn0yz,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",120 s
+q1svaz9p-b0gnzv,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 55 °C?",80 units
+q1xat914-wzs5jm,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 20 °C, what is the rate at 40 °C?",8 units
+qxvgvra-1pnuxqs,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 160 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",20 s
+qff6l12-1vvytvq,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 120 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",15 s
+q9gdofv-q9bwiz,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 65 °C?",80 units
+q15cv95z-7501zn,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 60 °C?",32 units
+q1qan9z3-egw1pt,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 40 °C?",20 units
+qhri745-1jacm5j,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 160 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",40 s
+q1ecoxz2-jmdmji,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 3 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant.,0.06 mol/dm³/s
+qyy44e2-cem32o,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 40 °C?",8 units
+qdf37tf-19txlgp,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 0.5 mol/dm³ in 10 s. Find the average rate of disappearance of this reactant.,0.05 mol/dm³/s
+qma58ot-1efjull,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 20 °C, what is the rate at 30 °C?",4 units
+q1095v51-1u0qgld,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 120 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",60 s
+q15syynl-rzp4i9,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 45 °C?",20 units
+q118a7re-6g5q7q,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 20 °C, what is the rate at 30 °C?",8 units
+q1rwsvwi-1geaq1m,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 80 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 30 °C?",40 s
+qba42e6-1eng04y,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 25 °C, what is the rate at 45 °C?",8 units
+qs6lo47-1w5tslp,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 45 °C?",40 units
+q17nqveh-u3diul,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 35 °C?",20 units
+q9fijia-1slt6yk,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 2 mol/dm³ in 25 s. Find the average rate of disappearance of this reactant.,0.08 mol/dm³/s
+q1tg9279-12vp1d9,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 20 °C, what is the rate at 40 °C?",40 units
+q1fdyepu-1vjlabc,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 0.5 mol/dm³ in 20 s. Find the average rate of disappearance of this reactant.,0.025 mol/dm³/s
+qu81ja6-1f33st0,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 25 °C, what is the rate at 45 °C?",16 units
+qozsxyu-24ermw,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 25 °C, what is the rate at 65 °C?",64 units
+q165y99l-1esqh1r,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 30 °C, what is the rate at 40 °C?",4 units
+q11aph96-xym4vo,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 3 mol/dm³ in 25 s. Find the average rate of disappearance of this reactant.,0.12 mol/dm³/s
+q1q14rd3-iq6pcj,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 30 °C?",10 units
+q1yf8u24-1azxxjs,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 80 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 40 °C?",20 s
+qcjimf4-m2hbzi,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 65 °C?",160 units
+q10fqkna-1cmai50,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 50 °C?",16 units
+qczame1-13zykaj,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 50 °C?",40 units
 qlpeltp-flj3v1,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
 q2srnib-1ah0hlz,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
 q1oizrmu-11s9h8s,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?",the equilibrium shifts to the right
@@ -5850,28 +5850,28 @@ qsg7jq9-cwasvx,Mathematics,Trigonometry,True,pending,,"If sin θ=3/5 and θ is a
 q12ir7d2-haokfe,Mathematics,Trigonometry,True,pending,,Solve sin θ=1/2 for 0°≤θ≤360°.,30° and 150°
 qxsldwo-obsh72,Mathematics,Trigonometry,True,pending,,"If tan θ=3/4 and θ is acute, what is sin θ?",3/5
 qgz8uk3-raeczb,Mathematics,Trigonometry,True,pending,,Which identity is equivalent to 1+tan²θ=sec²θ?,sin²θ+cos²θ=1
-qj575k7-jsqtop,Mathematics,Differentiation,True,pending,,Differentiate y = 4x³ − 5x.,12x² − 5
-q1qimutx-1zwbx9,Mathematics,Differentiation,True,pending,,Differentiate y = (3x − 1)².,6(3x − 1)
-q1mqgobg-1aeev3u,Mathematics,Differentiation,True,pending,,Differentiate y=3x⁴−2x²+5 with respect to x.,12x³−4x
-q17trt1l-18vct3h,Mathematics,Differentiation,True,pending,,Differentiate y=sin(3x)+2cos x.,3cos(3x)−2sin x
-q1omfaqz-1d4bp7v,Mathematics,Differentiation,True,pending,,Differentiate y=tan(2x).,2sec²(2x)
-q1i6123p-eb81vn,Mathematics,Differentiation,True,pending,,Evaluate lim(x→0) [√(x+1)−1]/x.,1/2
+qj575k7-jsqtop,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 4x³ − 5x.,12x² − 5
+q1qimutx-1zwbx9,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = (3x − 1)².,6(3x − 1)
+q1mqgobg-1aeev3u,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y=3x⁴−2x²+5 with respect to x.,12x³−4x
+q17trt1l-18vct3h,Mathematics,Differentiation,True,mathematics desk review,M16-O02.4,Differentiate y=sin(3x)+2cos x.,3cos(3x)−2sin x
+q1omfaqz-1d4bp7v,Mathematics,Differentiation,True,mathematics desk review,M16-O02.4,Differentiate y=tan(2x).,2sec²(2x)
+q1i6123p-eb81vn,Mathematics,Differentiation,True,mathematics desk review,M16-O01.2,Evaluate lim(x→0) [√(x+1)−1]/x.,1/2
 qon7va-gbpyso,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the x-value of the turning point of y = x² − 6x + 1.,3
 q1uss23m-1i8ptj4,Mathematics,Application of differentiation,True,calculated,M17-O01.1,s = 5t² + 2t. Find the velocity at t = 3.,32
 q10qi1y1-87cd5z,Mathematics,Application of differentiation,True,calculated,M17-O01.4,y = −x² + 4x. The turning point is a ___.,maximum
 q1m0bjvp-j6ja83,Mathematics,Application of differentiation,True,calculated,M17-O01.4,"For y=x³−3x, which stationary point is a minimum?","(1,−2)"
 q1ii8rns-1a1aih2,Mathematics,Application of differentiation,True,calculated,M17-O01.5,A rectangle has perimeter 40 cm. Which dimensions give the greatest area?,10 cm by 10 cm
 q1go9ejh-1hx67c5,Mathematics,Application of differentiation,True,calculated,M17-O01.2,The radius of a circle increases at 2 cm/s. Find dA/dt when r=5 cm.,20π cm²/s
-q1hxjic0-17omrfq,Mathematics,Integration,True,pending,,∫ (6x² + 2) dx = ___,2x³ + 2x + c
-qmjwfrl-whj9yt,Mathematics,Integration,True,pending,,Evaluate ∫₀² (2x + 1) dx.,6
-q1mu4hz5-1ju91s3,Mathematics,Integration,True,pending,,∫ cos x dx = ___,sin x + c
-qfmeeho-aeves0,Mathematics,Integration,True,pending,,Evaluate ∫(4x³−6x)dx.,x⁴−3x²+C
-qwitfow-gxxe24,Mathematics,Integration,True,pending,,Evaluate ∫₀¹ 3x² dx.,1
-qjh6v5e-1hxhn5i,Mathematics,Integration,True,pending,,Evaluate ∫(6x²−4x+3) dx.,2x³−2x²+3x+C
-qwq3co2-zauijk,Mathematics,Integration,True,pending,,Evaluate ∫(4sec²x−3cos x)dx.,4tan x−3sin x+C
-q183o396-1hz3qm2,Mathematics,Integration,True,pending,,Evaluate ∫₀^(π/4) sec²x dx.,1
-qtvvnyl-1rjj2ld,Mathematics,Integration,True,pending,,Which is an antiderivative of cosec²x?,−cot x+C
-qquszfg-1yaitvu,Mathematics,Integration,True,pending,,Evaluate ∫(sec x tan x + 2cosec²x)dx.,sec x−2cot x+C
+q1hxjic0-17omrfq,Mathematics,Integration,True,calculated,M18-O01.1,∫ (6x² + 2) dx = ___,2x³ + 2x + c
+qmjwfrl-whj9yt,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate ∫₀² (2x + 1) dx.,6
+q1mu4hz5-1ju91s3,Mathematics,Integration,True,calculated,M18-O01.2,∫ cos x dx = ___,sin x + c
+qfmeeho-aeves0,Mathematics,Integration,True,calculated,M18-O01.1,Evaluate ∫(4x³−6x)dx.,x⁴−3x²+C
+qwitfow-gxxe24,Mathematics,Integration,True,calculated,M18-O01.3,Evaluate ∫₀¹ 3x² dx.,1
+qjh6v5e-1hxhn5i,Mathematics,Integration,True,calculated,M18-O01.1,Evaluate ∫(6x²−4x+3) dx.,2x³−2x²+3x+C
+qwq3co2-zauijk,Mathematics,Integration,True,mathematics desk review,M18-O01.2,Evaluate ∫(4sec²x−3cos x)dx.,4tan x−3sin x+C
+q183o396-1hz3qm2,Mathematics,Integration,True,mathematics desk review,M18-O01.3,Evaluate ∫₀^(π/4) sec²x dx.,1
+qtvvnyl-1rjj2ld,Mathematics,Integration,True,mathematics desk review,M18-O01.2,Which is an antiderivative of cosec²x?,−cot x+C
+qquszfg-1yaitvu,Mathematics,Integration,True,mathematics desk review,M18-O01.2,Evaluate ∫(sec x tan x + 2cosec²x)dx.,sec x−2cot x+C
 q1u7h52l-xc39z,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.",120
 q7jea54-3lui7e,Mathematics,Representation of data,True,calculated,M19-O02.2,"Frequencies 6, 9, 15 give a pie sector for 9 of ___.",108°
 qhcm54-2anl54,Mathematics,Representation of data,True,calculated,M19-O02.3,A class has boundaries 10–20 and frequency 30. The frequency density is ___.,3
@@ -6040,14 +6040,14 @@ qy8fejk-1ozn9ni,Physics,Change of state,True,calculated,P18-O04.1,How much heat 
 q1jvmhkr-1x1wvcj,Physics,Change of state,True,physics desk review,P18-O02.2,"During boiling at constant pressure, the temperature of a pure liquid ___.",remains constant while it changes state
 q17ehzd4-n7c31w,Physics,Change of state,True,calculated,P18-O04.1,How much energy is required to melt 0.25 kg of ice at 0 °C? Take Lf = 3.4 × 10⁵ J kg⁻¹.,8.5 × 10⁴ J
 q1pgmyla-1btjwak,Physics,Change of state,True,calculated,P18-O04.2,A 0.10 kg sample of water at 100 °C becomes steam at 100 °C. Take Lv = 2.26 × 10⁶ J kg⁻¹. Find the heat absorbed.,2.26 × 10⁵ J
-q104mens-116h3hw,Physics,Vapours,True,pending,,An instrument for humidity is the ___.,hygrometer
-qhos57l-1f7n4ej,Physics,Vapours,True,pending,,Actual vapour pressure is 1.2 kPa and saturated vapour pressure is 1.5 kPa. Relative humidity is ___.,80%
-q1vklp60-vl11ps,Physics,Vapours,True,pending,,"At a given temperature, the saturated vapour pressure of a liquid is ___.",independent of the volume of liquid present
-q4fwk9o-1f5uvce,Physics,Vapours,True,pending,,Relative humidity is 60% when saturated vapour pressure is 2.0 kPa. Actual vapour pressure is ___.,1.2 kPa
-qdzpbv3-3sju2n,Physics,Vapours,True,pending,,Actual vapour pressure is 15 mmHg and saturated vapour pressure is 25 mmHg. Find relative humidity.,60%
-q1gskpv-a2k8sp,Physics,Vapours,True,pending,,Air is cooled at constant water-vapour content until it reaches its dew point. Its relative humidity is,100%
-qd592rn-9o37rb,Physics,Vapours,True,pending,,"A wet-and-dry bulb hygrometer gives a dry-bulb reading of 30°C and a wet-bulb reading of 24°C. Compared with air having a smaller wet-bulb depression, this air is generally ___.",drier
-qcbe0nd-1845yyz,Physics,Vapours,True,pending,,"In the barometer-tube method for determining saturated vapour pressure, the reduction in the mercury column height caused by vapour above the mercury is used to determine the ___.",saturated vapour pressure
+q104mens-116h3hw,Physics,Vapours,True,physics desk review,P19-O05.1,An instrument for humidity is the ___.,hygrometer
+qhos57l-1f7n4ej,Physics,Vapours,True,calculated,P19-O06.1,Actual vapour pressure is 1.2 kPa and saturated vapour pressure is 1.5 kPa. Relative humidity is ___.,80%
+q1vklp60-vl11ps,Physics,Vapours,True,physics desk review,P19-O01.1,"At a given temperature, the saturated vapour pressure of a liquid is ___.",independent of the volume of liquid present
+q4fwk9o-1f5uvce,Physics,Vapours,True,calculated,P19-O06.2,Relative humidity is 60% when saturated vapour pressure is 2.0 kPa. Actual vapour pressure is ___.,1.2 kPa
+qdzpbv3-3sju2n,Physics,Vapours,True,calculated,P19-O06.1,Actual vapour pressure is 15 mmHg and saturated vapour pressure is 25 mmHg. Find relative humidity.,60%
+q1gskpv-a2k8sp,Physics,Vapours,True,physics desk review,P19-O04.1,Air is cooled at constant water-vapour content until it reaches its dew point. Its relative humidity is,100%
+qd592rn-9o37rb,Physics,Vapours,True,physics desk review,P19-O05.1,"A wet-and-dry bulb hygrometer gives a dry-bulb reading of 30°C and a wet-bulb reading of 24°C. Compared with air having a smaller wet-bulb depression, this air is generally ___.",drier
+qcbe0nd-1845yyz,Physics,Vapours,True,physics desk review,P19-O03.1,"In the barometer-tube method for determining saturated vapour pressure, the reduction in the mercury column height caused by vapour above the mercury is used to determine the ___.",saturated vapour pressure
 q12cm087-zop3k1,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,Brownian motion is evidence for ___.,random molecular motion
 qgzecr7-1k9uyr3,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,Gas pressure is caused by ___.,molecular collisions with the walls
 qpeb5zb-1gyuavz,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"According to kinetic theory, the average kinetic energy of gas molecules is proportional to the ___.",absolute temperature
@@ -6352,12 +6352,12 @@ q1ss4cn1-gzgyqr,Chemistry,Energy changes,True,pending,,A reaction absorbs 80 kJ 
 qvvfz48-yaddfq,Chemistry,Energy changes,True,pending,,"For an exothermic reaction, the enthalpy change, ΔH, is:",negative
 q1yiutbx-1y06ndl,Chemistry,Energy changes,True,pending,,A reaction absorbs 50 kJ of heat from its surroundings. Its enthalpy change is:,+50 kJ
 qdn48ks-z4k5eu,Chemistry,Energy changes,True,pending,,Which statement about a catalyst is correct?,It lowers activation energy for forward and reverse reactions
-q7gpq6f-1epia4f,Chemistry,Rates of chemical reaction,True,pending,,Increasing temperature usually increases reaction rate because particles ___.,collide more frequently and with greater energy
-qlgkh6a-9jgax4,Chemistry,Rates of chemical reaction,True,pending,,A catalyst increases rate by ___.,lowering activation energy
-qc6anhr-p9y7xx,Chemistry,Rates of chemical reaction,True,pending,,Which sample reacts fastest with the same acid concentration?,marble powder
-q1fk521w-101wwe6,Chemistry,Rates of chemical reaction,True,pending,,Increasing the temperature usually increases reaction rate because particles:,have a greater fraction with energy at least the activation energy
-qces2ri-10c1fl0,Chemistry,Rates of chemical reaction,True,pending,,"For a reaction involving a solid reactant, powdered solid usually reacts faster than the same mass of large lumps because it has:",greater exposed surface area
-qyx8sg3-14yvo1,Chemistry,Rates of chemical reaction,True,pending,,A catalyst increases reaction rate mainly by:,lowering activation energy
+q7gpq6f-1epia4f,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O09.1,Increasing temperature usually increases reaction rate because particles ___.,collide more frequently and with greater energy
+qlgkh6a-9jgax4,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst increases rate by ___.,lowering activation energy
+qc6anhr-p9y7xx,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O04.1,Which sample reacts fastest with the same acid concentration?,marble powder
+q1fk521w-101wwe6,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O02.1,Increasing the temperature usually increases reaction rate because particles:,have a greater fraction with energy at least the activation energy
+qces2ri-10c1fl0,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O04.1,"For a reaction involving a solid reactant, powdered solid usually reacts faster than the same mass of large lumps because it has:",greater exposed surface area
+qyx8sg3-14yvo1,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst increases reaction rate mainly by:,lowering activation energy
 qztam06-1m2d5qm,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.1,"At dynamic equilibrium, the forward and reverse reaction rates are ___.",equal
 q1vua8sw-1cms23q,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For an exothermic forward reaction, increasing temperature shifts equilibrium ___.",towards reactants
 q19u7u5o-1vln64w,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,A catalyst at equilibrium ___.,does not change equilibrium composition
@@ -6414,7 +6414,7 @@ q14nv21z-1pjgy8h,English,"Words, phrases, clauses and idioms in context",True,pe
 q1oh5gdm-17f7puw,English,Cloze test,True,pending,,"After “will” in “They will arrive soon”, the verb “arrive” is in the ___ form.",base
 qfm0dhp-zpv0ut,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.2,Which species forms when ammonia donates a lone pair to a proton?,NH₄⁺
 qessb6x-1ejpz99,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,The number of neutrons in ²³₁₁Na is ___.,12
-q1t0nym6-21vnvy,Chemistry,Rates of chemical reaction,True,pending,,"With equal masses of marble and identical excess acid, why does powdered marble react faster than lumps?",a greater exposed surface area
+q1t0nym6-21vnvy,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O04.1,"With equal masses of marble and identical excess acid, why does powdered marble react faster than lumps?",a greater exposed surface area
 quj97bo-fa3y22,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.1,(CH₃)₂NH is a ___ amine.,secondary
 qoobds3-b8dn9l,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,"Nylon-6,6 is made from a diamine and a dicarboxylic acid by ___ polymerisation.",condensation
 q69tgns-1wdmumu,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,Which statement best captures the library report?,Borrowing records need context before they can reveal reading habits
@@ -6666,6 +6666,26 @@ q1phbr90-kf0rzw,Chemistry,Chemical equilibria,True,"new, author checked",C14-O03
 q16ls0w7-1fvimil,Chemistry,Chemical equilibria,True,"new, author checked",C14-O03.1,More H₂ is added to N₂ + 3H₂ ⇌ 2NH₃ at fixed volume and temperature. What happens initially to the reaction quotient Q and to K?,Q falls and K stays fixed.
 qnayq78-1bxlcbu,Chemistry,Chemical equilibria,True,"new, author checked",C14-O02.2,Argon is added to an ideal gas equilibrium at constant temperature and volume. What happens to the equilibrium position?,No shift
 q1yca37k-h823ey,Chemistry,Chemical equilibria,True,"new, author checked",C14-O02.1,A sealed tube containing colourless N₂O₄ and brown NO₂ darkens on warming. What does this imply about N₂O₄(g) ⇌ 2NO₂(g) at the new equilibrium?,The forward reaction absorbs heat.
+q1mql7yr-enqzb9,Mathematics,Differentiation,True,"new, author checked",M16-O01.3,For x ≠ 0 let f(x) = |x|/x. What is its two-sided limit at zero?,It does not exist
+q1b8ri86-ep3282,Mathematics,Differentiation,True,"new, author checked",M16-O01.2,Find the limit of (√(9 + h) − 3)/h as h approaches zero.,1/6
+qdc0egw-1wo6uu4,Mathematics,Differentiation,True,"new, author checked",M16-O02.4,"For y = 2tan x − cos x, find the gradient at x = π/4 in radians.",4 + √2/2
+qy07mql-cw6ker,Mathematics,Differentiation,True,"new, author checked",M16-O02.3,Which tangent to y = x² − 4x is parallel to y = 2x + 5?,y = 2x − 9
+q19bddnl-qpvb5l,Mathematics,Integration,True,"new, author checked",M18-O02.2,Find the total area between y = x − 1 and the x-axis from x = 0 to x = 3.,5/2
+q1d0dfqs-lohgxc,Mathematics,Integration,True,"new, author checked",M18-O02.1,What is the area under y = sin x between 0 and π radians?,2
+q1gdd2v3-1jdcv4p,Mathematics,Integration,True,"new, author checked",M18-O01.2,Which function has derivative 6cos(3x) with x in radians?,2sin(3x)
+q1etycnu-5oua4q,Mathematics,Integration,True,"new, author checked",M18-O01.4,"A curve has gradient 4x − 1 and passes through (2, 7). Find its intercept on the y-axis.",1
+q1r7yda6-2dlun4,Physics,Vapours,True,"new, author checked",P19-O01.1,At fixed temperature a vapour is compressed slowly while some liquid remains in equilibrium with it. What happens?,Some vapour condenses at unchanged pressure.
+q1c3yu3i-1srnv26,Physics,Vapours,True,"new, author checked",P19-O02.1,Water boils below 100°C on a high mountain. Why?,Its vapour pressure reaches the lower external pressure sooner on heating.
+q74ya2s-1l1yf12,Physics,Vapours,True,"new, author checked",P19-O03.1,At the same temperature a reference barometer reads 752 mmHg. A second tube with saturated vapour above the mercury reads 728 mmHg. Find the vapour pressure.,24 mmHg
+q3umuwq-15hr5sm,Physics,Vapours,True,"new, author checked",P19-O05.2,"At 30°C dry bulb, a table gives 82%, 66% and 52% for depressions of 2, 5 and 8°C respectively. A wet bulb reads 25°C. Estimate relative humidity.",66%
+q1tcvws5-1u3tfr,Physics,Vapours,True,"new, author checked",P19-O04.2,A lawn cools below the dew point on a clear night while air a metre above stays warmer. What is most likely?,Dew on the grass
+qorzpeh-1wc0aex,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O06.1,A light-sensitive reagent decomposes faster in sunlight. Which control best isolates the effect of light?,Use identical samples at the same temperature and shield one from light.
+q18fty9f-1eloinb,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O07.1,Two gas-volume curves for equal masses of marble and excess acid reach the same plateau. Curve A is initially steeper. What follows?,A has the greater initial rate.
+q1l44tnr-1ac3rnn,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O11.1,"On an energy profile the reactants, peak and products lie at 45, 130 and 20 kJ/mol respectively. What is the forward activation energy?",85 kJ/mol
+q1hoh179-xaafb,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O11.2,"An Arrhenius plot of ln k against 1/T has slope −6000 K. Given slope = −Ea/R and R = 8.31 J/(mol K), estimate Ea.",49.9 kJ/mol
+q9ke2bw-ocmgue,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O03.1,"An iodine clock reaches the same colour endpoint in 40 s and then 16 s after concentration is changed. With all other conditions matched, estimate the second rate divided by the first.",2.5
+q13pnvd5-3t39pf,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O05.1,"Adding MnO₂ to a sample of hydrogen peroxide causes faster oxygen evolution. For equal initial amounts of peroxide fully decomposed, which statement is correct?",The same final yield is reached sooner.
+q5ew2hy-17225v2,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O09.1,Two particles collide with energy above the activation barrier but do not react. What can explain this?,Their orientation was unsuitable.
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
