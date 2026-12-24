@@ -129,7 +129,7 @@ q1xpj309-1wlgqfr,Physics,Refraction of light,True,pending,,Light passes from air
 q1pbwd93-1ozjgvz,Physics,Optical instruments,True,pending,,A lens has a focal length of 25 cm. Its power is ___.,+4 D
 qodofx0-cw3n7s,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which of these electromagnetic radiations has the shortest wavelength?,gamma rays
 q1rvyycf-edgksp,Physics,Electrostatics,True,calculated,"rule 3196, 0.6 N",Two point charges of +2 μC and +3 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),0.6 N
-q1lzgdk9-kined,Physics,Capacitors,True,pending,,Two capacitors of 4 μF and 12 μF are connected in series. Their effective capacitance is ___.,3 μF
+q1lzgdk9-kined,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 4 μF and 12 μF are connected in series. Their effective capacitance is ___.,3 μF
 qi0pc8-2r9wn6,Physics,Electric cells,True,physics desk review,P32-O02.1,Which of the following is a secondary cell?,lead-acid accumulator
 q1c1614w-12curp6,Physics,Current electricity,True,physics desk review,P33-O01.1,A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the terminal potential difference.,5 V
 qtvi63l-121tdq7,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
@@ -289,8 +289,8 @@ q1lm366x-19if30n,Physics,Dispersion of light and electromagnetic spectrum,True,p
 q1ed41wb-1ep3uqh,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation is used in television remote controls?,infrared
 q1a5iklr-1wjablb,Physics,Electrostatics,True,pending,,"In charging by induction, the charge acquired by the body is ___ that of the inducing charge.",opposite to
 q1a5kxp6-hlqfsa,Physics,Electrostatics,True,pending,,A force of 6 N acts on a charge of 2 C in an electric field. Find the field intensity.,3 N/C
-q11qd2mn-1qavqwh,Physics,Capacitors,True,pending,,Capacitors of 2 μF and 3 μF are connected in parallel. Their total capacitance is ___.,5 μF
-q10c1xzt-s2p6o9,Physics,Capacitors,True,calculated,"rule 291, 0.005 J",Find the energy stored in a 100 μF capacitor charged to 10 V.,5 × 10⁻³ J
+q11qd2mn-1qavqwh,Physics,Capacitors,True,calculated,P31-O05.2,Capacitors of 2 μF and 3 μF are connected in parallel. Their total capacitance is ___.,5 μF
+q10c1xzt-s2p6o9,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 100 μF capacitor charged to 10 V.,5 × 10⁻³ J
 qhdfpde-1b0lwve,Physics,Electric cells,True,physics desk review,P32-O01.1,Local action in a simple cell is caused by ___.,impurities in the zinc plate
 q14jmt94-sn0pma,Physics,Electric cells,True,physics desk review,P32-O01.2,Polarisation in a simple cell is reduced by ___.,a depolariser such as manganese(IV) oxide
 q1d56zeb-fri901,Physics,Current electricity,True,physics desk review,P33-O04.2,Three 6 Ω resistors are connected in parallel. Their effective resistance is ___.,2 Ω
@@ -3250,66 +3250,66 @@ q10m5e0x-bopkhh,Physics,Electrostatics,True,calculated,"rule 3197, 60 J",How muc
 qxojnos-zy2nfq,Physics,Electrostatics,True,calculated,"rule 3196, 2.7 N",Two point charges of 2 μC and 6 μC are 0.2 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),2.7 N
 q5y4jx8-1shh3q2,Physics,Electrostatics,True,calculated,"rule 3197, 250 J",How much work is done in moving a charge of 5 C through a potential difference of 50 V?,250 J
 q1l5b9mi-hvilic,Physics,Electrostatics,True,calculated,"rule 3196, 13.5 N",Two point charges of 5 μC and 3 μC are 0.1 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),13.5 N
-q1aapu5l-sh6uh7,Physics,Capacitors,True,pending,,Two capacitors of 3 μF and 6 μF are connected in series. Find the effective capacitance.,2 μF
-q1xjy4kw-1q7cwzm,Physics,Capacitors,True,calculated,"rule 3257, 5 μF",Two capacitors of 2 μF and 3 μF are connected in parallel. Find the total capacitance.,5 μF
-q1vqs83v-9bqbgh,Physics,Capacitors,True,calculated,"rule 3258, 50 μC",Find the charge stored in a 10 μF capacitor connected to a 5 V supply.,50 μC
-qa1o8ai-mqvn4q,Physics,Capacitors,True,calculated,"rule 291, 0.0005 J",Find the energy stored in a 10 μF capacitor charged to 10 V.,500 μJ
-q1uxyou3-14a43kb,Physics,Capacitors,True,pending,,The area of the plates of a parallel-plate capacitor is multiplied by 4. The capacitance becomes ___.,4 times
-q1ezf68b-eoyj7l,Physics,Capacitors,True,pending,,The separation of the plates of a parallel-plate capacitor is multiplied by 2. The capacitance becomes ___.,1/2 of its value
-q1tict4z-gsoyf3,Physics,Capacitors,True,pending,,Inserting a dielectric between the plates of a capacitor ___ its capacitance.,increases
-q1owntq3-12qxn1d,Physics,Capacitors,True,pending,,Which of the following is a use of a capacitor?,smoothing the output of a rectifier
-qtnct40-1urz30q,Physics,Capacitors,True,pending,,Two capacitors of 8 μF and 8 μF are connected in series. Find the effective capacitance.,4 μF
-qpeman2-k0rprs,Physics,Capacitors,True,calculated,"rule 3257, 14 μF",Two capacitors of 7 μF and 7 μF are connected in parallel. Find the total capacitance.,14 μF
-q1cnl8c6-1dhpdso,Physics,Capacitors,True,calculated,"rule 3258, 40 μC",Find the charge stored in a 2 μF capacitor connected to a 20 V supply.,40 μC
-qgmnq9m-12z55bw,Physics,Capacitors,True,calculated,"rule 291, 0.005 J",Find the energy stored in a 4 μF capacitor charged to 50 V.,5000 μJ
-q1l2vh4x-c3ioh9,Physics,Capacitors,True,pending,,The separation of the plates of a parallel-plate capacitor is multiplied by 3. The capacitance becomes ___.,1/3 of its value
-qc8vw67-1lca4iz,Physics,Capacitors,True,pending,,Two capacitors of 6 μF and 3 μF are connected in series. Find the effective capacitance.,2 μF
-q18tg2lb-o5k16r,Physics,Capacitors,True,calculated,"rule 3257, 10 μF",Two capacitors of 7 μF and 3 μF are connected in parallel. Find the total capacitance.,10 μF
-q1595a61-9vehd1,Physics,Capacitors,True,calculated,"rule 3258, 100 μC",Find the charge stored in a 2 μF capacitor connected to a 50 V supply.,100 μC
-qgl2f6o-1ml6c7e,Physics,Capacitors,True,calculated,"rule 291, 0.005 J",Find the energy stored in a 100 μF capacitor charged to 10 V.,5000 μJ
-q11rjcmc-zs2ucy,Physics,Capacitors,True,pending,,The area of the plates of a parallel-plate capacitor is multiplied by 3. The capacitance becomes ___.,3 times
-qzhvkfc-1iw6f04,Physics,Capacitors,True,pending,,The separation of the plates of a parallel-plate capacitor is multiplied by 4. The capacitance becomes ___.,1/4 of its value
-qc3lpw0-1x8zpv0,Physics,Capacitors,True,calculated,"rule 3257, 9 μF",Two capacitors of 7 μF and 2 μF are connected in parallel. Find the total capacitance.,9 μF
-qkydck2-oy04c6,Physics,Capacitors,True,calculated,"rule 3258, 250 μC",Find the charge stored in a 5 μF capacitor connected to a 50 V supply.,250 μC
-q3602os-1ykbe8g,Physics,Capacitors,True,calculated,"rule 291, 0.004 J",Find the energy stored in a 20 μF capacitor charged to 20 V.,4000 μJ
-q18qfg76-xmiue6,Physics,Capacitors,True,pending,,The area of the plates of a parallel-plate capacitor is multiplied by 2. The capacitance becomes ___.,2 times
-qwiwwdq-1qsdz40,Physics,Capacitors,True,calculated,"rule 3257, 19 μF",Two capacitors of 8 μF and 11 μF are connected in parallel. Find the total capacitance.,19 μF
-q111o1ti-99tv6k,Physics,Capacitors,True,calculated,"rule 3258, 400 μC",Find the charge stored in a 20 μF capacitor connected to a 20 V supply.,400 μC
-qrd0sgz-1buqcp7,Physics,Capacitors,True,calculated,"rule 291, 0.025 J",Find the energy stored in a 20 μF capacitor charged to 50 V.,25000 μJ
-qsrly7p-1hmhbo7,Physics,Capacitors,True,pending,,Two capacitors of 12 μF and 6 μF are connected in series. Find the effective capacitance.,4 μF
-qyysx4s-1vuywws,Physics,Capacitors,True,calculated,"rule 3257, 9 μF",Two capacitors of 1 μF and 8 μF are connected in parallel. Find the total capacitance.,9 μF
-qhlgro3-11kwujh,Physics,Capacitors,True,calculated,"rule 3258, 20 μC",Find the charge stored in a 2 μF capacitor connected to a 10 V supply.,20 μC
-q1upxo07-do1gfv,Physics,Capacitors,True,calculated,"rule 291, 0.0025 J",Find the energy stored in a 2 μF capacitor charged to 50 V.,2500 μJ
-q1ad3xhy-13edgcu,Physics,Capacitors,True,pending,,Two capacitors of 20 μF and 5 μF are connected in series. Find the effective capacitance.,4 μF
-qt3hkmv-1rwmlkv,Physics,Capacitors,True,calculated,"rule 3257, 7 μF",Two capacitors of 1 μF and 6 μF are connected in parallel. Find the total capacitance.,7 μF
-qvtkgos-1hte46y,Physics,Capacitors,True,calculated,"rule 3258, 50 μC",Find the charge stored in a 5 μF capacitor connected to a 10 V supply.,50 μC
-qi1bvyc-1q8ncrk,Physics,Capacitors,True,calculated,"rule 291, 0.0004 J",Find the energy stored in a 2 μF capacitor charged to 20 V.,400 μJ
-q15m4re7-47igln,Physics,Capacitors,True,calculated,"rule 3257, 14 μF",Two capacitors of 11 μF and 3 μF are connected in parallel. Find the total capacitance.,14 μF
-q1m0atyv-1twnkp7,Physics,Capacitors,True,calculated,"rule 291, 2.5e-05 J",Find the energy stored in a 2 μF capacitor charged to 5 V.,25 μJ
-qquo69t-i3u2g3,Physics,Capacitors,True,calculated,"rule 3257, 20 μF",Two capacitors of 11 μF and 9 μF are connected in parallel. Find the total capacitance.,20 μF
-qbt26pp-1ubsygp,Physics,Capacitors,True,calculated,"rule 291, 0.001 J",Find the energy stored in a 20 μF capacitor charged to 10 V.,1000 μJ
-q1ai04id-edh0wn,Physics,Capacitors,True,pending,,Two capacitors of 6 μF and 12 μF are connected in series. Find the effective capacitance.,4 μF
-q14swwsr-114njwx,Physics,Capacitors,True,calculated,"rule 3257, 21 μF",Two capacitors of 9 μF and 12 μF are connected in parallel. Find the total capacitance.,21 μF
-qqm6q46-18t8s5q,Physics,Capacitors,True,pending,,Two capacitors of 30 μF and 15 μF are connected in series. Find the effective capacitance.,10 μF
-q1kfocly-1luotmk,Physics,Capacitors,True,calculated,"rule 3257, 20 μF",Two capacitors of 8 μF and 12 μF are connected in parallel. Find the total capacitance.,20 μF
-q18098zk-1xs41oq,Physics,Capacitors,True,calculated,"rule 3258, 60 μC",Find the charge stored in a 5 μF capacitor connected to a 12 V supply.,60 μC
-q1ehjtaf-1kmbvdp,Physics,Capacitors,True,calculated,"rule 291, 0.00125 J",Find the energy stored in a 100 μF capacitor charged to 5 V.,1250 μJ
-qoviiyq-15ck5pw,Physics,Capacitors,True,pending,,Two capacitors of 4 μF and 12 μF are connected in series. Find the effective capacitance.,3 μF
-qz2t3ks-1eherig,Physics,Capacitors,True,calculated,"rule 3257, 9 μF",Two capacitors of 3 μF and 6 μF are connected in parallel. Find the total capacitance.,9 μF
-q1s3cus9-qle2a1,Physics,Capacitors,True,calculated,"rule 3258, 24 μC",Find the charge stored in a 2 μF capacitor connected to a 12 V supply.,24 μC
-q1qb1qq3-1bb598b,Physics,Capacitors,True,calculated,"rule 3257, 18 μF",Two capacitors of 9 μF and 9 μF are connected in parallel. Find the total capacitance.,18 μF
-q1jitjk6-iernas,Physics,Capacitors,True,calculated,"rule 3258, 120 μC",Find the charge stored in a 10 μF capacitor connected to a 12 V supply.,120 μC
-q1h6g0cf-1k4inbl,Physics,Capacitors,True,calculated,"rule 3257, 13 μF",Two capacitors of 8 μF and 5 μF are connected in parallel. Find the total capacitance.,13 μF
-q3ytl5t-rzc575,Physics,Capacitors,True,calculated,"rule 3258, 500 μC",Find the charge stored in a 100 μF capacitor connected to a 5 V supply.,500 μC
-q10bki3j-b79pyh,Physics,Capacitors,True,calculated,"rule 291, 0.0001 J",Find the energy stored in a 2 μF capacitor charged to 10 V.,100 μJ
-q1jy8sy9-atz3hf,Physics,Capacitors,True,calculated,"rule 3257, 10 μF",Two capacitors of 4 μF and 6 μF are connected in parallel. Find the total capacitance.,10 μF
-qqvezop-16dbg4b,Physics,Capacitors,True,calculated,"rule 3258, 240 μC",Find the charge stored in a 20 μF capacitor connected to a 12 V supply.,240 μC
-qdhsua-1gi3046,Physics,Capacitors,True,calculated,"rule 3257, 14 μF",Two capacitors of 2 μF and 12 μF are connected in parallel. Find the total capacitance.,14 μF
-q1hv3ii2-9y1uge,Physics,Capacitors,True,calculated,"rule 3257, 15 μF",Two capacitors of 6 μF and 9 μF are connected in parallel. Find the total capacitance.,15 μF
-qqdmj7x-1701aen,Physics,Capacitors,True,calculated,"rule 3258, 10 μC",Find the charge stored in a 2 μF capacitor connected to a 5 V supply.,10 μC
-q940rqu-1x37k7g,Physics,Capacitors,True,calculated,"rule 3257, 18 μF",Two capacitors of 8 μF and 10 μF are connected in parallel. Find the total capacitance.,18 μF
-qljars1-17qo8yt,Physics,Capacitors,True,calculated,"rule 3258, 1000 μC",Find the charge stored in a 20 μF capacitor connected to a 50 V supply.,1000 μC
-q8sobom-3mjez0,Physics,Capacitors,True,calculated,"rule 291, 0.02 J",Find the energy stored in a 100 μF capacitor charged to 20 V.,20000 μJ
+q1aapu5l-sh6uh7,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 3 μF and 6 μF are connected in series. Find the effective capacitance.,2 μF
+q1xjy4kw-1q7cwzm,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 2 μF and 3 μF are connected in parallel. Find the total capacitance.,5 μF
+q1vqs83v-9bqbgh,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 10 μF capacitor connected to a 5 V supply.,50 μC
+qa1o8ai-mqvn4q,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 10 μF capacitor charged to 10 V.,500 μJ
+q1uxyou3-14a43kb,Physics,Capacitors,True,calculated,P31-O04.1,The area of the plates of a parallel-plate capacitor is multiplied by 4. The capacitance becomes ___.,4 times
+q1ezf68b-eoyj7l,Physics,Capacitors,True,calculated,P31-O04.1,The separation of the plates of a parallel-plate capacitor is multiplied by 2. The capacitance becomes ___.,1/2 of its value
+q1tict4z-gsoyf3,Physics,Capacitors,True,physics desk review,P31-O04.2,Replacing air between fixed parallel plates with a dielectric of relative permittivity greater than unity ___ the capacitance.,increases
+q1owntq3-12qxn1d,Physics,Capacitors,True,physics desk review,P31-O01.1,Which function does a reservoir capacitor perform in a rectified power supply?,smoothing the output of a rectifier
+qtnct40-1urz30q,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 8 μF and 8 μF are connected in series. Find the effective capacitance.,4 μF
+qpeman2-k0rprs,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 7 μF and 7 μF are connected in parallel. Find the total capacitance.,14 μF
+q1cnl8c6-1dhpdso,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 2 μF capacitor connected to a 20 V supply.,40 μC
+qgmnq9m-12z55bw,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 4 μF capacitor charged to 50 V.,5000 μJ
+q1l2vh4x-c3ioh9,Physics,Capacitors,True,calculated,P31-O04.1,The separation of the plates of a parallel-plate capacitor is multiplied by 3. The capacitance becomes ___.,1/3 of its value
+qc8vw67-1lca4iz,Physics,Capacitors,True,calculated,P31-O05.1,A series pair has total capacitance 1.5 μF. One capacitor is 6 μF. Find the other capacitance.,2 μF
+q18tg2lb-o5k16r,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 7 μF and 3 μF are connected in parallel. Find the total capacitance.,10 μF
+q1595a61-9vehd1,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 2 μF capacitor connected to a 50 V supply.,100 μC
+qgl2f6o-1ml6c7e,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 100 μF capacitor charged to 10 V.,5000 μJ
+q11rjcmc-zs2ucy,Physics,Capacitors,True,calculated,P31-O04.1,The area of the plates of a parallel-plate capacitor is multiplied by 3. The capacitance becomes ___.,3 times
+qzhvkfc-1iw6f04,Physics,Capacitors,True,calculated,P31-O04.1,The separation of the plates of a parallel-plate capacitor is multiplied by 4. The capacitance becomes ___.,1/4 of its value
+qc3lpw0-1x8zpv0,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 7 μF and 2 μF are connected in parallel. Find the total capacitance.,9 μF
+qkydck2-oy04c6,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 5 μF capacitor connected to a 50 V supply.,250 μC
+q3602os-1ykbe8g,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 20 μF capacitor charged to 20 V.,4000 μJ
+q18qfg76-xmiue6,Physics,Capacitors,True,calculated,P31-O04.1,The area of the plates of a parallel-plate capacitor is multiplied by 2. The capacitance becomes ___.,2 times
+qwiwwdq-1qsdz40,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 8 μF and 11 μF are connected in parallel. Find the total capacitance.,19 μF
+q111o1ti-99tv6k,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 20 μF capacitor connected to a 20 V supply.,400 μC
+qrd0sgz-1buqcp7,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 20 μF capacitor charged to 50 V.,25000 μJ
+qsrly7p-1hmhbo7,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 12 μF and 6 μF are connected in series. Find the effective capacitance.,4 μF
+qyysx4s-1vuywws,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 1 μF and 8 μF are connected in parallel. Find the total capacitance.,9 μF
+qhlgro3-11kwujh,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 2 μF capacitor connected to a 10 V supply.,20 μC
+q1upxo07-do1gfv,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 2 μF capacitor charged to 50 V.,2500 μJ
+q1ad3xhy-13edgcu,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 20 μF and 5 μF are connected in series. Find the effective capacitance.,4 μF
+qt3hkmv-1rwmlkv,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 1 μF and 6 μF are connected in parallel. Find the total capacitance.,7 μF
+qvtkgos-1hte46y,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 5 μF capacitor connected to a 10 V supply.,50 μC
+qi1bvyc-1q8ncrk,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 2 μF capacitor charged to 20 V.,400 μJ
+q15m4re7-47igln,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 11 μF and 3 μF are connected in parallel. Find the total capacitance.,14 μF
+q1m0atyv-1twnkp7,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 2 μF capacitor charged to 5 V.,25 μJ
+qquo69t-i3u2g3,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 11 μF and 9 μF are connected in parallel. Find the total capacitance.,20 μF
+qbt26pp-1ubsygp,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 20 μF capacitor charged to 10 V.,1000 μJ
+q1ai04id-edh0wn,Physics,Capacitors,True,calculated,P31-O05.2,A parallel bank must provide 16 μF. A 12 μF capacitor is already fitted. What additional capacitance is needed?,4 μF
+q14swwsr-114njwx,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 9 μF and 12 μF are connected in parallel. Find the total capacitance.,21 μF
+qqm6q46-18t8s5q,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 30 μF and 15 μF are connected in series. Find the effective capacitance.,10 μF
+q1kfocly-1luotmk,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 8 μF and 12 μF are connected in parallel. Find the total capacitance.,20 μF
+q18098zk-1xs41oq,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 5 μF capacitor connected to a 12 V supply.,60 μC
+q1ehjtaf-1kmbvdp,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 100 μF capacitor charged to 5 V.,1250 μJ
+qoviiyq-15ck5pw,Physics,Capacitors,True,calculated,P31-O03.1,The charge on a capacitor increases by 12 μC when its voltage rises by 4 V. Find the slope of the charge against voltage graph.,3 μF
+qz2t3ks-1eherig,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 3 μF and 6 μF are connected in parallel. Find the total capacitance.,9 μF
+q1s3cus9-qle2a1,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 2 μF capacitor connected to a 12 V supply.,24 μC
+q1qb1qq3-1bb598b,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 9 μF and 9 μF are connected in parallel. Find the total capacitance.,18 μF
+q1jitjk6-iernas,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 10 μF capacitor connected to a 12 V supply.,120 μC
+q1h6g0cf-1k4inbl,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 8 μF and 5 μF are connected in parallel. Find the total capacitance.,13 μF
+q3ytl5t-rzc575,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 100 μF capacitor connected to a 5 V supply.,500 μC
+q10bki3j-b79pyh,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 2 μF capacitor charged to 10 V.,100 μJ
+q1jy8sy9-atz3hf,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 4 μF and 6 μF are connected in parallel. Find the total capacitance.,10 μF
+qqvezop-16dbg4b,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 20 μF capacitor connected to a 12 V supply.,240 μC
+qdhsua-1gi3046,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 2 μF and 12 μF are connected in parallel. Find the total capacitance.,14 μF
+q1hv3ii2-9y1uge,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 6 μF and 9 μF are connected in parallel. Find the total capacitance.,15 μF
+qqdmj7x-1701aen,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 2 μF capacitor connected to a 5 V supply.,10 μC
+q940rqu-1x37k7g,Physics,Capacitors,True,calculated,P31-O05.2,Two capacitors of 8 μF and 10 μF are connected in parallel. Find the total capacitance.,18 μF
+qljars1-17qo8yt,Physics,Capacitors,True,calculated,P31-O03.1,Find the charge stored in a 20 μF capacitor connected to a 50 V supply.,1000 μC
+q8sobom-3mjez0,Physics,Capacitors,True,calculated,P31-O06.1,Find the energy stored in a 100 μF capacitor charged to 20 V.,20000 μJ
 qqsi18j-1lpf2rt,Physics,Electric cells,True,calculated,P32-O04.1,"5 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___.",10 V
 qxijwe7-uacxh7,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 3 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/5 Ω
 q4t7dte-1hwyvqe,Physics,Electric cells,True,physics desk review,P32-O01.1,An open-circuit simple cell still loses zinc around tiny dark inclusions. Which factor explains this loss?,impurities in the zinc plate
@@ -6148,17 +6148,17 @@ q1hpgub0-lmee9a,Physics,Electrostatics,True,pending,,"Two equal positive charges
 qulxctc-14svkk0,Physics,Electrostatics,True,pending,,A charge of 3 μC is placed at a point where the electric potential is 200 V. Its electric potential energy is ___.,6×10⁻⁴ J
 q1yqu4hf-1kmfu4h,Physics,Electrostatics,True,pending,,An isolated charged body has a charge of −4.8×10⁻¹⁹ C. The number of excess electrons is ___.,3
 qloo2z7-1y3m2kp,Physics,Electrostatics,True,pending,,A uniform electric field of 2.0×10³ N/C acts across a 5 cm gap. The potential difference between the plates is ___.,100 V
-qs0m5jt-14q7rmn,Physics,Capacitors,True,pending,,2 μF and 3 μF in parallel give ___.,5 μF
-qsallz7-1fkfutx,Physics,Capacitors,True,pending,,The energy stored in 100 μF at 10 V is ___.,5 × 10⁻³ J
-qeslpm7-1ldg2eb,Physics,Capacitors,True,pending,,A capacitor stores 6 μC at a potential difference of 3 V. Its capacitance is ___.,2 μF
-qzyr11y-1724la8,Physics,Capacitors,True,pending,,A 4 μF capacitor is charged to 12 V. The charge stored is ___.,48 μC
-q64qwil-1e2ah65,Physics,Capacitors,True,pending,,Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.,2 μF
-q1xd3hdu-18verms,Physics,Capacitors,True,pending,,A 2 μF capacitor is charged to 100 V. The energy stored is ___.,0.01 J
-q1fbciut-1241nav,Physics,Capacitors,True,pending,,"A dielectric completely fills the space between the plates of an isolated parallel-plate capacitor. If its relative permittivity is 4, its capacitance becomes ___.",four times its original value
-q1elasy1-1o68t9r,Physics,Capacitors,True,pending,,A 5 μF capacitor is connected to a 12 V supply. The energy stored is ___.,3.6×10⁻⁴ J
-q10yxs1o-n2lino,Physics,Capacitors,True,pending,,"A charged capacitor is disconnected from its battery and the plate separation is doubled. Assuming a uniform field and no dielectric, its stored charge ___.",remains constant
-qegi3qr-1avkmir,Physics,Capacitors,True,pending,,A 6 μF capacitor and a 3 μF capacitor are connected in parallel across 10 V. The total charge supplied is ___.,90 μC
-qua7hh0-15hq4ne,Physics,Capacitors,True,pending,,A capacitor stores 40 μC when the potential difference is 8 V. The capacitance is ___.,5 μF
+qs0m5jt-14q7rmn,Physics,Capacitors,True,calculated,P31-O05.2,A 2 μF branch is in parallel with a series pair of 6 μF and 6 μF. Find the effective capacitance.,5 μF
+qsallz7-1fkfutx,Physics,Capacitors,True,calculated,P31-O06.1,A 20 μF capacitor discharges from 30 V to 20 V. How much stored energy is released?,5 × 10⁻³ J
+qeslpm7-1ldg2eb,Physics,Capacitors,True,calculated,P31-O03.1,A capacitor stores 6 μC at a potential difference of 3 V. Its capacitance is ___.,2 μF
+qzyr11y-1724la8,Physics,Capacitors,True,calculated,P31-O03.1,A 4 μF capacitor is charged to 12 V. The charge stored is ___.,48 μC
+q64qwil-1e2ah65,Physics,Capacitors,True,calculated,P31-O04.1,"A parallel-plate capacitor initially has capacitance 3 μF. With the same dielectric, overlap area increases by a factor of 2 and separation by a factor of 3. Find its capacitance.",2 μF
+q1xd3hdu-18verms,Physics,Capacitors,True,calculated,P31-O06.1,A 2 μF capacitor is charged to 100 V. The energy stored is ___.,0.01 J
+q1fbciut-1241nav,Physics,Capacitors,True,physics desk review,P31-O04.2,"A dielectric completely fills the space between the plates of an isolated parallel-plate capacitor. If its relative permittivity is 4, its capacitance becomes ___.",four times its original value
+q1elasy1-1o68t9r,Physics,Capacitors,True,calculated,P31-O06.1,A 5 μF capacitor is connected to a 12 V supply. The energy stored is ___.,3.6×10⁻⁴ J
+q10yxs1o-n2lino,Physics,Capacitors,True,physics desk review,P31-O02.1,"A charged capacitor is disconnected from its battery and the plate separation is doubled. Assuming a uniform field and no dielectric, its stored charge ___.",remains constant
+qegi3qr-1avkmir,Physics,Capacitors,True,calculated,P31-O05.2,A 6 μF capacitor and a 3 μF capacitor are connected in parallel across 10 V. The total charge supplied is ___.,90 μC
+qua7hh0-15hq4ne,Physics,Capacitors,True,calculated,P31-O03.1,A capacitor stores 40 μC when the potential difference is 8 V. The capacitance is ___.,5 μF
 qoxa2bz-be7e4r,Physics,Electric cells,True,physics desk review,P32-O01.2,Polarisation is reduced by ___.,a depolariser
 qjcc40s-15tnium,Physics,Electric cells,True,calculated,P32-O04.2,Four identical cells (r = 2 Ω each) in parallel have internal resistance ___.,0.5 Ω
 q1hr98hw-lba44c,Physics,Electric cells,True,physics desk review,P32-O04.1,"When identical cells are connected in series aiding, their total e.m.f. is ___.",the sum of their e.m.f.s
@@ -6944,6 +6944,9 @@ q10n9nbd-jt8eb9,Physics,Electric cells,True,"new, author checked",P32-O03.1,Why 
 qzu20bj-p4fom1,Physics,Electric cells,True,"new, author checked",P32-O04.1,"Three ideal 1.5 V cells are in series, one reversed. What is the magnitude of the net emf?",1.5 V
 qpg468a-183ta6,Physics,Electric cells,True,"new, author checked",P32-O04.2,A 2 Ω load is connected to two identical 3 V cells in parallel with matching polarity. Each has 2 Ω internal resistance. Find the load current.,1 A
 qq89487-1kef7kh,Physics,Electric cells,True,"new, author checked",P32-O04.4,A cell delivers 0.4 A at 1.2 V from an emf of 1.5 V. What percentage of the supplied electrical power reaches the load?,80%
+q1014lvy-goa5uq,Physics,Capacitors,True,"new, author checked",P31-O01.1,Which component lets a radio tuning circuit select different stations by changing plate overlap?,A variable capacitor
+q1lipk29-18k4z45,Physics,Capacitors,True,"new, author checked",P31-O02.1,An ideal battery remains connected as an air gap is halved. What happens to plate charge and voltage?,Charge doubles and voltage stays fixed
+q1sijc6q-1sjawvs,Physics,Capacitors,True,"new, author checked",P31-O06.1,An isolated charged capacitor has its plate spacing doubled at fixed area. Neglect fringing. What happens to its stored energy?,It doubles
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

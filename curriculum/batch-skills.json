@@ -1505,5 +1505,25 @@
     "06:matched parallel sources",
     "06:internal loss and load",
     "07:useful power fraction"
+  ],
+  "P31-O01": [
+    "02:types and applications"
+  ],
+  "P31-O02": [
+    "03:isolated and connected plates"
+  ],
+  "P31-O03": [
+    "04:relate charge voltage and capacitance"
+  ],
+  "P31-O04": [
+    "05:plate geometry",
+    "05:permittivity"
+  ],
+  "P31-O05": [
+    "06:series combinations",
+    "06:parallel and mixed arrangements"
+  ],
+  "P31-O06": [
+    "07:energy and energy changes"
   ]
 }

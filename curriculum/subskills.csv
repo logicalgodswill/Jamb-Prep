@@ -770,3 +770,11 @@ P32-O04.1,P32-O04,14,P32-C06,14,series aiding and opposing,local rubric met
 P32-O04.2,P32-O04,14,P32-C06,14,matched parallel sources,local rubric met
 P32-O04.3,P32-O04,14,P32-C06,14,internal loss and load,local rubric met
 P32-O04.4,P32-O04,14,P32-C07,14,useful power fraction,local rubric met
+P31-O01.1,P31-O01,14,P31-C02,14,types and applications,local rubric met
+P31-O02.1,P31-O02,14,P31-C03,14,isolated and connected plates,local rubric met
+P31-O03.1,P31-O03,14,P31-C04,14,relate charge voltage and capacitance,local rubric met
+P31-O04.1,P31-O04,14,P31-C05,14,plate geometry,local rubric met
+P31-O04.2,P31-O04,14,P31-C05,14,permittivity,local rubric met
+P31-O05.1,P31-O05,14,P31-C06,14,series combinations,local rubric met
+P31-O05.2,P31-O05,14,P31-C06,14,parallel and mixed arrangements,local rubric met
+P31-O06.1,P31-O06,14,P31-C07,14,energy and energy changes,local rubric met

@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Capacitors after b854755
+
+Hosted 51657721087 passed for cells. P31-O01–06 review includes 70 calculations and four conceptual decisions. Replaced repeated computations with inverse series, missing parallel capacitance, charge slope, mixed network, partial discharge and combined geometry changes. Preserved keys and choice identities. Added three provisional applications plus a field and charge diagram. Explicitly distinguish fixed charge from fixed voltage.
+
+Local checks including 2,000 papers, old slots and offline updates from b854755 passed. Now 424/594 objectives locally supported, two partial and 168 candidates. 779 skills, 93 groups. 3981 calculated, 1953 desk, 518 author-only and 583 pending. 5393 standalone plus 60 grouped slots. Next P30 electrostatics.
+
 ## Electric cells after c38bd06
 
 Hosted 51657436924 passed for magnetism. Checked P32-O01–04 on page 14. Recomputed 60 source and load records including 46 previously calculated. Checked 12 conceptual keys. Specified series aiding and clarified local action, polarisation and electrolyte changes. Corrected the overly general water top-up recommendation. Added eight provisional applications, a terminal-voltage plot and comparison of load-dependent arrangements. Interpret the source’s ambiguous “Mercury cadmium” as separate mercury oxide and nickel–cadmium examples pending clarification.

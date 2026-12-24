@@ -467,6 +467,26 @@
     "The shadow of an object is sharper when the source of light is ___.",
     "At fixed source and screen distances, the narrowest penumbra occurs when the source is ___."
   ],
+  "3262": [
+    "Inserting a dielectric between the plates of a capacitor ___ its capacitance.",
+    "Replacing air between fixed parallel plates with a dielectric of relative permittivity greater than unity ___ the capacitance."
+  ],
+  "3263": [
+    "Which of the following is a use of a capacitor?",
+    "Which function does a reservoir capacitor perform in a rectified power supply?"
+  ],
+  "3269": [
+    "Two capacitors of 6 μF and 3 μF are connected in series. Find the effective capacitance.",
+    "A series pair has total capacitance 1.5 μF. One capacitor is 6 μF. Find the other capacitance."
+  ],
+  "3294": [
+    "Two capacitors of 6 μF and 12 μF are connected in series. Find the effective capacitance.",
+    "A parallel bank must provide 16 μF. A 12 μF capacitor is already fitted. What additional capacitance is needed?"
+  ],
+  "3300": [
+    "Two capacitors of 4 μF and 12 μF are connected in series. Find the effective capacitance.",
+    "The charge on a capacitor increases by 12 μC when its voltage rises by 4 V. Find the slope of the charge against voltage graph."
+  ],
   "3316": [
     "5 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",
     "5 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___."
@@ -2262,6 +2282,18 @@
   "6096": [
     "Which is a luminous object?",
     "If incident visible light were blocked, which would still emit intense visible light of its own?"
+  ],
+  "6156": [
+    "2 μF and 3 μF in parallel give ___.",
+    "A 2 μF branch is in parallel with a series pair of 6 μF and 6 μF. Find the effective capacitance."
+  ],
+  "6157": [
+    "The energy stored in 100 μF at 10 V is ___.",
+    "A 20 μF capacitor discharges from 30 V to 20 V. How much stored energy is released?"
+  ],
+  "6160": [
+    "Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.",
+    "A parallel-plate capacitor initially has capacitance 3 μF. With the same dielectric, overlap area increases by a factor of 2 and separation by a factor of 3. Find its capacitance."
   ],
   "6202": [
     "Which material is used for an electromagnet core?",
