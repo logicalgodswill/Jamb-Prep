@@ -887,16 +887,20 @@ Chemistry,Energy changes,review,repeated numerical template x9,practice,qdj2gqb-
 Chemistry,Energy changes,review,repeated numerical template x9,practice,qj0smdl-fpphyd,For a reaction ΔH = −80 kJ/mol and ΔS = 150 J/mol/K. Calculate ΔG at 300 K.
 Chemistry,Energy changes,review,repeated numerical template x9,practice,qxc1atg-11uo3as,For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 500 K.
 Chemistry,Energy changes,review,short explanation,lesson,q1ss4cn1-gzgyqr,A reaction absorbs 80 kJ and releases 120 kJ. Its enthalpy change is ___.
-Chemistry,Energy changes,review,short explanation,practice,q1iso41y-10dk1n0,The entropy of a system increases when ___.
 Chemistry,Energy changes,review,short explanation,practice,q1ss4cn1-gzgyqr,A reaction absorbs 80 kJ and releases 120 kJ. Its enthalpy change is ___.
-Chemistry,Energy changes,review,short explanation,practice,qmta2mg-1aik4u0,A negative ΔH means the reaction ___.
+Chemistry,Energy changes,unverified,independent review pending,lesson,q12vk80w-1m9eze4,One insulated cup cools as ammonium chloride dissolves. Another warms as solid sodium hydroxide dissolves. Which pair gives the respective signs of ΔH?
 Chemistry,Energy changes,unverified,independent review pending,lesson,q1jbv1qj-izknnn,Which process requires energy?
 Chemistry,Energy changes,unverified,independent review pending,lesson,q1ss4cn1-gzgyqr,A reaction absorbs 80 kJ and releases 120 kJ. Its enthalpy change is ___.
+Chemistry,Energy changes,unverified,independent review pending,lesson,q1vl5itj-1iltf13,"At fixed temperature and pressure, a reacting mixture is at equilibrium. Which statement must hold?"
 Chemistry,Energy changes,unverified,independent review pending,lesson,q1yiutbx-1y06ndl,A reaction absorbs 50 kJ of heat from its surroundings. Its enthalpy change is:
 Chemistry,Energy changes,unverified,independent review pending,lesson,q4801d6-1q041yy,An exothermic reaction has a ___ enthalpy change.
+Chemistry,Energy changes,unverified,independent review pending,lesson,q7gerjm-1aua0pi,"On an enthalpy profile, reactants lie at 40, the peak at 130 and products at 10 kJ/mol. Find ΔH and reverse activation energy respectively."
 Chemistry,Energy changes,unverified,independent review pending,lesson,qdn48ks-z4k5eu,Which statement about a catalyst is correct?
+Chemistry,Energy changes,unverified,independent review pending,lesson,qdtmqki-5kr832,Assume ΔH° > 0 and ΔS° > 0 are constant. When is ΔG° negative?
+Chemistry,Energy changes,unverified,independent review pending,lesson,qed735p-laxr3x,Two different nonreacting ideal gases mix at the same temperature and pressure. What happens to entropy?
 Chemistry,Energy changes,unverified,independent review pending,lesson,qvvfz48-yaddfq,"For an exothermic reaction, the enthalpy change, ΔH, is:"
 Chemistry,Energy changes,unverified,independent review pending,practice,q11f8ovg-oyshvu,The combustion of 0.25 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.
+Chemistry,Energy changes,unverified,independent review pending,practice,q12vk80w-1m9eze4,One insulated cup cools as ammonium chloride dissolves. Another warms as solid sodium hydroxide dissolves. Which pair gives the respective signs of ΔH?
 Chemistry,Energy changes,unverified,independent review pending,practice,q13uneuv-1cgsg93,The temperature of 200 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹)
 Chemistry,Energy changes,unverified,independent review pending,practice,q14fltn2-jfc6rg,The combustion of 0.2 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.
 Chemistry,Energy changes,unverified,independent review pending,practice,q155wy7y-1o0hccw,For a reaction ΔH = −120 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 300 K.
@@ -927,6 +931,7 @@ Chemistry,Energy changes,unverified,independent review pending,practice,q1qnrh8d
 Chemistry,Energy changes,unverified,independent review pending,practice,q1sepeya-1870ce4,The combustion of 0.2 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.
 Chemistry,Energy changes,unverified,independent review pending,practice,q1ss4cn1-gzgyqr,A reaction absorbs 80 kJ and releases 120 kJ. Its enthalpy change is ___.
 Chemistry,Energy changes,unverified,independent review pending,practice,q1uejwoa-fjaxkm,For a reaction ΔH = −120 kJ/mol and ΔS = −200 J/mol/K. Calculate ΔG at 300 K.
+Chemistry,Energy changes,unverified,independent review pending,practice,q1vl5itj-1iltf13,"At fixed temperature and pressure, a reacting mixture is at equilibrium. Which statement must hold?"
 Chemistry,Energy changes,unverified,independent review pending,practice,q1wbwco1-1ccl6vh,The combustion of 0.25 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.
 Chemistry,Energy changes,unverified,independent review pending,practice,q1x8f0fc-fs6vtc,The temperature of 50 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹)
 Chemistry,Energy changes,unverified,independent review pending,practice,q1y6jgcz-lmg1sp,The temperature of 100 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹)
@@ -936,6 +941,7 @@ Chemistry,Energy changes,unverified,independent review pending,practice,q2kwhbp-
 Chemistry,Energy changes,unverified,independent review pending,practice,q4801d6-1q041yy,An exothermic reaction has a ___ enthalpy change.
 Chemistry,Energy changes,unverified,independent review pending,practice,q4er2j4-5qua0o,"Given A → B, ΔH = 20 kJ and B → C, ΔH = 120 kJ, find ΔH for A → C."
 Chemistry,Energy changes,unverified,independent review pending,practice,q6ivu7t-uevur1,"Calculate the enthalpy change for CaCO₃ → CaO + CO₂ (ΔHf: CaCO₃ = −1207, CaO = −635, CO₂ = −394 kJ/mol)."
+Chemistry,Energy changes,unverified,independent review pending,practice,q7gerjm-1aua0pi,"On an enthalpy profile, reactants lie at 40, the peak at 130 and products at 10 kJ/mol. Find ΔH and reverse activation energy respectively."
 Chemistry,Energy changes,unverified,independent review pending,practice,q7rv0l7-28ziu3,For a reaction ΔH = −120 kJ/mol and ΔS = 100 J/mol/K. Calculate ΔG at 400 K.
 Chemistry,Energy changes,unverified,independent review pending,practice,q9u11ek-1hun74s,A reaction is spontaneous when ΔG is ___.
 Chemistry,Energy changes,unverified,independent review pending,practice,qaetkh6-yywce,For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 400 K.
@@ -944,8 +950,10 @@ Chemistry,Energy changes,unverified,independent review pending,practice,qdj2gqb-
 Chemistry,Energy changes,unverified,independent review pending,practice,qdkffdn-1gdx7hb,"For a reaction, ΔH = −50 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K."
 Chemistry,Energy changes,unverified,independent review pending,practice,qdn48ks-z4k5eu,Which statement about a catalyst is correct?
 Chemistry,Energy changes,unverified,independent review pending,practice,qdrg1ov-168f2rl,For a reaction ΔH = −120 kJ/mol and ΔS = −200 J/mol/K. Calculate ΔG at 400 K.
+Chemistry,Energy changes,unverified,independent review pending,practice,qdtmqki-5kr832,Assume ΔH° > 0 and ΔS° > 0 are constant. When is ΔG° negative?
 Chemistry,Energy changes,unverified,independent review pending,practice,qdy38wm-13r19wk,"Given A → B, ΔH = −50 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C."
 Chemistry,Energy changes,unverified,independent review pending,practice,qebuk8q-pqjy06,The temperature of 50 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹)
+Chemistry,Energy changes,unverified,independent review pending,practice,qed735p-laxr3x,Two different nonreacting ideal gases mix at the same temperature and pressure. What happens to entropy?
 Chemistry,Energy changes,unverified,independent review pending,practice,qhil38m-xsp192,The combustion of 0.05 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.
 Chemistry,Energy changes,unverified,independent review pending,practice,qi5nic3-obuxg1,"Given A → B, ΔH = 20 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C."
 Chemistry,Energy changes,unverified,independent review pending,practice,qj0smdl-fpphyd,For a reaction ΔH = −80 kJ/mol and ΔS = 150 J/mol/K. Calculate ΔG at 300 K.
@@ -5557,46 +5565,22 @@ Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,lesson,qhopaxi-qj0dis,"At x=−1 for f(x)=x³−3x²−9x+5, the stationary point is a:"
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,lesson,qs5ej8r-qkeud9,Factorise x² − 9.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,lesson,qtuobv0-1btyhs4,Expand (x+2)(x²−x+3).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,lesson,qyq80nr-3hq4p1,"Given p(x)=x³−4x²+x+6, which is a factor?"
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q10snqrg-dcrfec,Find the remainder when x³ + x² − 2x + 3 is divided by (x − 2).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q14vk7e5-13ve9xn,Find the remainder when x³ + 4x² + 4x − 1 is divided by (x − 1).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q17hif98-isgfl8,Evaluate 10² − 1² using a² − b² = (a − b)(a + b).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q19fdl4m-1uagt1c,Evaluate 5² − 4² using a² − b² = (a − b)(a + b).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q19pwhgb-1ehewc9,Factorise x³+2x²−9x−18 by grouping.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1d6pjc3-rbhpsf,Evaluate 4x² + 2x when x = −1.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1db1dr7-1msmpq7,Evaluate 3x² + 4x when x = −2.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1eer5ih-144k7ch,Evaluate 7² − 5² using a² − b² = (a − b)(a + b).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1fzl9ic-2cv022,Evaluate 12² − 7² using a² − b² = (a − b)(a + b).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1ghun5y-13js61o,Find the remainder when 2x³−3x+1 is divided by x−2.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1hdecmx-o8rl5n,Find the remainder when x³ − 4x² + 4x − 1 is divided by (x + 2).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1huixqj-1neq525,Evaluate 2x² + 3x when x = −2.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1ltcgcw-1azexve,Make a the subject of v = u + at.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1mxy5yn-1lg01ap,Find the remainder when x³ + 2x − 1 is divided by (x − 2).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1qfz282-1ke8a0k,Evaluate 4² − 2² using a² − b² = (a − b)(a + b).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q1x4kmej-h98lcn,Find the remainder when x³ + x² + 6 is divided by (x + 3).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q31t732-1cah87c,"For f(x)=x³−3x²−9x+5, which are the x-coordinates of its stationary points?"
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,q3gcc22-k3w4gy,Evaluate 6² − 1² using a² − b² = (a − b)(a + b).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qcfnitw-1x3yyjy,Find the remainder when x³ − 5x + 1 is divided by (x + 3).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qd4x5v4-1ut6uta,Simplify (2x²−3x+4)+(x²+5x−7).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qesbdg1-1xmbebx,Evaluate 7² − 3² using a² − b² = (a − b)(a + b).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qesjpdw-zbfc34,Evaluate 3x² + 2x when x = 4.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qhopaxi-qj0dis,"At x=−1 for f(x)=x³−3x²−9x+5, the stationary point is a:"
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qjns7o8-7ja030,Evaluate 5x² + 5x when x = −3.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qk09pzc-19ksaba,Find the remainder when x³ − 2x² + 5x − 4 is divided by (x + 2).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qk1du0w-1fxy93o,Evaluate 6² − 3² using a² − b² = (a − b)(a + b).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qmmhkpk-ozqfds,Find the remainder when x³ + 2x² + 5x − 4 is divided by (x + 2).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qmwvfbo-1jvjnly,Evaluate 4x² + 3x when x = −3.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qs5ej8r-qkeud9,Factorise x² − 9.
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qti1psy-4bijdo,Evaluate 5x² + 3x when x = 2.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qtuobv0-1btyhs4,Expand (x+2)(x²−x+3).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qty30jp-1meuuw3,Find the remainder when x³ − 2x² + 2x + 1 is divided by (x + 2).
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qyq80nr-3hq4p1,"Given p(x)=x³−4x²+x+6, which is a factor?"
-Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,short explanation,practice,qywwl5p-16brdb5,Evaluate 4x² + 6x when x = 2.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,similar stem and key x2,practice,q1f4ac6r-pat3y7,Expand (x − 6)(x − 2). The coefficient of x is ___.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,similar stem and key x2,practice,qo3mg37-1pkpdxb,Expand (x − 2)(x − 6). The coefficient of x is ___.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q19pwhgb-1ehewc9,Factorise x³+2x²−9x−18 by grouping.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1ghun5y-13js61o,Find the remainder when 2x³−3x+1 is divided by x−2.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1ltcgcw-1azexve,Make a the subject of v = u + at.
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1m0c23m-9ykz9s,A plot of profit P against output x is a downward parabola cutting the x-axis at 20 and 80 units. Where is profit greatest?
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1m169wt-1kt233z,Make x the subject of y=(2x+3)/(x−1). Which restriction applies to y?
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1m72h6t-9yx1m5,Subtract (2x²−3x+1) from (3x²+x−4).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1tmntez-i44135,"For (x²−9)/(x−3), which statement is correct?"
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q1yrf8rn-bujj3d,"For f(x)=x³−3x, what is the y-coordinate of its local minimum?"
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q2ga7x4-w5lni6,Divide x³−2x²−5x+6 by x−1.
@@ -5606,6 +5590,7 @@ Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q4lku2g-vn7khq,Divide 2x³+x²−8x−4 by 2x+1.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,q84ektr-1ah5ixj,Make a the subject of s=ut+½at².
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,qb3t130-12g8xwc,Find the remainder when x³ + 2x − 5 is divided by (x − 1).
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,qcsr0ue-zit6j6,"For positive k, x²−kx+49 is a perfect square. Find k."
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,qd4x5v4-1ut6uta,Simplify (2x²−3x+4)+(x²+5x−7).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,qhopaxi-qj0dis,"At x=−1 for f(x)=x³−3x²−9x+5, the stationary point is a:"
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,lesson,qioyfz8-y0rqva,"When dividing x³−4x−4 by x−2, what is the remainder?"
@@ -5640,6 +5625,9 @@ Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1jtqst-yal673,Expand (x + 4)(x + 5). The coefficient of x is ___.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1kura81-r7lj83,Expand (x − 2)(x + 5). The coefficient of x is ___.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1ltcgcw-1azexve,Make a the subject of v = u + at.
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1m0c23m-9ykz9s,A plot of profit P against output x is a downward parabola cutting the x-axis at 20 and 80 units. Where is profit greatest?
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1m169wt-1kt233z,Make x the subject of y=(2x+3)/(x−1). Which restriction applies to y?
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1m72h6t-9yx1m5,Subtract (2x²−3x+1) from (3x²+x−4).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1mxy5yn-1lg01ap,Find the remainder when x³ + 2x − 1 is divided by (x − 2).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1qfz282-1ke8a0k,Evaluate 4² − 2² using a² − b² = (a − b)(a + b).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,q1sinzoz-4lbwqp,"If (x − 3) is a factor of x² + kx − 6, find k."
@@ -5666,6 +5654,7 @@ Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qcfnitw-1x3yyjy,Find the remainder when x³ − 5x + 1 is divided by (x + 3).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qcoxv2-yp3rtg,Solve 1x + 4y = 8 and 1x + 2y = 6. The value of x is ___.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qcpsxhw-oibrsi,Expand (x − 4)(x − 6). The coefficient of x is ___.
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qcsr0ue-zit6j6,"For positive k, x²−kx+49 is a perfect square. Find k."
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qd4x5v4-1ut6uta,Simplify (2x²−3x+4)+(x²+5x−7).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qesbdg1-1xmbebx,Evaluate 7² − 3² using a² − b² = (a − b)(a + b).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",unverified,independent review pending,practice,qesjpdw-zbfc34,Evaluate 3x² + 2x when x = 4.
@@ -9060,10 +9049,16 @@ Physics,Gravitational field,review,similar stem and key x2,practice,qotgmzc-1hoi
 Physics,Gravitational field,unverified,independent review pending,lesson,q14ie1h7-1ev35al,An object weighs 60 N where g=10 m/s². Its mass is ___.
 Physics,Gravitational field,unverified,independent review pending,lesson,q18s61l5-11n32e9,The gravitational potential at distance r from a mass M is ___.
 Physics,Gravitational field,unverified,independent review pending,lesson,q191olyj-4zi9l,A gravitational field is conservative because the work done by gravity between two points ___.
+Physics,Gravitational field,unverified,independent review pending,lesson,q1hj5vba-qzudma,Two spherical masses M and m have centres r apart and do not overlap. For spherically symmetric bodies the gravitational attraction is
+Physics,Gravitational field,unverified,independent review pending,lesson,q1joytbd-te4q5f,Which process dissipates more mechanical energy on a longer route between the same endpoints at fixed speed?
 Physics,Gravitational field,unverified,independent review pending,lesson,q1ugus9k-xc4aso,The escape velocity of a planet depends on ___.
+Physics,Gravitational field,unverified,independent review pending,lesson,q1vcd1p8-1lznn6a,Why does an astronaut feel weightless in a circular parking orbit?
+Physics,Gravitational field,unverified,independent review pending,lesson,q7y7w1j-gfuuub,"With potential zero at infinity, what work per kilogram must an external agent supply to move slowly from R to 2R outside a spherical planet?"
 Physics,Gravitational field,unverified,independent review pending,lesson,qajyz3r-13m3xbz,A planet has the same mass as Earth but twice Earth's radius. Its surface gravitational field strength is ___.
+Physics,Gravitational field,unverified,independent review pending,lesson,qcygggb-kvgwsj,Why is effective gravity generally smaller at the equator than at the poles?
 Physics,Gravitational field,unverified,independent review pending,lesson,qe7bapw-152z47w,"At a height equal to Earth's radius above its surface, gravitational field strength is ___."
 Physics,Gravitational field,unverified,independent review pending,lesson,qkpcu9t-1gtsjlt,"If the distance between two masses doubles, the force becomes ___ of the original."
+Physics,Gravitational field,unverified,independent review pending,lesson,qq7fg78-1x9qeza,A small moon has surface g=2 m/s² and radius 10⁶ m. Estimate escape speed without drag or rotation.
 Physics,Gravitational field,unverified,independent review pending,practice,q105l845-1xdrut7,A body has a weight of 180 N where g = 10 m/s². Find its mass.
 Physics,Gravitational field,unverified,independent review pending,practice,q1143zix-1r2xu2p,"A planet has 9 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___."
 Physics,Gravitational field,unverified,independent review pending,practice,q11oj4jc-1sfax6c,A body has a weight of 520.8 N where g = 24.8 m/s². Find its mass.
@@ -9087,13 +9082,16 @@ Physics,Gravitational field,unverified,independent review pending,practice,q1ecn
 Physics,Gravitational field,unverified,independent review pending,practice,q1fu7wim-1cejf1u,A body has a weight of 644.8 N where g = 24.8 m/s². Find its mass.
 Physics,Gravitational field,unverified,independent review pending,practice,q1gceqw6-qp9i4i,Find the weight of a 24 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q1gvt4ta-xd4mri,A body has a weight of 917.6 N where g = 24.8 m/s². Find its mass.
+Physics,Gravitational field,unverified,independent review pending,practice,q1hj5vba-qzudma,Two spherical masses M and m have centres r apart and do not overlap. For spherically symmetric bodies the gravitational attraction is
 Physics,Gravitational field,unverified,independent review pending,practice,q1jg225n-jntap7,A body of mass 20 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.
+Physics,Gravitational field,unverified,independent review pending,practice,q1joytbd-te4q5f,Which process dissipates more mechanical energy on a longer route between the same endpoints at fixed speed?
 Physics,Gravitational field,unverified,independent review pending,practice,q1mdrao-1syabyw,"A planet has 2 times the mass and 3 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___."
 Physics,Gravitational field,unverified,independent review pending,practice,q1p75y1v-1jls5wv,Find the weight of a 83 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q1p9lc3i-1yb0h7k,A body has a weight of 40 N where g = 1.6 m/s². Find its mass.
 Physics,Gravitational field,unverified,independent review pending,practice,q1qawzbf-1crh9x9,"A planet has 4 times the mass and 4 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___."
 Physics,Gravitational field,unverified,independent review pending,practice,q1u0pdvc-4l4kw4,Find the weight of a 66 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q1ugus9k-xc4aso,The escape velocity of a planet depends on ___.
+Physics,Gravitational field,unverified,independent review pending,practice,q1vcd1p8-1lznn6a,Why does an astronaut feel weightless in a circular parking orbit?
 Physics,Gravitational field,unverified,independent review pending,practice,q1yk97vy-1rjw6gy,Find the weight of a 17 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q1yku1h0-10a3y84,Find the weight of a 11 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q3qw61q-1jtrfce,The distance between two masses is multiplied by 5. The gravitational force between them becomes ___ of its original value.
@@ -9102,8 +9100,10 @@ Physics,Gravitational field,unverified,independent review pending,practice,q5css
 Physics,Gravitational field,unverified,independent review pending,practice,q5ll1j7-643rfr,Find the weight of a 3 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q7wov5-rf57ct,Find the weight of a 70 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,q7x5qhf-p4nppj,Find the weight of a 21 kg body on Earth. (g = 10 m/s²)
+Physics,Gravitational field,unverified,independent review pending,practice,q7y7w1j-gfuuub,"With potential zero at infinity, what work per kilogram must an external agent supply to move slowly from R to 2R outside a spherical planet?"
 Physics,Gravitational field,unverified,independent review pending,practice,qajyz3r-13m3xbz,A planet has the same mass as Earth but twice Earth's radius. Its surface gravitational field strength is ___.
 Physics,Gravitational field,unverified,independent review pending,practice,qcp5tck-1gyuys6,A body of mass 50 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.
+Physics,Gravitational field,unverified,independent review pending,practice,qcygggb-kvgwsj,Why is effective gravity generally smaller at the equator than at the poles?
 Physics,Gravitational field,unverified,independent review pending,practice,qe6uyfe-1rmelh2,The escape velocity from a planet depends on ___.
 Physics,Gravitational field,unverified,independent review pending,practice,qe7bapw-152z47w,"At a height equal to Earth's radius above its surface, gravitational field strength is ___."
 Physics,Gravitational field,unverified,independent review pending,practice,qgmlq81-17zjli9,Find the weight of a 14 kg body on Earth. (g = 10 m/s²)
@@ -9122,6 +9122,7 @@ Physics,Gravitational field,unverified,independent review pending,practice,qkpcu
 Physics,Gravitational field,unverified,independent review pending,practice,qmuux4-yoxitm,A body has a weight of 29.6 N where g = 3.7 m/s². Find its mass.
 Physics,Gravitational field,unverified,independent review pending,practice,qnx9xnd-1kc8avr,A body has a weight of 8 N where g = 1.6 m/s². Find its mass.
 Physics,Gravitational field,unverified,independent review pending,practice,qotgmzc-1hoiwm4,Find the weight of a 60 kg body on Earth. (g = 10 m/s²)
+Physics,Gravitational field,unverified,independent review pending,practice,qq7fg78-1x9qeza,A small moon has surface g=2 m/s² and radius 10⁶ m. Estimate escape speed without drag or rotation.
 Physics,Gravitational field,unverified,independent review pending,practice,qq9vkh0-7k0518,A body of mass 25 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.
 Physics,Gravitational field,unverified,independent review pending,practice,qs8vp1q-1fhpq9y,Find the weight of a 75 kg body on Earth. (g = 10 m/s²)
 Physics,Gravitational field,unverified,independent review pending,practice,qsy2dle-t00k2o,Find the weight of a 4 kg body on Earth. (g = 10 m/s²)

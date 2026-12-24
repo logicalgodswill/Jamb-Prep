@@ -882,5 +882,71 @@
     "01+02:derive reacting amounts",
     "01+02:gas stoichiometry",
     "01+02:limiting reagent"
+  ],
+  "M05-O01": [
+    "02:isolate a variable and check divisors"
+  ],
+  "M05-O02": [
+    "06:evaluate a remainder",
+    "05+06:test roots and factors"
+  ],
+  "M05-O03": [
+    "03:combine and multiply polynomials",
+    "03:divide by a linear factor",
+    "03:evaluate and retain domain exclusions"
+  ],
+  "M05-O04": [
+    "04:factor quadratics and cubics by grouping",
+    "04:recognise a perfect square"
+  ],
+  "M05-O05": [
+    "07:linear and quadratic intersections",
+    "07:eliminate a variable in linear pairs"
+  ],
+  "M05-O06": [
+    "08:classify turning points",
+    "08:interpret a graph in context"
+  ],
+  "P05-O01": [
+    "02:identify universal attraction"
+  ],
+  "P05-O02": [
+    "02+05:scale forces and field strength",
+    "08:orbit and apparent weight"
+  ],
+  "P05-O03": [
+    "04:distinguish path dependence"
+  ],
+  "P05-O04": [
+    "03:potential from work per unit mass"
+  ],
+  "P05-O05": [
+    "06:latitude and effective gravity"
+  ],
+  "P05-O06": [
+    "07:mass versus weight"
+  ],
+  "P05-O07": [
+    "07:escape speed and energy"
+  ],
+  "C12-O01": [
+    "02:heat flow in physical and chemical changes",
+    "02:calorimetry Hess and bond sums"
+  ],
+  "C12-O02": [
+    "02:energy profiles and catalysts"
+  ],
+  "C12-O03": [
+    "03:state changes and entropy",
+    "03:mixing and hydration"
+  ],
+  "C12-O04": [
+    "04:spontaneity and equilibrium"
+  ],
+  "C12-O05": [
+    "04:balance enthalpy and entropy signs"
+  ],
+  "C12-O06": [
+    "04:compute free energy with consistent units"
   ]
 }

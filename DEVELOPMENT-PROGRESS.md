@@ -1,5 +1,15 @@
 # JAMB Prep development progress
 
+## M05, P05 and C12 after 57b275d
+
+Hosted audit 51608870713 passed. C04 was already covered so the Chemistry work advanced to energy changes. The 83 polynomial, 70 gravitational and 69 energy records include previously calculated rows. Net pending reduction is 151. Added 15 provisional applications and revised 158 generated solutions. In particular force scales with the actual multiplier, previously described as doubling even for tripling and quadrupling. Bond energy sums distinguish gas-phase estimates from formation data. The standard free energy change need not vanish at actual equilibrium.
+
+Two ambiguous polynomial items corrected. At 5750 the old polynomial has roots 2, 3 and −1. At 5762 the old intermediate product expands to the target cubic. Revision 14 preserves IDs and accepts all three old alternative selections in earlier saves while new attempts use the unique keys. Regression exercises all three with reversed display order.
+
+Cumulative 73 groups and 4031 reviewed standalone slots plus 60 passage slots. 258/594 detailed objectives meet the local rubric, two partial, 334 candidate only. 534 mapped skills met. Of 6887 records, 3328 computed, 1529 desk, 370 author-only and 1660 pending. Next M14 coordinate geometry including vertical lines and graph evidence.
+
+Passed identity and source checks, prior 6792 slots, 2000 seeded papers, offline emulation, migration from 57b275d, interrupted updates and recovery.
+
 ## M03, P04 and C02 after 29dea16
 
 Hosted English audit 51537661381 passed. A separate Pages workflow 51539433821 ran from Study-release at the English commit. Pages settings endpoint returned 403. Development stays on phase3-curriculum whose only repository workflow is the read-only audit. No release branch changes.

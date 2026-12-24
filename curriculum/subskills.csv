@@ -505,3 +505,31 @@ C02-O03.1,C02-O03,1,C02-C01,1,interpret mass and volume slopes,local rubric met
 C02-O04.1,C02-O04,1,C02-C01 C02-C02,1,derive reacting amounts,local rubric met
 C02-O04.2,C02-O04,1,C02-C01 C02-C02,1,gas stoichiometry,local rubric met
 C02-O04.3,C02-O04,1,C02-C01 C02-C02,1,limiting reagent,local rubric met
+M05-O01.1,M05-O01,2,M05-C02,2,isolate a variable and check divisors,local rubric met
+M05-O02.1,M05-O02,2,M05-C06,2,evaluate a remainder,local rubric met
+M05-O02.2,M05-O02,2,M05-C05 M05-C06,2,test roots and factors,local rubric met
+M05-O03.1,M05-O03,2,M05-C03,2,combine and multiply polynomials,local rubric met
+M05-O03.2,M05-O03,2,M05-C03,2,divide by a linear factor,local rubric met
+M05-O03.3,M05-O03,2,M05-C03,2,evaluate and retain domain exclusions,local rubric met
+M05-O04.1,M05-O04,3,M05-C04,2,factor quadratics and cubics by grouping,local rubric met
+M05-O04.2,M05-O04,3,M05-C04,2,recognise a perfect square,local rubric met
+M05-O05.1,M05-O05,3,M05-C07,3,linear and quadratic intersections,local rubric met
+M05-O05.2,M05-O05,3,M05-C07,3,eliminate a variable in linear pairs,local rubric met
+M05-O06.1,M05-O06,3,M05-C08,3,classify turning points,local rubric met
+M05-O06.2,M05-O06,3,M05-C08,3,interpret a graph in context,local rubric met
+P05-O01.1,P05-O01,4,P05-C02,4,identify universal attraction,local rubric met
+P05-O02.1,P05-O02,4,P05-C02 P05-C05,4,scale forces and field strength,local rubric met
+P05-O02.2,P05-O02,4,P05-C08,4,orbit and apparent weight,local rubric met
+P05-O03.1,P05-O03,4,P05-C04,4,distinguish path dependence,local rubric met
+P05-O04.1,P05-O04,4,P05-C03,4,potential from work per unit mass,local rubric met
+P05-O05.1,P05-O05,4,P05-C06,4,latitude and effective gravity,local rubric met
+P05-O06.1,P05-O06,4,P05-C07,4,mass versus weight,local rubric met
+P05-O07.1,P05-O07,4,P05-C07,4,escape speed and energy,local rubric met
+C12-O01.1,C12-O01,6,C12-C02,6,heat flow in physical and chemical changes,local rubric met
+C12-O01.2,C12-O01,6,C12-C02,6,calorimetry Hess and bond sums,local rubric met
+C12-O02.1,C12-O02,6,C12-C02,6,energy profiles and catalysts,local rubric met
+C12-O03.1,C12-O03,6,C12-C03,6,state changes and entropy,local rubric met
+C12-O03.2,C12-O03,6,C12-C03,6,mixing and hydration,local rubric met
+C12-O04.1,C12-O04,6,C12-C04,6,spontaneity and equilibrium,local rubric met
+C12-O05.1,C12-O05,6,C12-C04,6,balance enthalpy and entropy signs,local rubric met
+C12-O06.1,C12-O06,6,C12-C04,6,compute free energy with consistent units,local rubric met

@@ -45,6 +45,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='c97a572d0650b4902956384e7a5958003e2a091bbe3b8a05187ce4b0da56f416'
     prior=page.evaluate('examSlots.slice(0,6761).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='18e2df09c7db950498669652923721e89da65d04a050a120fca7e03e3d8ffa08'
+    prior=page.evaluate('examSlots.slice(0,6792).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='09325bdc346ff9e79846139e71c103f10133096f1b5364e861ef662878bc4c1d'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -70,8 +72,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,379,1807],
-        Physics:[45,474,2730], Chemistry:[30,260,1306]
+        English:[28,244,942], Mathematics:[29,383,1811],
+        Physics:[45,480,2736], Chemistry:[30,265,1311]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -79,7 +81,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1266','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1281','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -122,6 +124,22 @@ def check_bank(page):
       for(const [name,groups] of Object.entries(reviewedGroups)){
         const actual=reviewedRound('All',name);
         check(actual.length===Object.keys(groups).length && actual.every(q=>q.topic===name),'review scope '+name);
+      }
+      // The old cubic had three roots among the choices. The grouping
+      // exercise offered an equivalent intermediate factorisation.
+      for(const [slot,choices] of [[5750,[1,2]],[5762,[1]]]){
+        const ids=sampleTestIds().filter(i=>i!==slot);
+        if(ids.length===180)ids.splice(60,1);
+        ids.splice(60,0,slot);
+        const order=ids.map((_,i)=>179-i);
+        for(const pick of choices){
+          const picks=Array(180).fill(null);
+          picks[119]=pick;
+          const save=encodeRun({ids,order,picks,pos:119,flags:Array(180).fill(false),endAt:Date.now()+50000},examSlots);
+          const recover=r=>decodeRun(r,examSlots,slotIndex).picks[119];
+          check(recover({...save,revision:13})===examSlots[slot].a,'prior cubic credit');
+          check(recover(save)===pick && pick!==examSlots[slot].a,'revised cubic credit');
+        }
       }
       const random=Math.random, original=questionBank, sets=new Set(), texts=new Set(), gaps=new Set();
       let seed=123;

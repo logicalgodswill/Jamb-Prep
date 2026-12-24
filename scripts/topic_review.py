@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from polynomial_gravity import assess as polynomial_gravity
 from powers_motion_mole import assess as three_units
 from science_check import assess as science
 from applications_check import assess as applications
@@ -19,6 +20,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (polynomial_gravity,('Gravitational field','Energy changes','Polynomials, factor/remainder theorems and simultaneous equations')),
     (three_units,('Indices, logarithms and surds','Motion','Chemical combination and the mole')),
     (science,('Scalars and vectors','Chemical bonding and shapes of molecules','Nuclear chemistry')),
     (applications,('Application of differentiation','Structure of matter and kinetic theory')),

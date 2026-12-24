@@ -12,6 +12,8 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qj2us72-q6ttpc','qyq80nr-3hq4p1'],
+  ['qg2lr1u-1ski74','q19pwhgb-1ehewc9'],
   ['q114vpv2-1n647ro','qokqm3f-1hceosf'],
   ['q16yea7l-s3w015','qd42sow-6y4h1y'],
   ['q1s60x2s-n1eu3i','q10vfnmn-1281igx'],
@@ -778,6 +780,7 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['qyq80nr-3hq4p1','1023'],
   ['q18vulqk-uuamdq','2301'],
   ['q172z7ya-18u8wy8','3102'],
   ['q1f15c8o-17ledmg','1302'],
@@ -1092,7 +1095,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:13, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:14, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1292,6 +1295,15 @@ const batchElevenCredit = {
     "c3"
   ]
 };
+const batchTwelveCredit = {
+  "qyq80nr-3hq4p1": [
+    "c3",
+    "c0"
+  ],
+  "q19pwhgb-1ehewc9": [
+    "c0"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1394,6 +1406,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12].includes(record.revision)) &&
        batchElevenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13].includes(record.revision)) &&
+       batchTwelveCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

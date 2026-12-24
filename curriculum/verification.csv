@@ -70,9 +70,9 @@ q1lmj9vx-1ikwkxp,Mathematics,"Indices, logarithms and surds",True,mathematics de
 qdkeg4b-j8bodv,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O05.2,Rationalise 6/(√5 − √2).,2(√5 + √2)
 q17tct55-l24tld,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.1,Evaluate log₃ 81 + log₂ 8 − log₁₀ 100.,5
 qn5enp-s0fm7f,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 50 students, 30 offer Physics, 25 offer Chemistry and 8 offer neither. How many offer both?",13
-qnxvuk6-1hmvaqq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 2x² + 3x − 4 is divided by (x − 2).,2
-qaavkit-lccacb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x³ − 4x completely.,x(x − 2)(x + 2)
-qjdvzs7-1u1h1vv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve the simultaneous equations y = x + 1 and x² + y² = 25. The values of x are ___.,3 or −4
+qnxvuk6-1hmvaqq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O02.1,Find the remainder when x³ − 2x² + 3x − 4 is divided by (x − 2).,2
+qaavkit-lccacb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O04.1,Factorise x³ − 4x completely.,x(x − 2)(x + 2)
+qjdvzs7-1u1h1vv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O05.1,Solve the simultaneous equations y = x + 1 and x² + y² = 25. The values of x are ___.,3 or −4
 qtokur2-1t792r6,Mathematics,Variation,True,calculated,M06-O01.4,"y varies directly as x² and inversely as z. If y = 12 when x = 2 and z = 3, find y when x = 3 and z = 6.",13.5
 qe2m4ns-7a9en2,Mathematics,Inequalities,True,calculated,M07-O01.3,Find the range of values of x for which x² − 5x + 6 < 0.,2 < x < 3
 qi76hob-a3bxvx,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O01.4,The 3rd term of a G.P. is 12 and the 6th term is 96. Find the first term.,3
@@ -104,7 +104,7 @@ qnruvvd-3z8089,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces 
 q4ezmba-nq4gtg,Physics,Motion,True,physics desk review,P04-O08.1,A stone is thrown vertically upwards at 20 m/s. Find the maximum height reached. (g = 10 m/s²),20 m
 qokqm3f-1hceosf,Physics,Motion,True,physics desk review,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)",4 s
 qzw0bpn-1btbzhh,Physics,Motion,True,physics desk review,P04-O07.1,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.,2 m/s²
-qjdfs4p-3xkpdn,Physics,Gravitational field,True,pending,,"A planet has 4 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",g
+qjdfs4p-3xkpdn,Physics,Gravitational field,True,physics desk review,P05-O02.1,"A planet has 4 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",g
 qcj8a7a-1a41mdi,Physics,Equilibrium of forces,True,pending,,A uniform metre rule is pivoted at the 50 cm mark. A 30 N weight hangs at the 20 cm mark. At which mark must a 20 N weight hang to balance the rule?,95 cm
 q1hc7qlk-15lwqg6,Physics,"Work, energy and power",True,pending,,A pump raises 200 kg of water through 15 m in 20 s. Find its power. (g = 10 m/s²),1500 W
 q1dxpf2p-jqdc7l,Physics,Friction,True,calculated,P09-O02.1,A 5 kg body rests on a rough horizontal surface. The limiting friction is 20 N. Find the coefficient of limiting friction. (g = 10 m/s²),0.4
@@ -170,7 +170,7 @@ q17km5up-aswus7,Chemistry,Electrolysis and electrochemical cells,True,pending,,"
 qkav6vn-16mmdf1,Chemistry,Electrolysis and electrochemical cells,True,pending,,"During the electrolysis of concentrated sodium chloride solution with inert electrodes, the product at the anode is ___.",chlorine
 q1bfq3dp-c15iib,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V, the standard e.m.f. of the Zn–Cu cell is ___.",1.10 V
 q1dfb8kd-tn5a1r,Chemistry,Electrolysis and electrochemical cells,True,pending,,Attaching a block of magnesium to an iron pipe protects the pipe from rusting by ___.,cathodic (sacrificial) protection
-qdkffdn-1gdx7hb,Chemistry,Energy changes,True,pending,,"For a reaction, ΔH = −50 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K.",−20 kJ/mol
+qdkffdn-1gdx7hb,Chemistry,Energy changes,True,chemistry desk review,C12-O06.1,"For a reaction, ΔH = −50 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K.",−20 kJ/mol
 qhgwhdq-1wteaaq,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O01.1,Which change would NOT increase the rate of reaction between marble chips and dilute hydrochloric acid?,using larger lumps of marble
 q1kauv3j-17os9qd,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For N₂O₄(g) ⇌ 2NO₂(g), the forward reaction is endothermic. Raising the temperature will ___.",shift the equilibrium to the right
 q13jv9jg-1yuj6wa,Chemistry,Non-metals and their compounds,True,pending,,Which catalyst is used in the Haber process for ammonia?,finely divided iron
@@ -239,8 +239,8 @@ q1o1upv6-1gizofk,Physics,Measurements and units,True,pending,,Which of these is 
 q1l01kfr-1p4nni9,Physics,Measurements and units,True,pending,,Express 0.000452 in standard form.,4.52 × 10⁻⁴
 qyq4byw-3cerpq,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Which of these is a vector quantity?,velocity
 q1g11s8s-1dhr9ce,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 20 N acts at 30° to the horizontal. Find its horizontal component.,17.3 N
-q13fzz68-mv4mpc,Physics,Gravitational field,True,calculated,"rule 240, 600 N",Find the weight of a 60 kg body on Earth. (g = 10 m/s²),600 N
-qe6uyfe-1rmelh2,Physics,Gravitational field,True,pending,,The escape velocity from a planet depends on ___.,the mass and radius of the planet
+q13fzz68-mv4mpc,Physics,Gravitational field,True,physics desk review,P05-O06.1,Find the weight of a 60 kg body on Earth. (g = 10 m/s²),600 N
+qe6uyfe-1rmelh2,Physics,Gravitational field,True,physics desk review,P05-O07.1,The escape velocity from a planet depends on ___.,the mass and radius of the planet
 q1i49vvm-wt71cw,Physics,Equilibrium of forces,True,pending,,Lami’s theorem applies to ___ coplanar forces in equilibrium.,three
 q1h5p5ph-vc1mk1,Physics,Equilibrium of forces,True,pending,,"Two parallel forces of 10 N each, 0.5 m apart, act in opposite directions. The moment of the couple is ___.",5 N m
 q1durjmy-1knvkig,Physics,"Work, energy and power",True,pending,,A 2 kg body falls from rest through 5 m. Find its kinetic energy just before it lands. (g = 10 m/s²),100 J
@@ -326,8 +326,8 @@ q1lchjmm-1jw73ja,Chemistry,"Solubility, solutions and colloids",True,pending,,A 
 q1oeqyqs-7ecc64,Chemistry,Environmental pollution,True,chemistry desk review,C08-O03.1,Which of these is a non-biodegradable pollutant?,plastic
 qd80o7s-5srow,Chemistry,Environmental pollution,True,chemistry desk review,C08-O04.1,Which of these substances depletes the ozone layer?,chlorofluorocarbons
 qfm2odt-bipwbl,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O01.1,Oxidation in terms of electrons is ___.,loss of electrons
-q1akp4uk-sdkq22,Chemistry,Energy changes,True,pending,,Dissolving ammonium chloride in water is ___.,endothermic
-q1bet9a4-1wt4hvu,Chemistry,Energy changes,True,pending,,An exothermic reaction has a ΔH that is ___.,negative
+q1akp4uk-sdkq22,Chemistry,Energy changes,True,chemistry desk review,C12-O01.1,Dissolving ammonium chloride in water is ___.,endothermic
+q1bet9a4-1wt4hvu,Chemistry,Energy changes,True,chemistry desk review,C12-O01.1,An exothermic reaction has a ΔH that is ___.,negative
 q18vkxaw-e5fuw8,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst increases the rate of a reaction by ___.,lowering the activation energy
 q7rgad3-1f7zow5,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O02.1,The rate of a reaction rises with temperature mainly because ___.,a larger fraction of collisions has enough energy to react
 q2886xq-sol4mc,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.3,"In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___.",shift the equilibrium towards the products
@@ -586,66 +586,66 @@ qkq1h7k-1nsz1b8,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If
 q1p327cc-67ps8c,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 60, 16 offer Mathematics, 46 offer Physics and 2 offer neither. How many offer both subjects?",4
 qqi1thy-1onp74a,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"Of 107 people, 82 like rice, 18 like beans and 5 like both. How many like neither?",12
 q1r0lodj-pmokfx,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 3, 5, 9, 10} and B = {2, 3, 10, 12}. Find n(A ∩ B).",2
-qty30jp-1meuuw3,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 2x² + 2x + 1 is divided by (x + 2).,−19
-q1sinzoz-4lbwqp,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 3) is a factor of x² + kx − 6, find k.",−1
-q18v1me0-1pp5svq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 6)(x + 6). The coefficient of x is ___.,0
-qqi651p-1qw1cvz,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If x + y = 4 and xy = 3 with x > y, find x.",3
-q1jjnosi-tvxf60,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² + 12x + 35.,(x + 7)(x + 5)
-q1db1dr7-1msmpq7,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 3x² + 4x when x = −2.,4
-q17hif98-isgfl8,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 10² − 1² using a² − b² = (a − b)(a + b).,99
-q1mxy5yn-1lg01ap,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + 2x − 1 is divided by (x − 2).,11
-q5xzg13-10voqcp,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 1) is a factor of x² + kx + 3, find k.",−4
-q1jtqst-yal673,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x + 4)(x + 5). The coefficient of x is ___.,9
-q2n5ufa-1skl84k,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 3x + 2y = 28 and 2x + 3y = 27. The value of x is ___.,6
-q1vf1ur3-1y6gc2n,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If x + y = 11 and xy = 30 with x > y, find x.",6
-q1huixqj-1neq525,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 2x² + 3x when x = −2.,2
-q19fdl4m-1uagt1c,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 5² − 4² using a² − b² = (a − b)(a + b).,9
-qmmhkpk-ozqfds,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + 2x² + 5x − 4 is divided by (x + 2).,−14
-qg1hj7h-121731v,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 5) is a factor of x² + kx − 20, find k.",−1
-q1kura81-r7lj83,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 2)(x + 5). The coefficient of x is ___.,3
-qovm0yc-q4gkvs,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If x + y = 3 and xy = 2 with x > y, find x.",2
-q1b6fpl1-zoxb73,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² + 12x + 32.,(x + 8)(x + 4)
-qti1psy-4bijdo,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 5x² + 3x when x = 2.,26
-q1fzl9ic-2cv022,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 12² − 7² using a² − b² = (a − b)(a + b).,95
-qk09pzc-19ksaba,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 2x² + 5x − 4 is divided by (x + 2).,−30
-qx5gqyl-svr25d,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 1) is a factor of x² + kx − 4, find k.",3
-qgw6qel-1n4di3h,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 2x + 4y = 36 and 1x + 1y = 13. The value of x is ___.,8
-qy6jmkf-4dm9uf,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If x + y = 11 and xy = 18 with x > y, find x.",9
-q1569q6q-g1lm52,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² + 6x + 8.,(x + 4)(x + 2)
-q1d6pjc3-rbhpsf,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 4x² + 2x when x = −1.,2
-q1eer5ih-144k7ch,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 7² − 5² using a² − b² = (a − b)(a + b).,24
-q1hdecmx-o8rl5n,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 4x² + 4x − 1 is divided by (x + 2).,−33
-qogva9x-1xhzdzt,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 4) is a factor of x² + kx − 32, find k.",4
-qag9qmc-v3ugpw,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 4)(x − 2). The coefficient of x is ___.,−6
-q1ixc4ly-14e0xcw,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 4x + 1y = 34 and 3x + 4y = 45. The value of x is ___.,7
-qooz2fv-tkq4lv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If x + y = 15 and xy = 54 with x > y, find x.",9
-qmwvfbo-1jvjnly,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 4x² + 3x when x = −3.,27
-q3gcc22-k3w4gy,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 6² − 1² using a² − b² = (a − b)(a + b).,35
-q1x4kmej-h98lcn,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + x² + 6 is divided by (x + 3).,−12
-qva35rs-bqb8ey,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 4) is a factor of x² + kx − 28, find k.",3
-qcpsxhw-oibrsi,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 4)(x − 6). The coefficient of x is ___.,−10
-q6um4x5-dvp3d7,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 3x + 2y = 27 and 4x + 2y = 32. The value of x is ___.,5
-q1j9sp21-na3yyf,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If x + y = 11 and xy = 24 with x > y, find x.",8
-qjns7o8-7ja030,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 5x² + 5x when x = −3.,30
-q1qfz282-1ke8a0k,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 4² − 2² using a² − b² = (a − b)(a + b).,12
-q10snqrg-dcrfec,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + x² − 2x + 3 is divided by (x − 2).,11
-q1281s74-1xw351c,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 2) is a factor of x² + kx − 4, find k.",0
-qo3mg37-1pkpdxb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 2)(x − 6). The coefficient of x is ___.,−8
-qcoxv2-yp3rtg,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 1x + 4y = 8 and 1x + 2y = 6. The value of x is ___.,4
-qscixhd-1gyyc33,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² + 7x + 10.,(x + 5)(x + 2)
-qywwl5p-16brdb5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 4x² + 6x when x = 2.,28
-qesbdg1-1xmbebx,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 7² − 3² using a² − b² = (a − b)(a + b).,40
-q14vk7e5-13ve9xn,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + 4x² + 4x − 1 is divided by (x − 1).,8
-q826c91-u8aru3,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 2) is a factor of x² + kx + 6, find k.",−5
-q154p2dv-zj5a23,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 1x + 3y = 27 and 3x + 1y = 25. The value of x is ___.,6
-q2oju9f-iasrnv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² + 17x + 72.,(x + 8)(x + 9)
-qesjpdw-zbfc34,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 3x² + 2x when x = 4.,56
-qk1du0w-1fxy93o,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Evaluate 6² − 3² using a² − b² = (a − b)(a + b).,27
-qcfnitw-1x3yyjy,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 5x + 1 is divided by (x + 3).,−11
-q1a7yal6-8e4jai,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 3) is a factor of x² + kx + 6, find k.",−5
-q1f4ac6r-pat3y7,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 6)(x − 2). The coefficient of x is ___.,−8
-q10wyc5z-yud2m1,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve 1x + 2y = 11 and 4x + 4y = 32. The value of x is ___.,5
-q5q9zmg-r2r9qi,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² + 13x + 40.,(x + 8)(x + 5)
+qty30jp-1meuuw3,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ − 2x² + 2x + 1 is divided by (x + 2).,−19
+q1sinzoz-4lbwqp,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 3) is a factor of x² + kx − 6, find k.",−1
+q18v1me0-1pp5svq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x − 6)(x + 6). The coefficient of x is ___.,0
+qqi651p-1qw1cvz,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.1,"If x + y = 4 and xy = 3 with x > y, find x.",3
+q1jjnosi-tvxf60,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Factorise x² + 12x + 35.,(x + 7)(x + 5)
+q1db1dr7-1msmpq7,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 3x² + 4x when x = −2.,4
+q17hif98-isgfl8,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 10² − 1² using a² − b² = (a − b)(a + b).,99
+q1mxy5yn-1lg01ap,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ + 2x − 1 is divided by (x − 2).,11
+q5xzg13-10voqcp,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 1) is a factor of x² + kx + 3, find k.",−4
+q1jtqst-yal673,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x + 4)(x + 5). The coefficient of x is ___.,9
+q2n5ufa-1skl84k,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 3x + 2y = 28 and 2x + 3y = 27. The value of x is ___.,6
+q1vf1ur3-1y6gc2n,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.1,"If x + y = 11 and xy = 30 with x > y, find x.",6
+q1huixqj-1neq525,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 2x² + 3x when x = −2.,2
+q19fdl4m-1uagt1c,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 5² − 4² using a² − b² = (a − b)(a + b).,9
+qmmhkpk-ozqfds,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ + 2x² + 5x − 4 is divided by (x + 2).,−14
+qg1hj7h-121731v,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 5) is a factor of x² + kx − 20, find k.",−1
+q1kura81-r7lj83,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x − 2)(x + 5). The coefficient of x is ___.,3
+qovm0yc-q4gkvs,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.1,"If x + y = 3 and xy = 2 with x > y, find x.",2
+q1b6fpl1-zoxb73,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Factorise x² + 12x + 32.,(x + 8)(x + 4)
+qti1psy-4bijdo,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 5x² + 3x when x = 2.,26
+q1fzl9ic-2cv022,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 12² − 7² using a² − b² = (a − b)(a + b).,95
+qk09pzc-19ksaba,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ − 2x² + 5x − 4 is divided by (x + 2).,−30
+qx5gqyl-svr25d,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 1) is a factor of x² + kx − 4, find k.",3
+qgw6qel-1n4di3h,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 2x + 4y = 36 and 1x + 1y = 13. The value of x is ___.,8
+qy6jmkf-4dm9uf,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.1,"If x + y = 11 and xy = 18 with x > y, find x.",9
+q1569q6q-g1lm52,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Factorise x² + 6x + 8.,(x + 4)(x + 2)
+q1d6pjc3-rbhpsf,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 4x² + 2x when x = −1.,2
+q1eer5ih-144k7ch,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 7² − 5² using a² − b² = (a − b)(a + b).,24
+q1hdecmx-o8rl5n,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ − 4x² + 4x − 1 is divided by (x + 2).,−33
+qogva9x-1xhzdzt,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 4) is a factor of x² + kx − 32, find k.",4
+qag9qmc-v3ugpw,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x − 4)(x − 2). The coefficient of x is ___.,−6
+q1ixc4ly-14e0xcw,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 4x + 1y = 34 and 3x + 4y = 45. The value of x is ___.,7
+qooz2fv-tkq4lv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.1,"If x + y = 15 and xy = 54 with x > y, find x.",9
+qmwvfbo-1jvjnly,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 4x² + 3x when x = −3.,27
+q3gcc22-k3w4gy,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 6² − 1² using a² − b² = (a − b)(a + b).,35
+q1x4kmej-h98lcn,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ + x² + 6 is divided by (x + 3).,−12
+qva35rs-bqb8ey,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 4) is a factor of x² + kx − 28, find k.",3
+qcpsxhw-oibrsi,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x − 4)(x − 6). The coefficient of x is ___.,−10
+q6um4x5-dvp3d7,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 3x + 2y = 27 and 4x + 2y = 32. The value of x is ___.,5
+q1j9sp21-na3yyf,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.1,"If x + y = 11 and xy = 24 with x > y, find x.",8
+qjns7o8-7ja030,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 5x² + 5x when x = −3.,30
+q1qfz282-1ke8a0k,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 4² − 2² using a² − b² = (a − b)(a + b).,12
+q10snqrg-dcrfec,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ + x² − 2x + 3 is divided by (x − 2).,11
+q1281s74-1xw351c,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 2) is a factor of x² + kx − 4, find k.",0
+qo3mg37-1pkpdxb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x − 2)(x − 6). The coefficient of x is ___.,−8
+qcoxv2-yp3rtg,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 1x + 4y = 8 and 1x + 2y = 6. The value of x is ___.,4
+qscixhd-1gyyc33,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Factorise x² + 7x + 10.,(x + 5)(x + 2)
+qywwl5p-16brdb5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 4x² + 6x when x = 2.,28
+qesbdg1-1xmbebx,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 7² − 3² using a² − b² = (a − b)(a + b).,40
+q14vk7e5-13ve9xn,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ + 4x² + 4x − 1 is divided by (x − 1).,8
+q826c91-u8aru3,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 2) is a factor of x² + kx + 6, find k.",−5
+q154p2dv-zj5a23,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 1x + 3y = 27 and 3x + 1y = 25. The value of x is ___.,6
+q2oju9f-iasrnv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Factorise x² + 17x + 72.,(x + 8)(x + 9)
+qesjpdw-zbfc34,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.3,Evaluate 3x² + 2x when x = 4.,56
+qk1du0w-1fxy93o,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Evaluate 6² − 3² using a² − b² = (a − b)(a + b).,27
+qcfnitw-1x3yyjy,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ − 5x + 1 is divided by (x + 3).,−11
+q1a7yal6-8e4jai,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.2,"If (x − 3) is a factor of x² + kx + 6, find k.",−5
+q1f4ac6r-pat3y7,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O03.1,Expand (x − 6)(x − 2). The coefficient of x is ___.,−8
+q10wyc5z-yud2m1,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O05.2,Solve 1x + 2y = 11 and 4x + 4y = 32. The value of x is ___.,5
+q5q9zmg-r2r9qi,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O04.1,Factorise x² + 13x + 40.,(x + 8)(x + 5)
 q17gpq25-1if2uyz,Mathematics,Variation,True,calculated,M06-O01.1,"y varies directly as x. If y = 10 when x = 5, find y when x = 7.",14
 q1aqhkjq-1qcc1rg,Mathematics,Variation,True,calculated,M06-O01.3,y varies inversely as x. y = 2 when x = 3. Find y when x = 6.,1
 q15fb8oj-4hgyl9,Mathematics,Variation,True,calculated,M06-O01.2,y varies directly as the square of x. y = 80 when x = 4. Find y when x = 7.,245
@@ -1906,66 +1906,66 @@ q1p598nh-obg6z5,Physics,Motion,True,calculated,P04-O20.1,A 3 kg body moves in a 
 q1ykt78l-1xsthl3,Physics,Motion,True,calculated,P04-O21.1,A body in simple harmonic motion makes 20 oscillations per second. Find its period.,0.05 s
 q1hy7s34-u2z7kg,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 20 m/s accelerates at 1 m/s² for 7 s. Find its final velocity.,27 m/s
 q1vp1aea-ue98uu,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 1 m/s and accelerates uniformly at 8 m/s² for 5 s. Find the distance covered.,105 m
-q4hff5w-148b60w,Physics,Gravitational field,True,calculated,"rule 240, 620 N",Find the weight of a 62 kg body on Earth. (g = 10 m/s²),620 N
-qcp5tck-1gyuys6,Physics,Gravitational field,True,pending,,A body of mass 50 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,80 N
-q1mdrao-1syabyw,Physics,Gravitational field,True,pending,,"A planet has 2 times the mass and 3 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",2/9g
-q5cssd0-16qt9m0,Physics,Gravitational field,True,pending,,The distance between two masses is multiplied by 3. The gravitational force between them becomes ___ of its original value.,1/9
-q1d7s9ap-1lxond7,Physics,Gravitational field,True,pending,,The mass of one of two attracting bodies is multiplied by 3. The gravitational force between them becomes ___.,3 times
-q1p9lc3i-1yb0h7k,Physics,Gravitational field,True,calculated,"rule 1912, 25 kg",A body has a weight of 40 N where g = 1.6 m/s². Find its mass.,25 kg
-qgmlq81-17zjli9,Physics,Gravitational field,True,calculated,"rule 240, 140 N",Find the weight of a 14 kg body on Earth. (g = 10 m/s²),140 N
-qw4flp8-1goe59q,Physics,Gravitational field,True,pending,,A body of mass 15 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,24 N
-q15ekrk5-1kkehbj,Physics,Gravitational field,True,pending,,The distance between two masses is multiplied by 4. The gravitational force between them becomes ___ of its original value.,1/16
-qifhtwg-eycr78,Physics,Gravitational field,True,calculated,"rule 1912, 31 kg",A body has a weight of 310 N where g = 10 m/s². Find its mass.,31 kg
-qhi2gi7-18u4fdv,Physics,Gravitational field,True,calculated,"rule 240, 340 N",Find the weight of a 34 kg body on Earth. (g = 10 m/s²),340 N
-q15y72hu-1x8jm82,Physics,Gravitational field,True,pending,,A body of mass 5 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,8 N
-q1bd3cfp-jwn07b,Physics,Gravitational field,True,pending,,The mass of one of two attracting bodies is multiplied by 2. The gravitational force between them becomes ___.,2 times
-q105l845-1xdrut7,Physics,Gravitational field,True,calculated,"rule 1912, 18 kg",A body has a weight of 180 N where g = 10 m/s². Find its mass.,18 kg
-qsy2dle-t00k2o,Physics,Gravitational field,True,calculated,"rule 240, 40 N",Find the weight of a 4 kg body on Earth. (g = 10 m/s²),40 N
-q170slxh-1fmwt7j,Physics,Gravitational field,True,pending,,"A planet has 9 times the mass and 4 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",9/16g
-q3qw61q-1jtrfce,Physics,Gravitational field,True,pending,,The distance between two masses is multiplied by 5. The gravitational force between them becomes ___ of its original value.,1/25
-qj4l3ge-wi22gm,Physics,Gravitational field,True,calculated,"rule 1912, 15 kg",A body has a weight of 150 N where g = 10 m/s². Find its mass.,15 kg
-qzb3skw-nz4qys,Physics,Gravitational field,True,calculated,"rule 240, 330 N",Find the weight of a 33 kg body on Earth. (g = 10 m/s²),330 N
-qgog189-uxa4p5,Physics,Gravitational field,True,pending,,The distance between two masses is multiplied by 2. The gravitational force between them becomes ___ of its original value.,1/4
-qi8wbny-17z7tnq,Physics,Gravitational field,True,calculated,"rule 1912, 28 kg",A body has a weight of 44.8 N where g = 1.6 m/s². Find its mass.,28 kg
-qv4a1sx-z7ej35,Physics,Gravitational field,True,calculated,"rule 240, 720 N",Find the weight of a 72 kg body on Earth. (g = 10 m/s²),720 N
-q1gvt4ta-xd4mri,Physics,Gravitational field,True,calculated,"rule 1912, 37 kg",A body has a weight of 917.6 N where g = 24.8 m/s². Find its mass.,37 kg
-qyiwzz7-18d2p2f,Physics,Gravitational field,True,calculated,"rule 240, 120 N",Find the weight of a 12 kg body on Earth. (g = 10 m/s²),120 N
-q11oj4jc-1sfax6c,Physics,Gravitational field,True,calculated,"rule 1912, 21 kg",A body has a weight of 520.8 N where g = 24.8 m/s². Find its mass.,21 kg
-q1p75y1v-1jls5wv,Physics,Gravitational field,True,calculated,"rule 240, 830 N",Find the weight of a 83 kg body on Earth. (g = 10 m/s²),830 N
-qkjwt26-zxy3mq,Physics,Gravitational field,True,calculated,"rule 1912, 14 kg",A body has a weight of 137.2 N where g = 9.8 m/s². Find its mass.,14 kg
-q1jg225n-jntap7,Physics,Gravitational field,True,pending,,A body of mass 20 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,32 N
-q1143zix-1r2xu2p,Physics,Gravitational field,True,pending,,"A planet has 9 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",9/4g
-q1yku1h0-10a3y84,Physics,Gravitational field,True,calculated,"rule 240, 110 N",Find the weight of a 11 kg body on Earth. (g = 10 m/s²),110 N
-qh9ydie-hw86lu,Physics,Gravitational field,True,pending,,The mass of one of two attracting bodies is multiplied by 4. The gravitational force between them becomes ___.,4 times
-qmuux4-yoxitm,Physics,Gravitational field,True,calculated,"rule 1912, 8 kg",A body has a weight of 29.6 N where g = 3.7 m/s². Find its mass.,8 kg
-qtuvapj-1rgobxf,Physics,Gravitational field,True,calculated,"rule 240, 250 N",Find the weight of a 25 kg body on Earth. (g = 10 m/s²),250 N
-qq9vkh0-7k0518,Physics,Gravitational field,True,pending,,A body of mass 25 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,40 N
-qwk3ryq-1yyvk5e,Physics,Gravitational field,True,calculated,"rule 240, 350 N",Find the weight of a 35 kg body on Earth. (g = 10 m/s²),350 N
-q1gceqw6-qp9i4i,Physics,Gravitational field,True,calculated,"rule 240, 240 N",Find the weight of a 24 kg body on Earth. (g = 10 m/s²),240 N
-qikvx48-1qlb2a6,Physics,Gravitational field,True,calculated,"rule 1912, 32 kg",A body has a weight of 313.6 N where g = 9.8 m/s². Find its mass.,32 kg
-q1yk97vy-1rjw6gy,Physics,Gravitational field,True,calculated,"rule 240, 170 N",Find the weight of a 17 kg body on Earth. (g = 10 m/s²),170 N
-qwtug-6cncyo,Physics,Gravitational field,True,calculated,"rule 1912, 17 kg",A body has a weight of 27.2 N where g = 1.6 m/s². Find its mass.,17 kg
-q18d5jn1-1883z5x,Physics,Gravitational field,True,calculated,"rule 1912, 16 kg",A body has a weight of 25.6 N where g = 1.6 m/s². Find its mass.,16 kg
-qotgmzc-1hoiwm4,Physics,Gravitational field,True,calculated,"rule 240, 600 N",Find the weight of a 60 kg body on Earth. (g = 10 m/s²),600 N
-qj686ag-10antv8,Physics,Gravitational field,True,calculated,"rule 1912, 4 kg",A body has a weight of 40 N where g = 10 m/s². Find its mass.,4 kg
-q7x5qhf-p4nppj,Physics,Gravitational field,True,calculated,"rule 240, 210 N",Find the weight of a 21 kg body on Earth. (g = 10 m/s²),210 N
-q164qg3i-179a912,Physics,Gravitational field,True,calculated,"rule 1912, 8 kg",A body has a weight of 198.4 N where g = 24.8 m/s². Find its mass.,8 kg
-q5ll1j7-643rfr,Physics,Gravitational field,True,calculated,"rule 240, 30 N",Find the weight of a 3 kg body on Earth. (g = 10 m/s²),30 N
-q1a3p078-18nf948,Physics,Gravitational field,True,calculated,"rule 1912, 9 kg",A body has a weight of 88.2 N where g = 9.8 m/s². Find its mass.,9 kg
-q7wov5-rf57ct,Physics,Gravitational field,True,calculated,"rule 240, 700 N",Find the weight of a 70 kg body on Earth. (g = 10 m/s²),700 N
-qnx9xnd-1kc8avr,Physics,Gravitational field,True,calculated,"rule 1912, 5 kg",A body has a weight of 8 N where g = 1.6 m/s². Find its mass.,5 kg
-qs8vp1q-1fhpq9y,Physics,Gravitational field,True,calculated,"rule 240, 750 N",Find the weight of a 75 kg body on Earth. (g = 10 m/s²),750 N
-qgq5r2f-t9bavd,Physics,Gravitational field,True,pending,,A body of mass 10 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,16 N
-q1ecnor3-allphz,Physics,Gravitational field,True,calculated,"rule 1912, 25 kg",A body has a weight of 250 N where g = 10 m/s². Find its mass.,25 kg
-q15vlof6-1muzmtu,Physics,Gravitational field,True,calculated,"rule 240, 800 N",Find the weight of a 80 kg body on Earth. (g = 10 m/s²),800 N
-q1cfps31-tpqft1,Physics,Gravitational field,True,calculated,"rule 1912, 34 kg",A body has a weight of 54.4 N where g = 1.6 m/s². Find its mass.,34 kg
-q19bh7sp-fnj9bv,Physics,Gravitational field,True,calculated,"rule 1912, 7 kg",A body has a weight of 173.6 N where g = 24.8 m/s². Find its mass.,7 kg
-q1u0pdvc-4l4kw4,Physics,Gravitational field,True,calculated,"rule 240, 660 N",Find the weight of a 66 kg body on Earth. (g = 10 m/s²),660 N
-q1fu7wim-1cejf1u,Physics,Gravitational field,True,calculated,"rule 1912, 26 kg",A body has a weight of 644.8 N where g = 24.8 m/s². Find its mass.,26 kg
-q1abx88o-7vn7dy,Physics,Gravitational field,True,calculated,"rule 240, 20 N",Find the weight of a 2 kg body on Earth. (g = 10 m/s²),20 N
-qxwbl0g-3j9tx0,Physics,Gravitational field,True,pending,,"A planet has 2 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",1/2g
-qxriz7t-15cjehx,Physics,Gravitational field,True,calculated,"rule 240, 670 N",Find the weight of a 67 kg body on Earth. (g = 10 m/s²),670 N
-q1qawzbf-1crh9x9,Physics,Gravitational field,True,pending,,"A planet has 4 times the mass and 4 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",1/4g
+q4hff5w-148b60w,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 62 kg body on Earth. (g = 10 m/s²),620 N
+qcp5tck-1gyuys6,Physics,Gravitational field,True,calculated,P05-O06.1,A body of mass 50 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,80 N
+q1mdrao-1syabyw,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 2 times the mass and 3 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",2/9g
+q5cssd0-16qt9m0,Physics,Gravitational field,True,calculated,P05-O02.1,The distance between two masses is multiplied by 3. The gravitational force between them becomes ___ of its original value.,1/9
+q1d7s9ap-1lxond7,Physics,Gravitational field,True,calculated,P05-O02.1,The mass of one of two attracting bodies is multiplied by 3. The gravitational force between them becomes ___.,3 times
+q1p9lc3i-1yb0h7k,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 40 N where g = 1.6 m/s². Find its mass.,25 kg
+qgmlq81-17zjli9,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 14 kg body on Earth. (g = 10 m/s²),140 N
+qw4flp8-1goe59q,Physics,Gravitational field,True,calculated,P05-O06.1,A body of mass 15 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,24 N
+q15ekrk5-1kkehbj,Physics,Gravitational field,True,calculated,P05-O02.1,The distance between two masses is multiplied by 4. The gravitational force between them becomes ___ of its original value.,1/16
+qifhtwg-eycr78,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 310 N where g = 10 m/s². Find its mass.,31 kg
+qhi2gi7-18u4fdv,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 34 kg body on Earth. (g = 10 m/s²),340 N
+q15y72hu-1x8jm82,Physics,Gravitational field,True,calculated,P05-O06.1,A body of mass 5 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,8 N
+q1bd3cfp-jwn07b,Physics,Gravitational field,True,calculated,P05-O02.1,The mass of one of two attracting bodies is multiplied by 2. The gravitational force between them becomes ___.,2 times
+q105l845-1xdrut7,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 180 N where g = 10 m/s². Find its mass.,18 kg
+qsy2dle-t00k2o,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 4 kg body on Earth. (g = 10 m/s²),40 N
+q170slxh-1fmwt7j,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 9 times the mass and 4 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",9/16g
+q3qw61q-1jtrfce,Physics,Gravitational field,True,calculated,P05-O02.1,The distance between two masses is multiplied by 5. The gravitational force between them becomes ___ of its original value.,1/25
+qj4l3ge-wi22gm,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 150 N where g = 10 m/s². Find its mass.,15 kg
+qzb3skw-nz4qys,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 33 kg body on Earth. (g = 10 m/s²),330 N
+qgog189-uxa4p5,Physics,Gravitational field,True,calculated,P05-O02.1,The distance between two masses is multiplied by 2. The gravitational force between them becomes ___ of its original value.,1/4
+qi8wbny-17z7tnq,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 44.8 N where g = 1.6 m/s². Find its mass.,28 kg
+qv4a1sx-z7ej35,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 72 kg body on Earth. (g = 10 m/s²),720 N
+q1gvt4ta-xd4mri,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 917.6 N where g = 24.8 m/s². Find its mass.,37 kg
+qyiwzz7-18d2p2f,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 12 kg body on Earth. (g = 10 m/s²),120 N
+q11oj4jc-1sfax6c,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 520.8 N where g = 24.8 m/s². Find its mass.,21 kg
+q1p75y1v-1jls5wv,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 83 kg body on Earth. (g = 10 m/s²),830 N
+qkjwt26-zxy3mq,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 137.2 N where g = 9.8 m/s². Find its mass.,14 kg
+q1jg225n-jntap7,Physics,Gravitational field,True,calculated,P05-O06.1,A body of mass 20 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,32 N
+q1143zix-1r2xu2p,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 9 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",9/4g
+q1yku1h0-10a3y84,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 11 kg body on Earth. (g = 10 m/s²),110 N
+qh9ydie-hw86lu,Physics,Gravitational field,True,calculated,P05-O02.1,The mass of one of two attracting bodies is multiplied by 4. The gravitational force between them becomes ___.,4 times
+qmuux4-yoxitm,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 29.6 N where g = 3.7 m/s². Find its mass.,8 kg
+qtuvapj-1rgobxf,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 25 kg body on Earth. (g = 10 m/s²),250 N
+qq9vkh0-7k0518,Physics,Gravitational field,True,calculated,P05-O06.1,A body of mass 25 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,40 N
+qwk3ryq-1yyvk5e,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 35 kg body on Earth. (g = 10 m/s²),350 N
+q1gceqw6-qp9i4i,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 24 kg body on Earth. (g = 10 m/s²),240 N
+qikvx48-1qlb2a6,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 313.6 N where g = 9.8 m/s². Find its mass.,32 kg
+q1yk97vy-1rjw6gy,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 17 kg body on Earth. (g = 10 m/s²),170 N
+qwtug-6cncyo,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 27.2 N where g = 1.6 m/s². Find its mass.,17 kg
+q18d5jn1-1883z5x,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 25.6 N where g = 1.6 m/s². Find its mass.,16 kg
+qotgmzc-1hoiwm4,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 60 kg body on Earth. (g = 10 m/s²),600 N
+qj686ag-10antv8,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 40 N where g = 10 m/s². Find its mass.,4 kg
+q7x5qhf-p4nppj,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 21 kg body on Earth. (g = 10 m/s²),210 N
+q164qg3i-179a912,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 198.4 N where g = 24.8 m/s². Find its mass.,8 kg
+q5ll1j7-643rfr,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 3 kg body on Earth. (g = 10 m/s²),30 N
+q1a3p078-18nf948,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 88.2 N where g = 9.8 m/s². Find its mass.,9 kg
+q7wov5-rf57ct,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 70 kg body on Earth. (g = 10 m/s²),700 N
+qnx9xnd-1kc8avr,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 8 N where g = 1.6 m/s². Find its mass.,5 kg
+qs8vp1q-1fhpq9y,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 75 kg body on Earth. (g = 10 m/s²),750 N
+qgq5r2f-t9bavd,Physics,Gravitational field,True,calculated,P05-O06.1,A body of mass 10 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,16 N
+q1ecnor3-allphz,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 250 N where g = 10 m/s². Find its mass.,25 kg
+q15vlof6-1muzmtu,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 80 kg body on Earth. (g = 10 m/s²),800 N
+q1cfps31-tpqft1,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 54.4 N where g = 1.6 m/s². Find its mass.,34 kg
+q19bh7sp-fnj9bv,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 173.6 N where g = 24.8 m/s². Find its mass.,7 kg
+q1u0pdvc-4l4kw4,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 66 kg body on Earth. (g = 10 m/s²),660 N
+q1fu7wim-1cejf1u,Physics,Gravitational field,True,calculated,P05-O06.1,A body has a weight of 644.8 N where g = 24.8 m/s². Find its mass.,26 kg
+q1abx88o-7vn7dy,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 2 kg body on Earth. (g = 10 m/s²),20 N
+qxwbl0g-3j9tx0,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 2 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",1/2g
+qxriz7t-15cjehx,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 67 kg body on Earth. (g = 10 m/s²),670 N
+q1qawzbf-1crh9x9,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 4 times the mass and 4 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",1/4g
 q1z0mnwk-106o98e,Physics,Equilibrium of forces,True,calculated,"rule 1967, 72 N",A uniform metre rule is pivoted at the 50 cm mark. A 45 N weight is at a distance of 40 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,72 N
 q1m2g5sm-13p6oy8,Physics,Equilibrium of forces,True,calculated,"rule 1968, 18 N m",Find the moment of a 4 N force about a point 4.5 m from its line of action.,18 N m
 qdti497-faajcj,Physics,Equilibrium of forces,True,calculated,"rule 1969, 10 N m","A couple consists of two forces of 20 N, 0.5 m apart. Find the moment of the couple.",10 N m
@@ -4484,66 +4484,66 @@ q1ba0rhj-12iy22f,Chemistry,Electrolysis and electrochemical cells,True,pending,,
 qbqx1ey-bw678e,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Al³⁺/Al) = −1.66 V and E° (Pb²⁺/Pb) = −0.13 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",1.53 V
 q11zt2x0-1u4rahw,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Ag deposited when a current of 10 A flows for 3860 s through a solution of its ions. (Ag = 108; 1 F = 96,500 C; charge on the ion = 1+)",43.2 g
 q1hxyqy-1svygds,Chemistry,Electrolysis and electrochemical cells,True,pending,,"How long must a current of 1 A flow to deposit 0.1 mol of Ag from a solution of Ag⁺ ions? (1 F = 96,500 C)",9650 s
-q2i461m-o82ups,Chemistry,Energy changes,True,pending,,The temperature of 50 g of water rises by 5 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),1050 J
-q1osgtkf-hwq91h,Chemistry,Energy changes,True,calculated,"rule 4493, -56 kJ/mol",The combustion of 0.1 mol of a fuel releases 5600 J of heat. Calculate ΔH per mole in kJ.,−56 kJ/mol
-q1qnrh8d-tveyjl,Chemistry,Energy changes,True,calculated,"rule 4494, -95 kJ/mol",For a reaction ΔH = −80 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 300 K.,−95 kJ/mol
-q2kwhbp-14xgvmz,Chemistry,Energy changes,True,pending,,"Calculate the enthalpy change for C₂H₄ + H₂ → C₂H₆ (ΔHf: C₂H₄ = +52, C₂H₆ = −85 kJ/mol).",−137 kJ/mol
-q16oz07t-5v123l,Chemistry,Energy changes,True,pending,,"Use the bond energies (kJ/mol): C–H = 413, O=O = 498, C=O = 799, O–H = 463 to calculate ΔH for CH₄ + 2O₂ → CO₂ + 2H₂O.",−802 kJ/mol
-qxutm5z-j64avv,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = −100 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",−130 kJ
-q9u11ek-1hun74s,Chemistry,Energy changes,True,pending,,A reaction is spontaneous when ΔG is ___.,negative
-q1iso41y-10dk1n0,Chemistry,Energy changes,True,pending,,The entropy of a system increases when ___.,a solid melts
-qmta2mg-1aik4u0,Chemistry,Energy changes,True,pending,,A negative ΔH means the reaction ___.,releases heat to the surroundings
-qsvrcpu-v9p8k2,Chemistry,Energy changes,True,pending,,The temperature of 100 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),4200 J
-qofzvye-1pp6jtg,Chemistry,Energy changes,True,calculated,"rule 4493, -22.4 kJ/mol",The combustion of 0.25 mol of a fuel releases 5600 J of heat. Calculate ΔH per mole in kJ.,−22.4 kJ/mol
-qdrg1ov-168f2rl,Chemistry,Energy changes,True,calculated,"rule 4494, -40 kJ/mol",For a reaction ΔH = −120 kJ/mol and ΔS = −200 J/mol/K. Calculate ΔG at 400 K.,−40 kJ/mol
-qt1x8in-v33t13,Chemistry,Energy changes,True,pending,,"Calculate the enthalpy change for CH₄ + 2O₂ → CO₂ + 2H₂O (ΔHf: CH₄ = −75, CO₂ = −394, H₂O = −286 kJ/mol).",−891 kJ/mol
-qogx8ia-dqzqoc,Chemistry,Energy changes,True,pending,,"Use the bond energies (kJ/mol): N≡N = 945, H–H = 436, N–H = 391 to calculate ΔH for N₂ + 3H₂ → 2NH₃.",−93 kJ/mol
-q4er2j4-5qua0o,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 20 kJ and B → C, ΔH = 120 kJ, find ΔH for A → C.",140 kJ
-q1sepeya-1870ce4,Chemistry,Energy changes,True,calculated,"rule 4493, -70 kJ/mol",The combustion of 0.2 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.,−70 kJ/mol
-q1uejwoa-fjaxkm,Chemistry,Energy changes,True,calculated,"rule 4494, -60 kJ/mol",For a reaction ΔH = −120 kJ/mol and ΔS = −200 J/mol/K. Calculate ΔG at 300 K.,−60 kJ/mol
-q6ivu7t-uevur1,Chemistry,Energy changes,True,pending,,"Calculate the enthalpy change for CaCO₃ → CaO + CO₂ (ΔHf: CaCO₃ = −1207, CaO = −635, CO₂ = −394 kJ/mol).",178 kJ/mol
-qi5nic3-obuxg1,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 20 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−60 kJ
-qebuk8q-pqjy06,Chemistry,Energy changes,True,pending,,The temperature of 50 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),2100 J
-qmofutc-1z0v0e8,Chemistry,Energy changes,True,calculated,"rule 4493, -14 kJ/mol",The combustion of 0.2 mol of a fuel releases 2800 J of heat. Calculate ΔH per mole in kJ.,−14 kJ/mol
-q1o81wf3-t9lfjt,Chemistry,Energy changes,True,calculated,"rule 4494, -35 kJ/mol",For a reaction ΔH = 40 kJ/mol and ΔS = 150 J/mol/K. Calculate ΔG at 500 K.,−35 kJ/mol
-q1wbwco1-1ccl6vh,Chemistry,Energy changes,True,calculated,"rule 4493, -56 kJ/mol",The combustion of 0.25 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.,−56 kJ/mol
-q1p89lyr-wtvj4z,Chemistry,Energy changes,True,calculated,"rule 4494, -60 kJ/mol",For a reaction ΔH = −50 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,−60 kJ/mol
-q1l9tamo-t67ynq,Chemistry,Energy changes,True,pending,,Calculate the enthalpy change for N₂ + 3H₂ → 2NH₃ (ΔHf: NH₃ = −46 kJ/mol).,−92 kJ/mol
-q1o8c0hb-1fq5dcl,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 60 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−20 kJ
-q1f00w65-1vi1y23,Chemistry,Energy changes,True,pending,,The temperature of 200 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),3360 J
-q1ez9yeh-18p61bx,Chemistry,Energy changes,True,calculated,"rule 4493, -100 kJ/mol",The combustion of 0.05 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−100 kJ/mol
-q16sr71r-ou283l,Chemistry,Energy changes,True,calculated,"rule 4494, 30 kJ/mol",For a reaction ΔH = 40 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,30 kJ/mol
-q1bs63vr-16vnsr3,Chemistry,Energy changes,True,pending,,"Use the bond energies (kJ/mol): H–H = 436, Cl–Cl = 243, H–Cl = 432 to calculate ΔH for H₂ + Cl₂ → 2HCl.",−185 kJ/mol
-q1y6jgcz-lmg1sp,Chemistry,Energy changes,True,pending,,The temperature of 100 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),1680 J
-qj0smdl-fpphyd,Chemistry,Energy changes,True,calculated,"rule 4494, -125 kJ/mol",For a reaction ΔH = −80 kJ/mol and ΔS = 150 J/mol/K. Calculate ΔG at 300 K.,−125 kJ/mol
-qz90vmi-ofxu9a,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = −100 kJ and B → C, ΔH = 40 kJ, find ΔH for A → C.",−60 kJ
-qpkj1xq-gohdem,Chemistry,Energy changes,True,calculated,"rule 4493, -200 kJ/mol",The combustion of 0.05 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.,−200 kJ/mol
-qdy38wm-13r19wk,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = −50 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−130 kJ
-qtq0xx-12j9sll,Chemistry,Energy changes,True,calculated,"rule 4493, -100 kJ/mol",The combustion of 0.1 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.,−100 kJ/mol
-q1iwrt92-1ejujaq,Chemistry,Energy changes,True,calculated,"rule 4494, 50 kJ/mol",For a reaction ΔH = 60 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,50 kJ/mol
-qlg90g4-ampn4g,Chemistry,Energy changes,True,pending,,The temperature of 250 g of water rises by 2 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),2100 J
-q1602avn-1neqvtz,Chemistry,Energy changes,True,calculated,"rule 4494, -170 kJ/mol",For a reaction ΔH = −200 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K.,−170 kJ/mol
-q1e1e9kb-ocnay3,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 60 kJ and B → C, ΔH = 40 kJ, find ΔH for A → C.",100 kJ
-q14fltn2-jfc6rg,Chemistry,Energy changes,True,calculated,"rule 4493, -25 kJ/mol",The combustion of 0.2 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−25 kJ/mol
-q1hxrkg5-1qw0g8v,Chemistry,Energy changes,True,calculated,"rule 4494, -210 kJ/mol",For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,−210 kJ/mol
-q1bf4sqw-1wpgnow,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = −100 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−180 kJ
-qk9zefr-hjkd6b,Chemistry,Energy changes,True,pending,,The temperature of 250 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),4200 J
-qhil38m-xsp192,Chemistry,Energy changes,True,calculated,"rule 4493, -280 kJ/mol",The combustion of 0.05 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.,−280 kJ/mol
-qdj2gqb-oe3nbn,Chemistry,Energy changes,True,calculated,"rule 4494, -170 kJ/mol",For a reaction ΔH = −120 kJ/mol and ΔS = 100 J/mol/K. Calculate ΔG at 500 K.,−170 kJ/mol
-qair2wc-8b9fzy,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 60 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",30 kJ
-q13uneuv-1cgsg93,Chemistry,Energy changes,True,pending,,The temperature of 200 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),8400 J
-q11f8ovg-oyshvu,Chemistry,Energy changes,True,calculated,"rule 4493, -40 kJ/mol",The combustion of 0.25 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.,−40 kJ/mol
-qaetkh6-yywce,Chemistry,Energy changes,True,calculated,"rule 4494, -220 kJ/mol",For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 400 K.,−220 kJ/mol
-q1x8f0fc-fs6vtc,Chemistry,Energy changes,True,pending,,The temperature of 50 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),840 J
-q7rv0l7-28ziu3,Chemistry,Energy changes,True,calculated,"rule 4494, -160 kJ/mol",For a reaction ΔH = −120 kJ/mol and ΔS = 100 J/mol/K. Calculate ΔG at 400 K.,−160 kJ/mol
-quyuofh-h5u2xv,Chemistry,Energy changes,True,pending,,The temperature of 100 g of water rises by 5 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),2100 J
-q155wy7y-1o0hccw,Chemistry,Energy changes,True,calculated,"rule 4494, -135 kJ/mol",For a reaction ΔH = −120 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 300 K.,−135 kJ/mol
-qxc1atg-11uo3as,Chemistry,Energy changes,True,calculated,"rule 4494, -225 kJ/mol",For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 500 K.,−225 kJ/mol
-q1lxwoei-1tuoj12,Chemistry,Energy changes,True,pending,,The temperature of 200 g of water rises by 2 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),1680 J
-q1nfmk6m-10fibd8,Chemistry,Energy changes,True,calculated,"rule 4494, 40 kJ/mol",For a reaction ΔH = 60 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 400 K.,40 kJ/mol
-q1ep32tw-1lyuii,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = 20 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",−10 kJ
-qv9vdvu-12jfte4,Chemistry,Energy changes,True,calculated,"rule 4493, -20 kJ/mol",The combustion of 0.25 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−20 kJ/mol
-q1crx5xh-if7qnt,Chemistry,Energy changes,True,pending,,"Given A → B, ΔH = −100 kJ and B → C, ΔH = 120 kJ, find ΔH for A → C.",20 kJ
+q2i461m-o82ups,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 50 g of water rises by 5 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),1050 J
+q1osgtkf-hwq91h,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.1 mol of a fuel releases 5600 J of heat. Calculate ΔH per mole in kJ.,−56 kJ/mol
+q1qnrh8d-tveyjl,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −80 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 300 K.,−95 kJ/mol
+q2kwhbp-14xgvmz,Chemistry,Energy changes,True,calculated,C12-O01.2,"Calculate the enthalpy change for C₂H₄ + H₂ → C₂H₆ (ΔHf: C₂H₄ = +52, C₂H₆ = −85 kJ/mol).",−137 kJ/mol
+q16oz07t-5v123l,Chemistry,Energy changes,True,calculated,C12-O01.2,"Use the bond energies (kJ/mol): C–H = 413, O=O = 498, C=O = 799, O–H = 463 to calculate ΔH for CH₄ + 2O₂ → CO₂ + 2H₂O.",−802 kJ/mol
+qxutm5z-j64avv,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = −100 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",−130 kJ
+q9u11ek-1hun74s,Chemistry,Energy changes,True,chemistry desk review,C12-O04.1,A reaction is spontaneous when ΔG is ___.,negative
+q1iso41y-10dk1n0,Chemistry,Energy changes,True,chemistry desk review,C12-O03.1,The entropy of a system increases when ___.,a solid melts
+qmta2mg-1aik4u0,Chemistry,Energy changes,True,chemistry desk review,C12-O01.1,A negative ΔH means the reaction ___.,releases heat to the surroundings
+qsvrcpu-v9p8k2,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 100 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),4200 J
+qofzvye-1pp6jtg,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.25 mol of a fuel releases 5600 J of heat. Calculate ΔH per mole in kJ.,−22.4 kJ/mol
+qdrg1ov-168f2rl,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −120 kJ/mol and ΔS = −200 J/mol/K. Calculate ΔG at 400 K.,−40 kJ/mol
+qt1x8in-v33t13,Chemistry,Energy changes,True,calculated,C12-O01.2,"Calculate the enthalpy change for CH₄ + 2O₂ → CO₂ + 2H₂O (ΔHf: CH₄ = −75, CO₂ = −394, H₂O = −286 kJ/mol).",−891 kJ/mol
+qogx8ia-dqzqoc,Chemistry,Energy changes,True,calculated,C12-O01.2,"Use the bond energies (kJ/mol): N≡N = 945, H–H = 436, N–H = 391 to calculate ΔH for N₂ + 3H₂ → 2NH₃.",−93 kJ/mol
+q4er2j4-5qua0o,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = 20 kJ and B → C, ΔH = 120 kJ, find ΔH for A → C.",140 kJ
+q1sepeya-1870ce4,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.2 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.,−70 kJ/mol
+q1uejwoa-fjaxkm,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −120 kJ/mol and ΔS = −200 J/mol/K. Calculate ΔG at 300 K.,−60 kJ/mol
+q6ivu7t-uevur1,Chemistry,Energy changes,True,calculated,C12-O01.2,"Calculate the enthalpy change for CaCO₃ → CaO + CO₂ (ΔHf: CaCO₃ = −1207, CaO = −635, CO₂ = −394 kJ/mol).",178 kJ/mol
+qi5nic3-obuxg1,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = 20 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−60 kJ
+qebuk8q-pqjy06,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 50 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),2100 J
+qmofutc-1z0v0e8,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.2 mol of a fuel releases 2800 J of heat. Calculate ΔH per mole in kJ.,−14 kJ/mol
+q1o81wf3-t9lfjt,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = 40 kJ/mol and ΔS = 150 J/mol/K. Calculate ΔG at 500 K.,−35 kJ/mol
+q1wbwco1-1ccl6vh,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.25 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.,−56 kJ/mol
+q1p89lyr-wtvj4z,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −50 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,−60 kJ/mol
+q1l9tamo-t67ynq,Chemistry,Energy changes,True,calculated,C12-O01.2,Calculate the enthalpy change for N₂ + 3H₂ → 2NH₃ (ΔHf: NH₃ = −46 kJ/mol).,−92 kJ/mol
+q1o8c0hb-1fq5dcl,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = 60 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−20 kJ
+q1f00w65-1vi1y23,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 200 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),3360 J
+q1ez9yeh-18p61bx,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.05 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−100 kJ/mol
+q16sr71r-ou283l,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = 40 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,30 kJ/mol
+q1bs63vr-16vnsr3,Chemistry,Energy changes,True,calculated,C12-O01.2,"Use the bond energies (kJ/mol): H–H = 436, Cl–Cl = 243, H–Cl = 432 to calculate ΔH for H₂ + Cl₂ → 2HCl.",−185 kJ/mol
+q1y6jgcz-lmg1sp,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 100 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),1680 J
+qj0smdl-fpphyd,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −80 kJ/mol and ΔS = 150 J/mol/K. Calculate ΔG at 300 K.,−125 kJ/mol
+qz90vmi-ofxu9a,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = −100 kJ and B → C, ΔH = 40 kJ, find ΔH for A → C.",−60 kJ
+qpkj1xq-gohdem,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.05 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.,−200 kJ/mol
+qdy38wm-13r19wk,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = −50 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−130 kJ
+qtq0xx-12j9sll,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.1 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.,−100 kJ/mol
+q1iwrt92-1ejujaq,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = 60 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,50 kJ/mol
+qlg90g4-ampn4g,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 250 g of water rises by 2 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),2100 J
+q1602avn-1neqvtz,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −200 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K.,−170 kJ/mol
+q1e1e9kb-ocnay3,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = 60 kJ and B → C, ΔH = 40 kJ, find ΔH for A → C.",100 kJ
+q14fltn2-jfc6rg,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.2 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−25 kJ/mol
+q1hxrkg5-1qw0g8v,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 200 K.,−210 kJ/mol
+q1bf4sqw-1wpgnow,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = −100 kJ and B → C, ΔH = −80 kJ, find ΔH for A → C.",−180 kJ
+qk9zefr-hjkd6b,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 250 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),4200 J
+qhil38m-xsp192,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.05 mol of a fuel releases 14000 J of heat. Calculate ΔH per mole in kJ.,−280 kJ/mol
+qdj2gqb-oe3nbn,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −120 kJ/mol and ΔS = 100 J/mol/K. Calculate ΔG at 500 K.,−170 kJ/mol
+qair2wc-8b9fzy,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = 60 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",30 kJ
+q13uneuv-1cgsg93,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 200 g of water rises by 10 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),8400 J
+q11f8ovg-oyshvu,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.25 mol of a fuel releases 10000 J of heat. Calculate ΔH per mole in kJ.,−40 kJ/mol
+qaetkh6-yywce,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 400 K.,−220 kJ/mol
+q1x8f0fc-fs6vtc,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 50 g of water rises by 4 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),840 J
+q7rv0l7-28ziu3,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −120 kJ/mol and ΔS = 100 J/mol/K. Calculate ΔG at 400 K.,−160 kJ/mol
+quyuofh-h5u2xv,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 100 g of water rises by 5 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),2100 J
+q155wy7y-1o0hccw,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −120 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 300 K.,−135 kJ/mol
+qxc1atg-11uo3as,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = −200 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 500 K.,−225 kJ/mol
+q1lxwoei-1tuoj12,Chemistry,Energy changes,True,calculated,C12-O01.2,The temperature of 200 g of water rises by 2 °C when a reaction occurs in it. Calculate the heat absorbed by the water. (specific heat capacity = 4.2 J g⁻¹ °C⁻¹),1680 J
+q1nfmk6m-10fibd8,Chemistry,Energy changes,True,calculated,C12-O06.1,For a reaction ΔH = 60 kJ/mol and ΔS = 50 J/mol/K. Calculate ΔG at 400 K.,40 kJ/mol
+q1ep32tw-1lyuii,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = 20 kJ and B → C, ΔH = −30 kJ, find ΔH for A → C.",−10 kJ
+qv9vdvu-12jfte4,Chemistry,Energy changes,True,calculated,C12-O01.2,The combustion of 0.25 mol of a fuel releases 5000 J of heat. Calculate ΔH per mole in kJ.,−20 kJ/mol
+q1crx5xh-if7qnt,Chemistry,Energy changes,True,calculated,C12-O01.2,"Given A → B, ΔH = −100 kJ and B → C, ΔH = 120 kJ, find ΔH for A → C.",20 kJ
 q1u5vj82-1yngrf0,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.1,The concentration of a reactant falls by 0.5 mol/dm³ in 50 s. Find the average rate of disappearance of this reactant.,0.01 mol/dm³/s
 q13jo44w-113vyk4,Chemistry,Rates of chemical reaction,True,calculated,C13-O02.2,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 25 °C, what is the rate at 65 °C?",32 units
 q135v4md-x3mxr3,Chemistry,Rates of chemical reaction,True,calculated,C13-O08.2,"A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?",30 s
@@ -5739,26 +5739,26 @@ q1jcyuqa-141l1aw,Mathematics,Sets and Venn diagrams,True,mathematics desk review
 q7xsxp6-wgvrnq,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.2,"If A={1,2,3} and B={3,4}, what is A∪(A∩B)?","{1,2,3}"
 q15lo9ec-q3uts4,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.3,"In a universal set of 60 elements, n(A)=30, n(B)=28, n(C)=25; the pairwise intersections are 12, 10 and 9, and n(A∩B∩C)=4. How many are in none of the sets?",4
 qii3n7x-1n423tb,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.4,"If n(C)=25, n(A∩C)=10, n(B∩C)=9 and n(A∩B∩C)=4, how many elements belong to C only?",10
-qb3t130-12g8xwc,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + 2x − 5 is divided by (x − 1).,−2
-qs5ej8r-qkeud9,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² − 9.,(x − 3)(x + 3)
-q1ltcgcw-1azexve,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Make a the subject of v = u + at.,a = (v − u)/t
-qyq80nr-3hq4p1,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"Given p(x)=x³−4x²+x+6, which is a factor?",x−2
-q2ga7x4-w5lni6,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Divide x³−2x²−5x+6 by x−1.,x²−x−6
-qioyfz8-y0rqva,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"When dividing x³−4x−4 by x−2, what is the remainder?",−4
-qquzyle-1n15z28,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"For p(x)=x³−2x²−5x+6, which list gives all its roots?","−2, 1, 3"
-q31t732-1cah87c,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"For f(x)=x³−3x²−9x+5, which are the x-coordinates of its stationary points?",−1 and 3
-qhopaxi-qj0dis,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"At x=−1 for f(x)=x³−3x²−9x+5, the stationary point is a:",Local maximum
-qd4x5v4-1ut6uta,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Simplify (2x²−3x+4)+(x²+5x−7).,3x²+2x−3
-qtuobv0-1btyhs4,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x+2)(x²−x+3).,x³+x²+x+6
-q4lku2g-vn7khq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Divide 2x³+x²−8x−4 by 2x+1.,x²−4
-q1tmntez-i44135,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"For (x²−9)/(x−3), which statement is correct?",It is undefined at x=3
-q1ghun5y-13js61o,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when 2x³−3x+1 is divided by x−2.,11
-qivnds0-6xdtp6,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x³−6x²+11x−6 completely.,(x−1)(x−2)(x−3)
-q19pwhgb-1ehewc9,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x³+2x²−9x−18 by grouping.,(x+2)(x−3)(x+3)
-q4afdi5-xnkddd,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"Solve simultaneously y=2x+1 and x²+y²=29, choosing the solution with positive x.","x=2, y=5"
-q3xz9ar-19jkfo5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"For f(x)=x³−3x, which is the local maximum point?","(−1,2)"
-q84ektr-1ah5ixj,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Make a the subject of s=ut+½at².,a=2(s−ut)/t²
-q1yrf8rn-bujj3d,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"For f(x)=x³−3x, what is the y-coordinate of its local minimum?",−2
+qb3t130-12g8xwc,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,calculated,M05-O02.1,Find the remainder when x³ + 2x − 5 is divided by (x − 1).,−2
+qs5ej8r-qkeud9,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O04.1,Factorise x² − 9.,(x − 3)(x + 3)
+q1ltcgcw-1azexve,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O01.1,Make a the subject of v = u + at.,a = (v − u)/t
+qyq80nr-3hq4p1,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O02.2,"Given p(x)=x³−4x²+x+6, which is a factor?",x−2
+q2ga7x4-w5lni6,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O03.2,Divide x³−2x²−5x+6 by x−1.,x²−x−6
+qioyfz8-y0rqva,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O02.1,"When dividing x³−4x−4 by x−2, what is the remainder?",−4
+qquzyle-1n15z28,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O02.2,"For p(x)=x³−2x²−5x+6, which list gives all its roots?","−2, 1, 3"
+q31t732-1cah87c,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O06.1,"For f(x)=x³−3x²−9x+5, which are the x-coordinates of its stationary points?",−1 and 3
+qhopaxi-qj0dis,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O06.1,"At x=−1 for f(x)=x³−3x²−9x+5, the stationary point is a:",Local maximum
+qd4x5v4-1ut6uta,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O03.1,Simplify (2x²−3x+4)+(x²+5x−7).,3x²+2x−3
+qtuobv0-1btyhs4,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O03.1,Expand (x+2)(x²−x+3).,x³+x²+x+6
+q4lku2g-vn7khq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O03.2,Divide 2x³+x²−8x−4 by 2x+1.,x²−4
+q1tmntez-i44135,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O03.3,"For (x²−9)/(x−3), which statement is correct?",It is undefined at x=3
+q1ghun5y-13js61o,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O02.1,Find the remainder when 2x³−3x+1 is divided by x−2.,11
+qivnds0-6xdtp6,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O04.1,Factorise x³−6x²+11x−6 completely.,(x−1)(x−2)(x−3)
+q19pwhgb-1ehewc9,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O04.1,Factorise x³+2x²−9x−18 by grouping.,(x+2)(x−3)(x+3)
+q4afdi5-xnkddd,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O05.1,"Solve simultaneously y=2x+1 and x²+y²=29, choosing the solution with positive x.","x=2, y=5"
+q3xz9ar-19jkfo5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O06.1,"For f(x)=x³−3x, which is the local maximum point?","(−1,2)"
+q84ektr-1ah5ixj,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O01.1,Make a the subject of s=ut+½at².,a=2(s−ut)/t²
+q1yrf8rn-bujj3d,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,mathematics desk review,M05-O06.1,"For f(x)=x³−3x, what is the y-coordinate of its local minimum?",−2
 q1p0n1ll-1i6phn9,Mathematics,Variation,True,calculated,M06-O01.3,y varies inversely as x. y = 4 when x = 6. Find y when x = 3.,8
 q606ud9-1aze8r3,Mathematics,Variation,True,calculated,M06-O01.2,y varies as √x and y = 6 when x = 4. Find y when x = 9.,9
 qvylnnq-1a23ux2,Mathematics,Variation,True,calculated,M06-O02.1,"If y ∝ x², x increases by 10%. y increases by ___.",21%
@@ -5956,13 +5956,13 @@ qn47dnh-uru9t1,Physics,Motion,True,physics desk review,P04-O21.2,A particle perf
 q1qgcsa8-qnjtrw,Physics,Motion,True,physics desk review,P04-O21.2,At what position in SHM is the magnitude of acceleration maximum?,At either extreme
 q1tvdcsp-fusybb,Physics,Motion,True,physics desk review,P04-O05.1,Which of the following is a field force?,Gravitational force
 qomgbmi-4pw3nu,Physics,Motion,True,physics desk review,P04-O09.2,"A velocity-time graph shows a body moving at 6 m/s for 4 s, then slowing uniformly to rest over the next 3 s. What total distance does it travel?",33 m
-qkpcu9t-1gtsjlt,Physics,Gravitational field,True,pending,,"If the distance between two masses doubles, the force becomes ___ of the original.",1/4
-q1ugus9k-xc4aso,Physics,Gravitational field,True,pending,,The escape velocity of a planet depends on ___.,its mass and radius
-q14ie1h7-1ev35al,Physics,Gravitational field,True,pending,,An object weighs 60 N where g=10 m/s². Its mass is ___.,6 kg
-qajyz3r-13m3xbz,Physics,Gravitational field,True,pending,,A planet has the same mass as Earth but twice Earth's radius. Its surface gravitational field strength is ___.,g/4
-qe7bapw-152z47w,Physics,Gravitational field,True,pending,,"At a height equal to Earth's radius above its surface, gravitational field strength is ___.",g/4
-q18s61l5-11n32e9,Physics,Gravitational field,True,pending,,The gravitational potential at distance r from a mass M is ___.,−GM/r
-q191olyj-4zi9l,Physics,Gravitational field,True,pending,,A gravitational field is conservative because the work done by gravity between two points ___.,is independent of the path
+qkpcu9t-1gtsjlt,Physics,Gravitational field,True,physics desk review,P05-O02.1,"If the distance between two masses doubles, the force becomes ___ of the original.",1/4
+q1ugus9k-xc4aso,Physics,Gravitational field,True,physics desk review,P05-O07.1,The escape velocity of a planet depends on ___.,its mass and radius
+q14ie1h7-1ev35al,Physics,Gravitational field,True,physics desk review,P05-O06.1,An object weighs 60 N where g=10 m/s². Its mass is ___.,6 kg
+qajyz3r-13m3xbz,Physics,Gravitational field,True,physics desk review,P05-O02.1,A planet has the same mass as Earth but twice Earth's radius. Its surface gravitational field strength is ___.,g/4
+qe7bapw-152z47w,Physics,Gravitational field,True,physics desk review,P05-O02.1,"At a height equal to Earth's radius above its surface, gravitational field strength is ___.",g/4
+q18s61l5-11n32e9,Physics,Gravitational field,True,physics desk review,P05-O04.1,The gravitational potential at distance r from a mass M is ___.,−GM/r
+q191olyj-4zi9l,Physics,Gravitational field,True,physics desk review,P05-O03.1,A gravitational field is conservative because the work done by gravity between two points ___.,is independent of the path
 qrorg93-srmz7t,Physics,Equilibrium of forces,True,pending,,A 20 N force acts 0.5 m from a pivot. Its moment is ___.,10 N m
 q24ehbs-1b8yoa0,Physics,Equilibrium of forces,True,pending,,A cone standing on its point is in ___ equilibrium.,unstable
 qz3izp0-bjtzei,Physics,Equilibrium of forces,True,pending,,Two perpendicular forces of 3 N and 4 N act at a point. Their resultant is ___.,5 N
@@ -6346,12 +6346,12 @@ qdr16t5-1a2dobh,Chemistry,Electrolysis and electrochemical cells,True,pending,,"
 q1e9068v-veifn5,Chemistry,Electrolysis and electrochemical cells,True,pending,,"During electrolysis of molten sodium chloride, what is discharged at the cathode?",Sodium
 q176h53a-h8kk0s,Chemistry,Electrolysis and electrochemical cells,True,pending,,"During electrolysis of concentrated aqueous sodium chloride with inert electrodes, the gas commonly produced at the anode is:",chlorine
 qhokxs-1ygn6c4,Chemistry,Electrolysis and electrochemical cells,True,pending,,How much charge passes when a current of 2 A flows for 5 minutes?,300 C
-q4801d6-1q041yy,Chemistry,Energy changes,True,pending,,An exothermic reaction has a ___ enthalpy change.,negative
-q1jbv1qj-izknnn,Chemistry,Energy changes,True,pending,,Which process requires energy?,breaking a chemical bond
-q1ss4cn1-gzgyqr,Chemistry,Energy changes,True,pending,,A reaction absorbs 80 kJ and releases 120 kJ. Its enthalpy change is ___.,−40 kJ
-qvvfz48-yaddfq,Chemistry,Energy changes,True,pending,,"For an exothermic reaction, the enthalpy change, ΔH, is:",negative
-q1yiutbx-1y06ndl,Chemistry,Energy changes,True,pending,,A reaction absorbs 50 kJ of heat from its surroundings. Its enthalpy change is:,+50 kJ
-qdn48ks-z4k5eu,Chemistry,Energy changes,True,pending,,Which statement about a catalyst is correct?,It lowers activation energy for forward and reverse reactions
+q4801d6-1q041yy,Chemistry,Energy changes,True,chemistry desk review,C12-O01.1,An exothermic reaction has a ___ enthalpy change.,negative
+q1jbv1qj-izknnn,Chemistry,Energy changes,True,chemistry desk review,C12-O01.2,Which process requires energy?,breaking a chemical bond
+q1ss4cn1-gzgyqr,Chemistry,Energy changes,True,chemistry desk review,C12-O01.2,A reaction absorbs 80 kJ and releases 120 kJ. Its enthalpy change is ___.,−40 kJ
+qvvfz48-yaddfq,Chemistry,Energy changes,True,chemistry desk review,C12-O01.1,"For an exothermic reaction, the enthalpy change, ΔH, is:",negative
+q1yiutbx-1y06ndl,Chemistry,Energy changes,True,chemistry desk review,C12-O01.1,A reaction absorbs 50 kJ of heat from its surroundings. Its enthalpy change is:,+50 kJ
+qdn48ks-z4k5eu,Chemistry,Energy changes,True,chemistry desk review,C12-O02.1,Which statement about a catalyst is correct?,It lowers activation energy for forward and reverse reactions
 q7gpq6f-1epia4f,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O09.1,Increasing temperature usually increases reaction rate because particles ___.,collide more frequently and with greater energy
 qlgkh6a-9jgax4,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst increases rate by ___.,lowering activation energy
 qc6anhr-p9y7xx,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O04.1,Which sample reacts fastest with the same acid concentration?,marble powder
@@ -6784,6 +6784,21 @@ qn96q0w-1p363tm,Chemistry,Chemical combination and the mole,True,"new, author ch
 q8msme4-120tjog,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O03.1,"A plot of oxygen mass (vertical) against metal mass passes through (0,0), (6,4) and (12,8) in grams. What oxygen mass corresponds to 21 g of metal?",14 g
 q1ga85u0-o45phq,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O03.1,"For 2CO + O₂ → 2CO₂, plot CO₂ volume against CO volume supplied to 3 dm³ of O₂ at fixed temperature and pressure. Where does the graph level off?",6 dm³
 q1jr4wwh-uu1sjl,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O04.3,"For N₂ + 3H₂ → 2NH₃, mix 2 mol N₂ with 3 mol H₂. After complete consumption of the limiting reagent, what remains besides ammonia?",1 mol N₂
+qcsr0ue-zit6j6,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,"new, author checked",M05-O04.2,"For positive k, x²−kx+49 is a perfect square. Find k.",14
+q1m0c23m-9ykz9s,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,"new, author checked",M05-O06.2,A plot of profit P against output x is a downward parabola cutting the x-axis at 20 and 80 units. Where is profit greatest?,50 units
+q1m72h6t-9yx1m5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,"new, author checked",M05-O03.1,Subtract (2x²−3x+1) from (3x²+x−4).,x²+4x−5
+q1m169wt-1kt233z,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,"new, author checked",M05-O01.1,Make x the subject of y=(2x+3)/(x−1). Which restriction applies to y?,y ≠ 2
+q1hj5vba-qzudma,Physics,Gravitational field,True,"new, author checked",P05-O01.1,Two spherical masses M and m have centres r apart and do not overlap. For spherically symmetric bodies the gravitational attraction is,GMm/r²
+q1vcd1p8-1lznn6a,Physics,Gravitational field,True,"new, author checked",P05-O02.2,Why does an astronaut feel weightless in a circular parking orbit?,Astronaut and craft fall together.
+q1joytbd-te4q5f,Physics,Gravitational field,True,"new, author checked",P05-O03.1,Which process dissipates more mechanical energy on a longer route between the same endpoints at fixed speed?,Work against constant sliding friction
+q7y7w1j-gfuuub,Physics,Gravitational field,True,"new, author checked",P05-O04.1,"With potential zero at infinity, what work per kilogram must an external agent supply to move slowly from R to 2R outside a spherical planet?",GM/(2R)
+qcygggb-kvgwsj,Physics,Gravitational field,True,"new, author checked",P05-O05.1,Why is effective gravity generally smaller at the equator than at the poles?,Earth bulges there and rotation reduces apparent weight.
+qq7fg78-1x9qeza,Physics,Gravitational field,True,"new, author checked",P05-O07.1,A small moon has surface g=2 m/s² and radius 10⁶ m. Estimate escape speed without drag or rotation.,2 km/s
+q12vk80w-1m9eze4,Chemistry,Energy changes,True,"new, author checked",C12-O01.1,One insulated cup cools as ammonium chloride dissolves. Another warms as solid sodium hydroxide dissolves. Which pair gives the respective signs of ΔH?,"+, −"
+q7gerjm-1aua0pi,Chemistry,Energy changes,True,"new, author checked",C12-O02.1,"On an enthalpy profile, reactants lie at 40, the peak at 130 and products at 10 kJ/mol. Find ΔH and reverse activation energy respectively.",−30 and 120
+qed735p-laxr3x,Chemistry,Energy changes,True,"new, author checked",C12-O03.2,Two different nonreacting ideal gases mix at the same temperature and pressure. What happens to entropy?,It increases as each species gains more accessible positions.
+qdtmqki-5kr832,Chemistry,Energy changes,True,"new, author checked",C12-O05.1,Assume ΔH° > 0 and ΔS° > 0 are constant. When is ΔG° negative?,Above ΔH°/ΔS°
+q1vl5itj-1iltf13,Chemistry,Energy changes,True,"new, author checked",C12-O04.1,"At fixed temperature and pressure, a reacting mixture is at equilibrium. Which statement must hold?",Actual reaction ΔG is zero.
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
