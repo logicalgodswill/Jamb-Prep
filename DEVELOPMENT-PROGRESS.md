@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Coordinate geometry after 25e3d81
+
+Hosted audit 51609611090 passed. Checked 60 generated items by reconstructing parameters and evaluating all four choices, plus 13 desk keys. Added five provisional applications. Section ratios and collinearity are extensions, not extra official objectives. Added four responsive inline graphs covering coordinate slopes, signed velocity area, limiting volumes and reaction pathways. Cold offline lesson loading and graph presence, all 6807 previous slots, 2000 mock selections, recovery from 25e3d81 and interrupted installation passed.
+
+74 groups, 4104 standalone keys plus 60 grouped. 262/594 detailed objectives locally supported, 545 mapped skills, 3388 calculated, 1542 desk, 375 author-only, 1587 pending. Next M15 including depression, negative angles, special compound angles and cosine graphs.
+
 ## M05, P05 and C12 after 57b275d
 
 Hosted audit 51608870713 passed. C04 was already covered so the Chemistry work advanced to energy changes. The 83 polynomial, 70 gravitational and 69 energy records include previously calculated rows. Net pending reduction is 151. Added 15 provisional applications and revised 158 generated solutions. In particular force scales with the actual multiplier, previously described as doubling even for tripling and quadrupling. Bond energy sums distinguish gas-phase estimates from formation data. The standard free energy change need not vanish at actual equilibrium.

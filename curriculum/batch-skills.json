@@ -948,5 +948,24 @@
   ],
   "C12-O06": [
     "04:compute free energy with consistent units"
+  ],
+  "M14-O01": [
+    "02:midpoint",
+    "02:gradient and vertical lines",
+    "02:extension to section ratios",
+    "02:extension to collinearity and area"
+  ],
+  "M14-O02": [
+    "03:straight-line distance"
+  ],
+  "M14-O03": [
+    "04:distinct parallel lines",
+    "04:perpendicular lines"
+  ],
+  "M14-O04": [
+    "05:two points",
+    "05:point and slope",
+    "05:intercepts",
+    "05:general equation"
   ]
 }

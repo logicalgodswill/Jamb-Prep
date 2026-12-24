@@ -533,3 +533,14 @@ C12-O03.2,C12-O03,6,C12-C03,6,mixing and hydration,local rubric met
 C12-O04.1,C12-O04,6,C12-C04,6,spontaneity and equilibrium,local rubric met
 C12-O05.1,C12-O05,6,C12-C04,6,balance enthalpy and entropy signs,local rubric met
 C12-O06.1,C12-O06,6,C12-C04,6,compute free energy with consistent units,local rubric met
+M14-O01.1,M14-O01,4,M14-C02,4,midpoint,local rubric met
+M14-O01.2,M14-O01,4,M14-C02,4,gradient and vertical lines,local rubric met
+M14-O01.3,M14-O01,4,M14-C02,4,extension to section ratios,local rubric met
+M14-O01.4,M14-O01,4,M14-C02,4,extension to collinearity and area,local rubric met
+M14-O02.1,M14-O02,4,M14-C03,4,straight-line distance,local rubric met
+M14-O03.1,M14-O03,4,M14-C04,4,distinct parallel lines,local rubric met
+M14-O03.2,M14-O03,4,M14-C04,4,perpendicular lines,local rubric met
+M14-O04.1,M14-O04,4,M14-C05,4,two points,local rubric met
+M14-O04.2,M14-O04,4,M14-C05,4,point and slope,local rubric met
+M14-O04.3,M14-O04,4,M14-C05,4,intercepts,local rubric met
+M14-O04.4,M14-O04,4,M14-C05,4,general equation,local rubric met

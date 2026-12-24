@@ -85,7 +85,7 @@ q51443v-1v22aoj,Mathematics,Euclidean geometry and construction,True,pending,,Ea
 q708dmy-l5l386,Mathematics,Mensuration,True,pending,,A sector of a circle of radius 12 cm subtends an angle of 60° at the centre. Find the length of its arc. (Take π = 22/7.),88/7 cm
 q49qg1w-149c876,Mathematics,Mensuration,True,pending,,A cone has base radius 7 cm and height 24 cm. Find its curved surface area. (Take π = 22/7.),550 cm²
 qrdyf29-12sy75b,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points A and B is ___.,the perpendicular bisector of AB
-q1dnata7-1dhfvfx,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (1, 2) that is perpendicular to 2x + y = 5.",x − 2y + 3 = 0
+q1dnata7-1dhfvfx,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O04.4,"Find the equation of the line through (1, 2) that is perpendicular to 2x + y = 5.",x − 2y + 3 = 0
 q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,pending,,"From a point 60 m from the base of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",20√3 m
 qizs200-1ps1jbo,Mathematics,Trigonometry,True,pending,,A ship sails 8 km due north and then 6 km due east. Find its bearing from the starting point.,037°
 q1v2jvo6-bqn34k,Mathematics,Differentiation,True,calculated,M16-O02.1,Find dy/dx if y = (2x + 1)³.,6(2x + 1)²
@@ -219,8 +219,8 @@ qy9ppi6-1cnoibg,Mathematics,Euclidean geometry and construction,True,pending,,"T
 qfblngf-17hzuxp,Mathematics,Mensuration,True,pending,,Find the volume of a cylinder of radius 7 cm and height 10 cm. (π = 22/7),"1,540 cm³"
 q17rpked-l5esqz,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of a point that is 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
 qewy2bg-ioyajg,Mathematics,Loci,True,geometry desk review,M13-O01.3,The locus of points equidistant from two intersecting lines is ___.,the pair of angle bisectors
-q72ztou-bn1s16,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of (−2, 5) and (6, −1).","(2, 2)"
-q1d029aw-1bwmb9y,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (1, 2) and (4, 6).",5
+q72ztou-bn1s16,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.1,"Find the midpoint of (−2, 5) and (6, −1).","(2, 2)"
+q1d029aw-1bwmb9y,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O02.1,"Find the distance between (1, 2) and (4, 6).",5
 q14tde8l-wq5no1,Mathematics,Trigonometry,True,pending,,Find the value of sin 150°.,1/2
 q1adk6gp-1ghjdlh,Mathematics,Differentiation,True,calculated,M16-O02.1,Differentiate y = 5x⁴ − 3x² + 7 with respect to x.,20x³ − 6x
 q172waie-l4rsm,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = t³ − 6t² + 9t. Find its velocity when t = 2.,−3
@@ -1126,66 +1126,66 @@ q12b6lge-125pvyi,Mathematics,Loci,True,calculated,M13-O01.6,A goat is tied to a 
 qnzuytz-f9t2sx,Mathematics,Loci,True,geometry desk review,M13-O01.2,A and B are 18 cm apart. The locus of points equidistant from A and B is ___.,the perpendicular bisector of AB
 q9f53yw-1178rd0,Mathematics,Loci,True,geometry desk review,M13-O01.4,The locus of points 5 cm from a fixed point O is ___.,a circle of radius 5 cm centred at O
 q1uwtbnj-11wxd4b,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points 9 cm from an infinite straight line is ___.,"two parallel lines, 9 cm on each side of the line"
-q1vyajtk-1qb6gtg,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (4, −5) and (1, −6).","(2.5, −5.5)"
-q1c2je0g-nb17gc,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (4, 5) and (12, 20).",17
-q1i9leri-18mukei,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (−3, −3) and (−2, −1).",2
-q1dzvby0-1jbvzo,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (−2, −4) with gradient −2.",y = −2x − 8
-q1cr9q66-17unsl6,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (1, 0) and (2, 2).",y = 2x − 2
-qlr3u8f-d2nn57,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = −2x + 2.,1
-qg3r1xc-iw0ka,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = −2x?,y = −2x − 2
-q3qn776-1czumtq,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (0, −4) and (1, −5).","(0.5, −4.5)"
-q6qrzcr-1po697b,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (−5, −5) and (4, 7).",15
-qj2tpx5-zkin1v,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (4, 3) and (8, 15).",3
-q13z2mw4-1yyxlfa,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (2, 5) with gradient −3.",y = −3x + 11
-q8zxphk-rjw5ew,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (0, −1) and (1, 1).",y = 2x − 1
-q1bv2hvg-1vwq7zu,Mathematics,Coordinate geometry,True,pending,,A line has gradient −4/3. Find the gradient of a line perpendicular to it.,3/4
-qlwb2ff-yjmeuv,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = x − 2.,2
-q1vsuev1-10nyex9,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = 2x − 4?,y = 2x − 5
-qs9urnv-1de9ws7,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (−6, 8) and (−3, −8).","(−4.5, 0)"
-qskc3rj-160zsyf,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (3, 4) and (12, 16).",15
-q1yfdrky-6ya04,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (3, −2) and (5, 0).",1
-qybccl2-1r26oey,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (−1, −2) with gradient −1.",y = −x − 3
-qvkz821-9gg6cp,Mathematics,Coordinate geometry,True,pending,,A line has gradient 3/5. Find the gradient of a line perpendicular to it.,−5/3
-qerisd6-n5wubm,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = −x − 4.,−4
-q1x9jhcb-1v0jgbj,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = −3x − 2?,y = −3x − 5
-q1ccy1tv-1ce8547,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (−5, 6) and (3, −4).","(−1, 1)"
-qzdlwk2-hhsq1s,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (−2, −4) and (5, 20).",25
-q1serk1c-1bj876c,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (−3, 3) and (−2, 4).",1
-q1hkrfbd-11658pz,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (−1, 2) with gradient 3.",y = 3x + 5
-q1h9q6wy-14b0hy0,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (0, −3) and (1, −1).",y = 2x − 3
-qc0howu-h12ki6,Mathematics,Coordinate geometry,True,pending,,A line has gradient 2/3. Find the gradient of a line perpendicular to it.,−3/2
-qgzpli6-yq9sb6,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = −2x.,0
-qnb42ud-xdxck9,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = −3x + 5?,y = −3x − 3
-q18im4yk-zfiuqg,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (3, 1) and (−4, −3).","(−0.5, −1)"
-q1mi4kof-13ehcr9,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (2, −5) and (9, 19).",25
-q2sky1j-1rl7dbh,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (−2, 3) and (2, 15).",3
-q17vpiip-wx4arr,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (−3, 3) with gradient −3.",y = −3x − 6
-q16ux5ah-l97u67,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (3, −1) and (5, −3).",y = −x + 2
-qzn854v-otrohf,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = x − 5.,5
-qrxah10-1hqic9u,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = −2x + 5?,y = −2x + 3
-q1o2re79-1ubgqxv,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (5, 0) and (−6, 1).","(−0.5, 0.5)"
-q1finru0-9l75ju,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (1, 0) and (7, 8).",10
-q1acdn1d-mmio3r,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (−4, −2) and (0, 6).",2
-qy78ncv-1g0eq27,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (1, −5) with gradient −1.",y = −x − 4
-qeq48y2-154wizs,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (1, 5) and (2, 6).",y = x + 4
-q18v76g1-1jr5wa7,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = 3x + 5?,y = 3x − 1
-q15wxulm-190cihu,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (−6, 7) and (4, −2).","(−1, 2.5)"
-q166row6-qm2fl0,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (−4, −2) and (3, 22).",25
-q1pjrbxy-hr5gzw,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (3, −2) and (4, 1).",3
-qbh1y4r-wb57lt,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (0, −3) and (3, −9).",y = −2x − 3
-q1a19rq6-37l848,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = x + 1.,−1
-qqksyn4-1a8g4da,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = −3x − 3?,y = −3x − 4
-q1ljxojy-uny4ma,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (−6, −3) and (5, 0).","(−0.5, −1.5)"
-qooefbk-1glwlt6,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (−4, −1) and (1, 11).",13
-q2ltxai-1p5b7nw,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (−1, 0) and (0, 4).",4
-qqqkb1c-1imepnq,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (−1, 3) with gradient 3.",y = 3x + 6
-qcrqzvb-1dlsjat,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (0, 2) and (2, 8).",y = 3x + 2
-q11s2ti7-174mtm3,Mathematics,Coordinate geometry,True,pending,,Find the x-intercept of the line y = 2x + 8.,−4
-q14e4udm-dsziqo,Mathematics,Coordinate geometry,True,pending,,Which line is parallel to y = −3x + 4?,y = −3x + 3
-qfd2o8g-ishv1k,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of the line joining (3, 5) and (−6, 6).","(−1.5, 5.5)"
-qaa7wwz-176e6h7,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (4, −3) and (9, 9).",13
-qz8b88q-xra2q6,Mathematics,Coordinate geometry,True,pending,,"Find the gradient of the line joining (0, 3) and (1, 5).",2
-qfkmakx-zreuxl,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line through (2, 2) and (3, 1).",y = −x + 4
+q1vyajtk-1qb6gtg,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (4, −5) and (1, −6).","(2.5, −5.5)"
+q1c2je0g-nb17gc,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (4, 5) and (12, 20).",17
+q1i9leri-18mukei,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (−3, −3) and (−2, −1).",2
+q1dzvby0-1jbvzo,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (−2, −4) with gradient −2.",y = −2x − 8
+q1cr9q66-17unsl6,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (1, 0) and (2, 2).",y = 2x − 2
+qlr3u8f-d2nn57,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = −2x + 2.,1
+qg3r1xc-iw0ka,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = −2x?,y = −2x − 2
+q3qn776-1czumtq,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (0, −4) and (1, −5).","(0.5, −4.5)"
+q6qrzcr-1po697b,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (−5, −5) and (4, 7).",15
+qj2tpx5-zkin1v,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (4, 3) and (8, 15).",3
+q13z2mw4-1yyxlfa,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (2, 5) with gradient −3.",y = −3x + 11
+q8zxphk-rjw5ew,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (0, −1) and (1, 1).",y = 2x − 1
+q1bv2hvg-1vwq7zu,Mathematics,Coordinate geometry,True,calculated,M14-O03.2,A line has gradient −4/3. Find the gradient of a line perpendicular to it.,3/4
+qlwb2ff-yjmeuv,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = x − 2.,2
+q1vsuev1-10nyex9,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = 2x − 4?,y = 2x − 5
+qs9urnv-1de9ws7,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (−6, 8) and (−3, −8).","(−4.5, 0)"
+qskc3rj-160zsyf,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (3, 4) and (12, 16).",15
+q1yfdrky-6ya04,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (3, −2) and (5, 0).",1
+qybccl2-1r26oey,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (−1, −2) with gradient −1.",y = −x − 3
+qvkz821-9gg6cp,Mathematics,Coordinate geometry,True,calculated,M14-O03.2,A line has gradient 3/5. Find the gradient of a line perpendicular to it.,−5/3
+qerisd6-n5wubm,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = −x − 4.,−4
+q1x9jhcb-1v0jgbj,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = −3x − 2?,y = −3x − 5
+q1ccy1tv-1ce8547,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (−5, 6) and (3, −4).","(−1, 1)"
+qzdlwk2-hhsq1s,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (−2, −4) and (5, 20).",25
+q1serk1c-1bj876c,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (−3, 3) and (−2, 4).",1
+q1hkrfbd-11658pz,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (−1, 2) with gradient 3.",y = 3x + 5
+q1h9q6wy-14b0hy0,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (0, −3) and (1, −1).",y = 2x − 3
+qc0howu-h12ki6,Mathematics,Coordinate geometry,True,calculated,M14-O03.2,A line has gradient 2/3. Find the gradient of a line perpendicular to it.,−3/2
+qgzpli6-yq9sb6,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = −2x.,0
+qnb42ud-xdxck9,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = −3x + 5?,y = −3x − 3
+q18im4yk-zfiuqg,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (3, 1) and (−4, −3).","(−0.5, −1)"
+q1mi4kof-13ehcr9,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (2, −5) and (9, 19).",25
+q2sky1j-1rl7dbh,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (−2, 3) and (2, 15).",3
+q17vpiip-wx4arr,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (−3, 3) with gradient −3.",y = −3x − 6
+q16ux5ah-l97u67,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (3, −1) and (5, −3).",y = −x + 2
+qzn854v-otrohf,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = x − 5.,5
+qrxah10-1hqic9u,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = −2x + 5?,y = −2x + 3
+q1o2re79-1ubgqxv,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (5, 0) and (−6, 1).","(−0.5, 0.5)"
+q1finru0-9l75ju,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (1, 0) and (7, 8).",10
+q1acdn1d-mmio3r,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (−4, −2) and (0, 6).",2
+qy78ncv-1g0eq27,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (1, −5) with gradient −1.",y = −x − 4
+qeq48y2-154wizs,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (1, 5) and (2, 6).",y = x + 4
+q18v76g1-1jr5wa7,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = 3x + 5?,y = 3x − 1
+q15wxulm-190cihu,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (−6, 7) and (4, −2).","(−1, 2.5)"
+q166row6-qm2fl0,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (−4, −2) and (3, 22).",25
+q1pjrbxy-hr5gzw,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (3, −2) and (4, 1).",3
+qbh1y4r-wb57lt,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (0, −3) and (3, −9).",y = −2x − 3
+q1a19rq6-37l848,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = x + 1.,−1
+qqksyn4-1a8g4da,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = −3x − 3?,y = −3x − 4
+q1ljxojy-uny4ma,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (−6, −3) and (5, 0).","(−0.5, −1.5)"
+qooefbk-1glwlt6,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (−4, −1) and (1, 11).",13
+q2ltxai-1p5b7nw,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (−1, 0) and (0, 4).",4
+qqqkb1c-1imepnq,Mathematics,Coordinate geometry,True,calculated,M14-O04.2,"Find the equation of the line through (−1, 3) with gradient 3.",y = 3x + 6
+qcrqzvb-1dlsjat,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (0, 2) and (2, 8).",y = 3x + 2
+q11s2ti7-174mtm3,Mathematics,Coordinate geometry,True,calculated,M14-O04.3,Find the x-intercept of the line y = 2x + 8.,−4
+q14e4udm-dsziqo,Mathematics,Coordinate geometry,True,calculated,M14-O03.1,Which line is parallel to y = −3x + 4?,y = −3x + 3
+qfd2o8g-ishv1k,Mathematics,Coordinate geometry,True,calculated,M14-O01.1,"Find the midpoint of the line joining (3, 5) and (−6, 6).","(−1.5, 5.5)"
+qaa7wwz-176e6h7,Mathematics,Coordinate geometry,True,calculated,M14-O02.1,"Find the distance between (4, −3) and (9, 9).",13
+qz8b88q-xra2q6,Mathematics,Coordinate geometry,True,calculated,M14-O01.2,"Find the gradient of the line joining (0, 3) and (1, 5).",2
+qfkmakx-zreuxl,Mathematics,Coordinate geometry,True,calculated,M14-O04.1,"Find the equation of the line through (2, 2) and (3, 1).",y = −x + 4
 q1mfk572-144rtjo,Mathematics,Trigonometry,True,pending,,Find the exact value of cos 150°.,−√3/2
 qgddshp-t98dj1,Mathematics,Trigonometry,True,pending,,"From a point 9 m from the foot of a tower, the angle of elevation of its top is 30°. Find the height of the tower.",3√3 m
 q1e3qhxs-rzk3ko,Mathematics,Trigonometry,True,pending,,"In a right-angled triangle the sides are 7, 24 and 25 (hypotenuse). If θ is opposite the side 7, find cos θ.",24/25
@@ -5825,16 +5825,16 @@ qkqp9s1-1ie599t,Mathematics,Loci,True,geometry desk review,M13-O01.3,Points equi
 q144zyul-xgf0b5,Mathematics,Loci,True,geometry desk review,M13-O01.7,The locus of points at most 5 cm from O is ___.,the closed circular region of radius 5 cm centred at O
 qvr08oe-u8lgg2,Mathematics,Loci,True,geometry desk review,M13-O01.1,The locus of points exactly 3 cm from a long straight line consists of ___.,"two parallel lines, each 3 cm from the given line"
 q1cyh5cd-gf0nen,Mathematics,Loci,True,geometry desk review,M13-O01.2,The locus of points equidistant from two fixed points A and B is the:,perpendicular bisector of AB
-qfays79-1x8iyh5,Mathematics,Coordinate geometry,True,pending,,"Gradient of the line through (2, 1) and (6, 9).",2
-q1at7buc-2v7rrm,Mathematics,Coordinate geometry,True,pending,,"Distance between (0, 0) and (6, 8).",10
-qsloqh4-1ppdre0,Mathematics,Coordinate geometry,True,pending,,A line has gradient 2/3. The gradient of a perpendicular line is ___.,−3/2
-qb84gxi-9g1y2g,Mathematics,Coordinate geometry,True,pending,,"Find the line with gradient −2 through (2,3).",y=−2x+7
-qk849ve-bjlu5m,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint of (−2,4) and (6,2).","(2,3)"
-qddj2cz-nmkvyf,Mathematics,Coordinate geometry,True,pending,,"Find the equation of the line with gradient 3 passing through (2,−1).",y=3x−7
-q1mf8sxb-lfg23t,Mathematics,Coordinate geometry,True,pending,,"A point P divides A(1,2) and B(7,8) internally in the ratio AP:PB=1:2. Find P.","(3,4)"
-qql1a5q-1kw5bde,Mathematics,Coordinate geometry,True,pending,,"Find the area of the triangle with vertices (0,0), (4,0) and (1,3).",6 square units
-q1ck611g-1wheqxe,Mathematics,Coordinate geometry,True,pending,,Which condition shows that three distinct points are collinear?,The area of the triangle they form is zero
-quhb710-1x2j1o2,Mathematics,Coordinate geometry,True,pending,,"Find the point that divides A(2,1) and B(8,7) internally in the ratio 1:2.","(4,3)"
+qfays79-1x8iyh5,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.2,"Gradient of the line through (2, 1) and (6, 9).",2
+q1at7buc-2v7rrm,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O02.1,"Distance between (0, 0) and (6, 8).",10
+qsloqh4-1ppdre0,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O03.2,A line has gradient 2/3. The gradient of a perpendicular line is ___.,−3/2
+qb84gxi-9g1y2g,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O04.2,"Find the line with gradient −2 through (2,3).",y=−2x+7
+qk849ve-bjlu5m,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.1,"Find the midpoint of (−2,4) and (6,2).","(2,3)"
+qddj2cz-nmkvyf,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O04.2,"Find the equation of the line with gradient 3 passing through (2,−1).",y=3x−7
+q1mf8sxb-lfg23t,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.3,"A point P divides A(1,2) and B(7,8) internally in the ratio AP:PB=1:2. Find P.","(3,4)"
+qql1a5q-1kw5bde,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.4,"Find the area of the triangle with vertices (0,0), (4,0) and (1,3).",6 square units
+q1ck611g-1wheqxe,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.4,Which condition shows that three distinct points are collinear?,The area of the triangle they form is zero
+quhb710-1x2j1o2,Mathematics,Coordinate geometry,True,mathematics desk review,M14-O01.3,"Find the point that divides A(2,1) and B(8,7) internally in the ratio 1:2.","(4,3)"
 q1qw7x37-1ou4y7x,Mathematics,Trigonometry,True,pending,,Find the value of cos 120°.,−1/2
 q1t02al2-1jkqzwu,Mathematics,Trigonometry,True,pending,,"In a right triangle, opposite = 5 and hypotenuse = 13. Find sin θ.",5/13
 q1dpij82-zvaewo,Mathematics,Trigonometry,True,pending,,Area of a triangle with sides 8 and 10 and included angle 30°.,20
@@ -6799,6 +6799,11 @@ q7gerjm-1aua0pi,Chemistry,Energy changes,True,"new, author checked",C12-O02.1,"O
 qed735p-laxr3x,Chemistry,Energy changes,True,"new, author checked",C12-O03.2,Two different nonreacting ideal gases mix at the same temperature and pressure. What happens to entropy?,It increases as each species gains more accessible positions.
 qdtmqki-5kr832,Chemistry,Energy changes,True,"new, author checked",C12-O05.1,Assume ΔH° > 0 and ΔS° > 0 are constant. When is ΔG° negative?,Above ΔH°/ΔS°
 q1vl5itj-1iltf13,Chemistry,Energy changes,True,"new, author checked",C12-O04.1,"At fixed temperature and pressure, a reacting mixture is at equilibrium. Which statement must hold?",Actual reaction ΔG is zero.
+q6lhv3a-139osbg,Mathematics,Coordinate geometry,True,"new, author checked",M14-O01.2,"A survey line joins (−3,2) to (−3,9). Which statement is correct?",It is vertical with undefined slope.
+q1aocwaa-9qpaug,Mathematics,Coordinate geometry,True,"new, author checked",M14-O03.2,"A fence through (5,−2) runs perpendicular to x=3. Which line represents the fence?",y=−2
+qcxegvt-1oazbab,Mathematics,Coordinate geometry,True,"new, author checked",M14-O04.4,"A pipeline joins (−2,1) to (4,4). Which general equation represents it?",x−2y+4=0
+qcqmjmp-o93c5n,Mathematics,Coordinate geometry,True,"new, author checked",M14-O02.1,"Two stations are at (−1,3) and (5,11) on a grid where one unit represents 250 m. How far apart are they in a straight line?",2.5 km
+q18hru8b-gcsynp,Mathematics,Coordinate geometry,True,"new, author checked",M14-O03.1,Which value of k makes 2x−3y=6 and 4x−ky=9 distinct parallel lines?,6
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
