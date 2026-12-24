@@ -126,8 +126,8 @@ qcpavs1-6ol49n,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,
 qmtndi1-1evrmot,Physics,Light energy,True,physics desk review,P25-O04.1,Which of the following describes an eclipse of the Sun?,the Moon lies between the Sun and the Earth
 q1yv0qok-1xrhbci,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
 q1xpj309-1wlgqfr,Physics,Refraction of light,True,calculated,P27-O02.1,Light passes from air into glass with an angle of incidence of 60° and an angle of refraction of 30°. Find the refractive index of the glass.,√3
-q1pbwd93-1ozjgvz,Physics,Optical instruments,True,pending,,A lens has a focal length of 25 cm. Its power is ___.,+4 D
-qodofx0-cw3n7s,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which of these electromagnetic radiations has the shortest wavelength?,gamma rays
+q1pbwd93-1ozjgvz,Physics,Optical instruments,True,calculated,P28-O03.1,A lens has a focal length of 25 cm. Its power is ___.,+4 D
+qodofx0-cw3n7s,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,Which of these electromagnetic radiations has the shortest wavelength?,gamma rays
 q1rvyycf-edgksp,Physics,Electrostatics,True,calculated,P30-O03.1,Two point charges of +2 μC and +3 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),0.6 N
 q1lzgdk9-kined,Physics,Capacitors,True,calculated,P31-O05.1,Two capacitors of 4 μF and 12 μF are connected in series. Their effective capacitance is ___.,3 μF
 qi0pc8-2r9wn6,Physics,Electric cells,True,physics desk review,P32-O02.1,Which of the following is a secondary cell?,lead-acid accumulator
@@ -283,10 +283,10 @@ qu3o3iq-14s25cm,Physics,Reflection of light,True,calculated,P26-O01.1,A ray stri
 qfoxcyt-qf9ym1,Physics,Reflection of light,True,physics desk review,P26-O02.1,"For a real object in front of a convex mirror, the image is always ___.","virtual, erect and diminished"
 qn0ynh4-1p69kgm,Physics,Refraction of light,True,calculated,P27-O04.1,Find the critical angle for a medium of refractive index 2.,30°
 qxbnneq-y2dl32,Physics,Refraction of light,True,calculated,P27-O03.1,"A coin lies 6 m below the surface of a transparent liquid of refractive index 1.5. Viewed almost normally from air, find its apparent depth.",4 m
-qap8xvy-8y3vuc,Physics,Optical instruments,True,pending,,Long-sightedness is corrected by a ___ lens.,convex
-q16362vj-2z4m3n,Physics,Optical instruments,True,pending,,Two thin lenses of powers +2 D and +3 D are in contact. Their combined power is ___.,+5 D
-q1lm366x-19if30n,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,The primary colours of light are ___.,"red, green and blue"
-q1ed41wb-1ep3uqh,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation is used in television remote controls?,infrared
+qap8xvy-8y3vuc,Physics,Optical instruments,True,physics desk review,P28-O06.1,Long-sightedness is corrected by a ___ lens.,convex
+q16362vj-2z4m3n,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2 D and +3 D are in contact. Their combined power is ___.,+5 D
+q1lm366x-19if30n,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O01.1,The primary colours of light are ___.,"red, green and blue"
+q1ed41wb-1ep3uqh,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which radiation is used in television remote controls?,infrared
 q1a5iklr-1wjablb,Physics,Electrostatics,True,physics desk review,P30-O01.2,An initially neutral conductor is earthed near a charged rod. Earth is removed before the rod. Its final charge has a sign ___ that of the rod.,opposite to
 q1a5kxp6-hlqfsa,Physics,Electrostatics,True,calculated,P30-O04.1,A force of 6 N acts on a charge of 2 C in an electric field. Find the field intensity.,3 N/C
 q11qd2mn-1qavqwh,Physics,Capacitors,True,calculated,P31-O05.2,Capacitors of 2 μF and 3 μF are connected in parallel. Their total capacitance is ___.,5 μF
@@ -3106,90 +3106,90 @@ qvgtire-10xxjr4,Physics,Refraction of light,True,calculated,P27-O03.1,An object 
 q10wonp5-o73typ,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 8 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,6.4 m
 q1a97w76-ipp2z4,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 6 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,4.8 m
 qyr39e5-1ytjkwx,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 60 cm from a converging lens of focal length 12 cm. Find the image distance.,15 cm
-q1c1nmbn-o9slr9,Physics,Optical instruments,True,pending,,A lens has a focal length of 5 cm. Find its power.,20 D
-q8j92ra-ny4xu,Physics,Optical instruments,True,calculated,"rule 3112, 9 D",Two thin lenses of powers +5 D and +4 D are placed in contact. Their combined power is ___.,9 D
-q157b5kn-1ocl03t,Physics,Optical instruments,True,calculated,"rule 3113, 75",An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,75
-qx87cyg-e6qha4,Physics,Optical instruments,True,pending,,A converging lens has a power of 4 D. Find its focal length.,25 cm
-qf3oucy-1l445y4,Physics,Optical instruments,True,pending,,Long-sightedness (hypermetropia) is corrected using a ___ lens.,convex (converging)
-q1a02k8m-1gspyiw,Physics,Optical instruments,True,pending,,Short-sightedness (myopia) is corrected using a ___ lens.,concave (diverging)
-q1uwfpgm-10k3tl2,Physics,Optical instruments,True,pending,,The image on the retina of the eye is ___.,"real, inverted and diminished"
-q12mmilk-o29cqq,Physics,Optical instruments,True,pending,,A magnifying glass is a ___ lens used with the object ___.,converging; inside its focal length
-qi2509v-1j0w3f1,Physics,Optical instruments,True,pending,,A lens has a focal length of 50 cm. Find its power.,2 D
-qdnp0t-1peetnr,Physics,Optical instruments,True,calculated,"rule 3112, 6.5 D",Two thin lenses of powers +2.5 D and +4 D are placed in contact. Their combined power is ___.,6.5 D
-q1ld306a-17i3q66,Physics,Optical instruments,True,calculated,"rule 3113, 20",An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,20
-qm5c0cz-1uk8hw1,Physics,Optical instruments,True,pending,,A converging lens has a power of 0.25 D. Find its focal length.,400 cm
-qs0kopk-1j01d9y,Physics,Optical instruments,True,pending,,A lens has a focal length of 40 cm. Find its power.,2.5 D
-q1r5mmfi-lwtk78,Physics,Optical instruments,True,calculated,"rule 3112, 4 D",Two thin lenses of powers +1 D and +3 D are placed in contact. Their combined power is ___.,4 D
-qsjhyce-13lok9q,Physics,Optical instruments,True,pending,,A lens has a focal length of 10 cm. Find its power.,10 D
-q85vd5f-u3iemr,Physics,Optical instruments,True,calculated,"rule 3113, 50",An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,50
-ql581n-q69hal,Physics,Optical instruments,True,pending,,A converging lens has a power of 5 D. Find its focal length.,20 cm
-q1bc93zf-ey8r0v,Physics,Optical instruments,True,calculated,"rule 3112, 6 D",Two thin lenses of powers +4 D and +2 D are placed in contact. Their combined power is ___.,6 D
-q10qcex2-1t1m1r0,Physics,Optical instruments,True,calculated,"rule 3112, 5 D",Two thin lenses of powers +2 D and +3 D are placed in contact. Their combined power is ___.,5 D
-q1xcuy9j-1ij6x0f,Physics,Optical instruments,True,pending,,A lens has a focal length of 25 cm. Find its power.,4 D
-q1j5zl59-wpqs0f,Physics,Optical instruments,True,calculated,"rule 3113, 20",An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,20
-qt2mu9n-xdmmil,Physics,Optical instruments,True,pending,,A converging lens has a power of 0.5 D. Find its focal length.,200 cm
-qx5w47c-11x7wb0,Physics,Optical instruments,True,calculated,"rule 3112, 7 D",Two thin lenses of powers +4 D and +3 D are placed in contact. Their combined power is ___.,7 D
-q10k4eib-h1puov,Physics,Optical instruments,True,calculated,"rule 3113, 25",An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,25
-q13axr5m-1ei61my,Physics,Optical instruments,True,pending,,A converging lens has a power of 2 D. Find its focal length.,50 cm
-q1j0ozef-19r2jv3,Physics,Optical instruments,True,calculated,"rule 3112, 6 D",Two thin lenses of powers +2 D and +4 D are placed in contact. Their combined power is ___.,6 D
-q1ypdqa8-dpcfee,Physics,Optical instruments,True,calculated,"rule 3113, 16",An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,16
-q1b52s42-16hpq8a,Physics,Optical instruments,True,pending,,A lens has a focal length of 20 cm. Find its power.,5 D
-qxdbsti-cjhoiu,Physics,Optical instruments,True,calculated,"rule 3112, 4 D",Two thin lenses of powers +2 D and +2 D are placed in contact. Their combined power is ___.,4 D
-q123uy7l-tuetsr,Physics,Optical instruments,True,calculated,"rule 3113, 15",An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,15
-qolk54j-1f8pisf,Physics,Optical instruments,True,calculated,"rule 3112, 3 D",Two thin lenses of powers +1 D and +2 D are placed in contact. Their combined power is ___.,3 D
-quqarby-1miivq,Physics,Optical instruments,True,calculated,"rule 3113, 12",An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,12
-q10zwpsa-awo8fo,Physics,Optical instruments,True,calculated,"rule 3112, 8 D",Two thin lenses of powers +4 D and +4 D are placed in contact. Their combined power is ___.,8 D
-q12io9ub-1ij4liv,Physics,Optical instruments,True,calculated,"rule 3112, 4.5 D",Two thin lenses of powers +2.5 D and +2 D are placed in contact. Their combined power is ___.,4.5 D
-q1aw8ulu-1v483dm,Physics,Optical instruments,True,calculated,"rule 3112, 8 D",Two thin lenses of powers +5 D and +3 D are placed in contact. Their combined power is ___.,8 D
-qblkfgx-6ypc0b,Physics,Optical instruments,True,calculated,"rule 3112, 5.5 D",Two thin lenses of powers +2.5 D and +3 D are placed in contact. Their combined power is ___.,5.5 D
-qadz0bn-1wmm5kn,Physics,Optical instruments,True,calculated,"rule 3113, 12",An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,12
-q1n697t4-iik618,Physics,Optical instruments,True,calculated,"rule 3112, 7 D",Two thin lenses of powers +5 D and +2 D are placed in contact. Their combined power is ___.,7 D
-q1fhajr6-1dcjl68,Physics,Optical instruments,True,calculated,"rule 3113, 8",An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,8
-q1cympoa-8vcda0,Physics,Optical instruments,True,calculated,"rule 3113, 6",An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,6
-qpvd520-zy3w2g,Physics,Optical instruments,True,calculated,"rule 3113, 15",An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,15
-qxbo4yr-10gd24h,Physics,Optical instruments,True,calculated,"rule 3113, 40",An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,40
-q1hyb6sl-lz1089,Physics,Optical instruments,True,calculated,"rule 3113, 30",An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,30
-q1vjz908-v41abk,Physics,Optical instruments,True,calculated,"rule 3113, 30",An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,30
-q14ida5w-1kwt8qg,Physics,Optical instruments,True,calculated,"rule 3112, 5 D",Two thin lenses of powers +1 D and +4 D are placed in contact. Their combined power is ___.,5 D
-q15as3k2-pt3r46,Physics,Optical instruments,True,calculated,"rule 3113, 24",An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,24
-q1pyr85y-1xfdnsc,Physics,Optical instruments,True,calculated,"rule 3113, 60",An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,60
-q1hgn6y2-19dd62c,Physics,Optical instruments,True,calculated,"rule 3113, 10",An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,10
-q19xl91y-sg8kem,Physics,Optical instruments,True,calculated,"rule 3113, 30",An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,30
-q1mgg5jm-12zl292,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Find the wavelength of an electromagnetic wave of frequency 1 × 10⁶ Hz. (c = 3 × 10⁸ m/s),3 × 10² m
-qzxy36o-zzyv28,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which of these electromagnetic radiations has the shortest wavelength?,gamma rays
-qlllxvd-1ttejvh,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which of these has the longest wavelength?,radio waves
-q1sr9s7p-1rzx81x,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation is used in remote controls?,infrared
-q1jnsl6e-gr0erm,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation is used to sterilise surgical equipment and detect fake notes?,ultraviolet
-q1y71r26-1h7600w,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,"When white light passes through a prism, the colour that is deviated most is ___.",violet
-qk2znqb-rx03yb,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,A red object in white light looks red because it ___.,reflects red light and absorbs the others
-q12kvxs-11wdpmq,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 6 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10⁹ Hz
-q1irt1hp-1jgqn7n,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation is used for cooking and radar?,microwaves
-q16dgk6v-1l7ppnh,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation is used to examine fractures in bones?,X-rays
-q16a7wh5-1sc36zr,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation causes sunburn?,ultraviolet
-qipyq8v-15ljxav,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,All electromagnetic waves travel at the same speed in ___.,a vacuum
-qfmbegz-1fvdzip,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,"Arrange in order of increasing frequency: radio, infrared, visible light, X-rays. The correct order is ___.","radio, infrared, visible light, X-rays"
-qoek8km-9ild8y,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,The colour of light with the longest wavelength is ___.,red
-qx1zubj-146ys6h,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,A rainbow is formed by ___ and ___ of sunlight in raindrops.,refraction and internal reflection
-q1fkw09o-12f2hi0,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 5 × 10⁻⁴ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹¹ Hz
-qmezb6q-16jnc0i,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 5 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹³ Hz
-q1ury634-h3mdeu,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Find the wavelength of an electromagnetic wave of frequency 1 × 10¹⁰ Hz. (c = 3 × 10⁸ m/s),3 × 10⁻² m
-qsarqc6-1w14j0a,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 6 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10¹⁰ Hz
-ql0apjc-isn55k,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Find the wavelength of an electromagnetic wave of frequency 1 × 10⁹ Hz. (c = 3 × 10⁸ m/s),3 × 10⁻¹ m
-qsfau6a-rig192,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 5 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10⁹ Hz
-q16clngc-1fmwvai,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 3 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹¹ Hz
-q19l0wfr-1cbf9qh,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 6 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10¹⁴ Hz
-qf6tgiy-ve5636,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 1.5 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹⁵ Hz
-q1lktm1u-v3ibo0,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 3 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹⁰ Hz
-qy3vde9-16hzftd,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Find the wavelength of an electromagnetic wave of frequency 1 × 10⁸ Hz. (c = 3 × 10⁸ m/s),3 m
-q1d5lq48-ymmvdo,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 5 × 10⁻⁸ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹⁵ Hz
-q1ubklp2-oar992,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 1.5 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹¹ Hz
-qjb17co-lf1kry,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 3 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹⁵ Hz
-q19g0mkp-uh5hmd,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 5 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹⁴ Hz
-q966phh-ybfknf,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 3 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹⁴ Hz
-qtval3o-1quhyy6,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 6 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10¹³ Hz
-q1hsf7g0-qdn1s6,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 5 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹⁰ Hz
-qzzzp1v-mpfo3b,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 1.5 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹⁴ Hz
-q1yuoxrw-16ht564,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,An electromagnetic wave has a wavelength of 1.5 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹⁰ Hz
+q1c1nmbn-o9slr9,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a focal length of 5 cm. Find its power.,20 D
+q8j92ra-ny4xu,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +5 D and +4 D are placed in contact. Their combined power is ___.,9 D
+q157b5kn-1ocl03t,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,75
+qx87cyg-e6qha4,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a power of 4 D. Find its focal length.,25 cm
+qf3oucy-1l445y4,Physics,Optical instruments,True,physics desk review,P28-O06.1,An eye would focus parallel rays behind the retina even with its lens relaxed. Which corrective lens adds positive power?,convex (converging)
+q1a02k8m-1gspyiw,Physics,Optical instruments,True,physics desk review,P28-O06.1,Which lens brings the image of a distant scene to the finite far point of a myopic eye?,concave (diverging)
+q1uwfpgm-10k3tl2,Physics,Optical instruments,True,physics desk review,P28-O02.1,"For an ordinary distant scene viewed in focus, the image on the retina is ___.","real, inverted and diminished"
+q12mmilk-o29cqq,Physics,Optical instruments,True,physics desk review,P28-O01.1,A magnifying glass is a ___ lens used with the object ___.,converging; inside its focal length
+qi2509v-1j0w3f1,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a focal length of 50 cm. Find its power.,2 D
+qdnp0t-1peetnr,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2.5 D and +4 D are placed in contact. Their combined power is ___.,6.5 D
+q1ld306a-17i3q66,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,20
+qm5c0cz-1uk8hw1,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a power of 0.25 D. Find its focal length.,400 cm
+qs0kopk-1j01d9y,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a focal length of 40 cm. Find its power.,2.5 D
+q1r5mmfi-lwtk78,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +1 D and +3 D are placed in contact. Their combined power is ___.,4 D
+qsjhyce-13lok9q,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a focal length of 10 cm. Find its power.,10 D
+q85vd5f-u3iemr,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,50
+ql581n-q69hal,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a power of 5 D. Find its focal length.,20 cm
+q1bc93zf-ey8r0v,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +4 D and +2 D are placed in contact. Their combined power is ___.,6 D
+q10qcex2-1t1m1r0,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2 D and +3 D are placed in contact. Their combined power is ___.,5 D
+q1xcuy9j-1ij6x0f,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a focal length of 25 cm. Find its power.,4 D
+q1j5zl59-wpqs0f,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,20
+qt2mu9n-xdmmil,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a power of 0.5 D. Find its focal length.,200 cm
+qx5w47c-11x7wb0,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +4 D and +3 D are placed in contact. Their combined power is ___.,7 D
+q10k4eib-h1puov,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,25
+q13axr5m-1ei61my,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a power of 2 D. Find its focal length.,50 cm
+q1j0ozef-19r2jv3,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2 D and +4 D are placed in contact. Their combined power is ___.,6 D
+q1ypdqa8-dpcfee,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,16
+q1b52s42-16hpq8a,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens has a focal length of 20 cm. Find its power.,5 D
+qxdbsti-cjhoiu,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2 D and +2 D are placed in contact. Their combined power is ___.,4 D
+q123uy7l-tuetsr,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,15
+qolk54j-1f8pisf,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +1 D and +2 D are placed in contact. Their combined power is ___.,3 D
+quqarby-1miivq,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,12
+q10zwpsa-awo8fo,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +4 D and +4 D are placed in contact. Their combined power is ___.,8 D
+q12io9ub-1ij4liv,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2.5 D and +2 D are placed in contact. Their combined power is ___.,4.5 D
+q1aw8ulu-1v483dm,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +5 D and +3 D are placed in contact. Their combined power is ___.,8 D
+qblkfgx-6ypc0b,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +2.5 D and +3 D are placed in contact. Their combined power is ___.,5.5 D
+qadz0bn-1wmm5kn,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,12
+q1n697t4-iik618,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +5 D and +2 D are placed in contact. Their combined power is ___.,7 D
+q1fhajr6-1dcjl68,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,8
+q1cympoa-8vcda0,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,6
+qpvd520-zy3w2g,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,15
+qxbo4yr-10gd24h,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,40
+q1hyb6sl-lz1089,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 60 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,30
+q1vjz908-v41abk,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,30
+q14ida5w-1kwt8qg,Physics,Optical instruments,True,calculated,P28-O03.1,Two thin lenses of powers +1 D and +4 D are placed in contact. Their combined power is ___.,5 D
+q15as3k2-pt3r46,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 5 cm. Find its magnifying power in normal adjustment.,24
+q1pyr85y-1xfdnsc,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,60
+q1hgn6y2-19dd62c,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 100 cm and an eyepiece of focal length 10 cm. Find its magnifying power in normal adjustment.,10
+q19xl91y-sg8kem,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has an objective of focal length 120 cm and an eyepiece of focal length 4 cm. Find its magnifying power in normal adjustment.,30
+q1mgg5jm-12zl292,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,Find the wavelength of an electromagnetic wave of frequency 1 × 10⁶ Hz. (c = 3 × 10⁸ m/s),3 × 10² m
+qzxy36o-zzyv28,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,Which band in the conventional spectrum order lies beyond X-rays towards higher photon energy?,gamma rays
+qlllxvd-1ttejvh,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,Which of these has the longest wavelength?,radio waves
+q1sr9s7p-1rzx81x,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,A thermal imager records radiation from a warm wall in complete darkness. Which band does it mainly detect?,infrared
+q1jnsl6e-gr0erm,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Security markings on a banknote fluoresce under invisible radiation just beyond violet. Which band is used?,ultraviolet
+q1y71r26-1h7600w,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O02.1,"With ordinary dispersion in a glass prism, which visible colour deviates most?",violet
+qk2znqb-rx03yb,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O03.1,An ideal opaque red surface appears red under white light because it ___.,reflects red light and absorbs the others
+q12kvxs-11wdpmq,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 6 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10⁹ Hz
+q1irt1hp-1jgqn7n,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which radiation is used for cooking and radar?,microwaves
+q16dgk6v-1l7ppnh,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which radiation is used to examine fractures in bones?,X-rays
+q16a7wh5-1sc36zr,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which radiation causes sunburn?,ultraviolet
+qipyq8v-15ljxav,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,All electromagnetic waves travel at the same speed in ___.,a vacuum
+qfmbegz-1fvdzip,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,"Arrange in order of increasing frequency: radio, infrared, visible light, X-rays. The correct order is ___.","radio, infrared, visible light, X-rays"
+qoek8km-9ild8y,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,The colour of light with the longest wavelength is ___.,red
+qx1zubj-146ys6h,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O02.1,"In addition to dispersion, which pair of processes directs sunlight back towards an observer in a primary rainbow?",refraction and internal reflection
+q1fkw09o-12f2hi0,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 5 × 10⁻⁴ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹¹ Hz
+qmezb6q-16jnc0i,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 5 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹³ Hz
+q1ury634-h3mdeu,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,Find the wavelength of an electromagnetic wave of frequency 1 × 10¹⁰ Hz. (c = 3 × 10⁸ m/s),3 × 10⁻² m
+qsarqc6-1w14j0a,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 6 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10¹⁰ Hz
+ql0apjc-isn55k,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,Find the wavelength of an electromagnetic wave of frequency 1 × 10⁹ Hz. (c = 3 × 10⁸ m/s),3 × 10⁻¹ m
+qsfau6a-rig192,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 5 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10⁹ Hz
+q16clngc-1fmwvai,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 3 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹¹ Hz
+q19l0wfr-1cbf9qh,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 6 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10¹⁴ Hz
+qf6tgiy-ve5636,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 1.5 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹⁵ Hz
+q1lktm1u-v3ibo0,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 3 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹⁰ Hz
+qy3vde9-16hzftd,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,Find the wavelength of an electromagnetic wave of frequency 1 × 10⁸ Hz. (c = 3 × 10⁸ m/s),3 m
+q1d5lq48-ymmvdo,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 5 × 10⁻⁸ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹⁵ Hz
+q1ubklp2-oar992,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 1.5 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹¹ Hz
+qjb17co-lf1kry,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 3 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹⁵ Hz
+q19g0mkp-uh5hmd,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 5 × 10⁻⁷ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹⁴ Hz
+q966phh-ybfknf,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 3 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),1 × 10¹⁴ Hz
+qtval3o-1quhyy6,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 6 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),5 × 10¹³ Hz
+q1hsf7g0-qdn1s6,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 5 × 10⁻³ m. Find its frequency. (c = 3 × 10⁸ m/s),6 × 10¹⁰ Hz
+qzzzp1v-mpfo3b,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 1.5 × 10⁻⁶ m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹⁴ Hz
+q1yuoxrw-16ht564,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,An electromagnetic wave has a wavelength of 1.5 × 10⁻² m. Find its frequency. (c = 3 × 10⁸ m/s),2 × 10¹⁰ Hz
 q10bwuaq-wd8t3k,Physics,Electrostatics,True,calculated,P30-O03.1,Two point charges of 2 μC and 2 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),0.4 N
 qutl4l4-1rnq33i,Physics,Electrostatics,True,calculated,P30-O04.2,How much work is done in moving a charge of 5 C through a potential difference of 20 V?,100 J
 q1xbmn2p-1f9iia3,Physics,Electrostatics,True,calculated,P30-O04.1,A potential difference of 200 V is applied across parallel plates 0.1 m apart. Find the electric field intensity between them.,2000 V/m
@@ -6114,30 +6114,30 @@ qq766ro-cr4wgk,Physics,Refraction of light,True,physics desk review,P27-O07.1,An
 qnlcphf-6jrchl,Physics,Refraction of light,True,calculated,P27-O04.1,Light travels from glass (n=1.50) into water (n=1.33). The critical angle is approximately ___.,62.5°
 q1061mew-1b62vvg,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 30 cm from a converging lens of focal length 20 cm. The image distance is ___.,60 cm on the other side
 qp0d7kz-1yjspy5,Physics,Refraction of light,True,physics desk review,P27-O05.1,Optical fibres guide light mainly by ___.,total internal reflection
-qlkwnaq-y9mybo,Physics,Optical instruments,True,pending,,A lens of focal length 25 cm has power ___.,+4 D
-qpdyhkq-127axpu,Physics,Optical instruments,True,pending,,Short sight is corrected with a ___ lens.,concave
-qvhhus6-10aq3w4,Physics,Optical instruments,True,pending,,A lens has power +2 dioptres. Its focal length is ___.,0.5 m
-q1acxcun-1rxqjgb,Physics,Optical instruments,True,pending,,An object is placed 30 cm from a converging lens of focal length 15 cm. The image distance is ___.,30 cm
-qu4qmiw-mghti2,Physics,Optical instruments,True,pending,,"A convex lens forms a real image twice the object's height. If the object is 15 cm from the lens, the image distance magnitude is ___.",30 cm
-q13zy5fo-fr74r8,Physics,Optical instruments,True,pending,,"A compound microscope has tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___.",166.7
-qkadd92-1p3lkt8,Physics,Optical instruments,True,pending,,An astronomical telescope has objective focal length 120 cm and eyepiece focal length 4 cm. Its angular magnification magnitude in normal adjustment is ___.,30
-q151rdzy-1d8juq0,Physics,Optical instruments,True,pending,,A normal eye viewing a distant object forms its image on the ___.,retina
-q1197hwt-177810f,Physics,Optical instruments,True,pending,,A camera and the human eye both form images that are ___.,real and inverted
-q12z3nwl-mr7con,Physics,Optical instruments,True,pending,,A person has a near point farther than the normal 25 cm and has difficulty seeing nearby objects. The defect is ___.,hypermetropia
-qxhpfa4-1lbozfs,Physics,Optical instruments,True,pending,,A projector uses a convex lens of focal length 10 cm. An object is placed 15 cm from it. The image distance is ___.,30 cm
-q4v95gi-1f6t29o,Physics,Optical instruments,True,pending,,A projector forms an image twice the height of a 4 cm slide. The image height is ___.,8 cm
-qz8iri4-3xgzje,Physics,Optical instruments,True,pending,,A hypermetropic eye has a near point of 50 cm. The power of the lens needed to read at 25 cm is approximately ___.,+2.0 D
-qy5conr-iul07l,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which radiation has the shortest wavelength?,gamma rays
-q1yeg34l-o3926b,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which visible colour has the longest wavelength?,Red
-q1gcjsi7-hufla7,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which colour is deviated least by an ordinary glass prism?,red
-qfke2vk-3u2an8,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,A prism separates white light into colours because the refractive index of glass ___.,depends on wavelength
-qun7i9k-6txxom,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,A converging lens has focal length 20 cm. Its power is ___.,+5 D
-q1ddhd8x-pjl4q7,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,"In a simple spectrometer, the narrow slit is placed at the focus of the collimator lens so that the light reaching the prism is ___.",a parallel beam
-q5yx54u-1phjf24,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,A cyan filter and a yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___.,green
-qcaq3kc-gcmkbe,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which instrument is commonly used to detect ionising radiation such as gamma rays?,Geiger–Müller counter
-qaewjwi-1uknd9k,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which electromagnetic radiation is commonly detected using a thermopile because of its heating effect?,infrared
-q1b866mm-ukf0uc,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Light has frequency 6.0 × 10¹⁴ Hz in vacuum. Its wavelength is ___.,5.0 × 10⁻⁷ m
-qo02h6r-bwbr1v,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which device can detect ultraviolet radiation through the photoelectric effect?,a photoelectric cell
+qlkwnaq-y9mybo,Physics,Optical instruments,True,calculated,P28-O03.1,A converging lens in a reading aid has a focal length of +25 cm. What is its power?,+4 D
+qpdyhkq-127axpu,Physics,Optical instruments,True,physics desk review,P28-O06.1,Which lens is prescribed for a distant image that would focus in front of the retina of a relaxed eye?,concave
+qvhhus6-10aq3w4,Physics,Optical instruments,True,calculated,P28-O03.1,A lens has power +2 dioptres. Its focal length is ___.,0.5 m
+q1acxcun-1rxqjgb,Physics,Optical instruments,True,calculated,P28-O01.1,An object is placed 30 cm from a converging lens of focal length 15 cm. The image distance is ___.,30 cm
+qu4qmiw-mghti2,Physics,Optical instruments,True,calculated,P28-O01.1,"A convex lens forms a real image twice the object's height. If the object is 15 cm from the lens, the image distance magnitude is ___.",30 cm
+q13zy5fo-fr74r8,Physics,Optical instruments,True,calculated,P28-O04.1,"A compound microscope has optical tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___.",166.7
+qkadd92-1p3lkt8,Physics,Optical instruments,True,calculated,P28-O04.1,An astronomical telescope has objective focal length 120 cm and eyepiece focal length 4 cm. Its angular magnification magnitude in normal adjustment is ___.,30
+q151rdzy-1d8juq0,Physics,Optical instruments,True,physics desk review,P28-O02.1,A normal eye viewing a distant object forms its image on the ___.,retina
+q1197hwt-177810f,Physics,Optical instruments,True,physics desk review,P28-O02.1,A camera and the human eye both form images that are ___.,real and inverted
+q12z3nwl-mr7con,Physics,Optical instruments,True,physics desk review,P28-O06.1,A young eye has insufficient optical power and would focus distant light behind the retina. Which defect fits?,hypermetropia
+qxhpfa4-1lbozfs,Physics,Optical instruments,True,calculated,P28-O01.1,A projector uses a convex lens of focal length 10 cm. An object is placed 15 cm from it. The image distance is ___.,30 cm
+q4v95gi-1f6t29o,Physics,Optical instruments,True,calculated,P28-O01.1,A projector forms an image twice the height of a 4 cm slide. The image height is ___.,8 cm
+qz8iri4-3xgzje,Physics,Optical instruments,True,calculated,P28-O05.1,A hypermetropic eye has a near point of 50 cm. The power of the lens needed to read at 25 cm is approximately ___.,+2.0 D
+qy5conr-iul07l,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,Which listed radiation is emitted when an excited nucleus loses energy without changing proton or mass number?,gamma rays
+q1yeg34l-o3926b,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.1,Which visible colour has the lowest frequency in the usual school spectrum?,Red
+q1gcjsi7-hufla7,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O02.1,Which colour is deviated least by an ordinary glass prism?,red
+qfke2vk-3u2an8,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O02.1,A prism separates white light into colours because the refractive index of glass ___.,depends on wavelength
+qun7i9k-6txxom,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P28-O03.1,A converging lens has focal length 20 cm. Its power is ___.,+5 D
+q1ddhd8x-pjl4q7,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O02.2,"In a simple spectrometer, the narrow slit is placed at the focus of the collimator lens so that the light reaching the prism is ___.",a parallel beam
+q5yx54u-1phjf24,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O06.1,An ideal cyan filter and an ideal yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___.,green
+qcaq3kc-gcmkbe,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which instrument is commonly used to detect ionising radiation such as gamma rays?,Geiger–Müller counter
+qaewjwi-1uknd9k,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which electromagnetic radiation is commonly detected using a thermopile because of its heating effect?,infrared
+q1b866mm-ukf0uc,Physics,Dispersion of light and electromagnetic spectrum,True,calculated,P29-O07.1,Light has frequency 6.0 × 10¹⁴ Hz in vacuum. Its wavelength is ___.,5.0 × 10⁻⁷ m
+qo02h6r-bwbr1v,Physics,Dispersion of light and electromagnetic spectrum,True,physics desk review,P29-O07.2,Which device can detect ultraviolet radiation through the photoelectric effect?,a photoelectric cell
 q120xdz1-kz1fff,Physics,Electrostatics,True,calculated,P30-O04.1,"At three times the original distance from an isolated point charge, the electric field becomes what fraction of its initial strength?",1/9
 q2fpt81-ejlh9n,Physics,Electrostatics,True,calculated,P30-O04.2,A positive 5 C charge moves from potential 10 V to 30 V. Its increase in potential energy is ___.,100 J
 qsbtv43-lw2y1j,Physics,Electrostatics,True,calculated,P30-O03.1,"Each point charge doubles while their separation quadruples. Relative to the original force, the new magnitude is ___.",one-quarter
@@ -7053,6 +7053,17 @@ qqtob1p-1mxkqb7,Physics,Refraction of light,True,"new, author checked",P27-O03.1
 q6tr7kf-17r98yl,Physics,Refraction of light,True,"new, author checked",P27-O05.1,Light in a right-angle glass prism meets its hypotenuse from inside at 45°. The critical angle to air is 42°. What happens?,Total internal reflection turns it through 90°
 q1x25eng-1k3fb7w,Physics,Refraction of light,True,"new, author checked",P27-O07.2,"For a thin converging lens, the object is 8 cm outside the near focus and its real image lies 18 cm beyond the far focus. Find the focal length.",12 cm
 q1dpm44t-1rxrl2n,Physics,Refraction of light,True,"new, author checked",P27-O08.1,An upright object 3 cm tall stands 30 cm from a converging lens. A screen 60 cm beyond the lens shows a sharp image. Describe it.,6 cm and inverted
+q1uzn2ii-k97v68,Physics,Optical instruments,True,"new, author checked",P28-O01.1,A camera is refocused from a mountain to a nearby flower by moving a single fixed-power lens. How must its distance from the sensor change?,Increase
+q15p88v3-rp5v0h,Physics,Optical instruments,True,"new, author checked",P28-O02.1,Which pair controls the amount of light admitted in an eye and a camera respectively?,Iris and aperture diaphragm
+q10479g1-3zgozf,Physics,Optical instruments,True,"new, author checked",P28-O03.1,Thin lenses of powers +6 D and −2 D are in contact. Find the effective focal length.,+25 cm
+qx2lcbi-2egfjs,Physics,Optical instruments,True,"new, author checked",P28-O04.1,A telescope in normal adjustment has angular magnification magnitude 9 and lens separation 100 cm. Find the focal length of the eyepiece.,10 cm
+q9pjblb-i9ykc5,Physics,Optical instruments,True,"new, author checked",P28-O05.1,An eye needs a −2.5 D lens close to it for distant vision. Where is its unaided far point?,40 cm in front
+q128kpaw-14v2s6u,Physics,Optical instruments,True,"new, author checked",P28-O06.1,A patient sees vertical and horizontal lines sharply at different focus settings because corneal curvature differs by direction. Which correction is suitable?,A cylindrical component aligned to the relevant axis
+q7zydvl-111d1vl,Physics,Dispersion of light and electromagnetic spectrum,True,"new, author checked",P29-O01.1,Equal suitable intensities of red and green light overlap on a white screen. What secondary colour appears?,Yellow
+qd0uy6z-1kgyvt,Physics,Dispersion of light and electromagnetic spectrum,True,"new, author checked",P29-O06.1,An ideal cyan surface is illuminated only by red light. How does it appear?,Black
+qfqiwnp-1qlgktp,Physics,Dispersion of light and electromagnetic spectrum,True,"new, author checked",P29-O02.2,A projected spectrum has broad overlapping images of a wide source. Which change improves separation of neighbouring colours?,Use a narrow slit and focus its dispersed images
+qnmvcdw-8ucaw2,Physics,Dispersion of light and electromagnetic spectrum,True,"new, author checked",P29-O02.1,Which observation distinguishes the primary rainbow from the secondary bow?,The primary has red on the outside and one internal reflection
+q1s1spww-75vjfs,Physics,Dispersion of light and electromagnetic spectrum,True,"new, author checked",P29-O07.2,A receiver must collect a broadcast radio signal. Which source and detector pair is appropriate?,Oscillating antenna current and receiving aerial
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

@@ -651,6 +651,66 @@
     "A mirage is caused by ___.",
     "On a hot day an inferior mirage gives the appearance of water on a dry road. Which mechanism explains the sky image?"
   ],
+  "3111": [
+    "A lens has a focal length of 5 cm. Find its power.",
+    "A converging lens has a focal length of 5 cm. Find its power."
+  ],
+  "3115": [
+    "Long-sightedness (hypermetropia) is corrected using a ___ lens.",
+    "An eye would focus parallel rays behind the retina even with its lens relaxed. Which corrective lens adds positive power?"
+  ],
+  "3116": [
+    "Short-sightedness (myopia) is corrected using a ___ lens.",
+    "Which lens brings the image of a distant scene to the finite far point of a myopic eye?"
+  ],
+  "3117": [
+    "The image on the retina of the eye is ___.",
+    "For an ordinary distant scene viewed in focus, the image on the retina is ___."
+  ],
+  "3119": [
+    "A lens has a focal length of 50 cm. Find its power.",
+    "A converging lens has a focal length of 50 cm. Find its power."
+  ],
+  "3123": [
+    "A lens has a focal length of 40 cm. Find its power.",
+    "A converging lens has a focal length of 40 cm. Find its power."
+  ],
+  "3125": [
+    "A lens has a focal length of 10 cm. Find its power.",
+    "A converging lens has a focal length of 10 cm. Find its power."
+  ],
+  "3130": [
+    "A lens has a focal length of 25 cm. Find its power.",
+    "A converging lens has a focal length of 25 cm. Find its power."
+  ],
+  "3138": [
+    "A lens has a focal length of 20 cm. Find its power.",
+    "A converging lens has a focal length of 20 cm. Find its power."
+  ],
+  "3161": [
+    "Which of these electromagnetic radiations has the shortest wavelength?",
+    "Which band in the conventional spectrum order lies beyond X-rays towards higher photon energy?"
+  ],
+  "3163": [
+    "Which radiation is used in remote controls?",
+    "A thermal imager records radiation from a warm wall in complete darkness. Which band does it mainly detect?"
+  ],
+  "3164": [
+    "Which radiation is used to sterilise surgical equipment and detect fake notes?",
+    "Security markings on a banknote fluoresce under invisible radiation just beyond violet. Which band is used?"
+  ],
+  "3166": [
+    "When white light passes through a prism, the colour that is deviated most is ___.",
+    "With ordinary dispersion in a glass prism, which visible colour deviates most?"
+  ],
+  "3167": [
+    "A red object in white light looks red because it ___.",
+    "An ideal opaque red surface appears red under white light because it ___."
+  ],
+  "3175": [
+    "A rainbow is formed by ___ and ___ of sunlight in raindrops.",
+    "In addition to dispersion, which pair of processes directs sunlight back towards an observer in a primary rainbow?"
+  ],
   "3200": [
     "Charging by induction leaves the body with charge ___ the inducing charge.",
     "A negative rod is brought near a neutral metal sphere. The sphere is grounded briefly, disconnected from ground and then the rod is removed. Its final charge is ___ the inducing charge in sign."
@@ -2942,6 +3002,34 @@
   "6112": [
     "Real depth 6 m, n = 1.5. Apparent depth ___.",
     "Viewed nearly normally from air, a mark lies at a real depth of 6 m in a liquid of index 1.5. Find the apparent depth."
+  ],
+  "6122": [
+    "A lens of focal length 25 cm has power ___.",
+    "A converging lens in a reading aid has a focal length of +25 cm. What is its power?"
+  ],
+  "6123": [
+    "Short sight is corrected with a ___ lens.",
+    "Which lens is prescribed for a distant image that would focus in front of the retina of a relaxed eye?"
+  ],
+  "6127": [
+    "A compound microscope has tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___.",
+    "A compound microscope has optical tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___."
+  ],
+  "6131": [
+    "A person has a near point farther than the normal 25 cm and has difficulty seeing nearby objects. The defect is ___.",
+    "A young eye has insufficient optical power and would focus distant light behind the retina. Which defect fits?"
+  ],
+  "6135": [
+    "Which radiation has the shortest wavelength?",
+    "Which listed radiation is emitted when an excited nucleus loses energy without changing proton or mass number?"
+  ],
+  "6136": [
+    "Which visible colour has the longest wavelength?",
+    "Which visible colour has the lowest frequency in the usual school spectrum?"
+  ],
+  "6141": [
+    "A cyan filter and a yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___.",
+    "An ideal cyan filter and an ideal yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___."
   ],
   "6146": [
     "Distance between two charges tripled. The force becomes ___.",

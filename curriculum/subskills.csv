@@ -958,3 +958,16 @@ P27-O07.1,P27-O07,12,P27-C10 P27-C11,12 13,thin lens formula and rays,local rubr
 P27-O07.2,P27-O07,12,P27-C11,13,Newton form,local rubric met
 P27-O08.1,P27-O08,12,P27-C12,13,lens magnification,local rubric met
 P27-O09.1,P27-O09,12,P27-C08 P27-C09,12,minimum deviation,local rubric met
+P28-O01.1,P28-O01,13,P28-C02,13,instrument image formation,local rubric met
+P28-O02.1,P28-O02,13,P28-C02,13,eye and camera,local rubric met
+P28-O03.1,P28-O03,13,P28-C03,13,lens power,local rubric met
+P28-O04.1,P28-O04,13,P28-C04,13,angular magnification,local rubric met
+P28-O05.1,P28-O05,13,P28-C05,13,near and far point calculations,local rubric met
+P28-O06.1,P28-O06,13,P28-C06,13,vision defects and correction,local rubric met
+P29-O01.1,P29-O01,13,P29-C04,13,additive and subtractive mixing,local rubric met
+P29-O02.1,P29-O02,13,P29-C02 P29-C06,13,dispersion and rainbow,local rubric met
+P29-O02.2,P29-O02,13,P29-C03,13,pure spectrum,local rubric met
+P29-O03.1,P29-O03,13,P29-C05,13,selective reflection,local rubric met
+P29-O06.1,P29-O06,13,P29-C04 P29-C05,13,colour filters,local rubric met
+P29-O07.1,P29-O07,13,P29-C07,13,spectrum order and calculations,local rubric met
+P29-O07.2,P29-O07,13,P29-C07,13,sources detectors and uses,local rubric met

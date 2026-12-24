@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Instruments and spectrum after 24901ad
+
+Hosted 51661933943 passed for mirrors. Verified the remaining 80 historical records, rechecking 34 previously calculated ones too. Added 11 provisional questions, telescope paths and filter diagram. Distinguished the conventional spectrum order from overlapping X-ray and gamma energies and replaced the misleading surgical sterilisation context. The historical 6139 lens-power slot stays in its original topic for compatibility, linked to P28-O03. P29-O04 and O05 repeat P05-O01 and O02 on page 13. Traceability reuses their page 4 evidence without adding skills. The science sampler now shuffles skill representatives after picking variants to reduce weighting by template volume. All eligible reviewed science topics appeared over 1,000 seeded reviewed papers. A further 1,000 standard papers, legacy identity, scoring, storage, offline startup and upgrade from 24901ad passed locally.
+
+Local evidence meets the historical rubric for 594/594 rows, including two repeated gravity rows. 972 subskills under 590 parents plus two separate baseline assessments P40-O12 and C15-O27. 108 topic groups, 6355 standalone plus 60 grouped slots. Of 7152 identities, 4353 calculated, 2164 desk and 635 author-only. Zero untriaged does not imply external verification. Next reconcile the separate baseline assessments with granular reporting and measure actual skill representation in the reviewed pool.
+
 ## Mirrors and refraction after 2793b18
 
 Hosted 51661456577 passed for waves. P26 and P27 rechecked 113 numerical and 12 conceptual items. Fixed 6109. The 15 cm object with f = 10 cm gives v = +30 cm, real and inverted. Changed correct ID from c3 to c1 without renaming choices. The historical test checks all four original selections restore by meaning and preserves old checksums after asserting the specific swap. Stored completed scores are untouched. Also fixed the odd mirror-count bisector assumption with old off-axis credit, index 1.5 water description, mirage model and device applications. Ten provisional questions and two ray diagrams. P27-O01 repeats reflection wording so the adjacent laws are taught together. P27-C10 mixes prism and lens terminology, which is separated in instruction.

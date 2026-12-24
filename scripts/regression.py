@@ -109,6 +109,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d62cc66653f052fd42a073746d3d669502f9a1984ee377960bffd5de47bd6b53'
     prior=before_mirror_fix(page.evaluate('examSlots.slice(0,7051).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='7e9c94bad2e5a58998dc5adece38cb1272dcb9970af2cef41b74299754508897'
+    prior=page.evaluate('examSlots.slice(0,7061).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='312c3215be5024ae08188c437e543302888eb7265c96104b7cbcdee2fc9b1d1c'
     original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -139,7 +141,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,622,2878], Chemistry:[30,345,1391]
+        Physics:[45,633,2889], Chemistry:[30,345,1391]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -147,7 +149,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1535','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1546','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -285,8 +287,10 @@ def check_bank(page):
     'Word stress':2, 'Emphatic stress':2,
     'Ordinary, figurative and idiomatic usage':6
   };
+        const checkedTopics=new Set();
         for(let n=0;n<1000;n++){
           const ids=sampleTestIds(true);
+          for(const i of ids.slice(60))checkedTopics.add(examSlots[i].subject+'|'+examSlots[i].topic);
           check(![4762,6073,6077].some(i=>ids.includes(i)),'extension in CBT');
           check(ids.length===180 && ids.every(i=>reviewedSlots.has(i)&&!retiredSlots.has(i)),'unchecked item');
           const qs=ids.map(i=>examSlots[i]);
@@ -306,6 +310,11 @@ def check_bank(page):
           }
           readings.add(ids[0]); readings.add(ids[5]);
           checkedPapers.add(ids.join());
+        }
+        for(const [subject,topics] of Object.entries(scienceTopics)){
+          for(const [name,slots] of Object.entries(topics)){
+            if(slots.some(i=>reviewedSlots.has(i)))check(checkedTopics.has(subject+'|'+name),'missing reviewed topic '+name);
+          }
         }
         check(readings.size===readingBlocks.length,'reading variety');
         for(const [t,v] of rotations)check(v.size>1,'fixed category '+t);

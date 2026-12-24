@@ -2019,5 +2019,40 @@
   ],
   "P27-O09": [
     "08+09:minimum deviation"
+  ],
+  "P28-O01": [
+    "02:instrument image formation"
+  ],
+  "P28-O02": [
+    "02:eye and camera"
+  ],
+  "P28-O03": [
+    "03:lens power"
+  ],
+  "P28-O04": [
+    "04:angular magnification"
+  ],
+  "P28-O05": [
+    "05:near and far point calculations"
+  ],
+  "P28-O06": [
+    "06:vision defects and correction"
+  ],
+  "P29-O01": [
+    "04:additive and subtractive mixing"
+  ],
+  "P29-O02": [
+    "02+06:dispersion and rainbow",
+    "03:pure spectrum"
+  ],
+  "P29-O03": [
+    "05:selective reflection"
+  ],
+  "P29-O06": [
+    "04+05:colour filters"
+  ],
+  "P29-O07": [
+    "07:spectrum order and calculations",
+    "07:sources detectors and uses"
   ]
 }

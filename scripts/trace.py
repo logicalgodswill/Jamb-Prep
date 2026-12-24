@@ -224,8 +224,11 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
         assert ids
         status='full reviewed'
-    if key in accepted:
-        ids=[i for i,r in reviews.items() if r['Skill'].startswith(key+'.')]
+    # Page 13 repeats gravitation objectives from page 4 inside the colour section.
+    # Reuse the original reviewed evidence, without creating duplicate skills.
+    parent={'P29-O04':'P05-O01','P29-O05':'P05-O02'}.get(key,key)
+    if parent in accepted:
+        ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
