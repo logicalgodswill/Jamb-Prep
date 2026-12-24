@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Cross-subject review after 3ad6f97
+
+The English hosted run 51531806519 passed. The local total is 45 topics and 134/594 full objectives with 311/331 defined skills. Of 6,735 identities, 2,557 have computed keys, 1,189 have desk checks, 220 are author checked and 2,769 are pending. Reviewed topic practice has 2,494 entries plus the separate reading blocks.
+
+M17 p. 5 adds 69 recomputed keys and five applications on endpoints, stationary inflection, related rates, signs and constraints. The plotted quadratic uses the points (0,5), (2,1), (5,10). P20 pp. 9–10 adds nine computed keys, 21 desk checks and seven author questions. Three compression stems now specify impacts per unit wall area. Their previous geometry was insufficient to infer a total rate, so revision 10 preserves earlier nonblank attempts. See scripts/applications_check.py. C17-O26–29 p. 12 adds 29 desk checks and six author questions. Distinguish triglyceride hydrolysis, sulfonation and neutralisation, and hardening by hydrogenation. Ester names alone do not establish natural-source coverage. The palm oil application supplies that evidence. Reference conventions include OpenStax University Physics vol. 2 ch. 2 and Organic Chemistry chs. 21, 24 and 27.
+
+Source, identity, trace, integrity and 2,000 sampled tests passed with offline recovery from 37fb849 and 3ad6f97. Next are M22 and M23.
 ## English CBT milestone after 37fb849
 
 42 locally accepted topics. The five additions are Mood, tense, aspect and number (31 earlier items), Degree and question tags (45), Word classes (27), Clause and sentence patterns (24), and Ordinary, figurative and idiomatic usage (63). E02-O01 and E02-O04 on p. 2 bring the local total to 125/594, with 285/305 defined skills met. The E02-O04 check combines the existing punctuation ledger with topic-review.csv. The 13 new items are author checks, including plural forms and formal conditional expressions. English E01 reading objectives still need fuller review.

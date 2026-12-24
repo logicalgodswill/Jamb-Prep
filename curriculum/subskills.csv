@@ -304,3 +304,29 @@ C04-O20.2,C04-O20,3,C04-C09,3,infer half-life,local rubric met
 C04-O21.1,C04-O21,3,C04-C10,3,conserve mass number and charge,local rubric met
 C04-O21.2,C04-O21,3,C04-C10,3,balance a production reaction,local rubric met
 C04-O22.1,C04-O22,3,C04-C10,3,match isotope uses to properties,local rubric met
+M17-O01.1,M17-O01,5,M17-C02,5,velocity and acceleration,local rubric met
+M17-O01.2,M17-O01,5,M17-C02,5,geometric and related rates,local rubric met
+M17-O01.3,M17-O01,5,M17-C03,5,stationary abscissa,local rubric met
+M17-O01.4,M17-O01,5,M17-C03,5,classify extrema and evaluate values,local rubric met
+M17-O01.5,M17-O01,5,M17-C03,5,constrained optimisation,local rubric met
+M17-O01.6,M17-O01,5,M17-C03,5,check boundary extrema,local rubric met
+P20-O01.1,P20-O01,9,P20-C03,9,distinguish atoms and molecules,local rubric met
+P20-O01.2,P20-O01,9,P20-C04,9,use fixed atomic proportions,local rubric met
+P20-O02.1,P20-O02,9,P20-C04 P20-C05,9,explain Brownian motion,local rubric met
+P20-O02.2,P20-O02,9,P20-C04 P20-C05,9,interpret diffusion,local rubric met
+P20-O02.3,P20-O02,9,P20-C04 P20-C05,9,cohesion adhesion and capillary action,local rubric met
+P20-O02.4,P20-O02,9,P20-C04 P20-C05,9,relate contact angle to wetting,local rubric met
+P20-O03.1,P20-O03,9,P20-C07,9,assess ideal gas assumptions,local rubric met
+P20-O04.1,P20-O04,9,P20-C08,9,thermal motion and temperature,local rubric met
+P20-O04.2,P20-O04,9,P20-C08,9,pressure and Boyle law,local rubric met
+P20-O04.3,P20-O04,9,P20-C08,9,Charles law at constant pressure,local rubric met
+P20-O04.4,P20-O04,9,P20-C08,9,particle changes in solids liquids and gases,local rubric met
+P20-O04.5,P20-O04,9,P20-C08,9,interpret a heating curve,local rubric met
+C17-O26.1,C17-O26,12,C17-C12,12,recognise natural sources,local rubric met
+C17-O26.2,C17-O26,12,C17-C12,12,name esters and identify reactants,local rubric met
+C17-O27.1,C17-O27,12,C17-C12,12,hydrolyse triglycerides,local rubric met
+C17-O27.2,C17-O27,12,C17-C12,12,produce synthetic detergent,local rubric met
+C17-O27.3,C17-O27,12,C17-C12,12,harden vegetable oils,local rubric met
+C17-O28.1,C17-O28,12,C17-C12,12,interpret cleaning and hard water observations,local rubric met
+C17-O29.1,C17-O29,12,C17-C13,12,classify amines by nitrogen substitution,local rubric met
+C17-O29.2,C17-O29,12,C17-C13,12,explain basicity,local rubric met

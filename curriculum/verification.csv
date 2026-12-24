@@ -90,7 +90,7 @@ q1yfmnf1-2ebphx,Mathematics,Trigonometry,True,pending,,"From a point 60 m from t
 qizs200-1ps1jbo,Mathematics,Trigonometry,True,pending,,A ship sails 8 km due north and then 6 km due east. Find its bearing from the starting point.,037°
 q1v2jvo6-bqn34k,Mathematics,Differentiation,True,pending,,Find dy/dx if y = (2x + 1)³.,6(2x + 1)²
 qc29vmi-wmanqi,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = x³ − 3x² + 2 at x = 3.,9
-qeqhyrl-19xo31,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = x² − 6x + 11.,2
+qeqhyrl-19xo31,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = x² − 6x + 11.,2
 q1bvyer6-el5clq,Mathematics,Integration,True,pending,,Evaluate the integral of (3x² + 2x) dx from x = 1 to x = 2.,10
 q1r1b72s-11hwb1m,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, Mathematics is represented by a sector of angle 72°. What percentage of the total does it represent?",20%
 q1uykbfr-2eyiqn,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 9, 4, 7, 5, 8, 6, 10.",6.5
@@ -118,7 +118,7 @@ qyity5f-n9mlbv,Physics,Gas laws,True,pending,,A gas occupies 600 cm³ at 27 °C 
 qse5bgn-wo9b79,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water from 20 °C to 60 °C? (c = 4200 J/kg K),8.4 × 10⁴ J
 qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
 qoab9it-r9vip7,Physics,Vapours,True,pending,,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
-q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,True,pending,,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of its molecules with the walls of the container
+q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of its molecules with the walls of the container
 qcbe064-1fg1iky,Physics,Heat transfer,True,pending,,"In a vacuum flask, heat loss by radiation is reduced by ___.",the silvered walls
 q1cfm166-10bqux8,Physics,Waves,True,calculated,"rule 121, 330 m/s",A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.,330 m/s
 q1h6koyd-3gqh5d,Physics,Propagation of sound waves,True,pending,,A man 170 m from a cliff claps and hears the echo after 1 s. Find the speed of sound.,340 m/s
@@ -154,7 +154,7 @@ q54ia8j-192rqjj,Chemistry,Chemical bonding and shapes of molecules,True,chemistr
 q10o8l28-1txelx2,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of the ammonia molecule is ___.,pyramidal
 q8btrnz-ey8z0t,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,Uranium-238 (atomic number 92) emits an alpha particle. The atomic number and mass number of the product are ___ respectively.,90 and 234
 q7k8a7o-1ub94pu,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive isotope has a half-life of 6 hours. What mass of an 80 g sample remains after 24 hours?,5 g
-qg4jgae-1rhvwok,Chemistry,"Alkanoates, soaps and amines",True,pending,,Ethanoic acid reacts with ethanol in the presence of concentrated acid to give water and ___.,ethyl ethanoate
+qg4jgae-1rhvwok,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,Ethanoic acid reacts with ethanol in the presence of concentrated acid to give water and ___.,ethyl ethanoate
 qpjlj3y-ivcy0i,Chemistry,Water,True,chemistry desk review,C06-O04.1,Temporary hardness of water is caused by ___.,calcium hydrogen trioxocarbonate(IV)
 qadc7tu-rkzj8w,Chemistry,Water,True,chemistry desk review,C06-O07.1,A substance that absorbs moisture from the air without dissolving in it is described as ___.,hygroscopic
 q1gemmk1-12tjy1t,Chemistry,"Solubility, solutions and colloids",True,pending,,The solubility of a salt is 36 g per 100 g of water at 25 °C. What mass of the salt saturates 250 g of water at that temperature?,90 g
@@ -223,8 +223,8 @@ q72ztou-bn1s16,Mathematics,Coordinate geometry,True,pending,,"Find the midpoint 
 q1d029aw-1bwmb9y,Mathematics,Coordinate geometry,True,pending,,"Find the distance between (1, 2) and (4, 6).",5
 q14tde8l-wq5no1,Mathematics,Trigonometry,True,pending,,Find the value of sin 150°.,1/2
 q1adk6gp-1ghjdlh,Mathematics,Differentiation,True,pending,,Differentiate y = 5x⁴ − 3x² + 7 with respect to x.,20x³ − 6x
-q172waie-l4rsm,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = t³ − 6t² + 9t. Find its velocity when t = 2.,−3
-q11p7jtf-nohehr,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = 8x − x².,16
+q172waie-l4rsm,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = t³ − 6t² + 9t. Find its velocity when t = 2.,−3
+q11p7jtf-nohehr,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = 8x − x².,16
 q1a1gn13-1lm5iat,Mathematics,Integration,True,pending,,Find the integral of (4x³ − 2x) dx.,x⁴ − x² + c
 q1o4vphf-1bo3y89,Mathematics,Integration,True,pending,,Find the area under y = 2x from x = 0 to x = 3.,9
 q1dd1h8i-ab1cva,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows 12, 18, 30 and 20 students in four classes. What fraction of all students are in the third class?",3/8
@@ -267,8 +267,8 @@ qkfg5lf-jhjlml,Physics,Change of state,True,physics desk review,P18-O03.1,The bo
 qbt50sb-53ed1j,Physics,Change of state,True,physics desk review,P18-O03.2,Dissolved impurities ___ the freezing point of water.,lower
 qbm778n-1sq5jal,Physics,Vapours,True,pending,,The dew point is the temperature at which air becomes ___.,saturated with water vapour
 q156257n-j3i79n,Physics,Vapours,True,pending,,An instrument used to measure humidity is the ___.,hygrometer
-qv220j0-mbermo,Physics,Structure of matter and kinetic theory,True,pending,,Brownian motion provides evidence for ___.,the random motion of molecules
-qvb81p5-161gsjb,Physics,Structure of matter and kinetic theory,True,pending,,A rise in temperature of a gas increases the ___ of its molecules.,average kinetic energy
+qv220j0-mbermo,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,Brownian motion provides evidence for ___.,the random motion of molecules
+qvb81p5-161gsjb,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,A rise in temperature of a gas increases the ___ of its molecules.,average kinetic energy
 qdeoq53-1d3drkj,Physics,Heat transfer,True,pending,,A land breeze blows ___.,from land to sea at night
 qv95zdt-1xq85w9,Physics,Heat transfer,True,pending,,Which of these is the best conductor of heat?,copper
 q5qp26c-1l4ml50,Physics,Waves,True,pending,,Which of these is a transverse wave?,light
@@ -338,8 +338,8 @@ q13qh757-apjg2p,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,
 q1fpxp7a-gognui,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Ethanol can be produced by the fermentation of ___ using yeast.,glucose (sugar)
 q16qy7fu-1maqjrq,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,"Ethanol is oxidised by acidified potassium dichromate(VI), in excess, to ___.",ethanoic acid
 q1on13zr-y6vrdb,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of alkanoic acids is ___.,–COOH
-q1xih2x1-10ixk0n,Chemistry,"Alkanoates, soaps and amines",True,pending,,Soap is made by heating fats or oils with ___.,sodium hydroxide solution
-q1il98he-1vcxphe,Chemistry,"Alkanoates, soaps and amines",True,pending,,Detergents differ from soaps because they ___.,do not form scum with hard water
+q1xih2x1-10ixk0n,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.1,Soap is made by heating fats or oils with ___.,sodium hydroxide solution
+q1il98he-1vcxphe,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Detergents differ from soaps because they ___.,do not form scum with hard water
 qnme0fc-pq6lqg,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,"Starch is detected by adding ___, which gives a blue-black colour.",iodine solution
 q1scmraz-1pvdq75,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Proteins are polymers of ___.,amino acids
 qyib00z-1e7s0if,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Polythene is formed from ethene by ___ polymerisation.,addition
@@ -1306,66 +1306,66 @@ q1i23set-193k11n,Mathematics,Differentiation,True,calculated,"rule 1252, 108","F
 qon233o-c62kug,Mathematics,Differentiation,True,pending,,Differentiate y = 3x⁴ − 2x + 5 with respect to x.,12x³ − 2
 qe1hou6-5t4ari,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = 4x³ + 3x² at x = 3.,126
 q1j78ukb-15sggt5,Mathematics,Differentiation,True,pending,,Differentiate y = (5x + 5)^4.,20(5x + 5)^3
-qttgh7a-cuwy4c,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = x² − 10x − 1.,5
-qkhstr7-ddw035,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 3x² − 12x + 2.,−10
-qn48qyg-3v431m,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 4x + 7.,11
-q9vwd1t-xly0ip,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 2t² + 4t. Find its velocity when t = 4.,20
-qskfy4k-12b4xgw,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 4t³. Find its acceleration when t = 3.,72
-qfcei0k-1qwuopy,Mathematics,Application of differentiation,True,pending,,Two numbers add up to 50. Find the largest possible value of their product.,625
-q1w1dwzc-ovoaf6,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = x² − 10x + 6.,5
-q12mw430-xn25ke,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 2x² − 4x + 4.,2
-q9ax7pa-tpauz6,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 6x.,9
-qo79opg-yp85fo,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 2t² + 2t. Find its velocity when t = 3.,14
-q1i4whnw-1fb43xw,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 1t³. Find its acceleration when t = 2.,12
-q55uygp-12vskcp,Mathematics,Application of differentiation,True,pending,,"The area of a circle is A = πr². Find dA/dr when r = 10, in terms of π.",20π
-q36iq5i-1hfal6u,Mathematics,Application of differentiation,True,pending,,Two numbers add up to 10. Find the largest possible value of their product.,25
-q1vs4cbz-jo2m5h,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = x² − 6x + 3.,3
-q12q6ofc-1nt86y0,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 3x² − 12x + 9.,−3
-qj5gu8j-1gb9oi5,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −2x² + 12x + 8.,26
-q188b31c-rufrbg,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 5t² + 9t. Find its velocity when t = 5.,59
-q1r5c3lr-1j9pc1h,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 2t³. Find its acceleration when t = 4.,48
-q19a9uyj-18bi95x,Mathematics,Application of differentiation,True,pending,,"The area of a circle is A = πr². Find dA/dr when r = 12, in terms of π.",24π
-q1gio1h9-6mcwkl,Mathematics,Application of differentiation,True,pending,,Two numbers add up to 12. Find the largest possible value of their product.,36
-qvhu7g-1nbd0ro,Mathematics,Application of differentiation,True,pending,,A rectangle has a perimeter of 24 m. Find its maximum area.,36 m²
-q7tzhxd-121rmnt,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = −2x² − 12x − 5.,−3
-qpvhzz7-13n8z7d,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = x² − 4x + 7.,3
-q14mnyxq-ajzmhs,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 8x + 1.,17
-q1ve25vy-1962grw,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 2t² + 1t. Find its velocity when t = 4.,17
-qjzp3k2-1tmydqm,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 1t³. Find its acceleration when t = 3.,18
-q14k6yna-a5fk0q,Mathematics,Application of differentiation,True,pending,,"The area of a circle is A = πr². Find dA/dr when r = 5, in terms of π.",10π
-q1dyxpyj-1n71ped,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = 3x² − 18x − 6.,3
-q1otesqz-295rgf,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 3x² − 6x + 2.,−1
-q6wy572-1l4z6zc,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 10x + 2.,27
-q1moua10-gvsm7e,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 3t² + 8t. Find its velocity when t = 1.,14
-qr5yw4t-pz2mkv,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = 2x² + 5.,0
-q1pk93dk-18puvdm,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = x² − 2x + 4.,3
-q1vnmpr8-psue2s,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 4x + 4.,8
-q1ej4rfa-cz7c28,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 5t² + 7t. Find its velocity when t = 3.,37
-q1krgmie-1gc7g9w,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 1t³. Find its acceleration when t = 4.,24
-q13nqd8h-1xptnod,Mathematics,Application of differentiation,True,pending,,Two numbers add up to 30. Find the largest possible value of their product.,225
-q1nv7b5w-5nvr4q,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = −2x² + 16x + 3.,4
-qqhww9v-naer9f,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 3x² − 18x + 9.,−18
-qva37jf-mngcrz,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 2x + 7.,8
-q1ps8epv-1wkj6c7,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 4t² + 7t. Find its velocity when t = 3.,31
-qaspgmy-f9bql6,Mathematics,Application of differentiation,True,pending,,"The area of a circle is A = πr². Find dA/dr when r = 8, in terms of π.",16π
-q1vrv5qk-dhi37u,Mathematics,Application of differentiation,True,pending,,A rectangle has a perimeter of 20 m. Find its maximum area.,25 m²
-q16ajaac-1uvq3uy,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = 2x² − 20x − 6.,5
-qtww1id-d7ckt5,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 3x² − 12x + 6.,−6
-q1v626rf-8po1xd,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −2x² + 12x + 1.,19
-qytpc46-1xx43h0,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 5t² + 9t. Find its velocity when t = 2.,29
-qwo16dt-10lya8f,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 3t³. Find its acceleration when t = 5.,90
-qagdnlc-qok3le,Mathematics,Application of differentiation,True,pending,,"The area of a circle is A = πr². Find dA/dr when r = 3, in terms of π.",6π
-qx66kle-3n6sd0,Mathematics,Application of differentiation,True,pending,,Two numbers add up to 24. Find the largest possible value of their product.,144
-q1mxf709-ye9vj7,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = x² + 2x − 1.,−1
-q1wmqt7j-d6laq7,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 2x² − 20x + 9.,−41
-q1wfodyb-3jhkf,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 2x + 3.,4
-q1l6fx0y-1ct0ei,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 2t² + 5t. Find its velocity when t = 4.,21
-q1x1agme-1cbirj8,Mathematics,Application of differentiation,True,pending,,A particle moves so that s = 3t³. Find its acceleration when t = 3.,54
-q15gibnm-73rnha,Mathematics,Application of differentiation,True,pending,,"The area of a circle is A = πr². Find dA/dr when r = 6, in terms of π.",12π
-qhnv0hk-1okajlw,Mathematics,Application of differentiation,True,pending,,Two numbers add up to 40. Find the largest possible value of their product.,400
-q1gymnlo-15thloe,Mathematics,Application of differentiation,True,pending,,Find the value of x at the turning point of y = 2x² − 12x − 6.,3
-q1xy9qx-1rmmzmz,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = 2x² − 16x + 5.,−27
-qwz7z18-gb92p2,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = −x² + 8x + 8.,24
+qttgh7a-cuwy4c,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = x² − 10x − 1.,5
+qkhstr7-ddw035,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 3x² − 12x + 2.,−10
+qn48qyg-3v431m,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 4x + 7.,11
+q9vwd1t-xly0ip,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 2t² + 4t. Find its velocity when t = 4.,20
+qskfy4k-12b4xgw,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 4t³. Find its acceleration when t = 3.,72
+qfcei0k-1qwuopy,Mathematics,Application of differentiation,True,calculated,M17-O01.5,Two numbers add up to 50. Find the largest possible value of their product.,625
+q1w1dwzc-ovoaf6,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = x² − 10x + 6.,5
+q12mw430-xn25ke,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 2x² − 4x + 4.,2
+q9ax7pa-tpauz6,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 6x.,9
+qo79opg-yp85fo,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 2t² + 2t. Find its velocity when t = 3.,14
+q1i4whnw-1fb43xw,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 1t³. Find its acceleration when t = 2.,12
+q55uygp-12vskcp,Mathematics,Application of differentiation,True,calculated,M17-O01.2,"The area of a circle is A = πr². Find dA/dr when r = 10, in terms of π.",20π
+q36iq5i-1hfal6u,Mathematics,Application of differentiation,True,calculated,M17-O01.5,Two numbers add up to 10. Find the largest possible value of their product.,25
+q1vs4cbz-jo2m5h,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = x² − 6x + 3.,3
+q12q6ofc-1nt86y0,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 3x² − 12x + 9.,−3
+qj5gu8j-1gb9oi5,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −2x² + 12x + 8.,26
+q188b31c-rufrbg,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 5t² + 9t. Find its velocity when t = 5.,59
+q1r5c3lr-1j9pc1h,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 2t³. Find its acceleration when t = 4.,48
+q19a9uyj-18bi95x,Mathematics,Application of differentiation,True,calculated,M17-O01.2,"The area of a circle is A = πr². Find dA/dr when r = 12, in terms of π.",24π
+q1gio1h9-6mcwkl,Mathematics,Application of differentiation,True,calculated,M17-O01.5,Two numbers add up to 12. Find the largest possible value of their product.,36
+qvhu7g-1nbd0ro,Mathematics,Application of differentiation,True,calculated,M17-O01.5,A rectangle has a perimeter of 24 m. Find its maximum area.,36 m²
+q7tzhxd-121rmnt,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = −2x² − 12x − 5.,−3
+qpvhzz7-13n8z7d,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = x² − 4x + 7.,3
+q14mnyxq-ajzmhs,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 8x + 1.,17
+q1ve25vy-1962grw,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 2t² + 1t. Find its velocity when t = 4.,17
+qjzp3k2-1tmydqm,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 1t³. Find its acceleration when t = 3.,18
+q14k6yna-a5fk0q,Mathematics,Application of differentiation,True,calculated,M17-O01.2,"The area of a circle is A = πr². Find dA/dr when r = 5, in terms of π.",10π
+q1dyxpyj-1n71ped,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = 3x² − 18x − 6.,3
+q1otesqz-295rgf,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 3x² − 6x + 2.,−1
+q6wy572-1l4z6zc,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 10x + 2.,27
+q1moua10-gvsm7e,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 3t² + 8t. Find its velocity when t = 1.,14
+qr5yw4t-pz2mkv,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = 2x² + 5.,0
+q1pk93dk-18puvdm,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = x² − 2x + 4.,3
+q1vnmpr8-psue2s,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 4x + 4.,8
+q1ej4rfa-cz7c28,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 5t² + 7t. Find its velocity when t = 3.,37
+q1krgmie-1gc7g9w,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 1t³. Find its acceleration when t = 4.,24
+q13nqd8h-1xptnod,Mathematics,Application of differentiation,True,calculated,M17-O01.5,Two numbers add up to 30. Find the largest possible value of their product.,225
+q1nv7b5w-5nvr4q,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = −2x² + 16x + 3.,4
+qqhww9v-naer9f,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 3x² − 18x + 9.,−18
+qva37jf-mngcrz,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 2x + 7.,8
+q1ps8epv-1wkj6c7,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 4t² + 7t. Find its velocity when t = 3.,31
+qaspgmy-f9bql6,Mathematics,Application of differentiation,True,calculated,M17-O01.2,"The area of a circle is A = πr². Find dA/dr when r = 8, in terms of π.",16π
+q1vrv5qk-dhi37u,Mathematics,Application of differentiation,True,calculated,M17-O01.5,A rectangle has a perimeter of 20 m. Find its maximum area.,25 m²
+q16ajaac-1uvq3uy,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = 2x² − 20x − 6.,5
+qtww1id-d7ckt5,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 3x² − 12x + 6.,−6
+q1v626rf-8po1xd,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −2x² + 12x + 1.,19
+qytpc46-1xx43h0,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 5t² + 9t. Find its velocity when t = 2.,29
+qwo16dt-10lya8f,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 3t³. Find its acceleration when t = 5.,90
+qagdnlc-qok3le,Mathematics,Application of differentiation,True,calculated,M17-O01.2,"The area of a circle is A = πr². Find dA/dr when r = 3, in terms of π.",6π
+qx66kle-3n6sd0,Mathematics,Application of differentiation,True,calculated,M17-O01.5,Two numbers add up to 24. Find the largest possible value of their product.,144
+q1mxf709-ye9vj7,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = x² + 2x − 1.,−1
+q1wmqt7j-d6laq7,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 2x² − 20x + 9.,−41
+q1wfodyb-3jhkf,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 2x + 3.,4
+q1l6fx0y-1ct0ei,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 2t² + 5t. Find its velocity when t = 4.,21
+q1x1agme-1cbirj8,Mathematics,Application of differentiation,True,calculated,M17-O01.1,A particle moves so that s = 3t³. Find its acceleration when t = 3.,54
+q15gibnm-73rnha,Mathematics,Application of differentiation,True,calculated,M17-O01.2,"The area of a circle is A = πr². Find dA/dr when r = 6, in terms of π.",12π
+qhnv0hk-1okajlw,Mathematics,Application of differentiation,True,calculated,M17-O01.5,Two numbers add up to 40. Find the largest possible value of their product.,400
+q1gymnlo-15thloe,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the value of x at the turning point of y = 2x² − 12x − 6.,3
+q1xy9qx-1rmmzmz,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the minimum value of y = 2x² − 16x + 5.,−27
+qwz7z18-gb92p2,Mathematics,Application of differentiation,True,calculated,M17-O01.4,Find the maximum value of y = −x² + 8x + 8.,24
 q353pfe-wygaf8,Mathematics,Integration,True,pending,,Find ∫ (5x⁴ + 4) dx.,x⁵ + 4x + c
 q1ck1tq6-11v3jmk,Mathematics,Integration,True,calculated,"rule 1368, 32",Evaluate the integral of 8x^3 from x = 0 to x = 2.,32
 q1j0oeei-p1u428,Mathematics,Integration,True,pending,,Find the area under the curve y = 2x from x = 0 to x = 1.,1
@@ -2710,28 +2710,28 @@ q500kfz-aq1cjj,Physics,Vapours,True,calculated,"rule 2667, 50 %",The vapour pres
 qplztep-1j6efil,Physics,Vapours,True,calculated,"rule 2667, 40 %",The vapour pressure in the air is 8 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,40%
 qh66ak1-17beof3,Physics,Vapours,True,calculated,"rule 2667, 20 %",The vapour pressure in the air is 4 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,20%
 q1qr1hho-tnw3pu,Physics,Vapours,True,calculated,"rule 2667, 60 %",The vapour pressure in the air is 18 mmHg and the saturated vapour pressure at that temperature is 30 mmHg. Find the relative humidity.,60%
-qt460cl-cipjij,Physics,Structure of matter and kinetic theory,True,pending,,The absolute temperature of a gas is multiplied by 2. The average kinetic energy of its molecules is multiplied by ___.,2
-q1mbi756-53mura,Physics,Structure of matter and kinetic theory,True,pending,,The absolute temperature of a gas is multiplied by 9. The r.m.s. speed of its molecules is multiplied by ___.,3
-q1id6v01-y2pvsl,Physics,Structure of matter and kinetic theory,True,pending,,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of molecules with the walls of the container
-qlgs1tk-q861za,Physics,Structure of matter and kinetic theory,True,pending,,Brownian motion provides evidence for ___.,the random motion of molecules
-q1o9nkha-7ddh3c,Physics,Structure of matter and kinetic theory,True,pending,,Surface tension is caused by ___.,cohesive forces between the molecules of a liquid
-qjdavwy-1wifxpk,Physics,Structure of matter and kinetic theory,True,pending,,Water rises in a narrow glass tube (capillarity) because ___.,adhesion between water and glass is greater than cohesion in water
-q1hl0541-1yi2fqn,Physics,Structure of matter and kinetic theory,True,pending,,The spreading of a gas to fill its container is called ___.,diffusion
-q1jxzct1-alnlp9,Physics,Structure of matter and kinetic theory,True,pending,,In which state of matter are the molecules farthest apart?,gas
-q17gddnx-wn1dqn,Physics,Structure of matter and kinetic theory,True,pending,,The molecular theory explains the rise of water in a capillary tube by ___.,adhesion and surface tension
-qa6ofj3-ggkiwp,Physics,Structure of matter and kinetic theory,True,pending,,Mercury does not wet glass because ___.,cohesion is greater than adhesion
-qr8nzrm-1i98po,Physics,Structure of matter and kinetic theory,True,pending,,The existence of Brownian motion supports the idea that ___.,matter is made of moving particles
-qeiow68-zlfoy8,Physics,Structure of matter and kinetic theory,True,pending,,A gas exerts pressure on its container because its molecules ___.,collide with the walls and change momentum
-q8mz1c9-nv9xqz,Physics,Structure of matter and kinetic theory,True,pending,,Which assumption is NOT part of the kinetic theory of gases?,molecules attract each other strongly
-q7ryh23-p20jqj,Physics,Structure of matter and kinetic theory,True,pending,,"If the volume of a gas is reduced to 1/4 at constant temperature, the number of molecular collisions per second on the walls ___.",increases (about 4 times)
-q7p9a43-1bw3zav,Physics,Structure of matter and kinetic theory,True,pending,,Evaporation is a ___ process that takes place ___.,surface; at any temperature
-q1ti4y04-1sqml1o,Physics,Structure of matter and kinetic theory,True,pending,,Which of these is a property of solids but not of liquids?,a definite shape
-q1nr8yuw-huovbg,Physics,Structure of matter and kinetic theory,True,pending,,The absolute temperature of a gas is multiplied by 4. The r.m.s. speed of its molecules is multiplied by ___.,2
-q10s9tz3-1yklu97,Physics,Structure of matter and kinetic theory,True,pending,,"If the volume of a gas is reduced to 1/3 at constant temperature, the number of molecular collisions per second on the walls ___.",increases (about 3 times)
-q6a0ggy-hq6ea6,Physics,Structure of matter and kinetic theory,True,pending,,The absolute temperature of a gas is multiplied by 16. The r.m.s. speed of its molecules is multiplied by ___.,4
-qbvjv3x-1k4264t,Physics,Structure of matter and kinetic theory,True,pending,,The absolute temperature of a gas is multiplied by 4. The average kinetic energy of its molecules is multiplied by ___.,4
-q1ik5vlu-10jc5xw,Physics,Structure of matter and kinetic theory,True,pending,,The absolute temperature of a gas is multiplied by 3. The average kinetic energy of its molecules is multiplied by ___.,3
-qtz4szj-7630ff,Physics,Structure of matter and kinetic theory,True,pending,,"If the volume of a gas is reduced to 1/2 at constant temperature, the number of molecular collisions per second on the walls ___.",increases (about 2 times)
+qt460cl-cipjij,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 2. The average kinetic energy of its molecules is multiplied by ___.,2
+q1mbi756-53mura,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 9. The r.m.s. speed of its molecules is multiplied by ___.,3
+q1id6v01-y2pvsl,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of molecules with the walls of the container
+qlgs1tk-q861za,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,Brownian motion provides evidence for ___.,the random motion of molecules
+q1o9nkha-7ddh3c,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.3,Surface tension is caused by ___.,cohesive forces between the molecules of a liquid
+qjdavwy-1wifxpk,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.3,Water rises in a narrow glass tube (capillarity) because ___.,adhesion between water and glass is greater than cohesion in water
+q1hl0541-1yi2fqn,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.2,Perfume vapour spreads through still air from a region of high concentration to regions of low concentration. This process is called ___.,diffusion
+q1jxzct1-alnlp9,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.4,In which state of matter are the molecules farthest apart?,gas
+q17gddnx-wn1dqn,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.3,The molecular theory explains the rise of water in a capillary tube by ___.,adhesion and surface tension
+qa6ofj3-ggkiwp,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.3,Mercury does not wet glass because ___.,cohesion is greater than adhesion
+qr8nzrm-1i98po,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,The existence of Brownian motion supports the idea that ___.,matter is made of moving particles
+qeiow68-zlfoy8,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,A gas exerts pressure on its container because its molecules ___.,collide with the walls and change momentum
+q8mz1c9-nv9xqz,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O03.1,Which assumption is NOT part of the kinetic theory of gases?,molecules attract each other strongly
+q7ryh23-p20jqj,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.2,"If the volume of a fixed amount of ideal gas is reduced to 1/4 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___.",increases (about 4 times)
+q7p9a43-1bw3zav,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.4,Evaporation is a ___ process that takes place ___.,surface; at any temperature
+q1ti4y04-1sqml1o,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.4,Which of these is a property of solids but not of liquids?,a definite shape
+q1nr8yuw-huovbg,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 4. The r.m.s. speed of its molecules is multiplied by ___.,2
+q10s9tz3-1yklu97,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.2,"If the volume of a fixed amount of ideal gas is reduced to 1/3 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___.",increases (about 3 times)
+q6a0ggy-hq6ea6,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 16. The r.m.s. speed of its molecules is multiplied by ___.,4
+qbvjv3x-1k4264t,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 4. The average kinetic energy of its molecules is multiplied by ___.,4
+q1ik5vlu-10jc5xw,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 3. The average kinetic energy of its molecules is multiplied by ___.,3
+qtz4szj-7630ff,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.2,"If the volume of a fixed amount of ideal gas is reduced to 1/2 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___.",increases (about 2 times)
 q1rv7185-1m3pp3x,Physics,Heat transfer,True,calculated,"rule 2733, 200 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 0.2 m when the temperature difference is 10 K.",200 W
 q1vtu0ag-13u2hc0,Physics,Heat transfer,True,pending,,Heat from the Sun reaches the Earth by ___.,radiation
 qip16s4-gls8im,Physics,Heat transfer,True,pending,,Which of the following is the best conductor of heat?,copper
@@ -4825,25 +4825,25 @@ qv4m2d1-1oo8dav,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",Tru
 q1e5kckm-yrq0ya,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Ethanedioic (oxalic) acid is an example of ___.,a dicarboxylic acid
 qa1aclu-1h2bj6g,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Glycerol is ___.,"a polyhydric alkanol (propane-1,2,3-triol)"
 q1a6yks-15mfw3u,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Local gin (ogogoro) is produced by the ___ of fermented palm wine.,distillation
-qv4fsly-trtxnq,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when methanoic acid reacts with butan-1-ol is ___.,butyl methanoate
-q1ebnnm3-psm3k3,Chemistry,"Alkanoates, soaps and amines",True,pending,,Soap is made by heating fats or oils with ___.,sodium hydroxide solution
-q1cppmyg-1iw0iiq,Chemistry,"Alkanoates, soaps and amines",True,pending,,The by-product of saponification is ___.,glycerol
-qtklq8a-rrcmu2,Chemistry,"Alkanoates, soaps and amines",True,pending,,Hard water does not lather easily with soap because ___.,it forms an insoluble scum with calcium and magnesium ions
-qbnlz9s-wqavni,Chemistry,"Alkanoates, soaps and amines",True,pending,,Detergents differ from soaps in that they ___.,do not form scum with hard water
-q1khi3ye-lbab7u,Chemistry,"Alkanoates, soaps and amines",True,pending,,Margarine is made from vegetable oils by ___.,hydrogenation using a nickel catalyst
-qmxy0nj-1mc5fx1,Chemistry,"Alkanoates, soaps and amines",True,pending,,Esters are used ___.,as artificial flavours and perfumes
-q1s4gl9i-9f2m2g,Chemistry,"Alkanoates, soaps and amines",True,pending,,Fats and oils are esters of ___.,glycerol and fatty acids
-q1pvfcf2-milql8,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when propanoic acid reacts with propan-1-ol is ___.,propyl propanoate
-q1xumzvw-txm8y,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when ethanoic acid reacts with butan-1-ol is ___.,butyl ethanoate
-qhs0o8y-w6zg74,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when methanoic acid reacts with ethanol is ___.,ethyl methanoate
-q1klo6o9-543k97,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when ethanoic acid reacts with propan-1-ol is ___.,propyl ethanoate
-qfxvou5-tzmlah,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when propanoic acid reacts with ethanol is ___.,ethyl propanoate
-q1e8x2ov-1wbfmzt,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when ethanoic acid reacts with methanol is ___.,methyl ethanoate
-qnwkx93-f6mi5x,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when methanoic acid reacts with propan-1-ol is ___.,propyl methanoate
-qwm1lsc-127vogy,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when propanoic acid reacts with butan-1-ol is ___.,butyl propanoate
-qvjyxrw-oagnve,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when ethanoic acid reacts with ethanol is ___.,ethyl ethanoate
-qvr5h5-1obo2ul,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when methanoic acid reacts with methanol is ___.,methyl methanoate
-q1n5wqxk-ryt38a,Chemistry,"Alkanoates, soaps and amines",True,pending,,The ester formed when propanoic acid reacts with methanol is ___.,methyl propanoate
+qv4fsly-trtxnq,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when methanoic acid reacts with butan-1-ol is ___.,butyl methanoate
+q1ebnnm3-psm3k3,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.1,Which reagent converts a triglyceride into a hard sodium soap on heating?,sodium hydroxide solution
+q1cppmyg-1iw0iiq,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.1,"When a triglyceride is saponified, which organic product forms alongside the soap?",glycerol
+qtklq8a-rrcmu2,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Hard water does not lather easily with soap because ___.,it forms an insoluble scum with calcium and magnesium ions
+qbnlz9s-wqavni,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Typical synthetic sulfonate detergents differ from sodium soaps in that they ___.,do not form scum with hard water
+q1khi3ye-lbab7u,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.3,Which traditional industrial process raises the melting range of unsaturated vegetable oil for margarine?,hydrogenation using a nickel catalyst
+qmxy0nj-1mc5fx1,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,Esters are used ___.,as artificial flavours and perfumes
+q1s4gl9i-9f2m2g,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.1,Fats and oils are esters of ___.,glycerol and fatty acids
+q1pvfcf2-milql8,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when propanoic acid reacts with propan-1-ol is ___.,propyl propanoate
+q1xumzvw-txm8y,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when ethanoic acid reacts with butan-1-ol is ___.,butyl ethanoate
+qhs0o8y-w6zg74,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when methanoic acid reacts with ethanol is ___.,ethyl methanoate
+q1klo6o9-543k97,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when ethanoic acid reacts with propan-1-ol is ___.,propyl ethanoate
+qfxvou5-tzmlah,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when propanoic acid reacts with ethanol is ___.,ethyl propanoate
+q1e8x2ov-1wbfmzt,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when ethanoic acid reacts with methanol is ___.,methyl ethanoate
+qnwkx93-f6mi5x,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when methanoic acid reacts with propan-1-ol is ___.,propyl methanoate
+qwm1lsc-127vogy,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when propanoic acid reacts with butan-1-ol is ___.,butyl propanoate
+qvjyxrw-oagnve,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when ethanoic acid reacts with ethanol is ___.,ethyl ethanoate
+qvr5h5-1obo2ul,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when methanoic acid reacts with methanol is ___.,methyl methanoate
+q1n5wqxk-ryt38a,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when propanoic acid reacts with methanol is ___.,methyl propanoate
 qo1qi0a-15t1r9m,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of sucrose gives ___.,glucose and fructose
 q85nbha-1i3g5k,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of maltose gives ___.,two molecules of glucose
 qlj90ar-348old,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of lactose gives ___.,glucose and galactose
@@ -5856,12 +5856,12 @@ q1mqgobg-1aeev3u,Mathematics,Differentiation,True,pending,,Differentiate y=3x⁴
 q17trt1l-18vct3h,Mathematics,Differentiation,True,pending,,Differentiate y=sin(3x)+2cos x.,3cos(3x)−2sin x
 q1omfaqz-1d4bp7v,Mathematics,Differentiation,True,pending,,Differentiate y=tan(2x).,2sec²(2x)
 q1i6123p-eb81vn,Mathematics,Differentiation,True,pending,,Evaluate lim(x→0) [√(x+1)−1]/x.,1/2
-qon7va-gbpyso,Mathematics,Application of differentiation,True,pending,,Find the x-value of the turning point of y = x² − 6x + 1.,3
-q1uss23m-1i8ptj4,Mathematics,Application of differentiation,True,pending,,s = 5t² + 2t. Find the velocity at t = 3.,32
-q10qi1y1-87cd5z,Mathematics,Application of differentiation,True,pending,,y = −x² + 4x. The turning point is a ___.,maximum
-q1m0bjvp-j6ja83,Mathematics,Application of differentiation,True,pending,,"For y=x³−3x, which stationary point is a minimum?","(1,−2)"
-q1ii8rns-1a1aih2,Mathematics,Application of differentiation,True,pending,,A rectangle has perimeter 40 cm. Which dimensions give the greatest area?,10 cm by 10 cm
-q1go9ejh-1hx67c5,Mathematics,Application of differentiation,True,pending,,The radius of a circle increases at 2 cm/s. Find dA/dt when r=5 cm.,20π cm²/s
+qon7va-gbpyso,Mathematics,Application of differentiation,True,calculated,M17-O01.3,Find the x-value of the turning point of y = x² − 6x + 1.,3
+q1uss23m-1i8ptj4,Mathematics,Application of differentiation,True,calculated,M17-O01.1,s = 5t² + 2t. Find the velocity at t = 3.,32
+q10qi1y1-87cd5z,Mathematics,Application of differentiation,True,calculated,M17-O01.4,y = −x² + 4x. The turning point is a ___.,maximum
+q1m0bjvp-j6ja83,Mathematics,Application of differentiation,True,calculated,M17-O01.4,"For y=x³−3x, which stationary point is a minimum?","(1,−2)"
+q1ii8rns-1a1aih2,Mathematics,Application of differentiation,True,calculated,M17-O01.5,A rectangle has perimeter 40 cm. Which dimensions give the greatest area?,10 cm by 10 cm
+q1go9ejh-1hx67c5,Mathematics,Application of differentiation,True,calculated,M17-O01.2,The radius of a circle increases at 2 cm/s. Find dA/dt when r=5 cm.,20π cm²/s
 q1hxjic0-17omrfq,Mathematics,Integration,True,pending,,∫ (6x² + 2) dx = ___,2x³ + 2x + c
 qmjwfrl-whj9yt,Mathematics,Integration,True,pending,,Evaluate ∫₀² (2x + 1) dx.,6
 q1mu4hz5-1ju91s3,Mathematics,Integration,True,pending,,∫ cos x dx = ___,sin x + c
@@ -6048,11 +6048,11 @@ qdzpbv3-3sju2n,Physics,Vapours,True,pending,,Actual vapour pressure is 15 mmHg a
 q1gskpv-a2k8sp,Physics,Vapours,True,pending,,Air is cooled at constant water-vapour content until it reaches its dew point. Its relative humidity is,100%
 qd592rn-9o37rb,Physics,Vapours,True,pending,,"A wet-and-dry bulb hygrometer gives a dry-bulb reading of 30°C and a wet-bulb reading of 24°C. Compared with air having a smaller wet-bulb depression, this air is generally ___.",drier
 qcbe0nd-1845yyz,Physics,Vapours,True,pending,,"In the barometer-tube method for determining saturated vapour pressure, the reduction in the mercury column height caused by vapour above the mercury is used to determine the ___.",saturated vapour pressure
-q12cm087-zop3k1,Physics,Structure of matter and kinetic theory,True,pending,,Brownian motion is evidence for ___.,random molecular motion
-qgzecr7-1k9uyr3,Physics,Structure of matter and kinetic theory,True,pending,,Gas pressure is caused by ___.,molecular collisions with the walls
-qpeb5zb-1gyuavz,Physics,Structure of matter and kinetic theory,True,pending,,"According to kinetic theory, the average kinetic energy of gas molecules is proportional to the ___.",absolute temperature
-q1r8v01-n5ygq7,Physics,Structure of matter and kinetic theory,True,pending,,"At the same temperature, the ratio of the mean translational kinetic energies of hydrogen and oxygen molecules is ___.",1:1
-q6l6vwt-bvxrjh,Physics,Structure of matter and kinetic theory,True,pending,,"At constant temperature, the average kinetic energy of gas molecules ___.",is the same for all ideal gases
+q12cm087-zop3k1,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,Brownian motion is evidence for ___.,random molecular motion
+qgzecr7-1k9uyr3,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,Gas pressure is caused by ___.,molecular collisions with the walls
+qpeb5zb-1gyuavz,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"According to kinetic theory, the average kinetic energy of gas molecules is proportional to the ___.",absolute temperature
+q1r8v01-n5ygq7,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"At the same temperature, the ratio of the mean translational kinetic energies of hydrogen and oxygen molecules is ___.",1:1
+q6l6vwt-bvxrjh,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"At constant temperature, the average kinetic energy of gas molecules ___.",is the same for all ideal gases
 qtkgykb-12smd09,Physics,Heat transfer,True,pending,,Heat from the Sun reaches Earth by ___.,radiation
 q1hd8qy0-8wm39g,Physics,Heat transfer,True,pending,,The silvered walls of a vacuum flask reduce ___.,radiation
 q11c5ad3-1nmnsrp,Physics,Heat transfer,True,pending,,Which mode of heat transfer can occur through a vacuum?,Radiation
@@ -6388,12 +6388,12 @@ q1l1ddif-nm9ext,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",Tru
 q113jttw-1yddhn2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Which functional group identifies an alkanol?,–OH
 q1mznpwu-1ufyync,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Which compound gives a positive silver-mirror test with Tollens’ reagent?,Ethanal
 q16m4e3e-prkosi,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Oxidation of a primary alkanol under suitable conditions can produce:,an alkanoic acid
-qt9czqs-v0ms2s,Chemistry,"Alkanoates, soaps and amines",True,pending,,Esterification commonly produces an ester and ___.,water
-q1ekbl66-lty5ti,Chemistry,"Alkanoates, soaps and amines",True,pending,,Soap removes grease partly because its molecules have ___.,hydrophobic tails and hydrophilic heads
-qjd9688-m5g8j6,Chemistry,"Alkanoates, soaps and amines",True,pending,,Amines are generally basic because nitrogen has ___.,a lone pair of electrons
-q19yz5bn-upbudl,Chemistry,"Alkanoates, soaps and amines",True,pending,,The reaction between an alkanoic acid and an alkanol that forms an alkanoate is called:,esterification
-q3pn1z9-llyeo5,Chemistry,"Alkanoates, soaps and amines",True,pending,,Soap cleans greasy dirt mainly because its molecules:,have hydrophilic heads and hydrophobic tails
-qwfzs7m-vjabns,Chemistry,"Alkanoates, soaps and amines",True,pending,,Which functional group is present in a primary amine?,–NH₂
+qt9czqs-v0ms2s,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,Esterification commonly produces an ester and ___.,water
+q1ekbl66-lty5ti,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Soap removes grease partly because its molecules have ___.,hydrophobic tails and hydrophilic heads
+qjd9688-m5g8j6,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.2,Amines are generally basic because nitrogen has ___.,a lone pair of electrons
+q19yz5bn-upbudl,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The reaction between an alkanoic acid and an alkanol that forms an alkanoate is called:,esterification
+q3pn1z9-llyeo5,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Soap cleans greasy dirt mainly because its molecules:,have hydrophilic heads and hydrophobic tails
+qwfzs7m-vjabns,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.1,Which functional group is present in a primary amine?,–NH₂
 q1k87jne-fui1cu,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The monomers of proteins are ___.,amino acids
 q1vfs6au-htihf4,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Which is a polysaccharide?,starch
 q1k4dmta-12jlk8c,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Poly(ethene) is formed from ethene by ___.,addition polymerisation
@@ -6415,7 +6415,7 @@ q1oh5gdm-17f7puw,English,Cloze test,True,pending,,"After “will” in “They w
 qfm0dhp-zpv0ut,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.2,Which species forms when ammonia donates a lone pair to a proton?,NH₄⁺
 qessb6x-1ejpz99,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,The number of neutrons in ²³₁₁Na is ___.,12
 q1t0nym6-21vnvy,Chemistry,Rates of chemical reaction,True,pending,,"With equal masses of marble and identical excess acid, why does powdered marble react faster than lumps?",a greater exposed surface area
-quj97bo-fa3y22,Chemistry,"Alkanoates, soaps and amines",True,pending,,(CH₃)₂NH is a ___ amine.,secondary
+quj97bo-fa3y22,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.1,(CH₃)₂NH is a ___ amine.,secondary
 qoobds3-b8dn9l,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,"Nylon-6,6 is made from a diamine and a dicarboxylic acid by ___ polymerisation.",condensation
 q69tgns-1wdmumu,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,Which statement best captures the library report?,Borrowing records need context before they can reveal reading habits
 q1quwejb-1hl2517,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,Why did the librarian compare the same weekdays?,To reduce the influence of weekly routines
@@ -6629,6 +6629,24 @@ qnk6yg6-mm6jry,English,"Ordinary, figurative and idiomatic usage",True,"new, aut
 q1uxk1z7-6qw7z3,English,Word classes and their functions,True,"new, author checked",E02-O04.3,"In “We arrived before the gates opened”, how does before function in traditional grammar?",Subordinating conjunction
 qk93gh6-8trrs4,English,Degree and question tags,True,"new, author checked",E02-O04.10,"Complete the usual confirmation tag. Few of the files were missing, ___?",were they
 q116xgbn-fykcnf,English,Degree and question tags,True,"new, author checked",E02-O04.9,Which comparison is logically parallel?,Our rent is lower than that of our neighbours.
+q7zb8w5-vxz07v,Mathematics,Application of differentiation,True,"new, author checked",M17-O01.6,The temperature in °C is T = t² − 6t + 14 for 0 ≤ t ≤ 4. What is the maximum temperature on this interval?,14°C
+qebw8kj-c3wcz9,Mathematics,Application of differentiation,True,"new, author checked",M17-O01.4,"For y = x³, what happens at x = 0?",A stationary point without a local extremum
+qq3cflp-senvnl,Mathematics,Application of differentiation,True,"new, author checked",M17-O01.5,A farmer uses 48 m of fencing on three sides of a rectangular pen against a long wall. Find the greatest area.,288 m²
+qn7r008-1q1yoby,Mathematics,Application of differentiation,True,"new, author checked",M17-O01.2,"A square plate expands so that each side increases at 0.2 cm/min. At side length 15 cm, how quickly does its area increase?",6 cm²/min
+q12s173q-1k2hy2y,Mathematics,Application of differentiation,True,"new, author checked",M17-O01.1,A particle has displacement s = t² − 8t metres. At t = 3 s what are its velocity and speed respectively?,−2 and 2 m/s
+q1j2qiwp-13d50ln,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O01.1,Which sample consists of molecules of a single element?,"Oxygen gas, O₂"
+q3ru5a3-1myt4r9,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O01.2,In pure water the relative atomic masses are H = 1 and O = 16. What mass of oxygen combines with 3 g of hydrogen in water?,24 g
+q1s7czn0-4yyptk,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O02.4,A liquid makes a contact angle of 120° measured through the liquid in a narrow clean tube. Predict the level and meniscus.,Depressed and convex
+qpw2cnt-1xm3gel,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O04.3,A gas at 27°C occupies 300 cm³ beneath a freely moving piston at constant pressure. What volume is expected at 77°C?,350 cm³
+q17jqm6f-1bsmsyb,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O04.5,A pure solid is heated steadily at constant pressure. During melting the temperature is constant. What happens to the energy supplied?,It increases intermolecular potential energy.
+qtrmohi-sysidy,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O02.1,In a smoke cell the visible specks move erratically even after air currents settle. Which observation would indicate convection instead?,A sustained common drift across the field
+qvxdt8d-wr1j95,Physics,Structure of matter and kinetic theory,True,"new, author checked",P20-O03.1,Why does a real gas usually depart more from the ideal model near condensation?,Attractive interactions become significant.
+q1e2sgay-shpwow,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O26.1,Which natural material is rich in esters of glycerol and long-chain carboxylic acids?,Palm oil
+qfi1ab9-8bs6qj,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O27.2,An alkylbenzene has been sulfonated. What should be added to form the sodium salt used in a detergent?,Sodium hydroxide solution
+q176dyzf-5nhil3,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O27.1,Complete hydrolysis of 0.20 mol of a triglyceride requires how much NaOH?,0.60 mol
+q1mn3i9w-epeq5g,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O29.1,Which compound is a tertiary amine?,(CH₃)₃N
+q1p0saq3-j2swld,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O29.2,What species forms when methylamine accepts a proton from dilute hydrochloric acid?,CH₃NH₃⁺
+qxazrie-166ypzq,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O28.1,Equal volumes of two cleaning solutions lather in distilled water. Only X gives a curdy precipitate on adding calcium chloride. What does this suggest?,X is a fatty acid soap.
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

@@ -433,5 +433,49 @@
     "08:ordinary usage",
     "08:figurative usage",
     "08+09:formal idioms"
+  ],
+  "M17-O01": [
+    "02:velocity and acceleration",
+    "02:geometric and related rates",
+    "03:stationary abscissa",
+    "03:classify extrema and evaluate values",
+    "03:constrained optimisation",
+    "03:check boundary extrema"
+  ],
+  "P20-O01": [
+    "03:distinguish atoms and molecules",
+    "04:use fixed atomic proportions"
+  ],
+  "P20-O02": [
+    "04+05:explain Brownian motion",
+    "04+05:interpret diffusion",
+    "04+05:cohesion adhesion and capillary action",
+    "04+05:relate contact angle to wetting"
+  ],
+  "P20-O03": [
+    "07:assess ideal gas assumptions"
+  ],
+  "P20-O04": [
+    "08:thermal motion and temperature",
+    "08:pressure and Boyle law",
+    "08:Charles law at constant pressure",
+    "08:particle changes in solids liquids and gases",
+    "08:interpret a heating curve"
+  ],
+  "C17-O26": [
+    "12:recognise natural sources",
+    "12:name esters and identify reactants"
+  ],
+  "C17-O27": [
+    "12:hydrolyse triglycerides",
+    "12:produce synthetic detergent",
+    "12:harden vegetable oils"
+  ],
+  "C17-O28": [
+    "12:interpret cleaning and hard water observations"
+  ],
+  "C17-O29": [
+    "13:classify amines by nitrogen substitution",
+    "13:explain basicity"
   ]
 }

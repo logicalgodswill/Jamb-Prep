@@ -161,3 +161,17 @@ for(const [slot,option] of [[33,1],[198,2],[198,3],[5081,0],[5082,0],[5082,3],[5
   }
   assert.equal(decodeRun(save,slots,indexFor(slots)).picks[179-j],option);
 }
+
+for(const [slot,option] of [[2724,0],[2724,1],[2724,2],[2728,0],[2728,1],[2728,2],[2732,0],[2732,1],[2732,2]]){
+  if(slot<347||slot>=5526)continue;
+  const r={...run,ids:ids.slice(),picks:run.picks.slice()};
+  const j=101;
+  r.ids[j]=slot-347;
+  r.picks[179-j]=option;
+  const save=encodeRun(r,slots);
+  for(const raw of [{...save,revision:9},{...r,ids:r.ids.map(i=>i+347),bankVersion:'2.6.2'}]){
+    const restored=decodeRun(raw,reversed,indexFor(reversed));
+    assert.equal(restored.picks[179-j],reversed[restored.ids[j]].a);
+  }
+  assert.equal(decodeRun(save,slots,indexFor(slots)).picks[179-j],option);
+}

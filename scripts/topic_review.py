@@ -1,5 +1,6 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
 from science_check import assess as science
+from applications_check import assess as applications
 from sets_check import assess as sets
 from math_check import assess as stats, topics
 from physics_check import assess as thermal
@@ -10,6 +11,7 @@ from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
     (science,('Scalars and vectors','Chemical bonding and shapes of molecules','Nuclear chemistry')),
+    (applications,('Application of differentiation','Structure of matter and kinetic theory')),
     (sets,('Sets and Venn diagrams',)),(stats,topics),(thermal,('Quantity of heat','Change of state')),
     (matrices,matrix_topics),(mechanics,('Friction','Elasticity')),
     (sequences,algebra),(fluids,('Pressure','Liquids at rest'))

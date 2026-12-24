@@ -1,7 +1,5 @@
 Subject,Topic,Practice,ID,Flags,Key status,Action
 Chemistry,"Acids, bases and salts",True,qr4eno-1g6qsjw,short explanation | similar stem and key,pending,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,q1ebnnm3-psm3k3,short explanation | similar stem and key,pending,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,q1xih2x1-10ixk0n,short explanation | similar stem and key,pending,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q184niyv-5afjhd,short explanation | similar stem and key,pending,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q1on13zr-y6vrdb,short explanation | similar stem and key,pending,Review within topic
 Physics,Capacitors,True,q14swwsr-114njwx,repeated numerical template | short explanation,calculated,Review within topic
@@ -396,11 +394,10 @@ Chemistry,"Acids, bases and salts",True,qwbrfdr-fdlbuf,repeated numerical templa
 Chemistry,"Acids, bases and salts",True,qx1gqxj-6atvtn,short explanation,pending,Review within topic
 Chemistry,"Acids, bases and salts",True,qztonnc-11k6hz4,repeated numerical template,pending,Review within topic
 Chemistry,Air,True,q9rs5c5-1b1ef7b,short explanation,chemistry desk review,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,q1cppmyg-1iw0iiq,short explanation,pending,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,q1il98he-1vcxphe,short explanation,pending,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,q1s4gl9i-9f2m2g,short explanation,pending,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,qbnlz9s-wqavni,short explanation,pending,Review within topic
-Chemistry,"Alkanoates, soaps and amines",True,qmxy0nj-1mc5fx1,short explanation,pending,Review within topic
+Chemistry,"Alkanoates, soaps and amines",True,q1il98he-1vcxphe,short explanation,chemistry desk review,Review within topic
+Chemistry,"Alkanoates, soaps and amines",True,q1s4gl9i-9f2m2g,short explanation,chemistry desk review,Review within topic
+Chemistry,"Alkanoates, soaps and amines",True,q1xih2x1-10ixk0n,short explanation,chemistry desk review,Review within topic
+Chemistry,"Alkanoates, soaps and amines",True,qmxy0nj-1mc5fx1,short explanation,chemistry desk review,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q113jttw-1yddhn2,short explanation,pending,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q146xfc9-y3mb93,short explanation,pending,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q18detwc-1sz47xc,short explanation,pending,Review within topic
@@ -437,33 +434,27 @@ Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,qwdypai-iubqvc
 English,Antonyms,True,q1937r7h-17w7w9d,similar stem and key,English desk review,Review within topic
 English,Antonyms,True,q4nn7gp-pyl2xn,short explanation,English desk review,Review within topic
 English,Antonyms,True,qx8rot3-oapehj,short explanation,English desk review,Review within topic
-Mathematics,Application of differentiation,True,q10qi1y1-87cd5z,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q12mw430-xn25ke,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q12q6ofc-1nt86y0,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q14k6yna-a5fk0q,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q15gibnm-73rnha,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q188b31c-rufrbg,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q19a9uyj-18bi95x,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q1ej4rfa-cz7c28,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1go9ejh-1hx67c5,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q1l6fx0y-1ct0ei,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1moua10-gvsm7e,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1otesqz-295rgf,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1ps8epv-1wkj6c7,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1uss23m-1i8ptj4,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q1ve25vy-1962grw,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1wmqt7j-d6laq7,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q1xy9qx-1rmmzmz,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,q55uygp-12vskcp,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,q9vwd1t-xly0ip,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,qagdnlc-qok3le,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,qaspgmy-f9bql6,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,qkhstr7-ddw035,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,qo79opg-yp85fo,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,qon7va-gbpyso,short explanation,pending,Review within topic
-Mathematics,Application of differentiation,True,qqhww9v-naer9f,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,qtww1id-d7ckt5,repeated numerical template,pending,Review within topic
-Mathematics,Application of differentiation,True,qytpc46-1xx43h0,repeated numerical template,pending,Review within topic
+Mathematics,Application of differentiation,True,q10qi1y1-87cd5z,short explanation,calculated,Review within topic
+Mathematics,Application of differentiation,True,q12mw430-xn25ke,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q12q6ofc-1nt86y0,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q188b31c-rufrbg,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1ej4rfa-cz7c28,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1go9ejh-1hx67c5,short explanation,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1l6fx0y-1ct0ei,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1moua10-gvsm7e,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1otesqz-295rgf,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1ps8epv-1wkj6c7,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1uss23m-1i8ptj4,short explanation,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1ve25vy-1962grw,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1wmqt7j-d6laq7,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q1xy9qx-1rmmzmz,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,q9vwd1t-xly0ip,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,qkhstr7-ddw035,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,qo79opg-yp85fo,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,qon7va-gbpyso,short explanation,calculated,Review within topic
+Mathematics,Application of differentiation,True,qqhww9v-naer9f,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,qtww1id-d7ckt5,repeated numerical template,calculated,Review within topic
+Mathematics,Application of differentiation,True,qytpc46-1xx43h0,repeated numerical template,calculated,Review within topic
 Chemistry,Atomic structure and isotopes,True,q10d89mv-qns8ln,repeated numerical template,calculated,Review within topic
 Chemistry,Atomic structure and isotopes,True,q10f75qj-1gpr8kl,repeated numerical template,calculated,Review within topic
 Chemistry,Atomic structure and isotopes,True,q10y8pk3-tjo7j9,repeated numerical template,calculated,Review within topic
@@ -3106,17 +3097,12 @@ Chemistry,"Solubility, solutions and colloids",True,quilcpe-1v5xayi,repeated num
 Chemistry,"Solubility, solutions and colloids",True,qup361e-1mznlvy,repeated numerical template,calculated,Review within topic
 Chemistry,"Solubility, solutions and colloids",True,qyw5pvl-1rdr9r3,repeated numerical template,calculated,Review within topic
 Chemistry,"Solubility, solutions and colloids",True,qywjyel-v1xp0x,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,q12cm087-zop3k1,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,q1hl0541-1yi2fqn,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,q1id6v01-y2pvsl,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,q1mbi756-53mura,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,q1nr8yuw-huovbg,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,q6a0ggy-hq6ea6,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,qa6ofj3-ggkiwp,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,qgzecr7-1k9uyr3,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,qlgs1tk-q861za,similar stem and key,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,qr8nzrm-1i98po,short explanation,pending,Review within topic
-Physics,Structure of matter and kinetic theory,True,qv220j0-mbermo,similar stem and key,pending,Review within topic
+Physics,Structure of matter and kinetic theory,True,q12cm087-zop3k1,short explanation,physics desk review,Review within topic
+Physics,Structure of matter and kinetic theory,True,q1id6v01-y2pvsl,short explanation,physics desk review,Review within topic
+Physics,Structure of matter and kinetic theory,True,qgzecr7-1k9uyr3,short explanation,physics desk review,Review within topic
+Physics,Structure of matter and kinetic theory,True,qlgs1tk-q861za,similar stem and key,physics desk review,Review within topic
+Physics,Structure of matter and kinetic theory,True,qr8nzrm-1i98po,short explanation,physics desk review,Review within topic
+Physics,Structure of matter and kinetic theory,True,qv220j0-mbermo,similar stem and key,physics desk review,Review within topic
 English,Synonyms,True,q16zaklf-p0kkx7,short explanation,English desk review,Review within topic
 English,Synonyms,True,q1giq0fq-4kxy1k,short explanation,English desk review,Review within topic
 English,Synonyms,True,qqd2idc-s1z7yi,short explanation,English desk review,Review within topic
