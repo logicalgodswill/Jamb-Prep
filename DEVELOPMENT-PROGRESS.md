@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Mechanical energy and society after ea2d2c0
+
+Hosted audit 51610369684 passed. Reviewed 68 bank and three foundation-only identities. Recalculated work, power, kinetic and gravitational stores, efficiency and falling speed in SI units. Added 16 provisional cases covering signed work, energy transfers, dam siting, supply diversification, emissions and carbon monoxide. Distinct evidence for all 16 P07 and P08 objectives, although several society skills still have only author-checked applications. Two wind recall items remain as variants under one skill.
+
+76 groups and 4250 standalone slots plus 60 passage slots. 284/594 detailed objectives meet the local rubric with 577 mapped skills. Of 6916 identities, 3497 calculated, 1571 desk, 399 author-only and 1449 pending. Local source, slots, 2000 selections, offline emulation and upgrade from ea2d2c0 passed. Next C07 solubility including intermediate rounding errors.
+
 ## Trigonometry after 14ad6c6
 
 Checked 60 numerical variants against all options and 18 desk keys. Added eight author-only applications, including a two-boat depression problem and 75° and 105° compound angles. The source rendering “1050” is interpreted as 105° in the sequence of degree measures. Added degree-labelled sine and cosine curves, differentiating traces with dashes as well as colour. Both M14 and M15 have cold offline graph checks.

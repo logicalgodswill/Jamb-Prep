@@ -991,5 +991,57 @@
   "M15-O06": [
     "06:sine period and amplitude",
     "06:cosine graph readings"
+  ],
+  "P07-O01": [
+    "02:distinguish transfer store and rate"
+  ],
+  "P07-O02": [
+    "03:compare energy forms"
+  ],
+  "P07-O03": [
+    "04:conserve mechanical and total energy"
+  ],
+  "P07-O04": [
+    "05:analyse transfers"
+  ],
+  "P07-O05": [
+    "06:force component versus position area"
+  ],
+  "P07-O06": [
+    "02:work by a force",
+    "03:kinetic and potential energy",
+    "02:power and elapsed time",
+    "04:efficiency"
+  ],
+  "P08-O01": [
+    "02+14:energy sources"
+  ],
+  "P08-O02": [
+    "03:renewability"
+  ],
+  "P08-O03": [
+    "06+08:transition and diversification"
+  ],
+  "P08-O04": [
+    "05:development impacts"
+  ],
+  "P08-O05": [
+    "07:greenhouse mechanism"
+  ],
+  "P08-O06": [
+    "07:spillage impacts"
+  ],
+  "P08-O07": [
+    "07+11+12:compare sites and hazards"
+  ],
+  "P08-O08": [
+    "04:local uses"
+  ],
+  "P08-O09": [
+    "04+08:safe supply"
+  ],
+  "P08-O10": [
+    "09+10+11+13:hydropower conversion",
+    "15+16+17:solar devices"
   ]
 }

@@ -106,7 +106,7 @@ qokqm3f-1hceosf,Physics,Motion,True,physics desk review,P04-O12.1,"Ignoring air 
 qzw0bpn-1btbzhh,Physics,Motion,True,physics desk review,P04-O07.1,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.,2 m/s²
 qjdfs4p-3xkpdn,Physics,Gravitational field,True,physics desk review,P05-O02.1,"A planet has 4 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",g
 qcj8a7a-1a41mdi,Physics,Equilibrium of forces,True,pending,,A uniform metre rule is pivoted at the 50 cm mark. A 30 N weight hangs at the 20 cm mark. At which mark must a 20 N weight hang to balance the rule?,95 cm
-q1hc7qlk-15lwqg6,Physics,"Work, energy and power",True,pending,,A pump raises 200 kg of water through 15 m in 20 s. Find its power. (g = 10 m/s²),1500 W
+q1hc7qlk-15lwqg6,Physics,"Work, energy and power",True,physics desk review,P07-O06.3,A pump raises 200 kg of water through 15 m in 20 s. Find its power. (g = 10 m/s²),1500 W
 q1dxpf2p-jqdc7l,Physics,Friction,True,calculated,P09-O02.1,A 5 kg body rests on a rough horizontal surface. The limiting friction is 20 N. Find the coefficient of limiting friction. (g = 10 m/s²),0.4
 qi6l69a-fwb6xq,Physics,Simple machines,True,pending,,A machine of velocity ratio 5 needs an effort of 40 N to raise a load of 150 N. Its efficiency is ___.,75%
 q1iy1xzt-n9w1rx,Physics,Elasticity,True,calculated,P11-O04.1,"A spring extends by 4 cm under a load of 10 N. Assuming Hooke’s law, find the energy stored when it is extended by 6 cm.",0.45 J
@@ -243,8 +243,8 @@ q13fzz68-mv4mpc,Physics,Gravitational field,True,physics desk review,P05-O06.1,F
 qe6uyfe-1rmelh2,Physics,Gravitational field,True,physics desk review,P05-O07.1,The escape velocity from a planet depends on ___.,the mass and radius of the planet
 q1i49vvm-wt71cw,Physics,Equilibrium of forces,True,pending,,Lami’s theorem applies to ___ coplanar forces in equilibrium.,three
 q1h5p5ph-vc1mk1,Physics,Equilibrium of forces,True,pending,,"Two parallel forces of 10 N each, 0.5 m apart, act in opposite directions. The moment of the couple is ___.",5 N m
-q1durjmy-1knvkig,Physics,"Work, energy and power",True,pending,,A 2 kg body falls from rest through 5 m. Find its kinetic energy just before it lands. (g = 10 m/s²),100 J
-q1k3k9z8-ft8bw8,Physics,"Work, energy and power",True,pending,,Which of these is a renewable source of energy?,wind
+q1durjmy-1knvkig,Physics,"Work, energy and power",True,physics desk review,P07-O03.1,A 2 kg body falls from rest through 5 m. Find its kinetic energy just before it lands. (g = 10 m/s²),100 J
+q1k3k9z8-ft8bw8,Physics,"Work, energy and power",True,physics desk review,P08-O02.1,Which of these is a renewable source of energy?,wind
 q16drut4-1r9trg8,Physics,Friction,True,physics desk review,P09-O04.1,Friction between surfaces can be reduced by ___.,lubrication
 qi05t8c-ni5uv0,Physics,Friction,True,calculated,P09-O02.1,A 3 kg block on a horizontal surface has limiting friction of 15 N. Find μ. (g = 10 m/s²),0.5
 qh7mqou-qk5ars,Physics,Simple machines,True,pending,,A machine raises a 200 N load with an effort of 50 N. Its mechanical advantage is ___.,4
@@ -2026,66 +2026,66 @@ qi5h3rj-nnlmy3,Physics,Equilibrium of forces,True,calculated,"rule 1970, 30 cm",
 qsgzs5z-yja9l9,Physics,Equilibrium of forces,True,calculated,"rule 1967, 75 N",A uniform metre rule is pivoted at the 50 cm mark. A 15 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 10 cm on the other side balances it?,75 N
 qol2zn1-1yfcn57,Physics,Equilibrium of forces,True,calculated,"rule 1968, 15 N m",Find the moment of a 15 N force about a point 1 m from its line of action.,15 N m
 q1uqd8mh-1f085ef,Physics,Equilibrium of forces,True,calculated,"rule 1970, 40 cm",A 40 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 30 N effort act to balance it?,40 cm
-qnt1csb-1jor081,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 31 N moving a body 4 m in the direction of the force.,124 J
-q1s4f42k-xud4jq,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 9 kg body moving at 6 m/s.,162 J
-qw8ek0n-1f62gb5,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 16 kg body raised through 19 m. (g = 10 m/s²),3040 J
-qnlmlv9-13m3vd5,Physics,"Work, energy and power",True,pending,,A machine does 1900 J of work in 20 s. Find its power.,95 W
-q1q06o3g-5qh0fg,Physics,"Work, energy and power",True,pending,,A crane lifts 261 kg through 10 m in 20 s. Find the power developed. (g = 10 m/s²),1305 W
-qe059e5-pvhgsb,Physics,"Work, energy and power",True,pending,,A machine receives 100 J of energy and delivers 75 J of useful work. Find its efficiency.,75%
-q1h4m4h9-1tv6rjr,Physics,"Work, energy and power",True,pending,,A body falls freely from rest through 20 m. Find its speed just before it hits the ground. (g = 10 m/s²),20 m/s
-q12s5phw-1150xc8,Physics,"Work, energy and power",True,pending,,How long does a 100 W motor take to do 1500 J of work?,15 s
-qr341vl-dvsy5,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 47 N moving a body 6 m in the direction of the force.,282 J
-q15i566n-elglsf,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 19 kg body moving at 7 m/s.,465.5 J
-q12nxael-1vvkwm7,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 8 kg body raised through 3 m. (g = 10 m/s²),240 J
-q13fng2r-413zjz,Physics,"Work, energy and power",True,pending,,A machine does 2900 J of work in 4 s. Find its power.,725 W
-q17kbh7y-1se5brs,Physics,"Work, energy and power",True,pending,,A crane lifts 123 kg through 20 m in 10 s. Find the power developed. (g = 10 m/s²),2460 W
-q1f0hoqh-7s9p1d,Physics,"Work, energy and power",True,pending,,A machine receives 100 J of energy and delivers 70 J of useful work. Find its efficiency.,70%
-q1ryqwut-u2mdvf,Physics,"Work, energy and power",True,pending,,How long does a 1000 W motor take to do 3000 J of work?,3 s
-qju4o4g-3f7pdy,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 55 N moving a body 12 m in the direction of the force.,660 J
-q8af6s9-13obeor,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 5 kg body moving at 5 m/s.,62.5 J
-q1ar4lgn-130uz9h,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 9 kg body raised through 3 m. (g = 10 m/s²),270 J
-qfzx5am-15idaj6,Physics,"Work, energy and power",True,pending,,A machine does 800 J of work in 10 s. Find its power.,80 W
-qcreo8n-1p5vpfv,Physics,"Work, energy and power",True,pending,,A crane lifts 161 kg through 20 m in 50 s. Find the power developed. (g = 10 m/s²),644 W
-q6pwvu5-40ptiz,Physics,"Work, energy and power",True,pending,,A body falls freely from rest through 80 m. Find its speed just before it hits the ground. (g = 10 m/s²),40 m/s
-qiyhhm1-1qgd76f,Physics,"Work, energy and power",True,pending,,How long does a 250 W motor take to do 3500 J of work?,14 s
-q14mi0rc-1s86bnq,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 7 N moving a body 14 m in the direction of the force.,98 J
-qqj9r5l-ymc8qd,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 15 kg body moving at 5 m/s.,187.5 J
-q1rxvujo-1x8xcy8,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 13 kg body raised through 8 m. (g = 10 m/s²),1040 J
-qmb0w02-vod7ew,Physics,"Work, energy and power",True,pending,,A machine does 1500 J of work in 25 s. Find its power.,60 W
-q79lk00-13wufq8,Physics,"Work, energy and power",True,pending,,A crane lifts 158 kg through 15 m in 20 s. Find the power developed. (g = 10 m/s²),1185 W
-q5tqvqv-zbpzt,Physics,"Work, energy and power",True,pending,,A machine receives 500 J of energy and delivers 300 J of useful work. Find its efficiency.,60%
-qcqi1dx-107adl3,Physics,"Work, energy and power",True,pending,,A body falls freely from rest through 125 m. Find its speed just before it hits the ground. (g = 10 m/s²),50 m/s
-q3urvip-dezf3x,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 11 N moving a body 2 m in the direction of the force.,22 J
-q91hijn-1ypea91,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 18 kg body moving at 10 m/s.,900 J
-q1ilpwdt-gf0lkt,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 18 kg body raised through 7 m. (g = 10 m/s²),1260 J
-q1jz3uoz-1r3eut3,Physics,"Work, energy and power",True,pending,,A machine does 2300 J of work in 10 s. Find its power.,230 W
-q1fb4paw-16gvjvi,Physics,"Work, energy and power",True,pending,,A crane lifts 104 kg through 10 m in 10 s. Find the power developed. (g = 10 m/s²),1040 W
-q1vfxrto-17pco5a,Physics,"Work, energy and power",True,pending,,A machine receives 200 J of energy and delivers 120 J of useful work. Find its efficiency.,60%
-qw7jgyb-1rmt2r9,Physics,"Work, energy and power",True,pending,,A body falls freely from rest through 45 m. Find its speed just before it hits the ground. (g = 10 m/s²),30 m/s
-q1qiej8c-1ro3kbc,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 29 N moving a body 14 m in the direction of the force.,406 J
-q1gh4ksi-18kj20g,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 7 kg body moving at 4 m/s.,56 J
-q1pscq3f-rf3rtp,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 16 kg body raised through 17 m. (g = 10 m/s²),2720 J
-q19h13kc-6dlkpa,Physics,"Work, energy and power",True,pending,,A machine does 2300 J of work in 5 s. Find its power.,460 W
-qurriwa-1fznf2k,Physics,"Work, energy and power",True,pending,,A crane lifts 342 kg through 15 m in 50 s. Find the power developed. (g = 10 m/s²),1026 W
-qdslsm7-o4ltqt,Physics,"Work, energy and power",True,pending,,How long does a 100 W motor take to do 4000 J of work?,40 s
-q1dtikxe-sm022q,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 34 N moving a body 20 m in the direction of the force.,680 J
-q1q5s0s9-uzjpin,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 16 kg body moving at 7 m/s.,392 J
-qppznk6-1ny2g3i,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 7 kg body raised through 17 m. (g = 10 m/s²),1190 J
-q1jey1vu-1nfncgu,Physics,"Work, energy and power",True,pending,,A machine does 2900 J of work in 25 s. Find its power.,116 W
-q14nj9nl-yqw4n5,Physics,"Work, energy and power",True,pending,,A crane lifts 402 kg through 20 m in 50 s. Find the power developed. (g = 10 m/s²),1608 W
-q36fp5e-k2ck34,Physics,"Work, energy and power",True,pending,,A machine receives 200 J of energy and delivers 140 J of useful work. Find its efficiency.,70%
-qagk7tr-496mzp,Physics,"Work, energy and power",True,pending,,How long does a 250 W motor take to do 500 J of work?,2 s
-q1re5vn9-ind2pt,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 32 N moving a body 6 m in the direction of the force.,192 J
-qdfc3rp-ka6s63,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 9 kg body moving at 2 m/s.,18 J
-q1oj2zul-3xrr2z,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 22 kg body raised through 13 m. (g = 10 m/s²),2860 J
-q1ne5wy5-1d3s7e9,Physics,"Work, energy and power",True,pending,,A machine does 2500 J of work in 5 s. Find its power.,500 W
-q4wje8e-r7h100,Physics,"Work, energy and power",True,pending,,A crane lifts 479 kg through 10 m in 10 s. Find the power developed. (g = 10 m/s²),4790 W
-q38ew6t-1quq4xl,Physics,"Work, energy and power",True,pending,,A machine receives 400 J of energy and delivers 280 J of useful work. Find its efficiency.,70%
-q1vp4uad-12z5mwb,Physics,"Work, energy and power",True,pending,,How long does a 250 W motor take to do 1500 J of work?,6 s
-q1lkr2fn-ajeolf,Physics,"Work, energy and power",True,pending,,Find the work done by a force of 24 N moving a body 7 m in the direction of the force.,168 J
-qrdtnzr-prfh4n,Physics,"Work, energy and power",True,pending,,Find the kinetic energy of a 13 kg body moving at 4 m/s.,104 J
-q1j5sxdj-1wmeclx,Physics,"Work, energy and power",True,pending,,Find the potential energy gained by a 28 kg body raised through 6 m. (g = 10 m/s²),1680 J
-qd9ud1o-rzljt6,Physics,"Work, energy and power",True,pending,,A machine does 2000 J of work in 5 s. Find its power.,400 W
+qnt1csb-1jor081,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 31 N moving a body 4 m in the direction of the force.,124 J
+q1s4f42k-xud4jq,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 9 kg body moving at 6 m/s.,162 J
+qw8ek0n-1f62gb5,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 16 kg body raised through 19 m. (g = 10 m/s²),3040 J
+qnlmlv9-13m3vd5,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 1900 J of work in 20 s. Find its power.,95 W
+q1q06o3g-5qh0fg,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 261 kg through 10 m in 20 s. Find the power developed. (g = 10 m/s²),1305 W
+qe059e5-pvhgsb,Physics,"Work, energy and power",True,calculated,P07-O06.4,A machine receives 100 J of energy and delivers 75 J of useful work. Find its efficiency.,75%
+q1h4m4h9-1tv6rjr,Physics,"Work, energy and power",True,calculated,P07-O03.1,A body falls freely from rest through 20 m. Find its speed just before it hits the ground. (g = 10 m/s²),20 m/s
+q12s5phw-1150xc8,Physics,"Work, energy and power",True,calculated,P07-O06.3,How long does a 100 W motor take to do 1500 J of work?,15 s
+qr341vl-dvsy5,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 47 N moving a body 6 m in the direction of the force.,282 J
+q15i566n-elglsf,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 19 kg body moving at 7 m/s.,465.5 J
+q12nxael-1vvkwm7,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 8 kg body raised through 3 m. (g = 10 m/s²),240 J
+q13fng2r-413zjz,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 2900 J of work in 4 s. Find its power.,725 W
+q17kbh7y-1se5brs,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 123 kg through 20 m in 10 s. Find the power developed. (g = 10 m/s²),2460 W
+q1f0hoqh-7s9p1d,Physics,"Work, energy and power",True,calculated,P07-O06.4,A machine receives 100 J of energy and delivers 70 J of useful work. Find its efficiency.,70%
+q1ryqwut-u2mdvf,Physics,"Work, energy and power",True,calculated,P07-O06.3,How long does a 1000 W motor take to do 3000 J of work?,3 s
+qju4o4g-3f7pdy,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 55 N moving a body 12 m in the direction of the force.,660 J
+q8af6s9-13obeor,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 5 kg body moving at 5 m/s.,62.5 J
+q1ar4lgn-130uz9h,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 9 kg body raised through 3 m. (g = 10 m/s²),270 J
+qfzx5am-15idaj6,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 800 J of work in 10 s. Find its power.,80 W
+qcreo8n-1p5vpfv,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 161 kg through 20 m in 50 s. Find the power developed. (g = 10 m/s²),644 W
+q6pwvu5-40ptiz,Physics,"Work, energy and power",True,calculated,P07-O03.1,A body falls freely from rest through 80 m. Find its speed just before it hits the ground. (g = 10 m/s²),40 m/s
+qiyhhm1-1qgd76f,Physics,"Work, energy and power",True,calculated,P07-O06.3,How long does a 250 W motor take to do 3500 J of work?,14 s
+q14mi0rc-1s86bnq,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 7 N moving a body 14 m in the direction of the force.,98 J
+qqj9r5l-ymc8qd,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 15 kg body moving at 5 m/s.,187.5 J
+q1rxvujo-1x8xcy8,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 13 kg body raised through 8 m. (g = 10 m/s²),1040 J
+qmb0w02-vod7ew,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 1500 J of work in 25 s. Find its power.,60 W
+q79lk00-13wufq8,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 158 kg through 15 m in 20 s. Find the power developed. (g = 10 m/s²),1185 W
+q5tqvqv-zbpzt,Physics,"Work, energy and power",True,calculated,P07-O06.4,A machine receives 500 J of energy and delivers 300 J of useful work. Find its efficiency.,60%
+qcqi1dx-107adl3,Physics,"Work, energy and power",True,calculated,P07-O03.1,A body falls freely from rest through 125 m. Find its speed just before it hits the ground. (g = 10 m/s²),50 m/s
+q3urvip-dezf3x,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 11 N moving a body 2 m in the direction of the force.,22 J
+q91hijn-1ypea91,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 18 kg body moving at 10 m/s.,900 J
+q1ilpwdt-gf0lkt,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 18 kg body raised through 7 m. (g = 10 m/s²),1260 J
+q1jz3uoz-1r3eut3,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 2300 J of work in 10 s. Find its power.,230 W
+q1fb4paw-16gvjvi,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 104 kg through 10 m in 10 s. Find the power developed. (g = 10 m/s²),1040 W
+q1vfxrto-17pco5a,Physics,"Work, energy and power",True,calculated,P07-O06.4,A machine receives 200 J of energy and delivers 120 J of useful work. Find its efficiency.,60%
+qw7jgyb-1rmt2r9,Physics,"Work, energy and power",True,calculated,P07-O03.1,A body falls freely from rest through 45 m. Find its speed just before it hits the ground. (g = 10 m/s²),30 m/s
+q1qiej8c-1ro3kbc,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 29 N moving a body 14 m in the direction of the force.,406 J
+q1gh4ksi-18kj20g,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 7 kg body moving at 4 m/s.,56 J
+q1pscq3f-rf3rtp,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 16 kg body raised through 17 m. (g = 10 m/s²),2720 J
+q19h13kc-6dlkpa,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 2300 J of work in 5 s. Find its power.,460 W
+qurriwa-1fznf2k,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 342 kg through 15 m in 50 s. Find the power developed. (g = 10 m/s²),1026 W
+qdslsm7-o4ltqt,Physics,"Work, energy and power",True,calculated,P07-O06.3,How long does a 100 W motor take to do 4000 J of work?,40 s
+q1dtikxe-sm022q,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 34 N moving a body 20 m in the direction of the force.,680 J
+q1q5s0s9-uzjpin,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 16 kg body moving at 7 m/s.,392 J
+qppznk6-1ny2g3i,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 7 kg body raised through 17 m. (g = 10 m/s²),1190 J
+q1jey1vu-1nfncgu,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 2900 J of work in 25 s. Find its power.,116 W
+q14nj9nl-yqw4n5,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 402 kg through 20 m in 50 s. Find the power developed. (g = 10 m/s²),1608 W
+q36fp5e-k2ck34,Physics,"Work, energy and power",True,calculated,P07-O06.4,A machine receives 200 J of energy and delivers 140 J of useful work. Find its efficiency.,70%
+qagk7tr-496mzp,Physics,"Work, energy and power",True,calculated,P07-O06.3,How long does a 250 W motor take to do 500 J of work?,2 s
+q1re5vn9-ind2pt,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 32 N moving a body 6 m in the direction of the force.,192 J
+qdfc3rp-ka6s63,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 9 kg body moving at 2 m/s.,18 J
+q1oj2zul-3xrr2z,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 22 kg body raised through 13 m. (g = 10 m/s²),2860 J
+q1ne5wy5-1d3s7e9,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 2500 J of work in 5 s. Find its power.,500 W
+q4wje8e-r7h100,Physics,"Work, energy and power",True,calculated,P07-O06.3,A crane lifts 479 kg through 10 m in 10 s. Find the power developed. (g = 10 m/s²),4790 W
+q38ew6t-1quq4xl,Physics,"Work, energy and power",True,calculated,P07-O06.4,A machine receives 400 J of energy and delivers 280 J of useful work. Find its efficiency.,70%
+q1vp4uad-12z5mwb,Physics,"Work, energy and power",True,calculated,P07-O06.3,How long does a 250 W motor take to do 1500 J of work?,6 s
+q1lkr2fn-ajeolf,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 24 N moving a body 7 m in the direction of the force.,168 J
+qrdtnzr-prfh4n,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 13 kg body moving at 4 m/s.,104 J
+q1j5sxdj-1wmeclx,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 28 kg body raised through 6 m. (g = 10 m/s²),1680 J
+qd9ud1o-rzljt6,Physics,"Work, energy and power",True,calculated,P07-O06.3,A machine does 2000 J of work in 5 s. Find its power.,400 W
 q10t3ynb-10dcien,Physics,Friction,True,calculated,P09-O02.1,A 2 kg block rests on a rough horizontal surface with coefficient of limiting friction 0.5. Find the limiting friction. (g = 10 m/s²),10 N
 qrxw5fb-1f2dfcn,Physics,Friction,True,calculated,P09-O02.1,A force of 27.5 N acts horizontally and just moves a 11 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²),0.25
 q1xuq5zd-zj407b,Physics,Friction,True,physics desk review,P09-O04.1,Which of the following reduces friction?,lubrication
@@ -5974,11 +5974,11 @@ q1n2m60g-1r6x6po,Physics,Equilibrium of forces,True,pending,,Two equal and oppos
 q1b6yljs-1cmohq0,Physics,Equilibrium of forces,True,pending,,"Three coplanar concurrent forces keep a particle in equilibrium. If their magnitudes are 5 N, 12 N and 13 N, the angle opposite the 13 N force is ___.",90°
 q1mharow-1sg3aoq,Physics,Equilibrium of forces,True,pending,,A body is in equilibrium under four coplanar forces. The correct force-polygon representation is ___.,a closed polygon
 q1hfwvco-19rt5zg,Physics,Equilibrium of forces,True,pending,,A body is made more stable by ___.,lowering its centre of gravity and widening its base
-q1m3lypp-1npgupf,Physics,"Work, energy and power",True,pending,,The kinetic energy of a 4 kg body moving at 3 m/s is ___.,18 J
-q16jqbtu-kodpy6,Physics,"Work, energy and power",True,pending,,Which is a renewable source of energy?,wind
-qnngnst-1nav8dz,Physics,"Work, energy and power",True,pending,,A force of 20 N moves an object 3 m in its direction. Work done is ___.,60 J
-q1wxrvmz-1enqhjz,Physics,"Work, energy and power",True,pending,,A machine converts 600 J of input energy into 450 J of useful output. Its efficiency is ___.,75%
-qd0daaw-k1o88o,Physics,"Work, energy and power",True,pending,,A force increases uniformly from 0 to 10 N while a body moves 4 m. Work done is ___.,20 J
+q1m3lypp-1npgupf,Physics,"Work, energy and power",True,physics desk review,P07-O06.2,The kinetic energy of a 4 kg body moving at 3 m/s is ___.,18 J
+q16jqbtu-kodpy6,Physics,"Work, energy and power",True,physics desk review,P08-O02.1,Which is a renewable source of energy?,wind
+qnngnst-1nav8dz,Physics,"Work, energy and power",True,physics desk review,P07-O06.1,A force of 20 N moves an object 3 m in its direction. Work done is ___.,60 J
+q1wxrvmz-1enqhjz,Physics,"Work, energy and power",True,physics desk review,P07-O06.4,A machine converts 600 J of input energy into 450 J of useful output. Its efficiency is ___.,75%
+qd0daaw-k1o88o,Physics,"Work, energy and power",True,physics desk review,P07-O05.1,A force increases uniformly from 0 to 10 N while a body moves 4 m. Work done is ___.,20 J
 qvdt6z8-njsupi,Physics,Friction,True,calculated,P09-O02.1,A body of weight 50 N needs 20 N to start sliding. μ is ___.,0.4
 q1rao8ct-atzw5l,Physics,Friction,True,physics desk review,P09-O04.1,Friction is reduced by ___.,lubrication
 q13eq36e-byhvfq,Physics,Friction,True,calculated,P09-O02.1,A body has coefficient of limiting friction 0.4 and normal reaction 50 N. Limiting friction is ___.,20 N
@@ -6812,6 +6812,22 @@ qafu8w-h4gjeg,Mathematics,Trigonometry,True,"new, author checked",M15-O03.2,"Fro
 q1o0jds0-oxbnds,Mathematics,Trigonometry,True,"new, author checked",M15-O04.1,A walker ends 4 km west and 4 km south of camp. What is the bearing of the walker from camp?,225°
 q1gzh11c-1k2504u,Mathematics,Trigonometry,True,"new, author checked",M15-O06.2,"A cosine curve has a peak of 3 at 0°, a trough of −3 at 90° and the next peak at 180°. Which rule fits?",y=3cos(2x)
 q1iexghi-1dw8vb2,Mathematics,Trigonometry,True,"new, author checked",M15-O06.2,"For 0° ≤ x ≤ 360°, where does y=cos x lie strictly below the horizontal axis?",90° < x < 270°
+qvd0wum-1p38fk6,Physics,"Work, energy and power",True,"new, author checked",P07-O01.1,"Two motors lift the same load through the same height at steady speeds. A takes half as long. Compared with B, A delivers",twice the useful power
+qc1cf8w-qo2mae,Physics,"Work, energy and power",True,"new, author checked",P07-O02.1,A moving trolley carries a compressed spring along level ground. Which two stores are directly associated with the motion and compression?,Kinetic and elastic
+qr43nly-1aygdmy,Physics,"Work, energy and power",True,"new, author checked",P07-O03.1,"A 2 kg parcel drops 5 m and gains 76 J of kinetic energy. With g=10 m/s², what energy goes to other stores?",24 J
+qbbl2h8-1gp11lc,Physics,"Work, energy and power",True,"new, author checked",P07-O04.1,A battery runs a fan. Which sequence traces the useful transfer to the room air?,Chemical to electrical to kinetic
+qyc21lv-55gx5d,Physics,"Work, energy and power",True,"new, author checked",P07-O05.1,The force component along a track is +8 N over the first 3 m and −4 N over the next 2 m. Find its net work.,16 J
+qal79jo-h2yva4,Physics,"Work, energy and power",True,"new, author checked",P07-O06.1,A rope pulls a box 6 m horizontally with tension 40 N at 60° above the horizontal. What work does the tension do?,120 J
+q1984anj-1j72ijj,Physics,"Work, energy and power",True,"new, author checked",P08-O01.1,Which pair supplies primary energy rather than carrying or storing energy obtained elsewhere?,Sunlight and uranium
+q1nv7qfi-ceelig,Physics,"Work, energy and power",True,"new, author checked",P08-O03.1,A clinic depends on diesel deliveries that are often delayed. Which change both diversifies supply and reduces routine fuel use?,Add solar panels and storage with diesel backup.
+qr5615v-183n2ob,Physics,"Work, energy and power",True,"new, author checked",P08-O04.1,Which observation most directly links a reliable electricity supply to public health development?,Vaccines remain within their required cold range during outages.
+q14shrqg-d2njni,Physics,"Work, energy and power",True,"new, author checked",P08-O05.1,How does carbon dioxide from fuel combustion contribute to warming?,It absorbs and re-emits outgoing infrared radiation.
+q1f17stl-14rxbqb,Physics,"Work, energy and power",True,"new, author checked",P08-O06.1,"After crude oil enters a creek, why can photosynthesis by submerged plants fall?",A surface slick reduces light reaching them.
+qyqldkf-icpa8n,Physics,"Work, energy and power",True,"new, author checked",P08-O07.1,Which evidence supports a hydroelectric site while addressing a major environmental risk?,Reliable flow and head with surveyed flooding and fish impacts
+qqsrxv-k54b0l,Physics,"Work, energy and power",True,"new, author checked",P08-O08.1,A borehole pump fills an elevated tank at midday so taps work after sunset. What store drives flow later?,Gravitational energy of the raised water
+q1mc6zf8-wlrllu,Physics,"Work, energy and power",True,"new, author checked",P08-O09.1,"During a power outage, which generator arrangement reduces carbon monoxide exposure?",Outdoors well away from openings with exhaust directed away
+q8ku01y-1ceeqla,Physics,"Work, energy and power",True,"new, author checked",P08-O10.1,What is the normal conversion chain in a hydroelectric station?,Gravitational to moving water to turbine rotation to electrical
+q1mfbhdl-1ahum03,Physics,"Work, energy and power",True,"new, author checked",P08-O10.2,A school wants hot water and direct electrical output from sunlight. Which devices respectively match these needs?,Thermal collector then photovoltaic module
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
@@ -6842,9 +6858,9 @@ qewlq60-1ocr4mq,Physics,"Motion: speed, velocity and acceleration",False,pending
 q1cse0k1-h2pagf,Physics,Newton’s laws and resultant force,False,pending,,A net force of 20 N acts on a 5 kg body. Find its acceleration.,4 m/s²
 q1fg8vhw-5lqt72,Physics,Newton’s laws and resultant force,False,pending,,The SI unit of weight is the ___.,newton
 q13jpj2b-fqm743,Physics,Newton’s laws and resultant force,False,pending,,Action and reaction forces act on ___.,different bodies
-q5uue0v-34k32b,Physics,"Work, energy and power",False,pending,,A force of 5 N moves an object 3 m in its direction. Work done is ___.,15 J
-qaipnr1-rp5f8l,Physics,"Work, energy and power",False,pending,,The SI unit of power is the ___.,watt
-qkizkov-usvwwl,Physics,"Work, energy and power",False,pending,,Kinetic energy depends on mass and ___.,speed squared
+q5uue0v-34k32b,Physics,"Work, energy and power",False,physics desk review,P07-O06.1,A force of 5 N moves an object 3 m in its direction. Work done is ___.,15 J
+qaipnr1-rp5f8l,Physics,"Work, energy and power",False,physics desk review,P07-O01.1,The SI unit of power is the ___.,watt
+qkizkov-usvwwl,Physics,"Work, energy and power",False,physics desk review,P07-O06.2,Kinetic energy depends on mass and ___.,speed squared
 qd6mr7c-1bupoum,Physics,"Waves, sound and wave properties",False,pending,,The SI unit of frequency is ___.,hertz
 q16to95e-1g52gxi,Physics,"Waves, sound and wave properties",False,pending,,A wave has frequency 4 Hz and wavelength 3 m. Find its speed.,12 m/s
 qrl8a13-do9ph7,Physics,"Waves, sound and wave properties",False,pending,,Sound cannot travel through ___.,vacuum

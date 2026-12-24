@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from work_check import assess as work
 from trig_check import assess as trigonometry
 from coordinate_check import assess as coordinates
 from polynomial_gravity import assess as polynomial_gravity
@@ -22,6 +23,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (work,('Work, energy and power',)),
     (trigonometry,('Trigonometry',)),
     (coordinates,('Coordinate geometry',)),
     (polynomial_gravity,('Gravitational field','Energy changes','Polynomials, factor/remainder theorems and simultaneous equations')),
