@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from gas_check import assess as gases
 from modern_check import assess as modern
 from electronics_check import assess as electronics
 from induction_check import assess as induction
@@ -39,6 +40,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (gases,('Non-metals and their compounds',)),
     (modern,('Elementary modern physics',)),
     (electronics,('Introductory electronics',)),
     (induction,('Electromagnetic induction',)),

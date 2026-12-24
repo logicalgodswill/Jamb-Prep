@@ -94,6 +94,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='edd03613864e7ac340d52f230f9413abde8ebafce6d7bffeb0a3ef968c5f5561'
     prior=page.evaluate('examSlots.slice(0,6987).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='bf0e6beb288e0224cd91545b878f5781440f5c91edcea08fa76eb016af4a0572'
+    prior=page.evaluate('examSlots.slice(0,7002).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='114ff29cad5bf94d65db5dd8c2f2c796026f6c975608272ae1e70c47bb193588'
     original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -122,7 +124,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,580,2836], Chemistry:[30,328,1374]
+        Physics:[45,580,2836], Chemistry:[30,345,1391]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -130,7 +132,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1476','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1493','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));

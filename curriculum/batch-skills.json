@@ -1738,5 +1738,86 @@
   ],
   "C16-O25": [
     "20:advantage and tradeoff"
+  ],
+  "C15-O01": [
+    "02+03+06:source and reagents",
+    "09+10+11:nitrogen sources"
+  ],
+  "C15-O02": [
+    "02+03:physical properties"
+  ],
+  "C15-O03": [
+    "02+03+06:compare gas behaviour"
+  ],
+  "C15-O04": [
+    "02+03+06:industrial uses"
+  ],
+  "C15-O05": [
+    "02+03+06:gas observations"
+  ],
+  "C15-O06": [
+    "04+07+08:chloride sulfate sulfite and sulfide",
+    "12+13:ammonium and nitrate",
+    "17:carbonate and hydrogencarbonate"
+  ],
+  "C15-O07": [
+    "04:hydrogen chloride and acid"
+  ],
+  "C15-O08": [
+    "06:oxygen allotropes"
+  ],
+  "C15-O09": [
+    "06:ozone and ultraviolet"
+  ],
+  "C15-O10": [
+    "06:classify oxides"
+  ],
+  "C15-O11": [
+    "07:sulfur forms and uses"
+  ],
+  "C15-O12": [
+    "07+08:sulfur dioxide and hydrogen sulfide"
+  ],
+  "C15-O13": [
+    "07:contact process and acid behaviour"
+  ],
+  "C15-O14": [
+    "12:Haber and ammonium salts"
+  ],
+  "C15-O15": [
+    "12:ammonia reactions and uses"
+  ],
+  "C15-O16": [
+    "13:nitric acid and nitrates"
+  ],
+  "C15-O17": [
+    "14:nitrogen oxides"
+  ],
+  "C15-O18": [
+    "14:nitrogen cycle"
+  ],
+  "C15-O19": [
+    "16:carbon structures"
+  ],
+  "C15-O20": [
+    "17:carbonate reaction"
+  ],
+  "C15-O21": [
+    "17:carbon dioxide observations and uses"
+  ],
+  "C15-O22": [
+    "18:carbon monoxide sources"
+  ],
+  "C15-O23": [
+    "18+19:haemoglobin and incomplete combustion"
+  ],
+  "C15-O24": [
+    "20:coal rank"
+  ],
+  "C15-O25": [
+    "20:coal uses"
+  ],
+  "C15-O26": [
+    "20:wood and coal products"
   ]
 }

@@ -857,3 +857,32 @@ C16-O22.1,C16-O22,10,C16-C19,10,conductivity and copper salts,local rubric met
 C16-O23.1,C16-O23,10,C16-C19,10,crystallising copper sulfate,local rubric met
 C16-O24.1,C16-O24,10,C16-C20,10,alloy constituents and applications,local rubric met
 C16-O25.1,C16-O25,10,C16-C20,10,advantage and tradeoff,local rubric met
+C15-O01.1,C15-O01,7,C15-C02 C15-C03 C15-C06,7 8,source and reagents,local rubric met
+C15-O01.2,C15-O01,7,C15-C09 C15-C10 C15-C11,8,nitrogen sources,local rubric met
+C15-O02.1,C15-O02,7,C15-C02 C15-C03,7,physical properties,local rubric met
+C15-O03.1,C15-O03,7,C15-C02 C15-C03 C15-C06,7 8,compare gas behaviour,local rubric met
+C15-O04.1,C15-O04,7,C15-C02 C15-C03 C15-C06,7 8,industrial uses,local rubric met
+C15-O05.1,C15-O05,7,C15-C02 C15-C03 C15-C06,7 8,gas observations,local rubric met
+C15-O06.1,C15-O06,7,C15-C04 C15-C07 C15-C08,7 8,chloride sulfate sulfite and sulfide,local rubric met
+C15-O06.2,C15-O06,7,C15-C12 C15-C13,8,ammonium and nitrate,local rubric met
+C15-O06.3,C15-O06,7,C15-C17,9,carbonate and hydrogencarbonate,local rubric met
+C15-O07.1,C15-O07,8,C15-C04,7,hydrogen chloride and acid,local rubric met
+C15-O08.1,C15-O08,8,C15-C06,8,oxygen allotropes,local rubric met
+C15-O09.1,C15-O09,8,C15-C06,8,ozone and ultraviolet,local rubric met
+C15-O10.1,C15-O10,8,C15-C06,8,classify oxides,local rubric met
+C15-O11.1,C15-O11,8,C15-C07,8,sulfur forms and uses,local rubric met
+C15-O12.1,C15-O12,8,C15-C07 C15-C08,8,sulfur dioxide and hydrogen sulfide,local rubric met
+C15-O13.1,C15-O13,8,C15-C07,8,contact process and acid behaviour,local rubric met
+C15-O14.1,C15-O14,8,C15-C12,8,Haber and ammonium salts,local rubric met
+C15-O15.1,C15-O15,8,C15-C12,8,ammonia reactions and uses,local rubric met
+C15-O16.1,C15-O16,8,C15-C13,8,nitric acid and nitrates,local rubric met
+C15-O17.1,C15-O17,8,C15-C14,8,nitrogen oxides,local rubric met
+C15-O18.1,C15-O18,9,C15-C14,8,nitrogen cycle,local rubric met
+C15-O19.1,C15-O19,9,C15-C16,9,carbon structures,local rubric met
+C15-O20.1,C15-O20,9,C15-C17,9,carbonate reaction,local rubric met
+C15-O21.1,C15-O21,9,C15-C17,9,carbon dioxide observations and uses,local rubric met
+C15-O22.1,C15-O22,9,C15-C18,9,carbon monoxide sources,local rubric met
+C15-O23.1,C15-O23,9,C15-C18 C15-C19,9,haemoglobin and incomplete combustion,local rubric met
+C15-O24.1,C15-O24,9,C15-C20,9,coal rank,local rubric met
+C15-O25.1,C15-O25,9,C15-C20,9,coal uses,local rubric met
+C15-O26.1,C15-O26,9,C15-C20,9,wood and coal products,local rubric met

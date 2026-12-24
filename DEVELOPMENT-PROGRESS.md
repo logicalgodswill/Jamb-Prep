@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Non-metals after c958814
+
+Hosted 51659848056 passed for metals. Closed C15-O01–26 with 40 desk decisions, nine volume-ratio checks and 17 provisional applications. Corrected graphite conduction along sheets, specified theoretical ammonia yield and distinguished observation from proof of identity. The source wording for nitric acid conflates laboratory preparation with the ammonia route. Instruction distinguishes nitrate displacement from industrial Ostwald oxidation. Retained existing coke and synthesis-gas work.
+
+Chemistry now has local evidence for 216/216 objectives and 297 mapped subskills. All 1,236 historical Chemistry identities are assessed (575 arithmetic, 661 desk), with 174 separate author-only records. This does not establish independent academic certification. Local checks passed including 2,000 papers, prior slots, storage, offline start and upgrades from c958814. Cumulative 517/594 locally supported, one partial and 76 candidates, 887 skills, 99 groups. 5783 standalone plus 60 grouped slots. Of 7099 identities, 4088 calculated, 2091 desk, 582 author-only and 338 Physics pending. Next P01 and P02 measurement, position and graph reading.
+
 ## Metals after f21b0df
 
 Hosted 51659367967 passed for modern physics. Reviewed 54 C16 records, added 15 provisional applications and expanded instruction on purification, ore routes, lime and cement, qualitative analysis, complex names and alloys. Corrected the reversed galvanising premise and the overgeneralisation about steel corrosion. Distinguished traditional solders and stainless grades. Two overlapping sulfide routes have new distractors with prior credit through revision 19. Local checks passed including recovery, 2000 papers and offline upgrade from f21b0df.
