@@ -48,7 +48,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
         browser=pw.chromium.launch(executable_path=os.getenv('CHROMIUM') or which('chromium'))
         page=browser.new_page()
         page.goto('http://127.0.0.1:%s/'%server.server_port)
-        d=page.evaluate('({courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
+        d=page.evaluate('({reviewedGroups,courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
         browser.close()
     server.shutdown()
 bank={q['id']:q for q in d['practiceBank']}
@@ -121,6 +121,8 @@ assert {s for s,_ in force.values()}=={r['ID'] for r in read('subskills.csv') if
 write('P36-evidence.csv','ID|Subskill|Key|Review|Explanation|Options|Difficulty estimate',frows)
 from desk import review
 desk=review(pool,digest,base)
+from topic_review import validate
+reviews,accepted,reviewed=validate(d,pool,read,digest)
 ledger=[]
 for id,q in pool.items():
     a=q['a']
@@ -150,6 +152,11 @@ for id,q in pool.items():
     if id in desk and id not in direct:
         detail,method=desk[id]
         status={'E desk review':'English desk review','C desk review':'chemistry desk review'}[method]
+    if id in reviews:
+        rec=reviews[id]
+        detail=rec['Skill']
+        status={'desk':q['subject']+' desk review','calculated':'calculated','authored':'new, author checked'}[rec['Method']]
+    if id in reviewed:assert status not in ('pending','new, author checked') and id in bank,id
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644
 assert not any(r[4]=='inspect units or rounding' for r in ledger)
@@ -194,6 +201,10 @@ for r in read('objectives.csv')+read('general.csv'):
         status='full reviewed' if key=='E02-O03' else 'partial reviewed'
     if key.startswith('C05-'):
         ids=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
+        assert ids
+        status='full reviewed'
+    if key in accepted:
+        ids=[i for i,r in reviews.items() if r['Skill'].startswith(key+'.')]
         assert ids
         status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]

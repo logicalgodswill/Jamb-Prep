@@ -89,10 +89,69 @@ E02-O05.2,E02-O05,2,E02-C08,2,interpret implied sentence meaning,review pending
 E03-O01.1,E03-O01,2,E03-C02 E03-C03,2,monophthongs,review pending
 E03-O01.2,E03-O01,2,E03-C02 E03-C03,2,diphthongs,review pending
 E03-O01.3,E03-O01,2,E03-C02 E03-C03,2,triphthongs,review pending
-E03-O02.1,E03-O02,2,E03-C04,2,contrast consonants,review pending
-E03-O02.2,E03-O02,2,E03-C04,2,recognise consonant clusters,review pending
+E03-O02.1,E03-O02,2,E03-C04,2,contrast consonants,local rubric met
+E03-O02.2,E03-O02,2,E03-C04,2,recognise consonant clusters,local rubric met
 E03-O03.1,E03-O03,2,E03-C05,2,identify rhyme,review pending
 E03-O03.2,E03-O03,2,E03-C05,2,distinguish homophones,review pending
 E03-O03.3,E03-O03,2,E03-C06,2,monosyllabic stress,review pending
 E03-O03.4,E03-O03,2,E03-C06,2,polysyllabic stress,review pending
 E03-O03.5,E03-O03,2,E03-C07 E03-C08,2,contrastive emphasis in connected speech,review pending
+M19-O01.1,M19-O01,5,M19-C02,5,interpret frequencies and missing totals,local rubric met
+M19-O01.2,M19-O01,5,M19-C02,5,accumulate counts,local rubric met
+M19-O01.3,M19-O01,5,M19-C02,5,find class midpoint,local rubric met
+M19-O02.1,M19-O02,5,M19-C03,5,interpret bar charts,local rubric met
+M19-O02.2,M19-O02,5,M19-C03,5,convert between pie sectors and counts,local rubric met
+M19-O02.3,M19-O02,5,M19-C03,5,calculate density,local rubric met
+M19-O02.4,M19-O02,5,M19-C03,5,interpret histogram area and unequal widths,local rubric met
+M20-O01.1,M20-O01,5,M20-C02,5,calculate mean including reverse problems,local rubric met
+M20-O01.2,M20-O01,5,M20-C02,5,locate ordered median,local rubric met
+M20-O01.3,M20-O01,5,M20-C02,5,distinguish modes and ties,local rubric met
+M20-O01.4,M20-O01,5,M20-C02,5,frequency weighted mean,local rubric met
+M20-O01.5,M20-O01,5,M20-C02,5,estimate grouped mean,local rubric met
+M20-O01.6,M20-O01,5,M20-C02,5,interpolate grouped median,local rubric met
+M20-O01.7,M20-O01,5,M20-C02,5,interpolate grouped mode,local rubric met
+M20-O02.1,M20-O02,5,M20-C03,5,read median from cumulative frequencies,local rubric met
+M20-O02.2,M20-O02,5,M20-C03,5,read quartiles and interquartile range,local rubric met
+M20-O02.3,M20-O02,5,M20-C03,5,interpolate percentiles,local rubric met
+M21-O01.1,M21-O01,5,M21-C01,5,calculate raw range,local rubric met
+M21-O01.2,M21-O01,5,M21-C01,5,calculate mean absolute deviation,local rubric met
+M21-O01.3,M21-O01,5,M21-C01,5,calculate population variance,local rubric met
+M21-O01.4,M21-O01,5,M21-C02,5,calculate standard deviation,local rubric met
+M21-O01.5,M21-O01,5,M21-C02,5,interpret shifts and scaling,local rubric met
+M21-O01.6,M21-O01,5,M21-C01,5,estimate grouped range,local rubric met
+M21-O01.7,M21-O01,5,M21-C01,5,grouped mean deviation,local rubric met
+M21-O01.8,M21-O01,5,M21-C01,5,grouped variance,local rubric met
+M21-O01.9,M21-O01,5,M21-C02,5,grouped standard deviation,local rubric met
+P17-O01.1,P17-O01,8,P17-C03,8,whole sample heat capacity,local rubric met
+P17-O01.2,P17-O01,8,P17-C03,8,mass specific heat capacity and units,local rubric met
+P17-O02.1,P17-O02,8,P17-C04,8,calorimetry and mixtures,local rubric met
+P17-O02.2,P17-O02,8,P17-C04,8,electrical heating,local rubric met
+P17-O02.3,P17-O02,8,P17-C04,8,Newton cooling and loss corrections,local rubric met
+P17-O03.1,P17-O03,8,P17-C02,8,energy transfers,local rubric met
+P17-O03.2,P17-O03,8,P17-C03,8,temperature changes,local rubric met
+P18-O01.1,P18-O01,9,P18-C02 P18-C03,9,energy versus energy per kilogram,local rubric met
+P18-O01.2,P18-O01,9,P18-C03 P18-C06,9,fusion and vaporisation in appliances,local rubric met
+P18-O02.1,P18-O02,9,P18-C04,9,melting and plateaus,local rubric met
+P18-O02.2,P18-O02,9,P18-C04,9,evaporation versus boiling,local rubric met
+P18-O03.1,P18-O03,9,P18-C05 P18-C06,9,pressure effects,local rubric met
+P18-O03.2,P18-O03,9,P18-C05,9,dissolved substances,local rubric met
+P18-O04.1,P18-O04,9,P18-C03,9,fusion and partial melting,local rubric met
+P18-O04.2,P18-O04,9,P18-C03,9,vaporisation,local rubric met
+P18-O04.3,P18-O04,9,P18-C03,9,multistage changes,local rubric met
+C06-O01.1,C06-O01,3,C06-C02 C06-C03,3,combustion and gas volumes,local rubric met
+C06-O01.2,C06-O01,3,C06-C04,3,water as solvent and coolant,local rubric met
+C06-O02.1,C06-O02,3,C06-C04 C06-C05,3,dissolved gases and aquatic life,local rubric met
+C06-O03.1,C06-O03,3,C06-C06,3,"soap lather, scum and scale",local rubric met
+C06-O04.1,C06-O04,3,C06-C06,3,temporary and permanent salts,local rubric met
+C06-O05.1,C06-O05,3,C06-C06,3,"boiling, precipitation and ion exchange",local rubric met
+C06-O06.1,C06-O06,3,C06-C07,3,town treatment sequence and potability,local rubric met
+C06-O07.1,C06-O07,3,C06-C08,3,"hydration, moisture gain and loss",local rubric met
+C06-O08.1,C06-O08,3,C06-C08,3,identify compounds and their uses,local rubric met
+C08-O01.1,C08-O01,4,C08-C03,4,recognise air pollutants and particles,local rubric met
+C08-O01.2,C08-O01,4,C08-C04 C08-C05 C08-C06,4,distinguish water and soil pollution,local rubric met
+C08-O02.1,C08-O02,4,C08-C02 C08-C03,4,link emissions to sources,local rubric met
+C08-O03.1,C08-O03,4,C08-C06,4,biodegradability and environmental persistence,local rubric met
+C08-O04.1,C08-O04,4,C08-C03,4,air pollution effects,local rubric met
+C08-O04.2,C08-O04,4,C08-C04 C08-C05 C08-C06,4,"sewage, nutrients and petroleum effects",local rubric met
+C08-O05.1,C08-O05,4,C08-C03,4,reduce emissions,local rubric met
+C08-O05.2,C08-O05,4,C08-C04 C08-C05 C08-C06,4,control water and soil contamination,local rubric met

@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Phase 3 · recovered batch from 0617f27
+
+Eight topics passed local tests. Consonants, three statistics topics, two thermal physics topics, Water and Environmental pollution bring the local total to 13. The printed statement count meeting the local rubric is 45/594. See the subject batch notes and topic-review.csv for 465 reviewed older items and 41 new applications. Reviewed practice includes 775 previously checked keys in 13 topics. No mock is certified.
+
+The updated source and browser tests cover all 6,474 earlier slots, 1,000 papers, old-mode credit and subject selection. Numerical checks independently evaluate 219 statistics and 122 thermal records, with conceptual questions classified separately. Next work covers vowel distinctions, variation, progressions, fluid pressure and chemical applications.
+
+
 ## Phase 3 · first topic batch · isolated branch phase3-curriculum
 
 Working baseline dc8af5b, version 2.8.0. This branch retains that version string and uses the asset digest to distinguish builds. The previous milestones below are historical. Public release remains on hold. The original recovery bundle is unchanged. The new bundle phase3-topic-batch.bundle contains the full branch history.

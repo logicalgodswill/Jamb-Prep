@@ -19,6 +19,8 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def check_bank(page):
+    original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
     frozen = page.evaluate('examSlots.slice(0,6443).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(frozen,separators=(',',':')).encode()).hexdigest() == '6be11e5623c02511b4f9f736a198e7c802c5fd56e84131dca1c5a096aa013840'
@@ -38,6 +40,9 @@ def check_bank(page):
     slots[4229][3]="Which gas is used for an inert atmosphere in welding?"
     assert slots[4230][3]=="Which gas is used for a cryogenic bath boiling near 77 K at atmospheric pressure?"
     slots[4230][3]="Which gas is used for liquid refrigerant in cryogenics?"
+    for index,(old,new) in json.loads((ROOT/'curriculum/legacy-stems.json').read_text()).items():
+        assert slots[int(index)][3]==new
+        slots[int(index)][3]=old
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
     assert hashlib.sha256(snapshot).hexdigest() == '57e169674a83517c5a0594264a96ceadd298e80c3cb35f198709c60afe9f2a81'
     page.evaluate("""() => {
@@ -49,8 +54,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,167,865], Mathematics:[29,309,1737],
-        Physics:[45,385,2641], Chemistry:[30,178,1224]
+        English:[28,172,870], Mathematics:[29,322,1750],
+        Physics:[45,396,2652], Chemistry:[30,190,1236]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -58,7 +63,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,948','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,989','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -70,6 +75,10 @@ def check_bank(page):
       check(baseSkills.flat().every(id=>slotIndex.has(id)),'review pool identity');
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
+      document.getElementById('reviewedPractice').click();
+      check(practiceItems.length>50 && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
+      for(const s of SUBJECTS)check(reviewedRound(s,'All').every(q=>q.subject===s),'reviewed subject');
+      check(reviewedRound('English','Consonants and consonant clusters').length===2,'consonant review');
       const random=Math.random, original=questionBank, sets=new Set(), texts=new Set(), gaps=new Set();
       let seed=123;
       Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);

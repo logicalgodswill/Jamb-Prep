@@ -1,5 +1,5 @@
 """Assessable units for the first reviewed strand and English. Unmapped topics remain open."""
-import csv
+import csv,json
 from pathlib import Path
 base=Path(__file__).resolve().parents[1]/'curriculum'
 source={r['ID']:r for r in csv.DictReader((base/'objectives.csv').open())}
@@ -33,6 +33,8 @@ groups={
 'E03-O01':'02+03:monophthongs|02+03:diphthongs|02+03:triphthongs',
 'E03-O02':'04:contrast consonants|04:recognise consonant clusters',
 'E03-O03':'05:identify rhyme|05:distinguish homophones|06:monosyllabic stress|06:polysyllabic stress|07+08:contrastive emphasis in connected speech'}
+batch=json.loads((base/'batch-skills.json').read_text())
+groups.update({k:'|'.join(v) for k,v in batch.items()})
 with (base/'subskills.csv').open('w') as out:
     w=csv.writer(out,lineterminator='\n')
     w.writerow(['ID','Parent','Objective page','Requirement IDs','Content pages','Skill','State'])
@@ -41,4 +43,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent.startswith(('M01','M13','P36','E02-O03','C05')) or (parent=='E02-O04' and n==11) else 'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent in batch or parent.startswith(('M01','M13','P36','E02-O03','C05')) or (parent=='E02-O04' and n==11) else 'review pending'])

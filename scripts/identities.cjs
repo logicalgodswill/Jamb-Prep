@@ -77,3 +77,17 @@ for (const [slot,option] of [[4226,0],[4229,3],[4230,0],[4230,2],[4230,3]]) {
   assert.equal(decodeRun(current,slots,indexFor(slots)).picks[39],option);
   assert.notEqual(slots[trial.ids[140]].a,option);
 }
+
+for(const [slot,option] of [[1491,2],[1495,2],[1498,2],[1501,3],[1529,0],[1529,3],[1533,0],[1533,3],[1540,0],[4246,3],[4247,1],[4316,1],[4318,2],[4322,3]]){
+  if(slot>=5526)continue; // lesson records exercise the browser path
+  const r={...run,ids:ids.slice(),picks:run.picks.slice()};
+  const j=slot<1700?61:141;
+  r.ids[j]=slot-347;
+  r.picks[179-j]=option;
+  const save=encodeRun(r,slots);
+  for(const raw of [{...save,revision:3},{...r,ids:r.ids.map(i=>i+347),bankVersion:'2.6.2'}]){
+    const restored=decodeRun(raw,reversed,indexFor(reversed));
+    assert.equal(restored.picks[179-j],reversed[restored.ids[j]].a);
+  }
+  assert.equal(decodeRun(save,slots,indexFor(slots)).picks[179-j],option);
+}

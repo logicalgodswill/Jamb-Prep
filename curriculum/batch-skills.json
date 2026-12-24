@@ -1,0 +1,115 @@
+{
+  "E03-O02": [
+    "04:contrast consonants",
+    "04:recognise consonant clusters"
+  ],
+  "M19-O01": [
+    "02:interpret frequencies and missing totals",
+    "02:accumulate counts",
+    "02:find class midpoint"
+  ],
+  "M19-O02": [
+    "03:interpret bar charts",
+    "03:convert between pie sectors and counts",
+    "03:calculate density",
+    "03:interpret histogram area and unequal widths"
+  ],
+  "M20-O01": [
+    "02:calculate mean including reverse problems",
+    "02:locate ordered median",
+    "02:distinguish modes and ties",
+    "02:frequency weighted mean",
+    "02:estimate grouped mean",
+    "02:interpolate grouped median",
+    "02:interpolate grouped mode"
+  ],
+  "M20-O02": [
+    "03:read median from cumulative frequencies",
+    "03:read quartiles and interquartile range",
+    "03:interpolate percentiles"
+  ],
+  "M21-O01": [
+    "01:calculate raw range",
+    "01:calculate mean absolute deviation",
+    "01:calculate population variance",
+    "02:calculate standard deviation",
+    "02:interpret shifts and scaling",
+    "01:estimate grouped range",
+    "01:grouped mean deviation",
+    "01:grouped variance",
+    "02:grouped standard deviation"
+  ],
+  "P17-O01": [
+    "03:whole sample heat capacity",
+    "03:mass specific heat capacity and units"
+  ],
+  "P17-O02": [
+    "04:calorimetry and mixtures",
+    "04:electrical heating",
+    "04:Newton cooling and loss corrections"
+  ],
+  "P17-O03": [
+    "02:energy transfers",
+    "03:temperature changes"
+  ],
+  "P18-O01": [
+    "02+03:energy versus energy per kilogram",
+    "03+06:fusion and vaporisation in appliances"
+  ],
+  "P18-O02": [
+    "04:melting and plateaus",
+    "04:evaporation versus boiling"
+  ],
+  "P18-O03": [
+    "05+06:pressure effects",
+    "05:dissolved substances"
+  ],
+  "P18-O04": [
+    "03:fusion and partial melting",
+    "03:vaporisation",
+    "03:multistage changes"
+  ],
+  "C06-O01": [
+    "02+03:combustion and gas volumes",
+    "04:water as solvent and coolant"
+  ],
+  "C06-O02": [
+    "04+05:dissolved gases and aquatic life"
+  ],
+  "C06-O03": [
+    "06:soap lather, scum and scale"
+  ],
+  "C06-O04": [
+    "06:temporary and permanent salts"
+  ],
+  "C06-O05": [
+    "06:boiling, precipitation and ion exchange"
+  ],
+  "C06-O06": [
+    "07:town treatment sequence and potability"
+  ],
+  "C06-O07": [
+    "08:hydration, moisture gain and loss"
+  ],
+  "C06-O08": [
+    "08:identify compounds and their uses"
+  ],
+  "C08-O01": [
+    "03:recognise air pollutants and particles",
+    "04+05+06:distinguish water and soil pollution"
+  ],
+  "C08-O02": [
+    "02+03:link emissions to sources"
+  ],
+  "C08-O03": [
+    "06:biodegradability and environmental persistence"
+  ],
+  "C08-O04": [
+    "03:air pollution effects",
+    "04+05+06:sewage, nutrients and petroleum effects"
+  ],
+  "C08-O05": [
+    "03:reduce emissions",
+    "04+05+06:control water and soil contamination"
+  ]
+}

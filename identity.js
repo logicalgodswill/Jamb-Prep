@@ -12,6 +12,60 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qegihq-10mmiku','q4mh5vz-7avbzf'],
+  ['qpu02lq-1ujb8bo','q8bcqcg-sg9fvq'],
+  ['qy03u3y-1cr5b0e','q1qhqbgq-cbmpd0'],
+  ['q1juiqz9-k17ehd','qsgmk8g-1flf0xc'],
+  ['q1c2tlrc-i0kbve','q4au9dr-vukgn9'],
+  ['q1wkwo5v-1ckf10r','qx859rs-1g53vd0'],
+  ['q1dgz2pt-1y7pf89','qbsvh3p-11ngzwb'],
+  ['qh4h1fy-19k8h26','q1kbjk0w-18n5u04'],
+  ['qtq9r4p-7qzfmd','qnhywtg-1trhfqm'],
+  ['q1mlm233-78vu6n','q1j8xkdo-46a048'],
+  ['q73i7d5-kr0caj','q1w0n4hu-1j3lh5i'],
+  ['qbypkvv-odgsab','qk79601-1oe0zbf'],
+  ['q1bnbf0z-risqfr','qr4iw3h-1o0ul59'],
+  ['q179l6o0-ikem1i','q1tcpnf-bzie5j'],
+  ['qlvwr77-1lo0a3x','q1tgc90d-6fqo9h'],
+  ['qq8guc-1tq1njc','q1or0ren-1ymis57'],
+  ['qd6v2fl-9xff7h','q1faapn5-25p305'],
+  ['qvjunnu-1gfcl4a','q9yz5gw-1iz76ha'],
+  ['q37kcwe-1qhzyn2','q1789ht-dvbmmv'],
+  ['q1nt4b7y-171vrzm','q1y7hq0i-moryei'],
+  ['qe4plux-1igwor1','q1sjgst-ixo70x'],
+  ['qetmoz0-1fpb52k','qwu9r3o-1uoxqjw'],
+  ['qdal2j-y6yff3','q8mjise-4747k8'],
+  ['q1tkzplx-13j78h1','qd7jb0p-dhte3h'],
+  ['qrhjaz9-1er74un','q4cfto5-wf0403'],
+  ['q167baow-15hckxg','qe8n5oq-1b4edze'],
+  ['qkw2t6o-1o71wwc','q1jp9l5j-18sh50r'],
+  ['qr6dfgj-1o9v7cn','q86tzqh-14vi771'],
+  ['q12fjgqc-vluwi6','qbyvyak-105uq4y'],
+  ['q1oe9qzb-18uoeff','qjix80z-1ytlq7l'],
+  ['q19kij7i-ovc93c','q1w79e06-1f8tqvo'],
+  ['qr3rc8-1s3kq66','q14l5xe7-smrwsj'],
+  ['qzwmhsq-hh7xcm','qj8vmwn-15elok5'],
+  ['q11pguxu-18r3w4o','q1dnfy02-wplctk'],
+  ['q2vjsk8-th8h9e','q88w6f3-wf0lzz'],
+  ['qnt3rhd-19x8wfp','q12t9ebt-dyvifj'],
+  ['q3sr6l4-l5d6o2','q14j2r4n-a60fy1'],
+  ['qg7c5rb-3uf2w5','q1rvsti1-fa11pj'],
+  ['qxfqkan-18qq0uj','q18vaxqn-pk84y5'],
+  ['q1hu5pwz-1cxbc5n','q1t9dvun-3v4lrl'],
+  ['qr9cq65-p5ed79','qab6p4s-1eirbd8'],
+  ['q1mykf3d-vqook1','qh4anej-dp168j'],
+  ['qa2f4ox-tap6lf','qo0zqhf-79nd8n'],
+  ['q9vzmab-1vq2lot','q14i02g-1rmr7gy'],
+  ['qwh07qo-10orbj4','q6nkir2-h49t16'],
+  ['qefuq86-hvtw2g','q1hp4wsx-m7ksnp'],
+  ['qwjhvlo-1l3vney','q1xafl47-1lgtknn'],
+  ['qoverxy-48fhxi','q1y108c-hpauys'],
+  ['q8y2wyn-1gl6ggb','q3bkokv-nnaozx'],
+  ['qzu2uc4-sesus0','q1kx3fef-1p0dq2r'],
+  ['q1sobng6-12eldk0','q8tm708-1pe5ia'],
+  ['q1vnpejx-19ew4tv','q8b8ta4-1nibyk4'],
+  ['qr86200-1y1tsk8','q1s62663-1uc3r2t'],
+  ['q1f59fw6-1r7t7pc','qgn8i61-1ylvd8t'],
   ['q1utk0j8-1ranr42','q5nlpmo-3qex4c'],
   ['qjoetxe-ci1js2','q1ks14pi-sfyt1o'],
   ['q11p14qx-o37t11','qfmkweb-90vn3v'],
@@ -90,6 +144,26 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['q1789ht-dvbmmv','0132'],
+  ['q1y7hq0i-moryei','2013'],
+  ['qwu9r3o-1uoxqjw','1032'],
+  ['q8mjise-4747k8','0213'],
+  ['qd7jb0p-dhte3h','3012'],
+  ['qe8n5oq-1b4edze','0132'],
+  ['q1jp9l5j-18sh50r','0213'],
+  ['q14l5xe7-smrwsj','3021'],
+  ['qj8vmwn-15elok5','0132'],
+  ['q88w6f3-wf0lzz','1023'],
+  ['q1rvsti1-fa11pj','2013'],
+  ['q18vaxqn-pk84y5','3012'],
+  ['qab6p4s-1eirbd8','2013'],
+  ['qo0zqhf-79nd8n','0132'],
+  ['q14i02g-1rmr7gy','0312'],
+  ['q1xafl47-1lgtknn','3012'],
+  ['q3bkokv-nnaozx','3012'],
+  ['q1kx3fef-1p0dq2r','2013'],
+  ['q1s62663-1uc3r2t','0132'],
+  ['qgn8i61-1ylvd8t','1023'],
   ['qypjvsd-1o4jh9j','3012'],
   ['q7cgpbu-1mia3sg','3012'],
   ['qxe2jn1-1thkjx7','3012'],
@@ -130,11 +204,55 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:3, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:4, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
 }
+const previousKeys = {
+  "q4mh5vz-7avbzf": [
+    "c1",
+    "c3"
+  ],
+  "q8bcqcg-sg9fvq": [
+    "c3"
+  ],
+  "q1qhqbgq-cbmpd0": [
+    "c1",
+    "c0"
+  ],
+  "qsgmk8g-1flf0xc": [
+    "c1",
+    "c0"
+  ],
+  "q4au9dr-vukgn9": [
+    "c3",
+    "c1",
+    "c0"
+  ],
+  "qx859rs-1g53vd0": [
+    "c2",
+    "c3"
+  ],
+  "qbsvh3p-11ngzwb": [
+    "c0"
+  ],
+  "q1kbjk0w-18n5u04": [
+    "c2"
+  ],
+  "qnhywtg-1trhfqm": [
+    "c2"
+  ],
+  "q1w0n4hu-1j3lh5i": [
+    "c2"
+  ],
+  "qr4iw3h-1o0ul59": [
+    "c2"
+  ],
+  "q1faapn5-25p305": [
+    "c2"
+  ]
+};
 function decodeRun(record, slots, index) {
   if (!record || typeof record!=='object') return null;
   const {ids,order,picks,flags,pos,endAt,format,bankVersion}=record;
@@ -159,6 +277,11 @@ function decodeRun(record, slots, index) {
     const p=picks[i], j=order[i], item=slots[resolved[j]];
     if(p===null){answers.push(null);continue;}
     if(legacy && (!Number.isInteger(p)||p<0||p>3)) return null;
+    // Preserve historical credit for valid modes and ambiguous science prompts.
+    if((legacy || record.revision===undefined || [1,2,3].includes(record.revision)) &&
+       previousKeys[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
     // The old Integration prompt had three equivalent correct options.
     if(legacy && bankVersion!=='2.6.2' && ids[j]===1412 && [0,2].includes(p)){
       answers.push(item.a);continue;

@@ -42,8 +42,8 @@ qxp972t-2m1z9r,English,Mechanics: spelling and punctuation,True,English desk rev
 q19fduvj-wukiab,English,Mechanics: spelling and punctuation,True,English desk review,E02-O04.11,Choose the correctly punctuated sentence.,It’s clear that the dog has lost its collar.
 q1yy3ok5-12xwhsz,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pending,,Choose the word that has the same vowel sound as “bird”.,fern
 q13nwr2z-16rzpef,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pending,,Which of these words contains a diphthong?,boy
-q1p64ubd-1blkh33,English,Consonants and consonant clusters,True,pending,,Choose the word with the same final consonant sound as “laugh”.,rough
-qnvff64-o6ty9s,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “church”.,cheese
+q1p64ubd-1blkh33,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word with the same final consonant sound as “laugh”.,rough
+qnvff64-o6ty9s,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “church”.,cheese
 qu5xg1y-1tmj8cw,English,Rhymes and homophones,True,pending,,Choose the word that rhymes with “weigh”.,obey
 q64vh8n-i5wdgf,English,Rhymes and homophones,True,pending,,Which pair of words are homophones?,right / write
 qxt59xy-rko8jw,English,Word stress,True,pending,,Choose the word with the main stress on the third syllable.,volunteer
@@ -54,7 +54,7 @@ q17jeiou-1p9yxtk,English,Concord (agreement),True,pending,,The bouquet of flower
 q6owptx-mv7ifn,English,Synonyms,True,pending,,Choose the word nearest in meaning to “diligent”.,hardworking
 q18t0hct-1x4htvd,English,"Mood, tense, aspect and number",True,pending,,"Choose the correct tense: By next June, she ___ here for five years.",will have worked
 q1ege2lh-1r58lv,English,Implied meaning and inference,True,pending,,A passage that gives reasons to support a claim is mainly ___.,argumentative
-q12wmhi6-15upr4a,English,Consonants and consonant clusters,True,pending,,Which word begins with the same consonant sound as “thin”?,think
+q12wmhi6-15upr4a,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Which word begins with the same consonant sound as “thin”?,think
 q1og0n1n-lw1s0l,English,Synonyms,True,pending,,Choose the word nearest in meaning to “obsolete”.,outdated
 qe2u5am-yz96m0,English,Concord (agreement),True,pending,,Every one of the candidates ___ a number.,has
 qc0q71g-14ktj32,English,Antonyms,True,pending,,Choose the opposite of “expand”.,contract
@@ -92,10 +92,10 @@ q1v2jvo6-bqn34k,Mathematics,Differentiation,True,pending,,Find dy/dx if y = (2x 
 qc29vmi-wmanqi,Mathematics,Differentiation,True,pending,,Find the gradient of the curve y = x³ − 3x² + 2 at x = 3.,9
 qeqhyrl-19xo31,Mathematics,Application of differentiation,True,pending,,Find the minimum value of y = x² − 6x + 11.,2
 q1bvyer6-el5clq,Mathematics,Integration,True,pending,,Evaluate the integral of (3x² + 2x) dx from x = 1 to x = 2.,10
-q1r1b72s-11hwb1m,Mathematics,Representation of data,True,pending,,"In a pie chart, Mathematics is represented by a sector of angle 72°. What percentage of the total does it represent?",20%
-q1uykbfr-2eyiqn,Mathematics,Measures of location,True,pending,,"Find the median of 3, 9, 4, 7, 5, 8, 6, 10.",6.5
-q1xhpomz-1fz2f4x,Mathematics,Measures of location,True,pending,,"Find the mean of x = 1, 2, 3, 4 with frequencies 2, 3, 4, 1 respectively.",2.4
-q1oa0yqr-wbzsf3,Mathematics,Measures of dispersion,True,pending,,"Find the variance of 2, 4, 6, 8 (use Σ(x − mean)²/n).",5
+q1r1b72s-11hwb1m,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, Mathematics is represented by a sector of angle 72°. What percentage of the total does it represent?",20%
+q1uykbfr-2eyiqn,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 9, 4, 7, 5, 8, 6, 10.",6.5
+q1xhpomz-1fz2f4x,Mathematics,Measures of location,True,calculated,M20-O01.4,"Find the mean of x = 1, 2, 3, 4 with frequencies 2, 3, 4, 1 respectively.",2.4
+q1oa0yqr-wbzsf3,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 2, 4, 6, 8 (use Σ(x − mean)²/n).",5
 qd08eln-19jvlbr,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word BANANA be arranged?,60
 q19f2ihx-1fgekip,Mathematics,Probability,True,pending,,A bag contains 4 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/15
 qapgdzx-9nfpzh,Mathematics,Probability,True,pending,,"The probability that Ada passes is 3/5 and that Bola passes is 2/3, independently. Find the probability that exactly one of them passes.",7/15
@@ -115,8 +115,8 @@ q1fgij7t-dqke9l,Physics,Liquids at rest,True,pending,,A block of density 600 kg/
 q19bqcd-8ezkjr,Physics,Temperature and its measurement,True,pending,,A mercury column is 25 mm long at the ice point and 175 mm long at the steam point. Find the temperature when the column is 70 mm long.,30 °C
 q1x9su1p-nbbteb,Physics,Thermal expansion,True,pending,,A metal rod 2 m long expands by 1.2 mm when heated through 50 °C. Find its linear expansivity.,1.2 × 10⁻⁵ K⁻¹
 qyity5f-n9mlbv,Physics,Gas laws,True,pending,,A gas occupies 600 cm³ at 27 °C and 1 atm. Find its volume at 127 °C and the same pressure.,800 cm³
-qse5bgn-wo9b79,Physics,Quantity of heat,True,pending,,How much heat raises the temperature of 0.5 kg of water from 20 °C to 60 °C? (c = 4200 J/kg K),8.4 × 10⁴ J
-qumnwv5-l8l4s9,Physics,Change of state,True,pending,,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
+qse5bgn-wo9b79,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water from 20 °C to 60 °C? (c = 4200 J/kg K),8.4 × 10⁴ J
+qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
 qoab9it-r9vip7,Physics,Vapours,True,pending,,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
 q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,True,pending,,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of its molecules with the walls of the container
 qcbe064-1fg1iky,Physics,Heat transfer,True,pending,,"In a vacuum flask, heat loss by radiation is reduced by ___.",the silvered walls
@@ -155,11 +155,11 @@ q10o8l28-1txelx2,Chemistry,Chemical bonding and shapes of molecules,True,pending
 q8btrnz-ey8z0t,Chemistry,Nuclear chemistry,True,pending,,Uranium-238 (atomic number 92) emits an alpha particle. The atomic number and mass number of the product are ___ respectively.,90 and 234
 q7k8a7o-1ub94pu,Chemistry,Nuclear chemistry,True,pending,,A radioactive isotope has a half-life of 6 hours. What mass of an 80 g sample remains after 24 hours?,5 g
 qg4jgae-1rhvwok,Chemistry,"Alkanoates, soaps and amines",True,pending,,Ethanoic acid reacts with ethanol in the presence of concentrated acid to give water and ___.,ethyl ethanoate
-qpjlj3y-ivcy0i,Chemistry,Water,True,pending,,Temporary hardness of water is caused by ___.,calcium hydrogen trioxocarbonate(IV)
-qadc7tu-rkzj8w,Chemistry,Water,True,pending,,A substance that absorbs moisture from the air without dissolving in it is described as ___.,hygroscopic
+qpjlj3y-ivcy0i,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Temporary hardness of water is caused by ___.,calcium hydrogen trioxocarbonate(IV)
+qadc7tu-rkzj8w,Chemistry,Water,True,Chemistry desk review,C06-O07.1,A substance that absorbs moisture from the air without dissolving in it is described as ___.,hygroscopic
 q1gemmk1-12tjy1t,Chemistry,"Solubility, solutions and colloids",True,pending,,The solubility of a salt is 36 g per 100 g of water at 25 °C. What mass of the salt saturates 250 g of water at that temperature?,90 g
 q12ep1oh-1pnaz8v,Chemistry,"Solubility, solutions and colloids",True,pending,,Which of the following is an emulsion colloid?,milk
-q1x8f3qi-1xa5dbw,Chemistry,Environmental pollution,True,pending,,Which gas is mainly responsible for acid rain?,sulphur(IV) oxide
+q1x8f3qi-1xa5dbw,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,Which gas is mainly responsible for acid rain?,sulphur(IV) oxide
 q19ecgre-1vtfj54,Chemistry,"Acids, bases and salts",True,pending,,"The basicity of tetraoxophosphate(V) acid, H₃PO₄, is ___.",3
 qpc00tk-1g3ravk,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of 0.001 M HCl solution.,3
 q1nnrdye-17ux364,Chemistry,"Acids, bases and salts",True,pending,,A volume of 25.0 cm³ of 0.1 M NaOH neutralises 20.0 cm³ of HCl solution. Find the concentration of the HCl.,0.125 M
@@ -201,7 +201,7 @@ q1cgbayh-krnokp,English,"Mood, tense, aspect and number",True,pending,,The teach
 q1nc8512-yz4x6u,English,Mechanics: spelling and punctuation,True,English desk review,E02-O03.1,Choose the correctly spelt word.,necessary
 q1ojenmq-1r8vbiw,English,"Ordinary, figurative and idiomatic usage",True,pending,,“To let the cat out of the bag” means to ___.,reveal a secret by accident
 ql9m8py-12e5t3y,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pending,,Which word has the same vowel sound as “seat”?,field
-qkwdfg4-33zu3o,English,Consonants and consonant clusters,True,pending,,Which word ends with the sound /ŋ/?,ring
+qkwdfg4-33zu3o,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Which word ends with the sound /ŋ/?,ring
 q1ivmvj7-105p7rv,English,Rhymes and homophones,True,pending,,Which word rhymes with “light”?,height
 qsdi520-1a8ymg0,English,Word stress,True,pending,,Which word has its main stress on the first syllable?,comfortable
 q1e7wflf-1oc845h,English,Emphatic stress,True,pending,,"In “TUNDE broke the window”, the emphatic stress suggests that ___.",it was Tunde and no one else
@@ -227,11 +227,11 @@ q172waie-l4rsm,Mathematics,Application of differentiation,True,pending,,A partic
 q11p7jtf-nohehr,Mathematics,Application of differentiation,True,pending,,Find the maximum value of y = 8x − x².,16
 q1a1gn13-1lm5iat,Mathematics,Integration,True,pending,,Find the integral of (4x³ − 2x) dx.,x⁴ − x² + c
 q1o4vphf-1bo3y89,Mathematics,Integration,True,pending,,Find the area under y = 2x from x = 0 to x = 3.,9
-q1dd1h8i-ab1cva,Mathematics,Representation of data,True,pending,,"A bar chart shows 12, 18, 30 and 20 students in four classes. What fraction of all students are in the third class?",3/8
-qsnjcl7-f2j4h,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector represents 45 out of 120 items. Find its angle.",135°
-qfbiiee-wlmdz0,Mathematics,Measures of location,True,pending,,"Find the mode of 2, 3, 3, 4, 5, 3, 6, 5.",3
-q5m5cal-rdev1p,Mathematics,Measures of dispersion,True,pending,,"Find the range of 12, 7, 19, 4, 15.",15
-q1iehtui-14xi8q0,Mathematics,Measures of dispersion,True,calculated,"rule 232, 2","Find the mean deviation of 2, 4, 6, 8.",2
+q1dd1h8i-ab1cva,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows 12, 18, 30 and 20 students in four classes. What fraction of all students are in the third class?",3/8
+qsnjcl7-f2j4h,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector represents 45 out of 120 items. Find its angle.",135°
+qfbiiee-wlmdz0,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 2, 3, 3, 4, 5, 3, 6, 5.",3
+q5m5cal-rdev1p,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 12, 7, 19, 4, 15.",15
+q1iehtui-14xi8q0,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 2, 4, 6, 8.",2
 q1ayzccu-1hkqpz0,Mathematics,Permutation and combination,True,pending,,In how many ways can 3 prefects be chosen from 7 candidates?,35
 q13j14cm-1sowifq,Mathematics,Permutation and combination,True,pending,,In how many ways can 5 people sit round a circular table?,24
 q13k3nt8-16ehovk,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 7.,1/6
@@ -261,10 +261,10 @@ q1y96nrw-mxcuko,Physics,Thermal expansion,True,pending,,Water has its maximum de
 q122nm7u-1yro3vu,Physics,Thermal expansion,True,pending,,The area expansivity of a solid is approximately ___ times its linear expansivity.,2
 q11vy873-1hpcf71,Physics,Gas laws,True,pending,,A gas at 300 K and 2 atm is heated at constant volume to 600 K. Find its new pressure.,4 atm
 q10q4yow-1n7g3p0,Physics,Gas laws,True,pending,,Absolute zero of temperature is ___.,−273 °C
-q1phj629-4ergwz,Physics,Quantity of heat,True,pending,,Find the heat capacity of 2 kg of a substance of specific heat capacity 400 J/kg K.,800 J/K
-qcvmarr-1nt1a2z,Physics,Quantity of heat,True,pending,,100 g of water at 80 °C is mixed with 100 g of water at 20 °C. Find the final temperature.,50 °C
-qkfg5lf-jhjlml,Physics,Change of state,True,pending,,The boiling point of a liquid rises when the pressure on it ___.,increases
-qbt50sb-53ed1j,Physics,Change of state,True,pending,,Dissolved impurities ___ the freezing point of water.,lower
+q1phj629-4ergwz,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 2 kg of a substance of specific heat capacity 400 J/kg K.,800 J/K
+qcvmarr-1nt1a2z,Physics,Quantity of heat,True,calculated,P17-O02.1,100 g of water at 80 °C is mixed with 100 g of water at 20 °C. Find the final temperature.,50 °C
+qkfg5lf-jhjlml,Physics,Change of state,True,Physics desk review,P18-O03.1,The boiling point of a liquid rises when the pressure on it ___.,increases
+qbt50sb-53ed1j,Physics,Change of state,True,Physics desk review,P18-O03.2,Dissolved impurities ___ the freezing point of water.,lower
 qbm778n-1sq5jal,Physics,Vapours,True,pending,,The dew point is the temperature at which air becomes ___.,saturated with water vapour
 q156257n-j3i79n,Physics,Vapours,True,pending,,An instrument used to measure humidity is the ___.,hygrometer
 qv220j0-mbermo,Physics,Structure of matter and kinetic theory,True,pending,,Brownian motion provides evidence for ___.,the random motion of molecules
@@ -321,10 +321,10 @@ qmkupto-1bd6ctu,Chemistry,Nuclear chemistry,True,pending,,Which radiation is the
 q1kskj33-pq54qz,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage of oxygen in dry air by volume is ___.,21%
 qd4kzcl-1a56s0v,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which noble gas is used to fill electric bulbs?,argon
 q9rs5c5-1b1ef7b,Chemistry,Air,True,chemistry desk review,C05-O02.2,The components of air are separated industrially by ___.,fractional distillation of liquid air
-qnadyz7-8je9q3,Chemistry,Water,True,pending,,Permanent hardness of water can be removed by adding ___.,sodium trioxocarbonate(IV) (washing soda)
+qnadyz7-8je9q3,Chemistry,Water,True,Chemistry desk review,C06-O05.1,Permanent hardness of water can be removed by adding ___.,sodium trioxocarbonate(IV) (washing soda)
 q1lchjmm-1jw73ja,Chemistry,"Solubility, solutions and colloids",True,pending,,A solution that has dissolved all the solute it can at a given temperature is ___.,saturated
-q1oeqyqs-7ecc64,Chemistry,Environmental pollution,True,pending,,Which of these is a non-biodegradable pollutant?,plastic
-qd80o7s-5srow,Chemistry,Environmental pollution,True,pending,,Which of these substances depletes the ozone layer?,chlorofluorocarbons
+q1oeqyqs-7ecc64,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O03.1,Which of these is a non-biodegradable pollutant?,plastic
+qd80o7s-5srow,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,Which of these substances depletes the ozone layer?,chlorofluorocarbons
 qfm2odt-bipwbl,Chemistry,Oxidation and reduction,True,pending,,Oxidation in terms of electrons is ___.,loss of electrons
 q1akp4uk-sdkq22,Chemistry,Energy changes,True,pending,,Dissolving ammonium chloride in water is ___.,endothermic
 q1bet9a4-1wt4hvu,Chemistry,Energy changes,True,pending,,An exothermic reaction has a ΔH that is ___.,negative
@@ -1426,186 +1426,186 @@ q14tgmrr-16aa7pl,Mathematics,Integration,True,calculated,integrity.py independen
 q1df1qhe-1pgv7da,Mathematics,Integration,True,pending,,Evaluate the integral of (2x + 1) dx from 0 to 2.,6
 qk1t406-lc6tvo,Mathematics,Integration,True,pending,,Find ∫ (5x⁴ + 2) dx.,x⁵ + 2x + c
 q1jr6kws-5z6h9m,Mathematics,Integration,True,calculated,"rule 1368, 57",Evaluate the integral of 9x^2 from x = 2 to x = 3.,57
-qbdr7iq-bxj0gq,Mathematics,Representation of data,True,pending,,"In a pie chart of 60 items, a category has 20 items. Find its sector angle.",120°
-qk0wod5-1mtdh05,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 60° represents some pupils out of 60. How many pupils is this?",10
-qm0knug-12u0wiq,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 6, 9, 6, 17. What fraction of the total does the fourth bar represent?",17/38
-q1ojqnvt-1o6pa2n,Mathematics,Representation of data,True,pending,,A histogram class has width 20 and frequency 180. Find the frequency density.,9
-q13fuhn3-1xpb3w3,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 20 – 25.,22.5
-qv2zpmz-dr2ift,Mathematics,Representation of data,True,calculated,"rule 1432, 13","Frequencies of four classes are 4, 2, 7, 4. What is the cumulative frequency at the end of the third class?",13
-qnitcn8-u3eaxg,Mathematics,Representation of data,True,pending,,"In a pie chart of 180 items, a category has 15 items. Find its sector angle.",30°
-q1pt17nq-cspy6s,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 144° represents some pupils out of 180. How many pupils is this?",72
-qaotjnz-1e7ls7n,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 6, 16, 6, 14. What fraction of the total does the second bar represent?",8/21
-q1oj9o3-1373879,Mathematics,Representation of data,True,pending,,A histogram class has width 20 and frequency 60. Find the frequency density.,3
-q15il7in-1pgitn5,Mathematics,Representation of data,True,calculated,"rule 1432, 14","Frequencies of four classes are 4, 4, 6, 2. What is the cumulative frequency at the end of the third class?",14
-q1tt3rtp-n71k45,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 90° represents some pupils out of 60. How many pupils is this?",15
-q1p6kqri-38flwy,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 5, 9, 19, 7. What fraction of the total does the third bar represent?",19/40
-q60u556-146329q,Mathematics,Representation of data,True,pending,,A histogram class has width 10 and frequency 40. Find the frequency density.,4
-q38h63x-15w0ugl,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 40 – 50.,45
-qwciu67-ilibgj,Mathematics,Representation of data,True,calculated,"rule 1432, 16","Frequencies of four classes are 6, 7, 3, 9. What is the cumulative frequency at the end of the third class?",16
-qb592ma-1s6hg0k,Mathematics,Representation of data,True,pending,,"In a pie chart of 120 items, a category has 45 items. Find its sector angle.",135°
-q12bhv88-45k3as,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 36° represents some pupils out of 360. How many pupils is this?",36
-q11vfiv1-8oy073,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 15, 12, 17, 12. What fraction of the total does the third bar represent?",17/56
-q1ieaed4-i1z4s8,Mathematics,Representation of data,True,pending,,A histogram class has width 10 and frequency 60. Find the frequency density.,6
-q1p161qa-ee73qs,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 50 – 60.,55
-q1n24evs-1v2qois,Mathematics,Representation of data,True,calculated,"rule 1432, 14","Frequencies of four classes are 3, 7, 4, 4. What is the cumulative frequency at the end of the third class?",14
-q8cat5r-3lxhan,Mathematics,Representation of data,True,pending,,"In a pie chart of 60 items, a category has 10 items. Find its sector angle.",60°
-q1dhrz8-1fxqdh8,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 72° represents some pupils out of 180. How many pupils is this?",36
-q8skum0-1b92jcg,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 6, 15, 16, 13. What fraction of the total does the third bar represent?",8/25
-qg9k1st-ic49d9,Mathematics,Representation of data,True,pending,,A histogram class has width 5 and frequency 25. Find the frequency density.,5
-q1a5qaae-ydk60k,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 50 – 55.,52.5
-q1xsfwat-1fts2h9,Mathematics,Representation of data,True,calculated,"rule 1432, 24","Frequencies of four classes are 8, 8, 8, 7. What is the cumulative frequency at the end of the third class?",24
-q18icdad-1p2x2gl,Mathematics,Representation of data,True,pending,,"In a pie chart of 180 items, a category has 40 items. Find its sector angle.",80°
-q17muz09-x8qwlr,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 120° represents some pupils out of 120. How many pupils is this?",40
-qfi175b-qsfpo9,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 10, 8, 19, 14. What fraction of the total does the second bar represent?",8/51
-qfboftd-8ydwpb,Mathematics,Representation of data,True,pending,,A histogram class has width 5 and frequency 10. Find the frequency density.,2
-q1o5lhuq-1v6jrj6,Mathematics,Representation of data,True,calculated,"rule 1432, 21","Frequencies of four classes are 8, 7, 6, 4. What is the cumulative frequency at the end of the third class?",21
-q1xrz2xe-s5p4lc,Mathematics,Representation of data,True,pending,,"In a pie chart of 90 items, a category has 20 items. Find its sector angle.",80°
-qvjjwk2-78xok8,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 90° represents some pupils out of 180. How many pupils is this?",45
-q3k9nnd-rqarzz,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 9, 15, 6, 9. What fraction of the total does the third bar represent?",2/13
-q1iv8e5b-v3gpvx,Mathematics,Representation of data,True,pending,,A histogram class has width 5 and frequency 35. Find the frequency density.,7
-qta1ps0-1rrh40g,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 10 – 20.,15
-qzanief-1tyqo41,Mathematics,Representation of data,True,calculated,"rule 1432, 12","Frequencies of four classes are 4, 4, 4, 5. What is the cumulative frequency at the end of the third class?",12
-q1i9jtfy-11e0efc,Mathematics,Representation of data,True,pending,,"In a pie chart of 360 items, a category has 10 items. Find its sector angle.",10°
-qkpbn71-1gxrx1f,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 45° represents some pupils out of 40. How many pupils is this?",5
-q1ir9srf-vvcdl9,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 15, 19, 8, 15. What fraction of the total does the third bar represent?",8/57
-q1jbw346-1pnvugw,Mathematics,Representation of data,True,calculated,"rule 1432, 15","Frequencies of four classes are 7, 5, 3, 4. What is the cumulative frequency at the end of the third class?",15
-q1su8bon-1rfsdth,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 18, 11, 17, 7. What fraction of the total does the second bar represent?",11/53
-qgqv626-1n6tkfu,Mathematics,Representation of data,True,pending,,A histogram class has width 10 and frequency 80. Find the frequency density.,8
-q14laxkg-2qswpc,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 10 – 15.,12.5
-q1vzbcx0-1hz3ork,Mathematics,Representation of data,True,calculated,"rule 1432, 9","Frequencies of four classes are 4, 3, 2, 9. What is the cumulative frequency at the end of the third class?",9
-q1ombwpz-10vywwj,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 7, 5, 19, 10. What fraction of the total does the fourth bar represent?",10/41
-q524ljt-zx87w3,Mathematics,Representation of data,True,pending,,A histogram class has width 20 and frequency 140. Find the frequency density.,7
-qi18g3n-6ok0xv,Mathematics,Representation of data,True,calculated,"rule 1432, 14","Frequencies of four classes are 9, 2, 3, 6. What is the cumulative frequency at the end of the third class?",14
-q1ildnj1-1r76r1d,Mathematics,Representation of data,True,pending,,"In a pie chart of 120 items, a category has 15 items. Find its sector angle.",45°
-q1gceld0-179yrve,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 72° represents some pupils out of 60. How many pupils is this?",12
-q1xf97wu-13ik7dk,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 11, 19, 16, 18. What fraction of the total does the fourth bar represent?",9/32
-q7aom5p-1rqbczp,Mathematics,Representation of data,True,calculated,"rule 1432, 17","Frequencies of four classes are 6, 8, 3, 7. What is the cumulative frequency at the end of the third class?",17
-q1j4oaw0-1gwjs8,Mathematics,Representation of data,True,pending,,"In a pie chart of 60 items, a category has 30 items. Find its sector angle.",180°
-qww49eh-1uhhfth,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 45° represents some pupils out of 120. How many pupils is this?",15
-qypr2lr-8dnwe5,Mathematics,Representation of data,True,pending,,"A bar chart shows frequencies 7, 12, 14, 6. What fraction of the total does the second bar represent?",4/13
-qsp8cbd-zuzuyd,Mathematics,Representation of data,True,pending,,Find the class mid-point of the class 40 – 45.,42.5
-qio23zv-u7mmlh,Mathematics,Representation of data,True,calculated,"rule 1432, 18","Frequencies of four classes are 5, 7, 6, 4. What is the cumulative frequency at the end of the third class?",18
-q190zez1-195vx7n,Mathematics,Representation of data,True,pending,,"In a pie chart of 100 items, a category has 30 items. Find its sector angle.",108°
-q4cz806-14ysone,Mathematics,Measures of location,True,pending,,"Find the mean of 11, 2, 15, 6, 12, 2.",8
-qzp4qnb-s9m939,Mathematics,Measures of location,True,pending,,"Find the median of 15, 14, 8, 11, 15, 14, 29.",14
-q1eor60f-1l0c3ab,Mathematics,Measures of location,True,calculated,"rule 1489, 14","Find the median of 8, 1, 1, 20, 29, 27.",14
-q1hfp91t-1d9qq97,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 9. Three of them are 5, 15, 11. Find the fourth number.",5
-q4mh5vz-7avbzf,Mathematics,Measures of location,True,pending,,"Find the mode of 12, 14, 12, 14, 14, 12, 11.",12
-q1qgsvy2-1o0cmpw,Mathematics,Measures of location,True,pending,,"Find the mean of 11, 10, 8, 11, 19.",11.8
-q1yzc6ux-1b0t5n5,Mathematics,Measures of location,True,pending,,"Find the median of 11, 24, 6, 4, 23, 21, 29.",21
-q1r5nj98-9s5y9s,Mathematics,Measures of location,True,pending,,"Find the median of 7, 14, 16, 5, 26, 18, 15, 27.",15.5
-q8bcqcg-sg9fvq,Mathematics,Measures of location,True,pending,,"Find the mode of 14, 15, 15, 17, 17, 17.",15
-q1xkrmx3-11dfq23,Mathematics,Measures of location,True,pending,,"Find the median of 29, 15, 5, 30, 24, 15, 20, 3, 1.",15
-qtsm48i-owua44,Mathematics,Measures of location,True,calculated,"rule 1489, 16","Find the median of 21, 1, 22, 6, 17, 15.",16
-q1qhqbgq-cbmpd0,Mathematics,Measures of location,True,pending,,"Find the mode of 7, 4, 4, 5, 4, 7, 5, 5.",5
-qmzizn0-3nq8eg,Mathematics,Measures of location,True,pending,,"Find the median of 1, 21, 8, 27, 2.",8
-q1kja9mo-1y61kdq,Mathematics,Measures of location,True,pending,,"Find the median of 12, 12, 30, 15, 7, 7, 23, 19.",13.5
-qsgmk8g-1flf0xc,Mathematics,Measures of location,True,pending,,"Find the mode of 7, 6, 6, 9, 7.",7
-qkmgjo0-10mikwg,Mathematics,Measures of location,True,pending,,"Find the mean of 16, 14, 17, 17, 2, 9.",12.5
-q18c4gtx-1315qvb,Mathematics,Measures of location,True,pending,,"Find the median of 3, 12, 10, 11, 18, 12, 14.",12
-q14lhk2c-k9br3q,Mathematics,Measures of location,True,calculated,"rule 1489, 11.5","Find the median of 17, 17, 26, 6, 2, 4.",11.5
-qn6dp0l-i5tn35,Mathematics,Measures of location,True,pending,,"Find the mode of 3, 3, 6, 4, 4, 4, 6, 4.",4
-q1mhcb4t-1r871it,Mathematics,Measures of location,True,pending,,"Find the mean of 3, 17, 19, 8, 20.",13.4
-q1aor6b7-1sjynex,Mathematics,Measures of location,True,pending,,"Find the median of 10, 13, 21, 9, 28, 6, 16, 19, 8.",13
-q3bx9cx-19yk3pv,Mathematics,Measures of location,True,calculated,"rule 1489, 12.5","Find the median of 25, 29, 8, 15, 5, 10.",12.5
-q2c8ma6-1f6gyxw,Mathematics,Measures of location,True,pending,,"Find the mode of 15, 13, 12, 13, 13, 15.",13
-q1d9930x-b9dnnr,Mathematics,Measures of location,True,pending,,"Find the mean of the values 1, 4, 5, 6 with frequencies 5, 1, 1, 1 respectively.",2.5
-q5wbz62-160sp60,Mathematics,Measures of location,True,pending,,"Find the median of 18, 24, 12, 24, 29.",24
-qwpk3my-scd230,Mathematics,Measures of location,True,calculated,"rule 1489, 19","Find the median of 17, 12, 5, 24, 21, 24.",19
-q1r3qa5s-1rymfv4,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 7. Three of them are 15, 2, 8. Find the fourth number.",3
-qn4fqoi-1f3wh2c,Mathematics,Measures of location,True,pending,,"Find the mode of 12, 11, 12, 12, 12, 14.",12
-q1en4cuy-1cl1rou,Mathematics,Measures of location,True,pending,,"Find the mean of 16, 6, 2, 18.",10.5
-qty037l-t985w1,Mathematics,Measures of location,True,pending,,"Find the median of 15, 4, 22, 2, 24, 23, 23.",22
-qyb71fd-et0ood,Mathematics,Measures of location,True,calculated,"rule 1489, 23","Find the median of 12, 27, 19, 30, 27, 17.",23
-q1hn1h0i-16106ro,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 6. Three of them are 2, 14, 6. Find the fourth number.",2
-qrc1lq-1and0yk,Mathematics,Measures of location,True,pending,,"Find the mode of 3, 2, 3, 3, 5, 3, 2.",3
-q3najvr-fd9c7r,Mathematics,Measures of location,True,pending,,"Find the mean of the values 2, 3, 4, 5 with frequencies 2, 1, 1, 2 respectively.",3.5
-q83rhtd-160cnjn,Mathematics,Measures of location,True,pending,,"Find the mean of 18, 10, 3, 9, 10.",10
-q94hhnp-1ciikdd,Mathematics,Measures of location,True,pending,,"Find the median of 11, 11, 20, 6, 20.",11
-qdqdi57-46xw97,Mathematics,Measures of location,True,calculated,"rule 1489, 23","Find the median of 9, 20, 29, 15, 26, 30.",23
-qaeo3pr-1cjrk23,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 7. Three of them are 2, 9, 6. Find the fourth number.",11
-q10cho52-uabo84,Mathematics,Measures of location,True,pending,,"Find the mode of 14, 14, 16, 14, 14, 13.",14
-qn3g76b-1r4anfb,Mathematics,Measures of location,True,pending,,"Find the mean of 3, 7, 13, 18, 4.",9
-q1fp7bel-1p88zs9,Mathematics,Measures of location,True,pending,,"Find the median of 20, 1, 8, 9, 18.",9
-q1ygbbvm-13rjmao,Mathematics,Measures of location,True,calculated,"rule 1489, 23","Find the median of 4, 30, 28, 25, 6, 21.",23
-q4au9dr-vukgn9,Mathematics,Measures of location,True,pending,,"Find the mode of 2, 2, 5, 3, 3, 5.",3
-qdf5zqr-1dbuin7,Mathematics,Measures of location,True,pending,,"Find the median of 10, 20, 1, 23, 22, 16, 20, 14, 16.",16
-q1ox5ztz-1az5lrz,Mathematics,Measures of location,True,calculated,"rule 1489, 15","Find the median of 8, 29, 22, 23, 6, 6.",15
-q1sy60nw-d8cbs,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 8. Three of them are 12, 13, 5. Find the fourth number.",2
-qx859rs-1g53vd0,Mathematics,Measures of location,True,pending,,"Find the mode of 9, 9, 12, 12, 12, 10, 10, 9.",10
-q1uppg8c-15ezx0m,Mathematics,Measures of location,True,pending,,"Find the median of 3, 24, 5, 23, 20, 12, 27, 7, 18.",18
-q1pjdpgw-7xkrb0,Mathematics,Measures of location,True,calculated,"rule 1489, 22","Find the median of 25, 25, 4, 30, 17, 19.",22
-q1weboea-je7yn8,Mathematics,Measures of location,True,pending,,"Find the mode of 17, 15, 15, 14, 15, 17.",15
-qcpkb2j-kj0k2v,Mathematics,Measures of location,True,pending,,"Find the median of 29, 12, 9, 13, 23.",13
-qh1ja1s-161hrba,Mathematics,Measures of location,True,pending,,"Find the median of 8, 18, 26, 8, 23, 22, 14, 1.",16
-q5n39th-lddaoj,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 9. Three of them are 10, 6, 1. Find the fourth number.",19
-qbsvh3p-11ngzwb,Mathematics,Measures of location,True,pending,,"Find the mode of 2, 2, 5, 3, 2, 5, 3.",3
-q13mc2rs-1842dt2,Mathematics,Measures of location,True,pending,,"Find the median of 7, 25, 26, 28, 24.",25
-q1jqi5ov-1j44tbd,Mathematics,Measures of location,True,pending,,"Find the median of 21, 10, 8, 18, 21, 29, 12, 16.",17
-q33niro-qto7he,Mathematics,Measures of location,True,pending,,"Find the mode of 12, 13, 13, 13, 13, 15, 15, 15.",13
-q12ml9a4-1qylh0s,Mathematics,Measures of location,True,pending,,"Find the mean of 8, 14, 20, 16.",14.5
-qqp40lb-ldtwtn,Mathematics,Measures of location,True,pending,,"Find the median of 7, 1, 29, 2, 23.",7
-q109wiq-1pxmkxk,Mathematics,Measures of location,True,calculated,"rule 1489, 20.5","Find the median of 3, 29, 27, 14, 8, 28.",20.5
-qut0puj-l28wdj,Mathematics,Measures of dispersion,True,pending,,"Find the range of 10, 44, 5, 46, 47.",42
-q5fhavs-z5b1l8,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 16","Find the variance of 9, 9, 17, 17. (Use Σ(x − mean)²/n.)",16
-q1vmtibo-86fanu,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 18, 18, 22, 22.",2
-q2m56pq-18ect34,Mathematics,Measures of dispersion,True,calculated,"rule 232, 1.5","Find the mean deviation of 9, 10, 12, 13.",1.5
-q71cgp2-13vkns,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 2. Each value is multiplied by 5. The new standard deviation is ___.,10
-qpmd8fk-1x2was4,Mathematics,Measures of dispersion,True,pending,,A constant 7 is added to every value in a data set whose standard deviation is 5. The new standard deviation is ___.,5
-q14fpkpn-dybol9,Mathematics,Measures of dispersion,True,pending,,"Find the range of 39, 21, 15, 17, 20, 16.",24
-q13c6ey3-1p1d0xf,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 9","Find the variance of 8, 8, 14, 14. (Use Σ(x − mean)²/n.)",9
-qwfz29n-1rppynz,Mathematics,Measures of dispersion,True,calculated,"rule 232, 1.5","Find the mean deviation of 3, 4, 6, 7.",1.5
-q1ehaw3h-u9wab,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 8. Each value is multiplied by 4. The new standard deviation is ___.,32
-q1t5avn2-c0o24y,Mathematics,Measures of dispersion,True,pending,,A constant 8 is added to every value in a data set whose standard deviation is 9. The new standard deviation is ___.,9
-q1f4a0ge-bba0c2,Mathematics,Measures of dispersion,True,pending,,"Find the range of 15, 28, 37, 20, 18.",22
-qngg94m-rakjp2,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 4","Find the variance of 5, 5, 9, 9. (Use Σ(x − mean)²/n.)",4
-q11tsr9h-1u6fdeh,Mathematics,Measures of dispersion,True,calculated,"rule 232, 2","Find the mean deviation of 5, 7, 9, 11.",2
-q1c9pv2-zw2wc2,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 3. Each value is multiplied by 4. The new standard deviation is ___.,12
-q1ong78w-vmgy50,Mathematics,Measures of dispersion,True,pending,,A constant 6 is added to every value in a data set whose standard deviation is 9. The new standard deviation is ___.,9
-q1u5mimb-1d8zggd,Mathematics,Measures of dispersion,True,pending,,"Find the range of 22, 50, 7, 16, 25, 13.",43
-qn6k7cx-2wiquz,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 1","Find the variance of 7, 7, 9, 9. (Use Σ(x − mean)²/n.)",1
-qaos8tq-indggq,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 9, 9, 13, 13.",2
-qfoxxtc-1ljtnom,Mathematics,Measures of dispersion,True,calculated,"rule 232, 2","Find the mean deviation of 6, 6, 10, 10.",2
-qmibwap-bha2wv,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 8. Each value is multiplied by 5. The new standard deviation is ___.,40
-q1px744q-1tiv9aq,Mathematics,Measures of dispersion,True,pending,,A constant 2 is added to every value in a data set whose standard deviation is 3. The new standard deviation is ___.,3
-q5bokl2-vn6yqg,Mathematics,Measures of dispersion,True,pending,,"Find the range of 30, 28, 45, 48.",20
-q6ipz0b-wr5jub,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 9","Find the variance of 15, 15, 21, 21. (Use Σ(x − mean)²/n.)",9
-qw4nf5d-16udpbf,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 5, 5, 13, 13.",4
-qfs49a0-1lgbykc,Mathematics,Measures of dispersion,True,calculated,"rule 232, 4","Find the mean deviation of 2, 2, 10, 10.",4
-q196mwdl-o17l,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 4. Each value is multiplied by 5. The new standard deviation is ___.,20
-q1h1uchp-c6em1f,Mathematics,Measures of dispersion,True,pending,,A constant 7 is added to every value in a data set whose standard deviation is 3. The new standard deviation is ___.,3
-q1yohhy-1tdzy7g,Mathematics,Measures of dispersion,True,pending,,"Find the range of 48, 9, 38, 31.",39
-q16nhgf6-15gf31o,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 16","Find the variance of 12, 12, 20, 20. (Use Σ(x − mean)²/n.)",16
-q1ssxgr3-3e62bz,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 11, 11, 23, 23.",6
-qppeydd-4ouucf,Mathematics,Measures of dispersion,True,calculated,"rule 232, 2.5","Find the mean deviation of 6, 9, 11, 14.",2.5
-q1qankhr-18wy923,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 5. Each value is multiplied by 5. The new standard deviation is ___.,25
-q14vh69x-uj6dqv,Mathematics,Measures of dispersion,True,pending,,A constant 9 is added to every value in a data set whose standard deviation is 3. The new standard deviation is ___.,3
-q10d51bl-1c5a6mn,Mathematics,Measures of dispersion,True,pending,,"Find the range of 2, 46, 13, 22.",44
-q1wzrzh-159fbwz,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 9","Find the variance of 5, 5, 11, 11. (Use Σ(x − mean)²/n.)",9
-qlnmt0z-13vrdfv,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 10, 10, 18, 18.",4
-q14xgdle-28zcwe,Mathematics,Measures of dispersion,True,calculated,"rule 232, 2","Find the mean deviation of 7, 9, 11, 13.",2
-q11xedkj-f78fjp,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 3. Each value is multiplied by 5. The new standard deviation is ___.,15
-qmo88ll-1tzico7,Mathematics,Measures of dispersion,True,pending,,A constant 5 is added to every value in a data set whose standard deviation is 2. The new standard deviation is ___.,2
-q1kkoc57-2zu9if,Mathematics,Measures of dispersion,True,pending,,"Find the range of 19, 39, 20, 3.",36
-q1hgcqw2-8zwgl2,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 4","Find the variance of 4, 4, 8, 8. (Use Σ(x − mean)²/n.)",4
-qrxeqa0-kggata,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 18, 18, 20, 20.",1
-q1vj0lmt-8gzqhf,Mathematics,Measures of dispersion,True,calculated,"rule 232, 3.5","Find the mean deviation of 9, 10, 16, 17.",3.5
-q1drhwu6-100wyk,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 4. Each value is multiplied by 3. The new standard deviation is ___.,12
-q8xvfkb-9nx0ab,Mathematics,Measures of dispersion,True,pending,,A constant 8 is added to every value in a data set whose standard deviation is 4. The new standard deviation is ___.,4
-q13s0e00-1ka195y,Mathematics,Measures of dispersion,True,pending,,"Find the range of 8, 28, 28, 15.",20
-qozm6a-17ndm7g,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 16","Find the variance of 8, 8, 16, 16. (Use Σ(x − mean)²/n.)",16
-q16lfv54-1ytguya,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 11, 11, 17, 17.",3
-q1033h6t-drf3g5,Mathematics,Measures of dispersion,True,calculated,"rule 232, 2.5","Find the mean deviation of 2, 3, 7, 8.",2.5
-q1o0df82-yhtnkm,Mathematics,Measures of dispersion,True,pending,,A constant 8 is added to every value in a data set whose standard deviation is 7. The new standard deviation is ___.,7
-qgkaz3y-1wqfb66,Mathematics,Measures of dispersion,True,pending,,"Find the range of 11, 46, 15, 20, 6.",40
-q1dqz3ug-1q75pka,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 25","Find the variance of 7, 7, 17, 17. (Use Σ(x − mean)²/n.)",25
-q1j2bmz3-1qfnxsf,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 6, 6, 18, 18.",6
-qshicty-1taiyhc,Mathematics,Measures of dispersion,True,pending,,The standard deviation of a data set is 5. Each value is multiplied by 3. The new standard deviation is ___.,15
-qsgca1-1p1pjx3,Mathematics,Measures of dispersion,True,pending,,A constant 3 is added to every value in a data set whose standard deviation is 9. The new standard deviation is ___.,9
-qqocqy0-h41lm6,Mathematics,Measures of dispersion,True,pending,,"Find the range of 11, 33, 43, 1, 8.",42
-qv6nsle-ropz3g,Mathematics,Measures of dispersion,True,calculated,"rule 1548, 16","Find the variance of 1, 1, 9, 9. (Use Σ(x − mean)²/n.)",16
-q29xeqb-wird8v,Mathematics,Measures of dispersion,True,pending,,"Find the standard deviation of 13, 13, 25, 25.",6
-q6vz098-arwr8i,Mathematics,Measures of dispersion,True,calculated,"rule 232, 1","Find the mean deviation of 5, 5, 7, 7.",1
+qbdr7iq-bxj0gq,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 60 items, a category has 20 items. Find its sector angle.",120°
+qk0wod5-1mtdh05,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 60° represents some pupils out of 60. How many pupils is this?",10
+qm0knug-12u0wiq,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 6, 9, 6, 17. What fraction of the total does the fourth bar represent?",17/38
+q1ojqnvt-1o6pa2n,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 20 and frequency 180. Find the frequency density.,9
+q13fuhn3-1xpb3w3,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 20 – 25.,22.5
+qv2zpmz-dr2ift,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 4, 2, 7, 4. What is the cumulative frequency at the end of the third class?",13
+qnitcn8-u3eaxg,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 180 items, a category has 15 items. Find its sector angle.",30°
+q1pt17nq-cspy6s,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 144° represents some pupils out of 180. How many pupils is this?",72
+qaotjnz-1e7ls7n,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 6, 16, 6, 14. What fraction of the total does the second bar represent?",8/21
+q1oj9o3-1373879,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 20 and frequency 60. Find the frequency density.,3
+q15il7in-1pgitn5,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 4, 4, 6, 2. What is the cumulative frequency at the end of the third class?",14
+q1tt3rtp-n71k45,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 90° represents some pupils out of 60. How many pupils is this?",15
+q1p6kqri-38flwy,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 5, 9, 19, 7. What fraction of the total does the third bar represent?",19/40
+q60u556-146329q,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 10 and frequency 40. Find the frequency density.,4
+q38h63x-15w0ugl,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 40 – 50.,45
+qwciu67-ilibgj,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 6, 7, 3, 9. What is the cumulative frequency at the end of the third class?",16
+qb592ma-1s6hg0k,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 120 items, a category has 45 items. Find its sector angle.",135°
+q12bhv88-45k3as,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 36° represents some pupils out of 360. How many pupils is this?",36
+q11vfiv1-8oy073,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 15, 12, 17, 12. What fraction of the total does the third bar represent?",17/56
+q1ieaed4-i1z4s8,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 10 and frequency 60. Find the frequency density.,6
+q1p161qa-ee73qs,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 50 – 60.,55
+q1n24evs-1v2qois,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 3, 7, 4, 4. What is the cumulative frequency at the end of the third class?",14
+q8cat5r-3lxhan,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 60 items, a category has 10 items. Find its sector angle.",60°
+q1dhrz8-1fxqdh8,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 72° represents some pupils out of 180. How many pupils is this?",36
+q8skum0-1b92jcg,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 6, 15, 16, 13. What fraction of the total does the third bar represent?",8/25
+qg9k1st-ic49d9,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 5 and frequency 25. Find the frequency density.,5
+q1a5qaae-ydk60k,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 50 – 55.,52.5
+q1xsfwat-1fts2h9,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 8, 8, 8, 7. What is the cumulative frequency at the end of the third class?",24
+q18icdad-1p2x2gl,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 180 items, a category has 40 items. Find its sector angle.",80°
+q17muz09-x8qwlr,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 120° represents some pupils out of 120. How many pupils is this?",40
+qfi175b-qsfpo9,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 10, 8, 19, 14. What fraction of the total does the second bar represent?",8/51
+qfboftd-8ydwpb,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 5 and frequency 10. Find the frequency density.,2
+q1o5lhuq-1v6jrj6,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 8, 7, 6, 4. What is the cumulative frequency at the end of the third class?",21
+q1xrz2xe-s5p4lc,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 90 items, a category has 20 items. Find its sector angle.",80°
+qvjjwk2-78xok8,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 90° represents some pupils out of 180. How many pupils is this?",45
+q3k9nnd-rqarzz,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 9, 15, 6, 9. What fraction of the total does the third bar represent?",2/13
+q1iv8e5b-v3gpvx,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 5 and frequency 35. Find the frequency density.,7
+qta1ps0-1rrh40g,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 10 – 20.,15
+qzanief-1tyqo41,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 4, 4, 4, 5. What is the cumulative frequency at the end of the third class?",12
+q1i9jtfy-11e0efc,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 360 items, a category has 10 items. Find its sector angle.",10°
+qkpbn71-1gxrx1f,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 45° represents some pupils out of 40. How many pupils is this?",5
+q1ir9srf-vvcdl9,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 15, 19, 8, 15. What fraction of the total does the third bar represent?",8/57
+q1jbw346-1pnvugw,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 7, 5, 3, 4. What is the cumulative frequency at the end of the third class?",15
+q1su8bon-1rfsdth,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 18, 11, 17, 7. What fraction of the total does the second bar represent?",11/53
+qgqv626-1n6tkfu,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 10 and frequency 80. Find the frequency density.,8
+q14laxkg-2qswpc,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 10 – 15.,12.5
+q1vzbcx0-1hz3ork,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 4, 3, 2, 9. What is the cumulative frequency at the end of the third class?",9
+q1ombwpz-10vywwj,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 7, 5, 19, 10. What fraction of the total does the fourth bar represent?",10/41
+q524ljt-zx87w3,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 20 and frequency 140. Find the frequency density.,7
+qi18g3n-6ok0xv,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 9, 2, 3, 6. What is the cumulative frequency at the end of the third class?",14
+q1ildnj1-1r76r1d,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 120 items, a category has 15 items. Find its sector angle.",45°
+q1gceld0-179yrve,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 72° represents some pupils out of 60. How many pupils is this?",12
+q1xf97wu-13ik7dk,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 11, 19, 16, 18. What fraction of the total does the fourth bar represent?",9/32
+q7aom5p-1rqbczp,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 6, 8, 3, 7. What is the cumulative frequency at the end of the third class?",17
+q1j4oaw0-1gwjs8,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 60 items, a category has 30 items. Find its sector angle.",180°
+qww49eh-1uhhfth,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 45° represents some pupils out of 120. How many pupils is this?",15
+qypr2lr-8dnwe5,Mathematics,Representation of data,True,calculated,M19-O02.1,"A bar chart shows frequencies 7, 12, 14, 6. What fraction of the total does the second bar represent?",4/13
+qsp8cbd-zuzuyd,Mathematics,Representation of data,True,calculated,M19-O01.3,Find the class mid-point of the class 40 – 45.,42.5
+qio23zv-u7mmlh,Mathematics,Representation of data,True,calculated,M19-O01.2,"Frequencies of four classes are 5, 7, 6, 4. What is the cumulative frequency at the end of the third class?",18
+q190zez1-195vx7n,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart of 100 items, a category has 30 items. Find its sector angle.",108°
+q4cz806-14ysone,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 11, 2, 15, 6, 12, 2.",8
+qzp4qnb-s9m939,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 15, 14, 8, 11, 15, 14, 29.",14
+q1eor60f-1l0c3ab,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 8, 1, 1, 20, 29, 27.",14
+q1hfp91t-1d9qq97,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 9. Three of them are 5, 15, 11. Find the fourth number.",5
+q4mh5vz-7avbzf,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 12, 14, 12, 14, 11, 12, 11.",12
+q1qgsvy2-1o0cmpw,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 11, 10, 8, 11, 19.",11.8
+q1yzc6ux-1b0t5n5,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 11, 24, 6, 4, 23, 21, 29.",21
+q1r5nj98-9s5y9s,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 7, 14, 16, 5, 26, 18, 15, 27.",15.5
+q8bcqcg-sg9fvq,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 14, 15, 15, 17, 17, 15.",15
+q1xkrmx3-11dfq23,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 29, 15, 5, 30, 24, 15, 20, 3, 1.",15
+qtsm48i-owua44,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 21, 1, 22, 6, 17, 15.",16
+q1qhqbgq-cbmpd0,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 7, 4, 4, 5, 7, 7, 5, 5, 5.",5
+qmzizn0-3nq8eg,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 1, 21, 8, 27, 2.",8
+q1kja9mo-1y61kdq,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 12, 12, 30, 15, 7, 7, 23, 19.",13.5
+qsgmk8g-1flf0xc,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 7, 6, 7, 9, 7.",7
+qkmgjo0-10mikwg,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 16, 14, 17, 17, 2, 9.",12.5
+q18c4gtx-1315qvb,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 12, 10, 11, 18, 12, 14.",12
+q14lhk2c-k9br3q,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 17, 17, 26, 6, 2, 4.",11.5
+qn6dp0l-i5tn35,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 3, 3, 6, 4, 4, 4, 6, 4.",4
+q1mhcb4t-1r871it,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 3, 17, 19, 8, 20.",13.4
+q1aor6b7-1sjynex,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 10, 13, 21, 9, 28, 6, 16, 19, 8.",13
+q3bx9cx-19yk3pv,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 25, 29, 8, 15, 5, 10.",12.5
+q2c8ma6-1f6gyxw,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 15, 13, 12, 13, 13, 15.",13
+q1d9930x-b9dnnr,Mathematics,Measures of location,True,calculated,M20-O01.4,"Find the mean of the values 1, 4, 5, 6 with frequencies 5, 1, 1, 1 respectively.",2.5
+q5wbz62-160sp60,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 18, 24, 12, 24, 29.",24
+qwpk3my-scd230,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 17, 12, 5, 24, 21, 24.",19
+q1r3qa5s-1rymfv4,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 7. Three of them are 15, 2, 8. Find the fourth number.",3
+qn4fqoi-1f3wh2c,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 12, 11, 12, 12, 12, 14.",12
+q1en4cuy-1cl1rou,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 16, 6, 2, 18.",10.5
+qty037l-t985w1,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 15, 4, 22, 2, 24, 23, 23.",22
+qyb71fd-et0ood,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 12, 27, 19, 30, 27, 17.",23
+q1hn1h0i-16106ro,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 6. Three of them are 2, 14, 6. Find the fourth number.",2
+qrc1lq-1and0yk,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 3, 2, 3, 3, 5, 3, 2.",3
+q3najvr-fd9c7r,Mathematics,Measures of location,True,calculated,M20-O01.4,"Find the mean of the values 2, 3, 4, 5 with frequencies 2, 1, 1, 2 respectively.",3.5
+q83rhtd-160cnjn,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 18, 10, 3, 9, 10.",10
+q94hhnp-1ciikdd,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 11, 11, 20, 6, 20.",11
+qdqdi57-46xw97,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 9, 20, 29, 15, 26, 30.",23
+qaeo3pr-1cjrk23,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 7. Three of them are 2, 9, 6. Find the fourth number.",11
+q10cho52-uabo84,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 14, 14, 16, 14, 14, 13.",14
+qn3g76b-1r4anfb,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 3, 7, 13, 18, 4.",9
+q1fp7bel-1p88zs9,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 20, 1, 8, 9, 18.",9
+q1ygbbvm-13rjmao,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 4, 30, 28, 25, 6, 21.",23
+q4au9dr-vukgn9,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 2, 2, 5, 3, 3, 5, 3.",3
+qdf5zqr-1dbuin7,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 10, 20, 1, 23, 22, 16, 20, 14, 16.",16
+q1ox5ztz-1az5lrz,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 8, 29, 22, 23, 6, 6.",15
+q1sy60nw-d8cbs,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 8. Three of them are 12, 13, 5. Find the fourth number.",2
+qx859rs-1g53vd0,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 9, 9, 12, 10, 12, 10, 10, 9, 10.",10
+q1uppg8c-15ezx0m,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 24, 5, 23, 20, 12, 27, 7, 18.",18
+q1pjdpgw-7xkrb0,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 25, 25, 4, 30, 17, 19.",22
+q1weboea-je7yn8,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 17, 15, 15, 14, 15, 17.",15
+qcpkb2j-kj0k2v,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 29, 12, 9, 13, 23.",13
+qh1ja1s-161hrba,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 8, 18, 26, 8, 23, 22, 14, 1.",16
+q5n39th-lddaoj,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 9. Three of them are 10, 6, 1. Find the fourth number.",19
+qbsvh3p-11ngzwb,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 2, 1, 5, 3, 3, 5, 3.",3
+q13mc2rs-1842dt2,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 7, 25, 26, 28, 24.",25
+q1jqi5ov-1j44tbd,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 21, 10, 8, 18, 21, 29, 12, 16.",17
+q33niro-qto7he,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 12, 13, 13, 13, 13, 15, 15, 15.",13
+q12ml9a4-1qylh0s,Mathematics,Measures of location,True,calculated,M20-O01.1,"Find the mean of 8, 14, 20, 16.",14.5
+qqp40lb-ldtwtn,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 7, 1, 29, 2, 23.",7
+q109wiq-1pxmkxk,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 29, 27, 14, 8, 28.",20.5
+qut0puj-l28wdj,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 10, 44, 5, 46, 47.",42
+q5fhavs-z5b1l8,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 9, 9, 17, 17. (Use Σ(x − mean)²/n.)",16
+q1vmtibo-86fanu,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 18, 18, 22, 22.",2
+q2m56pq-18ect34,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 9, 10, 12, 13.",1.5
+q71cgp2-13vkns,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 2. Each value is multiplied by 5. The new standard deviation is ___.,10
+qpmd8fk-1x2was4,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 7 is added to every value in a data set whose standard deviation is 5. The new standard deviation is ___.,5
+q14fpkpn-dybol9,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 39, 21, 15, 17, 20, 16.",24
+q13c6ey3-1p1d0xf,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 8, 8, 14, 14. (Use Σ(x − mean)²/n.)",9
+qwfz29n-1rppynz,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 3, 4, 6, 7.",1.5
+q1ehaw3h-u9wab,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 8. Each value is multiplied by 4. The new standard deviation is ___.,32
+q1t5avn2-c0o24y,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 8 is added to every value in a data set whose standard deviation is 9. The new standard deviation is ___.,9
+q1f4a0ge-bba0c2,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 15, 28, 37, 20, 18.",22
+qngg94m-rakjp2,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 5, 5, 9, 9. (Use Σ(x − mean)²/n.)",4
+q11tsr9h-1u6fdeh,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 5, 7, 9, 11.",2
+q1c9pv2-zw2wc2,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 3. Each value is multiplied by 4. The new standard deviation is ___.,12
+q1ong78w-vmgy50,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 6 is added to every value in a data set whose standard deviation is 9. The new standard deviation is ___.,9
+q1u5mimb-1d8zggd,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 22, 50, 7, 16, 25, 13.",43
+qn6k7cx-2wiquz,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 7, 7, 9, 9. (Use Σ(x − mean)²/n.)",1
+qaos8tq-indggq,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 9, 9, 13, 13.",2
+qfoxxtc-1ljtnom,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 6, 6, 10, 10.",2
+qmibwap-bha2wv,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 8. Each value is multiplied by 5. The new standard deviation is ___.,40
+q1px744q-1tiv9aq,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 2 is added to every value in a data set whose standard deviation is 3. The new standard deviation is ___.,3
+q5bokl2-vn6yqg,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 30, 28, 45, 48.",20
+q6ipz0b-wr5jub,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 15, 15, 21, 21. (Use Σ(x − mean)²/n.)",9
+qw4nf5d-16udpbf,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 5, 5, 13, 13.",4
+qfs49a0-1lgbykc,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 2, 2, 10, 10.",4
+q196mwdl-o17l,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 4. Each value is multiplied by 5. The new standard deviation is ___.,20
+q1h1uchp-c6em1f,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 7 is added to every value in a data set whose standard deviation is 3. The new standard deviation is ___.,3
+q1yohhy-1tdzy7g,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 48, 9, 38, 31.",39
+q16nhgf6-15gf31o,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 12, 12, 20, 20. (Use Σ(x − mean)²/n.)",16
+q1ssxgr3-3e62bz,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 11, 11, 23, 23.",6
+qppeydd-4ouucf,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 6, 9, 11, 14.",2.5
+q1qankhr-18wy923,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 5. Each value is multiplied by 5. The new standard deviation is ___.,25
+q14vh69x-uj6dqv,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 9 is added to every value in a data set whose standard deviation is 3. The new standard deviation is ___.,3
+q10d51bl-1c5a6mn,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 2, 46, 13, 22.",44
+q1wzrzh-159fbwz,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 5, 5, 11, 11. (Use Σ(x − mean)²/n.)",9
+qlnmt0z-13vrdfv,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 10, 10, 18, 18.",4
+q14xgdle-28zcwe,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 7, 9, 11, 13.",2
+q11xedkj-f78fjp,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 3. Each value is multiplied by 5. The new standard deviation is ___.,15
+qmo88ll-1tzico7,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 5 is added to every value in a data set whose standard deviation is 2. The new standard deviation is ___.,2
+q1kkoc57-2zu9if,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 19, 39, 20, 3.",36
+q1hgcqw2-8zwgl2,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 4, 4, 8, 8. (Use Σ(x − mean)²/n.)",4
+qrxeqa0-kggata,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 18, 18, 20, 20.",1
+q1vj0lmt-8gzqhf,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 9, 10, 16, 17.",3.5
+q1drhwu6-100wyk,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 4. Each value is multiplied by 3. The new standard deviation is ___.,12
+q8xvfkb-9nx0ab,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 8 is added to every value in a data set whose standard deviation is 4. The new standard deviation is ___.,4
+q13s0e00-1ka195y,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 8, 28, 28, 15.",20
+qozm6a-17ndm7g,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 8, 8, 16, 16. (Use Σ(x − mean)²/n.)",16
+q16lfv54-1ytguya,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 11, 11, 17, 17.",3
+q1033h6t-drf3g5,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 2, 3, 7, 8.",2.5
+q1o0df82-yhtnkm,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 8 is added to every value in a data set whose standard deviation is 7. The new standard deviation is ___.,7
+qgkaz3y-1wqfb66,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 11, 46, 15, 20, 6.",40
+q1dqz3ug-1q75pka,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 7, 7, 17, 17. (Use Σ(x − mean)²/n.)",25
+q1j2bmz3-1qfnxsf,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 6, 6, 18, 18.",6
+qshicty-1taiyhc,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,The standard deviation of a data set is 5. Each value is multiplied by 3. The new standard deviation is ___.,15
+qsgca1-1p1pjx3,Mathematics,Measures of dispersion,True,calculated,M21-O01.5,A constant 3 is added to every value in a data set whose standard deviation is 9. The new standard deviation is ___.,9
+qqocqy0-h41lm6,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 11, 33, 43, 1, 8.",42
+qv6nsle-ropz3g,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 1, 1, 9, 9. (Use Σ(x − mean)²/n.)",16
+q29xeqb-wird8v,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 13, 13, 25, 25.",6
+q6vz098-arwr8i,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 5, 5, 7, 7.",1
 q4gnzuj-h23ci1,Mathematics,Permutation and combination,True,pending,,Find 10P3.,720
 q1j3n4tl-sibw71,Mathematics,Permutation and combination,True,calculated,"rule 1608, 5",Find 5C4.,5
 qynnpqp-h6haad,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word ADDRESS be arranged?,1260
@@ -2566,106 +2566,106 @@ q1eqyl1y-7gyrbc,Physics,Gas laws,True,calculated,"rule 2507, 2 atm",A gas at 300
 q1q2ix16-1lxbr5a,Physics,Gas laws,True,calculated,"rule 2511, 180 cm³","A gas occupies 300 cm³ at a pressure of 3 atm. At constant temperature, what is its volume at 5 atm?",180 cm³
 q1r7n80k-j0ihj8,Physics,Gas laws,True,calculated,"rule 2512, 1000 cm³","A gas occupies 1200 cm³ at 327 °C. At constant pressure, find its volume at 227 °C.",1000 cm³
 q1ted8w4-1sxev74,Physics,Gas laws,True,calculated,"rule 2509, 3 atm","A gas has P₁ = 3 atm, V₁ = 2 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",3 atm
-q1c4oopw-qq1w2w,Physics,Quantity of heat,True,calculated,"rule 2584, 168000 J",How much heat raises the temperature of 2 kg of water by 20 °C? (c = 4200 J/kg K),168000 J
-q1789ht-dvbmmv,Physics,Quantity of heat,True,calculated,"rule 2611, 9000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,9000 J
-q16ysss2-1iqb31c,Physics,Quantity of heat,True,pending,,Equal masses of water at 20 °C and 100 °C are mixed. Find the final temperature.,60 °C
-q1y7hq0i-moryei,Physics,Quantity of heat,True,pending,,A 2000 W heater is used to heat 1 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),21 s
-q1sjgst-ixo70x,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 900 J/kg K.,180 J/K
-qwu9r3o-1uoxqjw,Physics,Quantity of heat,True,pending,,A body of mass 2 kg and specific heat capacity 2000 J/kg K absorbs 20000 J. Find the temperature rise.,5 K
-q1ejdnwp-hs78sr,Physics,Quantity of heat,True,calculated,"rule 2584, 84000 J",How much heat raises the temperature of 0.5 kg of water by 40 °C? (c = 4200 J/kg K),84000 J
-q8mjise-4747k8,Physics,Quantity of heat,True,calculated,"rule 2611, 4000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 20 K.,4000 J
-q1k73331-dudhf7,Physics,Quantity of heat,True,pending,,Equal masses of water at 40 °C and 80 °C are mixed. Find the final temperature.,60 °C
-qd7jb0p-dhte3h,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 2 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),840 s
-q4cfto5-wf0403,Physics,Quantity of heat,True,pending,,Find the heat capacity of 1 kg of a substance of specific heat capacity 400 J/kg K.,400 J/K
-qe8n5oq-1b4edze,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 400 J/kg K absorbs 12000 J. Find the temperature rise.,60 K
-qqk2l14-oponiq,Physics,Quantity of heat,True,calculated,"rule 2584, 105000 J",How much heat raises the temperature of 0.5 kg of water by 50 °C? (c = 4200 J/kg K),105000 J
-qs2nahc-tizevq,Physics,Quantity of heat,True,calculated,"rule 2611, 36000 J",Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,36000 J
-q1jp9l5j-18sh50r,Physics,Quantity of heat,True,pending,,Equal masses of water at 30 °C and 10 °C are mixed. Find the final temperature.,20 °C
-q86tzqh-14vi771,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 2 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),168 s
-qbyvyak-105uq4y,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 400 J/kg K.,80 J/K
-q14w5tnl-es024h,Physics,Quantity of heat,True,calculated,"rule 2584, 42000 J",How much heat raises the temperature of 1 kg of water by 10 °C? (c = 4200 J/kg K),42000 J
-q1nkd9kq-1w2lhcs,Physics,Quantity of heat,True,calculated,"rule 2611, 10000 J",Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,10000 J
-qt1ay3q-1mhc1ps,Physics,Quantity of heat,True,pending,,Equal masses of water at 80 °C and 10 °C are mixed. Find the final temperature.,45 °C
-qjix80z-1ytlq7l,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 1 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),210 s
-q1w79e06-1f8tqvo,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 800 J/kg K.,160 J/K
-q14l5xe7-smrwsj,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 8000 J. Find the temperature rise.,10 K
-qswqtrf-unmzk7,Physics,Quantity of heat,True,calculated,"rule 2584, 168000 J",How much heat raises the temperature of 1 kg of water by 40 °C? (c = 4200 J/kg K),168000 J
-qj8vmwn-15elok5,Physics,Quantity of heat,True,calculated,"rule 2611, 5000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,5000 J
-q12zmjib-b23v0r,Physics,Quantity of heat,True,pending,,Equal masses of water at 80 °C and 90 °C are mixed. Find the final temperature.,85 °C
-q1dnfy02-wplctk,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 1 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),420 s
-q88w6f3-wf0lzz,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 20000 J. Find the temperature rise.,10 K
-q1rm9z09-1ictut,Physics,Quantity of heat,True,calculated,"rule 2611, 18000 J",Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 10 K.,18000 J
-q1gg74qt-186o967,Physics,Quantity of heat,True,pending,,Equal masses of water at 20 °C and 90 °C are mixed. Find the final temperature.,55 °C
-q12t9ebt-dyvifj,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 2 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),336 s
-q14j2r4n-a60fy1,Physics,Quantity of heat,True,pending,,Find the heat capacity of 0.5 kg of a substance of specific heat capacity 900 J/kg K.,450 J/K
-q1a79nt3-1kzrtep,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 4000 J/kg K absorbs 8000 J. Find the temperature rise.,2 K
-q3w8w7u-11hqrp2,Physics,Quantity of heat,True,calculated,"rule 2584, 16800 J",How much heat raises the temperature of 0.2 kg of water by 20 °C? (c = 4200 J/kg K),16800 J
-q1rvsti1-fa11pj,Physics,Quantity of heat,True,calculated,"rule 2611, 2000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 10 K.,2000 J
-q1xt3r6v-db59qp,Physics,Quantity of heat,True,pending,,Equal masses of water at 40 °C and 10 °C are mixed. Find the final temperature.,25 °C
-q18vaxqn-pk84y5,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 1 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),84 s
-q1d7xcc9-1vi5arb,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 4000 J. Find the temperature rise.,2 K
-qzst1i4-7m1ema,Physics,Quantity of heat,True,calculated,"rule 2584, 336000 J",How much heat raises the temperature of 1 kg of water by 80 °C? (c = 4200 J/kg K),336000 J
-qnoh104-14glin6,Physics,Quantity of heat,True,calculated,"rule 2611, 45000 J",Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 900 J/kg K) by 50 K.,45000 J
-q1xftq1i-9qtqbu,Physics,Quantity of heat,True,pending,,Equal masses of water at 40 °C and 100 °C are mixed. Find the final temperature.,70 °C
-q1t9dvun-3v4lrl,Physics,Quantity of heat,True,pending,,A 2000 W heater is used to heat 2 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),210 s
-qab6p4s-1eirbd8,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 400 J/kg K absorbs 8000 J. Find the temperature rise.,40 K
-qhdssby-1n07wk2,Physics,Quantity of heat,True,calculated,"rule 2584, 84000 J",How much heat raises the temperature of 1 kg of water by 20 °C? (c = 4200 J/kg K),84000 J
-q1mvpdzt-10pyo51,Physics,Quantity of heat,True,calculated,"rule 2611, 10000 J",Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 50 K.,10000 J
-qh4anej-dp168j,Physics,Quantity of heat,True,pending,,Find the heat capacity of 2 kg of a substance of specific heat capacity 4200 J/kg K.,8400 J/K
-qo0zqhf-79nd8n,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 12000 J. Find the temperature rise.,15 K
-qxsl4lp-1k4ca6x,Physics,Quantity of heat,True,calculated,"rule 2584, 21000 J",How much heat raises the temperature of 0.5 kg of water by 10 °C? (c = 4200 J/kg K),21000 J
-q14i02g-1rmr7gy,Physics,Quantity of heat,True,calculated,"rule 2611, 5000 J",Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 10 K.,5000 J
-q6nkir2-h49t16,Physics,Quantity of heat,True,pending,,A 500 W heater is used to heat 2 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),168 s
-q1hp4wsx-m7ksnp,Physics,Quantity of heat,True,pending,,Find the heat capacity of 1 kg of a substance of specific heat capacity 4200 J/kg K.,4200 J/K
-q1xafl47-1lgtknn,Physics,Quantity of heat,True,pending,,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 12000 J. Find the temperature rise.,6 K
-q16l35w8-nn7x1q,Physics,Quantity of heat,True,calculated,"rule 2584, 672000 J",How much heat raises the temperature of 2 kg of water by 80 °C? (c = 4200 J/kg K),672000 J
-q1nxnruy-iv7lc8,Physics,Quantity of heat,True,pending,,Equal masses of water at 60 °C and 90 °C are mixed. Find the final temperature.,75 °C
-q1y108c-hpauys,Physics,Quantity of heat,True,pending,,Find the heat capacity of 2 kg of a substance of specific heat capacity 800 J/kg K.,1600 J/K
-qu6nwmz-ttesyl,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 4000 J/kg K absorbs 12000 J. Find the temperature rise.,3 K
-q3bkokv-nnaozx,Physics,Quantity of heat,True,pending,,A 1000 W heater is used to heat 2 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),84 s
-q1kx3fef-1p0dq2r,Physics,Quantity of heat,True,pending,,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 20000 J. Find the temperature rise.,25 K
-q18ntacr-v240od,Physics,Quantity of heat,True,pending,,Equal masses of water at 30 °C and 80 °C are mixed. Find the final temperature.,55 °C
-q8tm708-1pe5ia,Physics,Quantity of heat,True,pending,,Find the heat capacity of 2 kg of a substance of specific heat capacity 400 J/kg K.,800 J/K
-q11xznz6-6wjy84,Physics,Change of state,True,pending,,How much heat is needed to melt 0.5 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),1.7 × 10⁵ J
-q607m8n-mud88j,Physics,Change of state,True,pending,,How much heat is needed to vaporise 1 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),2.26 × 10⁶ J
-q18zxetj-1qihmwb,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 50 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",5.5 × 10⁴ J
-qff0brq-1m4uc6m,Physics,Change of state,True,pending,,6.8 × 10⁵ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),2 kg
-q1a22as7-1jg22cf,Physics,Change of state,True,pending,,The boiling point of a liquid rises when ___.,the external pressure increases
-q1evh87n-lg7ve3,Physics,Change of state,True,pending,,A dissolved impurity in water ___ the freezing point.,lowers
-q1a2wb6c-1424s0s,Physics,Change of state,True,pending,,"During melting, the temperature of a pure substance ___.",remains constant while heat is absorbed
-qy8xm2c-1fgteuw,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",1.256 × 10⁶ J
-q1lhlq31-1xg9hk1,Physics,Change of state,True,pending,,The temperature of boiling water stays at 100 °C while it is being heated because ___.,the heat supplied is used as latent heat of vaporisation
-q1hl3mlt-krgn7x,Physics,Change of state,True,pending,,Steam at 100 °C causes a more severe burn than boiling water at 100 °C because ___.,steam carries extra latent heat which it gives up on condensing
-q8yu7c4-16vr394,Physics,Change of state,True,pending,,Latent heat is the heat absorbed or released during ___.,a change of state without change of temperature
-quf2t1q-kii43w,Physics,Change of state,True,pending,,How much heat is needed to melt 0.1 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),3.4 × 10⁴ J
-q16tjbsl-twzcnl,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",3.38 × 10⁵ J
-qxx5dzn-91uh8v,Physics,Change of state,True,pending,,6.8 × 10⁴ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),0.2 kg
-qxd1es0-cjlquw,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",2.512 × 10⁵ J
-q1iade2g-18frl3q,Physics,Change of state,True,pending,,How much heat is needed to melt 1 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),3.4 × 10⁵ J
-q1fqw1ld-1gzvoml,Physics,Change of state,True,pending,,How much heat is needed to vaporise 0.1 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),2.26 × 10⁵ J
-q1mdprt5-uoqont,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",1.352 × 10⁵ J
-qcr6wi9-ldrsub,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of water at 0 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",5.36 × 10⁵ J
-qsygtvx-1v1dsit,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 50 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",1.1 × 10⁵ J
-q17vi01w-1rmue4m,Physics,Change of state,True,pending,,1.7 × 10⁵ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),0.5 kg
-qr1z73-8j041l,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",5.024 × 10⁵ J
-qegww23-38h3j1,Physics,Change of state,True,pending,,How much heat is needed to melt 0.2 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
-qhmztpb-11pmult,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 40 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",1.016 × 10⁵ J
-q1g19ca9-17cyg79,Physics,Change of state,True,pending,,3.4 × 10⁵ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),1 kg
-q1aou1up-1k104fz,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of water at 20 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",5.192 × 10⁵ J
-qdkabvl-h760sj,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",4.24 × 10⁴ J
-q1saf182-sf2xg,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of water at 0 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",2.68 × 10⁵ J
-q5n2wet-zchl2d,Physics,Change of state,True,pending,,How much heat is needed to vaporise 0.2 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),4.52 × 10⁵ J
-q1q2xfan-11bxj0t,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 40 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",5.08 × 10⁴ J
-q1x1us4-dyfg8k,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of water at 0 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",1.34 × 10⁶ J
-q961izr-7u2abp,Physics,Change of state,True,pending,,How much heat is needed to melt 2 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁵ J
-qfmmhe3-160w4g9,Physics,Change of state,True,pending,,How much heat is needed to vaporise 0.5 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),1.13 × 10⁶ J
-q1jfakhs-1youn2g,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 50 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.75 × 10⁵ J
-qdtrnst-6dhgv1,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of water at 20 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",2.596 × 10⁵ J
-qt6og8y-1xsoifi,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 40 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.54 × 10⁵ J
-qvogm46-7vjere,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of water at 20 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",1.298 × 10⁶ J
-q139lqa3-122itfl,Physics,Change of state,True,pending,,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",6.76 × 10⁴ J
-q13r463l-zsqe1b,Physics,Change of state,True,pending,,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.12 × 10⁵ J
-qrgzyte-6ms03q,Physics,Change of state,True,pending,,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",8.48 × 10⁴ J
+q1c4oopw-qq1w2w,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 2 kg of water by 20 °C? (c = 4200 J/kg K),168000 J
+q1789ht-dvbmmv,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,9000 J
+q16ysss2-1iqb31c,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 20 °C and 100 °C are mixed. Find the final temperature.,60 °C
+q1y7hq0i-moryei,Physics,Quantity of heat,True,calculated,P17-O02.2,A 2000 W heater is used to heat 1 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),21 s
+q1sjgst-ixo70x,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 900 J/kg K.,180 J/K
+qwu9r3o-1uoxqjw,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 2 kg and specific heat capacity 2000 J/kg K absorbs 20000 J. Find the temperature rise.,5 K
+q1ejdnwp-hs78sr,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water by 40 °C? (c = 4200 J/kg K),84000 J
+q8mjise-4747k8,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 20 K.,4000 J
+q1k73331-dudhf7,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 40 °C and 80 °C are mixed. Find the final temperature.,60 °C
+qd7jb0p-dhte3h,Physics,Quantity of heat,True,calculated,P17-O02.2,A 500 W heater is used to heat 2 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),840 s
+q4cfto5-wf0403,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 1 kg of a substance of specific heat capacity 400 J/kg K.,400 J/K
+qe8n5oq-1b4edze,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 0.5 kg and specific heat capacity 400 J/kg K absorbs 12000 J. Find the temperature rise.,60 K
+qqk2l14-oponiq,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water by 50 °C? (c = 4200 J/kg K),105000 J
+qs2nahc-tizevq,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 20 K.,36000 J
+q1jp9l5j-18sh50r,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 30 °C and 10 °C are mixed. Find the final temperature.,20 °C
+q86tzqh-14vi771,Physics,Quantity of heat,True,calculated,P17-O02.2,A 1000 W heater is used to heat 2 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),168 s
+qbyvyak-105uq4y,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 400 J/kg K.,80 J/K
+q14w5tnl-es024h,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 1 kg of water by 10 °C? (c = 4200 J/kg K),42000 J
+q1nkd9kq-1w2lhcs,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,10000 J
+qt1ay3q-1mhc1ps,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 80 °C and 10 °C are mixed. Find the final temperature.,45 °C
+qjix80z-1ytlq7l,Physics,Quantity of heat,True,calculated,P17-O02.2,A 1000 W heater is used to heat 1 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),210 s
+q1w79e06-1f8tqvo,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 0.2 kg of a substance of specific heat capacity 800 J/kg K.,160 J/K
+q14l5xe7-smrwsj,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 8000 J. Find the temperature rise.,10 K
+qswqtrf-unmzk7,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 1 kg of water by 40 °C? (c = 4200 J/kg K),168000 J
+qj8vmwn-15elok5,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 500 J/kg K) by 20 K.,5000 J
+q12zmjib-b23v0r,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 80 °C and 90 °C are mixed. Find the final temperature.,85 °C
+q1dnfy02-wplctk,Physics,Quantity of heat,True,calculated,P17-O02.2,A 500 W heater is used to heat 1 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),420 s
+q88w6f3-wf0lzz,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 20000 J. Find the temperature rise.,10 K
+q1rm9z09-1ictut,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 2 kg of a metal (specific heat capacity 900 J/kg K) by 10 K.,18000 J
+q1gg74qt-186o967,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 20 °C and 90 °C are mixed. Find the final temperature.,55 °C
+q12t9ebt-dyvifj,Physics,Quantity of heat,True,calculated,P17-O02.2,A 500 W heater is used to heat 2 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),336 s
+q14j2r4n-a60fy1,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 0.5 kg of a substance of specific heat capacity 900 J/kg K.,450 J/K
+q1a79nt3-1kzrtep,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 1 kg and specific heat capacity 4000 J/kg K absorbs 8000 J. Find the temperature rise.,2 K
+q3w8w7u-11hqrp2,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.2 kg of water by 20 °C? (c = 4200 J/kg K),16800 J
+q1rvsti1-fa11pj,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 10 K.,2000 J
+q1xt3r6v-db59qp,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 40 °C and 10 °C are mixed. Find the final temperature.,25 °C
+q18vaxqn-pk84y5,Physics,Quantity of heat,True,calculated,P17-O02.2,A 1000 W heater is used to heat 1 kg of water through 20 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),84 s
+q1d7xcc9-1vi5arb,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 4000 J. Find the temperature rise.,2 K
+qzst1i4-7m1ema,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 1 kg of water by 80 °C? (c = 4200 J/kg K),336000 J
+qnoh104-14glin6,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 900 J/kg K) by 50 K.,45000 J
+q1xftq1i-9qtqbu,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 40 °C and 100 °C are mixed. Find the final temperature.,70 °C
+q1t9dvun-3v4lrl,Physics,Quantity of heat,True,calculated,P17-O02.2,A 2000 W heater is used to heat 2 kg of water through 50 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),210 s
+qab6p4s-1eirbd8,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 0.5 kg and specific heat capacity 400 J/kg K absorbs 8000 J. Find the temperature rise.,40 K
+qhdssby-1n07wk2,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 1 kg of water by 20 °C? (c = 4200 J/kg K),84000 J
+q1mvpdzt-10pyo51,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 0.5 kg of a metal (specific heat capacity 400 J/kg K) by 50 K.,10000 J
+qh4anej-dp168j,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 2 kg of a substance of specific heat capacity 4200 J/kg K.,8400 J/K
+qo0zqhf-79nd8n,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 12000 J. Find the temperature rise.,15 K
+qxsl4lp-1k4ca6x,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water by 10 °C? (c = 4200 J/kg K),21000 J
+q14i02g-1rmr7gy,Physics,Quantity of heat,True,calculated,P17-O03.1,Find the heat needed to raise the temperature of 1 kg of a metal (specific heat capacity 500 J/kg K) by 10 K.,5000 J
+q6nkir2-h49t16,Physics,Quantity of heat,True,calculated,P17-O02.2,A 500 W heater is used to heat 2 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),168 s
+q1hp4wsx-m7ksnp,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 1 kg of a substance of specific heat capacity 4200 J/kg K.,4200 J/K
+q1xafl47-1lgtknn,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 0.5 kg and specific heat capacity 4000 J/kg K absorbs 12000 J. Find the temperature rise.,6 K
+q16l35w8-nn7x1q,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 2 kg of water by 80 °C? (c = 4200 J/kg K),672000 J
+q1nxnruy-iv7lc8,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 60 °C and 90 °C are mixed. Find the final temperature.,75 °C
+q1y108c-hpauys,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 2 kg of a substance of specific heat capacity 800 J/kg K.,1600 J/K
+qu6nwmz-ttesyl,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 1 kg and specific heat capacity 4000 J/kg K absorbs 12000 J. Find the temperature rise.,3 K
+q3bkokv-nnaozx,Physics,Quantity of heat,True,calculated,P17-O02.2,A 1000 W heater is used to heat 2 kg of water through 10 °C. How long does it take? (c = 4200 J/kg K; assume no heat loss),84 s
+q1kx3fef-1p0dq2r,Physics,Quantity of heat,True,calculated,P17-O03.2,A body of mass 1 kg and specific heat capacity 800 J/kg K absorbs 20000 J. Find the temperature rise.,25 K
+q18ntacr-v240od,Physics,Quantity of heat,True,calculated,P17-O02.1,Equal masses of water at 30 °C and 80 °C are mixed. Find the final temperature.,55 °C
+q8tm708-1pe5ia,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 2 kg of a substance of specific heat capacity 400 J/kg K.,800 J/K
+q11xznz6-6wjy84,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to melt 0.5 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),1.7 × 10⁵ J
+q607m8n-mud88j,Physics,Change of state,True,calculated,P18-O04.2,How much heat is needed to vaporise 1 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),2.26 × 10⁶ J
+q18zxetj-1qihmwb,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 50 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",5.5 × 10⁴ J
+qff0brq-1m4uc6m,Physics,Change of state,True,calculated,P18-O04.1,6.8 × 10⁵ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),2 kg
+q1a22as7-1jg22cf,Physics,Change of state,True,Physics desk review,P18-O03.1,The boiling point of a liquid rises when ___.,the external pressure increases
+q1evh87n-lg7ve3,Physics,Change of state,True,Physics desk review,P18-O03.2,A dissolved impurity in water ___ the freezing point.,lowers
+q1a2wb6c-1424s0s,Physics,Change of state,True,Physics desk review,P18-O02.1,"During melting, the temperature of a pure substance ___.",remains constant while heat is absorbed
+qy8xm2c-1fgteuw,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",1.256 × 10⁶ J
+q1lhlq31-1xg9hk1,Physics,Change of state,True,Physics desk review,P18-O02.2,The temperature of boiling water stays at 100 °C while it is being heated because ___.,the heat supplied is used as latent heat of vaporisation
+q1hl3mlt-krgn7x,Physics,Change of state,True,Physics desk review,P18-O01.2,Steam at 100 °C causes a more severe burn than boiling water at 100 °C because ___.,steam carries extra latent heat which it gives up on condensing
+q8yu7c4-16vr394,Physics,Change of state,True,Physics desk review,P18-O01.1,Latent heat is the heat absorbed or released during ___.,a change of state without change of temperature
+quf2t1q-kii43w,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to melt 0.1 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),3.4 × 10⁴ J
+q16tjbsl-twzcnl,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",3.38 × 10⁵ J
+qxx5dzn-91uh8v,Physics,Change of state,True,calculated,P18-O04.1,6.8 × 10⁴ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),0.2 kg
+qxd1es0-cjlquw,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",2.512 × 10⁵ J
+q1iade2g-18frl3q,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to melt 1 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),3.4 × 10⁵ J
+q1fqw1ld-1gzvoml,Physics,Change of state,True,calculated,P18-O04.2,How much heat is needed to vaporise 0.1 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),2.26 × 10⁵ J
+q1mdprt5-uoqont,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",1.352 × 10⁵ J
+qcr6wi9-ldrsub,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of water at 0 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",5.36 × 10⁵ J
+qsygtvx-1v1dsit,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 50 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",1.1 × 10⁵ J
+q17vi01w-1rmue4m,Physics,Change of state,True,calculated,P18-O04.1,1.7 × 10⁵ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),0.5 kg
+qr1z73-8j041l,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",5.024 × 10⁵ J
+qegww23-38h3j1,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to melt 0.2 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
+qhmztpb-11pmult,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 40 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",1.016 × 10⁵ J
+q1g19ca9-17cyg79,Physics,Change of state,True,calculated,P18-O04.1,3.4 × 10⁵ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg),1 kg
+q1aou1up-1k104fz,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of water at 20 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",5.192 × 10⁵ J
+qdkabvl-h760sj,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",4.24 × 10⁴ J
+q1saf182-sf2xg,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of water at 0 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",2.68 × 10⁵ J
+q5n2wet-zchl2d,Physics,Change of state,True,calculated,P18-O04.2,How much heat is needed to vaporise 0.2 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),4.52 × 10⁵ J
+q1q2xfan-11bxj0t,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 40 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",5.08 × 10⁴ J
+q1x1us4-dyfg8k,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of water at 0 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",1.34 × 10⁶ J
+q961izr-7u2abp,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to melt 2 kg of ice at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁵ J
+qfmmhe3-160w4g9,Physics,Change of state,True,calculated,P18-O04.2,How much heat is needed to vaporise 0.5 kg of water at 100 °C? (specific latent heat of vaporisation = 2.26 × 10⁶ J/kg),1.13 × 10⁶ J
+q1jfakhs-1youn2g,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 50 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.75 × 10⁵ J
+qdtrnst-6dhgv1,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of water at 20 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",2.596 × 10⁵ J
+qt6og8y-1xsoifi,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 40 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.54 × 10⁵ J
+qvogm46-7vjere,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of water at 20 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)",1.298 × 10⁶ J
+q139lqa3-122itfl,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.1 kg of ice at 0 °C into water at 80 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",6.76 × 10⁴ J
+q13r463l-zsqe1b,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.5 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",2.12 × 10⁵ J
+qrgzyte-6ms03q,Physics,Change of state,True,calculated,P18-O04.3,"Find the heat needed to change 0.2 kg of ice at 0 °C into water at 20 °C. (L = 3.4 × 10⁵ J/kg, c = 4200 J/kg K)",8.48 × 10⁴ J
 q1mwiy1e-1rowfni,Physics,Vapours,True,calculated,"rule 2667, 60 %",The vapour pressure in the air is 12 mmHg and the saturated vapour pressure at that temperature is 20 mmHg. Find the relative humidity.,60%
 q185w1wb-zdetvd,Physics,Vapours,True,calculated,"rule 2668, 8 mmHg",The relative humidity is 80% and the saturated vapour pressure is 10 mmHg. Find the actual vapour pressure.,8 mmHg
 q1blgbll-h2p2mf,Physics,Vapours,True,pending,,The dew point is the temperature at which ___.,air becomes saturated with water vapour
@@ -4230,24 +4230,24 @@ qs6h7y6-wpb7c,Chemistry,Air,True,chemistry desk review,C05-O04.1,The gas in air 
 q181hbvh-1ybdr0j,Chemistry,Air,True,chemistry desk review,C05-O03.1,The variation in the composition of air in the environment is largely due to ___.,water vapour and pollutants
 q1h47tug-1xlub2c,Chemistry,Air,True,chemistry desk review,C05-O03.2,Nitrogen is removed from the air in nature by ___.,nitrogen-fixing bacteria and lightning
 q1jiaafm-7vuu,Chemistry,Air,True,chemistry desk review,C05-O04.2,The noble gas used to fill weather balloons because it is light and non-flammable is ___.,helium
-q1qoub81-124az31,Chemistry,Water,True,pending,,Water containing dissolved calcium hydrogen trioxocarbonate(IV) shows ___.,temporary hardness
-qcmna5a-um01oy,Chemistry,Water,True,pending,,Water containing dissolved calcium tetraoxosulphate(VI) shows ___.,permanent hardness
-qvfut8i-1bwd86k,Chemistry,Water,True,pending,,Water containing dissolved magnesium chloride shows ___.,permanent hardness
-q1npu95y-njc080,Chemistry,Water,True,pending,,Water containing dissolved magnesium hydrogen trioxocarbonate(IV) shows ___.,temporary hardness
-q1buz5io-1e29tiq,Chemistry,Water,True,pending,,Water containing dissolved calcium chloride shows ___.,permanent hardness
-qy3uoo7-1unht0t,Chemistry,Water,True,pending,,Sodium trioxocarbonate(IV) decahydrate is ___ when exposed to air.,efflorescent
-q1xewnu8-3gp828,Chemistry,Water,True,pending,,Calcium chloride is ___ when exposed to air.,deliquescent
-q3koada-1eyk8jc,Chemistry,Water,True,pending,,Concentrated tetraoxosulphate(VI) acid is ___ when exposed to air.,hygroscopic
-q1kbjk0w-18n5u04,Chemistry,Water,True,pending,,Sodium hydroxide pellets is ___ when exposed to air.,deliquescent
-qnhywtg-1trhfqm,Chemistry,Water,True,pending,,Iron(III) chloride is ___ when exposed to air.,deliquescent
-qh2wqru-1d3ly72,Chemistry,Water,True,pending,,Temporary hardness of water is removed by ___.,boiling
-q1q3thne-xoj9zq,Chemistry,Water,True,pending,,Permanent hardness is removed by ___.,adding sodium trioxocarbonate(IV) or using an ion-exchange resin
-q1mkb7ib-dgjmt,Chemistry,Water,True,pending,,The ability of water to dissolve many substances makes it a good ___.,solvent
-qoj31zz-czdvtx,Chemistry,Water,True,pending,,Water softening by an ion-exchange resin removes ___.,calcium and magnesium ions
-q1j8xkdo-46a048,Chemistry,Water,True,pending,,"In the treatment of water for town supply, chlorine is added to ___.",kill germs (sterilise)
-q1ng3prz-n727bt,Chemistry,Water,True,pending,,Which of the following is the correct order of stages in town water treatment?,"screening, sedimentation, filtration, chlorination"
-q1vofzou-1fdfhhq,Chemistry,Water,True,pending,,Water is formed when hydrogen burns in oxygen. The ratio by volume of hydrogen to oxygen is ___.,2 : 1
-qjunig1-1dl89jj,Chemistry,Water,True,pending,,Efflorescence is the loss of ___.,water of crystallisation to the air
+q1qoub81-124az31,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Water containing dissolved calcium hydrogen trioxocarbonate(IV) shows ___.,temporary hardness
+qcmna5a-um01oy,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Water containing dissolved calcium tetraoxosulphate(VI) shows ___.,permanent hardness
+qvfut8i-1bwd86k,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Water containing dissolved magnesium chloride shows ___.,permanent hardness
+q1npu95y-njc080,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Water containing dissolved magnesium hydrogen trioxocarbonate(IV) shows ___.,temporary hardness
+q1buz5io-1e29tiq,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Water containing dissolved calcium chloride shows ___.,permanent hardness
+qy3uoo7-1unht0t,Chemistry,Water,True,Chemistry desk review,C06-O08.1,Sodium trioxocarbonate(IV) decahydrate is ___ when exposed to air.,efflorescent
+q1xewnu8-3gp828,Chemistry,Water,True,Chemistry desk review,C06-O08.1,Calcium chloride is ___ when exposed to air.,deliquescent
+q3koada-1eyk8jc,Chemistry,Water,True,Chemistry desk review,C06-O08.1,Concentrated tetraoxosulphate(VI) acid is ___ when exposed to air.,hygroscopic
+q1kbjk0w-18n5u04,Chemistry,Water,True,Chemistry desk review,C06-O08.1,Which term most specifically describes sodium hydroxide pellets absorbing enough moisture from humid air to form a solution?,deliquescent
+qnhywtg-1trhfqm,Chemistry,Water,True,Chemistry desk review,C06-O08.1,Which term most specifically describes anhydrous iron(III) chloride absorbing enough moisture from humid air to form a solution?,deliquescent
+qh2wqru-1d3ly72,Chemistry,Water,True,Chemistry desk review,C06-O05.1,Temporary hardness of water is removed by ___.,boiling
+q1q3thne-xoj9zq,Chemistry,Water,True,Chemistry desk review,C06-O05.1,Permanent hardness is removed by ___.,adding sodium trioxocarbonate(IV) or using an ion-exchange resin
+q1mkb7ib-dgjmt,Chemistry,Water,True,Chemistry desk review,C06-O01.2,The ability of water to dissolve many substances makes it a good ___.,solvent
+qoj31zz-czdvtx,Chemistry,Water,True,Chemistry desk review,C06-O05.1,Water softening by an ion-exchange resin removes ___.,calcium and magnesium ions
+q1j8xkdo-46a048,Chemistry,Water,True,Chemistry desk review,C06-O06.1,"In the treatment of water for town supply, chlorine is added to ___.",inactivate disease-causing microorganisms
+q1ng3prz-n727bt,Chemistry,Water,True,Chemistry desk review,C06-O06.1,Which of the following is the correct order of stages in town water treatment?,"screening, sedimentation, filtration, chlorination"
+q1vofzou-1fdfhhq,Chemistry,Water,True,Chemistry desk review,C06-O01.1,Water is formed when hydrogen burns in oxygen. The ratio by volume of hydrogen to oxygen is ___.,2 : 1
+qjunig1-1dl89jj,Chemistry,Water,True,Chemistry desk review,C06-O07.1,Efflorescence is the loss of ___.,water of crystallisation to the air
 quahxml-1itzu77,Chemistry,"Solubility, solutions and colloids",True,calculated,"rule 4256, 72 g",The solubility of a salt at 25 °C is 36 g per 100 g of water. What mass of the salt saturates 200 g of water at that temperature?,72 g
 qqkxoz4-1ywk1m0,Chemistry,"Solubility, solutions and colloids",True,calculated,"rule 4257, 50 g",The solubility of a salt is 60 g/100 g water at 80 °C and 40 g/100 g water at 20 °C. What mass crystallises out when a saturated solution containing 250 g of water is cooled from 80 °C to 20 °C?,50 g
 qj2s4gp-16yw2wh,Chemistry,"Solubility, solutions and colloids",True,pending,,A saturated solution contains 53 g of Na₂CO₃ per dm³ of solution. Express the solubility in mol/dm³. (M = 106 g/mol),0.5 mol/dm³
@@ -4308,24 +4308,24 @@ qm3resa-190u8ik,Chemistry,"Solubility, solutions and colloids",True,pending,,A s
 qbzrt97-53m0qr,Chemistry,"Solubility, solutions and colloids",True,calculated,"rule 4256, 200 g",The solubility of a salt at 25 °C is 40 g per 100 g of water. What mass of the salt saturates 500 g of water at that temperature?,200 g
 qmff9ib-w3eesl,Chemistry,"Solubility, solutions and colloids",True,calculated,"rule 4257, 160 g",The solubility of a salt is 120 g/100 g water at 80 °C and 40 g/100 g water at 20 °C. What mass crystallises out when a saturated solution containing 200 g of water is cooled from 80 °C to 20 °C?,160 g
 q1ylaw1t-1f7lvkd,Chemistry,"Solubility, solutions and colloids",True,pending,,What mass of NaCl is contained in 250 cm³ of a 2 mol/dm³ solution? (M = 58.5 g/mol),29.25 g
-q1w0n4hu-1j3lh5i,Chemistry,Environmental pollution,True,pending,,The main source of carbon(II) oxide in the atmosphere is ___.,incomplete combustion of fuels in engines
-qk79601-1oe0zbf,Chemistry,Environmental pollution,True,pending,,The main source of sulphur(IV) oxide in the atmosphere is ___.,burning of fossil fuels containing sulphur
-qr4iw3h-1o0ul59,Chemistry,Environmental pollution,True,pending,,The main source of oxides of nitrogen in the atmosphere is ___.,high-temperature combustion in car engines
-q1tcpnf-bzie5j,Chemistry,Environmental pollution,True,pending,,The main source of chlorofluorocarbons in the atmosphere is ___.,refrigerators and aerosol sprays
-q1tgc90d-6fqo9h,Chemistry,Environmental pollution,True,pending,,The main source of hydrogen sulphide in the atmosphere is ___.,decaying organic matter and sewage
-q1or0ren-1ymis57,Chemistry,Environmental pollution,True,pending,,The main source of lead compounds in the atmosphere is ___.,leaded petrol exhaust fumes
-q1faapn5-25p305,Chemistry,Environmental pollution,True,pending,,The major effect of chlorofluorocarbons on the environment is ___.,depletion of the ozone layer
-qn6nktg-19nfmne,Chemistry,Environmental pollution,True,pending,,The major effect of sulphur(IV) oxide on the environment is ___.,acid rain
-qr0thng-6efcyw,Chemistry,Environmental pollution,True,pending,,The major effect of carbon(IV) oxide on the environment is ___.,global warming (greenhouse effect)
-qriwpsu-qcgdxc,Chemistry,Environmental pollution,True,pending,,The major effect of carbon(II) oxide on the environment is ___.,poisoning by combining with haemoglobin
-q7jk467-ixdjax,Chemistry,Environmental pollution,True,pending,,The major effect of oil spillage on the environment is ___.,death of marine life
-qso583r-1h3c6m5,Chemistry,Environmental pollution,True,pending,,The major effect of untreated sewage on the environment is ___.,eutrophication and disease
-qpcbeo-b4sl0k,Chemistry,Environmental pollution,True,pending,,Which of the following is a non-biodegradable pollutant?,polythene bags
-qptmtue-1b6nh46,Chemistry,Environmental pollution,True,pending,,Acid rain damages buildings because it ___.,reacts with limestone and metals
-qlk4dpd-1rgzflr,Chemistry,Environmental pollution,True,pending,,Which of the following is a method of controlling air pollution?,using catalytic converters and unleaded fuel
-qjzz8mb-1buhb41,Chemistry,Environmental pollution,True,pending,,Eutrophication of rivers is caused by ___.,excess nitrates and phosphates from fertilisers and detergents
-q1beaazs-qtmxzs,Chemistry,Environmental pollution,True,pending,,Soil pollution can result from ___.,oil spillage and the dumping of non-biodegradable wastes
-qw2is8m-1e84mae,Chemistry,Environmental pollution,True,pending,,Harmattan dust is an example of ___ pollution.,air
+q1w0n4hu-1j3lh5i,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O02.1,Which combustion process in a petrol engine directly generates carbon(II) oxide when oxygen is limited?,incomplete combustion of fuels in engines
+qk79601-1oe0zbf,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O02.1,Which activity emits sulphur(IV) oxide by oxidising impurities in coal?,burning of fossil fuels containing sulphur
+qr4iw3h-1o0ul59,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O02.1,Which process forms thermal nitrogen oxides from nitrogen and oxygen in road vehicles?,high-temperature combustion in car engines
+q1tcpnf-bzie5j,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O02.1,Which products historically used chlorofluorocarbons as coolants or propellants?,refrigerators and aerosol sprays
+q1tgc90d-6fqo9h,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O02.1,Which source produces hydrogen sulphide through microbial action in oxygen-poor conditions?,decaying organic matter and sewage
+q1or0ren-1ymis57,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O02.1,Which historical traffic emission carried lead compounds from anti-knock additives?,leaded petrol exhaust fumes
+q1faapn5-25p305,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,Which effect follows directly from chlorine radicals released by CFCs reacting with stratospheric ozone?,depletion of the ozone layer
+qn6nktg-19nfmne,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,The major effect of sulphur(IV) oxide on the environment is ___.,acid rain
+qr0thng-6efcyw,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,The major effect of carbon(IV) oxide on the environment is ___.,global warming (greenhouse effect)
+qriwpsu-qcgdxc,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,The major effect of carbon(II) oxide on the environment is ___.,poisoning by combining with haemoglobin
+q7jk467-ixdjax,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.2,The major effect of oil spillage on the environment is ___.,death of marine life
+qso583r-1h3c6m5,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.2,The major effect of untreated sewage on the environment is ___.,eutrophication and disease
+qpcbeo-b4sl0k,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O03.1,Which of the following is a non-biodegradable pollutant?,polythene bags
+qptmtue-1b6nh46,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,Acid rain damages buildings because it ___.,reacts with limestone and metals
+qlk4dpd-1rgzflr,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O05.1,Which of the following is a method of controlling air pollution?,using catalytic converters and unleaded fuel
+qjzz8mb-1buhb41,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.2,Eutrophication of rivers is caused by ___.,excess nitrates and phosphates from fertilisers and detergents
+q1beaazs-qtmxzs,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O01.2,Soil pollution can result from ___.,oil spillage and the dumping of non-biodegradable wastes
+qw2is8m-1e84mae,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O01.1,Harmattan dust is an example of ___ pollution.,air
 qkbgp5g-17hgibg,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 10⁻³ mol/dm³ solution of hydrochloric acid (a strong acid).,3
 q1d6hdos-1jwr7jo,Chemistry,"Acids, bases and salts",True,pending,,"Find the pH of 0.0005 mol/dm³ H₂SO₄, assuming complete ionisation.",3
 qxxraiv-kpa19n,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻¹ mol/dm³ solution of KOH.,13
@@ -5288,66 +5288,66 @@ qzvbvc5-at9qqr,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pen
 q1h2vswa-t8w8ak,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pending,,Choose the word that has the same vowel sound as “shoe”.,fruit
 qrr900t-1rkyam7,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pending,,Choose the word that has the same vowel sound as “cut”.,young
 q1nal4r-4oiq9l,English,"Vowels (monophthongs, diphthongs, triphthongs)",True,pending,,Choose the word that has the same vowel sound as “love”.,come
-qs35uja-12yi0us,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “ship”.,shoe
-qm94441-c2bze5,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “sugar”.,shoe
-q131gi2r-7t810z,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “chef”.,sure
-q1tr9q4o-trdi52,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “shoe”.,sure
-q1jkkaft-1fmkhch,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “sure”.,sugar
-q1ww4y81-6xte7n,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “church”.,check
-q1hzwo1w-1qyw3xu,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “cheese”.,chair
-q1d63g7o-103c424,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “chair”.,church
-q1ymjoc7-4qj8j5,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “check”.,chip
-qgi6qbd-2rox3x,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “chip”.,church
-q1ydf4wf-9neiar,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “judge”.,jam
-qbi4lav-1htgs6x,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “gem”.,jungle
-qj1ed4g-1dlnxfk,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “giant”.,jungle
-qba77q2-1nsntrm,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “jam”.,judge
-q1n8c9vi-1v6ho4e,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “jungle”.,judge
-q1tk8lq7-1wuanxj,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “thin”.,thank
-qneogot-5qcmwx,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “think”.,thin
-qxg156m-geg3rq,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “three”.,thank
-q9tmi8g-194sg46,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “thank”.,think
-q287aoe-ptizdy,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “thumb”.,think
-q36oj2u-82nkou,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “this”.,then
-q187bgb5-1pf3d89,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “that”.,this
-q1wrdnnm-19ojfnc,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “then”.,this
-qyjdkkk-1tv6dh2,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “those”.,that
-q1vss8z8-10lmmak,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “the”.,then
-qbxaak0-vikels,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “cat”.,key
-q8b8ta4-1nibyk4,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “school”.,key
-q1s62663-1uc3r2t,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “queen”.,school
-q9rfy52-157pks2,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “key”.,cat
-qgn8i61-1ylvd8t,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “character”.,school
-q1sqmaze-gswblg,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “city”.,science
-q1etm00s-1dk90cc,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “cinema”.,sit
-q1is02ny-1rpau9y,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “science”.,cycle
-q1wpw01d-jkafd,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “sit”.,cycle
-qqprcbs-1p9myac,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “cycle”.,sit
-q1s6dvl9-mjg0uj,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “photo”.,philosophy
-quetry0-1q219qw,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “phone”.,photo
-qn1irbl-50c3an,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “fish”.,philosophy
-qj2ixew-1p5uync,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “fine”.,photo
-qygehj7-9usxuz,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “philosophy”.,photo
-q18vnihd-1c0sciv,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “zoo”.,zero
-qa7qut6-1cysreg,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “zebra”.,zero
-q1rmu4he-1rr7l9c,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “zero”.,zoo
-qve2zxr-c16b2p,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “xylophone”.,zebra
-q18wlis7-va2tsx,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “yes”.,yellow
-qr89o1r-1ynmas1,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “you”.,yes
-qrbwe80-ax1qqo,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “union”.,yellow
-q1nsnxii-19nazn8,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “use”.,yellow
-qnz15qu-j45eoi,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “yellow”.,use
-q1m2fl5b-1011vtd,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “hat”.,house
-q15hjhu9-1vtexr3,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “who”.,whole
-qz67x1h-ffw5ab,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “hot”.,who
-q1cco1xs-mmo5zk,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “house”.,hat
-qv14cb7-1wsol0d,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “whole”.,hot
-q1a0g5az-1eg8o7l,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “go”.,gate
-qojprcf-h93cn3,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “gate”.,guard
-q1wt2wig-vaceq6,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “guard”.,go
-q1ab888i-14h413m,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “ghost”.,go
-qojvkv5-u4qurx,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “know”.,knife
-qvxz6yu-qhpen8,English,Consonants and consonant clusters,True,pending,,Choose the word that begins with the same consonant sound as “knife”.,know
+qs35uja-12yi0us,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “ship”.,shoe
+qm94441-c2bze5,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “sugar”.,shoe
+q131gi2r-7t810z,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “chef”.,sure
+q1tr9q4o-trdi52,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “shoe”.,sure
+q1jkkaft-1fmkhch,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “sure”.,sugar
+q1ww4y81-6xte7n,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “church”.,check
+q1hzwo1w-1qyw3xu,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “cheese”.,chair
+q1d63g7o-103c424,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “chair”.,church
+q1ymjoc7-4qj8j5,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “check”.,chip
+qgi6qbd-2rox3x,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “chip”.,church
+q1ydf4wf-9neiar,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “judge”.,jam
+qbi4lav-1htgs6x,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “gem”.,jungle
+qj1ed4g-1dlnxfk,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “giant”.,jungle
+qba77q2-1nsntrm,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “jam”.,judge
+q1n8c9vi-1v6ho4e,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “jungle”.,judge
+q1tk8lq7-1wuanxj,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “thin”.,thank
+qneogot-5qcmwx,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “think”.,thin
+qxg156m-geg3rq,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “three”.,thank
+q9tmi8g-194sg46,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “thank”.,think
+q287aoe-ptizdy,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “thumb”.,think
+q36oj2u-82nkou,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “this”.,then
+q187bgb5-1pf3d89,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “that”.,this
+q1wrdnnm-19ojfnc,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “then”.,this
+qyjdkkk-1tv6dh2,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “those”.,that
+q1vss8z8-10lmmak,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “the”.,then
+qbxaak0-vikels,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “cat”.,key
+q8b8ta4-1nibyk4,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “kite”.,key
+q1s62663-1uc3r2t,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “queen”.,coat
+q9rfy52-157pks2,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “key”.,cat
+qgn8i61-1ylvd8t,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “character”.,coat
+q1sqmaze-gswblg,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “city”.,science
+q1etm00s-1dk90cc,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “cinema”.,sit
+q1is02ny-1rpau9y,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “science”.,cycle
+q1wpw01d-jkafd,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “sit”.,cycle
+qqprcbs-1p9myac,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “cycle”.,sit
+q1s6dvl9-mjg0uj,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “photo”.,philosophy
+quetry0-1q219qw,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “phone”.,photo
+qn1irbl-50c3an,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “fish”.,philosophy
+qj2ixew-1p5uync,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “fine”.,photo
+qygehj7-9usxuz,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “philosophy”.,photo
+q18vnihd-1c0sciv,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “zoo”.,zero
+qa7qut6-1cysreg,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “zebra”.,zero
+q1rmu4he-1rr7l9c,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “zero”.,zoo
+qve2zxr-c16b2p,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “xylophone”.,zebra
+q18wlis7-va2tsx,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “yes”.,yellow
+qr89o1r-1ynmas1,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “you”.,yes
+qrbwe80-ax1qqo,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “union”.,yellow
+q1nsnxii-19nazn8,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “use”.,yellow
+qnz15qu-j45eoi,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “yellow”.,use
+q1m2fl5b-1011vtd,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “hat”.,house
+q15hjhu9-1vtexr3,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “who”.,whole
+qz67x1h-ffw5ab,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “hot”.,who
+q1cco1xs-mmo5zk,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “house”.,hat
+qv14cb7-1wsol0d,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “whole”.,hot
+q1a0g5az-1eg8o7l,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “go”.,gate
+qojprcf-h93cn3,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “gate”.,guard
+q1wt2wig-vaceq6,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “guard”.,go
+q1ab888i-14h413m,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “ghost”.,go
+qojvkv5-u4qurx,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “know”.,knife
+qvxz6yu-qhpen8,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Choose the word that begins with the same consonant sound as “knife”.,know
 q1m2a255-47zn0n,English,Rhymes and homophones,True,pending,,Choose the word that rhymes with “weigh”.,day
 q18g1gz4-vm6gga,English,Rhymes and homophones,True,pending,,Choose the word that rhymes with “weigh”.,obey
 q7fpbyd-ca65x7,English,Rhymes and homophones,True,pending,,Choose the word that rhymes with “weigh”.,they
@@ -5569,12 +5569,12 @@ q1bklr56-gy6p3y,English,Word classes and their functions,True,pending,,"In “Th
 qyrxezp-1ehfx2z,English,Mechanics: spelling and punctuation,True,English desk review,E02-O04.11,Choose the correctly written contraction.,it’s raining
 qrcegbl-155gn8p,English,Mechanics: spelling and punctuation,True,English desk review,E02-O04.11,Which punctuation mark can join two closely related independent clauses?,semicolon
 q155dmvj-vhenp9,English,Mechanics: spelling and punctuation,True,English desk review,E02-O04.11,Which sentence correctly uses an apostrophe to show that the screen belongs to one phone?,The phone's screen is cracked.
-qe02gy0-1eusyly,English,Consonants and consonant clusters,True,pending,,The sounds /p/ and /b/ are both ___.,bilabial plosives
-q1fnvkxo-ta90h8,English,Consonants and consonant clusters,True,pending,,Which pair differs mainly in voicing?,/p/ and /b/
-qkaajas-6hdwr2,English,Consonants and consonant clusters,True,pending,,The initial consonant sequence in “street” is a ___.,consonant cluster
-q1gf40iw-1dszxc2,English,Consonants and consonant clusters,True,pending,,Which sound is a voiced bilabial nasal?,/m/
-q1tb2h25-1wqhlst,English,Consonants and consonant clusters,True,pending,,Which word begins with the consonant cluster /str/?,street
-qpemx5l-fgg4k7,English,Consonants and consonant clusters,True,pending,,Which pair begins with the same consonant sound?,judge / giant
+qe02gy0-1eusyly,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,The sounds /p/ and /b/ are both ___.,bilabial plosives
+q1fnvkxo-ta90h8,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Which pair differs mainly in voicing?,/p/ and /b/
+qkaajas-6hdwr2,English,Consonants and consonant clusters,True,English desk review,E03-O02.2,The initial consonant sequence in “street” is a ___.,consonant cluster
+q1gf40iw-1dszxc2,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Which sound is a voiced bilabial nasal?,/m/
+q1tb2h25-1wqhlst,English,Consonants and consonant clusters,True,English desk review,E03-O02.2,Which word begins with the consonant cluster /str/?,street
+qpemx5l-fgg4k7,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Which pair begins with the same consonant sound?,judge / giant
 q1exll3t-1gyxna1,English,Word stress,True,pending,,Word stress concerns the prominence of a ___.,syllable
 qmv6ruf-1ys2cl1,English,Word stress,True,pending,,"In “I asked for the RED file”, emphatic stress on RED highlights ___.",the colour distinction
 q195xz8c-1jun4r4,English,Word stress,True,pending,,Which pair illustrates a stress shift between noun and verb?,REcord / reCORD
@@ -5872,36 +5872,36 @@ qwq3co2-zauijk,Mathematics,Integration,True,pending,,Evaluate ∫(4sec²x−3cos
 q183o396-1hz3qm2,Mathematics,Integration,True,pending,,Evaluate ∫₀^(π/4) sec²x dx.,1
 qtvvnyl-1rjj2ld,Mathematics,Integration,True,pending,,Which is an antiderivative of cosec²x?,−cot x+C
 qquszfg-1yaitvu,Mathematics,Integration,True,pending,,Evaluate ∫(sec x tan x + 2cosec²x)dx.,sec x−2cot x+C
-q1u7h52l-xc39z,Mathematics,Representation of data,True,pending,,"In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.",120
-q7jea54-3lui7e,Mathematics,Representation of data,True,pending,,"Frequencies 6, 9, 15 give a pie sector for 9 of ___.",108°
-qhcm54-2anl54,Mathematics,Representation of data,True,pending,,A class has boundaries 10–20 and frequency 30. The frequency density is ___.,3
-q389x94-1n27mo,Mathematics,Representation of data,True,pending,,A histogram class has width 6 and frequency 24. Find its frequency density.,4
-ql7gru1-2mceyb,Mathematics,Representation of data,True,pending,,A 72° pie-chart sector represents a category in a group of 250. Find the frequency.,50
-q1nb75ao-10r3f7u,Mathematics,Representation of data,True,pending,,A histogram class has frequency 18 and width 6. Find its frequency density.,3
-q1mwdu4k-nroyog,Mathematics,Representation of data,True,pending,,"Histogram classes 0–10, 10–20 and 20–40 have frequencies 12, 18 and 20. Which class has the greatest frequency?",20–40
-q8fohxy-1aunqg2,Mathematics,Representation of data,True,pending,,"The mean of 4, 6, 8, 10 and x is 8. Find x.",12
-qr2tkb0-187u4z2,Mathematics,Measures of location,True,pending,,"Median of 2, 9, 4, 7, 5.",5
-q1ek6gfy-22m496,Mathematics,Measures of location,True,pending,,"The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.",8
-q6jh5u6-1fac9ne,Mathematics,Measures of location,True,pending,,"The mode of 2, 3, 3, 4, 4, 4, 5 is ___.",4
-q1xztuvf-7naqk1,Mathematics,Measures of location,True,calculated,"rule 1489, 8","Find the median of 3, 9, 5, 11, 7, 13.",8
-q1p9udme-29k7li,Mathematics,Measures of location,True,pending,,"Grouped classes 0-10, 10-20, 20-30 have frequencies 5, 9, 6. Estimate the median.",15.56
-qj6bbhk-hggrw,Mathematics,Measures of location,True,pending,,"In a histogram with unequal class widths, the height of each bar represents the ___.",frequency density
-q1xpt1qx-db6hdn,Mathematics,Measures of location,True,pending,,"Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 3 and 5. Estimate the mean.",18
-q1b6yqwv-znmtqd,Mathematics,Measures of location,True,pending,,An ogive represents 80 observations. At what cumulative frequency is the upper quartile read?,60
-qtugbx9-mgwz35,Mathematics,Measures of location,True,pending,,The lower and upper quartiles are 12 and 27. Find the interquartile range.,15
-q1dtudeg-caf7yu,Mathematics,Measures of location,True,pending,,"Classes 0–10, 10–20 and 20–30 have frequencies 4, 10 and 6. Estimate the mode for equal class widths.",16
-q1asrmq3-pgm0dh,Mathematics,Measures of location,True,pending,,"An ogive passes through (10,5) and (20,14). Estimate the data value at cumulative frequency 10 by linear interpolation.",15.56
-q15r44jr-1kgko7z,Mathematics,Measures of dispersion,True,pending,,"Range of 12, 5, 19, 8.",14
-q1egoja9-f5g71x,Mathematics,Measures of dispersion,True,pending,,"Variance of 1, 3, 5.",8/3
-q1qdqgpx-wum7jl,Mathematics,Measures of dispersion,True,pending,,Each value in a data set is multiplied by 3. The standard deviation is ___.,multiplied by 3
-qwsbx4y-7za62g,Mathematics,Measures of dispersion,True,pending,,"Find the range of 4, 9, 13, 21 and 16.",17
-q1h16q0b-15y9fsh,Mathematics,Measures of dispersion,True,pending,,"Find the population variance of 2, 4, 6 and 8.",5
-q12m1lwg-10o04uo,Mathematics,Measures of dispersion,True,pending,,"The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the population variance.",4
-q10s517z-1h9qf79,Mathematics,Measures of dispersion,True,pending,,"Find the mean deviation about the mean for 2, 4, 6 and 8.",2
-q1aqglvn-aasy09,Mathematics,Measures of dispersion,True,pending,,"For a frequency distribution, the population standard deviation is the square root of the ___.",population variance
-qluo53u-a85hoe,Mathematics,Measures of dispersion,True,pending,,"Values 2, 4 and 6 have frequencies 1, 2 and 1. Find the population variance.",2
-q1wwg40-o50yoo,Mathematics,Measures of dispersion,True,pending,,"For values 2, 4 and 6 with frequencies 1, 2 and 1, find the grouped mean deviation about the mean.",1
-qz5sbrm-1hpt80c,Mathematics,Measures of dispersion,True,pending,,"For values 2, 4 and 6 with frequencies 1, 2 and 1, find the population standard deviation.",√2
+q1u7h52l-xc39z,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a pie chart, a sector of 90° represents 30 pupils. The total number of pupils is ___.",120
+q7jea54-3lui7e,Mathematics,Representation of data,True,calculated,M19-O02.2,"Frequencies 6, 9, 15 give a pie sector for 9 of ___.",108°
+qhcm54-2anl54,Mathematics,Representation of data,True,calculated,M19-O02.3,A class has boundaries 10–20 and frequency 30. The frequency density is ___.,3
+q389x94-1n27mo,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has width 6 and frequency 24. Find its frequency density.,4
+ql7gru1-2mceyb,Mathematics,Representation of data,True,calculated,M19-O02.2,A 72° pie-chart sector represents a category in a group of 250. Find the frequency.,50
+q1nb75ao-10r3f7u,Mathematics,Representation of data,True,calculated,M19-O02.3,A histogram class has frequency 18 and width 6. Find its frequency density.,3
+q1mwdu4k-nroyog,Mathematics,Representation of data,True,Mathematics desk review,M19-O02.4,"Histogram classes 0–10, 10–20 and 20–40 have frequencies 12, 18 and 20. Which class has the greatest frequency?",20–40
+q8fohxy-1aunqg2,Mathematics,Representation of data,True,calculated,M20-O01.1,"The mean of 4, 6, 8, 10 and x is 8. Find x.",12
+qr2tkb0-187u4z2,Mathematics,Measures of location,True,calculated,M20-O01.2,"Median of 2, 9, 4, 7, 5.",5
+q1ek6gfy-22m496,Mathematics,Measures of location,True,calculated,M20-O01.1,"The mean of 4 numbers is 6. Three of them are 3, 5 and 8. The fourth is ___.",8
+q6jh5u6-1fac9ne,Mathematics,Measures of location,True,calculated,M20-O01.3,"The mode of 2, 3, 3, 4, 4, 4, 5 is ___.",4
+q1xztuvf-7naqk1,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 9, 5, 11, 7, 13.",8
+q1p9udme-29k7li,Mathematics,Measures of location,True,calculated,M20-O01.6,"Grouped classes 0-10, 10-20, 20-30 have frequencies 5, 9, 6. Estimate the median.",15.56
+qj6bbhk-hggrw,Mathematics,Measures of location,True,Mathematics desk review,M19-O02.3,"In a histogram with unequal class widths, the height of each bar represents the ___.",frequency density
+q1xpt1qx-db6hdn,Mathematics,Measures of location,True,calculated,M20-O01.5,"Grouped classes 0–10, 10–20 and 20–30 have frequencies 2, 3 and 5. Estimate the mean.",18
+q1b6yqwv-znmtqd,Mathematics,Measures of location,True,calculated,M20-O02.2,An ogive represents 80 observations. At what cumulative frequency is the upper quartile read?,60
+qtugbx9-mgwz35,Mathematics,Measures of location,True,calculated,M20-O02.2,The lower and upper quartiles are 12 and 27. Find the interquartile range.,15
+q1dtudeg-caf7yu,Mathematics,Measures of location,True,calculated,M20-O01.7,"Classes 0–10, 10–20 and 20–30 have frequencies 4, 10 and 6. Estimate the mode for equal class widths.",16
+q1asrmq3-pgm0dh,Mathematics,Measures of location,True,calculated,M20-O02.1,"An ogive passes through (10,5) and (20,14). Estimate the data value at cumulative frequency 10 by linear interpolation.",15.56
+q15r44jr-1kgko7z,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Range of 12, 5, 19, 8.",14
+q1egoja9-f5g71x,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Variance of 1, 3, 5.",8/3
+q1qdqgpx-wum7jl,Mathematics,Measures of dispersion,True,Mathematics desk review,M21-O01.5,Each value in a data set is multiplied by 3. The standard deviation is ___.,multiplied by 3
+qwsbx4y-7za62g,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 4, 9, 13, 21 and 16.",17
+q1h16q0b-15y9fsh,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the population variance of 2, 4, 6 and 8.",5
+q12m1lwg-10o04uo,Mathematics,Measures of dispersion,True,calculated,M21-O01.8,"The values 2, 4, 6, 8 have frequencies 1, 2, 3, 4 respectively. Find the population variance.",4
+q10s517z-1h9qf79,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation about the mean for 2, 4, 6 and 8.",2
+q1aqglvn-aasy09,Mathematics,Measures of dispersion,True,Mathematics desk review,M21-O01.9,"For a frequency distribution, the population standard deviation is the square root of the ___.",population variance
+qluo53u-a85hoe,Mathematics,Measures of dispersion,True,calculated,M21-O01.8,"Values 2, 4 and 6 have frequencies 1, 2 and 1. Find the population variance.",2
+q1wwg40-o50yoo,Mathematics,Measures of dispersion,True,calculated,M21-O01.7,"For values 2, 4 and 6 with frequencies 1, 2 and 1, find the grouped mean deviation about the mean.",1
+qz5sbrm-1hpt80c,Mathematics,Measures of dispersion,True,calculated,M21-O01.9,"For values 2, 4 and 6 with frequencies 1, 2 and 1, find the population standard deviation.",√2
 qd5w3wu-1mf736e,Mathematics,Permutation and combination,True,pending,,How many ways can 4 books be arranged on a shelf?,24
 q1pdjf53-1p5jcf5,Mathematics,Permutation and combination,True,calculated,"rule 1608, 15",Find 6C2.,15
 qxp7srw-16bcghu,Mathematics,Permutation and combination,True,pending,,Arrangements of the letters of LEVEL.,30
@@ -6024,22 +6024,22 @@ q1h81v3m-a482tw,Physics,Gas laws,True,pending,,"A gas occupies 500 cm³ at 27°C
 qgmgmtv-1y58i4f,Physics,Gas laws,True,pending,,"A gas at 27°C is heated at constant volume to 127°C. If its initial pressure is 90 kPa, the final pressure is ___.",120 kPa
 q110a7nz-qz44vp,Physics,Gas laws,True,pending,,"A gas occupies 450 cm³ at 27 °C. At constant pressure, find the temperature when its volume is 600 cm³.",127 °C
 q1l3xuql-18nctdv,Physics,Gas laws,True,pending,,A gas at 1.2 × 10⁵ Pa occupies 500 cm³. It is compressed to 300 cm³ at constant temperature. Find its final pressure.,2.0 × 10⁵ Pa
-q1y7vbik-igb6i0,Physics,Quantity of heat,True,pending,,Heat needed to raise 0.5 kg of water by 40 °C (c = 4200 J/kg K) is ___.,"84,000 J"
-q1h6b7wf-x4djvb,Physics,Quantity of heat,True,pending,,100 g of water at 80 °C is mixed with 100 g at 20 °C. The final temperature is ___.,50 °C
-qcq9jje-siu35q,Physics,Quantity of heat,True,pending,,"How much heat raises 0.5 kg of water by 10 K? (c=4,200 J kg⁻¹ K⁻¹)","21,000 J"
-q1xdvex-1pmg2fh,Physics,Quantity of heat,True,pending,,"A 0.2 kg metal at 100°C is placed in 0.3 kg water at 20°C. If the final temperature is 25°C and water c=4200 J kg⁻¹ K⁻¹, the metal's specific heat capacity is ___.",420 J kg⁻¹ K⁻¹
-q15xef6a-1d14obw,Physics,Quantity of heat,True,pending,,How much heat is needed to raise the temperature of 2 kg of water by 5 K? (c=4200 J kg⁻¹ K⁻¹),"42,000 J"
-q1s5pq3z-h2wq1n,Physics,Quantity of heat,True,pending,,"A 0.20 kg metal block receives 1,800 J and its temperature rises by 30 K. Find its specific heat capacity.",300 J kg⁻¹ K⁻¹
-q1t8g4kh-qs7p2l,Physics,Quantity of heat,True,pending,,A 500 W heater operates for 4 minutes. How much electrical energy does it supply?,"120,000 J"
-q18769m7-1u4btuf,Physics,Quantity of heat,True,pending,,"A 200 W heater warms 0.5 kg of water for 5 minutes. Assuming no heat loss and c=4,200 J kg⁻¹ K⁻¹, the temperature rise is approximately ___.",28.6 K
-q13cji72-19r3ej8,Physics,Quantity of heat,True,pending,,"A cooling body is at 80°C in surroundings at 20°C. According to Newton’s law of cooling, its initial rate of cooling is proportional to ___.",60°C
-q1lfvthn-10m350n,Physics,Change of state,True,pending,,The heat required to melt 0.2 kg of ice at 0 °C (l = 3.4 × 10⁵ J/kg) is ___.,6.8 × 10⁴ J
-q1bt97wi-z4uji,Physics,Change of state,True,pending,,"During boiling, the temperature of a pure liquid ___.",stays constant
-q1h6fyv7-wdba9r,Physics,Change of state,True,pending,,Calculate the heat needed to melt 0.2 kg of ice at 0°C. (Specific latent heat=3.34×10⁵ J/kg),"66,800 J"
-qy8fejk-1ozn9ni,Physics,Change of state,True,pending,,How much heat is required to melt 0.5 kg of ice at 0°C? (Specific latent heat of fusion = 3.36×10⁵ J/kg.),1.68×10⁵ J
-q1jvmhkr-1x1wvcj,Physics,Change of state,True,pending,,"During boiling at constant pressure, the temperature of a pure liquid ___.",remains constant while it changes state
-q17ehzd4-n7c31w,Physics,Change of state,True,pending,,How much energy is required to melt 0.25 kg of ice at 0 °C? Take Lf = 3.4 × 10⁵ J kg⁻¹.,8.5 × 10⁴ J
-q1pgmyla-1btjwak,Physics,Change of state,True,pending,,A 0.10 kg sample of water at 100 °C becomes steam at 100 °C. Take Lv = 2.26 × 10⁶ J kg⁻¹. Find the heat absorbed.,2.26 × 10⁵ J
+q1y7vbik-igb6i0,Physics,Quantity of heat,True,calculated,P17-O03.1,Heat needed to raise 0.5 kg of water by 40 °C (c = 4200 J/kg K) is ___.,"84,000 J"
+q1h6b7wf-x4djvb,Physics,Quantity of heat,True,calculated,P17-O02.1,100 g of water at 80 °C is mixed with 100 g at 20 °C. The final temperature is ___.,50 °C
+qcq9jje-siu35q,Physics,Quantity of heat,True,calculated,P17-O03.1,"How much heat raises 0.5 kg of water by 10 K? (c=4,200 J kg⁻¹ K⁻¹)","21,000 J"
+q1xdvex-1pmg2fh,Physics,Quantity of heat,True,calculated,P17-O02.1,"A 0.2 kg metal at 100°C is placed in 0.3 kg water at 20°C. If the final temperature is 25°C and water c=4200 J kg⁻¹ K⁻¹, the metal's specific heat capacity is ___.",420 J kg⁻¹ K⁻¹
+q15xef6a-1d14obw,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat is needed to raise the temperature of 2 kg of water by 5 K? (c=4200 J kg⁻¹ K⁻¹),"42,000 J"
+q1s5pq3z-h2wq1n,Physics,Quantity of heat,True,calculated,P17-O01.2,"A 0.20 kg metal block receives 1,800 J and its temperature rises by 30 K. Find its specific heat capacity.",300 J kg⁻¹ K⁻¹
+q1t8g4kh-qs7p2l,Physics,Quantity of heat,True,calculated,P17-O02.2,A 500 W heater operates for 4 minutes. How much electrical energy does it supply?,"120,000 J"
+q18769m7-1u4btuf,Physics,Quantity of heat,True,calculated,P17-O02.2,"A 200 W heater warms 0.5 kg of water for 5 minutes. Assuming no heat loss and c=4,200 J kg⁻¹ K⁻¹, the temperature rise is approximately ___.",28.6 K
+q13cji72-19r3ej8,Physics,Quantity of heat,True,calculated,P17-O02.3,"A cooling body is at 80°C in surroundings at 20°C. According to Newton’s law of cooling, its initial rate of cooling is proportional to ___.",60°C
+q1lfvthn-10m350n,Physics,Change of state,True,calculated,P18-O04.1,The heat required to melt 0.2 kg of ice at 0 °C (l = 3.4 × 10⁵ J/kg) is ___.,6.8 × 10⁴ J
+q1bt97wi-z4uji,Physics,Change of state,True,Physics desk review,P18-O02.2,"During boiling, the temperature of a pure liquid ___.",stays constant
+q1h6fyv7-wdba9r,Physics,Change of state,True,calculated,P18-O04.1,Calculate the heat needed to melt 0.2 kg of ice at 0°C. (Specific latent heat=3.34×10⁵ J/kg),"66,800 J"
+qy8fejk-1ozn9ni,Physics,Change of state,True,calculated,P18-O04.1,How much heat is required to melt 0.5 kg of ice at 0°C? (Specific latent heat of fusion = 3.36×10⁵ J/kg.),1.68×10⁵ J
+q1jvmhkr-1x1wvcj,Physics,Change of state,True,Physics desk review,P18-O02.2,"During boiling at constant pressure, the temperature of a pure liquid ___.",remains constant while it changes state
+q17ehzd4-n7c31w,Physics,Change of state,True,calculated,P18-O04.1,How much energy is required to melt 0.25 kg of ice at 0 °C? Take Lf = 3.4 × 10⁵ J kg⁻¹.,8.5 × 10⁴ J
+q1pgmyla-1btjwak,Physics,Change of state,True,calculated,P18-O04.2,A 0.10 kg sample of water at 100 °C becomes steam at 100 °C. Take Lv = 2.26 × 10⁶ J kg⁻¹. Find the heat absorbed.,2.26 × 10⁵ J
 q104mens-116h3hw,Physics,Vapours,True,pending,,An instrument for humidity is the ___.,hygrometer
 qhos57l-1f7n4ej,Physics,Vapours,True,pending,,Actual vapour pressure is 1.2 kPa and saturated vapour pressure is 1.5 kPa. Relative humidity is ___.,80%
 q1vklp60-vl11ps,Physics,Vapours,True,pending,,"At a given temperature, the saturated vapour pressure of a liquid is ___.",independent of the volume of liquid present
@@ -6311,24 +6311,24 @@ q1x9pt76-15go07c,Chemistry,Air,True,chemistry desk review,C05-O03.2,Which pollut
 q1id4pi9-1y2te57,Chemistry,Air,True,chemistry desk review,C05-O01.2,"Which component of clean, dry air has the greatest volume percentage?",Nitrogen
 qfi9kob-ncs5p,Chemistry,Air,True,chemistry desk review,C05-O02.2,Which method is used industrially to obtain oxygen and nitrogen from air?,fractional distillation of liquid air
 q15r0cxq-6upu78,Chemistry,Air,True,chemistry desk review,C05-O02.1,Why is carbon dioxide removed before air is liquefied for industrial separation?,It can freeze and block equipment
-q1lfomqc-js4gwy,Chemistry,Water,True,pending,,Temporary hardness of water can be removed by ___.,boiling
-q1r8cnnc-u6h2vw,Chemistry,Water,True,pending,,Potable water is water that is ___.,safe for drinking
-q1wv1t5f-yu1mbr,Chemistry,Water,True,pending,,Which process is commonly used to kill microorganisms during water treatment?,chlorination
-q13x0f55-5k3h7x,Chemistry,Water,True,pending,,Temporary hardness of water is mainly caused by dissolved:,calcium and magnesium hydrogencarbonates
-q9yz5gw-1iz76ha,Chemistry,Water,True,pending,,Which substance is commonly used to remove temporary hardness by boiling?,Boiling itself
-qn87ql0-10fh5yu,Chemistry,Water,True,pending,,A test for water using anhydrous copper(II) sulfate changes it from:,white to blue
+q1lfomqc-js4gwy,Chemistry,Water,True,Chemistry desk review,C06-O05.1,Temporary hardness of water can be removed by ___.,boiling
+q1r8cnnc-u6h2vw,Chemistry,Water,True,Chemistry desk review,C06-O06.1,Potable water is water that is ___.,safe for drinking
+q1wv1t5f-yu1mbr,Chemistry,Water,True,Chemistry desk review,C06-O06.1,Which process is commonly used to kill microorganisms during water treatment?,chlorination
+q13x0f55-5k3h7x,Chemistry,Water,True,Chemistry desk review,C06-O04.1,Temporary hardness of water is mainly caused by dissolved:,calcium and magnesium hydrogencarbonates
+q9yz5gw-1iz76ha,Chemistry,Water,True,Chemistry desk review,C06-O05.1,Which treatment can remove temporary hardness from water without adding a chemical?,Boiling itself
+qn87ql0-10fh5yu,Chemistry,Water,True,Chemistry desk review,C06-O08.1,A test for water using anhydrous copper(II) sulfate changes it from:,white to blue
 q1gozquj-16hrtmj,Chemistry,"Solubility, solutions and colloids",True,pending,,A solution contains 0.20 mol in 0.50 dm³. Its concentration is ___.,0.40 mol dm⁻³
 qehtfwg-7yvu7o,Chemistry,"Solubility, solutions and colloids",True,pending,,The scattering of light by colloidal particles is called the ___.,Tyndall effect
 q18o1la2-tazu5k,Chemistry,"Solubility, solutions and colloids",True,pending,,Milk is best classified as a/an ___.,emulsion colloid
 q1ofvggo-1a2liti,Chemistry,"Solubility, solutions and colloids",True,pending,,A solution contains 20 g of solute in 500 cm³. What is its concentration in g dm⁻³?,40
 q12q0er9-18g5opf,Chemistry,"Solubility, solutions and colloids",True,pending,,A saturated solution at a fixed temperature is one that:,contains the maximum dissolved solute in equilibrium with undissolved solute
 qdyrc74-qeppma,Chemistry,"Solubility, solutions and colloids",True,pending,,Which property helps distinguish a colloid from a true solution?,Colloids scatter a beam of light
-qqui22c-1ypslpg,Chemistry,Environmental pollution,True,pending,,Which pair of gases contributes significantly to acid rain formation?,SO₂ and nitrogen oxides
-q8kl5dr-mgloct,Chemistry,Environmental pollution,True,pending,,Which is a practical way to reduce water pollution from sewage?,treat sewage before discharge
-q18y8g3s-ncjou0,Chemistry,Environmental pollution,True,pending,,The enhanced greenhouse effect is associated with increased atmospheric ___.,greenhouse gases
-q1vwgyno-jvig8i,Chemistry,Environmental pollution,True,pending,,Which gas is a major contributor to acid rain?,Sulfur dioxide
-qph4tam-1wlf3eq,Chemistry,Environmental pollution,True,pending,,Which pollutant is most directly associated with eutrophication of lakes?,Excess nitrate and phosphate ions
-q96pym7-ybf1ur,Chemistry,Environmental pollution,True,pending,,Which practice most directly reduces carbon monoxide emissions from vehicles?,Proper engine tuning and complete combustion
+qqui22c-1ypslpg,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,Which pair of gases contributes significantly to acid rain formation?,SO₂ and nitrogen oxides
+q8kl5dr-mgloct,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O05.2,Which is a practical way to reduce water pollution from sewage?,treat sewage before discharge
+q18y8g3s-ncjou0,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,The enhanced greenhouse effect is associated with increased atmospheric ___.,greenhouse gases
+q1vwgyno-jvig8i,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.1,Which gas is a major contributor to acid rain?,Sulfur dioxide
+qph4tam-1wlf3eq,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O04.2,Which pollutant is most directly associated with eutrophication of lakes?,Excess nitrate and phosphate ions
+q96pym7-ybf1ur,Chemistry,Environmental pollution,True,Chemistry desk review,C08-O05.1,Which practice most directly reduces carbon monoxide emissions from vehicles?,Proper engine tuning and complete combustion
 q1afsm2e-ai9rqs,Chemistry,"Acids, bases and salts",True,pending,,"What is the pH of a 1.0 × 10⁻³ mol dm⁻³ strong monoprotic acid, assuming complete ionisation?",3
 qr4eno-1g6qsjw,Chemistry,"Acids, bases and salts",True,pending,,Which salt is formed when hydrochloric acid reacts completely with sodium hydroxide?,sodium chloride
 q1wd5m5r-urt1x5,Chemistry,"Acids, bases and salts",True,pending,,"In the reaction H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, the mole ratio acid:base is ___.",1:2
@@ -6466,6 +6466,47 @@ quqt6pe-1nyimsc,Chemistry,Air,True,"new, author checked",,A humid 200 cm³ air s
 q19w7kbg-1823dim,Chemistry,Air,True,"new, author checked",,Air drawn from a crowded closed classroom produces cloudiness in fresh limewater sooner than equal volumes of outdoor air at the same flow rate. Which explanation is most plausible?,Respiration raised carbon dioxide concentration
 qtoo0ou-1jjr168,Chemistry,Air,True,"new, author checked",,"At one atmosphere, liquid air is gently warmed after water and carbon dioxide removal. Why is the early vapour rich in nitrogen?",Nitrogen has the lowest boiling point of the three major gases
 q8946rh-u47s39,Chemistry,Air,True,"new, author checked",,A factory needs a feedstock for the Haber process and a gas giving an orange-red discharge. Which pair supplies them in order?,Nitrogen and neon
+q1pefdvj-175mkyx,English,Consonants and consonant clusters,True,"new, author checked",E03-O02.1,"In careful British pronunciation, which word ends with the voiced partner of the last sound of “rice”?",rise
+q8e4gh5-iwwg3j,English,Consonants and consonant clusters,True,"new, author checked",E03-O02.1,Which description fits the initial sound in “van”?,Voiced labiodental fricative
+qo0jxmq-1cdb304,English,Consonants and consonant clusters,True,"new, author checked",E03-O02.2,"In careful speech, which word begins with three consonant phonemes?",splash
+qvrh9aq-sbu3ig,English,Consonants and consonant clusters,True,"new, author checked",E03-O02.2,Which word ends with the cluster /mpt/ in careful British speech?,jumped
+qzwp889-15mxz3l,English,Consonants and consonant clusters,True,"new, author checked",E03-O02.2,How many consonant sounds follow the vowel in a careful full pronunciation of “texts”?,Four
+qu0kecf-12zqc17,Mathematics,Representation of data,True,"new, author checked",M19-O01.1,"A frequency table lists scores 0, 1, 2, 3 with counts 3, x, 8, 5. If 25 pupils took the test, how many scored at most 1?",12
+qfj7zuq-wj6scc,Mathematics,Representation of data,True,"new, author checked",M19-O02.4,"A histogram has widths 5, 10, 20 and corresponding densities 8, 6, 4. What fraction of the observations is in the widest class?",4/9
+q1t6frwr-kfo3lr,Mathematics,Representation of data,True,"new, author checked",M19-O02.1,A bar chart axis starts at 40. Two bars reach 50 and 60. What is the percentage increase from the first category to the second?,20%
+q1n426ez-rdwadb,Mathematics,Representation of data,True,"new, author checked",M19-O02.2,"A pie chart shows 120° for bus passengers. After 30 bus passengers leave, the remaining 60 bus passengers are redrawn on a new chart. What is their angle if nobody else leaves?",90°
+qxmnpfz-1yfxwhh,Mathematics,Measures of location,True,"new, author checked",M20-O01.3,"Which statement describes the modes of 2, 2, 3, 5, 5, 6?",Both 2 and 5 are modes
+q1u1rbfc-12guiyo,Mathematics,Measures of location,True,"new, author checked",M20-O02.3,"An ogive for 60 candidates is straight between (40, 36) and (60, 56). Estimate the 80th percentile.",52
+q13e514t-rkm9mf,Mathematics,Measures of location,True,"new, author checked",M20-O02.2,"A cumulative frequency graph for 120 observations passes through (12, 30), (18, 60) and (26, 90). Estimate the interquartile range.",14
+qvc0kcz-k84zd1,Mathematics,Measures of location,True,"new, author checked",M20-O01.5,"At a market, 3 bags have masses from 2 to below 4 kg and 5 from 4 to below 8 kg. Estimate the mean mass using midpoints.",4.875 kg
+qjtnu1w-fvs036,Mathematics,Measures of dispersion,True,"new, author checked",M21-O01.6,"A grouped table has occupied intervals 5 to below 10, 10 to below 15 and 15 to below 20. Using extreme class boundaries, estimate the range.",15
+q128rlh3-19hd0p3,Mathematics,Measures of dispersion,True,"new, author checked",M21-O01.7,"Using midpoints for intervals [0,2), [2,4), [4,6) with frequencies 1, 2, 1, estimate the mean absolute deviation about the mean.",1
+q1pxz8j7-zak0w9,Mathematics,Measures of dispersion,True,"new, author checked",M21-O01.8,"Using midpoints for intervals [0,2), [2,4), [4,6) with frequencies 1, 2, 1, estimate the population variance.",2
+qkvny1y-efgqk4,Mathematics,Measures of dispersion,True,"new, author checked",M21-O01.9,"Using midpoints for intervals [0,2), [2,4), [4,6) with frequencies 1, 2, 1, estimate the population standard deviation.",√2
+qw3ggls-190sejo,Mathematics,Measures of dispersion,True,"new, author checked",M21-O01.5,"For a population with standard deviation 4, each reading x is recalibrated to 10 − 3x. What is the new variance?",144
+q1bo6uaj-1e7v71b,Physics,Quantity of heat,True,"new, author checked",P17-O01.2,"A copper sample is cut into four equal parts. Compared with the original, what are the heat capacity C and specific heat capacity c of one part at the same temperature?",C is quartered and c is unchanged
+qjco8h8-pzwfta,Physics,Quantity of heat,True,"new, author checked",P17-O02.1,"In an insulated cup, a 0.20 kg block cools from 90 °C to 30 °C. The water and cup together have heat capacity 480 J/K and warm from 20 °C to 30 °C. Find the specific heat capacity of the block.",400 J kg⁻¹ K⁻¹
+qg838vq-4b4y8s,Physics,Quantity of heat,True,"new, author checked",P17-O02.2,"A graph of electrical energy supplied vertically against temperature rise horizontally has slope 950 J/K. The container has heat capacity 150 J/K. Find c for the 0.40 kg liquid, ignoring losses.",2000 J kg⁻¹ K⁻¹
+q1dfxuy2-1o0xfxk,Physics,Quantity of heat,True,"new, author checked",P17-O02.3,A sample in a 25 °C room cools at 0.60 K/min when at 40 °C. Under Newton’s cooling model what is its cooling rate at 30 °C?,0.20 K/min
+qbm3so2-797egc,Physics,Quantity of heat,True,"new, author checked",P17-O03.1,"A 250 W heater runs for 4 minutes. Only 70% of the energy heats a 0.50 kg water sample initially at 22 °C. With c = 4200 J kg⁻¹ K⁻¹, find its final temperature.",42 °C
+qdtt5ic-y0yzuo,Physics,Change of state,True,"new, author checked",P18-O01.1,At the same pressure 50 g and 150 g samples of pure ice melt at 0 °C. How do the larger sample’s specific latent heat L and total melting energy Q compare with those of the smaller?,L is unchanged and Q triples
+qwx56h0-187t7ti,Physics,Change of state,True,"new, author checked",P18-O01.2,Which process directly removes energy from the contents of a refrigerator?,Refrigerant evaporating in the inside coil
+q14eo6ld-1fuirj9,Physics,Change of state,True,"new, author checked",P18-O02.2,A wet cloth cools a flask of water below room temperature. Why is the effect weaker on a humid day?,More vapour in the air reduces net evaporation
+qz0tud4-k5mx8c,Physics,Change of state,True,"new, author checked",P18-O03.1,"Near atmospheric pressure, a small rise in pressure has which effect on ordinary ice melting and pure water boiling?",Melting temperature falls slightly and boiling temperature rises
+q1rlfj38-1hv5wxk,Physics,Change of state,True,"new, author checked",P18-O03.2,"Compared with pure water at the same pressure, how does a dilute solution of common salt behave?",Freezes lower and boils higher
+qmjg8cp-1ug9xzp,Physics,Change of state,True,"new, author checked",P18-O04.1,"A 400 W heater supplies energy for 170 s to 0.30 kg of ice already at 0 °C. If Lf = 340000 J/kg and losses are negligible, what remains at normal pressure?",0.10 kg of ice and 0.20 kg of water at 0 °C
+qclkyz5-4k1xkn,Chemistry,Water,True,"new, author checked",C06-O01.1,"At equal temperature and pressure, what volume of oxygen remains after 36 cm³ of hydrogen reacts completely with 25 cm³ of oxygen and the water condenses?",7 cm³
+q1bb330v-7oa01l,Chemistry,Water,True,"new, author checked",C06-O02.1,A shallow pond warms sharply. Which combination best explains why fish may struggle while submerged plants still use dissolved carbon dioxide in daylight?,Less oxygen dissolves and plants use CO₂ for photosynthesis
+q1qm4c89-n4kard,Chemistry,Water,True,"new, author checked",C06-O03.1,Equal volumes of two water samples are shaken with identical soap solution. P requires 3 drops for lasting lather and Q requires 14. What is the strongest conclusion?,Q has more ions that precipitate soap
+qqpw8a-jylpck,Chemistry,Water,True,"new, author checked",C06-O05.1,"A sample needs 16 drops of soap solution for lather. After boiling, cooling, filtering and restoring the original volume with distilled water it needs 7. Distilled water alone needs 2. What does this indicate?",Both types of hardness
+q1cqouap-1fqo27f,Chemistry,Water,True,"new, author checked",C06-O06.1,Why is alum added to cloudy raw water before settling in a conventional treatment works?,To form flocs that trap fine particles
+qna4rtx-16fbs71,Chemistry,Water,True,"new, author checked",C06-O07.1,A white powder becomes blue when water is added. Which change best describes anhydrous copper(II) sulphate in this test?,Hydration
+q7p6820-osd08a,Chemistry,Water,True,"new, author checked",C06-O08.1,"Which pair gives a useful desiccant that may form a solution in damp air and a washing salt that loses crystal water in dry air, respectively?",Anhydrous calcium chloride and washing soda
+qvservb-1d5d8hn,Chemistry,Environmental pollution,True,"new, author checked",C08-O01.1,A sampler draws air through a clean dry filter. Which pollutant is collected most directly as an increase in dry filter mass?,Suspended dust
+q1088btm-1yf3y46,Chemistry,Environmental pollution,True,"new, author checked",C08-O03.1,Water downstream of a food-processing plant has much less dissolved oxygen than water upstream. How can biodegradable waste cause this?,Aerobic decomposers use dissolved oxygen
+q1k9afzb-1ef6rvx,Chemistry,Environmental pollution,True,"new, author checked",C08-O04.2,"At noon a pond with dense algae has abundant oxygen, yet fish die before dawn. What best explains the change?",Respiration continues after photosynthesis stops
+q3hcs9l-1rnb0cb,Chemistry,Environmental pollution,True,"new, author checked",C08-O05.2,A leaking pipeline contaminates a farm beside a stream. Which response best limits further soil and water pollution?,"Isolate the leak, contain runoff and arrange specialist recovery"
+qitk7ia-xsqdiy,Chemistry,Environmental pollution,True,"new, author checked",C08-O05.1,A coal-fired plant releases SO₂ and fly ash. Which combination controls both pollutants before discharge?,A limestone scrubber and a particle collector
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
