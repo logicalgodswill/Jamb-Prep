@@ -1,6 +1,13 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
 from math_check import assess as stats, topics
 from physics_check import assess as thermal
+from variation_check import assess as sequences, topics as algebra
+from pressure_check import assess as fluids
+
+calculators={name:method for method,names in (
+    (stats,topics),(thermal,('Quantity of heat','Change of state')),
+    (sequences,algebra),(fluids,('Pressure','Liquids at rest'))
+) for name in names}
 
 def validate(data, pool, read, digest):
     rows=read('topic-review.csv')
@@ -15,8 +22,8 @@ def validate(data, pool, read, digest):
         assert q['topic']==r['Topic'] and q['subject']==r['Subject']
         assert r['Skill'] in skills and q['o'][q['a']]==r['Expected'],i
         if r['Method']=='authored':continue
-        if q['topic'] in topics or q['topic'] in ('Quantity of heat','Change of state'):
-            check=stats if q['topic'] in topics else thermal
+        check=calculators.get(q['topic'])
+        if check:
             assert check(positions[i],q)==[r['Skill'],r['Method'],r['Expected']],i
     accepted={r['Skill'].split('.')[0] for r in rows}
     assert {s for s in skills if s.split('.')[0] in accepted}=={r['Skill'] for r in rows}

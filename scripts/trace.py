@@ -155,7 +155,7 @@ for id,q in pool.items():
     if id in reviews:
         rec=reviews[id]
         detail=rec['Skill']
-        status={'desk':q['subject']+' desk review','calculated':'calculated','authored':'new, author checked'}[rec['Method']]
+        status={'desk':('English' if q['subject']=='English' else q['subject'].lower())+' desk review','calculated':'calculated','authored':'new, author checked'}[rec['Method']]
     if id in reviewed:assert status not in ('pending','new, author checked') and id in bank,id
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644

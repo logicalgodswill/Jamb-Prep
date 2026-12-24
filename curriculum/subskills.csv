@@ -86,16 +86,17 @@ E02-O04.10,E02-O04,2,E02-C06,2,question tags,review pending
 E02-O04.11,E02-O04,2,E02-C07,2,punctuation,local rubric met
 E02-O05.1,E02-O05,2,E02-C04,2,preserve meaning in paraphrase,review pending
 E02-O05.2,E02-O05,2,E02-C08,2,interpret implied sentence meaning,review pending
-E03-O01.1,E03-O01,2,E03-C02 E03-C03,2,monophthongs,review pending
-E03-O01.2,E03-O01,2,E03-C02 E03-C03,2,diphthongs,review pending
-E03-O01.3,E03-O01,2,E03-C02 E03-C03,2,triphthongs,review pending
+E03-O01.1,E03-O01,2,E03-C02 E03-C03,2,compare steady vowel qualities,local rubric met
+E03-O01.2,E03-O01,2,E03-C02 E03-C03,2,identify diphthong glides,local rubric met
+E03-O01.3,E03-O01,2,E03-C02 E03-C03,2,analyse three-quality glides,local rubric met
 E03-O02.1,E03-O02,2,E03-C04,2,contrast consonants,local rubric met
 E03-O02.2,E03-O02,2,E03-C04,2,recognise consonant clusters,local rubric met
-E03-O03.1,E03-O03,2,E03-C05,2,identify rhyme,review pending
-E03-O03.2,E03-O03,2,E03-C05,2,distinguish homophones,review pending
-E03-O03.3,E03-O03,2,E03-C06,2,monosyllabic stress,review pending
-E03-O03.4,E03-O03,2,E03-C06,2,polysyllabic stress,review pending
-E03-O03.5,E03-O03,2,E03-C07 E03-C08,2,contrastive emphasis in connected speech,review pending
+E03-O03.1,E03-O03,2,E03-C05,2,match rhymes,local rubric met
+E03-O03.2,E03-O03,2,E03-C05,2,match homophones,local rubric met
+E03-O03.3,E03-O03,2,E03-C06,2,monosyllables in context,local rubric met
+E03-O03.4,E03-O03,2,E03-C06,2,locate primary stress,local rubric met
+E03-O03.5,E03-O03,2,E03-C07 E03-C08,2,contrastive stress,local rubric met
+E03-O03.6,E03-O03,2,E03-C07 E03-C08,2,recognise connected speech changes,local rubric met
 M19-O01.1,M19-O01,5,M19-C02,5,interpret frequencies and missing totals,local rubric met
 M19-O01.2,M19-O01,5,M19-C02,5,accumulate counts,local rubric met
 M19-O01.3,M19-O01,5,M19-C02,5,find class midpoint,local rubric met
@@ -155,3 +156,59 @@ C08-O04.1,C08-O04,4,C08-C03,4,air pollution effects,local rubric met
 C08-O04.2,C08-O04,4,C08-C04 C08-C05 C08-C06,4,"sewage, nutrients and petroleum effects",local rubric met
 C08-O05.1,C08-O05,4,C08-C03,4,reduce emissions,local rubric met
 C08-O05.2,C08-O05,4,C08-C04 C08-C05 C08-C06,4,control water and soil contamination,local rubric met
+M06-O01.1,M06-O01,3,M06-C02,3,linear proportionality,local rubric met
+M06-O01.2,M06-O01,3,M06-C02,3,power and root laws,local rubric met
+M06-O01.3,M06-O01,3,M06-C03,3,inverse proportionality,local rubric met
+M06-O01.4,M06-O01,3,M06-C04,3,joint and combined variation,local rubric met
+M06-O01.5,M06-O01,3,M06-C05,3,partial variation with an intercept,local rubric met
+M06-O02.1,M06-O02,3,M06-C06,3,percentage growth,local rubric met
+M06-O02.2,M06-O02,3,M06-C06,3,percentage decrease,local rubric met
+M06-O02.3,M06-O02,3,M06-C06,3,combine percentage factors,local rubric met
+M08-O01.1,M08-O01,3,M08-C02,3,arithmetic term,local rubric met
+M08-O01.2,M08-O01,3,M08-C02,3,recover common difference,local rubric met
+M08-O01.3,M08-O01,3,M08-C02,3,geometric term,local rubric met
+M08-O01.4,M08-O01,3,M08-C02,3,recover geometric ratio or first term,local rubric met
+M08-O01.5,M08-O01,3,M08-C02,3,extract a term from partial sums,local rubric met
+M08-O02.1,M08-O02,3,M08-C03,3,finite arithmetic sum,local rubric met
+M08-O02.2,M08-O02,3,M08-C03,3,finite geometric sum,local rubric met
+M08-O03.1,M08-O03,3,M08-C03,3,sum of a convergent geometric series,local rubric met
+M08-O03.2,M08-O03,3,M08-C03,3,decide convergence and handle negative ratios,local rubric met
+P12-O01.1,P12-O01,7,P12-C03 P12-C04,7,atmospheric pressure and its SI unit,local rubric met
+P12-O01.2,P12-O01,7,P12-C04,7,"relate force, area and pressure",local rubric met
+P12-O02.1,P12-O02,7,P12-C05 P12-C06,7,mercury and aneroid barometers,local rubric met
+P12-O02.2,P12-O02,7,P12-C06,7,interpret a manometer,local rubric met
+P12-O03.1,P12-O03,7,P12-C07,7,air column and altitude,local rubric met
+P12-O04.1,P12-O04,7,P12-C08,7,infer altitude from a calibration,local rubric met
+P12-O05.1,P12-O05,7,P12-C09 P12-C10,7,liquid head and density,local rubric met
+P12-O06.1,P12-O06,7,P12-C11,7,equal pressure changes and hydraulic advantage,local rubric met
+P12-O07.1,P12-O07,7,P12-C12,7,absolute versus gauge pressure,local rubric met
+P12-O07.2,P12-O07,7,P12-C12,7,compare pressure at equal depths,local rubric met
+P13-O01.1,P13-O01,7,P13-C03,7,distinguish relative density from density,local rubric met
+P13-O01.2,P13-O01,7,P13-C02,7,determine solid density,local rubric met
+P13-O01.3,P13-O01,7,P13-C02,7,determine liquid density,local rubric met
+P13-O02.1,P13-O02,7,P13-C04,7,apparent loss of weight,local rubric met
+P13-O02.2,P13-O02,7,P13-C04 P13-C05,7,weight of displaced liquid,local rubric met
+P13-O03.1,P13-O03,7,P13-C05,7,fraction submerged,local rubric met
+P13-O03.2,P13-O03,7,P13-C05,7,ship displacement,local rubric met
+P13-O03.3,P13-O03,7,P13-C05,7,interpret a hydrometer,local rubric met
+C01-O01.1,C01-O01,1,C01-C02,1,evidence and limits of purity tests,local rubric met
+C01-O02.1,C01-O02,1,C01-C03,1,interpret melting intervals,local rubric met
+C01-O02.2,C01-O02,1,C01-C03,1,boiling points at controlled pressure,local rubric met
+C01-O03.1,C01-O03,1,C01-C04,1,element versus compound versus mixture,local rubric met
+C01-O04.1,C01-O04,1,C01-C05,1,physical and chemical changes,local rubric met
+C01-O05.1,C01-O05,1,C01-C06,1,identify contrasting physical properties,local rubric met
+C01-O06.1,C01-O06,1,C01-C06 C01-C07,1,filtration and decantation,local rubric met
+C01-O06.2,C01-O06,1,C01-C06,1,evaporation and crystallisation,local rubric met
+C01-O06.3,C01-O06,1,C01-C06,1,distillation and fractions,local rubric met
+C01-O06.4,C01-O06,1,C01-C06,1,magnetic separation and sublimation,local rubric met
+C01-O06.5,C01-O06,1,C01-C06,1,paper and column chromatography,local rubric met
+C01-O06.6,C01-O06,1,C01-C06,1,separate by fractional crystallisation,local rubric met
+C01-O07.1,C01-O07,1,C01-C06 C01-C07,1,select a sequence for practical recovery,local rubric met
+C18-O01.1,C18-O01,12,C18-C01,12,identify industries by products and process,local rubric met
+C18-O02.1,C18-O02,12,C18-C01,12,match feedstocks to products,local rubric met
+C18-O02.2,C18-O02,12,C18-C01,12,distinguish raw materials from catalysts,local rubric met
+C18-O03.1,C18-O03,12,C18-C01,12,distinguish bulk from fine production,local rubric met
+C18-O04.1,C18-O04,12,C18-C01,12,link products to social needs,local rubric met
+C18-O04.2,C18-O04,12,C18-C01,12,assess location and environmental constraints,local rubric met
+C18-O05.1,C18-O05,12,C18-C01,12,distinguish biological from conventional processes,local rubric met
+C18-O05.2,C18-O05,12,C18-C01,12,apply fermentation principles,local rubric met

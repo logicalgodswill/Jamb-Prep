@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Further topic review after 71c980e
+
+Local acceptance covers 23 topics cumulatively, including all five Oral Forms lesson topics, Variation, Progressions, Pressure, Liquids at rest, Separation and Chemistry and industry. The matrix records 74/594 local full statements and 176/213 defined skills. The previous eight-topic milestone passed hosted run 51471459134. A total of 1,338 older records are available in Reviewed practice across 151 topic-skill groups. The full simulation continues to include provisional questions.
+
+An upgrade regression exposed that prompt equality alone rejected intentional wording fixes. The new test requires the same ordered 180 slots, and any changed wording must match a recorded old and new pair. All seven historical refs from 34d113e through 71c980e and the interrupted install test passed. No deployment requested. Next work starts with contextual synonyms and antonyms.
+
+
 ## Phase 3 · recovered batch from 0617f27
 
 Eight topics passed local tests. Consonants, three statistics topics, two thermal physics topics, Water and Environmental pollution bring the local total to 13. The printed statement count meeting the local rubric is 45/594. See the subject batch notes and topic-review.csv for 465 reviewed older items and 41 new applications. Reviewed practice includes 775 previously checked keys in 13 topics. No mock is certified.

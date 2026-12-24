@@ -1,4 +1,32 @@
 {
+  "689": [
+    "y varies inversely as x. y = 6 when x = 4. Find y when x = 4.",
+    "y varies inversely as x. y = 3 when x = 8. Find y when x = 4."
+  ],
+  "773": [
+    "The 3rd term of a G.P. is 36 and the 5th term is 324. Find the common ratio.",
+    "The 3rd term of a G.P. is 36 and the 5th term is 324. Find the positive common ratio."
+  ],
+  "779": [
+    "The 2nd term of a G.P. is 12 and the 4th term is 108. Find the common ratio.",
+    "The 2nd term of a G.P. is 12 and the 4th term is 108. Find the positive common ratio."
+  ],
+  "785": [
+    "The 3rd term of a G.P. is 45 and the 5th term is 405. Find the common ratio.",
+    "The 3rd term of a G.P. is 45 and the 5th term is 405. Find the positive common ratio."
+  ],
+  "792": [
+    "The 3rd term of a G.P. is 12 and the 5th term is 48. Find the common ratio.",
+    "The 3rd term of a G.P. is 12 and the 5th term is 48. Find the positive common ratio."
+  ],
+  "805": [
+    "The 3rd term of a G.P. is 27 and the 5th term is 243. Find the common ratio.",
+    "The 3rd term of a G.P. is 27 and the 5th term is 243. Find the positive common ratio."
+  ],
+  "812": [
+    "The 2nd term of a G.P. is 4 and the 4th term is 16. Find the common ratio.",
+    "The 2nd term of a G.P. is 4 and the 4th term is 16. Find the positive common ratio."
+  ],
   "1491": [
     "Find the mode of 12, 14, 12, 14, 14, 12, 11.",
     "Find the mode of 12, 14, 12, 14, 11, 12, 11."
@@ -26,6 +54,26 @@
   "1540": [
     "Find the mode of 2, 2, 5, 3, 2, 5, 3.",
     "Find the mode of 2, 1, 5, 3, 3, 5, 3."
+  ],
+  "3901": [
+    "The best method of separating common salt from salt solution is ___.",
+    "Which method recovers salt crystals from brine without collecting the solvent?"
+  ],
+  "3902": [
+    "The best method of separating ethanol and water is ___.",
+    "Which listed method enriches ethanol from its aqueous solution by repeated vaporisation and condensation?"
+  ],
+  "3913": [
+    "A pure substance is identified by ___.",
+    "At a stated pressure, which observation supports purity of a typical crystalline or liquid sample?"
+  ],
+  "3917": [
+    "Chromatography separates the components of a mixture because they differ in ___.",
+    "Paper chromatography separates dissolved dyes because they differ in ___."
+  ],
+  "3918": [
+    "In fractional distillation, the component with the lowest boiling point ___.",
+    "In ordinary fractional distillation of an ideal binary mixture, the more volatile component preferentially ___."
   ],
   "4246": [
     "Sodium hydroxide pellets is ___ when exposed to air.",
@@ -63,12 +111,296 @@
     "The major effect of chlorofluorocarbons on the environment is ___.",
     "Which effect follows directly from chlorine radicals released by CFCs reacting with stratospheric ozone?"
   ],
+  "4879": [
+    "The raw materials for the manufacture of glass are ___.",
+    "The usual feedstocks for soda-lime glass are ___."
+  ],
+  "4882": [
+    "The raw materials for the manufacture of margarine are ___.",
+    "Which pair is used to harden oil by hydrogenation in traditional margarine production?"
+  ],
+  "4890": [
+    "Antibiotics are produced by ___.",
+    "Penicillin is obtained industrially through ___."
+  ],
+  "5236": [
+    "Choose the word that has the same vowel sound as “seat”.",
+    "In careful British speech, which word has the same stressed vowel as “seat”?"
+  ],
+  "5237": [
+    "Choose the word that has the same vowel sound as “field”.",
+    "In careful British speech, which word has the same stressed vowel as “field”?"
+  ],
+  "5238": [
+    "Choose the word that has the same vowel sound as “key”.",
+    "In careful British speech, which word has the same stressed vowel as “key”?"
+  ],
+  "5239": [
+    "Choose the word that has the same vowel sound as “people”.",
+    "In careful British speech, which word has the same stressed vowel as “people”?"
+  ],
+  "5240": [
+    "Choose the word that has the same vowel sound as “receive”.",
+    "In careful British speech, which word has the same stressed vowel as “receive”?"
+  ],
+  "5241": [
+    "Choose the word that has the same vowel sound as “machine”.",
+    "In careful British speech, which word has the same stressed vowel as “machine”?"
+  ],
+  "5242": [
+    "Choose the word that has the same vowel sound as “believe”.",
+    "In careful British speech, which word has the same stressed vowel as “believe”?"
+  ],
+  "5243": [
+    "Choose the word that has the same vowel sound as “sit”.",
+    "In careful British speech, which word has the same stressed vowel as “sit”?"
+  ],
+  "5244": [
+    "Choose the word that has the same vowel sound as “build”.",
+    "In careful British speech, which word has the same stressed vowel as “build”?"
+  ],
+  "5245": [
+    "Choose the word that has the same vowel sound as “women”.",
+    "In careful British speech, which word has the same stressed vowel as “women”?"
+  ],
+  "5246": [
+    "Choose the word that has the same vowel sound as “myth”.",
+    "In careful British speech, which word has the same stressed vowel as “myth”?"
+  ],
+  "5247": [
+    "Choose the word that has the same vowel sound as “busy”.",
+    "In careful British speech, which word has the same stressed vowel as “busy”?"
+  ],
+  "5248": [
+    "Choose the word that has the same vowel sound as “English”.",
+    "In careful British speech, which word has the same stressed vowel as “English”?"
+  ],
+  "5249": [
+    "Choose the word that has the same vowel sound as “bed”.",
+    "In careful British speech, which word has the same stressed vowel as “bed”?"
+  ],
+  "5250": [
+    "Choose the word that has the same vowel sound as “head”.",
+    "In careful British speech, which word has the same stressed vowel as “head”?"
+  ],
+  "5251": [
+    "Choose the word that has the same vowel sound as “said”.",
+    "In careful British speech, which word has the same stressed vowel as “said”?"
+  ],
+  "5252": [
+    "Choose the word that has the same vowel sound as “friend”.",
+    "In careful British speech, which word has the same stressed vowel as “friend”?"
+  ],
+  "5253": [
+    "Choose the word that has the same vowel sound as “bury”.",
+    "In careful British speech, which word has the same stressed vowel as “bury”?"
+  ],
+  "5254": [
+    "Choose the word that has the same vowel sound as “any”.",
+    "In careful British speech, which word has the same stressed vowel as “any”?"
+  ],
+  "5255": [
+    "Choose the word that has the same vowel sound as “cat”.",
+    "In careful British speech, which word has the same stressed vowel as “cat”?"
+  ],
+  "5256": [
+    "Choose the word that has the same vowel sound as “hand”.",
+    "In careful British speech, which word has the same stressed vowel as “hand”?"
+  ],
+  "5257": [
+    "Choose the word that has the same vowel sound as “black”.",
+    "In careful British speech, which word has the same stressed vowel as “black”?"
+  ],
+  "5258": [
+    "Choose the word that has the same vowel sound as “bad”.",
+    "In careful British speech, which word has the same stressed vowel as “bad”?"
+  ],
+  "5259": [
+    "Choose the word that has the same vowel sound as “apple”.",
+    "In careful British speech, which word has the same stressed vowel as “apple”?"
+  ],
+  "5260": [
+    "Choose the word that has the same vowel sound as “plaid”.",
+    "In careful British speech, which word has the same stressed vowel as “plaid”?"
+  ],
+  "5261": [
+    "Choose the word that has the same vowel sound as “car”.",
+    "In careful British speech, which word has the same stressed vowel as “car”?"
+  ],
+  "5262": [
+    "Choose the word that has the same vowel sound as “calm”.",
+    "In careful British speech, which word has the same stressed vowel as “calm”?"
+  ],
+  "5263": [
+    "Choose the word that has the same vowel sound as “heart”.",
+    "In careful British speech, which word has the same stressed vowel as “heart”?"
+  ],
+  "5264": [
+    "Choose the word that has the same vowel sound as “father”.",
+    "In careful British speech, which word has the same stressed vowel as “father”?"
+  ],
+  "5265": [
+    "Choose the word that has the same vowel sound as “palm”.",
+    "In careful British speech, which word has the same stressed vowel as “palm”?"
+  ],
+  "5266": [
+    "Choose the word that has the same vowel sound as “half”.",
+    "In careful British speech, which word has the same stressed vowel as “half”?"
+  ],
+  "5267": [
+    "Choose the word that has the same vowel sound as “hot”.",
+    "In careful British speech, which word has the same stressed vowel as “hot”?"
+  ],
+  "5268": [
+    "Choose the word that has the same vowel sound as “cough”.",
+    "In careful British speech, which word has the same stressed vowel as “cough”?"
+  ],
+  "5269": [
+    "Choose the word that has the same vowel sound as “watch”.",
+    "In careful British speech, which word has the same stressed vowel as “watch”?"
+  ],
+  "5270": [
+    "Choose the word that has the same vowel sound as “knowledge”.",
+    "In careful British speech, which word has the same stressed vowel as “knowledge”?"
+  ],
+  "5271": [
+    "Choose the word that has the same vowel sound as “because”.",
+    "In careful British speech, which word has the same stressed vowel as “lot”?"
+  ],
+  "5272": [
+    "Choose the word that has the same vowel sound as “what”.",
+    "In careful British speech, which word has the same stressed vowel as “what”?"
+  ],
+  "5273": [
+    "Choose the word that has the same vowel sound as “saw”.",
+    "In careful British speech, which word has the same stressed vowel as “saw”?"
+  ],
+  "5274": [
+    "Choose the word that has the same vowel sound as “door”.",
+    "In careful British speech, which word has the same stressed vowel as “door”?"
+  ],
+  "5275": [
+    "Choose the word that has the same vowel sound as “caught”.",
+    "In careful British speech, which word has the same stressed vowel as “caught”?"
+  ],
+  "5276": [
+    "Choose the word that has the same vowel sound as “floor”.",
+    "In careful British speech, which word has the same stressed vowel as “floor”?"
+  ],
+  "5277": [
+    "Choose the word that has the same vowel sound as “ought”.",
+    "In careful British speech, which word has the same stressed vowel as “ought”?"
+  ],
+  "5278": [
+    "Choose the word that has the same vowel sound as “born”.",
+    "In careful British speech, which word has the same stressed vowel as “born”?"
+  ],
+  "5279": [
+    "Choose the word that has the same vowel sound as “talk”.",
+    "In careful British speech, which word has the same stressed vowel as “talk”?"
+  ],
+  "5280": [
+    "Choose the word that has the same vowel sound as “board”.",
+    "In careful British speech, which word has the same stressed vowel as “board”?"
+  ],
+  "5281": [
+    "Choose the word that has the same vowel sound as “put”.",
+    "In careful British speech, which word has the same stressed vowel as “put”?"
+  ],
+  "5282": [
+    "Choose the word that has the same vowel sound as “could”.",
+    "In careful British speech, which word has the same stressed vowel as “could”?"
+  ],
+  "5283": [
+    "Choose the word that has the same vowel sound as “wolf”.",
+    "In careful British speech, which word has the same stressed vowel as “wolf”?"
+  ],
+  "5284": [
+    "Choose the word that has the same vowel sound as “woman”.",
+    "In careful British speech, which word has the same stressed vowel as “woman”?"
+  ],
+  "5285": [
+    "Choose the word that has the same vowel sound as “full”.",
+    "In careful British speech, which word has the same stressed vowel as “full”?"
+  ],
+  "5286": [
+    "Choose the word that has the same vowel sound as “good”.",
+    "In careful British speech, which word has the same stressed vowel as “good”?"
+  ],
+  "5287": [
+    "Choose the word that has the same vowel sound as “moon”.",
+    "In careful British speech, which word has the same stressed vowel as “moon”?"
+  ],
+  "5288": [
+    "Choose the word that has the same vowel sound as “blue”.",
+    "In careful British speech, which word has the same stressed vowel as “blue”?"
+  ],
+  "5289": [
+    "Choose the word that has the same vowel sound as “rule”.",
+    "In careful British speech, which word has the same stressed vowel as “rule”?"
+  ],
+  "5290": [
+    "Choose the word that has the same vowel sound as “fruit”.",
+    "In careful British speech, which word has the same stressed vowel as “fruit”?"
+  ],
+  "5291": [
+    "Choose the word that has the same vowel sound as “group”.",
+    "In careful British speech, which word has the same stressed vowel as “group”?"
+  ],
+  "5292": [
+    "Choose the word that has the same vowel sound as “through”.",
+    "In careful British speech, which word has the same stressed vowel as “through”?"
+  ],
+  "5293": [
+    "Choose the word that has the same vowel sound as “shoe”.",
+    "In careful British speech, which word has the same stressed vowel as “shoe”?"
+  ],
+  "5294": [
+    "Choose the word that has the same vowel sound as “cut”.",
+    "In careful British speech, which word has the same stressed vowel as “cut”?"
+  ],
+  "5295": [
+    "Choose the word that has the same vowel sound as “love”.",
+    "In careful British speech, which word has the same stressed vowel as “love”?"
+  ],
   "5322": [
     "Choose the word that begins with the same consonant sound as “school”.",
     "Choose the word that begins with the same consonant sound as “kite”."
   ],
+  "5436": [
+    "Which of the following words has its main stress on the fifth syllable?",
+    "Which of the following words has its main stress on the fourth syllable?"
+  ],
+  "5586": [
+    "Which syllable is normally stressed in the noun “PHOtograph”?",
+    "Which syllable is normally stressed in the noun “photograph”?"
+  ],
+  "5587": [
+    "Which syllable carries primary stress in the noun “PHOtography”?",
+    "Which syllable carries primary stress in the noun “photography”?"
+  ],
   "6323": [
     "Which substance is commonly used to remove temporary hardness by boiling?",
     "Which treatment can remove temporary hardness from water without adding a chemical?"
+  ],
+  "1072": [
+    "The locus of points equidistant from the two arms of an angle is ___.",
+    "The locus of points equidistant from two infinite straight lines crossing at 60° is ___."
+  ],
+  "5576": [
+    "Choose the sentence with correct apostrophe use.",
+    "Which sentence correctly uses an apostrophe to show that the screen belongs to one phone?"
+  ],
+  "4226": [
+    "Which gas is used for filling electric bulbs?",
+    "Which gas is used for filling tungsten filament lamps as the main noble gas in a common mixture with nitrogen?"
+  ],
+  "4229": [
+    "Which gas is used for an inert atmosphere in welding?",
+    "Which gas is used for shielding a weld when the inert gas must be denser than air?"
+  ],
+  "4230": [
+    "Which gas is used for liquid refrigerant in cryogenics?",
+    "Which gas is used for a cryogenic bath boiling near 77 K at atmospheric pressure?"
   ]
 }

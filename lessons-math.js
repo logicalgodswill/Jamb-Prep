@@ -182,18 +182,20 @@ L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomia
  ['For f(x)=x³−3x, what is the y-coordinate of its local minimum?',['−2','2','0','−3'],0,'f′(x)=3x²−3=0 at x=1 for the local minimum; f(1)=1−3=−2.']]),
 
 L('Variation','Variation',[
- ['Direct and inverse','y ∝ x means y = kx (y increases with x). y ∝ 1/x means y = k/x, so xy is constant. y ∝ xⁿ means y = kxⁿ. Always find k first from the given values.'],
- ['Joint and partial','Joint: y varies as x and z, y = kxz; or y ∝ x/z, y = kx/z. Partial: y is partly constant and partly varies, y = a + bx² or y = ax + b/x. Two sets of values are needed to find two constants.'],
+ ['Direct and inverse','y ∝ x means y = kx (constant ratio y/x for x ≠ 0). y ∝ 1/x means y = k/x, so xy is constant. y ∝ xⁿ means y = kxⁿ. Find k from one observation or use ratios so that k cancels.'],
+ ['Joint and partial','Joint variation uses a product, as in y = kxz. If y varies directly as x and inversely as z, use y = kx/z. Partial variation adds two contributions. For a fixed charge plus a variable charge, use y = a + bx or y = a + bx² as specified. The law y = ax + b/x instead adds direct and inverse terms. Two independent observations determine both constants.'],
+ ['Read a variation graph','For x positive, compare the ratios. On y = 2x they all equal 2. On y = 2x + 2 the slope stays the same but y/x changes. The vertical intercept reveals a fixed contribution.<svg viewBox="0 0 310 158" width="100%" role="img" aria-label="Two parallel lines. The solid direct variation graph passes through zero. The dashed graph crosses the vertical axis at two."><g stroke="currentColor" fill="none"><path d="M32 6V134H302 M32 134L152 38" stroke-width="2"/><path d="M32 110L152 14" stroke-width="2" stroke-dasharray="6 4"/></g><g fill="currentColor" font-size="13"><text x="13" y="14">y</text><text x="17" y="114">2</text><text x="17" y="143">0</text><text x="290" y="151">x</text><text x="159" y="18">y = 2x + 2</text><text x="159" y="44">y = 2x</text></g></svg>For inverse variation y = k/x, the graph against x is curved for k ≠ 0. Plotting against 1/x produces a straight line through the origin when extended.'],
+ ['Combine changes','For y = kx²/z, suppose x rises 10% and z rises 25%. Divide the new law by the old. The factor for y is 1.1²/1.25 = 0.968. Despite the increase in x, y falls by 3.2%. The comparison uses the old value as the denominator.'],
  ['Worked partial variation','Suppose y=a+bx². When x=1, y=7; when x=2, y=16. Then a+b=7 and a+4b=16. Subtracting gives 3b=9, so b=3 and a=4. The law is y=4+3x². When x=3, y=4+27=31.'],
  ['Percentage increase and decrease','A percentage decrease of p% changes x to (1−p/100)x. If y∝x² and x falls by 10%, y is multiplied by 0.9²=0.81, so y decreases by 19%, not 20%. If y∝1/x² and x falls by 10%, y is multiplied by 1/0.9²≈1.2346, an increase of about 23.46%.'],
  ['Method','1) Write the relation with k. 2) Substitute the first values to find k. 3) Write the full law. 4) Substitute the new value.']
 ],'y ∝ x² and y = 20 when x = 2, so k = 5. When x = 3, y = 5 × 9 = 45.',[
  ['y varies inversely as x. y = 4 when x = 6. Find y when x = 3.',['8','2','12','24'],0,'xy = 24 so y = 24/3 = 8.'],
  ['y varies as √x and y = 6 when x = 4. Find y when x = 9.',['9','6','12','18'],0,'k = 6/2 = 3; y = 3 × 3 = 9.'],
- ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'1.1² = 1.21.'],
- ["y varies directly as x and inversely as z. If y=12 at x=4,z=2, find y at x=10,z=5.",["12","15","6","24"],0,"y=kx/z; k=6, so y=6×10/5=12."],
- ["y varies as x³ and y=16 when x=2. Find y when x=3.",["54","27","36","24"],0,"k=16/8=2; y=2×27=54."],
- ["y varies directly as x² and inversely as z. If y=12 when x=2,z=2, find y when x=3,z=3.",["18","27","12","9"],0,"y=kx²/z; 12=4k/2 gives k=6; y=6×9/3=18."],
+ ['If y ∝ x², x increases by 10%. y increases by ___.',['21%','20%','10%','11%'],0,'A 10% increase gives a factor 1.10. Square this to get 1.21, meaning a 21% increase.'],
+ ["y varies directly as x and inversely as z. If y=12 at x=4,z=2, find y at x=10,z=5.",["12","15","6","24"],0,"The ratio x/z stays at 2, so y is unchanged at 12. Both inputs increased by the same factor."],
+ ["y varies as x³ and y=16 when x=2. Find y when x=3.",["54","27","36","24"],0,"Divide by the cube of the original input to get k = 16/8 = 2. Hence the new value is 2 × 27 = 54."],
+ ["y varies directly as x² and inversely as z. If y=12 when x=2,z=2, find y when x=3,z=3.",["18","27","12","9"],0,"Divide the squared input by z. Initially x²/z = 2, so k = 12/2 = 6. The new ratio is 9/3 = 3, giving y = 18."],
  ["y=a+bx². If y=7 when x=1 and y=16 when x=2, find y when x=3.",["31","27","34","19"],0,"a+b=7 and a+4b=16, so b=3 and a=4. Hence y=4+3(9)=31."],
  ["If y varies as x² and x decreases by 10%, what is the percentage change in y?",["19% decrease","20% decrease","10% decrease","21% decrease"],0,"New y factor=0.9²=0.81, so y falls by 1−0.81=0.19 or 19%."]]),
 
@@ -219,13 +221,16 @@ L('Progression (A.P. and G.P.)','Progression (A.P. and G.P.)',[
  ['Geometric progression','Constant ratio r. nth term Tₙ = arⁿ⁻¹. For r ≠ 1, sum Sₙ = a(rⁿ − 1)/(r − 1) = a(1 − rⁿ)/(1 − r); for r = 1, Sₙ = na.'],
  ['Sum to infinity','When |r| < 1 the terms shrink and S∞ = a/(1 − r). Example: 6 + 3 + 1.5 + … has a = 6, r = 1/2, so S∞ = 12.'],
  ['Finding a, d or r','Use two terms: if T₃ = 10 and T₇ = 22 then 4d = 12, d = 3 and a = 4. For a G.P., divide the terms to find a power of r.'],
+ ['Check the gap and sign','For a geometric progression T₅/T₃ = r² when T₃ ≠ 0. If the quotient equals 16, both 4 and −4 are possible. Use the sign condition if supplied. An odd gap fixes the real sign. For an arithmetic progression, T₅ − T₃ = 2d.'],
+ ['Recover a term from sums','The running total Sₙ includes all preceding terms. Subtract Sₙ₋₁ to isolate Tₙ. If Sₙ = 2n² + n, the fifth term is 55 − 36 = 19. Check the first term using S₀ = 0.'],
+ ['Reason about convergence','For a nonzero first term the geometric series converges exactly when |r| is below one. For 8 − 4 + 2 − 1 + … the partial sums begin 8, 4, 6, 5 and approach 8/(1 + 1/2) = 16/3 from alternating sides. For r = −1 the totals alternate between two fixed values instead. The condition r less than one alone therefore fails.'],
  ['Finite G.P. sum worked method','For a finite G.P., use Sₙ=a(rⁿ−1)/(r−1) when r≠1, or Sₙ=na when r=1. Example: 3+6+12+24+48 has a=3, r=2, n=5; S₅=3(2⁵−1)/(2−1)=93. Always identify a, r and n before substituting.']
 ],'A.P.: 5, 8, 11, … T₂₀ = 5 + 19 × 3 = 62; S₂₀ = 10 (5 + 62) = 670.',[
- ['Find the 10th term of 2, 5, 8, …',['29','26','32','27'],0,'2 + 9 × 3 = 29.'],
- ['Find the sum to infinity of 9 + 3 + 1 + …',['13.5','12','27','9'],0,'9 / (1 − 1/3) = 13.5.'],
- ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'a × 8 = 24.'],
- ['The sum of the first n terms of an arithmetic progression is 3n²+2n. Find its 10th term.',['59','62','32','92'],0,'T₁₀=S₁₀−S₉=(300+20)−(243+18)=59.'],
- ['Find the sum of the first 5 terms of 3, 6, 12, …',['93','63','96','48'],0,'S₅=3(2⁵−1)/(2−1)=93.'],
+ ['Find the 10th term of 2, 5, 8, …',['29','26','32','27'],0,'There are nine equal gaps from term one to term ten. Add 9 × 3 to 2 to get 29.'],
+ ['Find the sum to infinity of 9 + 3 + 1 + …',['13.5','12','27','9'],0,'The common ratio 1/3 has magnitude below one. Divide the first term 9 by 1 − 1/3 to get 13.5.'],
+ ['The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.',['3','4','6','12'],0,'Moving back three gaps divides the fourth term by 2³. Thus a = 24/8 = 3.'],
+ ['The sum of the first n terms of an arithmetic progression is 3n²+2n. Find its 10th term.',['59','62','32','92'],0,'Subtract the first nine terms from the first ten. The difference S₁₀ − S₉ = 320 − 261 = 59 is the tenth term.'],
+ ['Find the sum of the first 5 terms of 3, 6, 12, …',['93','63','96','48'],0,'Double each term to obtain 3, 6, 12, 24 and 48. Their sum is 93.'],
  ['Find the sum 5+5+5+5.',['20','25','15','10'],0,'Here r=1, so S₄=4×5=20.'],
  ['Find the sum of the first 12 terms of the A.P. 4, 7, 10, …',['246','240','252','264'],0,'a=4, d=3, n=12. Sₙ=n/2[2a+(n−1)d]=6[8+33]=246.'],
  ['An A.P. has first term 8 and common difference −2. Find the sum of its first 6 terms.',['18','12','24','6'],0,'The six terms are 8,6,4,2,0,−2; their sum is 18.']

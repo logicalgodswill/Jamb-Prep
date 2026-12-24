@@ -29,11 +29,11 @@ const MORE_ENGLISH=[
  ['Mood, tense, aspect and number','The teacher suggested that the student ___ the form.','submit',['submits','submitted','has submitted'],'After “suggest that”, the subjunctive uses the base form.'],
  ['Mechanics: spelling and punctuation','Choose the correctly spelt word.','necessary',['neccessary','necesary','neccesary'],'Necessary has one c and two s’s.'],
  ['Ordinary, figurative and idiomatic usage','“To let the cat out of the bag” means to ___.','reveal a secret by accident',['buy a pet','cause trouble deliberately','lose something valuable'],'It describes disclosing something that was meant to be hidden.'],
- ['Vowels (monophthongs, diphthongs, triphthongs)','Which word has the same vowel sound as “seat”?','field',['sit','set','sat'],'Seat and field both have /iː/.'],
+ ['Vowels (monophthongs, diphthongs, triphthongs)','Which word has the same vowel sound as “seat”?','field',['sit','set','sat'],'In this British model the strong vowel in seat and field is /iː/. Compare set /e/, sat /æ/, sit /ɪ/. Listen for vowel quality even when the spelling changes.'],
  ['Consonants and consonant clusters','Which word ends with the sound /ŋ/?','ring',['rim','rip','rid'],'In ring the tongue closes against the soft palate for /ŋ/. Rim ends with the lips together for /m/. Rid and rip end in stops.'],
- ['Rhymes and homophones','Which word rhymes with “light”?','height',['eight','lit','late'],'Light and height both end in /aɪt/.'],
- ['Word stress','Which word has its main stress on the first syllable?','comfortable',['important','beneath','machine'],'Comfortable is stressed COM-fort-a-ble.'],
- ['Emphatic stress','In “TUNDE broke the window”, the emphatic stress suggests that ___.','it was Tunde and no one else',['the window was not broken','he broke something else','he did it deliberately'],'The stressed word identifies the doer.']
+ ['Rhymes and homophones','Which word rhymes with “light”?','height',['eight','lit','late'],'The rhyme starts at the last stressed vowel. Both light and height end in /aɪt/ in this British model. Compare all sounds after the vowel as well as the vowel itself.'],
+ ['Word stress','Which word has its main stress on the first syllable?','comfortable',['important','beneath','machine'],'Count from the beginning of each word. Primary stress falls on syllable 2 in important, syllable 2 in beneath, syllable 2 in machine, syllable 1 in comfortable. Only comfortable matches the requested position.'],
+ ['Emphatic stress','In “TUNDE broke the window”, the emphatic stress suggests that ___.','it was Tunde and no one else',['the window was not broken','he broke something else','he did it deliberately'],'The emphasis singles out Tunde as the proposed person, rather than another suspect. It does not establish whether the act was deliberate.']
 ];
 
 const MORE_MATH=[
@@ -86,10 +86,10 @@ const MORE_PHYSICS=[
  ['Simple machines','An inclined plane 5 m long raises a load through a vertical height of 1 m. Its velocity ratio is ___.','5',['0.2','4','6'],'V.R. = length of slope ÷ height = 5/1.'],
  ['Elasticity','Young’s modulus is defined as ___.','stress divided by strain',['strain divided by stress','force multiplied by area','load divided by extension'],'Y = stress/strain within the elastic limit.'],
  ['Elasticity','A wire of length 2 m and area 1 × 10⁻⁶ m² extends by 1 × 10⁻³ m under 100 N. Find Young’s modulus.','2 × 10¹¹ Pa',['2 × 10⁸ Pa','5 × 10¹⁰ Pa','2 × 10¹⁴ Pa'],'Y = FL/(Ae) = 100 × 2 ÷ (10⁻⁶ × 10⁻³) = 2 × 10¹¹ Pa.'],
- ['Pressure','Atmospheric pressure at sea level is approximately ___.','1.0 × 10⁵ Pa',['1.0 × 10³ Pa','1.0 × 10⁷ Pa','1.0 × 10² Pa'],'Standard atmospheric pressure is about 101,000 Pa.'],
- ['Pressure','A force of 500 N acts on an area of 0.25 m². Find the pressure.','2,000 Pa',['125 Pa','500 Pa','200 Pa'],'P = F/A = 500/0.25 = 2,000 Pa.'],
- ['Liquids at rest','A substance has a density of 2,700 kg/m³. Its relative density is ___. (water = 1,000 kg/m³)','2.7',['27','0.27','2.7 × 10⁻³'],'Relative density = 2,700/1,000 = 2.7.'],
- ['Liquids at rest','A body weighs 10 N in air and 6 N in water. Find the upthrust.','4 N',['16 N','6 N','10 N'],'Upthrust = loss in weight = 10 − 6 = 4 N.'],
+ ['Pressure','Atmospheric pressure at sea level is approximately ___.','1.0 × 10⁵ Pa',['1.0 × 10³ Pa','1.0 × 10⁷ Pa','1.0 × 10² Pa'],'A pascal is one newton per square metre. Standard atmospheric pressure is about 101,000 Pa.'],
+ ['Pressure','A force of 500 N acts on an area of 0.25 m². Find the pressure.','2,000 Pa',['125 Pa','500 Pa','200 Pa'],'Average pressure is normal force per unit area. Use square metres with pascals. P = F/A = 500/0.25 = 2,000 Pa.'],
+ ['Liquids at rest','A substance has a density of 2,700 kg/m³. Its relative density is ___. (water = 1,000 kg/m³)','2.7',['27','0.27','2.7 × 10⁻³'],'The density units cancel because the reference uses the same units. Relative density = 2,700/1,000 = 2.7.'],
+ ['Liquids at rest','A body weighs 10 N in air and 6 N in water. Find the upthrust.','4 N',['16 N','6 N','10 N'],'The water supports part of the weight. Subtract the immersed reading from the reading in air. Upthrust = loss in weight = 10 − 6 = 4 N.'],
  ['Temperature and its measurement','0 °C is equal to ___ on the kelvin scale.','273 K',['100 K','373 K','−273 K'],'T(K) = θ(°C) + 273.'],
  ['Temperature and its measurement','Which thermometer is suitable for measuring very high temperatures?','optical pyrometer',['mercury-in-glass thermometer','alcohol-in-glass thermometer','clinical thermometer'],'It measures radiation, so it needs no contact with the hot body.'],
  ['Thermal expansion','Water has its maximum density at ___.','4 °C',['0 °C','100 °C','−4 °C'],'This is the anomalous behaviour of water.'],
@@ -150,7 +150,7 @@ const MORE_PHYSICS=[
 ];
 
 const MORE_CHEM=[
- ['Separation of mixtures and purification','Chromatography separates substances according to their ___.','different rates of movement through a solvent',['boiling points','densities','melting points'],'Different solubilities and attraction to the paper make spots travel different distances.'],
+ ['Separation of mixtures and purification','Chromatography separates substances according to their ___.','different rates of movement through a solvent',['boiling points','densities','melting points'],'A component more strongly retained by the stationary phase travels more slowly. Different distances along the same path produce separated spots.'],
  ['Atomic structure and isotopes','How many neutrons are in an atom of ²⁷₁₃Al?','14',['13','27','40'],'Neutrons = mass number − atomic number = 27 − 13.'],
  ['Periodic table and periodicity','Which of these is a noble gas?','argon',['chlorine','sodium','nitrogen'],'Argon is in Group 0 (18).'],
  ['Periodic table and periodicity','The Group I elements are called the ___.','alkali metals',['halogens','alkaline-earth metals','noble gases'],'They react with water to form alkaline solutions.'],
@@ -181,9 +181,9 @@ const MORE_CHEM=[
  ['Carbohydrates, proteins and polymers','Starch is detected by adding ___, which gives a blue-black colour.','iodine solution',['Fehling’s solution','bromine water','ninhydrin'],'Iodine forms a blue-black complex with starch.'],
  ['Carbohydrates, proteins and polymers','Proteins are polymers of ___.','amino acids',['glucose','fatty acids','alkanols'],'Amino acids join through peptide bonds.'],
  ['Carbohydrates, proteins and polymers','Polythene is formed from ethene by ___ polymerisation.','addition',['condensation','hydrolysis','fermentation'],'Ethene molecules add together without losing any small molecule.'],
- ['Chemistry and industry','Which micro-organism is used in baking and brewing?','yeast',['bacteria only','algae','viruses'],'Yeast ferments sugar to carbon(IV) oxide and ethanol.'],
- ['Chemistry and industry','Which of these is a heavy chemical?','tetraoxosulphate(VI) acid',['a perfume','a vitamin tablet','a dye'],'Heavy chemicals are made in very large quantities.'],
- ['Chemistry and industry','A raw material for making soap is ___.','palm oil (fats and oils)',['bauxite','limestone','sulphur'],'Soap is made from the saponification of fats and oils.']
+ ['Chemistry and industry','Which micro-organism is used in baking and brewing?','yeast',['bacteria only','algae','viruses'],'Yeast converts sugars into ethanol and carbon dioxide. The gas raises bread dough and ethanol is a product of brewing.'],
+ ['Chemistry and industry','Which of these is a heavy chemical?','tetraoxosulphate(VI) acid',['a perfume','a vitamin tablet','a dye'],'Sulphuric acid is produced on a large scale for fertilisers and other industries. Heavy refers to bulk manufacture rather than density.'],
+ ['Chemistry and industry','A raw material for making soap is ___.','palm oil (fats and oils)',['bauxite','limestone','sulphur'],'The triglycerides of palm oil react with alkali to give glycerol and salts of fatty acids. These salts are soaps.']
 ];
 
 const MORE_ITEMS={English:MORE_ENGLISH,Mathematics:MORE_MATH,Physics:MORE_PHYSICS,Chemistry:MORE_CHEM};

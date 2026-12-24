@@ -19,6 +19,8 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def check_bank(page):
+    prior=page.evaluate('examSlots.slice(0,6515).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='0fc18e85aa8e2ab54110b0f71605fcf0af261a9c11f5d36c74631712ac73c532'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -30,16 +32,6 @@ def check_bank(page):
         return [q.subject,q.topic,q.p,q.q,order.indexOf(q.choices[q.a][1])];
     })''')
     # Preserve the historical checksum and assert the intentional clarification.
-    assert slots[1072][3]=='The locus of points equidistant from two infinite straight lines crossing at 60° is ___.'
-    slots[1072][3]='The locus of points equidistant from the two arms of an angle is ___.'
-    assert slots[5576][3]=='Which sentence correctly uses an apostrophe to show that the screen belongs to one phone?'
-    slots[5576][3]='Choose the sentence with correct apostrophe use.'
-    assert slots[4226][3]=="Which gas is used for filling tungsten filament lamps as the main noble gas in a common mixture with nitrogen?"
-    slots[4226][3]="Which gas is used for filling electric bulbs?"
-    assert slots[4229][3]=="Which gas is used for shielding a weld when the inert gas must be denser than air?"
-    slots[4229][3]="Which gas is used for an inert atmosphere in welding?"
-    assert slots[4230][3]=="Which gas is used for a cryogenic bath boiling near 77 K at atmospheric pressure?"
-    slots[4230][3]="Which gas is used for liquid refrigerant in cryogenics?"
     for index,(old,new) in json.loads((ROOT/'curriculum/legacy-stems.json').read_text()).items():
         assert slots[int(index)][3]==new
         slots[int(index)][3]=old
@@ -54,8 +46,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,172,870], Mathematics:[29,322,1750],
-        Physics:[45,396,2652], Chemistry:[30,190,1236]
+        English:[28,184,882], Mathematics:[29,332,1760],
+        Physics:[45,407,2663], Chemistry:[30,203,1249]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -63,7 +55,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,989','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1035','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -76,9 +68,14 @@ def check_bank(page):
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
       document.getElementById('reviewedPractice').click();
-      check(practiceItems.length>50 && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
+      check(practiceItems.length===Object.values(reviewedGroups).reduce((n,g)=>n+Object.keys(g).length,0) && new Set(practiceItems.map(q=>q.id)).size===practiceItems.length,'reviewed mix');
       for(const s of SUBJECTS)check(reviewedRound(s,'All').every(q=>q.subject===s),'reviewed subject');
       check(reviewedRound('English','Consonants and consonant clusters').length===2,'consonant review');
+      check(reviewedRound('Mathematics','Integration').length===0,'empty reviewed topic');
+      for(const [name,groups] of Object.entries(reviewedGroups)){
+        const actual=reviewedRound('All',name);
+        check(actual.length===Object.keys(groups).length && actual.every(q=>q.topic===name),'review scope '+name);
+      }
       const random=Math.random, original=questionBank, sets=new Set(), texts=new Set(), gaps=new Set();
       let seed=123;
       Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);

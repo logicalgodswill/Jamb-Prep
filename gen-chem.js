@@ -31,14 +31,14 @@ const NUC=[['alpha','α',4,2],['beta','β',0,-1]];
 
 const GEN_CHEM={
 'Separation of mixtures and purification':[].concat(tbl([
- ['sand and water','filtration'],['common salt from salt solution','evaporation to crystallisation'],['ethanol and water','fractional distillation'],['iron filings and sulphur','using a magnet'],['the dyes in black ink','paper chromatography'],['iodine and sand','sublimation'],['oil and water','a separating funnel'],['ammonium chloride and sodium chloride','sublimation'],['pure water from sea water','simple distillation'],['the fractions of crude oil','fractional distillation'],['plant pigments','column chromatography'],['chalk and water','filtration or decantation'],['alcohol from fermented liquor','distillation']
+ ['sand and water','filtration'],['common salt crystals from brine without collecting water','evaporation to crystallisation'],['an ethanol-rich fraction from dilute aqueous ethanol by repeated condensation','fractional distillation'],['iron filings and sulphur','using a magnet'],['the dyes in black ink','paper chromatography'],['iodine and sand','sublimation'],['oil and water','a separating funnel'],['ammonium chloride and sodium chloride','sublimation'],['pure water from sea water','simple distillation'],['the fractions of crude oil','fractional distillation'],['plant pigments','column chromatography'],['chalk and water','filtration or decantation'],['alcohol from fermented liquor','distillation']
  ],k=>`The best method of separating ${k} is ___.`,null),[
- Q1('A pure substance is identified by ___.','a sharp, fixed melting or boiling point',['a melting point over a wide range','variable composition','dissolving in all solvents'],'Impurities broaden and shift melting and boiling points.'),
+ Q1('At a stated pressure, which observation supports purity of a typical crystalline or liquid sample?','a sharp, fixed melting or boiling point',['a melting point over a wide range','variable composition','dissolving in all solvents'],'Many impurities broaden melting intervals, but a sharp transition alone cannot prove purity.'),
  Q1('Which of the following is a chemical change?','burning of magnesium ribbon',['melting of ice','dissolving of sugar','evaporation of water'],'A new substance (MgO) is formed.'),
  Q1('Which of the following is a physical change?','sublimation of iodine',['rusting of iron','burning of wood','fermentation of sugar'],'No new substance is formed.'),
  Q1('A mixture differs from a compound because in a mixture ___.','the components keep their own properties and can be separated physically',['the components are chemically combined','the composition is fixed','heat is always evolved on mixing'],'Compounds have fixed composition and new properties.'),
- Q1('Chromatography separates the components of a mixture because they differ in ___.','solubility in the solvent and attraction to the paper',['boiling point only','density only','colour only'],'Different components travel at different speeds.'),
- Q1('In fractional distillation, the component with the lowest boiling point ___.','distils over first',['remains in the flask','distils last','decomposes'],'The more volatile liquid vaporises first.'),
+ Q1('Paper chromatography separates dissolved dyes because they differ in ___.','solubility in the solvent and attraction to the paper',['boiling point only','density only','colour only'],'Different components travel at different speeds.'),
+ Q1('In ordinary fractional distillation of an ideal binary mixture, the more volatile component preferentially ___.','distils over first',['remains in the flask','distils last','decomposes'],'The first vapour is enriched in the more volatile component.'),
  Q1('Which of the following is a compound?','sodium chloride',['air','sea water','brass'],'The others are mixtures.')
 ]),
 'Chemical combination and the mole':[
@@ -392,16 +392,16 @@ const GEN_CHEM={
  Q1('The hydrolysis of starch is catalysed by ___.','amylase or dilute acid',['yeast alone','bases only','nickel'],'It gives glucose.')
 ]),
 'Chemistry and industry':[].concat(tbl([
- ['soap','fats or oils and sodium hydroxide'],['cement','limestone and clay'],['glass','sand, sodium trioxocarbonate(IV) and calcium trioxocarbonate(IV)'],['ammonia','nitrogen and hydrogen'],['sulphuric acid','sulphur, air and water'],['margarine','vegetable oils and hydrogen']
+ ['soap','fats or oils and sodium hydroxide'],['cement','limestone and clay'],['soda-lime glass','sand, sodium trioxocarbonate(IV) and calcium trioxocarbonate(IV)'],['ammonia','nitrogen and hydrogen'],['sulphuric acid','sulphur, air and water'],['hardened fat by hydrogenation for margarine','vegetable oils and hydrogen']
  ],k=>`The raw materials for the manufacture of ${k} are ___.`,null),[
  Q1('Heavy chemicals are chemicals ___.','produced in large quantities, such as sulphuric acid and sodium carbonate',['produced in small quantities with high purity','used only as drugs','used as perfumes'],'Fine chemicals are made in small quantities.'),
- Q1('Which of the following is a fine chemical?','a pharmaceutical drug',['sulphuric acid','sodium hydroxide','ammonia'],'Fine chemicals are produced in small quantities and are expensive.'),
+ Q1('Which of the following is a fine chemical?','a pharmaceutical drug',['sulphuric acid','sodium hydroxide','ammonia'],'Fine chemicals typically have tight specifications and a higher unit value.'),
  Q1('Biotechnology makes use of ___.','living organisms or their enzymes',['only inorganic catalysts','radioactive isotopes','electrolysis'],'Examples are brewing, baking and antibiotic production.'),
  Q1('Which microorganism is used in baking and brewing?','yeast',['virus','algae','protozoa'],'Yeast ferments sugar to ethanol and carbon(IV) oxide.'),
  Q1('Biogas consists mainly of ___.','methane',['ethene','carbon(II) oxide','oxygen'],'It is produced by anaerobic fermentation of organic waste.'),
  Q1('Raw materials for the chemical industry are obtained from ___.','petroleum, minerals, air, water and plants',['only the sea','only living organisms','only metals'],'They are processed into useful products.'),
  Q1('The location of a chemical industry depends mostly on ___.','availability of raw materials, energy, water and market',['the colour of the product','the height of the land only','the weather only'],'Transport and cost are key.'),
- Q1('Antibiotics are produced by ___.','the fermentation of microorganisms',['electrolysis','distillation','cracking'],'Penicillin comes from the mould Penicillium.')
+ Q1('Penicillin is obtained industrially through ___.','the fermentation of microorganisms',['electrolysis','distillation','cracking'],'Penicillin comes from the mould Penicillium.')
 ])
 };
 

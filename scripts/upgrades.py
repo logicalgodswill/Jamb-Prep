@@ -2,6 +2,7 @@
 from regression import ROOT, Handler, ThreadingHTTPServer, partial, threading, sync_playwright, os, which
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import json
 import subprocess, shutil, sys
 
 class UpdateHandler(Handler):
@@ -37,7 +38,7 @@ def exercise(browser,base,url,ref):
     old=p.evaluate("""() => {
       data.goal=240;save();startNewRun();
       run.picks[5]=2;run.flags[5]=true;run.pos=5;saveRun();
-      return {endAt:run.endAt, questions:run.ids.map(i=>questionBank[run.ids.indexOf(i)].q)};
+      return {endAt:run.endAt, slots:run.ids, questions:run.ids.map(i=>questionBank[run.ids.indexOf(i)].q)};
     }""")
     p.evaluate("caches.open('unrelated-cache').then(c=>c.put('./other',new Response('safe')))")
     sw=folder/'sw.js'
@@ -83,7 +84,12 @@ def exercise(browser,base,url,ref):
     assert p.evaluate('data.goal===240 && savedRun().flags[5] && savedRun().pos===5 && savedRun().picks[5]===2')
     assert p.evaluate('startTest();run.endAt')==old['endAt']
     new=p.evaluate('questionBank.map(q=>q.q)')
-    assert all(a==b or (ref=='34d113e' and 'colloid' in a and 'colloid' in b) for a,b in zip(old['questions'],new))
+    revisions=json.loads((ROOT/'curriculum/legacy-stems.json').read_text())
+    assert len(new)==len(old['questions'])==180
+    assert old['slots']==p.evaluate('run.ids'), 'recovered paper changed slots'
+    for index,a,b in zip(old['slots'],old['questions'],new):
+        if a!=b and not (ref=='34d113e' and 'colloid' in a and 'colloid' in b):
+            assert revisions.get(str(index))==[a,b],(index,a,b)
     p.evaluate("""async()=> {
       const key=(await caches.keys()).find(k=>k.includes(':jamb350-v'));
       await (await caches.open(key)).delete('./icon-192.png');

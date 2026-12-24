@@ -111,5 +111,128 @@
   "C08-O05": [
     "03:reduce emissions",
     "04+05+06:control water and soil contamination"
+  ],
+  "E03-O01": [
+    "02+03:compare steady vowel qualities",
+    "02+03:identify diphthong glides",
+    "02+03:analyse three-quality glides"
+  ],
+  "E03-O03": [
+    "05:match rhymes",
+    "05:match homophones",
+    "06:monosyllables in context",
+    "06:locate primary stress",
+    "07+08:contrastive stress",
+    "07+08:recognise connected speech changes"
+  ],
+  "M06-O01": [
+    "02:linear proportionality",
+    "02:power and root laws",
+    "03:inverse proportionality",
+    "04:joint and combined variation",
+    "05:partial variation with an intercept"
+  ],
+  "M06-O02": [
+    "06:percentage growth",
+    "06:percentage decrease",
+    "06:combine percentage factors"
+  ],
+  "M08-O01": [
+    "02:arithmetic term",
+    "02:recover common difference",
+    "02:geometric term",
+    "02:recover geometric ratio or first term",
+    "02:extract a term from partial sums"
+  ],
+  "M08-O02": [
+    "03:finite arithmetic sum",
+    "03:finite geometric sum"
+  ],
+  "M08-O03": [
+    "03:sum of a convergent geometric series",
+    "03:decide convergence and handle negative ratios"
+  ],
+  "P12-O01": [
+    "03+04:atmospheric pressure and its SI unit",
+    "04:relate force, area and pressure"
+  ],
+  "P12-O02": [
+    "05+06:mercury and aneroid barometers",
+    "06:interpret a manometer"
+  ],
+  "P12-O03": [
+    "07:air column and altitude"
+  ],
+  "P12-O04": [
+    "08:infer altitude from a calibration"
+  ],
+  "P12-O05": [
+    "09+10:liquid head and density"
+  ],
+  "P12-O06": [
+    "11:equal pressure changes and hydraulic advantage"
+  ],
+  "P12-O07": [
+    "12:absolute versus gauge pressure",
+    "12:compare pressure at equal depths"
+  ],
+  "P13-O01": [
+    "03:distinguish relative density from density",
+    "02:determine solid density",
+    "02:determine liquid density"
+  ],
+  "P13-O02": [
+    "04:apparent loss of weight",
+    "04+05:weight of displaced liquid"
+  ],
+  "P13-O03": [
+    "05:fraction submerged",
+    "05:ship displacement",
+    "05:interpret a hydrometer"
+  ],
+  "C01-O01": [
+    "02:evidence and limits of purity tests"
+  ],
+  "C01-O02": [
+    "03:interpret melting intervals",
+    "03:boiling points at controlled pressure"
+  ],
+  "C01-O03": [
+    "04:element versus compound versus mixture"
+  ],
+  "C01-O04": [
+    "05:physical and chemical changes"
+  ],
+  "C01-O05": [
+    "06:identify contrasting physical properties"
+  ],
+  "C01-O06": [
+    "06+07:filtration and decantation",
+    "06:evaporation and crystallisation",
+    "06:distillation and fractions",
+    "06:magnetic separation and sublimation",
+    "06:paper and column chromatography",
+    "06:separate by fractional crystallisation"
+  ],
+  "C01-O07": [
+    "06+07:select a sequence for practical recovery"
+  ],
+  "C18-O01": [
+    "01:identify industries by products and process"
+  ],
+  "C18-O02": [
+    "01:match feedstocks to products",
+    "01:distinguish raw materials from catalysts"
+  ],
+  "C18-O03": [
+    "01:distinguish bulk from fine production"
+  ],
+  "C18-O04": [
+    "01:link products to social needs",
+    "01:assess location and environmental constraints"
+  ],
+  "C18-O05": [
+    "01:distinguish biological from conventional processes",
+    "01:apply fermentation principles"
   ]
 }
