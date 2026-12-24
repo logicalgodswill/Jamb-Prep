@@ -576,3 +576,12 @@ P08-O08.1,P08-O08,6,P08-C04,5,local uses,local rubric met
 P08-O09.1,P08-O09,6,P08-C04 P08-C08,5 6,safe supply,local rubric met
 P08-O10.1,P08-O10,6,P08-C09 P08-C10 P08-C11 P08-C13,6,hydropower conversion,local rubric met
 P08-O10.2,P08-O10,6,P08-C15 P08-C16 P08-C17,6,solar devices,local rubric met
+C07-O01.1,C07-O01,3,C07-C02,3,saturation and supersaturation,local rubric met
+C07-O02.1,C07-O02,3,C07-C02,3,interpret cooling and curve intersections,local rubric met
+C07-O03.1,C07-O03,3,C07-C02 C07-C03,3,scale by solvent mass,local rubric met
+C07-O03.2,C07-O03,3,C07-C02 C07-C03,3,convert solution volume and amount,local rubric met
+C07-O04.1,C07-O04,3,C07-C02,3,temperature trends and exceptions,local rubric met
+C07-O05.1,C07-O05,4,C07-C04,4,select a compatible stain solvent,local rubric met
+C07-O06.1,C07-O06,4,C07-C05,4,distinguish molecular and dispersed phases,local rubric met
+C07-O07.1,C07-O07,4,C07-C05,4,light scattering settling and filtration,local rubric met
+C07-O08.1,C07-O08,4,C07-C05,4,classify everyday dispersions,local rubric met

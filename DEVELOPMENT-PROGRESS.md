@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Solubility and dispersed systems after a4f352e
+
+Hosted audit 51610369684 passed for ea2d2c0. C07 checked 69 bank keys, with a net reduction of 44 pending. Corrected five false intermediate equations at slots 4276, 4286, 4289, 4297 and 4303. Preserve 0.025 or 0.125 mol through multiplication and round only the final mass. Decimal recomputation now tests feedback too. C07-C05 distinguishes the working syllabus examples from variable real particle mixtures. Added six applications and a two-solute graph.
+
+77 groups with 4319 standalone and 60 grouped slots. 292/594 detailed objectives locally supported, two partial and 300 candidate. Of 6922 records, 3519 calculated, 1593 desk, 405 author-only, 1405 pending. Passed 6836 prior slots, 2000 selections, graph availability offline, failed update recovery and upgrades from ea2d2c0 and a4f352e. Next M11 and M12 plus Mathematics foundation records.
+
 ## Mechanical energy and society after ea2d2c0
 
 Hosted audit 51610369684 passed. Reviewed 68 bank and three foundation-only identities. Recalculated work, power, kinetic and gravitational stores, efficiency and falling speed in SI units. Added 16 provisional cases covering signed work, energy transfers, dam siting, supply diversification, emissions and carbon monoxide. Distinct evidence for all 16 P07 and P08 objectives, although several society skills still have only author-checked applications. Two wind recall items remain as variants under one skill.

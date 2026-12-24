@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from solubility_check import assess as solubility
 from work_check import assess as work
 from trig_check import assess as trigonometry
 from coordinate_check import assess as coordinates
@@ -23,6 +24,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (solubility,('Solubility, solutions and colloids',)),
     (work,('Work, energy and power',)),
     (trigonometry,('Trigonometry',)),
     (coordinates,('Coordinate geometry',)),

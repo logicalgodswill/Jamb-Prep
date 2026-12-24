@@ -1043,5 +1043,30 @@
   "P08-O10": [
     "09+10+11+13:hydropower conversion",
     "15+16+17:solar devices"
+  ],
+  "C07-O01": [
+    "02:saturation and supersaturation"
+  ],
+  "C07-O02": [
+    "02:interpret cooling and curve intersections"
+  ],
+  "C07-O03": [
+    "02+03:scale by solvent mass",
+    "02+03:convert solution volume and amount"
+  ],
+  "C07-O04": [
+    "02:temperature trends and exceptions"
+  ],
+  "C07-O05": [
+    "04:select a compatible stain solvent"
+  ],
+  "C07-O06": [
+    "05:distinguish molecular and dispersed phases"
+  ],
+  "C07-O07": [
+    "05:light scattering settling and filtration"
+  ],
+  "C07-O08": [
+    "05:classify everyday dispersions"
   ]
 }
