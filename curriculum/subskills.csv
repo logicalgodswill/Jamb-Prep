@@ -80,7 +80,7 @@ E02-O04.4,E02-O04,2,E02-C06,2,mood,review pending
 E02-O04.5,E02-O04,2,E02-C06,2,tense,review pending
 E02-O04.6,E02-O04,2,E02-C06,2,aspect,review pending
 E02-O04.7,E02-O04,2,E02-C06,2,number,review pending
-E02-O04.8,E02-O04,2,E02-C06,2,agreement,review pending
+E02-O04.8,E02-O04,2,E02-C06,2,agreement,local rubric met
 E02-O04.9,E02-O04,2,E02-C06,2,degrees of comparison,review pending
 E02-O04.10,E02-O04,2,E02-C06,2,question tags,review pending
 E02-O04.11,E02-O04,2,E02-C07,2,punctuation,local rubric met
@@ -262,3 +262,17 @@ C04-O11.2,C04-O11,2,C04-C05,2,compare chemical properties,local rubric met
 C04-O12.1,C04-O12,2,C04-C05,2,explain atomic and ionic radii,local rubric met
 C04-O12.2,C04-O12,2,C04-C05,2,explain ionisation energy and exceptions,local rubric met
 C04-O12.3,C04-O12,2,C04-C05,2,compare electronegativity and electron affinity,local rubric met
+M04-O01.1,M04-O01,2,M04-C02,2,classify finite and infinite sets,local rubric met
+M04-O01.2,M04-O01,2,M04-C02,2,distinguish membership and inclusion,local rubric met
+M04-O01.3,M04-O01,2,M04-C02,2,identify disjoint sets and the empty intersection,local rubric met
+M04-O01.4,M04-O01,2,M04-C02,2,take a complement relative to a universe,local rubric met
+M04-O02.1,M04-O02,2,M04-C03,2,count a union,local rubric met
+M04-O02.2,M04-O02,2,M04-C02,2,count subsets and proper subsets,local rubric met
+M04-O02.3,M04-O02,2,M04-C03,2,count excluded elements,local rubric met
+M04-O03.1,M04-O03,2,M04-C03,2,combine intersections unions and complements,local rubric met
+M04-O03.2,M04-O03,2,M04-C03,2,apply absorption,local rubric met
+M04-O03.3,M04-O03,2,M04-C03,2,translate a difference using complements,local rubric met
+M04-O04.1,M04-O04,2,M04-C04,2,find exclusive regions,local rubric met
+M04-O04.2,M04-O04,2,M04-C04,2,recover overlaps and outside counts,local rubric met
+M04-O04.3,M04-O04,2,M04-C04,2,compute three-set totals,local rubric met
+M04-O04.4,M04-O04,2,M04-C04,2,remove overlapping regions,local rubric met

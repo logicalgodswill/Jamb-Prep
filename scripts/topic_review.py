@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from sets_check import assess as sets
 from math_check import assess as stats, topics
 from physics_check import assess as thermal
 from variation_check import assess as sequences, topics as algebra
@@ -7,7 +8,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
-    (stats,topics),(thermal,('Quantity of heat','Change of state')),
+    (sets,('Sets and Venn diagrams',)),(stats,topics),(thermal,('Quantity of heat','Change of state')),
     (matrices,matrix_topics),(mechanics,('Friction','Elasticity')),
     (sequences,algebra),(fluids,('Pressure','Liquids at rest'))
 ) for name in names}
@@ -28,8 +29,9 @@ def validate(data, pool, read, digest):
         check=calculators.get(q['topic'])
         if check and i in positions:
             assert check(positions[i],q)==[r['Skill'],r['Method'],r['Expected']],i
-    accepted={r['Skill'].split('.')[0] for r in rows}
-    assert {s for s in skills if s.split('.')[0] in accepted}=={r['Skill'] for r in rows}
+    assessed={r['Skill'] for r in rows}
+    accepted={s.split('.')[0] for s in assessed if all(t in assessed for t in skills if t.split('.')[0]==s.split('.')[0])}
+    assert {s for s in skills if s.split('.')[0] in accepted}=={s for s in assessed if s.split('.')[0] in accepted}
     reviewed=set()
     for name,groups in data['reviewedGroups'].items():
         for skill,indices in groups.items():

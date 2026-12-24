@@ -43,4 +43,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent in batch or parent.startswith(('M01','M13','P36','E02-O03','C05')) or (parent=='E02-O04' and n==11) else 'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent in batch or parent.startswith(('M01','M13','P36','E02-O03','C05')) or (parent=='E02-O04' and n in (8,11)) else 'review pending'])

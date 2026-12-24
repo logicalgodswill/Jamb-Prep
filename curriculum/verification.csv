@@ -29,9 +29,9 @@ q18s2h7m-1fj8q7q,English,Sentence interpretation,True,pending,,No sooner had the
 qzo4wtu-vl6j8w,English,Sentence interpretation,True,pending,,Only a fool would reject such an offer. This implies that ___.,any sensible person would accept the offer
 qglhnu4-1r2p8f6,English,"Ordinary, figurative and idiomatic usage",True,pending,,The expression “she bit off more than she could chew” means that she ___.,attempted more than she could manage
 q17rd1ir-17r15dv,English,"Ordinary, figurative and idiomatic usage",True,pending,,The manager “burnt the midnight oil” before the audit. This means that he ___.,worked late into the night
-qx5kgxp-lpk12j,English,Concord (agreement),True,pending,,Neither the principal nor the teachers ___ aware of the change.,were
-q1klp3o6-r1evxk,English,Concord (agreement),True,pending,,One of the boys who ___ late was punished.,were
-q54304e-4kjsdu,English,Concord (agreement),True,pending,,The furniture in the rooms ___ new.,is
+qx5kgxp-lpk12j,English,Concord (agreement),True,English desk review,E02-O04.8,Neither the principal nor the teachers ___ aware of the change.,were
+q1klp3o6-r1evxk,English,Concord (agreement),True,English desk review,E02-O04.8,One of the boys who ___ late was punished.,were
+q54304e-4kjsdu,English,Concord (agreement),True,English desk review,E02-O04.8,The furniture in the rooms ___ new.,is
 q1e7ky7h-6uzn5h,English,"Mood, tense, aspect and number",True,pending,,"By the time the rescue team arrived, the villagers ___ the flood.",had escaped
 qvbw4np-7xwh5,English,"Mood, tense, aspect and number",True,pending,,I ___ him since 2019.,have known
 q1atf5kw-jm5v8m,English,Degree and question tags,True,pending,,"Let’s go home, ___?",shall we
@@ -50,13 +50,13 @@ qxt59xy-rko8jw,English,Word stress,True,English desk review,E03-O03.4,Choose the
 q19w9xgf-1x1yq2n,English,Word stress,True,English desk review,E03-O03.4,Choose the word with the main stress on the second syllable.,economy
 q1hucqz-1wak04x,English,Emphatic stress,True,English desk review,E03-O03.5,"In the sentence “Musa did not steal the MONEY”, the emphatic stress on MONEY suggests that Musa ___.",took something other than the money
 qey2bs9-10mnsfl,English,Emphatic stress,True,English desk review,E03-O03.5,"In “She bought a BLACK dress, not a white one”, the emphatic stress shows ___.",contrast in colour
-q17jeiou-1p9yxtk,English,Concord (agreement),True,pending,,The bouquet of flowers ___ on the table.,is
+q17jeiou-1p9yxtk,English,Concord (agreement),True,English desk review,E02-O04.8,The bouquet of flowers ___ on the table.,is
 q6owptx-mv7ifn,English,Synonyms,True,English desk review,E02-O02.1,Choose the word nearest in meaning to “diligent”.,hardworking
 q18t0hct-1x4htvd,English,"Mood, tense, aspect and number",True,pending,,"Choose the correct tense: By next June, she ___ here for five years.",will have worked
 q1ege2lh-1r58lv,English,Implied meaning and inference,True,pending,,A passage that gives reasons to support a claim is mainly ___.,argumentative
 q12wmhi6-15upr4a,English,Consonants and consonant clusters,True,English desk review,E03-O02.1,Which word begins with the same consonant sound as “thin”?,think
 q1og0n1n-lw1s0l,English,Synonyms,True,English desk review,E02-O02.1,Choose the word nearest in meaning to “obsolete”.,outdated
-qe2u5am-yz96m0,English,Concord (agreement),True,pending,,Every one of the candidates ___ a number.,has
+qe2u5am-yz96m0,English,Concord (agreement),True,English desk review,E02-O04.8,Every one of the candidates ___ a number.,has
 qc0q71g-14ktj32,English,Antonyms,True,English desk review,E02-O02.2,Choose the opposite of “expand”.,contract
 q89b4a8-k386su,English,"Mood, tense, aspect and number",True,pending,,"Choose the correct completion: If he had studied, he ___ the test.",would have passed
 q52bs88-1b3tymi,Mathematics,Number bases and modular arithmetic,True,calculated,bases.py M01-O01.1,"Evaluate 321₅ + 43₅, giving your answer in base five.",414₅
@@ -69,7 +69,7 @@ qt1jifu-1ok3nt6,Mathematics,"Fractions, decimals, approximations and percentages
 q1lmj9vx-1ikwkxp,Mathematics,"Indices, logarithms and surds",True,pending,,"If log₂ x = 5 − log₂ 4, find x.",8
 qdkeg4b-j8bodv,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 6/(√5 − √2).,2(√5 + √2)
 q17tct55-l24tld,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 81 + log₂ 8 − log₁₀ 100.,5
-qn5enp-s0fm7f,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 50 students, 30 offer Physics, 25 offer Chemistry and 8 offer neither. How many offer both?",13
+qn5enp-s0fm7f,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 50 students, 30 offer Physics, 25 offer Chemistry and 8 offer neither. How many offer both?",13
 qnxvuk6-1hmvaqq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 2x² + 3x − 4 is divided by (x − 2).,2
 qaavkit-lccacb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x³ − 4x completely.,x(x − 2)(x + 2)
 qjdvzs7-1u1h1vv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve the simultaneous equations y = x + 1 and x² + y² = 25. The values of x are ___.,3 or −4
@@ -205,8 +205,8 @@ qkwdfg4-33zu3o,English,Consonants and consonant clusters,True,English desk revie
 q1ivmvj7-105p7rv,English,Rhymes and homophones,True,English desk review,E03-O03.1,Which word rhymes with “light”?,height
 qsdi520-1a8ymg0,English,Word stress,True,English desk review,E03-O03.4,Which word has its main stress on the first syllable?,comfortable
 q1e7wflf-1oc845h,English,Emphatic stress,True,English desk review,E03-O03.5,"In “TUNDE broke the window”, the emphatic stress suggests that ___.",it was Tunde and no one else
-qm8ahxd-ujqdax,Mathematics,Sets and Venn diagrams,True,pending,,"U = {1, 2, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}. Find n(A′ ∩ B).",3
-qn8yl2-yr3yc4,Mathematics,Sets and Venn diagrams,True,pending,,"Of 100 people, 60 like rice, 45 like beans and 20 like both. How many like neither?",15
+qm8ahxd-ujqdax,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"U = {1, 2, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}. Find n(A′ ∩ B).",3
+qn8yl2-yr3yc4,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"Of 100 people, 60 like rice, 45 like beans and 20 like both. How many like neither?",15
 q1hn8e22-19bw2a2,Mathematics,Variation,True,calculated,M06-O01.3,"p varies inversely as q. If p = 6 when q = 4, find p when q = 8.",3
 q1bd4yp6-2zjaw4,Mathematics,Variation,True,calculated,M06-O01.1,"The cost of a cable varies directly as its length. A 12 m cable costs ₦3,000. Find the cost of a 20 m cable.","₦5,000"
 q9say2x-1mf0lcr,Mathematics,Inequalities,True,pending,,Solve 3x − 5 < 7.,x < 4
@@ -526,66 +526,66 @@ q47mjwd-mmucwx,Mathematics,"Indices, logarithms and surds",True,pending,,Simplif
 qa08efy-18d5gz6,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 3^(x + 2) = 9.,x = 0
 qx6du6q-11kdf30,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 5 of 3125.,5
 q10xec6g-rujbdi,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 27 + log₃ 3 − log₃ 1.,4
-qqn7qxo-19qu7b6,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 34, n(B) = 11 and n(A ∩ B) = 10, find n(A ∪ B).",35
-qt4h1yt-qfgd5p,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 3, 7, 9, 12} and B = {2, 3, 4, 9, 10}. Find n(A ∩ B).",3
-q4b5n4t-vz091j,Mathematics,Sets and Venn diagrams,True,pending,,"A = {1, 3, 6, 9} and B = {1, 5, 6, 9, 11, 12}. Find n(A ∪ B).",7
-qh2m8gv-w6djn5,Mathematics,Sets and Venn diagrams,True,pending,,How many subsets has a set with 6 elements?,64
-qjhilnv-1cxsktv,Mathematics,Sets and Venn diagrams,True,pending,,How many proper subsets has a set of 6 elements?,63
-q1ru7d1d-yjctmd,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 27 elements and n(A) = 12. Find n(A′).,15
-qd84lpq-1q6xawk,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 23 students play football and 9 of them also play volleyball. How many play football only?",14
-q1gl8f5v-1z2q0z,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 20, n(B) = 38 and n(A ∩ B) = 12, find n(A ∪ B).",46
-q1uokox7-1pwk7sh,Mathematics,Sets and Venn diagrams,True,pending,,"Of 99 people, 70 like rice, 65 like beans and 46 like both. How many like neither?",10
-qcp9tdi-w8spvi,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 3, 6, 8, 9, 11, 12} and B = {1, 2, 3, 6, 8, 10, 11}. Find n(A ∩ B).",5
-q1lp8ibw-6ipp0i,Mathematics,Sets and Venn diagrams,True,pending,,"A = {1, 2, 4, 11, 12} and B = {4, 6, 10, 12}. Find n(A ∪ B).",7
-q56je2q-xy0wfq,Mathematics,Sets and Venn diagrams,True,pending,,How many subsets has a set with 7 elements?,128
-qbtnjzv-1f7bnth,Mathematics,Sets and Venn diagrams,True,pending,,How many proper subsets has a set of 5 elements?,31
-q1tl0k5l-19pyhsv,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 59 elements and n(A) = 40. Find n(A′).,19
-q43a0lx-1y3i4d3,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 20 students play football and 12 of them also play volleyball. How many play football only?",8
-qs216ix-1y00odr,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 34, n(B) = 32 and n(A ∩ B) = 18, find n(A ∪ B).",48
-qisp8sh-n05405,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 94, 71 offer Mathematics, 38 offer Physics and 1 offer neither. How many offer both subjects?",16
-q1vkf1uf-z74fv7,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 3, 4, 7, 9, 10, 11} and B = {4, 6, 7, 8, 10, 12}. Find n(A ∩ B).",3
-q1c2obpb-1wdmuon,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 3, 6, 9, 11, 12} and B = {1, 3, 5, 11}. Find n(A ∪ B).",8
-q5tbqt1-km1yhh,Mathematics,Sets and Venn diagrams,True,pending,,How many subsets has a set with 3 elements?,8
-q19st85p-xfkke1,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 26 elements and n(A) = 10. Find n(A′).,16
-q16entfc-1wiqera,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 37 students play football and 5 of them also play volleyball. How many play football only?",32
-q97ego1-epbf21,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 21, n(B) = 34 and n(A ∩ B) = 7, find n(A ∪ B).",48
-q10lznxa-rccm7w,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 40, 23 offer Mathematics, 27 offer Physics and 6 offer neither. How many offer both subjects?",16
-q1yof163-1kva813,Mathematics,Sets and Venn diagrams,True,pending,,"A = {1, 2, 4, 8} and B = {2, 3, 5, 7, 9, 10}. Find n(A ∩ B).",1
-qa902dy-1fhbesg,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 6, 8, 9, 11} and B = {2, 5, 6, 7, 11, 12}. Find n(A ∪ B).",8
-qujdeq3-f842gd,Mathematics,Sets and Venn diagrams,True,pending,,How many proper subsets has a set of 4 elements?,15
-q1wqrni7-ukgmm3,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 52 elements and n(A) = 10. Find n(A′).,42
-q4ybn2q-1k7czg,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 40 students play football and 8 of them also play volleyball. How many play football only?",32
-q4ss7t1-nbewrz,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 13, n(B) = 35 and n(A ∩ B) = 10, find n(A ∪ B).",38
-q1bj7jkt-nv9sfz,Mathematics,Sets and Venn diagrams,True,pending,,"A = {5, 9, 10, 11, 12} and B = {1, 7, 8, 9, 12}. Find n(A ∩ B).",2
-q1a22u7e-adkdrc,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 5, 6, 10, 11} and B = {7, 8, 10, 11}. Find n(A ∪ B).",7
-q1u8gu8g-yp686w,Mathematics,Sets and Venn diagrams,True,pending,,How many subsets has a set with 8 elements?,256
-q1hgpyio-1iduvoo,Mathematics,Sets and Venn diagrams,True,pending,,How many proper subsets has a set of 7 elements?,127
-q1hz9t0i-g6buno,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 43 elements and n(A) = 38. Find n(A′).,5
-qy3gne5-132ahgb,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 29 students play football and 11 of them also play volleyball. How many play football only?",18
-qd4ww48-13varhc,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 24, n(B) = 19 and n(A ∩ B) = 14, find n(A ∪ B).",29
-q18kgdhn-1pj3f6h,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 59, 22 offer Mathematics, 47 offer Physics and 6 offer neither. How many offer both subjects?",16
-q1c1w8ny-c5o8xu,Mathematics,Sets and Venn diagrams,True,pending,,"A = {3, 4, 6, 7, 11, 12} and B = {1, 4, 5, 7, 11}. Find n(A ∪ B).",8
-q1n7s820-18ysew,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 32 elements and n(A) = 22. Find n(A′).,10
-q1enboxo-dh91qw,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 17 students play football and 11 of them also play volleyball. How many play football only?",6
-q1g8gnip-17hjkhl,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 11, n(B) = 22 and n(A ∩ B) = 4, find n(A ∪ B).",29
-q1d822uz-uoukgp,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 58, 35 offer Mathematics, 33 offer Physics and 2 offer neither. How many offer both subjects?",12
-q17wuw0y-17w3rfg,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 4, 7, 9, 11} and B = {1, 2, 3, 5, 8, 10, 11}. Find n(A ∩ B).",2
-q1u3yuq1-d5ovuv,Mathematics,Sets and Venn diagrams,True,pending,,"A = {1, 2, 7, 10} and B = {1, 2, 3, 4, 8, 12}. Find n(A ∪ B).",8
-qtu47mx-al36k9,Mathematics,Sets and Venn diagrams,True,pending,,How many proper subsets has a set of 3 elements?,7
-q1y37wzm-mixmc6,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 25 elements and n(A) = 18. Find n(A′).,7
-qi26ze4-1pqm9n8,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 37 students play football and 3 of them also play volleyball. How many play football only?",34
-q1vuzi1o-11wj286,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 35, n(B) = 25 and n(A ∩ B) = 23, find n(A ∪ B).",37
-q1prb5ng-16vbeuu,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 66, 41 offer Mathematics, 20 offer Physics and 8 offer neither. How many offer both subjects?",3
-q193dltt-hlu5sp,Mathematics,Sets and Venn diagrams,True,pending,,"Of 41 people, 36 like rice, 15 like beans and 13 like both. How many like neither?",3
-q1523lv6-16wij9s,Mathematics,Sets and Venn diagrams,True,pending,,"A = {2, 3, 4, 9, 11} and B = {2, 3, 5, 6, 7, 8, 11}. Find n(A ∩ B).",3
-q5ocl3p-1hoz9jb,Mathematics,Sets and Venn diagrams,True,pending,,"A = {5, 7, 8, 11, 12} and B = {3, 5, 7, 9}. Find n(A ∪ B).",7
-qq3jh2u-llaa20,Mathematics,Sets and Venn diagrams,True,pending,,How many subsets has a set with 4 elements?,16
-q1rdmdaz-khbfpj,Mathematics,Sets and Venn diagrams,True,pending,,ξ has 29 elements and n(A) = 20. Find n(A′).,9
-qqikfxb-xo7oj7,Mathematics,Sets and Venn diagrams,True,pending,,"In a group, 38 students play football and 10 of them also play volleyball. How many play football only?",28
-qkq1h7k-1nsz1b8,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A) = 30, n(B) = 19 and n(A ∩ B) = 11, find n(A ∪ B).",38
-q1p327cc-67ps8c,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 60, 16 offer Mathematics, 46 offer Physics and 2 offer neither. How many offer both subjects?",4
-qqi1thy-1onp74a,Mathematics,Sets and Venn diagrams,True,pending,,"Of 107 people, 82 like rice, 18 like beans and 5 like both. How many like neither?",12
-q1r0lodj-pmokfx,Mathematics,Sets and Venn diagrams,True,pending,,"A = {1, 3, 5, 9, 10} and B = {2, 3, 10, 12}. Find n(A ∩ B).",2
+qqn7qxo-19qu7b6,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 34, n(B) = 11 and n(A ∩ B) = 10, find n(A ∪ B).",35
+qt4h1yt-qfgd5p,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 3, 7, 9, 12} and B = {2, 3, 4, 9, 10}. Find n(A ∩ B).",3
+q4b5n4t-vz091j,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 3, 6, 9} and B = {1, 5, 6, 9, 11, 12}. Find n(A ∪ B).",7
+qh2m8gv-w6djn5,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many subsets has a set with 6 elements?,64
+qjhilnv-1cxsktv,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many proper subsets has a set of 6 elements?,63
+q1ru7d1d-yjctmd,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 27 elements and n(A) = 12. Find n(A′).,15
+qd84lpq-1q6xawk,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 23 students play football and 9 of them also play volleyball. How many play football only?",14
+q1gl8f5v-1z2q0z,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 20, n(B) = 38 and n(A ∩ B) = 12, find n(A ∪ B).",46
+q1uokox7-1pwk7sh,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"Of 99 people, 70 like rice, 65 like beans and 46 like both. How many like neither?",10
+qcp9tdi-w8spvi,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 3, 6, 8, 9, 11, 12} and B = {1, 2, 3, 6, 8, 10, 11}. Find n(A ∩ B).",5
+q1lp8ibw-6ipp0i,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 2, 4, 11, 12} and B = {4, 6, 10, 12}. Find n(A ∪ B).",7
+q56je2q-xy0wfq,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many subsets has a set with 7 elements?,128
+qbtnjzv-1f7bnth,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many proper subsets has a set of 5 elements?,31
+q1tl0k5l-19pyhsv,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 59 elements and n(A) = 40. Find n(A′).,19
+q43a0lx-1y3i4d3,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 20 students play football and 12 of them also play volleyball. How many play football only?",8
+qs216ix-1y00odr,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 34, n(B) = 32 and n(A ∩ B) = 18, find n(A ∪ B).",48
+qisp8sh-n05405,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 94, 71 offer Mathematics, 38 offer Physics and 1 offer neither. How many offer both subjects?",16
+q1vkf1uf-z74fv7,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 3, 4, 7, 9, 10, 11} and B = {4, 6, 7, 8, 10, 12}. Find n(A ∩ B).",3
+q1c2obpb-1wdmuon,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 3, 6, 9, 11, 12} and B = {1, 3, 5, 11}. Find n(A ∪ B).",8
+q5tbqt1-km1yhh,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many subsets has a set with 3 elements?,8
+q19st85p-xfkke1,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 26 elements and n(A) = 10. Find n(A′).,16
+q16entfc-1wiqera,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 37 students play football and 5 of them also play volleyball. How many play football only?",32
+q97ego1-epbf21,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 21, n(B) = 34 and n(A ∩ B) = 7, find n(A ∪ B).",48
+q10lznxa-rccm7w,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 40, 23 offer Mathematics, 27 offer Physics and 6 offer neither. How many offer both subjects?",16
+q1yof163-1kva813,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 2, 4, 8} and B = {2, 3, 5, 7, 9, 10}. Find n(A ∩ B).",1
+qa902dy-1fhbesg,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 6, 8, 9, 11} and B = {2, 5, 6, 7, 11, 12}. Find n(A ∪ B).",8
+qujdeq3-f842gd,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many proper subsets has a set of 4 elements?,15
+q1wqrni7-ukgmm3,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 52 elements and n(A) = 10. Find n(A′).,42
+q4ybn2q-1k7czg,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 40 students play football and 8 of them also play volleyball. How many play football only?",32
+q4ss7t1-nbewrz,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 13, n(B) = 35 and n(A ∩ B) = 10, find n(A ∪ B).",38
+q1bj7jkt-nv9sfz,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {5, 9, 10, 11, 12} and B = {1, 7, 8, 9, 12}. Find n(A ∩ B).",2
+q1a22u7e-adkdrc,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 5, 6, 10, 11} and B = {7, 8, 10, 11}. Find n(A ∪ B).",7
+q1u8gu8g-yp686w,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many subsets has a set with 8 elements?,256
+q1hgpyio-1iduvoo,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many proper subsets has a set of 7 elements?,127
+q1hz9t0i-g6buno,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 43 elements and n(A) = 38. Find n(A′).,5
+qy3gne5-132ahgb,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 29 students play football and 11 of them also play volleyball. How many play football only?",18
+qd4ww48-13varhc,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 24, n(B) = 19 and n(A ∩ B) = 14, find n(A ∪ B).",29
+q18kgdhn-1pj3f6h,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 59, 22 offer Mathematics, 47 offer Physics and 6 offer neither. How many offer both subjects?",16
+q1c1w8ny-c5o8xu,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {3, 4, 6, 7, 11, 12} and B = {1, 4, 5, 7, 11}. Find n(A ∪ B).",8
+q1n7s820-18ysew,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 32 elements and n(A) = 22. Find n(A′).,10
+q1enboxo-dh91qw,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 17 students play football and 11 of them also play volleyball. How many play football only?",6
+q1g8gnip-17hjkhl,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 11, n(B) = 22 and n(A ∩ B) = 4, find n(A ∪ B).",29
+q1d822uz-uoukgp,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 58, 35 offer Mathematics, 33 offer Physics and 2 offer neither. How many offer both subjects?",12
+q17wuw0y-17w3rfg,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 4, 7, 9, 11} and B = {1, 2, 3, 5, 8, 10, 11}. Find n(A ∩ B).",2
+q1u3yuq1-d5ovuv,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 2, 7, 10} and B = {1, 2, 3, 4, 8, 12}. Find n(A ∪ B).",8
+qtu47mx-al36k9,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many proper subsets has a set of 3 elements?,7
+q1y37wzm-mixmc6,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 25 elements and n(A) = 18. Find n(A′).,7
+qi26ze4-1pqm9n8,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 37 students play football and 3 of them also play volleyball. How many play football only?",34
+q1vuzi1o-11wj286,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 35, n(B) = 25 and n(A ∩ B) = 23, find n(A ∪ B).",37
+q1prb5ng-16vbeuu,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 66, 41 offer Mathematics, 20 offer Physics and 8 offer neither. How many offer both subjects?",3
+q193dltt-hlu5sp,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"Of 41 people, 36 like rice, 15 like beans and 13 like both. How many like neither?",3
+q1523lv6-16wij9s,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 3, 4, 9, 11} and B = {2, 3, 5, 6, 7, 8, 11}. Find n(A ∩ B).",3
+q5ocl3p-1hoz9jb,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {5, 7, 8, 11, 12} and B = {3, 5, 7, 9}. Find n(A ∪ B).",7
+qq3jh2u-llaa20,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,How many subsets has a set with 4 elements?,16
+q1rdmdaz-khbfpj,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,ξ has 29 elements and n(A) = 20. Find n(A′).,9
+qqikfxb-xo7oj7,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a group, 38 students play football and 10 of them also play volleyball. How many play football only?",28
+qkq1h7k-1nsz1b8,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 30, n(B) = 19 and n(A ∩ B) = 11, find n(A ∪ B).",38
+q1p327cc-67ps8c,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 60, 16 offer Mathematics, 46 offer Physics and 2 offer neither. How many offer both subjects?",4
+qqi1thy-1onp74a,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"Of 107 people, 82 like rice, 18 like beans and 5 like both. How many like neither?",12
+q1r0lodj-pmokfx,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 3, 5, 9, 10} and B = {2, 3, 10, 12}. Find n(A ∩ B).",2
 qty30jp-1meuuw3,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 2x² + 2x + 1 is divided by (x + 2).,−19
 q1sinzoz-4lbwqp,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,"If (x − 3) is a factor of x² + kx − 6, find k.",−1
 q18v1me0-1pp5svq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Expand (x − 6)(x + 6). The coefficient of x is ___.,0
@@ -5040,36 +5040,36 @@ qpush62-1mtu64w,English,Mechanics: spelling and punctuation,True,English desk re
 qa083hr-1h6xwix,English,Mechanics: spelling and punctuation,True,English desk review,E02-O03.1,Choose the correctly spelt word.,mischievous
 q10f1vj2-rsti7y,English,Mechanics: spelling and punctuation,True,English desk review,E02-O03.1,Choose the correctly spelt word.,neighbour
 q9fciaw-1hvxyyy,English,Mechanics: spelling and punctuation,True,English desk review,E02-O03.1,Choose the correctly spelt word.,perseverance
-qnsi69e-tgmqbs,English,Concord (agreement),True,pending,,Choose the correct option: Neither the principal nor the teachers ___ aware of the change.,were
-q1vslqw2-2j9vdk,English,Concord (agreement),True,pending,,Choose the correct option: The furniture in the hall ___ new.,is
-q1nhbg06-rssgkm,English,Concord (agreement),True,pending,,Choose the correct option: Each of the boys ___ a book.,has
-q1tfst37-s3czu7,English,Concord (agreement),True,pending,,Choose the correct option: The news ___ shocking.,was
-qp7zrtj-1g9k4tj,English,Concord (agreement),True,pending,,Choose the correct option: Mathematics ___ my favourite subject.,is
-q1s66rm2-1hwb7y2,English,Concord (agreement),True,pending,,Choose the correct option: The police ___ investigating the case.,are
-q1jf3fcv-jlzl4b,English,Concord (agreement),True,pending,,Choose the correct option: One of the boys who ___ late was punished.,were
-q5bk8dr-1ht8m9n,English,Concord (agreement),True,pending,,Choose the correct option: Either the manager or his assistants ___ responsible.,are
-q1ik49dp-1p9leoz,English,Concord (agreement),True,pending,,Choose the correct option: A number of students ___ absent today.,are
-qd72b8a-ggnzle,English,Concord (agreement),True,pending,,Choose the correct option: The number of students ___ increasing.,is
-q1r1xw0c-1yq58ok,English,Concord (agreement),True,pending,,Choose the correct option: Bread and butter ___ my usual breakfast.,is
-qoj5z53-j113in,English,Concord (agreement),True,pending,,Choose the correct option: The boy as well as his sisters ___ coming.,is
-q1y80ovz-7sczan,English,Concord (agreement),True,pending,,Choose the correct option: Everyone in the class ___ passed.,has
-qe02y9d-11aztxh,English,Concord (agreement),True,pending,,Choose the correct option: Physics and Chemistry ___ taught on Mondays.,are
-q1oiyey0-y60cg0,English,Concord (agreement),True,pending,,"Choose the correct option: The teacher, with all her pupils, ___ gone on a trip.",has
-q1ixiy9a-1uxkvjm,English,Concord (agreement),True,pending,,Choose the correct option: Ten kilometres ___ a long way to walk.,is
-q1rhix45-1lg6v9x,English,Concord (agreement),True,pending,,Choose the correct option: Neither of the two roads ___ safe.,is
-qbhwaz2-183oxv6,English,Concord (agreement),True,pending,,Choose the correct option: The scissors ___ on the table.,are
-q1cnkoon-1ekd5ox,English,Concord (agreement),True,pending,,Choose the correct option: There ___ many reasons for his failure.,are
-qlbiqed-slloef,English,Concord (agreement),True,pending,,Choose the correct option: Measles ___ a contagious disease.,is
-q1qptrg2-1u2x1ys,English,Concord (agreement),True,pending,,Choose the correct option: The poor ___ in need of help.,are
-qlqypfr-1uopnkn,English,Concord (agreement),True,pending,,Choose the correct option: Not only the pupils but also the teacher ___ tired.,was
-qrwmxe3-18znfr5,English,Concord (agreement),True,pending,,Choose the correct option: Two-thirds of the land ___ under water.,is
-q1m7cxmw-19scmqy,English,Concord (agreement),True,pending,,Choose the correct option: Two-thirds of the students ___ present.,are
-q1lm5ggb-c3w1d9,English,Concord (agreement),True,pending,,Choose the correct option: The pair of shoes ___ expensive.,is
-q6fbfkc-ttnbrs,English,Concord (agreement),True,pending,,Choose the correct option: Economics ___ taught in most schools.,is
-q1xkkp50-9qdpgu,English,Concord (agreement),True,pending,,Choose the correct option: The crowd ___ shouting at the referee.,was
-qemmilk-d5m0aa,English,Concord (agreement),True,pending,,Choose the correct option: The proceeds of the sale ___ shared equally.,were
-q1ukjkqa-14mi3o0,English,Concord (agreement),True,pending,,Choose the correct option: Politics ___ a dirty game.,is
-qjy7o1f-2pd6w3,English,Concord (agreement),True,pending,,Choose the correct option: Neither the girls nor the boy ___ ready.,was
+qnsi69e-tgmqbs,English,Concord (agreement),True,English desk review,E02-O04.8,Use proximity agreement. Neither the caretaker nor the guards ___ on duty last night.,were
+q1vslqw2-2j9vdk,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The furniture in the hall ___ new.,is
+q1nhbg06-rssgkm,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Each of the boys ___ a book.,has
+q1tfst37-s3czu7,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The news ___ shocking.,was
+qp7zrtj-1g9k4tj,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Mathematics ___ my favourite subject.,is
+q1s66rm2-1hwb7y2,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The police ___ investigating the case.,are
+q1jf3fcv-jlzl4b,English,Concord (agreement),True,English desk review,E02-O04.8,Several boys arrived late. One of the boys who ___ late received a warning.,were
+q5bk8dr-1ht8m9n,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Either the manager or his assistants ___ responsible.,are
+q1ik49dp-1p9leoz,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: A number of students ___ absent today.,are
+qd72b8a-ggnzle,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The number of students ___ increasing.,is
+q1r1xw0c-1yq58ok,English,Concord (agreement),True,English desk review,E02-O04.8,"Bread and butter, considered as one meal, ___ my usual breakfast.",is
+qoj5z53-j113in,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The boy as well as his sisters ___ coming.,is
+q1y80ovz-7sczan,English,Concord (agreement),True,English desk review,E02-O04.8,Everyone in the class ___ already passed the test.,has
+qe02y9d-11aztxh,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Physics and Chemistry ___ taught on Mondays.,are
+q1oiyey0-y60cg0,English,Concord (agreement),True,English desk review,E02-O04.8,"The teacher, with all her pupils, ___ just gone on a trip.",has
+q1ixiy9a-1uxkvjm,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Ten kilometres ___ a long way to walk.,is
+q1rhix45-1lg6v9x,English,Concord (agreement),True,English desk review,E02-O04.8,Use formal singular agreement. Neither of the two roads ___ safe today.,is
+qbhwaz2-183oxv6,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The scissors ___ on the table.,are
+q1cnkoon-1ekd5ox,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: There ___ many reasons for his failure.,are
+qlbiqed-slloef,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Measles ___ a contagious disease.,is
+q1qptrg2-1u2x1ys,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The poor ___ in need of help.,are
+qlqypfr-1uopnkn,English,Concord (agreement),True,English desk review,E02-O04.8,Use proximity agreement. Not only the pupils but also the teacher ___ tired yesterday.,was
+qrwmxe3-18znfr5,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Two-thirds of the land ___ under water.,is
+q1m7cxmw-19scmqy,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Two-thirds of the students ___ present.,are
+q1lm5ggb-c3w1d9,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The pair of shoes ___ expensive.,is
+q6fbfkc-ttnbrs,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Economics ___ taught in most schools.,is
+q1xkkp50-9qdpgu,English,Concord (agreement),True,English desk review,E02-O04.8,Treat the crowd as a single unit. The crowd ___ moving as one towards the exit yesterday.,was
+qemmilk-d5m0aa,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: The proceeds of the sale ___ shared equally.,were
+q1ukjkqa-14mi3o0,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct option: Politics ___ a dirty game.,is
+qjy7o1f-2pd6w3,English,Concord (agreement),True,English desk review,E02-O04.8,Use proximity agreement. Neither the girls nor the boy ___ ready yesterday.,was
 q1q3ycr2-1c5undq,English,"Mood, tense, aspect and number",True,pending,,"Choose the correct option: By the time we arrived, the film ___.",had started
 q1q6b8j8-1d7icp4,English,"Mood, tense, aspect and number",True,pending,,Choose the correct option: She ___ in Lagos since 2015.,has lived
 qzamck0-emej16,English,"Mood, tense, aspect and number",True,pending,,Choose the correct option: I ___ to the market when it began to rain.,was going
@@ -5518,12 +5518,12 @@ qp601tk-1deeh0s,English,Synthesis of ideas (summary),True,English desk review,,W
 qa1xro6-19cgbb0,English,Synthesis of ideas (summary),True,English desk review,,Which is NOT given as a reason for keeping uniforms?,They make lessons shorter.
 q6c3q0j-1mfcy7b,English,Synthesis of ideas (summary),True,English desk review,,Which is the best summary of the passage?,Chike walked home cheerfully after his bicycle broke down because he had promised his mother.
 q1jgom11-d6rmzf,English,Synthesis of ideas (summary),True,English desk review,,Which is the best summary of the passage?,"Phones help learning but distract, so students should be taught to use them with self-control."
-q1ngx2kx-1xheh1d,English,Concord (agreement),True,pending,,Choose the correct sentence.,Each of the boys has a pen.
-qvrvzvx-foinfb,English,Concord (agreement),True,pending,,The quality of these phones ___ improving.,is
-q1xy3gqm-13r3xqa,English,Concord (agreement),True,pending,,Neither the coach nor the players ___ ready.,are
-qfr1zkb-kbzlnp,English,Concord (agreement),True,pending,,Neither the manager nor the assistants ___ available today.,are
-q1xbeaou-1fgq41k,English,Concord (agreement),True,pending,,Each of the candidates ___ required to present an identity card.,is
-qyo59e2-1b6r37k,English,Concord (agreement),True,pending,,The quality of the answers ___ improved.,has
+q1ngx2kx-1xheh1d,English,Concord (agreement),True,English desk review,E02-O04.8,Choose the correct sentence.,Each of the boys has a pen.
+qvrvzvx-foinfb,English,Concord (agreement),True,English desk review,E02-O04.8,The quality of these phones ___ improving.,is
+q1xy3gqm-13r3xqa,English,Concord (agreement),True,English desk review,E02-O04.8,Neither the coach nor the players ___ ready.,are
+qfr1zkb-kbzlnp,English,Concord (agreement),True,English desk review,E02-O04.8,Neither the manager nor the assistants ___ available today.,are
+q1xbeaou-1fgq41k,English,Concord (agreement),True,English desk review,E02-O04.8,Each of the candidates ___ required to present an identity card.,is
+qyo59e2-1b6r37k,English,Concord (agreement),True,English desk review,E02-O04.8,The quality of the answers ___ improved.,has
 q1hf4snw-w72ri0,English,Clause and sentence patterns,True,pending,,Which is a subordinate clause?,when the bell rang
 qlth43i-14mg5fa,English,Clause and sentence patterns,True,pending,,"“The rain stopped, and the sun appeared” is a ___ sentence.",compound
 q1ijo75f-yid2of,English,Clause and sentence patterns,True,pending,,A clause must contain a subject and a ___.,finite verb
@@ -5721,24 +5721,24 @@ q1o68zvi-kljy0m,Mathematics,"Indices, logarithms and surds",True,pending,,Evalua
 q1x2jxe4-o21r5s,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 81^(3/4).,27
 q15blcvi-vqtnbw,Mathematics,"Indices, logarithms and surds",True,pending,,"Given log₁₀2=0.3010 and log₁₀7=0.8451, find log₂7 to 3 significant figures.",2.81
 qsofwzi-qzdhzu,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₄8.,3/2
-q1n52x9b-1h2ba7h,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A)=12, n(B)=9 and n(A∩B)=4, find n(A∪B).",17
-qkm9hew-o6g0cs,Mathematics,Sets and Venn diagrams,True,pending,,"How many subsets has {a, b, c, d}?",16
-qcvy36i-1otd4zc,Mathematics,Sets and Venn diagrams,True,pending,,"ξ = {1,…,8}, A = {2,4,6,8}. List A′.","{1,3,5,7}"
-qyau9vw-1r4j6ky,Mathematics,Sets and Venn diagrams,True,pending,,"In a group of 40, 25 study A, 18 study B and 8 study both. How many study neither?",5
-q1djzkwg-1w584ka,Mathematics,Sets and Venn diagrams,True,pending,,"If n(ξ)=60 and n(A)=35, find n(A′).",25
-q1oadur3-121o0ur,Mathematics,Sets and Venn diagrams,True,pending,,"In a class of 50, 28 study Biology, 25 study Chemistry and 10 study neither. How many study both?",13
-q1uo2e1a-7z231e,Mathematics,Sets and Venn diagrams,True,pending,,"Find n(A∪B∪C) if the set sizes are 20, 18 and 15; pair intersections are 8, 6 and 5; triple intersection is 3.",37
-q1jquupa-1al9f3a,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A)=24, n(A∩B)=9, n(A∩C)=7 and n(A∩B∩C)=4, how many elements are in A only?",12
-q1ao7573-1cthlif,Mathematics,Sets and Venn diagrams,True,pending,,"A class has 40 students and 37 are in at least one of A, B or C. How many are in none?",3
-q1oq9rne-13pci4i,Mathematics,Sets and Venn diagrams,True,pending,,"In a group of 50, 28 belong to A, 23 belong to B and 11 belong to both. How many belong to neither set?",10
-q1mpsboh-86f20f,Mathematics,Sets and Venn diagrams,True,pending,,"In a class, 30 study A, 25 study B and 9 study both. How many study exactly one of the two subjects?",37
-q1f6398m-6evz34,Mathematics,Sets and Venn diagrams,True,pending,,"In a group of 50, n(A)=22, n(B)=20, n(C)=18, pair intersections are 8, 7 and 6, and the triple intersection is 3. How many belong to none?",8
-qtn0jof-1btxi37,Mathematics,Sets and Venn diagrams,True,pending,,"If n(A∩B)=10 and n(A∩B∩C)=4, how many elements belong to A and B only?",6
-q1tnhk8w-1eik5he,Mathematics,Sets and Venn diagrams,True,pending,,A set contains five distinct elements. How many proper subsets does it have?,31
-q1jcyuqa-141l1aw,Mathematics,Sets and Venn diagrams,True,pending,,A and B are disjoint sets. What is n(A∩B)?,0
-q7xsxp6-wgvrnq,Mathematics,Sets and Venn diagrams,True,pending,,"If A={1,2,3} and B={3,4}, what is A∪(A∩B)?","{1,2,3}"
-q15lo9ec-q3uts4,Mathematics,Sets and Venn diagrams,True,pending,,"In a universal set of 60 elements, n(A)=30, n(B)=28, n(C)=25; the pairwise intersections are 12, 10 and 9, and n(A∩B∩C)=4. How many are in none of the sets?",4
-qii3n7x-1n423tb,Mathematics,Sets and Venn diagrams,True,pending,,"Using the same data, how many elements belong to C only?",10
+q1n52x9b-1h2ba7h,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A)=12, n(B)=9 and n(A∩B)=4, find n(A∪B).",17
+qkm9hew-o6g0cs,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,"How many subsets has {a, b, c, d}?",16
+qcvy36i-1otd4zc,Mathematics,Sets and Venn diagrams,True,calculated,M04-O01.4,"ξ = {1,…,8}, A = {2,4,6,8}. List A′.","{1,3,5,7}"
+qyau9vw-1r4j6ky,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a group of 40, 25 study A, 18 study B and 8 study both. How many study neither?",5
+q1djzkwg-1w584ka,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.3,"If n(ξ)=60 and n(A)=35, find n(A′).",25
+q1oadur3-121o0ur,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 50, 28 study Biology, 25 study Chemistry and 10 study neither. How many study both?",13
+q1uo2e1a-7z231e,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.3,"Find n(A∪B∪C) if the set sizes are 20, 18 and 15; pair intersections are 8, 6 and 5; triple intersection is 3.",37
+q1jquupa-1al9f3a,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.4,"If n(A)=24, n(A∩B)=9, n(A∩C)=7 and n(A∩B∩C)=4, how many elements are in A only?",12
+q1ao7573-1cthlif,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.3,"A class has 40 students and 37 are in at least one of A, B or C. How many are in none?",3
+q1oq9rne-13pci4i,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a group of 50, 28 belong to A, 23 belong to B and 11 belong to both. How many belong to neither set?",10
+q1mpsboh-86f20f,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.1,"In a class, 30 study A, 25 study B and 9 study both. How many study exactly one of the two subjects?",37
+q1f6398m-6evz34,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.3,"In a group of 50, n(A)=22, n(B)=20, n(C)=18, pair intersections are 8, 7 and 6, and the triple intersection is 3. How many belong to none?",8
+qtn0jof-1btxi37,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.4,"If n(A∩B)=10 and n(A∩B∩C)=4, how many elements belong to A and B only?",6
+q1tnhk8w-1eik5he,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,A set contains five distinct elements. How many proper subsets does it have?,31
+q1jcyuqa-141l1aw,Mathematics,Sets and Venn diagrams,True,mathematics desk review,M04-O01.3,A and B are disjoint sets. What is n(A∩B)?,0
+q7xsxp6-wgvrnq,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.2,"If A={1,2,3} and B={3,4}, what is A∪(A∩B)?","{1,2,3}"
+q15lo9ec-q3uts4,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.3,"In a universal set of 60 elements, n(A)=30, n(B)=28, n(C)=25; the pairwise intersections are 12, 10 and 9, and n(A∩B∩C)=4. How many are in none of the sets?",4
+qii3n7x-1n423tb,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.4,"If n(C)=25, n(A∩C)=10, n(B∩C)=9 and n(A∩B∩C)=4, how many elements belong to C only?",10
 qb3t130-12g8xwc,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ + 2x − 5 is divided by (x − 1).,−2
 qs5ej8r-qkeud9,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x² − 9.,(x − 3)(x + 3)
 q1ltcgcw-1azexve,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Make a the subject of v = u + at.,a = (v − u)/t
@@ -6589,6 +6589,14 @@ q3obja3-1uv7bc7,Chemistry,Atomic structure and isotopes,True,"new, author checke
 q1wfq844-35tt12,Chemistry,Atomic structure and isotopes,True,"new, author checked",C04-O07.2,"A sample contains only ¹⁰B and ¹¹B. Taking isotope masses as their mass numbers, the mean is 10.8. What percentage is ¹⁰B?",20%
 q81r0ie-1s0i2rq,Chemistry,Atomic structure and isotopes,True,"new, author checked",C04-O04.1,How many unpaired electrons does a ground-state nitrogen atom with Z = 7 have?,Three
 q1v9w1tj-pu748v,Chemistry,Atomic structure and isotopes,True,"new, author checked",C04-O09.1,One complete s subshell and one complete p subshell contain how many orbitals and electrons respectively?,4 and 8
+q445zu5-198omgt,English,Concord (agreement),True,"new, author checked",E02-O04.8,The only one of the candidates who ___ qualified for both finals is Efe.,has
+q1oragz-l4th4b,English,Concord (agreement),True,"new, author checked",E02-O04.8,More than one applicant ___ requested a review of the scores.,has
+q1nnhqyu-bgzbvy,English,Concord (agreement),True,"new, author checked",E02-O04.8,"The results of the survey, together with the signed report, ___ now available.",are
+q16iolox-4xxxxz,English,Concord (agreement),True,"new, author checked",E02-O04.8,Which revision keeps both people as equal grammatical subjects?,Ada and Tunde are ready.
+q1rw3o5i-umehwo,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O01.1,Which set is infinite?,Positive multiples of 24
+qjm6vua-1qu4ri0,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O01.2,"For S = {2, 4}, which statement is true?",{2} ⊆ S
+q1s7aun8-fp7ka0,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O03.3,"Within a fixed universe, which region represents people who swim (S) but do not run (R)?",S ∩ R′
+qf6k4c6-dy0q3w,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O04.3,"Three clubs have 20, 18 and 16 members. Each pair shares 6 members, including 2 in all three. How many belong to exactly one club?",24
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
@@ -6656,9 +6664,9 @@ q1371dv4-1c14ug4,Chemistry,"Acids, bases and salts",False,pending,,Which salt is
 q128ytwy-rooxzy,English,"Parts of speech: nouns, verbs and adjectives",False,pending,,Which word is the verb in: “The technician repaired the phone”?,repaired
 q1h8oaic-nv4p04,English,"Parts of speech: nouns, verbs and adjectives",False,pending,,Which word is an adjective in: “She bought a durable phone”?,durable
 q1e1ah8k-1s45b62,English,"Parts of speech: nouns, verbs and adjectives",False,pending,,Which of these is an abstract noun?,Honesty
-q1hbvn00-4alfwq,English,Concord: subject–verb agreement,False,pending,,Choose the correct sentence.,Each of the players has a kit.
-q1y0a9bx-1yh2z1p,English,Concord: subject–verb agreement,False,pending,,The quality of the products ___ excellent.,is
-q1to2b2c-166uvga,English,Concord: subject–verb agreement,False,pending,,Neither the principal nor the teachers ___ present.,were
+q1hbvn00-4alfwq,English,Concord: subject–verb agreement,False,English desk review,E02-O04.8,Choose the correct sentence.,Each of the players has a kit.
+q1y0a9bx-1yh2z1p,English,Concord: subject–verb agreement,False,English desk review,E02-O04.8,The quality of the products ___ excellent.,is
+q1to2b2c-166uvga,English,Concord: subject–verb agreement,False,English desk review,E02-O04.8,Neither the principal nor the teachers ___ present.,were
 q515162-kr3zxc,English,"Comprehension: inference, tone and main idea",False,pending,,A conclusion drawn from clues in a passage is called ___.,an inference
 q1advsml-1acj7c5,English,"Comprehension: inference, tone and main idea",False,pending,,The central point of a passage is its ___.,main idea
 qgkzv2t-9cmz67,English,"Comprehension: inference, tone and main idea",False,pending,,A writer who calls a policy “dangerously careless” most likely has a ___ tone.,critical

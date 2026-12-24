@@ -1,5 +1,14 @@
 # JAMB Prep development progress
 
+## Sets and Concord after 865f6b3
+
+33 topics, 106/594 full local objectives and 243/277 defined skills. Reviewed practice contains 1,978 records. Of 6,685 identities, 2,409 keys were calculated, 884 desk reviewed, 170 author checked and 3,222 pending.
+
+M04 page 2 covers all four objectives. scripts/sets_check.py evaluates 80 records by finite enumeration, cardinality and disjoint regions. The remaining disjointness key follows from the empty intersection. Slot 5746 now supplies the missing region data. Revision 7 preserves credit for earlier attempts. Four new applications include classification, subset notation, difference and three-set reasoning.
+
+English page 2 E02-O04.8 covers agreement only. The parent remains partial. The 44 desk checks distinguish the subject head, relative antecedent, proximity, quantity and collective readings. British plural collective readings and informal neither agreement are accommodated on older papers. Four new applications remain author checked. See topic-review.csv and legacy-stems.json for evidence.
+
+Passed local source, identity, offline, touch, 1,000 seeded papers, backup and interrupted update checks. Next is P03 vectors, then C04 bonding and nuclear chemistry.
 ## Curriculum milestone after 83b425d
 
 Eight more lesson topics met the local rubric. Synonyms and antonyms, binary operations and matrices, friction and elasticity, atomic structure and the periodic table account for 521 earlier identities and 36 new applications. See curriculum/english-batch.md, binary-batch.md, mechanics-wave.md and chem-final.md for methods and exceptions. Corrections include four impossible electron distributions, friction rounding, the distinction between elastic and proportional limits, and four explanations that confused examples with proof of commutativity.

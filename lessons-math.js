@@ -141,7 +141,7 @@ L('Sets and Venn diagrams','Sets and Venn diagrams',[
  ['A and B are disjoint sets. What is n(A∩B)?',['0','1','n(A)+n(B)','n(A)n(B)'],0,'Disjoint sets have no common elements, so their intersection is the empty set and its cardinality is 0.'],
  ['If A={1,2,3} and B={3,4}, what is A∪(A∩B)?',['{1,2,3}','{3}','{1,2,3,4}','∅'],0,'A∩B={3}; therefore A∪(A∩B)={1,2,3}. This illustrates the absorption law.'],
  ['In a universal set of 60 elements, n(A)=30, n(B)=28, n(C)=25; the pairwise intersections are 12, 10 and 9, and n(A∩B∩C)=4. How many are in none of the sets?',['4','8','6','10'],0,'The union is 30+28+25−12−10−9+4=56; none=60−56=4.'],
- ['Using the same data, how many elements belong to C only?',['10','8','12','14'],0,'C only=n(C)−n(A∩C)−n(B∩C)+n(A∩B∩C)=25−10−9+4=10.']]),
+ ['If n(C)=25, n(A∩C)=10, n(B∩C)=9 and n(A∩B∩C)=4, how many elements belong to C only?',['10','8','12','14'],0,'C only=n(C)−n(A∩C)−n(B∩C)+n(A∩B∩C)=25−10−9+4=10.']]),
 
 L('Polynomials, factor/remainder theorems and simultaneous equations','Polynomials, factor/remainder theorems and simultaneous equations',[
  ['Operations and factorising','Add or subtract like terms; multiply term by term; divide by long division or by factorising. Common factors first, then difference of two squares a² − b² = (a − b)(a + b), then trinomials such as x² + 5x + 6 = (x + 2)(x + 3). Cubes: a³ − b³ = (a − b)(a² + ab + b²).'],

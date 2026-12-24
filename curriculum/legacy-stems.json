@@ -759,6 +759,42 @@
     "Choose the word opposite in meaning to “rapid”.",
     "The region experienced rapid economic growth. Choose the word or phrase opposite in meaning to “rapid” as used here."
   ],
+  "5048": [
+    "Choose the correct option: Neither the principal nor the teachers ___ aware of the change.",
+    "Use proximity agreement. Neither the caretaker nor the guards ___ on duty last night."
+  ],
+  "5054": [
+    "Choose the correct option: One of the boys who ___ late was punished.",
+    "Several boys arrived late. One of the boys who ___ late received a warning."
+  ],
+  "5058": [
+    "Choose the correct option: Bread and butter ___ my usual breakfast.",
+    "Bread and butter, considered as one meal, ___ my usual breakfast."
+  ],
+  "5060": [
+    "Choose the correct option: Everyone in the class ___ passed.",
+    "Everyone in the class ___ already passed the test."
+  ],
+  "5062": [
+    "Choose the correct option: The teacher, with all her pupils, ___ gone on a trip.",
+    "The teacher, with all her pupils, ___ just gone on a trip."
+  ],
+  "5064": [
+    "Choose the correct option: Neither of the two roads ___ safe.",
+    "Use formal singular agreement. Neither of the two roads ___ safe today."
+  ],
+  "5069": [
+    "Choose the correct option: Not only the pupils but also the teacher ___ tired.",
+    "Use proximity agreement. Not only the pupils but also the teacher ___ tired yesterday."
+  ],
+  "5074": [
+    "Choose the correct option: The crowd ___ shouting at the referee.",
+    "Treat the crowd as a single unit. The crowd ___ moving as one towards the exit yesterday."
+  ],
+  "5077": [
+    "Choose the correct option: Neither the girls nor the boy ___ ready.",
+    "Use proximity agreement. Neither the girls nor the boy ___ ready yesterday."
+  ],
   "5236": [
     "Choose the word that has the same vowel sound as “seat”.",
     "In careful British speech, which word has the same stressed vowel as “seat”?"
@@ -1018,6 +1054,10 @@
   "5587": [
     "Which syllable carries primary stress in the noun “PHOtography”?",
     "Which syllable carries primary stress in the noun “photography”?"
+  ],
+  "5746": [
+    "Using the same data, how many elements belong to C only?",
+    "If n(C)=25, n(A∩C)=10, n(B∩C)=9 and n(A∩B∩C)=4, how many elements belong to C only?"
   ],
   "5803": [
     "If A is 2 × 3 and B is 3 × 4, the order of AB is ___.",

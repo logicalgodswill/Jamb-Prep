@@ -342,5 +342,27 @@
     "05:explain atomic and ionic radii",
     "05:explain ionisation energy and exceptions",
     "05:compare electronegativity and electron affinity"
+  ],
+  "M04-O01": [
+    "02:classify finite and infinite sets",
+    "02:distinguish membership and inclusion",
+    "02:identify disjoint sets and the empty intersection",
+    "02:take a complement relative to a universe"
+  ],
+  "M04-O02": [
+    "03:count a union",
+    "02:count subsets and proper subsets",
+    "03:count excluded elements"
+  ],
+  "M04-O03": [
+    "03:combine intersections unions and complements",
+    "03:apply absorption",
+    "03:translate a difference using complements"
+  ],
+  "M04-O04": [
+    "04:find exclusive regions",
+    "04:recover overlaps and outside counts",
+    "04:compute three-set totals",
+    "04:remove overlapping regions"
   ]
 }
