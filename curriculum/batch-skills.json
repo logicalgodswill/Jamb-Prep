@@ -1660,5 +1660,83 @@
   "P40-O17": [
     "13+15:matter wavelength",
     "15:uncertainty bound"
+  ],
+  "C16-O01": [
+    "02:metallic bonding and properties"
+  ],
+  "C16-O02": [
+    "03+10+11+18+19:ore to route"
+  ],
+  "C16-O03": [
+    "03+10:reactivity and electrolysis"
+  ],
+  "C16-O04": [
+    "02+03:displacement"
+  ],
+  "C16-O05": [
+    "10:property and application"
+  ],
+  "C16-O06": [
+    "04+05+09+10+18+19:hydroxides and complexes",
+    "03+09:flame tests"
+  ],
+  "C16-O07": [
+    "04+08:brine and salt recovery",
+    "06+07:Solvay cycle",
+    "09:lime cycle"
+  ],
+  "C16-O08": [
+    "04+09:amphoterism and thermal behaviour"
+  ],
+  "C16-O09": [
+    "04+06+07+08+09:industrial applications"
+  ],
+  "C16-O10": [
+    "09:cement and setting"
+  ],
+  "C16-O11": [
+    "10:alumina purification"
+  ],
+  "C16-O12": [
+    "11:tin minerals"
+  ],
+  "C16-O13": [
+    "11:tin reduction"
+  ],
+  "C16-O14": [
+    "11:tin applications"
+  ],
+  "C16-O15": [
+    "12+13+14+15+16+17:transition properties"
+  ],
+  "C16-O16": [
+    "13+14+16+17:electrons and catalysis"
+  ],
+  "C16-O17": [
+    "15:complex names and charges"
+  ],
+  "C16-O18": [
+    "18:iron extraction and flux"
+  ],
+  "C16-O19": [
+    "18:corrosion and protection"
+  ],
+  "C16-O20": [
+    "18:forms of iron and steel"
+  ],
+  "C16-O21": [
+    "19:copper ores and extraction"
+  ],
+  "C16-O22": [
+    "19:conductivity and copper salts"
+  ],
+  "C16-O23": [
+    "19:crystallising copper sulfate"
+  ],
+  "C16-O24": [
+    "20:alloy constituents and applications"
+  ],
+  "C16-O25": [
+    "20:advantage and tradeoff"
   ]
 }

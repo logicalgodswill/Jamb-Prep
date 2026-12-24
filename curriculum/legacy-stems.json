@@ -1747,6 +1747,110 @@
     "The equilibrium constant expression for 2SO₂ + O₂ ⇌ 2SO₃ is ___.",
     "The concentration expression Kc for the gas equilibrium 2SO₂ + O₂ ⇌ 2SO₃ is ___."
   ],
+  "4695": [
+    "Haematite (Fe₂O₃) is an ore of ___.",
+    "Which metal is recovered when carbon monoxide removes oxygen from haematite?"
+  ],
+  "4697": [
+    "Bauxite is an ore of ___.",
+    "A refinery separates red mud from dissolved aluminate in processing bauxite. Which metal is ultimately recovered?"
+  ],
+  "4699": [
+    "Cassiterite (SnO₂) is an ore of ___.",
+    "Which metal can be recovered by carbon reduction of concentrated cassiterite?"
+  ],
+  "4701": [
+    "Galena (PbS) is an ore of ___.",
+    "Which metal forms the principal sulfide in galena and is used in traditional type metal?"
+  ],
+  "4703": [
+    "Zinc blende (ZnS) is an ore of ___.",
+    "Which metal for galvanising is obtained from zinc blende?"
+  ],
+  "4705": [
+    "Chalcopyrite (CuFeS₂) is an ore of ___.",
+    "In conventional chalcopyrite smelting, iron enters the slag. Which metal is the principal product?"
+  ],
+  "4707": [
+    "Rock salt (NaCl) is an ore of ___.",
+    "Which metal forms at the cathode during electrolysis of molten rock salt?"
+  ],
+  "4708": [
+    "Brass is an alloy of ___.",
+    "Which metals form the common yellow brass used for taps?"
+  ],
+  "4709": [
+    "Bronze is an alloy of ___.",
+    "Traditional tin bronze for statues contains mainly ___."
+  ],
+  "4710": [
+    "Steel is an alloy of ___.",
+    "The basic constituents of plain carbon steel are ___."
+  ],
+  "4711": [
+    "Solder is an alloy of ___.",
+    "Traditional leaded soft solder for joining metals contains ___."
+  ],
+  "4712": [
+    "Duralumin is an alloy of ___.",
+    "Which group includes the base metal and two important additions in duralumin?"
+  ],
+  "4713": [
+    "Stainless steel is an alloy of ___.",
+    "Which metals are found together in typical 18/8 stainless steel?"
+  ],
+  "4714": [
+    "Type metal is an alloy of ___.",
+    "Traditional type metal for printing is based on ___."
+  ],
+  "4715": [
+    "When sodium hydroxide solution is added to a solution containing Cu²⁺, it gives ___.",
+    "Which observation fits Cu²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4716": [
+    "When sodium hydroxide solution is added to a solution containing Fe²⁺, it gives ___.",
+    "Which observation fits fresh Fe²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4717": [
+    "When sodium hydroxide solution is added to a solution containing Fe³⁺, it gives ___.",
+    "Which observation fits Fe³⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4718": [
+    "When sodium hydroxide solution is added to a solution containing Zn²⁺, it gives ___.",
+    "Which observation fits Zn²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4719": [
+    "When sodium hydroxide solution is added to a solution containing Al³⁺, it gives ___.",
+    "Which observation fits Al³⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4720": [
+    "When sodium hydroxide solution is added to a solution containing Pb²⁺, it gives ___.",
+    "Which observation fits Pb²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4721": [
+    "When sodium hydroxide solution is added to a solution containing Ca²⁺, it gives ___.",
+    "Which observation fits Ca²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4724": [
+    "Iron is extracted ___.",
+    "In the conventional blast furnace iron is obtained from haematite ___."
+  ],
+  "4725": [
+    "Copper is extracted ___.",
+    "Which route describes copper recovery from a sulfide concentrate?"
+  ],
+  "4726": [
+    "Zinc is extracted ___.",
+    "Which route can recover zinc from zinc blende?"
+  ],
+  "4731": [
+    "Cryolite is added in the extraction of aluminium in order to ___.",
+    "What is the main thermal advantage of dissolving alumina in molten cryolite? It helps to ___."
+  ],
+  "4734": [
+    "Steel is preferred to iron because it ___.",
+    "Compared with soft pure iron, hardened chromium stainless steel is preferred for a kitchen blade because it ___."
+  ],
   "4804": [
     "The functional group of the alkanamines is ___.",
     "The functional group of primary alkanamines is ___."
@@ -2678,5 +2782,13 @@
   "6369": [
     "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure at constant temperature shifts equilibrium:",
     "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), decreasing volume at constant temperature shifts equilibrium:"
+  ],
+  "6382": [
+    "Which metal is commonly protected from corrosion by galvanising iron?",
+    "Which metal forms the sacrificial coating when iron is galvanised?"
+  ],
+  "6383": [
+    "Which metal is obtained from its oxide by reduction with carbon in a blast furnace?",
+    "Which metal is obtained from its oxide mainly by carbon monoxide reduction in a blast furnace?"
   ]
 }

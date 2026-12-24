@@ -12,6 +12,34 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qag33kc-1g5u09i','qhkmcv0-1qu2duw'],
+  ['q1sbe77f-oxu9rt','q11rl263-w6qlh9'],
+  ['q7a461a-nslv3q','q14j6sln-z6zp5d'],
+  ['qq5dnc5-1gq0boz','q1iot4jr-1vhb6bf'],
+  ['q1xczt1k-ubvruk','q8k2fjg-zp2yos'],
+  ['q188b560-1runbjw','q1dey3gg-1d4dcr0'],
+  ['q1bv7oe3-1q55vl7','q18i6njq-1se68fo'],
+  ['q17cnzx2-lehwri','q1u6lmbs-ya0bm0'],
+  ['qlo4z9l-e1vd01','qc85t19-56g8bp'],
+  ['q1fx32nb-3ledvp','q1owfui2-16nuw62'],
+  ['qasiu35-snazlh','q882epm-m6woam'],
+  ['qcbmqdw-16xmc3c','qj1892c-15h1rpo'],
+  ['q1av8igh-o6itrt','q1sors2w-cnb16a'],
+  ['q12oq4g8-11hdpwi','qt1azjg-1u6ceeq'],
+  ['qykdrl3-ofvjuj','q1jdjyn4-1e6t256'],
+  ['q1rleu7f-qxbgjp','q5141cm-1d0zhda'],
+  ['q1dy2ma8-1v32ohu','quimj6p-t56kcj'],
+  ['q10vsi37-s6rslf','qlaiqde-dpns1u'],
+  ['qxmlbp-18abo4z','qo3lak8-1mcmd4i'],
+  ['q13t16x-1hkq75','q1hlq3fe-1kd4074'],
+  ['qp7ettg-1xyh7hg','qrlford-1223pph'],
+  ['qt8hx6o-1t1yvnq','qpfc3lb-1ymzpud'],
+  ['q1ih71b6-t4xzpa','q8hw8t8-jza3hs'],
+  ['q1iu5gmg-7m0b1q','qopfhz3-8oz68h'],
+  ['q1bkuj6c-xu4egq','q1gl95dy-1yoe0fi'],
+  ['q3u7kbh-1pldu19','qqptdkc-1q8hx76'],
+  ['qs04e4q-1xtqj3e','q19c5oav-8g9c5b'],
+  ['qgeitfc-tp3n8i','q1yjet2x-aplw3x'],
   ['qy3hj06-cxjqyu','q1upln7i-165a1ig'],
   ['q1qbgpoy-9kawk6','qrmci6j-zi18jx'],
   ['q1pzd3cb-vyz4ed','q1hg6ep6-jij3nc'],
@@ -989,6 +1017,8 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['qpfc3lb-1ymzpud','1023'],
+  ['qopfhz3-8oz68h','1023'],
   ['qdemqn0-1oz8boe','1023'],
   ['qmyrwtz-113ufnv','1032'],
   ['q1ppl2ga-upmu20','2103'],
@@ -1318,7 +1348,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:19, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:20, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1565,6 +1595,14 @@ const batchSeventeenCredit = {
     "c2"
   ]
 };
+const batchEighteenCredit = {
+  "qpfc3lb-1ymzpud": [
+    "c1"
+  ],
+  "qopfhz3-8oz68h": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1691,6 +1729,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18].includes(record.revision)) &&
        batchSeventeenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19].includes(record.revision)) &&
+       batchEighteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

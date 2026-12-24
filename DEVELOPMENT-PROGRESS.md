@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Metals after f21b0df
+
+Hosted 51659367967 passed for modern physics. Reviewed 54 C16 records, added 15 provisional applications and expanded instruction on purification, ore routes, lime and cement, qualitative analysis, complex names and alloys. Corrected the reversed galvanising premise and the overgeneralisation about steel corrosion. Distinguished traditional solders and stainless grades. Two overlapping sulfide routes have new distractors with prior credit through revision 19. Local checks passed including recovery, 2000 papers and offline upgrade from f21b0df.
+
+491/594 locally supported objectives, two partial and 101 candidates. 858 mapped skills and 98 groups. 5734 standalone plus 60 grouped slots. 4079 calculated, 2051 desk, 565 author-only and 387 pending. Next C15 gas properties, observations, industrial chemistry and carbon.
+
 ## Modern physics after 8b1c51a
 
 Hosted 51658941744 passed for electronics. P40 pages 17–18 preserves the two provisional isotope items. Rechecked 60 calculations including 50 previously evaluated half-life records plus eight conceptual decisions. Specified beta-minus, retained beta-plus credit on older saves through revision 18, corrected gamma attenuation and distinguished parent isotope mass from the total sample. Added an energy ladder and 15 provisional questions covering model limitations, emission, X-rays, decay, mass defect, diffraction and uncertainty.

@@ -829,3 +829,31 @@ P40-O15.2,P40-O15,18,P40-C11,18,fusion and fission,local rubric met
 P40-O16.1,P40-O16,18,P40-C13 P40-C14,18,photon and electron evidence,local rubric met
 P40-O17.1,P40-O17,18,P40-C13 P40-C15,18,matter wavelength,local rubric met
 P40-O17.2,P40-O17,18,P40-C15,18,uncertainty bound,local rubric met
+C16-O01.1,C16-O01,9,C16-C02,9,metallic bonding and properties,local rubric met
+C16-O02.1,C16-O02,9,C16-C03 C16-C10 C16-C11 C16-C18 C16-C19,10 9,ore to route,local rubric met
+C16-O03.1,C16-O03,9,C16-C03 C16-C10,10 9,reactivity and electrolysis,local rubric met
+C16-O04.1,C16-O04,9,C16-C02 C16-C03,9,displacement,local rubric met
+C16-O05.1,C16-O05,9,C16-C10,10,property and application,local rubric met
+C16-O06.1,C16-O06,9,C16-C04 C16-C05 C16-C09 C16-C10 C16-C18 C16-C19,10 9,hydroxides and complexes,local rubric met
+C16-O06.2,C16-O06,9,C16-C03 C16-C09,9,flame tests,local rubric met
+C16-O07.1,C16-O07,9,C16-C04 C16-C08,9,brine and salt recovery,local rubric met
+C16-O07.2,C16-O07,9,C16-C06 C16-C07,9,Solvay cycle,local rubric met
+C16-O07.3,C16-O07,9,C16-C09,9,lime cycle,local rubric met
+C16-O08.1,C16-O08,9,C16-C04 C16-C09,9,amphoterism and thermal behaviour,local rubric met
+C16-O09.1,C16-O09,9,C16-C04 C16-C06 C16-C07 C16-C08 C16-C09,9,industrial applications,local rubric met
+C16-O10.1,C16-O10,9,C16-C09,9,cement and setting,local rubric met
+C16-O11.1,C16-O11,10,C16-C10,10,alumina purification,local rubric met
+C16-O12.1,C16-O12,10,C16-C11,10,tin minerals,local rubric met
+C16-O13.1,C16-O13,10,C16-C11,10,tin reduction,local rubric met
+C16-O14.1,C16-O14,10,C16-C11,10,tin applications,local rubric met
+C16-O15.1,C16-O15,10,C16-C12 C16-C13 C16-C14 C16-C15 C16-C16 C16-C17,10,transition properties,local rubric met
+C16-O16.1,C16-O16,10,C16-C13 C16-C14 C16-C16 C16-C17,10,electrons and catalysis,local rubric met
+C16-O17.1,C16-O17,10,C16-C15,10,complex names and charges,local rubric met
+C16-O18.1,C16-O18,10,C16-C18,10,iron extraction and flux,local rubric met
+C16-O19.1,C16-O19,10,C16-C18,10,corrosion and protection,local rubric met
+C16-O20.1,C16-O20,10,C16-C18,10,forms of iron and steel,local rubric met
+C16-O21.1,C16-O21,10,C16-C19,10,copper ores and extraction,local rubric met
+C16-O22.1,C16-O22,10,C16-C19,10,conductivity and copper salts,local rubric met
+C16-O23.1,C16-O23,10,C16-C19,10,crystallising copper sulfate,local rubric met
+C16-O24.1,C16-O24,10,C16-C20,10,alloy constituents and applications,local rubric met
+C16-O25.1,C16-O25,10,C16-C20,10,advantage and tradeoff,local rubric met
