@@ -715,3 +715,26 @@ C17-O16.1,C17-O16,11,C17-C05,11,sulphur cross-links,local rubric met
 C17-O17.1,C17-O17,11,C17-C06,11,terminal alkyne observation,local rubric met
 C17-O18.1,C17-O18,11,C17-C02 C17-C07,10 11,aromatic versus aliphatic,local rubric met
 C17-O19.1,C17-O19,11,C17-C07,11,benzene bonding and reactivity,local rubric met
+C17-O20.1,C17-O20,11,C17-C08 C17-C09,11,compare alcohol structures and oxidation,local rubric met
+C17-O21.1,C17-O21,11,C17-C08 C17-C09,11,fermentation and distillation,local rubric met
+C17-O21.2,C17-O21,11,C17-C08,11,ethene hydration,local rubric met
+C17-O22.1,C17-O22,11,C17-C08,11,ethanol fuel tradeoffs,local rubric met
+C17-O23.1,C17-O23,11,C17-C09,11,Lucas observations,local rubric met
+C17-O24.1,C17-O24,11,C17-C10,11,identify carbonyl position,local rubric met
+C17-O24.2,C17-O24,11,C17-C10,11,compare oxidation tests,local rubric met
+C17-O25.1,C17-O25,11,C17-C11,11,compare carboxylic acids,local rubric met
+C17-O25.2,C17-O25,11,C17-C11,11,neutralisation and esterification,local rubric met
+C17-O30.1,C17-O30,12,C17-C14,12,plant sources,local rubric met
+C17-O31.1,C17-O31,12,C17-C14,12,classify saccharides,local rubric met
+C17-O32.1,C17-O32,12,C17-C14,12,hydrolysis products,local rubric met
+C17-O32.2,C17-O32,12,C17-C14,12,dehydration,local rubric met
+C17-O33.1,C17-O33,12,C17-C14,12,food pharmaceutical and textile uses,local rubric met
+C17-O34.1,C17-O34,12,C17-C14,12,reducing sugars and starch,local rubric met
+C17-O35.1,C17-O35,12,C17-C15,12,amino acids and peptide links,local rubric met
+C17-O36.1,C17-O36,12,C17-C15,12,protein hydrolysis methods and products,local rubric met
+C17-O37.1,C17-O37,12,C17-C15 C17-C16,12,protein and amino acid tests,local rubric met
+C17-O37.2,C17-O37,12,C17-C16,12,enzymes and activity,local rubric met
+C17-O38.1,C17-O38,12,C17-C17,12,natural and synthetic polymers,local rubric met
+C17-O39.1,C17-O39,12,C17-C17,12,addition versus condensation,local rubric met
+C17-O40.1,C17-O40,12,C17-C17,12,materials and uses,local rubric met
+C17-O41.1,C17-O41,12,C17-C17,12,heat response and cross-links,local rubric met

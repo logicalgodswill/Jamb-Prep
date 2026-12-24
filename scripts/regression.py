@@ -74,6 +74,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='dc8f0000d086d9be32c1310faea0893756a210e79db7286c6040ff01999ff967'
     prior=page.evaluate('examSlots.slice(0,6904).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='5fdcc4848ecf694fb25ff6e79f4be51b385934d60a6a8f5d6fa3501ac3d16ae6'
+    prior=page.evaluate('examSlots.slice(0,6917).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='cf573d715bdc1be450b29ca4ccab2ee56a753adf8883d75914bc868ec07948ac'
     original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -102,7 +104,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,522,2778], Chemistry:[30,301,1347]
+        Physics:[45,522,2778], Chemistry:[30,313,1359]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -110,7 +112,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1391','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1403','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -174,9 +176,9 @@ def check_bank(page):
       }
       // The old cubic had three roots among the choices. The grouping
       // exercise offered an equivalent intermediate factorisation.
-      for(const [slot,choices] of [[5750,[1,2]],[5762,[1]],[4750,[3]]]){
+      for(const [slot,choices] of [[5750,[1,2]],[5762,[1]],[4750,[3]],[4827, [2]], [4856, [1]], [4859, [1, 3]], [4860, [2]], [4861, [0]]]){
         const ids=sampleTestIds().filter(i=>i!==slot);
-        const pos=slot===4750?140:60;
+        const pos=slot<5526?140:60;
         if(ids.length===180)ids.splice(pos,1);
         ids.splice(pos,0,slot);
         const order=ids.map((_,i)=>179-i);
@@ -185,7 +187,7 @@ def check_bank(page):
           picks[179-pos]=pick;
           const save=encodeRun({ids,order,picks,pos:179-pos,flags:Array(180).fill(false),endAt:Date.now()+50000},examSlots);
           const recover=r=>decodeRun(r,examSlots,slotIndex).picks[179-pos];
-          check(recover({...save,revision:slot===4750?14:13})===examSlots[slot].a,'prior revised option credit');
+          check(recover({...save,revision:slot===4750?14:slot<5526?15:13})===examSlots[slot].a,'prior revised option credit');
           check(recover(save)===pick && pick!==examSlots[slot].a,'revised revised option credit');
         }
       }

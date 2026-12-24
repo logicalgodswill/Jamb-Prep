@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## C17 completion after 8426dec
+
+Reviewed 78 existing records across C17-O20–25 and O30–41. Preserved earlier soap and amine work. Added 12 provisional applications, an oxidation map, test interpretation, polymer diagrams and worked acid and peptide calculations. Distinguished Lucas substitution from oxidation, clarified the primary amine and carbonyl tests, corrected the cellulose hydrolysis product to free glucose, disambiguated protein tests and specified nylon-6,6. Revision 16 protects prior credit on five revised questions. No deleted slots.
+
+Local identity, integrity, cache, both sets of 1,000 papers, saved answers, offline startup and interrupted updates passed including upgrades from be58705 and 8426dec. Now 89 groups, 739 mapped skills, 399/594 locally supported objectives, two partial and 193 candidates. 3929 calculated, 1878 desk, 492 author-only and 710 pending of 7009. Reviewed rotation has 5121 standalone plus 60 passage slots. Next review lesson-only science drills before the remaining inorganic and physics groups. External moderation, physical A06 checks and 2027 syllabus confirmation remain open.
+
 ## C17 hydrocarbons after be58705
 
 Hosted run 51613909390 passed. Checked 69 bank records and three prerequisites. Identified LPG as primarily propane and butane. Separated spark ignition and compression ignition options, retaining old credit for the broad vehicle answer in the diesel record. Revision 15 and both mock samplers are tested. The seven-carbon isomer count is an extension outside C17-C04 and excluded from new exams and the reviewed rotation. Added 13 author-only items plus a chain and benzene diagram. Terminal alkyne tests are interpreted only as written observations.

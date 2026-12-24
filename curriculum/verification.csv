@@ -335,14 +335,14 @@ qrp4tz8-1nz1kz8,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01
 qw3tkx3-1m4y0qh,Chemistry,Metals and their compounds,True,pending,,Iron is extracted from its ores in a ___.,blast furnace
 q1uub6pp-1l7djpv,Chemistry,Metals and their compounds,True,pending,,Brass is an alloy of ___.,copper and zinc
 q13qh757-apjg2p,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,chemistry desk review,C17-O01.1,The general formula of the alkenes is ___.,CₙH₂ₙ
-q1fpxp7a-gognui,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Ethanol can be produced by the fermentation of ___ using yeast.,glucose (sugar)
-q16qy7fu-1maqjrq,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,"Ethanol is oxidised by acidified potassium dichromate(VI), in excess, to ___.",ethanoic acid
-q1on13zr-y6vrdb,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of alkanoic acids is ___.,–COOH
+q1fpxp7a-gognui,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O21.1,Ethanol can be produced by the fermentation of ___ using yeast.,glucose (sugar)
+q16qy7fu-1maqjrq,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,"Ethanol is oxidised by acidified potassium dichromate(VI), in excess, to ___.",ethanoic acid
+q1on13zr-y6vrdb,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The functional group of alkanoic acids is ___.,–COOH
 q1xih2x1-10ixk0n,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.1,Soap is made by heating fats or oils with ___.,sodium hydroxide solution
 q1il98he-1vcxphe,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Detergents differ from soaps because they ___.,do not form scum with hard water
-qnme0fc-pq6lqg,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,"Starch is detected by adding ___, which gives a blue-black colour.",iodine solution
-q1scmraz-1pvdq75,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Proteins are polymers of ___.,amino acids
-qyib00z-1e7s0if,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Polythene is formed from ethene by ___ polymerisation.,addition
+qnme0fc-pq6lqg,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O34.1,"Starch is detected by adding ___, which gives a blue-black colour.",iodine solution
+q1scmraz-1pvdq75,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O35.1,Proteins are polymers of ___.,amino acids
+qyib00z-1e7s0if,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,Polythene is formed from ethene by ___ polymerisation.,addition
 q8s25tl-iqol21,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O05.2,Which micro-organism is used in baking and brewing?,yeast
 qjuq269-1rkgc89,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O03.1,Which of these is a heavy chemical?,tetraoxosulphate(VI) acid
 qlvw7tp-1j5k4wj,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O02.1,A raw material for making soap is ___.,palm oil (fats and oils)
@@ -4791,40 +4791,40 @@ q15r0yv4-138smpa,Chemistry,Organic compounds: nomenclature and hydrocarbons,True
 q1tjbfx1-gyodl1,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,calculated,C17-O02.1,What is the IUPAC name of CH₃CH₂CH(CH₃)CH₂CH₂CH₂CH₃?,3-methylheptane
 q9r8q7a-3qk17q,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,calculated,C17-O02.1,What is the IUPAC name of CH₃CH(CH₃)CH₂CH₂CH₂CH₂CH₃?,2-methylheptane
 q1obv11w-1asjw44,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,calculated,C17-O01.1,The molecular formula of hexyne is ___.,C₆H₁₀
-q9ztxg0-3hje5k,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of the alkanols is ___.,–OH
-qtn1qzb-1972z55,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of the alkanals is ___.,–CHO
-q1xrv518-17eu784,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of the alkanones is ___.,>C=O (carbonyl in the chain)
-q184niyv-5afjhd,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of the alkanoic acids is ___.,–COOH
-q1gb3ors-1h7sozs,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of the alkanoates (esters) is ___.,–COO–
-qte9e8a-1uzc1r2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of the alkanamines is ___.,–NH₂
-qa9fbh7-mnf18d,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of CH₃CHO is ___.,ethanal
-q1wsirue-lg0fxe,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of ethanal is ___.,CH₃CHO
-qj2p7mt-fbodb1,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of CH₃COCH₃ is ___.,propanone
-qwdypai-iubqvc,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of propanone is ___.,CH₃COCH₃
-qc0ei5y-1nex9gy,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of HCOOH is ___.,methanoic acid
-q1mo8838-133mv0o,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of methanoic acid is ___.,HCOOH
-q3lj7di-17eh1wy,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of CH₃COOH is ___.,ethanoic acid
-qgv7tph-7tyyrx,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of ethanoic acid is ___.,CH₃COOH
-q1okjz8y-cgtewg,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of C₂H₅OH is ___.,ethanol
-qgkjjul-v116ln,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of ethanol is ___.,C₂H₅OH
-q1efv7pk-1f14rzu,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of CH₃OH is ___.,methanol
-q1matrp4-a66kmm,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of methanol is ___.,CH₃OH
-q1wnqdut-18qcde7,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of CH₃CH₂CH₂OH is ___.,propan-1-ol
-q9hkefq-1fw8m7q,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of propan-1-ol is ___.,CH₃CH₂CH₂OH
-q18detwc-1sz47xc,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of CH₃CH(OH)CH₃ is ___.,propan-2-ol
-q146xfc9-y3mb93,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of propan-2-ol is ___.,CH₃CH(OH)CH₃
-q1rltq6d-1cllt07,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The IUPAC name of HCHO is ___.,methanal
-q1eoqt5x-n06qtf,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The formula of methanal is ___.,HCHO
-q1bbw1yr-1acan7,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Ethanol is produced industrially by ___.,fermentation of sugar using yeast
-q1y802xg-1wzman2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The oxidation of a primary alkanol with acidified K₂Cr₂O₇ gives first ___.,an alkanal
-qlostss-1e8b5so,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The oxidation of a secondary alkanol gives ___.,an alkanone
-q1cybtvi-jkt8lu,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Tertiary alkanols are resistant to oxidation because ___.,the carbon bearing –OH has no hydrogen atom
-qmyrwtz-113ufnv,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Alkanals and alkanones are distinguished by ___.,"Fehling’s or Tollens’ test, which only alkanals give"
-q1b8zxns-1coqz4k,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The Lucas test is used to distinguish between ___.,"primary, secondary and tertiary alkanols"
-qv4m2d1-1oo8dav,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Ethanoic acid reacts with ethanol in the presence of concentrated H₂SO₄ to give ___.,ethyl ethanoate
-q1e5kckm-yrq0ya,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Ethanedioic (oxalic) acid is an example of ___.,a dicarboxylic acid
-qa1aclu-1h2bj6g,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Glycerol is ___.,"a polyhydric alkanol (propane-1,2,3-triol)"
-q1a6yks-15mfw3u,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Local gin (ogogoro) is produced by the ___ of fermented palm wine.,distillation
+q9ztxg0-3hje5k,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The functional group of the alkanols is ___.,–OH
+qtn1qzb-1972z55,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The functional group of the alkanals is ___.,–CHO
+q1xrv518-17eu784,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The functional group of the alkanones is ___.,>C=O (carbonyl in the chain)
+q184niyv-5afjhd,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The functional group of the alkanoic acids is ___.,–COOH
+q1gb3ors-1h7sozs,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O04.1,The functional group of the alkanoates (esters) is ___.,–COO–
+qte9e8a-1uzc1r2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O04.1,The functional group of primary alkanamines is ___.,–NH₂
+qa9fbh7-mnf18d,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The IUPAC name of CH₃CHO is ___.,ethanal
+q1wsirue-lg0fxe,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The formula of ethanal is ___.,CH₃CHO
+qj2p7mt-fbodb1,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The IUPAC name of CH₃COCH₃ is ___.,propanone
+qwdypai-iubqvc,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The formula of propanone is ___.,CH₃COCH₃
+qc0ei5y-1nex9gy,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The IUPAC name of HCOOH is ___.,methanoic acid
+q1mo8838-133mv0o,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The formula of methanoic acid is ___.,HCOOH
+q3lj7di-17eh1wy,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The IUPAC name of CH₃COOH is ___.,ethanoic acid
+qgv7tph-7tyyrx,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The formula of ethanoic acid is ___.,CH₃COOH
+q1okjz8y-cgtewg,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The IUPAC name of C₂H₅OH is ___.,ethanol
+qgkjjul-v116ln,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The formula of ethanol is ___.,C₂H₅OH
+q1efv7pk-1f14rzu,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The IUPAC name of CH₃OH is ___.,methanol
+q1matrp4-a66kmm,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The formula of methanol is ___.,CH₃OH
+q1wnqdut-18qcde7,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The IUPAC name of CH₃CH₂CH₂OH is ___.,propan-1-ol
+q9hkefq-1fw8m7q,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The formula of propan-1-ol is ___.,CH₃CH₂CH₂OH
+q18detwc-1sz47xc,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The IUPAC name of CH₃CH(OH)CH₃ is ___.,propan-2-ol
+q146xfc9-y3mb93,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The formula of propan-2-ol is ___.,CH₃CH(OH)CH₃
+q1rltq6d-1cllt07,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The IUPAC name of HCHO is ___.,methanal
+q1eoqt5x-n06qtf,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,The formula of methanal is ___.,HCHO
+q1bbw1yr-1acan7,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O21.1,Ethanol is produced industrially by ___.,fermentation of sugar using yeast
+q1y802xg-1wzman2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The oxidation of a primary alkanol with acidified K₂Cr₂O₇ gives first ___.,an alkanal
+qlostss-1e8b5so,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,The oxidation of a secondary alkanol gives ___.,an alkanone
+q1cybtvi-jkt8lu,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,Tertiary alkanols are resistant to oxidation because ___.,the carbon bearing –OH has no hydrogen atom
+qmyrwtz-113ufnv,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.2,"In a comparison of ethanal with propanone, which observation distinguishes them?",a silver mirror with Tollens’ reagent for the alkanal only
+q1b8zxns-1coqz4k,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O23.1,The Lucas test is used to distinguish between ___.,"primary, secondary and tertiary alkanols"
+qv4m2d1-1oo8dav,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.2,Ethanoic acid reacts with ethanol in the presence of concentrated H₂SO₄ to give ___.,ethyl ethanoate
+q1e5kckm-yrq0ya,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,Ethanedioic (oxalic) acid is an example of ___.,a dicarboxylic acid
+qa1aclu-1h2bj6g,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,Glycerol is ___.,"a polyhydric alkanol (propane-1,2,3-triol)"
+q1a6yks-15mfw3u,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O21.1,Local gin (ogogoro) is produced by the ___ of fermented palm wine.,distillation
 qv4fsly-trtxnq,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when methanoic acid reacts with butan-1-ol is ___.,butyl methanoate
 q1ebnnm3-psm3k3,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.1,Which reagent converts a triglyceride into a hard sodium soap on heating?,sodium hydroxide solution
 q1cppmyg-1iw0iiq,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O27.1,"When a triglyceride is saponified, which organic product forms alongside the soap?",glycerol
@@ -4844,31 +4844,31 @@ qwm1lsc-127vogy,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk rev
 qvjyxrw-oagnve,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when ethanoic acid reacts with ethanol is ___.,ethyl ethanoate
 qvr5h5-1obo2ul,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when methanoic acid reacts with methanol is ___.,methyl methanoate
 q1n5wqxk-ryt38a,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The ester formed when propanoic acid reacts with methanol is ___.,methyl propanoate
-qo1qi0a-15t1r9m,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of sucrose gives ___.,glucose and fructose
-q85nbha-1i3g5k,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of maltose gives ___.,two molecules of glucose
-qlj90ar-348old,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of lactose gives ___.,glucose and galactose
-qbnvgqz-2la8jh,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of starch gives ___.,many glucose molecules
-q1h2uyke-xd8ow2,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The complete hydrolysis of cellulose gives ___.,many glucose molecules (β-linked)
-q1yi9eom-5d2j1c,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Starch gives ___.,blue-black colour with iodine solution
-qd61o25-f5lzhr,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,A reducing sugar such as glucose gives ___.,a red precipitate with Fehling’s solution
-q9zxl4v-1vv2o8j,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,A protein gives ___.,a violet colour in the Biuret test
-q1688rdw-1mso0no,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,A protein with a benzene ring gives ___.,a yellow-to-orange colour in the xanthoproteic test
-ql74k09-1oki3y3,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,An amino acid gives ___.,a purple colour with ninhydrin
-q1bw6bnf-8rzccf,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Polythene is formed from ___.,ethene (addition polymerisation)
-q1w4h83n-1247u1b,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,PVC is formed from ___.,chloroethene (addition polymerisation)
-q1qz1s12-uiwjqa,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Polystyrene is formed from ___.,phenylethene (addition polymerisation)
-q1gnaxqr-1ibwu6x,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Nylon is formed from ___.,a diamine and a dicarboxylic acid (condensation polymerisation)
-q1uvqs6r-y3m0yn,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Terylene is formed from ___.,a diol and a dicarboxylic acid (condensation polymerisation)
-q4ki3s8-xjnww2,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Natural rubber is formed from ___.,"2-methylbuta-1,3-diene (isoprene)"
-qp8ocmw-1pj3p2g,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Glucose and fructose are examples of ___.,monosaccharides
-q2kjbv6-14uh4au,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Which of the following is a non-reducing sugar?,sucrose
-qzvhgql-158sfr7,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Proteins are polymers of ___.,amino acids
-qa3aamv-17xu5gx,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Enzymes are ___.,"biological catalysts, usually proteins"
-q1u6b8fg-efvtse,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,An enzyme loses its activity at high temperature because it is ___.,denatured
-q16u3sak-jm0266,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Vulcanisation of rubber is carried out with ___.,sulphur
-q1s47f4-17o044m,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Thermosetting plastics ___.,cannot be softened again by heating after setting
-q1fy7i7m-ugv3rw,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Cellulose is obtained from ___.,cotton and wood
-qqq2fpw-1ohn0ee,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The hydrolysis of starch is catalysed by ___.,amylase or dilute acid
+qo1qi0a-15t1r9m,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O32.1,The complete hydrolysis of sucrose gives ___.,glucose and fructose
+q85nbha-1i3g5k,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O32.1,The complete hydrolysis of maltose gives ___.,two molecules of glucose
+qlj90ar-348old,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O32.1,The complete hydrolysis of lactose gives ___.,glucose and galactose
+qbnvgqz-2la8jh,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O32.1,The complete hydrolysis of starch gives ___.,many glucose molecules
+q1h2uyke-xd8ow2,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O32.1,The complete hydrolysis of cellulose gives ___.,individual glucose molecules
+q1yi9eom-5d2j1c,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O34.1,Starch gives ___.,blue-black colour with iodine solution
+qd61o25-f5lzhr,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O34.1,A reducing sugar such as glucose gives ___.,a red precipitate with Fehling’s solution
+q9zxl4v-1vv2o8j,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O37.1,Which observation specifically tests for multiple peptide bonds in a protein?,a violet colour in the Biuret test
+q1688rdw-1mso0no,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O37.1,Which observation specifically indicates aromatic residues such as tyrosine in a protein?,a yellow-to-orange colour in the xanthoproteic test
+ql74k09-1oki3y3,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O37.1,Which characteristic colour test is positive for free glycine?,a purple colour with ninhydrin
+q1bw6bnf-8rzccf,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,Polythene is formed from ___.,ethene (addition polymerisation)
+q1w4h83n-1247u1b,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,PVC is formed from ___.,chloroethene (addition polymerisation)
+q1qz1s12-uiwjqa,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,Polystyrene is formed from ___.,phenylethene (addition polymerisation)
+q1gnaxqr-1ibwu6x,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,"Nylon-6,6 is formed from ___.",a diamine and a dicarboxylic acid (condensation polymerisation)
+q1uvqs6r-y3m0yn,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,Terylene is formed from ___.,a diol and a dicarboxylic acid (condensation polymerisation)
+q4ki3s8-xjnww2,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O38.1,Natural rubber is formed from ___.,"2-methylbuta-1,3-diene (isoprene)"
+qp8ocmw-1pj3p2g,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O31.1,Glucose and fructose are examples of ___.,monosaccharides
+q2kjbv6-14uh4au,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O34.1,Which of the following is a non-reducing sugar?,sucrose
+qzvhgql-158sfr7,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O35.1,Proteins are polymers of ___.,amino acids
+qa3aamv-17xu5gx,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O37.2,Enzymes are ___.,"biological catalysts, usually proteins"
+q1u6b8fg-efvtse,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O37.2,An enzyme loses its activity at high temperature because it is ___.,denatured
+q16u3sak-jm0266,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O38.1,Vulcanisation of rubber is carried out with ___.,sulphur
+q1s47f4-17o044m,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O41.1,Thermosetting plastics ___.,cannot be softened again by heating after setting
+q1fy7i7m-ugv3rw,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O30.1,Cellulose is obtained from ___.,cotton and wood
+qqq2fpw-1ohn0ee,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O32.1,The hydrolysis of starch is catalysed by ___.,amylase or dilute acid
 q19rvl81-1qni6al,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O02.1,The raw materials for the manufacture of soap are ___.,fats or oils and sodium hydroxide
 qxi2hh6-14revfk,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O02.1,The raw materials for the manufacture of cement are ___.,limestone and clay
 qnkocav-lg00od,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O02.1,The usual feedstocks for soda-lime glass are ___.,"sand, sodium trioxocarbonate(IV) and calcium trioxocarbonate(IV)"
@@ -6382,24 +6382,24 @@ q1iu92wc-n9w7bu,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,
 q1vg4onl-ntublj,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,chemistry desk review,C17-O01.1,What is the molecular formula of an alkene with three carbon atoms and one carbon-carbon double bond?,C₃H₆
 q1iw3de4-1pdgxxa,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,chemistry desk review,C17-O04.1,What is the IUPAC name of CH₃CH₂CH₂OH?,Propan-1-ol
 q1bxxpe-5ftnwm,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,chemistry desk review,C17-O10.1,Which reagent can distinguish an alkene from an alkane at room temperature?,Bromine water
-qixalmn-116i47n,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,The functional group of an alkanoic acid is ___.,–COOH
-q173d266-1s0hv7w,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Oxidation of a primary alkanol can produce an ___.,alkanal
-q1l1ddif-nm9ext,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Which compound is a ketone?,propanone
-q113jttw-1yddhn2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Which functional group identifies an alkanol?,–OH
-q1mznpwu-1ufyync,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Which compound gives a positive silver-mirror test with Tollens’ reagent?,Ethanal
-q16m4e3e-prkosi,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,pending,,Oxidation of a primary alkanol under suitable conditions can produce:,an alkanoic acid
+qixalmn-116i47n,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O25.1,The functional group of an alkanoic acid is ___.,–COOH
+q173d266-1s0hv7w,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,Oxidation of a primary alkanol can produce an ___.,alkanal
+q1l1ddif-nm9ext,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.1,Which compound is a ketone?,propanone
+q113jttw-1yddhn2,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,Which functional group identifies an alkanol?,–OH
+q1mznpwu-1ufyync,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O24.2,Which compound gives a positive silver-mirror test with Tollens’ reagent?,Ethanal
+q16m4e3e-prkosi,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,chemistry desk review,C17-O20.1,Oxidation of a primary alkanol under suitable conditions can produce:,an alkanoic acid
 qt9czqs-v0ms2s,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,Esterification commonly produces an ester and ___.,water
 q1ekbl66-lty5ti,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Soap removes grease partly because its molecules have ___.,hydrophobic tails and hydrophilic heads
 qjd9688-m5g8j6,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.2,Amines are generally basic because nitrogen has ___.,a lone pair of electrons
 q19yz5bn-upbudl,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O26.2,The reaction between an alkanoic acid and an alkanol that forms an alkanoate is called:,esterification
 q3pn1z9-llyeo5,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O28.1,Soap cleans greasy dirt mainly because its molecules:,have hydrophilic heads and hydrophobic tails
 qwfzs7m-vjabns,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.1,Which functional group is present in a primary amine?,–NH₂
-q1k87jne-fui1cu,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The monomers of proteins are ___.,amino acids
-q1vfs6au-htihf4,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Which is a polysaccharide?,starch
-q1k4dmta-12jlk8c,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Poly(ethene) is formed from ethene by ___.,addition polymerisation
-qwbl7a6-5drry4,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Which test gives a blue-black colour when starch is present?,Iodine test
-q18d5pjh-1woey1j,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,Which element is present in proteins but not necessarily present in carbohydrates?,Nitrogen
-qglleho-zi58qi,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,The monomers that join to form proteins are:,amino acids
+q1k87jne-fui1cu,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O35.1,The monomers of proteins are ___.,amino acids
+q1vfs6au-htihf4,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O31.1,Which is a polysaccharide?,starch
+q1k4dmta-12jlk8c,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,Poly(ethene) is formed from ethene by ___.,addition polymerisation
+qwbl7a6-5drry4,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O34.1,Which test gives a blue-black colour when starch is present?,Iodine test
+q18d5pjh-1woey1j,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O35.1,Which element is present in proteins but not necessarily present in carbohydrates?,Nitrogen
+qglleho-zi58qi,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O35.1,The monomers that join to form proteins are:,amino acids
 q1j8o21s-sip8zk,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O01.1,The main product of the Haber process is ___.,ammonia
 q1sbfaq9-v1xk4b,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O02.2,A catalyst is used industrially mainly to ___.,increase reaction rate
 q1txa3bb-1vxnmx5,Chemistry,Chemistry and industry,True,chemistry desk review,C18-O04.2,Which practice best reduces industrial pollution?,treating effluent before release
@@ -6416,7 +6416,7 @@ qfm0dhp-zpv0ut,Chemistry,Chemical bonding and shapes of molecules,True,chemistry
 qessb6x-1ejpz99,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,The number of neutrons in ²³₁₁Na is ___.,12
 q1t0nym6-21vnvy,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O04.1,"With equal masses of marble and identical excess acid, why does powdered marble react faster than lumps?",a greater exposed surface area
 quj97bo-fa3y22,Chemistry,"Alkanoates, soaps and amines",True,chemistry desk review,C17-O29.1,(CH₃)₂NH is a ___ amine.,secondary
-qoobds3-b8dn9l,Chemistry,"Carbohydrates, proteins and polymers",True,pending,,"Nylon-6,6 is made from a diamine and a dicarboxylic acid by ___ polymerisation.",condensation
+qoobds3-b8dn9l,Chemistry,"Carbohydrates, proteins and polymers",True,chemistry desk review,C17-O39.1,"Nylon-6,6 is made from a diamine and a dicarboxylic acid by ___ polymerisation.",condensation
 q69tgns-1wdmumu,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,Which statement best captures the library report?,Borrowing records need context before they can reveal reading habits
 q1quwejb-1hl2517,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,Why did the librarian compare the same weekdays?,To reduce the influence of weekly routines
 q8uhv8w-1hff4m,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",,What does “Before she placed an order” do in its sentence?,It gives the time of the investigation
@@ -6909,6 +6909,18 @@ qbyl17w-1h1ul2,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,"
 qs3nf83-15ju505,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,"new, author checked",C17-O17.1,"In a reported ammoniacal silver nitrate test, which hydrocarbon gives a silver acetylide precipitate because of a terminal ≡C–H group?",But-1-yne
 q1utq323-4t5kxz,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,"new, author checked",C17-O18.1,Which pair contains one aromatic and one non-aromatic cyclic hydrocarbon respectively?,Benzene and cyclohexane
 q155spcp-10hh7ff,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,"new, author checked",C17-O19.1,Why does benzene tend to undergo substitution in preference to addition under ordinary aromatic substitution conditions?,Substitution restores the stabilised delocalised ring.
+q13hdu53-1512ex5,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,"new, author checked",C17-O21.2,Which industrial reaction makes ethanol without changing the number of carbon atoms in the organic reactant?,Hydrating ethene with steam over a phosphoric acid catalyst
+qyqzvda-1mt9mks,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,"new, author checked",C17-O22.1,Which comparison is relevant when evaluating ethanol made from a crop as a petrol substitute?,"Energy per litre and emissions across farming, processing and use"
+qhrxam1-ljbxk9,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,"new, author checked",C17-O23.1,"Three simple alkanols give immediate cloudiness, delayed cloudiness and no visible change at room temperature in the Lucas test. Which order is most likely?","Tertiary, secondary, primary"
+q17yuvzl-9682lp,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,"new, author checked",C17-O25.2,A 0.10 mol sample of ethanedioic acid is completely neutralised by NaOH. How many moles of NaOH are required?,0.20
+q1dp917v-1dcvh9v,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,"new, author checked",C17-O20.1,Two isomeric three-carbon alkanols are oxidised separately. Only product X gives a silver mirror. Which pair could be its parent and X?,Propan-1-ol and propanal
+q1lc8d2e-ip8hhy,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O32.2,A written demonstration shows sugar blackening under a strong dehydrating agent. Which simplified change explains the carbon-rich residue?,Removal of hydrogen and oxygen as water
+q1rzi71-can4td,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O33.1,Which pairing of carbohydrate and industrial use is correct?,Starch for textile sizing and tablet binding
+q3jd7ve-1ns0osy,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O36.1,Which chemical change converts a polypeptide completely to its constituent amino acids?,Hydrolysis of peptide bonds
+qpub30m-8w0h4c,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O37.1,A reported Millon test gives a red colour for a protein. Which side-chain feature best explains this result?,A phenolic group as in tyrosine
+qyc3ysd-69xacn,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O40.1,"Which combination matches material, structural feature and use?","Nylon, polyamide chains, strong fibres"
+qjq1z6d-1efkul,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O41.1,Why can a polyethene article be remoulded on heating while a cured thermosetting resin cannot?,"Polyethene chains can slide when softened, but the resin has a permanent network."
+qsadhag-10bf0ck,Chemistry,"Carbohydrates, proteins and polymers",True,"new, author checked",C17-O34.1,A sugar solution gives no brick-red precipitate in a reducing-sugar test. After hydrolysis and neutralisation it gives a positive result. Which pure sugar fits?,Sucrose
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9
