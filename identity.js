@@ -12,6 +12,14 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qgwwi12-ifgvxk','q1f30asm-9351j0'],
+  ['qtdo4cn-rrso1v','qkf1ip3-1uokvpz'],
+  ['qsjln7p-4pikr7','qagouxx-nukgxz'],
+  ['q1ih8b9k-1b0rx6a','q7nh0mg-dopxpi'],
+  ['q15yfgg5-66qsw5','qqq20o5-1kaqb2p'],
+  ['q158o8o-1tskeao','qlhnz4o-ehkuus'],
+  ['qv1b0au-edhf1e','q3vtkiu-12w4f92'],
+  ['qcjhxvr-11wprnz','qir10kw-1jfl4jw'],
   ['q1884say-7jbopc','q98kn1o-1fhd92w'],
   ['q903qj4-lynzgs','q1mbfebm-75h6hw'],
   ['qtw3dfu-13lhl2y','qind7ds-cp0aky'],

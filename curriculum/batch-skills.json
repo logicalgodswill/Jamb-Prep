@@ -1884,5 +1884,15 @@
   ],
   "P02-O06": [
     "04:graph gradients"
+  ],
+  "P10-O01": [
+    "02+03:identify simple machines and lever classes"
+  ],
+  "P10-O02": [
+    "04:mechanical advantage",
+    "04:pulley travel",
+    "04:geometry and velocity ratio",
+    "04:efficiency and energy losses",
+    "03+04:rotating machines"
   ]
 }

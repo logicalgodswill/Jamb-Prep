@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Machines after aaa8bcc
+
+Hosted 51660748683 passed for measurement. P10-O01–02. Recomputed all 68 historical machine records, made lever geometry explicit, distinguished ideal efficiency and added five provisional applications plus a lever diagram. Local checks passed including 2,000 papers, saved data and offline upgrade from aaa8bcc.
+
+540/594 local objectives, 54 candidates. 916 skills, 101 groups. 5922 standalone and 60 grouped slots. 4161 calculated, 2093 desk, 598 provisional, 263 pending. Next P22–24 including defective reciprocal periods and qualitative Doppler scope.
+
 ## Measurements and position after e8912c4
 
 Hosted 51660310464 passed for non-metals. Rechecked P01–02 with 69 calculations or dimensional derivations plus two desk decisions. Preserved existing position graph items. Fixed uncertainty terminology, instrument resolution and redundant numerical distractors. Integrity caught equivalent decimal representations in an unpublished significant-figure exercise. Replaced it with a rounding problem that distinguishes answers numerically. Added 11 provisional records and a labelled position plot. All local checks passed after correction including 2,000 papers, storage and offline upgrade from e8912c4.

@@ -56,10 +56,10 @@ LP('Friction','Friction',[
 LP('Simple machines','Simple machines',[
  ['Definitions','Mechanical advantage M.A. = load ÷ effort. Velocity ratio V.R. = distance moved by effort ÷ distance moved by load. Efficiency = M.A./V.R. × 100%.'],
  ['Types and V.R.','Lever: V.R. = effort arm ÷ load arm. Pulley system: V.R. = number of rope sections supporting the load. Inclined plane: V.R. = length of slope ÷ vertical height. Screw jack and wheel-and-axle: V.R. = circumference ratio.'],
- ['Efficiency is always below 100%','Friction and the weight of moving parts mean the actual M.A. is less than V.R. A lubricated machine has higher efficiency.'],
+ ['Ideal efficiency is 100%, real machines lose energy','Friction and the weight of moving parts mean the actual M.A. is less than V.R. Lubrication can reduce frictional losses.'],
  ['Worked method','Find M.A. from the forces, V.R. from the geometry, then efficiency.']
 ],'Load 400 N, effort 100 N, V.R. 5: M.A. = 4; efficiency = 4/5 × 100 = 80%.',[
- ['A pulley system has 4 supporting ropes. Its V.R. is ___.',['4','3','5','8'],0,'V.R. equals the number of supporting sections.'],
+ ['A pulley system lifts its load by 0.50 m when 2.0 m of rope is pulled. Its velocity ratio is ___.',['4','3','5','8'],0,'Divide effort travel by load travel. The ratio 2.0/0.50 is 4. This need not equal the actual force advantage.'],
  ['A load of 300 N is lifted by an effort of 100 N in a machine of V.R. 4. The efficiency is ___.',['75%','25%','133%','80%'],0,'M.A. = 3; 3/4.'],
  ["A machine has mechanical advantage 4 and velocity ratio 5. Its efficiency is ___.",["80%","125%","20%","45%"],0,"Efficiency=MA/VR×100=4/5×100=80%."],
  ["A machine has a velocity ratio of 6 and efficiency of 75%. Its mechanical advantage is ___.",["4.5","8","6.75","0.125"],0,"Efficiency=MA/VR; MA=0.75×6=4.5."],

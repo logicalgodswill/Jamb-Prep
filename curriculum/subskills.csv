@@ -909,3 +909,9 @@ P02-O03.1,P02-O03,2,P02-C02 P02-C03,2,distance versus displacement,local rubric 
 P02-O04.1,P02-O04,2,P02-C04 P02-C05,2,bearing and direction,local rubric met
 P02-O05.1,P02-O05,2,P02-C04 P02-C05,2,coordinates and frame,local rubric met
 P02-O06.1,P02-O06,2,P02-C04,2,graph gradients,local rubric met
+P10-O01.1,P10-O01,6,P10-C02 P10-C03,6,identify simple machines and lever classes,local rubric met
+P10-O02.1,P10-O02,6,P10-C04,6,mechanical advantage,local rubric met
+P10-O02.2,P10-O02,6,P10-C04,6,pulley travel,local rubric met
+P10-O02.3,P10-O02,6,P10-C04,6,geometry and velocity ratio,local rubric met
+P10-O02.4,P10-O02,6,P10-C04,6,efficiency and energy losses,local rubric met
+P10-O02.5,P10-O02,6,P10-C03 P10-C04,6,rotating machines,local rubric met

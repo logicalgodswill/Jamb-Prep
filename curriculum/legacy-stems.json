@@ -443,6 +443,34 @@
     "A force of 80 N just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)",
     "A force of 80 N acts horizontally and just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)"
   ],
+  "2156": [
+    "A lever has the effort 20 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 20 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2158": [
+    "A lever has the effort 50 cm and the load 25 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 50 cm and the load 25 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2164": [
+    "A lever has the effort 40 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 40 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2168": [
+    "A lever has the effort 30 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 30 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2180": [
+    "A lever has the effort 20 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 20 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2186": [
+    "A lever has the effort 50 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 50 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2190": [
+    "A lever has the effort 40 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 40 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___."
+  ],
   "2512": [
     "A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C.",
     "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C."
@@ -2770,6 +2798,10 @@
   "5971": [
     "A 20 N force acts 0.5 m from a pivot. Its moment is ___.",
     "The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___."
+  ],
+  "5992": [
+    "A pulley system has 4 supporting ropes. Its V.R. is ___.",
+    "A pulley system lifts its load by 0.50 m when 2.0 m of rope is pulled. Its velocity ratio is ___."
   ],
   "6095": [
     "A solar eclipse happens when ___.",

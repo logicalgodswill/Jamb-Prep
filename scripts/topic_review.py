@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from machine_check import assess as machines
 from measurement_check import assess as measurement
 from gas_check import assess as gases
 from modern_check import assess as modern
@@ -41,6 +42,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (machines,('Simple machines',)),
     (measurement,('Measurements and units',)),
     (gases,('Non-metals and their compounds',)),
     (modern,('Elementary modern physics',)),
