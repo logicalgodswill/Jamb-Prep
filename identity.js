@@ -12,6 +12,24 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q140rwff-a79lj7','qfoxcyt-qf9ym1'],
+  ['qjpf5ty-pudgma','qxbnneq-y2dl32'],
+  ['q15hwu4g-6tmtk2','q14p493s-1r89luy'],
+  ['qxkfxei-15yclbi','q14lx5l6-10s6mtc'],
+  ['q1fvodw2-56snne','q1x6t8qd-1cbjnnd'],
+  ['q1ypf4nn-1ijcmt1','q1to90ij-1xeierh'],
+  ['q3v5vm0-1d2kdy0','qhhqf9w-jiishi'],
+  ['qbt650v-104b7sr','q37zsdn-18l6m8l'],
+  ['q37ny5k-vzd8bq','qdqwfxs-1uua8by'],
+  ['q1nu598j-x9t98b','qlspygr-1bx7vzn'],
+  ['qx709bv-rl5061','q4sa3kz-1fguvqv'],
+  ['q18lm44y-b0e2bs','q15ejzui-w8s9hc'],
+  ['q1puf9qv-1xp9ijh','q1imllxn-14i65v'],
+  ['q8oirkd-1lmefht','q1kp252t-fj570n'],
+  ['q1sd3t0t-181hwt','qeflbbc-hgh0gu'],
+  ['qm751m8-sb8nf6','q1n6dhh1-4vykcv'],
+  ['qfyomv4-3vllgq','qqxstx5-xw4069'],
+  ['qhafz62-1w4ozoc','q14rj4wa-m337j4'],
   ['q1fzkjxl-xmhwml','qrokgq9-1620crd'],
   ['q1g7l4e5-1mherv5','q1atxbou-s9jac2'],
   ['q166x4b6-1dffob8','q16ge7s2-1v7lyl0'],
@@ -1402,7 +1420,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:20, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:21, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1657,6 +1675,11 @@ const batchEighteenCredit = {
     "c1"
   ]
 };
+const batchNineteenCredit = {
+  "qhhqf9w-jiishi": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1787,6 +1810,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19].includes(record.revision)) &&
        batchEighteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20].includes(record.revision)) &&
+       batchNineteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

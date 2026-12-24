@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from ray_check import assess as rays
 from wave_check import assess as acoustic
 from machine_check import assess as machines
 from measurement_check import assess as measurement
@@ -43,6 +44,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (rays,('Reflection of light','Refraction of light')),
     (acoustic,('Waves','Propagation of sound waves','Characteristics of sound waves')),
     (machines,('Simple machines',)),
     (measurement,('Measurements and units',)),

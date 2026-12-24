@@ -124,8 +124,8 @@ q1cfm166-10bqux8,Physics,Waves,True,calculated,P22-O05.1,A wave has a frequency 
 q1h6koyd-3gqh5d,Physics,Propagation of sound waves,True,calculated,P23-O06.1,A man 170 m from a cliff claps and hears the echo after 1 s. Find the speed of sound.,340 m/s
 qcpavs1-6ol49n,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
 qmtndi1-1evrmot,Physics,Light energy,True,physics desk review,P25-O04.1,Which of the following describes an eclipse of the Sun?,the Moon lies between the Sun and the Earth
-q1yv0qok-1xrhbci,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
-q1xpj309-1wlgqfr,Physics,Refraction of light,True,pending,,Light passes from air into glass with an angle of incidence of 60° and an angle of refraction of 30°. Find the refractive index of the glass.,√3
+q1yv0qok-1xrhbci,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
+q1xpj309-1wlgqfr,Physics,Refraction of light,True,calculated,P27-O02.1,Light passes from air into glass with an angle of incidence of 60° and an angle of refraction of 30°. Find the refractive index of the glass.,√3
 q1pbwd93-1ozjgvz,Physics,Optical instruments,True,pending,,A lens has a focal length of 25 cm. Its power is ___.,+4 D
 qodofx0-cw3n7s,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which of these electromagnetic radiations has the shortest wavelength?,gamma rays
 q1rvyycf-edgksp,Physics,Electrostatics,True,calculated,P30-O03.1,Two point charges of +2 μC and +3 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),0.6 N
@@ -279,10 +279,10 @@ q1u7s6wt-txgbaz,Physics,Characteristics of sound waves,True,physics desk review,
 qqppc1s-1mpmle0,Physics,Characteristics of sound waves,True,calculated,P24-O06.1,Find the fundamental frequency of an open pipe 0.5 m long. (speed of sound = 340 m/s),340 Hz
 q12wexc6-18i114e,Physics,Light energy,True,physics desk review,P25-O02.1,Which of these is a luminous object?,the Sun
 qx03018-124a5rs,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera is 10 cm long. An object 2 m tall is 4 m from the hole. Find the image height.,5 cm
-qu3o3iq-14s25cm,Physics,Reflection of light,True,pending,,A ray strikes a plane mirror at an angle of incidence of 35°. The angle between the incident and reflected rays is ___.,70°
-qfoxcyt-qf9ym1,Physics,Reflection of light,True,pending,,The image formed by a convex mirror is always ___.,"virtual, erect and diminished"
-qn0ynh4-1p69kgm,Physics,Refraction of light,True,pending,,Find the critical angle for a medium of refractive index 2.,30°
-qxbnneq-y2dl32,Physics,Refraction of light,True,pending,,A coin lies 6 m below the surface of water of refractive index 1.5. Find its apparent depth.,4 m
+qu3o3iq-14s25cm,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 35°. The angle between the incident and reflected rays is ___.,70°
+qfoxcyt-qf9ym1,Physics,Reflection of light,True,physics desk review,P26-O02.1,"For a real object in front of a convex mirror, the image is always ___.","virtual, erect and diminished"
+qn0ynh4-1p69kgm,Physics,Refraction of light,True,calculated,P27-O04.1,Find the critical angle for a medium of refractive index 2.,30°
+qxbnneq-y2dl32,Physics,Refraction of light,True,calculated,P27-O03.1,"A coin lies 6 m below the surface of a transparent liquid of refractive index 1.5. Viewed almost normally from air, find its apparent depth.",4 m
 qap8xvy-8y3vuc,Physics,Optical instruments,True,pending,,Long-sightedness is corrected by a ___ lens.,convex
 q16362vj-2z4m3n,Physics,Optical instruments,True,pending,,Two thin lenses of powers +2 D and +3 D are in contact. Their combined power is ___.,+5 D
 q1lm366x-19if30n,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,The primary colours of light are ___.,"red, green and blue"
@@ -3009,103 +3009,103 @@ qztkrqs-1q3kfby,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera
 qxbrtnd-1hl7pbn,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 4 m tall is 4 m from the hole. Find the height of the image.,20 cm
 q1l7hngv-7crx81,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 5 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,5 cm
 q1obsk9z-bpncs9,Physics,Light energy,True,calculated,P25-O05.1,A pin-hole camera has a screen 20 cm from the hole. An object 2 m tall is 2 m from the hole. Find the height of the image.,20 cm
-qjystqj-1w368v,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 20 cm. Find the image distance.,60 cm
-qqznpzi-wfnnk2,Physics,Reflection of light,True,calculated,"rule 3014, 1.5",A mirror forms an image 30 cm from it of an object 20 cm from it. Find the linear magnification.,1.5
-q14p493s-1r89luy,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 30°. The reflected ray turns through ___.,60°
-q14lx5l6-10s6mtc,Physics,Reflection of light,True,pending,,Two plane mirrors are inclined at 30°. How many images of an object between them are formed?,11
-qibt3ff-1hgxqpn,Physics,Reflection of light,True,calculated,"rule 3017, 68 °",A ray strikes a plane mirror at an angle of incidence of 34°. What is the angle between the incident and reflected rays?,68°
-q4nyihp-1kd4wwl,Physics,Reflection of light,True,pending,,The radius of curvature of a concave mirror is 20 cm. Its focal length is ___.,10 cm
-q1x6t8qd-1cbjnnd,Physics,Reflection of light,True,pending,,The image formed by a convex mirror is always ___.,"virtual, erect and diminished"
-q1n4ylis-lkzvv2,Physics,Reflection of light,True,pending,,"A concave mirror forms a real, inverted image when the object is ___.",beyond the focal length
-q10gv4cb-154jz1b,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 15 cm. Find the image distance.,30 cm
-q109b5yb-1bp24en,Physics,Reflection of light,True,calculated,"rule 3014, 0.375",A mirror forms an image 15 cm from it of an object 40 cm from it. Find the linear magnification.,0.38
-q1to90ij-1xeierh,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 10°. The reflected ray turns through ___.,20°
-qhhqf9w-jiishi,Physics,Reflection of light,True,pending,,Two plane mirrors are inclined at 72°. How many images of an object between them are formed?,4
-qj05njd-1jeske5,Physics,Reflection of light,True,calculated,"rule 3017, 86 °",A ray strikes a plane mirror at an angle of incidence of 43°. What is the angle between the incident and reflected rays?,86°
-q1yepoy1-1cium6z,Physics,Reflection of light,True,pending,,The radius of curvature of a concave mirror is 10 cm. Its focal length is ___.,5 cm
-q5f4xki-sbblf4,Physics,Reflection of light,True,pending,,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
-qbu1hbn-1k8umin,Physics,Reflection of light,True,calculated,"rule 3014, 0.6666666667",A mirror forms an image 20 cm from it of an object 30 cm from it. Find the linear magnification.,0.67
-qk8yoke-vcw27k,Physics,Reflection of light,True,calculated,"rule 3017, 60 °",A ray strikes a plane mirror at an angle of incidence of 30°. What is the angle between the incident and reflected rays?,60°
-qic6uf4-1cdtda,Physics,Reflection of light,True,pending,,The radius of curvature of a concave mirror is 40 cm. Its focal length is ___.,20 cm
-q1ca1m19-1fsso8r,Physics,Reflection of light,True,pending,,An object is 60 cm from a concave mirror of focal length 15 cm. Find the image distance.,20 cm
-qx868w8-30bnja,Physics,Reflection of light,True,calculated,"rule 3014, 0.3333333333",A mirror forms an image 10 cm from it of an object 30 cm from it. Find the linear magnification.,0.33
-q37zsdn-18l6m8l,Physics,Reflection of light,True,pending,,Two plane mirrors are inclined at 60°. How many images of an object between them are formed?,5
-q598k1k-10trrl8,Physics,Reflection of light,True,calculated,"rule 3017, 128 °",A ray strikes a plane mirror at an angle of incidence of 64°. What is the angle between the incident and reflected rays?,128°
-q1dcvtqe-w5tkaq,Physics,Reflection of light,True,calculated,"rule 3014, 0.25",A mirror forms an image 15 cm from it of an object 60 cm from it. Find the linear magnification.,0.25
-qdqwfxs-1uua8by,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 20°. The reflected ray turns through ___.,40°
-q17lw2nj-1afffnf,Physics,Reflection of light,True,calculated,"rule 3017, 48 °",A ray strikes a plane mirror at an angle of incidence of 24°. What is the angle between the incident and reflected rays?,48°
-qxgo3mk-19nvc6k,Physics,Reflection of light,True,pending,,An object is 20 cm from a concave mirror of focal length 15 cm. Find the image distance.,60 cm
-q192er3k-r1cods,Physics,Reflection of light,True,calculated,"rule 3014, 1",A mirror forms an image 20 cm from it of an object 20 cm from it. Find the linear magnification.,1
-qlspygr-1bx7vzn,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 25°. The reflected ray turns through ___.,50°
-q1boypap-dw9ltx,Physics,Reflection of light,True,calculated,"rule 3017, 130 °",A ray strikes a plane mirror at an angle of incidence of 65°. What is the angle between the incident and reflected rays?,130°
-q1f0fcxu-1t5zqqk,Physics,Reflection of light,True,pending,,The radius of curvature of a concave mirror is 24 cm. Its focal length is ___.,12 cm
-qatx33o-1x54f74,Physics,Reflection of light,True,pending,,An object is 60 cm from a concave mirror of focal length 20 cm. Find the image distance.,30 cm
-q1h4tt9v-zd9apt,Physics,Reflection of light,True,calculated,"rule 3014, 0.5",A mirror forms an image 30 cm from it of an object 60 cm from it. Find the linear magnification.,0.5
-q15q5n1u-bk2d5m,Physics,Reflection of light,True,calculated,"rule 3017, 58 °",A ray strikes a plane mirror at an angle of incidence of 29°. What is the angle between the incident and reflected rays?,58°
-q1nsnvfm-1mjhsng,Physics,Reflection of light,True,pending,,An object is 60 cm from a concave mirror of focal length 10 cm. Find the image distance.,12 cm
-qaz1wuu-186cgjw,Physics,Reflection of light,True,calculated,"rule 3014, 0.75",A mirror forms an image 30 cm from it of an object 40 cm from it. Find the linear magnification.,0.75
-q4sa3kz-1fguvqv,Physics,Reflection of light,True,pending,,Two plane mirrors are inclined at 45°. How many images of an object between them are formed?,7
-q1jy8p5l-1ylac6t,Physics,Reflection of light,True,calculated,"rule 3017, 46 °",A ray strikes a plane mirror at an angle of incidence of 23°. What is the angle between the incident and reflected rays?,46°
-qv6amdm-s9rt0k,Physics,Reflection of light,True,calculated,"rule 3014, 0.5",A mirror forms an image 15 cm from it of an object 30 cm from it. Find the linear magnification.,0.5
-q1cn0t25-1caefnp,Physics,Reflection of light,True,calculated,"rule 3017, 110 °",A ray strikes a plane mirror at an angle of incidence of 55°. What is the angle between the incident and reflected rays?,110°
-qkvlgi5-5kxjul,Physics,Reflection of light,True,calculated,"rule 3017, 80 °",A ray strikes a plane mirror at an angle of incidence of 40°. What is the angle between the incident and reflected rays?,80°
-q13vy1xs-1p2nkt4,Physics,Reflection of light,True,calculated,"rule 3017, 92 °",A ray strikes a plane mirror at an angle of incidence of 46°. What is the angle between the incident and reflected rays?,92°
-q1dfq54t-1gpttab,Physics,Reflection of light,True,calculated,"rule 3014, 0.5",A mirror forms an image 20 cm from it of an object 40 cm from it. Find the linear magnification.,0.5
-q1fv7uxy-134tzo6,Physics,Reflection of light,True,calculated,"rule 3017, 74 °",A ray strikes a plane mirror at an angle of incidence of 37°. What is the angle between the incident and reflected rays?,74°
-qd4vs4v-1rcu6zf,Physics,Reflection of light,True,pending,,An object is 60 cm from a concave mirror of focal length 12 cm. Find the image distance.,15 cm
-q15ejzui-w8s9hc,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 15°. The reflected ray turns through ___.,30°
-qj82orh-1ic1etp,Physics,Reflection of light,True,calculated,"rule 3017, 118 °",A ray strikes a plane mirror at an angle of incidence of 59°. What is the angle between the incident and reflected rays?,118°
-q169jlxf-ixr96t,Physics,Reflection of light,True,calculated,"rule 3014, 0.5",A mirror forms an image 10 cm from it of an object 20 cm from it. Find the linear magnification.,0.5
-q1imllxn-14i65v,Physics,Reflection of light,True,pending,,Two plane mirrors are inclined at 90°. How many images of an object between them are formed?,3
-q1gvurii-w1el5q,Physics,Reflection of light,True,calculated,"rule 3017, 38 °",A ray strikes a plane mirror at an angle of incidence of 19°. What is the angle between the incident and reflected rays?,38°
-q909jx9-d3hx5t,Physics,Reflection of light,True,calculated,"rule 3014, 0.1666666667",A mirror forms an image 10 cm from it of an object 60 cm from it. Find the linear magnification.,0.17
-q1emnwic-1bmn0r4,Physics,Reflection of light,True,calculated,"rule 3017, 72 °",A ray strikes a plane mirror at an angle of incidence of 36°. What is the angle between the incident and reflected rays?,72°
-qax9mw4-18kxjho,Physics,Reflection of light,True,calculated,"rule 3017, 108 °",A ray strikes a plane mirror at an angle of incidence of 54°. What is the angle between the incident and reflected rays?,108°
-q1t24ta3-a8wa1l,Physics,Reflection of light,True,calculated,"rule 3014, 0.75",A mirror forms an image 15 cm from it of an object 20 cm from it. Find the linear magnification.,0.75
-qg68rvw-1mppti8,Physics,Reflection of light,True,calculated,"rule 3017, 104 °",A ray strikes a plane mirror at an angle of incidence of 52°. What is the angle between the incident and reflected rays?,104°
-q1wm6wvf-r1uznv,Physics,Reflection of light,True,pending,,The radius of curvature of a concave mirror is 30 cm. Its focal length is ___.,15 cm
-q13neri9-1eogzld,Physics,Reflection of light,True,calculated,"rule 3017, 42 °",A ray strikes a plane mirror at an angle of incidence of 21°. What is the angle between the incident and reflected rays?,42°
-q8bpxom-1ryb7kg,Physics,Reflection of light,True,calculated,"rule 3014, 1",A mirror forms an image 30 cm from it of an object 30 cm from it. Find the linear magnification.,1
-qh8jmml-16pvikn,Physics,Reflection of light,True,calculated,"rule 3014, 0.25",A mirror forms an image 10 cm from it of an object 40 cm from it. Find the linear magnification.,0.25
-qggg44f-1mvnknb,Physics,Reflection of light,True,calculated,"rule 3017, 132 °",A ray strikes a plane mirror at an angle of incidence of 66°. What is the angle between the incident and reflected rays?,132°
-qvg4ujp-1xnknqb,Physics,Reflection of light,True,calculated,"rule 3017, 116 °",A ray strikes a plane mirror at an angle of incidence of 58°. What is the angle between the incident and reflected rays?,116°
-qav3dxp-gilp15,Physics,Refraction of light,True,pending,,Light passes from air into a medium with angle of incidence 30° and angle of refraction 30°. Find the refractive index.,1
-q1sm53ca-115l3cs,Physics,Refraction of light,True,calculated,"rule 3074, 6 m",An object is 12 m below the surface of a liquid of refractive index 2. Find its apparent depth.,6 m
-q7igdbu-awtbgc,Physics,Refraction of light,True,pending,,The speed of light in a medium of refractive index 1.25 is ___. (c = 3 × 10⁸ m/s),2.4 × 10⁸ m/s
-q1kp9712-1qqbsqy,Physics,Refraction of light,True,calculated,"rule 3076, 30 cm",An object is 60 cm from a converging lens of focal length 20 cm. Find the image distance.,30 cm
-qgm185o-o42mzs,Physics,Refraction of light,True,pending,,Total internal reflection occurs when light travels from ___ and the angle of incidence exceeds the critical angle.,a denser to a less dense medium
-q1tzg8as-w6ne04,Physics,Refraction of light,True,pending,,Which of these is an application of total internal reflection?,optical fibres
-q1kp252t-fj570n,Physics,Refraction of light,True,pending,,A mirage is caused by ___.,total internal reflection of light in layers of hot air
-q1n36xjy-t3jqdc,Physics,Refraction of light,True,calculated,"rule 3074, 4 m",An object is 6 m below the surface of a liquid of refractive index 1.5. Find its apparent depth.,4 m
-qe5xy2m-kqxlaa,Physics,Refraction of light,True,pending,,The speed of light in a medium of refractive index 2 is ___. (c = 3 × 10⁸ m/s),1.5 × 10⁸ m/s
-qlx7ohn-1r93sld,Physics,Refraction of light,True,calculated,"rule 3076, 20 cm",An object is 60 cm from a converging lens of focal length 15 cm. Find the image distance.,20 cm
-q15y20us-8plyh0,Physics,Refraction of light,True,pending,,Light passes from air into a medium with angle of incidence 60° and angle of refraction 30°. Find the refractive index.,√3
-q1hvkpds-s7t7ru,Physics,Refraction of light,True,calculated,"rule 3074, 6.015037594 m",An object is 8 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,6.02 m
-q14xz6c2-1nzxou,Physics,Refraction of light,True,pending,,The speed of light in a medium of refractive index 1.5 is ___. (c = 3 × 10⁸ m/s),2 × 10⁸ m/s
-q1s5bigu-17kesxu,Physics,Refraction of light,True,pending,,Light passes from air into a medium with angle of incidence 45° and angle of refraction 30°. Find the refractive index.,√2
-q1mgmi2b-19qfw29,Physics,Refraction of light,True,calculated,"rule 3074, 4 m",An object is 8 m below the surface of a liquid of refractive index 2. Find its apparent depth.,4 m
-qoat65v-1394nyd,Physics,Refraction of light,True,calculated,"rule 3076, 30 cm",An object is 30 cm from a converging lens of focal length 15 cm. Find the image distance.,30 cm
-qxs2avi-rjabbq,Physics,Refraction of light,True,calculated,"rule 3076, 60 cm",An object is 20 cm from a converging lens of focal length 15 cm. Find the image distance.,60 cm
-qi4kh5u-3orp0m,Physics,Refraction of light,True,calculated,"rule 3074, 9.022556391 m",An object is 12 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,9.02 m
-q1k965id-nal24h,Physics,Refraction of light,True,calculated,"rule 3074, 9.6 m",An object is 12 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,9.6 m
-q15xslgv-n90b6h,Physics,Refraction of light,True,calculated,"rule 3074, 3 m",An object is 6 m below the surface of a liquid of refractive index 2. Find its apparent depth.,3 m
-q1xgrkti-1xuz772,Physics,Refraction of light,True,calculated,"rule 3076, 30 cm",An object is 20 cm from a converging lens of focal length 12 cm. Find the image distance.,30 cm
-q1q9lkmb-438scl,Physics,Refraction of light,True,calculated,"rule 3076, 60 cm",An object is 30 cm from a converging lens of focal length 20 cm. Find the image distance.,60 cm
-qcufce4-64ntx2,Physics,Refraction of light,True,calculated,"rule 3076, 12 cm",An object is 60 cm from a converging lens of focal length 10 cm. Find the image distance.,12 cm
-q11xkp1-1bd0zgl,Physics,Refraction of light,True,calculated,"rule 3076, 24 cm",An object is 40 cm from a converging lens of focal length 15 cm. Find the image distance.,24 cm
-q1jhl9k-7urf8c,Physics,Refraction of light,True,calculated,"rule 3074, 11.27819549 m",An object is 15 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,11.28 m
-q14ezr39-1lb082j,Physics,Refraction of light,True,calculated,"rule 3076, 20 cm",An object is 20 cm from a converging lens of focal length 10 cm. Find the image distance.,20 cm
-q1k5p6v1-1i23ul9,Physics,Refraction of light,True,calculated,"rule 3074, 12 m",An object is 15 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,12 m
-q1rpmw8u-1udtd7y,Physics,Refraction of light,True,calculated,"rule 3076, 40 cm",An object is 40 cm from a converging lens of focal length 20 cm. Find the image distance.,40 cm
-qtowl83-7tkeyb,Physics,Refraction of light,True,calculated,"rule 3074, 7.5 m",An object is 15 m below the surface of a liquid of refractive index 2. Find its apparent depth.,7.5 m
-q14k2vje-zpobvu,Physics,Refraction of light,True,calculated,"rule 3076, 15 cm",An object is 30 cm from a converging lens of focal length 10 cm. Find the image distance.,15 cm
-q1h46qkm-1l632y8,Physics,Refraction of light,True,calculated,"rule 3074, 8 m",An object is 12 m below the surface of a liquid of refractive index 1.5. Find its apparent depth.,8 m
-q1yvpmq-grr01c,Physics,Refraction of light,True,calculated,"rule 3076, 20 cm",An object is 30 cm from a converging lens of focal length 12 cm. Find the image distance.,20 cm
-qdi6tky-1jvoyrq,Physics,Refraction of light,True,calculated,"rule 3074, 10 m",An object is 15 m below the surface of a liquid of refractive index 1.5. Find its apparent depth.,10 m
-qvgtire-10xxjr4,Physics,Refraction of light,True,calculated,"rule 3074, 4.511278195 m",An object is 6 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,4.51 m
-q10wonp5-o73typ,Physics,Refraction of light,True,calculated,"rule 3074, 6.4 m",An object is 8 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,6.4 m
-q1a97w76-ipp2z4,Physics,Refraction of light,True,calculated,"rule 3074, 4.8 m",An object is 6 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,4.8 m
-qyr39e5-1ytjkwx,Physics,Refraction of light,True,calculated,"rule 3076, 15 cm",An object is 60 cm from a converging lens of focal length 12 cm. Find the image distance.,15 cm
+qjystqj-1w368v,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 30 cm from a concave mirror of focal length 20 cm. Find the image distance.,60 cm
+qqznpzi-wfnnk2,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 30 cm from it of an object 20 cm from it. Find the linear magnification.,1.5
+q14p493s-1r89luy,Physics,Reflection of light,True,calculated,P26-O01.1,"A plane mirror is rotated through 30°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___.",60°
+q14lx5l6-10s6mtc,Physics,Reflection of light,True,calculated,P26-O02.1,Two plane mirrors are inclined at 30°. How many images of an object on the angle bisector between them are formed?,11
+qibt3ff-1hgxqpn,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 34°. What is the angle between the incident and reflected rays?,68°
+q4nyihp-1kd4wwl,Physics,Reflection of light,True,calculated,P26-O03.1,The radius of curvature of a concave mirror is 20 cm. Its focal length is ___.,10 cm
+q1x6t8qd-1cbjnnd,Physics,Reflection of light,True,physics desk review,P26-O02.1,Which description fits the image of a real object in a diverging spherical mirror?,"virtual, erect and diminished"
+q1n4ylis-lkzvv2,Physics,Reflection of light,True,physics desk review,P26-O02.1,"A concave mirror forms a real, inverted image when the object is ___.",beyond the focal length
+q10gv4cb-154jz1b,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 30 cm from a concave mirror of focal length 15 cm. Find the image distance.,30 cm
+q109b5yb-1bp24en,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 15 cm from it of an object 40 cm from it. Find the linear magnification.,0.38
+q1to90ij-1xeierh,Physics,Reflection of light,True,calculated,P26-O01.1,"A plane mirror is rotated through 10°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___.",20°
+qhhqf9w-jiishi,Physics,Reflection of light,True,calculated,P26-O02.1,Two plane mirrors are inclined at 72°. How many images of an object on the angle bisector between them are formed?,4
+qj05njd-1jeske5,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 43°. What is the angle between the incident and reflected rays?,86°
+q1yepoy1-1cium6z,Physics,Reflection of light,True,calculated,P26-O03.1,The radius of curvature of a concave mirror is 10 cm. Its focal length is ___.,5 cm
+q5f4xki-sbblf4,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 30 cm from a concave mirror of focal length 10 cm. Find the image distance.,15 cm
+qbu1hbn-1k8umin,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 20 cm from it of an object 30 cm from it. Find the linear magnification.,0.67
+qk8yoke-vcw27k,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 30°. What is the angle between the incident and reflected rays?,60°
+qic6uf4-1cdtda,Physics,Reflection of light,True,calculated,P26-O03.1,The radius of curvature of a concave mirror is 40 cm. Its focal length is ___.,20 cm
+q1ca1m19-1fsso8r,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 60 cm from a concave mirror of focal length 15 cm. Find the image distance.,20 cm
+qx868w8-30bnja,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 10 cm from it of an object 30 cm from it. Find the linear magnification.,0.33
+q37zsdn-18l6m8l,Physics,Reflection of light,True,calculated,P26-O02.1,Two plane mirrors are inclined at 60°. How many images of an object on the angle bisector between them are formed?,5
+q598k1k-10trrl8,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 64°. What is the angle between the incident and reflected rays?,128°
+q1dcvtqe-w5tkaq,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 15 cm from it of an object 60 cm from it. Find the linear magnification.,0.25
+qdqwfxs-1uua8by,Physics,Reflection of light,True,calculated,P26-O01.1,"A plane mirror is rotated through 20°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___.",40°
+q17lw2nj-1afffnf,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 24°. What is the angle between the incident and reflected rays?,48°
+qxgo3mk-19nvc6k,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 20 cm from a concave mirror of focal length 15 cm. Find the image distance.,60 cm
+q192er3k-r1cods,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 20 cm from it of an object 20 cm from it. Find the linear magnification.,1
+qlspygr-1bx7vzn,Physics,Reflection of light,True,calculated,P26-O01.1,"A plane mirror is rotated through 25°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___.",50°
+q1boypap-dw9ltx,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 65°. What is the angle between the incident and reflected rays?,130°
+q1f0fcxu-1t5zqqk,Physics,Reflection of light,True,calculated,P26-O03.1,The radius of curvature of a concave mirror is 24 cm. Its focal length is ___.,12 cm
+qatx33o-1x54f74,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 60 cm from a concave mirror of focal length 20 cm. Find the image distance.,30 cm
+q1h4tt9v-zd9apt,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 30 cm from it of an object 60 cm from it. Find the linear magnification.,0.5
+q15q5n1u-bk2d5m,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 29°. What is the angle between the incident and reflected rays?,58°
+q1nsnvfm-1mjhsng,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 60 cm from a concave mirror of focal length 10 cm. Find the image distance.,12 cm
+qaz1wuu-186cgjw,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 30 cm from it of an object 40 cm from it. Find the linear magnification.,0.75
+q4sa3kz-1fguvqv,Physics,Reflection of light,True,calculated,P26-O02.1,Two plane mirrors are inclined at 45°. How many images of an object on the angle bisector between them are formed?,7
+q1jy8p5l-1ylac6t,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 23°. What is the angle between the incident and reflected rays?,46°
+qv6amdm-s9rt0k,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 15 cm from it of an object 30 cm from it. Find the linear magnification.,0.5
+q1cn0t25-1caefnp,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 55°. What is the angle between the incident and reflected rays?,110°
+qkvlgi5-5kxjul,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 40°. What is the angle between the incident and reflected rays?,80°
+q13vy1xs-1p2nkt4,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 46°. What is the angle between the incident and reflected rays?,92°
+q1dfq54t-1gpttab,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 20 cm from it of an object 40 cm from it. Find the linear magnification.,0.5
+q1fv7uxy-134tzo6,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 37°. What is the angle between the incident and reflected rays?,74°
+qd4vs4v-1rcu6zf,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 60 cm from a concave mirror of focal length 12 cm. Find the image distance.,15 cm
+q15ejzui-w8s9hc,Physics,Reflection of light,True,calculated,P26-O01.1,"A plane mirror is rotated through 15°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___.",30°
+qj82orh-1ic1etp,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 59°. What is the angle between the incident and reflected rays?,118°
+q169jlxf-ixr96t,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 10 cm from it of an object 20 cm from it. Find the linear magnification.,0.5
+q1imllxn-14i65v,Physics,Reflection of light,True,calculated,P26-O02.1,Two plane mirrors are inclined at 90°. How many images of an object on the angle bisector between them are formed?,3
+q1gvurii-w1el5q,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 19°. What is the angle between the incident and reflected rays?,38°
+q909jx9-d3hx5t,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 10 cm from it of an object 60 cm from it. Find the linear magnification.,0.17
+q1emnwic-1bmn0r4,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 36°. What is the angle between the incident and reflected rays?,72°
+qax9mw4-18kxjho,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 54°. What is the angle between the incident and reflected rays?,108°
+q1t24ta3-a8wa1l,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 15 cm from it of an object 20 cm from it. Find the linear magnification.,0.75
+qg68rvw-1mppti8,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 52°. What is the angle between the incident and reflected rays?,104°
+q1wm6wvf-r1uznv,Physics,Reflection of light,True,calculated,P26-O03.1,The radius of curvature of a concave mirror is 30 cm. Its focal length is ___.,15 cm
+q13neri9-1eogzld,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 21°. What is the angle between the incident and reflected rays?,42°
+q8bpxom-1ryb7kg,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 30 cm from it of an object 30 cm from it. Find the linear magnification.,1
+qh8jmml-16pvikn,Physics,Reflection of light,True,calculated,P26-O04.1,A mirror forms an image 10 cm from it of an object 40 cm from it. Find the linear magnification.,0.25
+qggg44f-1mvnknb,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 66°. What is the angle between the incident and reflected rays?,132°
+qvg4ujp-1xnknqb,Physics,Reflection of light,True,calculated,P26-O01.1,A ray strikes a plane mirror at an angle of incidence of 58°. What is the angle between the incident and reflected rays?,116°
+qav3dxp-gilp15,Physics,Refraction of light,True,calculated,P27-O02.1,Light passes from air into a medium with angle of incidence 30° and angle of refraction 30°. Find the refractive index.,1
+q1sm53ca-115l3cs,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 12 m below the surface of a liquid of refractive index 2. Find its apparent depth.,6 m
+q7igdbu-awtbgc,Physics,Refraction of light,True,calculated,P27-O01.1,The speed of light in a medium of refractive index 1.25 is ___. (c = 3 × 10⁸ m/s),2.4 × 10⁸ m/s
+q1kp9712-1qqbsqy,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 60 cm from a converging lens of focal length 20 cm. Find the image distance.,30 cm
+qgm185o-o42mzs,Physics,Refraction of light,True,physics desk review,P27-O04.1,Total internal reflection occurs when light travels from ___ and the angle of incidence exceeds the critical angle.,a denser to a less dense medium
+q1tzg8as-w6ne04,Physics,Refraction of light,True,physics desk review,P27-O05.1,Which of these is an application of total internal reflection?,optical fibres
+q1kp252t-fj570n,Physics,Refraction of light,True,physics desk review,P27-O06.1,On a hot day an inferior mirage gives the appearance of water on a dry road. Which mechanism explains the sky image?,upward bending through air of decreasing refractive index near the hot road
+q1n36xjy-t3jqdc,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 6 m below the surface of a liquid of refractive index 1.5. Find its apparent depth.,4 m
+qe5xy2m-kqxlaa,Physics,Refraction of light,True,calculated,P27-O01.1,The speed of light in a medium of refractive index 2 is ___. (c = 3 × 10⁸ m/s),1.5 × 10⁸ m/s
+qlx7ohn-1r93sld,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 60 cm from a converging lens of focal length 15 cm. Find the image distance.,20 cm
+q15y20us-8plyh0,Physics,Refraction of light,True,calculated,P27-O02.1,Light passes from air into a medium with angle of incidence 60° and angle of refraction 30°. Find the refractive index.,√3
+q1hvkpds-s7t7ru,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 8 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,6.02 m
+q14xz6c2-1nzxou,Physics,Refraction of light,True,calculated,P27-O01.1,The speed of light in a medium of refractive index 1.5 is ___. (c = 3 × 10⁸ m/s),2 × 10⁸ m/s
+q1s5bigu-17kesxu,Physics,Refraction of light,True,calculated,P27-O02.1,Light passes from air into a medium with angle of incidence 45° and angle of refraction 30°. Find the refractive index.,√2
+q1mgmi2b-19qfw29,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 8 m below the surface of a liquid of refractive index 2. Find its apparent depth.,4 m
+qoat65v-1394nyd,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 30 cm from a converging lens of focal length 15 cm. Find the image distance.,30 cm
+qxs2avi-rjabbq,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 20 cm from a converging lens of focal length 15 cm. Find the image distance.,60 cm
+qi4kh5u-3orp0m,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 12 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,9.02 m
+q1k965id-nal24h,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 12 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,9.6 m
+q15xslgv-n90b6h,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 6 m below the surface of a liquid of refractive index 2. Find its apparent depth.,3 m
+q1xgrkti-1xuz772,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 20 cm from a converging lens of focal length 12 cm. Find the image distance.,30 cm
+q1q9lkmb-438scl,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 30 cm from a converging lens of focal length 20 cm. Find the image distance.,60 cm
+qcufce4-64ntx2,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 60 cm from a converging lens of focal length 10 cm. Find the image distance.,12 cm
+q11xkp1-1bd0zgl,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 40 cm from a converging lens of focal length 15 cm. Find the image distance.,24 cm
+q1jhl9k-7urf8c,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 15 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,11.28 m
+q14ezr39-1lb082j,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 20 cm from a converging lens of focal length 10 cm. Find the image distance.,20 cm
+q1k5p6v1-1i23ul9,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 15 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,12 m
+q1rpmw8u-1udtd7y,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 40 cm from a converging lens of focal length 20 cm. Find the image distance.,40 cm
+qtowl83-7tkeyb,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 15 m below the surface of a liquid of refractive index 2. Find its apparent depth.,7.5 m
+q14k2vje-zpobvu,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 30 cm from a converging lens of focal length 10 cm. Find the image distance.,15 cm
+q1h46qkm-1l632y8,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 12 m below the surface of a liquid of refractive index 1.5. Find its apparent depth.,8 m
+q1yvpmq-grr01c,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 30 cm from a converging lens of focal length 12 cm. Find the image distance.,20 cm
+qdi6tky-1jvoyrq,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 15 m below the surface of a liquid of refractive index 1.5. Find its apparent depth.,10 m
+qvgtire-10xxjr4,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 6 m below the surface of a liquid of refractive index 1.33. Find its apparent depth.,4.51 m
+q10wonp5-o73typ,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 8 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,6.4 m
+q1a97w76-ipp2z4,Physics,Refraction of light,True,calculated,P27-O03.1,An object is 6 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.,4.8 m
+qyr39e5-1ytjkwx,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 60 cm from a converging lens of focal length 12 cm. Find the image distance.,15 cm
 q1c1nmbn-o9slr9,Physics,Optical instruments,True,pending,,A lens has a focal length of 5 cm. Find its power.,20 D
 q8j92ra-ny4xu,Physics,Optical instruments,True,calculated,"rule 3112, 9 D",Two thin lenses of powers +5 D and +4 D are placed in contact. Their combined power is ___.,9 D
 q157b5kn-1ocl03t,Physics,Optical instruments,True,calculated,"rule 3113, 75",An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 2 cm. Find its magnifying power in normal adjustment.,75
@@ -6092,28 +6092,28 @@ q9h9g1c-axm1mw,Physics,Light energy,True,physics desk review,P25-O02.1,"If incid
 qiem4hu-10s3vvo,Physics,Light energy,True,physics desk review,P25-O03.1,The speed of light in a vacuum is approximately ___.,3.0×10⁸ m/s
 q1fx3m0n-d9vkyb,Physics,Light energy,True,calculated,P25-O03.1,Light travels from air into glass of refractive index 1.5. Its speed in glass is approximately ___.,2.0×10⁸ m/s
 qll2l2j-1lzuhk5,Physics,Light energy,True,calculated,P25-O03.1,"A ray enters glass from air at an angle of incidence 30°. If the refracted angle is 19.5°, the refractive index is approximately ___.",1.50
-qeflbbc-hgh0gu,Physics,Reflection of light,True,pending,,Mirrors inclined at 60° form ___ images.,5
-q1n6dhh1-4vykcv,Physics,Reflection of light,True,pending,,A convex mirror always forms an image that is ___.,"virtual, erect and diminished"
-qrjq4br-1fa7ao7,Physics,Reflection of light,True,pending,,An object is 4 cm in front of a plane mirror. Its image is formed ___.,4 cm behind the mirror
-qq2z1a-1jf358c,Physics,Reflection of light,True,pending,,An object is 3 m in front of a plane mirror. The distance between the object and its image is ___.,6 m
-q131i8in-blei8b,Physics,Reflection of light,True,pending,,A plane mirror is rotated through 10° while the incident ray remains fixed. The reflected ray turns through ___.,20°
-q539luh-5l9tev,Physics,Reflection of light,True,pending,,"For a concave mirror, an object placed at the centre of curvature forms an image that is ___.","real, inverted and the same size"
-qc7yh50-13gm20w,Physics,Reflection of light,True,pending,,An object is 20 cm in front of a concave mirror of focal length 10 cm. The image is formed ___.,20 cm in front of the mirror
-qnnwgt7-1lap6b9,Physics,Reflection of light,True,pending,,A concave mirror forms an image 30 cm in front of it from an object 15 cm in front. The magnitude of linear magnification is ___.,2
-q1e2yzxn-13hl8bj,Physics,Reflection of light,True,pending,,A ray parallel to the principal axis strikes a concave mirror. After reflection it passes through the ___.,principal focus
-q1kpxb9m-1fa3zie,Physics,Reflection of light,True,pending,,An object is 15 cm in front of a concave mirror of focal length 10 cm. The image is ___.,"virtual, erect and magnified"
-q9v863x-who7kr,Physics,Reflection of light,True,pending,,An object is 30 cm in front of a convex mirror of focal length 20 cm. The image distance is ___.,12 cm behind the mirror
-qqxstx5-xw4069,Physics,Refraction of light,True,pending,,Find the critical angle for n = 2.,30°
-q14rj4wa-m337j4,Physics,Refraction of light,True,pending,,"Real depth 6 m, n = 1.5. Apparent depth ___.",4 m
-q1milapw-buz16y,Physics,Refraction of light,True,pending,,The refractive index of glass is 1.5. Its critical angle in air is approximately ___.,41.8°
-q1cqa2hv-qwza4d,Physics,Refraction of light,True,pending,,Light passes from air into glass. Which quantity remains unchanged?,frequency
-q1l6ogbi-1km5vtk,Physics,Refraction of light,True,pending,,The critical angle for a glass-air boundary is 42°. Total internal reflection occurs when light in glass strikes the boundary at ___.,50°
-q1p68vkw-im4lyi,Physics,Refraction of light,True,pending,,A glass slab is 5 cm thick. A ray enters at 60° and refracts at 30°. Its lateral displacement is approximately ___.,2.89 cm
-qnsp6u1-1mn3cdf,Physics,Refraction of light,True,pending,,A prism has angle 60° and minimum deviation 40°. Its refractive index is approximately ___.,1.53
-qq766ro-cr4wgk,Physics,Refraction of light,True,pending,,An object is placed at twice the focal length of a converging thin lens. The image is ___.,"real, inverted and the same size"
-qnlcphf-6jrchl,Physics,Refraction of light,True,pending,,Light travels from glass (n=1.50) into water (n=1.33). The critical angle is approximately ___.,62.5°
-q1061mew-1b62vvg,Physics,Refraction of light,True,pending,,An object is 30 cm from a converging lens of focal length 20 cm. The image distance is ___.,60 cm on the other side
-qp0d7kz-1yjspy5,Physics,Refraction of light,True,pending,,Optical fibres guide light mainly by ___.,total internal reflection
+qeflbbc-hgh0gu,Physics,Reflection of light,True,calculated,P26-O02.1,Two plane mirrors inclined at 60° face an object on the angle bisector. How many images are formed?,5
+q1n6dhh1-4vykcv,Physics,Reflection of light,True,physics desk review,P26-O02.1,"A vehicle mirror gives a wider field of view. For a real vehicle in front of this convex mirror, the image is ___.","virtual, erect and diminished"
+qrjq4br-1fa7ao7,Physics,Reflection of light,True,calculated,P26-O02.1,An object is 4 cm in front of a plane mirror. Its image is formed ___.,4 cm behind the mirror
+qq2z1a-1jf358c,Physics,Reflection of light,True,calculated,P26-O02.1,An object is 3 m in front of a plane mirror. The distance between the object and its image is ___.,6 m
+q131i8in-blei8b,Physics,Reflection of light,True,calculated,P26-O01.1,A plane mirror is rotated through 10° while the incident ray remains fixed. The reflected ray turns through ___.,20°
+q539luh-5l9tev,Physics,Reflection of light,True,physics desk review,P26-O02.1,"For a concave mirror, an object placed at the centre of curvature forms an image that is ___.","real, inverted and the same size"
+qc7yh50-13gm20w,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 20 cm in front of a concave mirror of focal length 10 cm. The image is formed ___.,20 cm in front of the mirror
+qnnwgt7-1lap6b9,Physics,Reflection of light,True,calculated,P26-O04.1,A concave mirror forms an image 30 cm in front of it from an object 15 cm in front. The magnitude of linear magnification is ___.,2
+q1e2yzxn-13hl8bj,Physics,Reflection of light,True,physics desk review,P26-O02.1,A ray parallel to the principal axis strikes a concave mirror. After reflection it passes through the ___.,principal focus
+q1kpxb9m-1fa3zie,Physics,Reflection of light,True,calculated,P26-O02.1,An object is 15 cm in front of a concave mirror of focal length 10 cm. The image is ___.,"real, inverted and magnified"
+q9v863x-who7kr,Physics,Reflection of light,True,calculated,P26-O03.1,An object is 30 cm in front of a convex mirror of focal length 20 cm. The image distance is ___.,12 cm behind the mirror
+qqxstx5-xw4069,Physics,Refraction of light,True,calculated,P27-O04.1,Find the critical angle for a ray going from a medium of index 2 into air.,30°
+q14rj4wa-m337j4,Physics,Refraction of light,True,calculated,P27-O03.1,"Viewed nearly normally from air, a mark lies at a real depth of 6 m in a liquid of index 1.5. Find the apparent depth.",4 m
+q1milapw-buz16y,Physics,Refraction of light,True,calculated,P27-O04.1,The refractive index of glass is 1.5. Its critical angle in air is approximately ___.,41.8°
+q1cqa2hv-qwza4d,Physics,Refraction of light,True,physics desk review,P27-O01.1,Light passes from air into glass. Which quantity remains unchanged?,frequency
+q1l6ogbi-1km5vtk,Physics,Refraction of light,True,calculated,P27-O04.1,The critical angle for a glass-air boundary is 42°. Total internal reflection occurs when light in glass strikes the boundary at ___.,50°
+q1p68vkw-im4lyi,Physics,Refraction of light,True,calculated,P27-O03.1,A glass slab is 5 cm thick. A ray enters at 60° and refracts at 30°. Its lateral displacement is approximately ___.,2.89 cm
+qnsp6u1-1mn3cdf,Physics,Refraction of light,True,calculated,P27-O09.1,A prism has angle 60° and minimum deviation 40°. Its refractive index is approximately ___.,1.53
+qq766ro-cr4wgk,Physics,Refraction of light,True,physics desk review,P27-O07.1,An object is placed at twice the focal length of a converging thin lens. The image is ___.,"real, inverted and the same size"
+qnlcphf-6jrchl,Physics,Refraction of light,True,calculated,P27-O04.1,Light travels from glass (n=1.50) into water (n=1.33). The critical angle is approximately ___.,62.5°
+q1061mew-1b62vvg,Physics,Refraction of light,True,calculated,P27-O07.1,An object is 30 cm from a converging lens of focal length 20 cm. The image distance is ___.,60 cm on the other side
+qp0d7kz-1yjspy5,Physics,Refraction of light,True,physics desk review,P27-O05.1,Optical fibres guide light mainly by ___.,total internal reflection
 qlkwnaq-y9mybo,Physics,Optical instruments,True,pending,,A lens of focal length 25 cm has power ___.,+4 D
 qpdyhkq-127axpu,Physics,Optical instruments,True,pending,,Short sight is corrected with a ___ lens.,concave
 qvhhus6-10aq3w4,Physics,Optical instruments,True,pending,,A lens has power +2 dioptres. Its focal length is ___.,0.5 m
@@ -7043,6 +7043,16 @@ q1nncapg-1rj79ea,Physics,Propagation of sound waves,True,"new, author checked",P
 qhdwwg5-pv8s5v,Physics,Propagation of sound waves,True,"new, author checked",P23-O05.1,Speech is blurred in a hall with hard walls. Which change shortens the reverberation time?,Add absorbent panels
 qhjfw8t-616c6p,Physics,Characteristics of sound waves,True,"new, author checked",P24-O01.1,Which trace most strongly indicates a steady musical note rather than broadband noise?,A repeating waveform with a stable period
 qib1n0w-oh0d9u,Physics,Characteristics of sound waves,True,"new, author checked",P24-O05.1,A tuning fork makes an identical nearby fork vibrate strongly. Which explanation fits?,Resonance
+q1afcupx-z606br,Physics,Reflection of light,True,"new, author checked",P26-O04.2,An object subtends 0.02 rad unaided and its image subtends 0.06 rad through an instrument. Find the angular magnification.,3
+qyd0wqs-1u2j3ae,Physics,Reflection of light,True,"new, author checked",P26-O05.1,Why do two parallel plane mirrors inclined at 45° to a periscope tube give an upright view?,Two successive reflections restore orientation
+qks61te-ypixg0,Physics,Reflection of light,True,"new, author checked",P26-O05.1,In a sextant one mirror turns by 12° while the incident ray is fixed. Through what angle does its reflected ray turn?,24°
+q1eevxsp-mfmiph,Physics,Reflection of light,True,"new, author checked",P26-O05.1,Why does narrowing the angle between kaleidoscope mirrors generally increase the number of repeated sectors?,More reflected sectors fit into a complete turn
+q1ggfgb4-1fi8kg2,Physics,Reflection of light,True,"new, author checked",P26-O03.1,An object stands 6 cm from a concave mirror of focal length 12 cm. Where is the image?,12 cm behind the mirror
+q1tw3omk-uhbtuc,Physics,Refraction of light,True,"new, author checked",P27-O02.1,For air into a liquid a graph of sin i vertically against sin r horizontally has gradient 1.32. What is the liquid index relative to air?,1.32
+qqtob1p-1mxkqb7,Physics,Refraction of light,True,"new, author checked",P27-O03.1,A mark on the bottom of a transparent block appears 4 cm below the top face when viewed normally from air. The block is 6 cm thick. Find its index.,1.5
+q6tr7kf-17r98yl,Physics,Refraction of light,True,"new, author checked",P27-O05.1,Light in a right-angle glass prism meets its hypotenuse from inside at 45°. The critical angle to air is 42°. What happens?,Total internal reflection turns it through 90°
+q1x25eng-1k3fb7w,Physics,Refraction of light,True,"new, author checked",P27-O07.2,"For a thin converging lens, the object is 8 cm outside the near focus and its real image lies 18 cm beyond the far focus. Find the focal length.",12 cm
+q1dpm44t-1rxrl2n,Physics,Refraction of light,True,"new, author checked",P27-O08.1,An upright object 3 cm tall stands 30 cm from a converging lens. A screen 60 cm beyond the lens shows a sharp image. Describe it.,6 cm and inverted
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

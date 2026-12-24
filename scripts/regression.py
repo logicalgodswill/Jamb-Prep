@@ -19,9 +19,14 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 def check_bank(page):
-    # Only the 300 C and 600 C options changed positions at slot 6353.
+    # Reconstruct snapshots predating the corrected concave mirror key.
+    def before_mirror_fix(rows):
+        assert rows[6109]==['q1kpxb9m-1fa3zie',['c1','c0','c2','c3'],0]
+        rows[6109][1]=['c3','c0','c2','c1']
+        return rows
+    # The 300 C and 600 C options changed positions at slot 6353.
     # Check the new key first, then reconstruct the pre-correction snapshots.
-    historical=page.evaluate('examSlots.slice(0,6878).map(q=>[q.id,q.choices,q.a])')
+    historical=before_mirror_fix(page.evaluate('examSlots.slice(0,6878).map(q=>[q.id,q.choices,q.a])'))
     assert historical[6353]==['qhokxs-1ygn6c4',['c3','c0','c2','c1'],0]
     historical[6353][1]=['c1','c0','c2','c3']
     prior=historical[:6515]
@@ -68,40 +73,42 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='54d9a277ca775d8a64de51fc57b74cb49ae28930842a08e54237eff9c1f78d46'
     prior=historical[:6878]
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='528874cacb1e30920a3d9ecdcbd47c6930b385b93c7ae9383f6400d7b83815bf'
-    prior=page.evaluate('examSlots.slice(0,6888).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6888).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='45963aebd77c90d36341f42fbb5f76aab19e5e5394dd756c985eb00429d3720f'
-    prior=page.evaluate('examSlots.slice(0,6898).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6898).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='dc8f0000d086d9be32c1310faea0893756a210e79db7286c6040ff01999ff967'
-    prior=page.evaluate('examSlots.slice(0,6904).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6904).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='5fdcc4848ecf694fb25ff6e79f4be51b385934d60a6a8f5d6fa3501ac3d16ae6'
-    prior=page.evaluate('examSlots.slice(0,6917).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6917).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='cf573d715bdc1be450b29ca4ccab2ee56a753adf8883d75914bc868ec07948ac'
-    prior=page.evaluate('examSlots.slice(0,6929).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6929).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='cae3ef5a93df1f84aeb4ceeb8d8cc205515238475acbf9b7d12968cf4f3192d0'
-    prior=page.evaluate('examSlots.slice(0,6934).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6934).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d81c0ab96a4770ae288ed2aa316b5973aa4b495d3176af1cf3f016988b3a31ac'
-    prior=page.evaluate('examSlots.slice(0,6944).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6944).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='da975a5a2c92907a479812ff9762c53788dae9afb92d10d7abac761c84267039'
-    prior=page.evaluate('examSlots.slice(0,6952).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6952).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='7bd5cc3087a1763001293821d5140c7406da59999c00c06af8a08071e37a57b2'
-    prior=page.evaluate('examSlots.slice(0,6955).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6955).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d2c8ec413ab83797364168b24fb60d6530c6372e3287cadb2a1c3c2c6dd2abb0'
-    prior=page.evaluate('examSlots.slice(0,6960).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6960).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='6ed78a932d7da36b0163dfeeeb35bb37a5aae7f30bb4e81632ecd0aa68bff4c4'
-    prior=page.evaluate('examSlots.slice(0,6968).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6968).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='12220cae65eb8cbef19dd2eeae830222543094ce1ea0e6bf9d3825d3ffa0ba26'
-    prior=page.evaluate('examSlots.slice(0,6972).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6972).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='edd03613864e7ac340d52f230f9413abde8ebafce6d7bffeb0a3ef968c5f5561'
-    prior=page.evaluate('examSlots.slice(0,6987).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,6987).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='bf0e6beb288e0224cd91545b878f5781440f5c91edcea08fa76eb016af4a0572'
-    prior=page.evaluate('examSlots.slice(0,7002).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,7002).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='114ff29cad5bf94d65db5dd8c2f2c796026f6c975608272ae1e70c47bb193588'
-    prior=page.evaluate('examSlots.slice(0,7019).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,7019).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='02eca45db311f3e6196df4a5100718cc8904183c7440a0fca070e78034cda3a9'
-    prior=page.evaluate('examSlots.slice(0,7030).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,7030).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='eeeebeb551e2c89f8c902bb881a07379a9f0259cf1dc8d797c8268951ca06420'
-    prior=page.evaluate('examSlots.slice(0,7035).map(q=>[q.id,q.choices,q.a])')
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,7035).map(q=>[q.id,q.choices,q.a])'))
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='d62cc66653f052fd42a073746d3d669502f9a1984ee377960bffd5de47bd6b53'
+    prior=before_mirror_fix(page.evaluate('examSlots.slice(0,7051).map(q=>[q.id,q.choices,q.a])'))
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='7e9c94bad2e5a58998dc5adece38cb1272dcb9970af2cef41b74299754508897'
     original=historical[:6474]
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -116,6 +123,8 @@ def check_bank(page):
     for index,(old,new) in json.loads((ROOT/'curriculum/legacy-stems.json').read_text()).items():
         assert slots[int(index)][3]==new
         slots[int(index)][3]=old
+    assert slots[6109][4]==3
+    slots[6109][4]=0
     assert slots[6353][4]==3
     slots[6353][4]=0
     snapshot = json.dumps(slots, ensure_ascii=False, separators=(',', ':')).encode()
@@ -130,7 +139,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,612,2868], Chemistry:[30,345,1391]
+        Physics:[45,622,2878], Chemistry:[30,345,1391]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -138,7 +147,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1525','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1535','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -200,11 +209,27 @@ def check_bank(page):
           check(item.o[restored.picks[39]]===answer,'charge answer retained');
         }
       }
+      {
+        const ids=sampleTestIds().filter(i=>i!==6109);
+        if(ids.length===180)ids.splice(100,1);
+        ids.splice(100,0,6109);
+        const order=ids.map((_,i)=>179-i);
+        const item=examSlots[6109];
+        check(item.o[item.a]==='real, inverted and magnified','mirror key');
+        for(const [oldPick,answer] of ['virtual, erect and magnified','real, inverted and diminished','virtual, erect and diminished','real, inverted and magnified'].entries()){
+          const picks=Array(180).fill(null);
+          picks[79]=item.o.indexOf(answer);
+          const save=encodeRun({ids,order,picks,pos:79,flags:Array(180).fill(false),endAt:Date.now()+50000},examSlots);
+          check(save.picks[79]===['c3','c0','c2','c1'][oldPick],'mirror choice ID');
+          const restored=decodeRun({...save,revision:20},examSlots,slotIndex);
+          check(item.o[restored.picks[79]]===answer,'mirror answer retained');
+        }
+      }
       // The old cubic had three roots among the choices. The grouping
       // exercise offered an equivalent intermediate factorisation.
-      for(const [slot,choices] of [[4724,[1]],[4726,[3]],[3785,[3]],[3607,[3]],[2958,[3]],[5750,[1,2]],[5762,[1]],[4750,[3]],[4827, [2]], [4856, [1]], [4859, [1, 3]], [4860, [2]], [4861, [0]]]){
+      for(const [slot,choices] of [[3024,[0]],[4724,[1]],[4726,[3]],[3785,[3]],[3607,[3]],[2958,[3]],[5750,[1,2]],[5762,[1]],[4750,[3]],[4827, [2]], [4856, [1]], [4859, [1, 3]], [4860, [2]], [4861, [0]]]){
         const ids=sampleTestIds().filter(i=>i!==slot);
-        const pos=slot===3785||slot===3607||slot===2958?100:slot<5526?140:60;
+        const pos=slot===3024||slot===3785||slot===3607||slot===2958?100:slot<5526?140:60;
         if(ids.length===180)ids.splice(pos,1);
         ids.splice(pos,0,slot);
         const order=ids.map((_,i)=>179-i);
@@ -213,7 +238,7 @@ def check_bank(page):
           picks[179-pos]=pick;
           const save=encodeRun({ids,order,picks,pos:179-pos,flags:Array(180).fill(false),endAt:Date.now()+50000},examSlots);
           const recover=r=>decodeRun(r,examSlots,slotIndex).picks[179-pos];
-          check(recover({...save,revision:slot===4724||slot===4726?19:slot===3785?18:slot===3607?17:slot===2958?16:slot===4750?14:slot<5526?15:13})===examSlots[slot].a,'prior revised option credit');
+          check(recover({...save,revision:slot===3024?20:slot===4724||slot===4726?19:slot===3785?18:slot===3607?17:slot===2958?16:slot===4750?14:slot<5526?15:13})===examSlots[slot].a,'prior revised option credit');
           check(recover(save)===pick && pick!==examSlots[slot].a,'revised revised option credit');
         }
       }

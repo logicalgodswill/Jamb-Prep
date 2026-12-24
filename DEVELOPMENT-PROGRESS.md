@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Mirrors and refraction after 2793b18
+
+Hosted 51661456577 passed for waves. P26 and P27 rechecked 113 numerical and 12 conceptual items. Fixed 6109. The 15 cm object with f = 10 cm gives v = +30 cm, real and inverted. Changed correct ID from c3 to c1 without renaming choices. The historical test checks all four original selections restore by meaning and preserves old checksums after asserting the specific swap. Stored completed scores are untouched. Also fixed the odd mirror-count bisector assumption with old off-axis credit, index 1.5 water description, mirage model and device applications. Ten provisional questions and two ray diagrams. P27-O01 repeats reflection wording so the adjacent laws are taught together. P27-C10 mixes prism and lens terminology, which is separated in instruction.
+
+Local checks passed for 2,000 papers, storage and offline updates from 2793b18. 581/594 locally supported, 13 candidates, 959 skills, 106 groups. 6241 standalone plus 60 grouped slots. 4307 calculated, 2132 desk, 624 provisional and 80 pending. Next P28–29 and explicit links from repeated gravity rows to P05.
+
 ## Waves and sound after fe0fac9
 
 Hosted 51660991241 passed for machines. Reviewed 196 records across P22–24 (194 in reviewed rotation). Corrected four period options and solutions at 2913, 2919, 2927 and 2948. Early rounding in seconds gave 0.01 or 0. Calculate 1000/f in milliseconds before rounding to three significant figures. Retained historical IDs and answer positions. Specified in-phase sources for path tests and controlled amplitude conditions. Restricted numerical Doppler extensions 6073 and 6077 to practice because P22-C19 is qualitative. Added 16 provisional items, stationary wave and echo diagrams. Local regression passed for 2,000 papers with extension exclusions, old answer identifiers and offline upgrades from fe0fac9.

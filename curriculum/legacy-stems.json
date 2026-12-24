@@ -15,6 +15,14 @@
     "The teacher suggested that the student ___ the form.",
     "Use the mandative subjunctive. The teacher suggested that the student ___ the form."
   ],
+  "281": [
+    "The image formed by a convex mirror is always ___.",
+    "For a real object in front of a convex mirror, the image is always ___."
+  ],
+  "283": [
+    "A coin lies 6 m below the surface of water of refractive index 1.5. Find its apparent depth.",
+    "A coin lies 6 m below the surface of a transparent liquid of refractive index 1.5. Viewed almost normally from air, find its apparent depth."
+  ],
   "288": [
     "In charging by induction, the charge acquired by the body is ___ that of the inducing charge.",
     "An initially neutral conductor is earthed near a charged rod. Earth is removed before the rod. Its final charge has a sign ___ that of the rod."
@@ -594,6 +602,54 @@
   "2958": [
     "The shadow of an object is sharper when the source of light is ___.",
     "At fixed source and screen distances, the narrowest penumbra occurs when the source is ___."
+  ],
+  "3015": [
+    "A plane mirror is rotated through 30°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 30°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3016": [
+    "Two plane mirrors are inclined at 30°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 30°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3019": [
+    "The image formed by a convex mirror is always ___.",
+    "Which description fits the image of a real object in a diverging spherical mirror?"
+  ],
+  "3023": [
+    "A plane mirror is rotated through 10°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 10°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3024": [
+    "Two plane mirrors are inclined at 72°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 72°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3033": [
+    "Two plane mirrors are inclined at 60°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 60°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3036": [
+    "A plane mirror is rotated through 20°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 20°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3040": [
+    "A plane mirror is rotated through 25°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 25°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3048": [
+    "Two plane mirrors are inclined at 45°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 45°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3057": [
+    "A plane mirror is rotated through 15°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 15°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3060": [
+    "Two plane mirrors are inclined at 90°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 90°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3079": [
+    "A mirage is caused by ___.",
+    "On a hot day an inferior mirage gives the appearance of water on a dry road. Which mechanism explains the sky image?"
   ],
   "3200": [
     "Charging by induction leaves the body with charge ___ the inducing charge.",
@@ -2870,6 +2926,22 @@
   "6096": [
     "Which is a luminous object?",
     "If incident visible light were blocked, which would still emit intense visible light of its own?"
+  ],
+  "6100": [
+    "Mirrors inclined at 60° form ___ images.",
+    "Two plane mirrors inclined at 60° face an object on the angle bisector. How many images are formed?"
+  ],
+  "6101": [
+    "A convex mirror always forms an image that is ___.",
+    "A vehicle mirror gives a wider field of view. For a real vehicle in front of this convex mirror, the image is ___."
+  ],
+  "6111": [
+    "Find the critical angle for n = 2.",
+    "Find the critical angle for a ray going from a medium of index 2 into air."
+  ],
+  "6112": [
+    "Real depth 6 m, n = 1.5. Apparent depth ___.",
+    "Viewed nearly normally from air, a mark lies at a real depth of 6 m in a liquid of index 1.5. Find the apparent depth."
   ],
   "6146": [
     "Distance between two charges tripled. The force becomes ___.",

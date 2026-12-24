@@ -1975,5 +1975,49 @@
   ],
   "P24-O06": [
     "06+07:pipe frequencies"
+  ],
+  "P26-O01": [
+    "02:angles and mirror rotation"
+  ],
+  "P26-O02": [
+    "04:plane and curved images"
+  ],
+  "P26-O03": [
+    "05:mirror formula"
+  ],
+  "P26-O04": [
+    "06:linear magnification",
+    "06:angular magnification"
+  ],
+  "P26-O05": [
+    "03:periscope kaleidoscope and sextant"
+  ],
+  "P27-O01": [
+    "02+03+04:speed and direction at boundaries"
+  ],
+  "P27-O02": [
+    "05:Snell index"
+  ],
+  "P27-O03": [
+    "06:apparent depth and lateral shift"
+  ],
+  "P27-O04": [
+    "07:critical angle and total reflection"
+  ],
+  "P27-O05": [
+    "07:applications of prisms and fibres"
+  ],
+  "P27-O06": [
+    "07:index gradients and mirages"
+  ],
+  "P27-O07": [
+    "10+11:thin lens formula and rays",
+    "11:Newton form"
+  ],
+  "P27-O08": [
+    "12:lens magnification"
+  ],
+  "P27-O09": [
+    "08+09:minimum deviation"
   ]
 }

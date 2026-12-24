@@ -942,3 +942,19 @@ P24-O03.1,P24-O03,11,P24-C03,11,instrument design,local rubric met
 P24-O04.1,P24-O04,11,P24-C04,11,harmonics and overtones,local rubric met
 P24-O05.1,P24-O05,11,P24-C05,11,resonance examples,local rubric met
 P24-O06.1,P24-O06,11,P24-C06 P24-C07,11,pipe frequencies,local rubric met
+P26-O01.1,P26-O01,12,P26-C02,12,angles and mirror rotation,local rubric met
+P26-O02.1,P26-O02,12,P26-C04,12,plane and curved images,local rubric met
+P26-O03.1,P26-O03,12,P26-C05,12,mirror formula,local rubric met
+P26-O04.1,P26-O04,12,P26-C06,12,linear magnification,local rubric met
+P26-O04.2,P26-O04,12,P26-C06,12,angular magnification,local rubric met
+P26-O05.1,P26-O05,12,P26-C03,12,periscope kaleidoscope and sextant,local rubric met
+P27-O01.1,P27-O01,12,P27-C02 P27-C03 P27-C04,12,speed and direction at boundaries,local rubric met
+P27-O02.1,P27-O02,12,P27-C05,12,Snell index,local rubric met
+P27-O03.1,P27-O03,12,P27-C06,12,apparent depth and lateral shift,local rubric met
+P27-O04.1,P27-O04,12,P27-C07,12,critical angle and total reflection,local rubric met
+P27-O05.1,P27-O05,12,P27-C07,12,applications of prisms and fibres,local rubric met
+P27-O06.1,P27-O06,12,P27-C07,12,index gradients and mirages,local rubric met
+P27-O07.1,P27-O07,12,P27-C10 P27-C11,12 13,thin lens formula and rays,local rubric met
+P27-O07.2,P27-O07,12,P27-C11,13,Newton form,local rubric met
+P27-O08.1,P27-O08,12,P27-C12,13,lens magnification,local rubric met
+P27-O09.1,P27-O09,12,P27-C08 P27-C09,12,minimum deviation,local rubric met
