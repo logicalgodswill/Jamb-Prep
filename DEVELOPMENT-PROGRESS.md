@@ -1,5 +1,13 @@
 # JAMB Prep development progress
 
+## M03, P04 and C02 after 29dea16
+
+Hosted English audit 51537661381 passed. A separate Pages workflow 51539433821 ran from Study-release at the English commit. Pages settings endpoint returned 403. Development stays on phase3-curriculum whose only repository workflow is the read-only audit. No release branch changes.
+
+Reviewed 92 powers/logarithm/surd, 82 motion and 69 chemical combination records. Recomputed generated families using exponent inversion, signed motion equations, explicit atomic masses, balanced ratios and empirical reduction. Fixed cases use separate desk keys and fingerprints. In particular the cliff item solves 5t²−10t−15=0 so horizontal speed 12 m/s gives 36 m. Replaced the contradictory horizontal launch wording. Specified equal-height returns, molecular entities, nonzero divisors and formula masses for ionic compounds. Preserved 30 changed prompts through aliases. Added 31 author-only applications and improved 76 generated explanations plus selected lesson feedback. A second carbonate exercise remains a near-equivalent practice variant. Skill-aware selection prioritises distinct skills.
+
+All 34 detailed objectives across these units have local evidence, including 51 mapped skills. Cumulative 239/594 detailed objectives, 2 partial, 353 candidate only. The 14 general aims remain separate. 506 mapped skills met so far, not a whole-curriculum denominator. 70 reviewed groups, 3809 standalone slots plus 60 grouped. Across 6872 identities, 3221 computational and 1485 desk checks, 355 author-only, 1811 pending. Passed source, all 6761 previous slot identities, 2000 seeded papers, offline mobile emulation, saves, failed install and upgrade from 29dea16. Still need physical device checks and external moderation. Next P05 gravitational field and C04 atomic structure, then M05 polynomials.
+
 ## English reading and foundation review after 4a17891
 
 Reviewed all 75 pending records against alternatives, explanations and passage clues. Water contrasts visibility with conservation, Ngozi’s sigh and continued search support mixed mood, and the homework conclusion qualifies the opening objection. Restored missing shop evidence and qualified the finite clause rule with stable aliases. Improved the argument prompt feedback. Added 13 author-checked applications including paired-source synthesis, reference, clause substitution and evaluative language. The ledger distinguishes 879 English desk reviews from 86 author-only records. No pending English rows. E01-C11 excluded by request. E01-C06 uses the separate long drill. Timed CBT still adapts passage length and count.

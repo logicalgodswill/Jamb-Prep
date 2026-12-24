@@ -66,9 +66,9 @@ q1ji4rlb-wtfmr1,Mathematics,"Fractions, decimals, approximations and percentages
 q1e8k91g-gat4g8,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"At what rate per annum will ₦12,000 yield ₦2,880 simple interest in 4 years?",6%
 q13k3m4h-1xs12dt,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.3,"Share ₦9,600 among A, B and C in the ratio 2 : 3 : 7. How much does C receive?","₦5,600"
 qt1jifu-1ok3nt6,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O04.1,"A VAT of 7.5% is added to a bill of ₦40,000. Find the total amount payable.","₦43,000"
-q1lmj9vx-1ikwkxp,Mathematics,"Indices, logarithms and surds",True,pending,,"If log₂ x = 5 − log₂ 4, find x.",8
-qdkeg4b-j8bodv,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 6/(√5 − √2).,2(√5 + √2)
-q17tct55-l24tld,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 81 + log₂ 8 − log₁₀ 100.,5
+q1lmj9vx-1ikwkxp,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,"If log₂ x = 5 − log₂ 4, find x.",8
+qdkeg4b-j8bodv,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O05.2,Rationalise 6/(√5 − √2).,2(√5 + √2)
+q17tct55-l24tld,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.1,Evaluate log₃ 81 + log₂ 8 − log₁₀ 100.,5
 qn5enp-s0fm7f,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"In a class of 50 students, 30 offer Physics, 25 offer Chemistry and 8 offer neither. How many offer both?",13
 qnxvuk6-1hmvaqq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Find the remainder when x³ − 2x² + 3x − 4 is divided by (x − 2).,2
 qaavkit-lccacb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x³ − 4x completely.,x(x − 2)(x + 2)
@@ -101,9 +101,9 @@ q19f2ihx-1fgekip,Mathematics,Probability,True,calculated,M23-O01.5,A bag contain
 qapgdzx-9nfpzh,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 3/5 and that Bola passes is 2/3, independently. Find the probability that exactly one of them passes.",7/15
 qm5nkmh-1panydp,Physics,Measurements and units,True,pending,,The dimensions of pressure are ___.,ML⁻¹T⁻²
 qnruvvd-3z8089,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.,10 N
-q4ezmba-nq4gtg,Physics,Motion,True,pending,,A stone is thrown vertically upwards at 20 m/s. Find the maximum height reached. (g = 10 m/s²),20 m
-qokqm3f-1hceosf,Physics,Motion,True,pending,,A projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²),4 s
-qzw0bpn-1btbzhh,Physics,Motion,True,pending,,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.,2 m/s²
+q4ezmba-nq4gtg,Physics,Motion,True,physics desk review,P04-O08.1,A stone is thrown vertically upwards at 20 m/s. Find the maximum height reached. (g = 10 m/s²),20 m
+qokqm3f-1hceosf,Physics,Motion,True,physics desk review,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)",4 s
+qzw0bpn-1btbzhh,Physics,Motion,True,physics desk review,P04-O07.1,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.,2 m/s²
 qjdfs4p-3xkpdn,Physics,Gravitational field,True,pending,,"A planet has 4 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",g
 qcj8a7a-1a41mdi,Physics,Equilibrium of forces,True,pending,,A uniform metre rule is pivoted at the 50 cm mark. A 30 N weight hangs at the 20 cm mark. At which mark must a 20 N weight hang to balance the rule?,95 cm
 q1hc7qlk-15lwqg6,Physics,"Work, energy and power",True,pending,,A pump raises 200 kg of water through 15 m in 20 s. Find its power. (g = 10 m/s²),1500 W
@@ -141,9 +141,9 @@ q1pv5yjc-ghm4l0,Physics,Elementary modern physics,True,pending,,Light of frequen
 qt75f28-196g5ii,Physics,Introductory electronics,True,pending,,"In a p-type semiconductor, the majority charge carriers are ___.",holes
 qal94ia-t1bmi8,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.3,Which technique is most suitable for separating two miscible liquids with boiling points of 78 °C and 100 °C?,fractional distillation
 q14oqzcm-10u2ime,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O02.1,A pure solid substance is characterised by ___.,"a sharp, fixed melting point"
-q1avpy9f-dqs5q7,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",25 g
-q19uu9d-1piiqb7,Chemistry,Chemical combination and the mole,True,pending,,Carbon and oxygen form CO and CO₂. The masses of oxygen that combine with a fixed mass of carbon are in the ratio 1 : 2. This illustrates the law of ___.,multiple proportions
-qg20fdv-1yarlch,Chemistry,Chemical combination and the mole,True,pending,,What volume of oxygen at s.t.p. is needed to burn 2 mol of hydrogen completely? (2H₂ + O₂ → 2H₂O; molar volume = 22.4 dm³),22.4 dm³
+q1avpy9f-dqs5q7,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.2,"Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",25 g
+q19uu9d-1piiqb7,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O02.2,Carbon and oxygen form CO and CO₂. The masses of oxygen that combine with a fixed mass of carbon are in the ratio 1 : 2. This illustrates the law of ___.,multiple proportions
+qg20fdv-1yarlch,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O04.2,What volume of oxygen at s.t.p. is needed to burn 2 mol of hydrogen completely? (2H₂ + O₂ → 2H₂O; molar volume = 22.4 dm³),22.4 dm³
 qf8jgca-ocvly0,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,"A gas occupies 500 cm³ at 2 atm. At constant temperature, what is its volume at 5 atm?",200 cm³
 q1m8ogom-dquu6a,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, hydrogen (M = 2) diffuses ___ times as fast as oxygen (M = 32).",4
 q1xb676x-1wfg1t9,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.3,How many moles of gas are present in 4.48 dm³ at s.t.p.?,0.2 mol
@@ -466,66 +466,66 @@ q1eix4l2-kk0vao,Mathematics,"Fractions, decimals, approximations and percentages
 qmn66hz-1rkfpb9,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O02.1,Express 9584.7 correct to 2 significant figures.,9600
 q1dmqw6k-hut3je,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.4,A length is measured as 54 cm when the true length is 50 cm. Find the percentage error.,8%
 q6e51n0-1uk9ada,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O01.1,Evaluate 2/7 + 3/6.,11/14
-qd42sow-6y4h1y,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^7 × x^8) ÷ x^6.,x^9
-q1qrrql8-bah91m,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 5^(x + 1) = 125.,x = 2
-q18ebdw2-1xzw8zy,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 10 of 100000.,5
-q1oj1ln2-1egz5ig,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₅ 125 + log₅ 25 − log₅ 25.,3
-qx1jw1e-19mc3k0,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √128.,8√2
-qhn1n3d-1q6qpup,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (√11 + √2)(√11 − √2).,9
-ql3k808-1h2gw7y,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 15/√5.,3√5
-qib6dd5-1w9yy1h,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 4^4 × 4^−3.,4
-q10vfnmn-1281igx,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^8 × x^5) ÷ x^1.,x^12
-q1yixvwy-t87qa6,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 5 of 125.,3
-q1k2z8d5-5a79zt,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 9 + log₃ 81 − log₃ 3.,5
-q1uqh1zt-zlaq6l,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √50.,5√2
-qb975pc-y5sbr8,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (√7 + √2)(√7 − √2).,5
-q3li92n-10hhe8v,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 10/√5.,2√5
-q4i8nj8-u9qxeu,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 2^2 × 2^−1.,2
-qtaf6cy-g2y59o,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^4 × x^2) ÷ x^6.,x^0
-q1dtd9f-victxx,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 3^(x + 1) = 81.,x = 3
-q1md166i-wub5ng,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 4 of 64.,3
-q1a9jpqg-1wfjzb4,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₅ 125 + log₅ 125 − log₅ 1.,6
-q1qsczwo-4qh8va,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (√5 + √3)(√5 − √3).,2
-qbsdd6f-6xmtir,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 9/√3.,3√3
-q1y6f4vi-1tegx5g,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 3^4 × 3^−3.,3
-qsxk2ab-8aa361,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^5 × x^8) ÷ x^3.,x^10
-qfn76ok-geujr0,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 3^(x + 2) = 243.,x = 3
-q68aiwc-1n6ptl4,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 5 of 625.,4
-q16n1ppp-11ucxhr,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₂ 2 + log₂ 4 − log₂ 4.,1
-qjmiv45-gfrszp,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √405.,9√5
-q98ldo1-ex3509,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 20/√5.,4√5
-qxybs9w-1jcjlhc,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 4^3 × 4^−2.,4
-qfeuicp-bgerkt,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^6 × x^7) ÷ x^6.,x^7
-q1issef3-63qqkh,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 2^(x + 3) = 32.,x = 2
-q716ysf-1xm9p3z,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 5 of 25.,2
-q33zogt-1kc62bz,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₂ 8 + log₂ 16 − log₂ 1.,7
-q12swli5-1549be7,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √486.,9√6
-qg03wq4-1mbdroa,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 35/√5.,7√5
-q1k535o8-1wjiyza,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 2^4 × 2^−3.,2
-qt658o0-1kd6whk,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^7 × x^5) ÷ x^4.,x^8
-q1rpcnm4-1m6ics8,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 5^(x + 2) = 625.,x = 2
-qyvtzy1-1wc4bpf,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₂ 8 + log₂ 2 − log₂ 2.,3
-q5uth7h-124kb07,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 56/√7.,8√7
-q1hu2wzv-6ftbn9,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^4 × x^2) ÷ x^1.,x^5
-qvs83zi-1u2suxm,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 2^(x + 1) = 16.,x = 3
-qd4gzx5-jj7b9f,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 2 of 16.,4
-q12e2fi5-v3uwbh,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 9 + log₃ 27 − log₃ 9.,3
-q1j1t5rx-6ozp6j,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (√10 + √2)(√10 − √2).,8
-qchcsm4-19lzbmm,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 3^3 × 3^−2.,3
-q1vfgeqo-1c6ist2,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^6 × x^6) ÷ x^5.,x^7
-q1cbgk57-1umcq9l,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 2 of 32.,5
-q24gvxl-1jc02cd,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 81 + log₃ 27 − log₃ 1.,7
-q1il9qq9-vamc05,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √63.,3√7
-qfuo7i8-1m3cis2,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 16/√2.,8√2
-q18suamp-1ynt0qz,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^9 × x^5) ÷ x^1.,x^13
-qq3bs28-29zkou,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 2^(x + 1) = 32.,x = 4
-q1oh5xg8-avuahq,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₅ 5 + log₅ 625 − log₅ 1.,5
-q5h449q-8v1gcq,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (√5 + √2)(√5 − √2).,3
-qygfyc5-wr8ejd,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 6/√3.,2√3
-q47mjwd-mmucwx,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x^9 × x^7) ÷ x^3.,x^13
-qa08efy-18d5gz6,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 3^(x + 2) = 9.,x = 0
-qx6du6q-11kdf30,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log base 5 of 3125.,5
-q10xec6g-rujbdi,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 27 + log₃ 3 − log₃ 1.,4
+qd42sow-6y4h1y,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^7 × x^8) ÷ x^6.",x^9
+q1qrrql8-bah91m,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 5^(x + 1) = 125.,x = 2
+q18ebdw2-1xzw8zy,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 10 of 100000.,5
+q1oj1ln2-1egz5ig,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₅ 125 + log₅ 25 − log₅ 25.,3
+qx1jw1e-19mc3k0,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.1,Simplify √128.,8√2
+qhn1n3d-1q6qpup,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O06.2,Simplify (√11 + √2)(√11 − √2).,9
+ql3k808-1h2gw7y,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 15/√5.,3√5
+qib6dd5-1w9yy1h,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,Evaluate 4^4 × 4^−3.,4
+q10vfnmn-1281igx,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^8 × x^5) ÷ x^1.",x^12
+q1yixvwy-t87qa6,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 5 of 125.,3
+q1k2z8d5-5a79zt,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₃ 9 + log₃ 81 − log₃ 3.,5
+q1uqh1zt-zlaq6l,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.1,Simplify √50.,5√2
+qb975pc-y5sbr8,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O06.2,Simplify (√7 + √2)(√7 − √2).,5
+q3li92n-10hhe8v,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 10/√5.,2√5
+q4i8nj8-u9qxeu,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,Evaluate 2^2 × 2^−1.,2
+qtaf6cy-g2y59o,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^4 × x^2) ÷ x^6.",x^0
+q1dtd9f-victxx,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 3^(x + 1) = 81.,x = 3
+q1md166i-wub5ng,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 4 of 64.,3
+q1a9jpqg-1wfjzb4,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₅ 125 + log₅ 125 − log₅ 1.,6
+q1qsczwo-4qh8va,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O06.2,Simplify (√5 + √3)(√5 − √3).,2
+qbsdd6f-6xmtir,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 9/√3.,3√3
+q1y6f4vi-1tegx5g,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,Evaluate 3^4 × 3^−3.,3
+qsxk2ab-8aa361,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^5 × x^8) ÷ x^3.",x^10
+qfn76ok-geujr0,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 3^(x + 2) = 243.,x = 3
+q68aiwc-1n6ptl4,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 5 of 625.,4
+q16n1ppp-11ucxhr,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₂ 2 + log₂ 4 − log₂ 4.,1
+qjmiv45-gfrszp,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.1,Simplify √405.,9√5
+q98ldo1-ex3509,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 20/√5.,4√5
+qxybs9w-1jcjlhc,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,Evaluate 4^3 × 4^−2.,4
+qfeuicp-bgerkt,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^6 × x^7) ÷ x^6.",x^7
+q1issef3-63qqkh,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 2^(x + 3) = 32.,x = 2
+q716ysf-1xm9p3z,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 5 of 25.,2
+q33zogt-1kc62bz,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₂ 8 + log₂ 16 − log₂ 1.,7
+q12swli5-1549be7,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.1,Simplify √486.,9√6
+qg03wq4-1mbdroa,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 35/√5.,7√5
+q1k535o8-1wjiyza,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,Evaluate 2^4 × 2^−3.,2
+qt658o0-1kd6whk,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^7 × x^5) ÷ x^4.",x^8
+q1rpcnm4-1m6ics8,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 5^(x + 2) = 625.,x = 2
+qyvtzy1-1wc4bpf,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₂ 8 + log₂ 2 − log₂ 2.,3
+q5uth7h-124kb07,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 56/√7.,8√7
+q1hu2wzv-6ftbn9,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^4 × x^2) ÷ x^1.",x^5
+qvs83zi-1u2suxm,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 2^(x + 1) = 16.,x = 3
+qd4gzx5-jj7b9f,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 2 of 16.,4
+q12e2fi5-v3uwbh,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₃ 9 + log₃ 27 − log₃ 9.,3
+q1j1t5rx-6ozp6j,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O06.2,Simplify (√10 + √2)(√10 − √2).,8
+qchcsm4-19lzbmm,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,Evaluate 3^3 × 3^−2.,3
+q1vfgeqo-1c6ist2,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^6 × x^6) ÷ x^5.",x^7
+q1cbgk57-1umcq9l,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 2 of 32.,5
+q24gvxl-1jc02cd,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₃ 81 + log₃ 27 − log₃ 1.,7
+q1il9qq9-vamc05,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.1,Simplify √63.,3√7
+qfuo7i8-1m3cis2,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 16/√2.,8√2
+q18suamp-1ynt0qz,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^9 × x^5) ÷ x^1.",x^13
+qq3bs28-29zkou,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 2^(x + 1) = 32.,x = 4
+q1oh5xg8-avuahq,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₅ 5 + log₅ 625 − log₅ 1.,5
+q5h449q-8v1gcq,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O06.2,Simplify (√5 + √2)(√5 − √2).,3
+qygfyc5-wr8ejd,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O05.2,Rationalise 6/√3.,2√3
+q47mjwd-mmucwx,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O01.1,"For x ≠ 0, simplify (x^9 × x^7) ÷ x^3.",x^13
+qa08efy-18d5gz6,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O03.1,Solve 3^(x + 2) = 9.,x = 0
+qx6du6q-11kdf30,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O02.1,Evaluate log base 5 of 3125.,5
+q10xec6g-rujbdi,Mathematics,"Indices, logarithms and surds",True,calculated,M03-O04.1,Evaluate log₃ 27 + log₃ 3 − log₃ 1.,4
 qqn7qxo-19qu7b6,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A) = 34, n(B) = 11 and n(A ∩ B) = 10, find n(A ∪ B).",35
 qt4h1yt-qfgd5p,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {2, 3, 7, 9, 12} and B = {2, 3, 4, 9, 10}. Find n(A ∩ B).",3
 q4b5n4t-vz091j,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"A = {1, 3, 6, 9} and B = {1, 5, 6, 9, 11, 12}. Find n(A ∪ B).",7
@@ -1846,66 +1846,66 @@ q18wp39y-1ckcu36,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two force
 q1387tav-kyfve5,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 83 m/s and 32 m/s. The relative velocity of the faster car with respect to the slower one is ___.,51 m/s
 q113miiu-15zbuzy,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 27 m/s and 14 m/s. Their relative speed is ___.,41 m/s
 q1uznwle-wd05c6,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 5 N and 12 N act at right angles to each other. Find the magnitude of their resultant.,13 N
-q9plv7n-3a2gzr,Physics,Motion,True,pending,,A body with initial velocity 3 m/s accelerates at 1 m/s² for 10 s. Find its final velocity.,13 m/s
-qyg0fej-1o3t0ph,Physics,Motion,True,pending,,A car starts with a velocity of 5 m/s and accelerates uniformly at 4 m/s² for 4 s. Find the distance covered.,52 m
-q5vemqr-13yplmx,Physics,Motion,True,pending,,A body accelerates uniformly at 1 m/s² from 2 m/s to 8 m/s. Find the distance travelled.,30 m
-qogoht9-1kjq3pp,Physics,Motion,True,pending,,A stone is dropped from rest from the top of a building and takes 2 s to hit the ground. Find the height of the building. (g = 10 m/s²),20 m
-q19sfbtv-1nbcd7b,Physics,Motion,True,pending,,A ball is thrown vertically upwards at 40 m/s. Find the maximum height. (g = 10 m/s²),80 m
-qq3muxq-1f0cylm,Physics,Motion,True,pending,,A projectile is launched at 60 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²),6 s
-q174ncom-m702ts,Physics,Motion,True,pending,,Find the range of a projectile launched at 45° with speed 20 m/s on level ground. (g = 10 m/s²),40 m
-q1mhml4k-12uy7cg,Physics,Motion,True,pending,,Find the momentum of a 17 kg body moving at 14 m/s.,238 kg m/s
-q10hk0xh-nhnr59,Physics,Motion,True,pending,,A 3 kg trolley moving at 72 m/s collides with a stationary 3 kg trolley and they stick together. Find their common velocity.,36 m/s
-q1x26453-1wda8gp,Physics,Motion,True,pending,,A force of 19 N acts on a body for 3 s. Find the impulse.,57 N s
-q6nr268-cwxkqg,Physics,Motion,True,pending,,A 1 kg body moves in a circle of radius 4 m at 8 m/s. Find the centripetal force.,16 N
-qzs4oy5-1gk6gq3,Physics,Motion,True,pending,,A body in simple harmonic motion makes 2 oscillations per second. Find its period.,0.5 s
-qm3rgrf-1phd3v3,Physics,Motion,True,pending,,A body with initial velocity 2 m/s accelerates at 4 m/s² for 2 s. Find its final velocity.,10 m/s
-qmj67u3-vhifyp,Physics,Motion,True,pending,,A car starts with a velocity of 6 m/s and accelerates uniformly at 8 m/s² for 3 s. Find the distance covered.,54 m
-qgrvtkj-isx7l9,Physics,Motion,True,pending,,A projectile is launched at 20 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²),2 s
-q5fz7st-12efy5z,Physics,Motion,True,pending,,Find the range of a projectile launched at 45° with speed 40 m/s on level ground. (g = 10 m/s²),160 m
-qi2orlc-wbrb5k,Physics,Motion,True,pending,,Find the momentum of a 5 kg body moving at 14 m/s.,70 kg m/s
-q1uy9070-1rglkfs,Physics,Motion,True,pending,,A 2 kg trolley moving at 30 m/s collides with a stationary 1 kg trolley and they stick together. Find their common velocity.,20 m/s
-q1r2ux95-hc4hx1,Physics,Motion,True,pending,,A force of 5 N acts on a body for 2 s. Find the impulse.,10 N s
-q1dgybts-1m1jtjq,Physics,Motion,True,pending,,A 4 kg body moves in a circle of radius 1 m at 5 m/s. Find the centripetal force.,100 N
-q1htipyi-1qwt10i,Physics,Motion,True,pending,,A body covers 30 m in 3 s. Its average speed is ___.,10 m/s
-qmw5tea-ywiuck,Physics,Motion,True,pending,,A body in simple harmonic motion makes 10 oscillations per second. Find its period.,0.1 s
-qt3vcsj-goueyv,Physics,Motion,True,pending,,A body with initial velocity 18 m/s accelerates at 6 m/s² for 5 s. Find its final velocity.,48 m/s
-q1fkkm7m-j61gh6,Physics,Motion,True,pending,,A car starts with a velocity of 9 m/s and accelerates uniformly at 4 m/s² for 7 s. Find the distance covered.,161 m
-ql0sajx-1ukaxfz,Physics,Motion,True,pending,,A ball is thrown vertically upwards at 10 m/s. Find the maximum height. (g = 10 m/s²),5 m
-q1auau4n-9coj1p,Physics,Motion,True,pending,,Find the momentum of a 7 kg body moving at 15 m/s.,105 kg m/s
-q139wzs2-4e6hki,Physics,Motion,True,pending,,A 4 kg trolley moving at 30 m/s collides with a stationary 1 kg trolley and they stick together. Find their common velocity.,24 m/s
-q1dl7sfk-1x2cqec,Physics,Motion,True,pending,,A force of 9 N acts on a body for 8 s. Find the impulse.,72 N s
-q1vmjlar-peeux,Physics,Motion,True,pending,,A 2 kg body moves in a circle of radius 1 m at 7 m/s. Find the centripetal force.,98 N
-qlq2zlc-jc7y5e,Physics,Motion,True,pending,,A body in simple harmonic motion makes 5 oscillations per second. Find its period.,0.2 s
-qlnhdjm-1swzc70,Physics,Motion,True,pending,,A body with initial velocity 1 m/s accelerates at 6 m/s² for 7 s. Find its final velocity.,43 m/s
-q1sbekdj-lzxgyx,Physics,Motion,True,pending,,A car starts with a velocity of 1 m/s and accelerates uniformly at 2 m/s² for 5 s. Find the distance covered.,30 m
-qgcs8vi-1t64fji,Physics,Motion,True,pending,,A stone is dropped from rest from the top of a building and takes 1 s to hit the ground. Find the height of the building. (g = 10 m/s²),5 m
-q1ghk1kq-5xb88q,Physics,Motion,True,pending,,Find the momentum of a 4 kg body moving at 5 m/s.,20 kg m/s
-q1azm9vg-bdxism,Physics,Motion,True,pending,,A 5 kg trolley moving at 96 m/s collides with a stationary 3 kg trolley and they stick together. Find their common velocity.,60 m/s
-q6zkq6f-xp6hzr,Physics,Motion,True,pending,,A force of 24 N acts on a body for 3 s. Find the impulse.,72 N s
-qf0s8fx-cjmr0b,Physics,Motion,True,pending,,A 2 kg body moves in a circle of radius 1 m at 4 m/s. Find the centripetal force.,32 N
-q1rs069u-15mvfeq,Physics,Motion,True,pending,,A body in simple harmonic motion makes 25 oscillations per second. Find its period.,0.04 s
-q14tvdyi-15qlljy,Physics,Motion,True,pending,,A body with initial velocity 4 m/s accelerates at 3 m/s² for 6 s. Find its final velocity.,22 m/s
-q1uvion2-19rt1wu,Physics,Motion,True,pending,,A car starts with a velocity of 8 m/s and accelerates uniformly at 6 m/s² for 6 s. Find the distance covered.,156 m
-q7jwybr-1aeewpj,Physics,Motion,True,pending,,A body accelerates uniformly at 3 m/s² from 6 m/s to 12 m/s. Find the distance travelled.,18 m
-qqylmkd-hnizi9,Physics,Motion,True,pending,,A stone is dropped from rest from the top of a building and takes 4 s to hit the ground. Find the height of the building. (g = 10 m/s²),80 m
-qndhwsq-1wxz38o,Physics,Motion,True,pending,,A ball is thrown vertically upwards at 30 m/s. Find the maximum height. (g = 10 m/s²),45 m
-q1fja9yo-1dw9xde,Physics,Motion,True,pending,,A projectile is launched at 80 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²),8 s
-q1fke0rc-1mlgv6,Physics,Motion,True,pending,,Find the momentum of a 9 kg body moving at 4 m/s.,36 kg m/s
-qct746x-16uhtt3,Physics,Motion,True,pending,,A 4 kg trolley moving at 63 m/s collides with a stationary 3 kg trolley and they stick together. Find their common velocity.,36 m/s
-q1af5wcf-3n27dd,Physics,Motion,True,pending,,A force of 17 N acts on a body for 3 s. Find the impulse.,51 N s
-qih4fp6-18n6chm,Physics,Motion,True,pending,,A 4 kg body moves in a circle of radius 4 m at 9 m/s. Find the centripetal force.,81 N
-qs9zl9m-c2psw4,Physics,Motion,True,pending,,A body covers 60 m in 5 s. Its average speed is ___.,12 m/s
-q1qs9p6r-z1t0bp,Physics,Motion,True,pending,,A body with initial velocity 19 m/s accelerates at 1 m/s² for 4 s. Find its final velocity.,23 m/s
-q1rlgxrk-zlk7j8,Physics,Motion,True,pending,,A car starts with a velocity of 5 m/s and accelerates uniformly at 8 m/s² for 6 s. Find the distance covered.,174 m
-q56sv0c-g7d686,Physics,Motion,True,pending,,A projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²),4 s
-q1vehfo6-ivcl60,Physics,Motion,True,pending,,Find the range of a projectile launched at 45° with speed 30 m/s on level ground. (g = 10 m/s²),90 m
-qd4tzt5-113jqpv,Physics,Motion,True,pending,,Find the momentum of a 17 kg body moving at 2 m/s.,34 kg m/s
-qo02q3n-1bhwyt5,Physics,Motion,True,pending,,A 4 kg trolley moving at 72 m/s collides with a stationary 2 kg trolley and they stick together. Find their common velocity.,48 m/s
-qjwl7oz-1frnz47,Physics,Motion,True,pending,,A force of 9 N acts on a body for 2 s. Find the impulse.,18 N s
-q1p598nh-obg6z5,Physics,Motion,True,pending,,A 3 kg body moves in a circle of radius 1 m at 7 m/s. Find the centripetal force.,147 N
-q1ykt78l-1xsthl3,Physics,Motion,True,pending,,A body in simple harmonic motion makes 20 oscillations per second. Find its period.,0.05 s
-q1hy7s34-u2z7kg,Physics,Motion,True,pending,,A body with initial velocity 20 m/s accelerates at 1 m/s² for 7 s. Find its final velocity.,27 m/s
-q1vp1aea-ue98uu,Physics,Motion,True,pending,,A car starts with a velocity of 1 m/s and accelerates uniformly at 8 m/s² for 5 s. Find the distance covered.,105 m
+q9plv7n-3a2gzr,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 3 m/s accelerates at 1 m/s² for 10 s. Find its final velocity.,13 m/s
+qyg0fej-1o3t0ph,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 5 m/s and accelerates uniformly at 4 m/s² for 4 s. Find the distance covered.,52 m
+q5vemqr-13yplmx,Physics,Motion,True,calculated,P04-O07.1,A body accelerates uniformly at 1 m/s² from 2 m/s to 8 m/s. Find the distance travelled.,30 m
+qogoht9-1kjq3pp,Physics,Motion,True,calculated,P04-O08.1,A stone is dropped from rest from the top of a building and takes 2 s to hit the ground. Find the height of the building. (g = 10 m/s²),20 m
+q19sfbtv-1nbcd7b,Physics,Motion,True,calculated,P04-O08.1,A ball is thrown vertically upwards at 40 m/s. Find the maximum height. (g = 10 m/s²),80 m
+qq3muxq-1f0cylm,Physics,Motion,True,calculated,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 60 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",6 s
+q174ncom-m702ts,Physics,Motion,True,calculated,P04-O12.1,Find the range of a projectile launched at 45° with speed 20 m/s on level ground. (g = 10 m/s²),40 m
+q1mhml4k-12uy7cg,Physics,Motion,True,calculated,P04-O13.1,Find the momentum of a 17 kg body moving at 14 m/s.,238 kg m/s
+q10hk0xh-nhnr59,Physics,Motion,True,calculated,P04-O18.1,A 3 kg trolley moving at 72 m/s collides with a stationary 3 kg trolley and they stick together. Find their common velocity.,36 m/s
+q1x26453-1wda8gp,Physics,Motion,True,calculated,P04-O13.1,A force of 19 N acts on a body for 3 s. Find the impulse.,57 N s
+q6nr268-cwxkqg,Physics,Motion,True,calculated,P04-O20.1,A 1 kg body moves in a circle of radius 4 m at 8 m/s. Find the centripetal force.,16 N
+qzs4oy5-1gk6gq3,Physics,Motion,True,calculated,P04-O21.1,A body in simple harmonic motion makes 2 oscillations per second. Find its period.,0.5 s
+qm3rgrf-1phd3v3,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 2 m/s accelerates at 4 m/s² for 2 s. Find its final velocity.,10 m/s
+qmj67u3-vhifyp,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 6 m/s and accelerates uniformly at 8 m/s² for 3 s. Find the distance covered.,54 m
+qgrvtkj-isx7l9,Physics,Motion,True,calculated,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 20 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",2 s
+q5fz7st-12efy5z,Physics,Motion,True,calculated,P04-O12.1,Find the range of a projectile launched at 45° with speed 40 m/s on level ground. (g = 10 m/s²),160 m
+qi2orlc-wbrb5k,Physics,Motion,True,calculated,P04-O13.1,Find the momentum of a 5 kg body moving at 14 m/s.,70 kg m/s
+q1uy9070-1rglkfs,Physics,Motion,True,calculated,P04-O18.1,A 2 kg trolley moving at 30 m/s collides with a stationary 1 kg trolley and they stick together. Find their common velocity.,20 m/s
+q1r2ux95-hc4hx1,Physics,Motion,True,calculated,P04-O13.1,A force of 5 N acts on a body for 2 s. Find the impulse.,10 N s
+q1dgybts-1m1jtjq,Physics,Motion,True,calculated,P04-O20.1,A 4 kg body moves in a circle of radius 1 m at 5 m/s. Find the centripetal force.,100 N
+q1htipyi-1qwt10i,Physics,Motion,True,calculated,P04-O06.1,A body covers 30 m in 3 s. Its average speed is ___.,10 m/s
+qmw5tea-ywiuck,Physics,Motion,True,calculated,P04-O21.1,A body in simple harmonic motion makes 10 oscillations per second. Find its period.,0.1 s
+qt3vcsj-goueyv,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 18 m/s accelerates at 6 m/s² for 5 s. Find its final velocity.,48 m/s
+q1fkkm7m-j61gh6,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 9 m/s and accelerates uniformly at 4 m/s² for 7 s. Find the distance covered.,161 m
+ql0sajx-1ukaxfz,Physics,Motion,True,calculated,P04-O08.1,A ball is thrown vertically upwards at 10 m/s. Find the maximum height. (g = 10 m/s²),5 m
+q1auau4n-9coj1p,Physics,Motion,True,calculated,P04-O13.1,Find the momentum of a 7 kg body moving at 15 m/s.,105 kg m/s
+q139wzs2-4e6hki,Physics,Motion,True,calculated,P04-O18.1,A 4 kg trolley moving at 30 m/s collides with a stationary 1 kg trolley and they stick together. Find their common velocity.,24 m/s
+q1dl7sfk-1x2cqec,Physics,Motion,True,calculated,P04-O13.1,A force of 9 N acts on a body for 8 s. Find the impulse.,72 N s
+q1vmjlar-peeux,Physics,Motion,True,calculated,P04-O20.1,A 2 kg body moves in a circle of radius 1 m at 7 m/s. Find the centripetal force.,98 N
+qlq2zlc-jc7y5e,Physics,Motion,True,calculated,P04-O21.1,A body in simple harmonic motion makes 5 oscillations per second. Find its period.,0.2 s
+qlnhdjm-1swzc70,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 1 m/s accelerates at 6 m/s² for 7 s. Find its final velocity.,43 m/s
+q1sbekdj-lzxgyx,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 1 m/s and accelerates uniformly at 2 m/s² for 5 s. Find the distance covered.,30 m
+qgcs8vi-1t64fji,Physics,Motion,True,calculated,P04-O08.1,A stone is dropped from rest from the top of a building and takes 1 s to hit the ground. Find the height of the building. (g = 10 m/s²),5 m
+q1ghk1kq-5xb88q,Physics,Motion,True,calculated,P04-O13.1,Find the momentum of a 4 kg body moving at 5 m/s.,20 kg m/s
+q1azm9vg-bdxism,Physics,Motion,True,calculated,P04-O18.1,A 5 kg trolley moving at 96 m/s collides with a stationary 3 kg trolley and they stick together. Find their common velocity.,60 m/s
+q6zkq6f-xp6hzr,Physics,Motion,True,calculated,P04-O13.1,A force of 24 N acts on a body for 3 s. Find the impulse.,72 N s
+qf0s8fx-cjmr0b,Physics,Motion,True,calculated,P04-O20.1,A 2 kg body moves in a circle of radius 1 m at 4 m/s. Find the centripetal force.,32 N
+q1rs069u-15mvfeq,Physics,Motion,True,calculated,P04-O21.1,A body in simple harmonic motion makes 25 oscillations per second. Find its period.,0.04 s
+q14tvdyi-15qlljy,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 4 m/s accelerates at 3 m/s² for 6 s. Find its final velocity.,22 m/s
+q1uvion2-19rt1wu,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 8 m/s and accelerates uniformly at 6 m/s² for 6 s. Find the distance covered.,156 m
+q7jwybr-1aeewpj,Physics,Motion,True,calculated,P04-O07.1,A body accelerates uniformly at 3 m/s² from 6 m/s to 12 m/s. Find the distance travelled.,18 m
+qqylmkd-hnizi9,Physics,Motion,True,calculated,P04-O08.1,A stone is dropped from rest from the top of a building and takes 4 s to hit the ground. Find the height of the building. (g = 10 m/s²),80 m
+qndhwsq-1wxz38o,Physics,Motion,True,calculated,P04-O08.1,A ball is thrown vertically upwards at 30 m/s. Find the maximum height. (g = 10 m/s²),45 m
+q1fja9yo-1dw9xde,Physics,Motion,True,calculated,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 80 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",8 s
+q1fke0rc-1mlgv6,Physics,Motion,True,calculated,P04-O13.1,Find the momentum of a 9 kg body moving at 4 m/s.,36 kg m/s
+qct746x-16uhtt3,Physics,Motion,True,calculated,P04-O18.1,A 4 kg trolley moving at 63 m/s collides with a stationary 3 kg trolley and they stick together. Find their common velocity.,36 m/s
+q1af5wcf-3n27dd,Physics,Motion,True,calculated,P04-O13.1,A force of 17 N acts on a body for 3 s. Find the impulse.,51 N s
+qih4fp6-18n6chm,Physics,Motion,True,calculated,P04-O20.1,A 4 kg body moves in a circle of radius 4 m at 9 m/s. Find the centripetal force.,81 N
+qs9zl9m-c2psw4,Physics,Motion,True,calculated,P04-O06.1,A body covers 60 m in 5 s. Its average speed is ___.,12 m/s
+q1qs9p6r-z1t0bp,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 19 m/s accelerates at 1 m/s² for 4 s. Find its final velocity.,23 m/s
+q1rlgxrk-zlk7j8,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 5 m/s and accelerates uniformly at 8 m/s² for 6 s. Find the distance covered.,174 m
+q56sv0c-g7d686,Physics,Motion,True,calculated,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",4 s
+q1vehfo6-ivcl60,Physics,Motion,True,calculated,P04-O12.1,Find the range of a projectile launched at 45° with speed 30 m/s on level ground. (g = 10 m/s²),90 m
+qd4tzt5-113jqpv,Physics,Motion,True,calculated,P04-O13.1,Find the momentum of a 17 kg body moving at 2 m/s.,34 kg m/s
+qo02q3n-1bhwyt5,Physics,Motion,True,calculated,P04-O18.1,A 4 kg trolley moving at 72 m/s collides with a stationary 2 kg trolley and they stick together. Find their common velocity.,48 m/s
+qjwl7oz-1frnz47,Physics,Motion,True,calculated,P04-O13.1,A force of 9 N acts on a body for 2 s. Find the impulse.,18 N s
+q1p598nh-obg6z5,Physics,Motion,True,calculated,P04-O20.1,A 3 kg body moves in a circle of radius 1 m at 7 m/s. Find the centripetal force.,147 N
+q1ykt78l-1xsthl3,Physics,Motion,True,calculated,P04-O21.1,A body in simple harmonic motion makes 20 oscillations per second. Find its period.,0.05 s
+q1hy7s34-u2z7kg,Physics,Motion,True,calculated,P04-O07.1,A body with initial velocity 20 m/s accelerates at 1 m/s² for 7 s. Find its final velocity.,27 m/s
+q1vp1aea-ue98uu,Physics,Motion,True,calculated,P04-O07.1,A car starts with a velocity of 1 m/s and accelerates uniformly at 8 m/s² for 5 s. Find the distance covered.,105 m
 q4hff5w-148b60w,Physics,Gravitational field,True,calculated,"rule 240, 620 N",Find the weight of a 62 kg body on Earth. (g = 10 m/s²),620 N
 qcp5tck-1gyuys6,Physics,Gravitational field,True,pending,,A body of mass 50 kg is taken to the Moon where g = 1.6 m/s². Its weight there is ___.,80 N
 q1mdrao-1syabyw,Physics,Gravitational field,True,pending,,"A planet has 2 times the mass and 3 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",2/9g
@@ -3912,66 +3912,66 @@ qb96ahh-gh4t7p,Chemistry,Separation of mixtures and purification,True,chemistry 
 qmdi3gt-1hxf5fj,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.5,Paper chromatography separates dissolved dyes because they differ in ___.,solubility in the solvent and attraction to the paper
 qmd0boj-1oikl5,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.3,"In ordinary fractional distillation of an ideal binary mixture, the more volatile component preferentially ___.",distils over first
 q1ki0ul2-vplqmg,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O03.1,Which of the following is a compound?,sodium chloride
-qwc3gcu-1lwbwzs,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.5 mol of CH₃COOH. (C = 12, H = 1, O = 16)",30 g
-q8q0ezv-er8get,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of HCl. (H = 1, Cl = 35.5)",36.5
-qnrdly8-imvm4a,Chemistry,Chemical combination and the mole,True,pending,,How many molecules are present in 3 mol of a gas? (Avogadro’s number = 6.02 × 10²³),1.806 × 10²⁴
-q15mobri-aycj50,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the percentage by mass of Ca in CaCO₃. (Ca = 40, C = 12, O = 16)",40%
-q1jsk5nm-1rakgl8,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 64 g of the metal and 16 g of oxygen. Find its empirical formula. (Cu = 64, O = 16)",CuO
-q1kcz0mn-1f7rzg9,Chemistry,Chemical combination and the mole,True,pending,,"Fe₂O₃ + 3CO → 2Fe + 3CO₂. What mass of iron is obtained from 320 g of iron(III) oxide? (Fe = 56, O = 16; molar volume = 22.4 dm³)",224 g
-qgk5rlg-6775b8,Chemistry,Chemical combination and the mole,True,pending,,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 40 dm³ of hydrogen? (volumes measured at the same conditions)",20 dm³
-qtdzae1-yqy9ov,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 15.8 g of KMnO₄? (K = 39, Mn = 55, O = 16)",0.1 mol
-qt6txuu-swxzxi,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.1 mol of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)",34.2 g
-q1lxray4-1kalohe,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)",342
-q1oaa7d-z2koa5,Chemistry,Chemical combination and the mole,True,pending,,How many molecules are present in 0.5 mol of a gas? (Avogadro’s number = 6.02 × 10²³),3.01 × 10²³
-q1k05x8m-q1cox4,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 54 g of the metal and 48 g of oxygen. Find its empirical formula. (Al = 27, O = 16)",Al₂O₃
-q90nikf-1uj8dl5,Chemistry,Chemical combination and the mole,True,pending,,"Mg + 2HCl → MgCl₂ + H₂. What volume of hydrogen at s.t.p. is obtained from 48 g of magnesium? (Mg = 24, H = 1; molar volume = 22.4 dm³)",44.8 dm³
-q1mw7xt-hzbgnl,Chemistry,Chemical combination and the mole,True,pending,,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 10 dm³ of hydrogen? (volumes measured at the same conditions)",5 dm³
-qgz7pk1-711cd9,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 212 g of Na₂CO₃? (Na = 23, C = 12, O = 16)",2 mol
-q1aa6whg-dj4hek,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 2 mol of NaCl. (Na = 23, Cl = 35.5)",117 g
-qj1o2j3-jolg41,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of CuSO₄. (Cu = 64, S = 32, O = 16)",160
-q17o6idn-lba5zd,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 92 g of the metal and 32 g of oxygen. Find its empirical formula. (Na = 23, O = 16)",Na₂O
-qa6rvz6-m3hob2,Chemistry,Chemical combination and the mole,True,pending,,"Mg + 2HCl → MgCl₂ + H₂. What volume of hydrogen at s.t.p. is obtained from 24 g of magnesium? (Mg = 24, H = 1; molar volume = 22.4 dm³)",22.4 dm³
-q1xejrx5-ohsd41,Chemistry,Chemical combination and the mole,True,pending,,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 30 dm³ of hydrogen? (volumes measured at the same conditions)",15 dm³
-q1hffi02-84urfc,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 540 g of C₆H₁₂O₆? (C = 12, H = 1, O = 16)",3 mol
-qjibc33-rnxwbt,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",25 g
-q4wtz7n-zw933r,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of NaCl. (Na = 23, Cl = 35.5)",58.5
-q1a0xu63-1b255pt,Chemistry,Chemical combination and the mole,True,pending,,How many molecules are present in 0.1 mol of a gas? (Avogadro’s number = 6.02 × 10²³),6.02 × 10²²
-q1wau75b-oo1gg5,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the percentage by mass of Mg in MgO. (Mg = 24, O = 16)",60%
-q1g4qoj6-1msty28,Chemistry,Chemical combination and the mole,True,pending,,"NaOH + HCl → NaCl + H₂O. What mass of sodium chloride is obtained from 40 g of sodium hydroxide? (Na = 23, O = 16, H = 1, Cl = 35.5; molar volume = 22.4 dm³)",58.5 g
-qbjl1bn-avpxuv,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 18.25 g of HCl? (H = 1, Cl = 35.5)",0.5 mol
-qlwjr43-13idpsl,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.25 mol of Fe₂O₃. (Fe = 56, O = 16)",40 g
-q1afg6s7-1u1reib,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of Mg(OH)₂. (Mg = 24, O = 16, H = 1)",58
-qjp07xr-1r4m50p,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 130 g of the metal and 32 g of oxygen. Find its empirical formula. (Zn = 65, O = 16)",ZnO
-q1yrahr-1koqmed,Chemistry,Chemical combination and the mole,True,calculated,integrity.py independent arithmetic,"2H₂ + O₂ → 2H₂O. What mass of water is obtained from 40 g of hydrogen? (H = 1, O = 16; molar volume = 22.4 dm³)",360 g
-qbqsfil-gx8dj3,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 45 g of C₆H₁₂O₆? (C = 12, H = 1, O = 16)",0.25 mol
-q1v5e1hz-1erbq8x,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.25 mol of CuSO₄. (Cu = 64, S = 32, O = 16)",40 g
-q180c52o-91q770,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of AgNO₃. (Ag = 108, N = 14, O = 16)",170
-q1xpvcoh-1pnocd7,Chemistry,Chemical combination and the mole,True,pending,,How many molecules are present in 2 mol of a gas? (Avogadro’s number = 6.02 × 10²³),1.204 × 10²⁴
-q1ery898-181yr0m,Chemistry,Chemical combination and the mole,True,pending,,"CaCO₃ → CaO + CO₂. What mass of carbon(IV) oxide is obtained from 500 g of calcium trioxocarbonate(IV)? (Ca = 40, C = 12, O = 16; molar volume = 22.4 dm³)",220 g
-q1ysiuzi-tjpe3m,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 4 g of CuO? (Cu = 64, O = 16)",0.05 mol
-q17apjsy-1cjpmqa,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 2 mol of CO₂. (C = 12, O = 16)",88 g
-q1r31m1k-1crwzl0,Chemistry,Chemical combination and the mole,True,calculated,integrity.py independent arithmetic,"2H₂ + O₂ → 2H₂O. What mass of water is obtained from 8 g of hydrogen? (H = 1, O = 16; molar volume = 22.4 dm³)",72 g
-q1vn73qv-67349d,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 73 g of HCl? (H = 1, Cl = 35.5)",2 mol
-q18cla6o-18a3f0a,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 2 mol of NaOH. (Na = 23, O = 16, H = 1)",80 g
-qcvz0rj-iapj27,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of KOH. (K = 39, O = 16, H = 1)",56
-qvdqigp-14zfe0j,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 112 g of the metal and 48 g of oxygen. Find its empirical formula. (Fe = 56, O = 16)",Fe₂O₃
-qlul5k9-1ccfqf7,Chemistry,Chemical combination and the mole,True,pending,,"NaOH + HCl → NaCl + H₂O. What mass of sodium chloride is obtained from 400 g of sodium hydroxide? (Na = 23, O = 16, H = 1, Cl = 35.5; molar volume = 22.4 dm³)",585 g
-qykjtpr-1ictlrz,Chemistry,Chemical combination and the mole,True,pending,,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 20 dm³ of hydrogen? (volumes measured at the same conditions)",10 dm³
-q16zfd1c-1136kfo,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.25 mol of HNO₃. (H = 1, N = 14, O = 16)",15.75 g
-q8nsk1y-13o9oby,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of H₂SO₄. (H = 1, S = 32, O = 16)",98
-qpusnhe-wbxgx4,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 40 g of the metal and 16 g of oxygen. Find its empirical formula. (Ca = 40, O = 16)",CaO
-q1uprr87-vuml5f,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 510 g of AgNO₃? (Ag = 108, N = 14, O = 16)",3 mol
-qboc09p-13yzzf7,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 2 mol of CuO. (Cu = 64, O = 16)",160 g
-q1rqzhu6-6ad9n6,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of H₂O. (H = 1, O = 16)",18
-qx2fuc9-2p4zqb,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 128 g of the metal and 32 g of oxygen. Find its empirical formula. (Cu = 64, O = 16)",CuO
-q1wgb6hn-lvxlkh,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 14 g of KOH? (K = 39, O = 16, H = 1)",0.25 mol
-qw6hs2p-l5h0tj,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 0.5 mol of CuO. (Cu = 64, O = 16)",40 g
-q1ikl1ka-1bd8i0o,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of HNO₃. (H = 1, N = 14, O = 16)",63
-qyck5ti-1gm9bg,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 48 g of the metal and 32 g of oxygen. Find its empirical formula. (Mg = 24, O = 16)",MgO
-q6yof51-1c9gqy5,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 4.4 g of CO₂? (C = 12, O = 16)",0.1 mol
-qv47uk5-yzfyzj,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the mass of 3 mol of FeSO₄. (Fe = 56, S = 32, O = 16)",456 g
-qykuntb-oiwpax,Chemistry,Chemical combination and the mole,True,pending,,"Calculate the relative molecular mass of K₂CO₃. (K = 39, C = 12, O = 16)",138
-q16rghtu-dh5tb4,Chemistry,Chemical combination and the mole,True,pending,,"A metallic oxide contains 24 g of the metal and 16 g of oxygen. Find its empirical formula. (Mg = 24, O = 16)",MgO
+qwc3gcu-1lwbwzs,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 0.5 mol of CH₃COOH. (C = 12, H = 1, O = 16)",30 g
+q8q0ezv-er8get,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative molecular mass of HCl. (H = 1, Cl = 35.5)",36.5
+qnrdly8-imvm4a,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.3,How many molecules are present in 3 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³),1.806 × 10²⁴
+q15mobri-aycj50,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"Calculate the percentage by mass of Ca in CaCO₃. (Ca = 40, C = 12, O = 16)",40%
+q1jsk5nm-1rakgl8,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 64 g of the metal and 16 g of oxygen. Find its empirical formula. (Cu = 64, O = 16)",CuO
+q1kcz0mn-1f7rzg9,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.1,"Fe₂O₃ + 3CO → 2Fe + 3CO₂. What mass of iron is obtained from 320 g of iron(III) oxide? (Fe = 56, O = 16; molar volume = 22.4 dm³)",224 g
+qgk5rlg-6775b8,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.2,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 40 dm³ of hydrogen? (volumes measured at the same conditions)",20 dm³
+qtdzae1-yqy9ov,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 15.8 g of KMnO₄? (K = 39, Mn = 55, O = 16)",0.1 mol
+qt6txuu-swxzxi,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 0.1 mol of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)",34.2 g
+q1lxray4-1kalohe,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)",342
+q1oaa7d-z2koa5,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.3,How many molecules are present in 0.5 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³),3.01 × 10²³
+q1k05x8m-q1cox4,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 54 g of the metal and 48 g of oxygen. Find its empirical formula. (Al = 27, O = 16)",Al₂O₃
+q90nikf-1uj8dl5,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.2,"Mg + 2HCl → MgCl₂ + H₂. What volume of hydrogen at s.t.p. is obtained from 48 g of magnesium? (Mg = 24, H = 1; molar volume = 22.4 dm³)",44.8 dm³
+q1mw7xt-hzbgnl,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.2,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 10 dm³ of hydrogen? (volumes measured at the same conditions)",5 dm³
+qgz7pk1-711cd9,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 212 g of Na₂CO₃? (Na = 23, C = 12, O = 16)",2 mol
+q1aa6whg-dj4hek,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 2 mol of NaCl. (Na = 23, Cl = 35.5)",117 g
+qj1o2j3-jolg41,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of CuSO₄. (Cu = 64, S = 32, O = 16)",160
+q17o6idn-lba5zd,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 92 g of the metal and 32 g of oxygen. Find its empirical formula. (Na = 23, O = 16)",Na₂O
+qa6rvz6-m3hob2,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.2,"Mg + 2HCl → MgCl₂ + H₂. What volume of hydrogen at s.t.p. is obtained from 24 g of magnesium? (Mg = 24, H = 1; molar volume = 22.4 dm³)",22.4 dm³
+q1xejrx5-ohsd41,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.2,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 30 dm³ of hydrogen? (volumes measured at the same conditions)",15 dm³
+q1hffi02-84urfc,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 540 g of C₆H₁₂O₆? (C = 12, H = 1, O = 16)",3 mol
+qjibc33-rnxwbt,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"What mass of pure limestone supplies 0.25 mol of CaCO₃? (Ca = 40, C = 12, O = 16)",25 g
+q4wtz7n-zw933r,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of NaCl. (Na = 23, Cl = 35.5)",58.5
+q1a0xu63-1b255pt,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.3,How many molecules are present in 0.1 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³),6.02 × 10²²
+q1wau75b-oo1gg5,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"Calculate the percentage by mass of Mg in MgO. (Mg = 24, O = 16)",60%
+q1g4qoj6-1msty28,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.1,"NaOH + HCl → NaCl + H₂O. What mass of sodium chloride is obtained from 40 g of sodium hydroxide? (Na = 23, O = 16, H = 1, Cl = 35.5; molar volume = 22.4 dm³)",58.5 g
+qbjl1bn-avpxuv,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 18.25 g of HCl? (H = 1, Cl = 35.5)",0.5 mol
+qlwjr43-13idpsl,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 0.25 mol of Fe₂O₃. (Fe = 56, O = 16)",40 g
+q1afg6s7-1u1reib,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of Mg(OH)₂. (Mg = 24, O = 16, H = 1)",58
+qjp07xr-1r4m50p,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 130 g of the metal and 32 g of oxygen. Find its empirical formula. (Zn = 65, O = 16)",ZnO
+q1yrahr-1koqmed,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.1,"2H₂ + O₂ → 2H₂O. What mass of water is obtained from 40 g of hydrogen? (H = 1, O = 16; molar volume = 22.4 dm³)",360 g
+qbqsfil-gx8dj3,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 45 g of C₆H₁₂O₆? (C = 12, H = 1, O = 16)",0.25 mol
+q1v5e1hz-1erbq8x,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 0.25 mol of CuSO₄. (Cu = 64, S = 32, O = 16)",40 g
+q180c52o-91q770,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of AgNO₃. (Ag = 108, N = 14, O = 16)",170
+q1xpvcoh-1pnocd7,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.3,How many molecules are present in 2 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³),1.204 × 10²⁴
+q1ery898-181yr0m,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.1,"CaCO₃ → CaO + CO₂. What mass of carbon(IV) oxide is obtained from 500 g of calcium trioxocarbonate(IV)? (Ca = 40, C = 12, O = 16; molar volume = 22.4 dm³)",220 g
+q1ysiuzi-tjpe3m,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 4 g of CuO? (Cu = 64, O = 16)",0.05 mol
+q17apjsy-1cjpmqa,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 2 mol of CO₂. (C = 12, O = 16)",88 g
+q1r31m1k-1crwzl0,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.1,"2H₂ + O₂ → 2H₂O. What mass of water is obtained from 8 g of hydrogen? (H = 1, O = 16; molar volume = 22.4 dm³)",72 g
+q1vn73qv-67349d,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 73 g of HCl? (H = 1, Cl = 35.5)",2 mol
+q18cla6o-18a3f0a,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 2 mol of NaOH. (Na = 23, O = 16, H = 1)",80 g
+qcvz0rj-iapj27,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of KOH. (K = 39, O = 16, H = 1)",56
+qvdqigp-14zfe0j,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 112 g of the metal and 48 g of oxygen. Find its empirical formula. (Fe = 56, O = 16)",Fe₂O₃
+qlul5k9-1ccfqf7,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.1,"NaOH + HCl → NaCl + H₂O. What mass of sodium chloride is obtained from 400 g of sodium hydroxide? (Na = 23, O = 16, H = 1, Cl = 35.5; molar volume = 22.4 dm³)",585 g
+qykjtpr-1ictlrz,Chemistry,Chemical combination and the mole,True,calculated,C02-O04.2,"In the reaction 2H₂ + O₂ → 2H₂O, what volume of oxygen is needed to burn completely 20 dm³ of hydrogen? (volumes measured at the same conditions)",10 dm³
+q16zfd1c-1136kfo,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 0.25 mol of HNO₃. (H = 1, N = 14, O = 16)",15.75 g
+q8nsk1y-13o9oby,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative molecular mass of H₂SO₄. (H = 1, S = 32, O = 16)",98
+qpusnhe-wbxgx4,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 40 g of the metal and 16 g of oxygen. Find its empirical formula. (Ca = 40, O = 16)",CaO
+q1uprr87-vuml5f,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 510 g of AgNO₃? (Ag = 108, N = 14, O = 16)",3 mol
+qboc09p-13yzzf7,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 2 mol of CuO. (Cu = 64, O = 16)",160 g
+q1rqzhu6-6ad9n6,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative molecular mass of H₂O. (H = 1, O = 16)",18
+qx2fuc9-2p4zqb,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 128 g of the metal and 32 g of oxygen. Find its empirical formula. (Cu = 64, O = 16)",CuO
+q1wgb6hn-lvxlkh,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 14 g of KOH? (K = 39, O = 16, H = 1)",0.25 mol
+qw6hs2p-l5h0tj,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 0.5 mol of CuO. (Cu = 64, O = 16)",40 g
+q1ikl1ka-1bd8i0o,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative molecular mass of HNO₃. (H = 1, N = 14, O = 16)",63
+qyck5ti-1gm9bg,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 48 g of the metal and 32 g of oxygen. Find its empirical formula. (Mg = 24, O = 16)",MgO
+q6yof51-1c9gqy5,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"How many moles are present in 4.4 g of CO₂? (C = 12, O = 16)",0.1 mol
+qv47uk5-yzfyzj,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.2,"Calculate the mass of 3 mol of FeSO₄. (Fe = 56, S = 32, O = 16)",456 g
+qykuntb-oiwpax,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.1,"Calculate the relative formula mass of K₂CO₃. (K = 39, C = 12, O = 16)",138
+q16rghtu-dh5tb4,Chemistry,Chemical combination and the mole,True,calculated,C02-O01.4,"A metallic oxide contains 24 g of the metal and 16 g of oxygen. Find its empirical formula. (Mg = 24, O = 16)",MgO
 qkocpzh-1qf70j,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas occupies 4 dm³ at 2 atm. What is its volume at 8 atm at constant temperature?,1 dm³
 qzf06yr-14orb3r,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,A gas at 2 atm and 400 K occupies 4 dm³. Find its volume at 2 atm and 800 K.,8 dm³
 q5ky8ad-11q225l,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.2,"Under the same conditions, a gas of molar mass 64 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol).",0.71
@@ -5692,35 +5692,35 @@ q1doeedt-i7sx9r,Mathematics,"Fractions, decimals, approximations and percentages
 qdsbavj-crqvmr,Mathematics,"Fractions, decimals, approximations and percentages",True,mathematics desk review,M02-O03.3,A vehicle travels 150 km in 2.5 hours. Find its average speed in m/s.,16⅔ m/s
 q1qkb1zl-1svay7p,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.1,"The simple interest on ₦12,000 for 4 years is ₦2,400. Find the annual rate.",5%
 q1n7mhe7-wsz38z,Mathematics,"Fractions, decimals, approximations and percentages",True,calculated,M02-O03.2,"A trader sells an item for ₦9,600 at a loss of 20%. Find the cost price.","₦12,000"
-q1tku354-10ioshe,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (x³ × x⁵) ÷ x⁴.,x⁴
-q1ucf76r-7398tv,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₃ 27.,3
-qyol2ip-1ob42u7,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √75.,5√3
-q1xwkbyl-bpqjob,Mathematics,"Indices, logarithms and surds",True,pending,,"If logₐ 81=4 and a is positive, find a.",3
-q1q7ehnn-1ubyya7,Mathematics,"Indices, logarithms and surds",True,pending,,Write 0.0000725 in standard form.,7.25×10⁻⁵
-q1ptua3w-1bi6u38,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₄64.,3
-q18zwmmp-i37ugr,Mathematics,"Indices, logarithms and surds",True,pending,,"If 3ˣ=81, choose the equivalent logarithmic statement.",log₃81=x
-q1ipeiyp-nz4o3d,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify 2√3+5√3.,7√3
-qllqvjc-1889wau,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate √2×√8.,4
-q1iyz0gv-1i5hyn3,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate (3+√2)(3−√2).,7
-q2p9ncr-6v0y4j,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 2^(2x−1)=1/8.,−1
-q19c3moj-vjjfb5,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 9^(x+1)=27.,1/2
-qe5cai8-8rkk5e,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₂12−log₂3.,2
-q1n94bwu-125xf7e,Mathematics,"Indices, logarithms and surds",True,pending,,Solve log₃(x−1)=2.,10
-qrnmf6s-1qnip0g,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 5/(√5+√2).,5(√5−√2)/3
-qpqty78-1tpw72a,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify (3√8−√18)/√2.,3
-qbza4h6-1pom0w0,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate (3×10⁵)(4×10⁻³) in standard form.,1.2×10³
-q1a5b66w-1hxsl6i,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 16^(x/2)=8.,3/2
-q3xa7ws-s9pjka,Mathematics,"Indices, logarithms and surds",True,pending,,Solve 27^(x−1)=1/9.,1/3
-qu5x7na-10q3cvq,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log_(1/3) 27.,−3
-q1skljgq-1nef9d2,Mathematics,"Indices, logarithms and surds",True,pending,,Solve log₂x + log₂(x−2)=3.,4
-q1ftekzi-1lixriu,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₅125 + log₅(1/25).,1
-q1ui4x1r-7jlgit,Mathematics,"Indices, logarithms and surds",True,pending,,Simplify √50 + √8 − √18.,4√2
-q4r72rx-19do9br,Mathematics,"Indices, logarithms and surds",True,pending,,Rationalise 3/(2−√3).,6+3√3
-q1rv0y8z-npje5x,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate (2√3)(3√6).,18√2
-q1o68zvi-kljy0m,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate (6×10⁷)/(3×10⁻²) in standard form.,2×10⁹
-q1x2jxe4-o21r5s,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate 81^(3/4).,27
-q15blcvi-vqtnbw,Mathematics,"Indices, logarithms and surds",True,pending,,"Given log₁₀2=0.3010 and log₁₀7=0.8451, find log₂7 to 3 significant figures.",2.81
-qsofwzi-qzdhzu,Mathematics,"Indices, logarithms and surds",True,pending,,Evaluate log₄8.,3/2
+q1tku354-10ioshe,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O01.1,Simplify (x³ × x⁵) ÷ x⁴.,x⁴
+q1ucf76r-7398tv,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,Evaluate log₃ 27.,3
+qyol2ip-1ob42u7,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O05.1,Simplify √75.,5√3
+q1xwkbyl-bpqjob,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,"If logₐ 81=4 and a is positive, find a.",3
+q1q7ehnn-1ubyya7,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O01.2,Write 0.0000725 in standard form.,7.25×10⁻⁵
+q1ptua3w-1bi6u38,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,Evaluate log₄64.,3
+q18zwmmp-i37ugr,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,"If 3ˣ=81, choose the equivalent logarithmic statement.",log₃81=x
+q1ipeiyp-nz4o3d,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O06.1,Simplify 2√3+5√3.,7√3
+qllqvjc-1889wau,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O06.2,Evaluate √2×√8.,4
+q1iyz0gv-1i5hyn3,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O06.2,Evaluate (3+√2)(3−√2).,7
+q2p9ncr-6v0y4j,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O03.1,Solve 2^(2x−1)=1/8.,−1
+q19c3moj-vjjfb5,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O03.1,Solve 9^(x+1)=27.,1/2
+qe5cai8-8rkk5e,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.1,Evaluate log₂12−log₂3.,2
+q1n94bwu-125xf7e,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,Solve log₃(x−1)=2.,10
+qrnmf6s-1qnip0g,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O05.2,Rationalise 5/(√5+√2).,5(√5−√2)/3
+qpqty78-1tpw72a,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O06.1,Simplify (3√8−√18)/√2.,3
+qbza4h6-1pom0w0,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O01.2,Evaluate (3×10⁵)(4×10⁻³) in standard form.,1.2×10³
+q1a5b66w-1hxsl6i,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O03.1,Solve 16^(x/2)=8.,3/2
+q3xa7ws-s9pjka,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O03.1,Solve 27^(x−1)=1/9.,1/3
+qu5x7na-10q3cvq,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.1,Evaluate log_(1/3) 27.,−3
+q1skljgq-1nef9d2,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.1,Solve log₂x + log₂(x−2)=3.,4
+q1ftekzi-1lixriu,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.1,Evaluate log₅125 + log₅(1/25).,1
+q1ui4x1r-7jlgit,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O06.1,Simplify √50 + √8 − √18.,4√2
+q4r72rx-19do9br,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O05.2,Rationalise 3/(2−√3).,6+3√3
+q1rv0y8z-npje5x,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O06.2,Evaluate (2√3)(3√6).,18√2
+q1o68zvi-kljy0m,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O01.2,Evaluate (6×10⁷)/(3×10⁻²) in standard form.,2×10⁹
+q1x2jxe4-o21r5s,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O01.1,Evaluate 81^(3/4).,27
+q15blcvi-vqtnbw,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O04.2,"Given log₁₀2=0.3010 and log₁₀7=0.8451, find log₂7 to 3 significant figures.",2.81
+qsofwzi-qzdhzu,Mathematics,"Indices, logarithms and surds",True,mathematics desk review,M03-O02.1,Evaluate log₄8.,3/2
 q1n52x9b-1h2ba7h,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.1,"If n(A)=12, n(B)=9 and n(A∩B)=4, find n(A∪B).",17
 qkm9hew-o6g0cs,Mathematics,Sets and Venn diagrams,True,calculated,M04-O02.2,"How many subsets has {a, b, c, d}?",16
 qcvy36i-1otd4zc,Mathematics,Sets and Venn diagrams,True,calculated,M04-O01.4,"ξ = {1,…,8}, A = {2,4,6,8}. List A′.","{1,3,5,7}"
@@ -5937,25 +5937,25 @@ qlp20b7-yqwoct,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces 
 qpjv915-10jean,Physics,Scalars and vectors,True,calculated,P03-O04.2,A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.,5 m/s
 q1luy2z9-13etf0j,Physics,Scalars and vectors,True,calculated,P03-O05.2,A 10 N force acts at 30° above the horizontal. What is its vertical component?,5 N
 qhrofqs-1f6ox96,Physics,Scalars and vectors,True,calculated,P03-O03.3,A vector has components 6 units east and 8 units north. What is its direction north of east?,53.1°
-q2ljk82-1rhz1io,Physics,Motion,True,pending,,A car accelerates from rest at 3 m/s² for 4 s. The distance covered is ___.,24 m
-q18l0qvs-wddhdy,Physics,Motion,True,pending,,A 2 kg body moves at 5 m/s and hits a 3 kg body at rest; they stick. Their velocity is ___.,2 m/s
-q3kkmxm-e6n7n2,Physics,Motion,True,pending,,A body has initial velocity 5 m/s and accelerates at 2 m/s² for 4 s. Find its final velocity.,13 m/s
-q6tysit-1pk8dr3,Physics,Motion,True,pending,,"A projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___.",2 s
-q1v9t3t9-r3lf9p,Physics,Motion,True,pending,,"A body is projected vertically upward at 30 m/s. Taking g=10 m/s², its maximum height is ___.",45 m
-q16clm6b-otbc77,Physics,Motion,True,pending,,A child pushes a swing periodically at its natural frequency. The swing develops a large amplitude because of ___.,resonance
-q1c9z98t-q3l4td,Physics,Motion,True,pending,,A ball is projected horizontally at 15 m/s from a 20 m cliff. Take g=10 m/s². How far from the foot of the cliff does it land?,30 m
-qu19uc1-4b5ngz,Physics,Motion,True,pending,,A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.,3 N s west
-q1a2vx5b-aup3ob,Physics,Motion,True,pending,,A velocity-time graph rises uniformly from 4 m/s to 12 m/s in 5 s. What displacement is represented?,40 m
-q1t24fzx-1bhzjid,Physics,Motion,True,pending,,"A force-time graph is triangular, with a base of 4 s and a peak force of 10 N. What impulse does it represent?",20 N s
-q1o9e1ru-1rsjhqu,Physics,Motion,True,pending,,A 2 kg object moves at 10 m/s in a circle of radius 5 m. What centripetal force is required?,40 N
-q1b9sv19-v2dlvz,Physics,Motion,True,pending,,An object completes one revolution in 4 s. Its angular speed is ___.,π/2 rad/s
-q179guyo-59gx9i,Physics,Motion,True,pending,,"A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",36 m
-qr2wkhx-1sbijql,Physics,Motion,True,pending,,A mass of 0.25 kg is attached to a spring of force constant 100 N/m. Its period of oscillation is approximately ___.,0.314 s
-qwqigpt-1epw2v1,Physics,Motion,True,pending,,"A simple pendulum has length 0.4 m. Taking g=10 m/s², its period is approximately ___.",1.26 s
-qn47dnh-uru9t1,Physics,Motion,True,pending,,A particle performs SHM with angular frequency 20 rad/s and amplitude 0.05 m. Its maximum speed is ___.,1.0 m/s
-q1qgcsa8-qnjtrw,Physics,Motion,True,pending,,At what position in SHM is the magnitude of acceleration maximum?,At either extreme
-q1tvdcsp-fusybb,Physics,Motion,True,pending,,Which of the following is a field force?,Gravitational force
-qomgbmi-4pw3nu,Physics,Motion,True,pending,,"A velocity-time graph shows a body moving at 6 m/s for 4 s, then slowing uniformly to rest over the next 3 s. What total distance does it travel?",33 m
+q2ljk82-1rhz1io,Physics,Motion,True,physics desk review,P04-O07.1,A car accelerates from rest at 3 m/s² for 4 s. The distance covered is ___.,24 m
+q18l0qvs-wddhdy,Physics,Motion,True,physics desk review,P04-O18.1,A 2 kg body moves at 5 m/s and hits a 3 kg body at rest; they stick. Their velocity is ___.,2 m/s
+q3kkmxm-e6n7n2,Physics,Motion,True,physics desk review,P04-O07.1,A body has initial velocity 5 m/s and accelerates at 2 m/s² for 4 s. Find its final velocity.,13 m/s
+q6tysit-1pk8dr3,Physics,Motion,True,physics desk review,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___.",2 s
+q1v9t3t9-r3lf9p,Physics,Motion,True,physics desk review,P04-O08.1,"A body is projected vertically upward at 30 m/s. Taking g=10 m/s², its maximum height is ___.",45 m
+q16clm6b-otbc77,Physics,Motion,True,physics desk review,P04-O24.1,A child pushes a swing periodically at its natural frequency. The swing develops a large amplitude because of ___.,resonance
+q1c9z98t-q3l4td,Physics,Motion,True,physics desk review,P04-O12.2,A ball is projected horizontally at 15 m/s from a 20 m cliff. Take g=10 m/s². How far from the foot of the cliff does it land?,30 m
+qu19uc1-4b5ngz,Physics,Motion,True,physics desk review,P04-O13.1,A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.,3 N s west
+q1a2vx5b-aup3ob,Physics,Motion,True,physics desk review,P04-O09.2,A velocity-time graph rises uniformly from 4 m/s to 12 m/s in 5 s. What displacement is represented?,40 m
+q1t24fzx-1bhzjid,Physics,Motion,True,physics desk review,P04-O14.1,"A force-time graph is triangular, with a base of 4 s and a peak force of 10 N. What impulse does it represent?",20 N s
+q1o9e1ru-1rsjhqu,Physics,Motion,True,physics desk review,P04-O20.1,A 2 kg object moves at 10 m/s in a circle of radius 5 m. What centripetal force is required?,40 N
+q1b9sv19-v2dlvz,Physics,Motion,True,physics desk review,P04-O19.1,An object completes one revolution in 4 s. Its angular speed is ___.,π/2 rad/s
+q179guyo-59gx9i,Physics,Motion,True,physics desk review,P04-O12.2,"A projectile is launched with a horizontal component of 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",36 m
+qr2wkhx-1sbijql,Physics,Motion,True,physics desk review,P04-O21.1,A mass of 0.25 kg is attached to a spring of force constant 100 N/m. Its period of oscillation is approximately ___.,0.314 s
+qwqigpt-1epw2v1,Physics,Motion,True,physics desk review,P04-O21.1,"A simple pendulum has length 0.4 m. Taking g=10 m/s², its period is approximately ___.",1.26 s
+qn47dnh-uru9t1,Physics,Motion,True,physics desk review,P04-O21.2,A particle performs SHM with angular frequency 20 rad/s and amplitude 0.05 m. Its maximum speed is ___.,1.0 m/s
+q1qgcsa8-qnjtrw,Physics,Motion,True,physics desk review,P04-O21.2,At what position in SHM is the magnitude of acceleration maximum?,At either extreme
+q1tvdcsp-fusybb,Physics,Motion,True,physics desk review,P04-O05.1,Which of the following is a field force?,Gravitational force
+qomgbmi-4pw3nu,Physics,Motion,True,physics desk review,P04-O09.2,"A velocity-time graph shows a body moving at 6 m/s for 4 s, then slowing uniformly to rest over the next 3 s. What total distance does it travel?",33 m
 qkpcu9t-1gtsjlt,Physics,Gravitational field,True,pending,,"If the distance between two masses doubles, the force becomes ___ of the original.",1/4
 q1ugus9k-xc4aso,Physics,Gravitational field,True,pending,,The escape velocity of a planet depends on ___.,its mass and radius
 q14ie1h7-1ev35al,Physics,Gravitational field,True,pending,,An object weighs 60 N where g=10 m/s². Its mass is ___.,6 kg
@@ -6269,12 +6269,12 @@ q1u72pbb-1gyntw3,Chemistry,Separation of mixtures and purification,True,chemistr
 q17513bv-ipzoml,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O07.1,Which technique is most suitable for separating the different coloured dyes in an ink sample?,Paper chromatography
 q1w75bkc-9rgpn0,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.4,A mixture of ammonium chloride and sodium chloride is best separated by:,sublimation
 qk7bej-19wz24f,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O02.2,Which observation indicates that a liquid is pure?,It has a fixed boiling point at a stated pressure
-qgwkmm0-15sfi9i,Chemistry,Chemical combination and the mole,True,pending,,How many moles are in 18 g of water (Mᵣ = 18)?,1 mol
-q17jvptz-12kzwrx,Chemistry,Chemical combination and the mole,True,pending,,The coefficient ratio of H₂ to O₂ in 2H₂ + O₂ → 2H₂O is ___.,2:1
-q1oyk02w-nck9c,Chemistry,Chemical combination and the mole,True,pending,,The approximate number of particles in one mole is ___.,6.02 × 10²³
-q14vnpj4-1pupzem,Chemistry,Chemical combination and the mole,True,pending,,"How many moles are present in 11 g of carbon dioxide? (C=12, O=16)",0.25 mol
-q6fi90o-cclq32,Chemistry,Chemical combination and the mole,True,pending,,What mass of oxygen is present in 0.5 mol of O₂? (O=16),16 g
-q1k3rsza-c1jthg,Chemistry,Chemical combination and the mole,True,pending,,How many molecules are in 0.25 mol of a substance?,1.505 × 10²³
+qgwkmm0-15sfi9i,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.2,How many moles are in 18 g of water (Mᵣ = 18)?,1 mol
+q17jvptz-12kzwrx,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O04.1,The coefficient ratio of H₂ to O₂ in 2H₂ + O₂ → 2H₂O is ___.,2:1
+q1oyk02w-nck9c,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.3,The approximate number of particles in one mole is ___.,6.02 × 10²³
+q14vnpj4-1pupzem,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.2,"How many moles are present in 11 g of carbon dioxide? (C=12, O=16)",0.25 mol
+q6fi90o-cclq32,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.2,What mass of oxygen is present in 0.5 mol of O₂? (O=16),16 g
+q1k3rsza-c1jthg,Chemistry,Chemical combination and the mole,True,chemistry desk review,C02-O01.3,How many molecules are in 0.25 mol of a molecular substance?,1.505 × 10²³
 q217t7v-if4zwf,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O04.1,Boyle’s law applies at constant ___.,temperature
 q6srtn3-1lso0z,Chemistry,Kinetic theory of matter and gas laws,True,calculated,C03-O06.1,Convert 27°C to kelvin.,300 K
 q1rz7lcp-1o4wh4b,Chemistry,Kinetic theory of matter and gas laws,True,chemistry desk review,C03-O04.1,"At constant pressure, doubling the kelvin temperature of a gas doubles its ___.",volume
@@ -6753,6 +6753,37 @@ qzp7pjt-avvwhn,English,"Comprehension passages (description, narration, expositi
 q1jf43v4-nqvvi4,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",E01-O03.4,“By noon the waiting room was a furnace. Patients fanned themselves with their cards.” What does the metaphor convey?,The room felt intensely hot.
 q117lssi-n86kwy,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",E01-O03.5,"“Despite the jeers, Bisi stuck to her guns and refused to withdraw the proposal.” What did Bisi do?",Maintained her position
 qvhqup0-1ogh54y,English,"Comprehension passages (description, narration, exposition, argumentation)",True,"new, author checked",E01-O04.4,“The council planted 80 trees in May. Twelve died in June. The project was a splendid success.” Which expression requires an evaluative judgement?,splendid success
+qxq7wl9-1arw9d,Mathematics,"Indices, logarithms and surds",True,"new, author checked",M03-O01.1,"For positive a, simplify (16a⁸)^(−3/4).",1/(8a⁶)
+qylwguo-tls29a,Mathematics,"Indices, logarithms and surds",True,"new, author checked",M03-O04.1,Which solution survives the domain check for log₂(x−2) + log₂(x+1) = 2?,3 only
+q1yxcms1-a757c3,Mathematics,"Indices, logarithms and surds",True,"new, author checked",M03-O04.2,A culture triples every hour. After how many whole hours will it first exceed 50 times its initial size? Use log 3 ≈ 0.4771 and log 50 ≈ 1.6990.,4
+qhmaefm-10hmvdo,Mathematics,"Indices, logarithms and surds",True,"new, author checked",M03-O05.2,A rectangle has area 7 cm² and width (3−√2) cm. Find its length.,(3+√2) cm
+q1sel55a-m984am,Physics,Motion,True,"new, author checked",P04-O01.1,A bicycle wheel rolls straight without slipping. Which description combines the motion of its centre and its spin?,Translation and rotation
+qei0eem-10oxvec,Physics,Motion,True,"new, author checked",P04-O02.1,A bus travels east at 18 m/s. From it a passenger sees a lorry travelling west at 12 m/s relative to the road. What is the lorry velocity relative to the bus?,30 m/s west
+q7mczbn-9evxv,Physics,Motion,True,"new, author checked",P04-O03.1,A puck coasts in a straight line at steady speed. What must be true in the laboratory frame?,The resultant force is zero.
+qamflfp-c743x7,Physics,Motion,True,"new, author checked",P04-O04.1,A taut rope and a smooth floor both exert forces on a crate. Which description fits these contact forces?,The rope pulls and the floor pushes.
+q1o3pm7m-oxvisk,Physics,Motion,True,"new, author checked",P04-O05.1,Which set contains only interactions that can act across a vacuum?,"Electric, magnetic and gravitational"
+qv4xlt0-auhvq4,Physics,Motion,True,"new, author checked",P04-O06.1,A runner completes a 400 m lap in 80 s at steady speed. What are the average speed and magnitude of average velocity?,5 m/s and zero
+q19vq5ls-rzwbge,Physics,Motion,True,"new, author checked",P04-O07.1,A velocity graph is a straight line from u to v over time t. Which area expression leads directly to s = ut + ½at²?,ut + (v−u)t/2
+q16p4wkw-px5sdg,Physics,Motion,True,"new, author checked",P04-O09.1,"A distance–time plot joins (0,0), (2,8) and (5,8) by straight lines, in seconds and metres. What happens after 2 s?",It rests for 3 s.
+qjgsgmm-1l46c92,Physics,Motion,True,"new, author checked",P04-O10.1,"At t = 3 s, tangents to the position and velocity graphs rise by 8 m and fall by 6 m/s respectively over a 2 s horizontal interval. Find v and a at that instant.",4 m/s and −3 m/s²
+qujf91i-10z6un0,Physics,Motion,True,"new, author checked",P04-O11.1,"An ideal projectile leaves level ground with horizontal component p and upward component q. Which triple gives flight time, peak height and range on returning to ground?","2q/g, q²/(2g), 2pq/g"
+q1xrdxgy-1fsybpi,Physics,Motion,True,"new, author checked",P04-O14.1,"A force graph rises uniformly from zero to 8 N in 2 s, stays at 8 N for 1 s and drops uniformly to zero over 3 s. Find the impulse.",28 N s
+q1oya5y0-1rcfh0e,Physics,Motion,True,"new, author checked",P04-O15.1,A swimmer pushes water backwards. Why does the reaction fail to cancel this push on a force diagram of the swimmer?,The backward force acts on water.
+q1briujy-181sev8,Physics,Motion,True,"new, author checked",P04-O16.1,An empty trolley and a loaded trolley move on a smooth level track. Which quantity explains the greater resistance of the loaded trolley to a change in velocity?,Its greater inertial mass
+q1s2lapx-ale199,Physics,Motion,True,"new, author checked",P04-O17.1,"A constant net pull accelerates a trolley at 3 m/s². Keeping that pull fixed, increase total mass from 2 kg to 5 kg. Find the new acceleration.",1.2 m/s²
+q1rxwfv4-nbyv4k,Physics,Motion,True,"new, author checked",P04-O19.1,A disc spins up uniformly from 2 to 5 revolutions per second over 3 s. Find its angular acceleration.,2π rad/s²
+qrsyxgn-xeb63r,Physics,Motion,True,"new, author checked",P04-O19.2,A bead follows a circular arc on a smooth horizontal table while a string holds it. What happens immediately after the string snaps?,It moves along the tangent.
+q4hh74j-1mtb8uh,Physics,Motion,True,"new, author checked",P04-O22.1,"A spring oscillates without damping. At half its amplitude from equilibrium, what fraction of total mechanical energy is kinetic?",3/4
+qk3rn7m-lf1w3a,Physics,Motion,True,"new, author checked",P04-O23.1,Which pair shows sustained forced vibration?,A motor shaking its casing and a loudspeaker cone driven by alternating current
+q1x4yyjx-6ogj23,Physics,Motion,True,"new, author checked",P04-O24.1,How can a tuning fork make a column of air in a tube sound especially loud?,Adjust its length until a natural frequency matches the fork.
+q17bqitn-blfclh,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O01.1,On the carbon-12 scale an atom has mass twice that of one carbon-12 atom. Its relative isotopic mass is,24
+q1pe0vzw-11d7tqc,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O02.1,Two pure samples of one oxide contain 4 g and 10 g of metal combined respectively with 1 g and 2.5 g oxygen. Which law is illustrated?,Definite proportions
+q2dny30-jqd9jk,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O02.3,"In separate compounds, 1 g H combines with 8 g O or 3 g C. In CO₂, 3 g C combines with 8 g O. Which law connects the three results?",Reciprocal proportions
+qr9d88s-1vadglw,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O02.4,"A closed flask and its contents weigh 128 g. A reaction releases 4 g of gas inside. After the flask cools without leaking, what is the total mass?",128 g
+qn96q0w-1p363tm,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O02.5,"At equal temperature and pressure, 1 volume N₂ combines with 3 volumes H₂ to give 2 volumes ammonia gas. What molecular ratio follows?",1 to 3 to 2
+q8msme4-120tjog,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O03.1,"A plot of oxygen mass (vertical) against metal mass passes through (0,0), (6,4) and (12,8) in grams. What oxygen mass corresponds to 21 g of metal?",14 g
+q1ga85u0-o45phq,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O03.1,"For 2CO + O₂ → 2CO₂, plot CO₂ volume against CO volume supplied to 3 dm³ of O₂ at fixed temperature and pressure. Where does the graph level off?",6 dm³
+q1jr4wwh-uu1sjl,Chemistry,Chemical combination and the mole,True,"new, author checked",C02-O04.3,"For N₂ + 3H₂ → 2NH₃, mix 2 mol N₂ with 3 mol H₂. After complete consumption of the limiting reagent, what remains besides ammonia?",1 mol N₂
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

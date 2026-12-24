@@ -3,6 +3,10 @@
     "By the time the rescue team arrived, the villagers ___ the flood.",
     "Choose the form showing completed escape before rescue. By the time the rescue team arrived, the villagers ___ the flood."
   ],
+  "103": [
+    "A projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)"
+  ],
   "198": [
     "The teacher suggested that the student ___ the form.",
     "Use the mandative subjunctive. The teacher suggested that the student ___ the form."
@@ -34,6 +38,46 @@
   "462": [
     "Share ₦3,900 in the ratio 5 : 2 : 6. Find the largest share.",
     "Share ₦3,900 in the ratio 5 : 2 : 6. How much is the largest share?"
+  ],
+  "467": [
+    "Simplify (x^7 × x^8) ÷ x^6.",
+    "For x ≠ 0, simplify (x^7 × x^8) ÷ x^6."
+  ],
+  "475": [
+    "Simplify (x^8 × x^5) ÷ x^1.",
+    "For x ≠ 0, simplify (x^8 × x^5) ÷ x^1."
+  ],
+  "482": [
+    "Simplify (x^4 × x^2) ÷ x^6.",
+    "For x ≠ 0, simplify (x^4 × x^2) ÷ x^6."
+  ],
+  "489": [
+    "Simplify (x^5 × x^8) ÷ x^3.",
+    "For x ≠ 0, simplify (x^5 × x^8) ÷ x^3."
+  ],
+  "496": [
+    "Simplify (x^6 × x^7) ÷ x^6.",
+    "For x ≠ 0, simplify (x^6 × x^7) ÷ x^6."
+  ],
+  "503": [
+    "Simplify (x^7 × x^5) ÷ x^4.",
+    "For x ≠ 0, simplify (x^7 × x^5) ÷ x^4."
+  ],
+  "507": [
+    "Simplify (x^4 × x^2) ÷ x^1.",
+    "For x ≠ 0, simplify (x^4 × x^2) ÷ x^1."
+  ],
+  "513": [
+    "Simplify (x^6 × x^6) ÷ x^5.",
+    "For x ≠ 0, simplify (x^6 × x^6) ÷ x^5."
+  ],
+  "518": [
+    "Simplify (x^9 × x^5) ÷ x^1.",
+    "For x ≠ 0, simplify (x^9 × x^5) ÷ x^1."
+  ],
+  "523": [
+    "Simplify (x^9 × x^7) ÷ x^3.",
+    "For x ≠ 0, simplify (x^9 × x^7) ÷ x^3."
   ],
   "689": [
     "y varies inversely as x. y = 6 when x = 4. Find y when x = 4.",
@@ -174,6 +218,22 @@
   "1843": [
     "Two forces of 20 N and 3 N act in opposite directions along the same line. The resultant is ___.",
     "Two forces of 20 N and 3 N act in opposite directions along the same line. The magnitude of the resultant is ___."
+  ],
+  "1852": [
+    "A projectile is launched at 60 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 60 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1861": [
+    "A projectile is launched at 20 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 20 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1890": [
+    "A projectile is launched at 80 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 80 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1898": [
+    "A projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
   ],
   "2087": [
     "A 2 kg block rests on a rough surface with coefficient of limiting friction 0.5. Find the limiting friction. (g = 10 m/s²)",
@@ -406,6 +466,54 @@
   "3918": [
     "In fractional distillation, the component with the lowest boiling point ___.",
     "In ordinary fractional distillation of an ideal binary mixture, the more volatile component preferentially ___."
+  ],
+  "3922": [
+    "How many molecules are present in 3 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 3 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3929": [
+    "Calculate the relative molecular mass of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)",
+    "Calculate the relative formula mass of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)"
+  ],
+  "3930": [
+    "How many molecules are present in 0.5 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 0.5 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3936": [
+    "Calculate the relative molecular mass of CuSO₄. (Cu = 64, S = 32, O = 16)",
+    "Calculate the relative formula mass of CuSO₄. (Cu = 64, S = 32, O = 16)"
+  ],
+  "3941": [
+    "Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",
+    "What mass of pure limestone supplies 0.25 mol of CaCO₃? (Ca = 40, C = 12, O = 16)"
+  ],
+  "3942": [
+    "Calculate the relative molecular mass of NaCl. (Na = 23, Cl = 35.5)",
+    "Calculate the relative formula mass of NaCl. (Na = 23, Cl = 35.5)"
+  ],
+  "3943": [
+    "How many molecules are present in 0.1 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 0.1 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3948": [
+    "Calculate the relative molecular mass of Mg(OH)₂. (Mg = 24, O = 16, H = 1)",
+    "Calculate the relative formula mass of Mg(OH)₂. (Mg = 24, O = 16, H = 1)"
+  ],
+  "3953": [
+    "Calculate the relative molecular mass of AgNO₃. (Ag = 108, N = 14, O = 16)",
+    "Calculate the relative formula mass of AgNO₃. (Ag = 108, N = 14, O = 16)"
+  ],
+  "3954": [
+    "How many molecules are present in 2 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 2 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3961": [
+    "Calculate the relative molecular mass of KOH. (K = 39, O = 16, H = 1)",
+    "Calculate the relative formula mass of KOH. (K = 39, O = 16, H = 1)"
+  ],
+  "3978": [
+    "Calculate the relative molecular mass of K₂CO₃. (K = 39, C = 12, O = 16)",
+    "Calculate the relative formula mass of K₂CO₃. (K = 39, C = 12, O = 16)"
   ],
   "3985": [
     "The vapour density of a gas is 1. Find its relative molecular mass.",
@@ -1802,6 +1910,18 @@
   "5803": [
     "If A is 2 × 3 and B is 3 × 4, the order of AB is ___.",
     "If A is 2 × 3 and B is 3 × 1, the order of AB is ___."
+  ],
+  "5948": [
+    "A projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___.",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___."
+  ],
+  "5957": [
+    "A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",
+    "A projectile is launched with a horizontal component of 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?"
+  ],
+  "6282": [
+    "How many molecules are in 0.25 mol of a substance?",
+    "How many molecules are in 0.25 mol of a molecular substance?"
   ],
   "6323": [
     "Which substance is commonly used to remove temporary hardness by boiling?",

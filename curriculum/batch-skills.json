@@ -763,5 +763,124 @@
     "08:recognise mood",
     "08:infer attitude",
     "08:separate opinion from evidence"
+  ],
+  "M03-O01": [
+    "02:combine integer and fractional indices",
+    "04:normalise scientific notation"
+  ],
+  "M03-O02": [
+    "08:convert between logarithms and powers"
+  ],
+  "M03-O03": [
+    "03:equate powers"
+  ],
+  "M03-O04": [
+    "05+06:apply logarithmic laws with domain restrictions",
+    "07:change base in applications"
+  ],
+  "M03-O05": [
+    "09:extract square factors",
+    "09:rationalise denominators"
+  ],
+  "M03-O06": [
+    "09:collect like radicals",
+    "09:multiply surds and conjugates"
+  ],
+  "P04-O01": [
+    "02:classify motion"
+  ],
+  "P04-O02": [
+    "03:relative velocity on a line"
+  ],
+  "P04-O03": [
+    "04:net force and acceleration"
+  ],
+  "P04-O04": [
+    "05+06:contact pushes and pulls"
+  ],
+  "P04-O05": [
+    "07:field interactions"
+  ],
+  "P04-O06": [
+    "08+09:speed velocity and acceleration"
+  ],
+  "P04-O07": [
+    "10:derive and use constant acceleration relations"
+  ],
+  "P04-O08": [
+    "11:vertical motion"
+  ],
+  "P04-O09": [
+    "12:distance gradient",
+    "12:velocity graph area"
+  ],
+  "P04-O10": [
+    "13+14:tangent rates"
+  ],
+  "P04-O11": [
+    "15+16:derive level trajectory relations"
+  ],
+  "P04-O12": [
+    "16+17:level flight",
+    "16+17:launch from height"
+  ],
+  "P04-O13": [
+    "21:impulse and momentum vectors"
+  ],
+  "P04-O14": [
+    "22:force graph area"
+  ],
+  "P04-O15": [
+    "18:Newton laws and interacting bodies"
+  ],
+  "P04-O16": [
+    "19:inertia versus applied force"
+  ],
+  "P04-O17": [
+    "20:fixed force mass dependence"
+  ],
+  "P04-O18": [
+    "23:isolated collisions"
+  ],
+  "P04-O19": [
+    "24+25:angular speed and acceleration",
+    "26:inward force and rotating frames"
+  ],
+  "P04-O20": [
+    "27:circular dynamics"
+  ],
+  "P04-O21": [
+    "28+29+30+31:period and frequency",
+    "32:SHM velocity and acceleration"
+  ],
+  "P04-O22": [
+    "33:SHM energy transfer"
+  ],
+  "P04-O23": [
+    "34:forced vibration mechanisms"
+  ],
+  "P04-O24": [
+    "34:resonance and applications"
+  ],
+  "C02-O01": [
+    "01:carbon scale and formula mass",
+    "01:convert mass and amount",
+    "01:count specified entities",
+    "01:composition and empirical formula"
+  ],
+  "C02-O02": [
+    "01:constant composition",
+    "01:multiple proportions",
+    "01:reciprocal proportions",
+    "01:closed mass balance",
+    "01:combining volumes and equal gas amounts"
+  ],
+  "C02-O03": [
+    "01:interpret mass and volume slopes"
+  ],
+  "C02-O04": [
+    "01+02:derive reacting amounts",
+    "01+02:gas stoichiometry",
+    "01+02:limiting reagent"
   ]
 }

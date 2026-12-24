@@ -454,3 +454,54 @@ C03-O06.2,C03-O06,2,C03-C09,2,diffusion ratios,local rubric met
 C03-O06.3,C03-O06,2,C03-C09 C03-C12,2,molar volume and vapour density,local rubric met
 C03-O06.4,C03-O06,2,C03-C09,2,partial pressures,local rubric met
 C03-O06.5,C03-O06,2,C03-C11,2,ideal gas calculation,local rubric met
+M03-O01.1,M03-O01,2,M03-C02,2,combine integer and fractional indices,local rubric met
+M03-O01.2,M03-O01,2,M03-C04,2,normalise scientific notation,local rubric met
+M03-O02.1,M03-O02,2,M03-C08,2,convert between logarithms and powers,local rubric met
+M03-O03.1,M03-O03,2,M03-C03,2,equate powers,local rubric met
+M03-O04.1,M03-O04,2,M03-C05 M03-C06,2,apply logarithmic laws with domain restrictions,local rubric met
+M03-O04.2,M03-O04,2,M03-C07,2,change base in applications,local rubric met
+M03-O05.1,M03-O05,2,M03-C09,2,extract square factors,local rubric met
+M03-O05.2,M03-O05,2,M03-C09,2,rationalise denominators,local rubric met
+M03-O06.1,M03-O06,2,M03-C09,2,collect like radicals,local rubric met
+M03-O06.2,M03-O06,2,M03-C09,2,multiply surds and conjugates,local rubric met
+P04-O01.1,P04-O01,3,P04-C02,3,classify motion,local rubric met
+P04-O02.1,P04-O02,3,P04-C03,3,relative velocity on a line,local rubric met
+P04-O03.1,P04-O03,3,P04-C04,3,net force and acceleration,local rubric met
+P04-O04.1,P04-O04,3,P04-C05 P04-C06,3,contact pushes and pulls,local rubric met
+P04-O05.1,P04-O05,3,P04-C07,3,field interactions,local rubric met
+P04-O06.1,P04-O06,3,P04-C08 P04-C09,3,speed velocity and acceleration,local rubric met
+P04-O07.1,P04-O07,3,P04-C10,3,derive and use constant acceleration relations,local rubric met
+P04-O08.1,P04-O08,3,P04-C11,3,vertical motion,local rubric met
+P04-O09.1,P04-O09,3,P04-C12,3,distance gradient,local rubric met
+P04-O09.2,P04-O09,3,P04-C12,3,velocity graph area,local rubric met
+P04-O10.1,P04-O10,3,P04-C13 P04-C14,3,tangent rates,local rubric met
+P04-O11.1,P04-O11,3,P04-C15 P04-C16,3,derive level trajectory relations,local rubric met
+P04-O12.1,P04-O12,3,P04-C16 P04-C17,3,level flight,local rubric met
+P04-O12.2,P04-O12,3,P04-C16 P04-C17,3,launch from height,local rubric met
+P04-O13.1,P04-O13,3,P04-C21,4,impulse and momentum vectors,local rubric met
+P04-O14.1,P04-O14,3,P04-C22,4,force graph area,local rubric met
+P04-O15.1,P04-O15,3,P04-C18,3,Newton laws and interacting bodies,local rubric met
+P04-O16.1,P04-O16,3,P04-C19,3,inertia versus applied force,local rubric met
+P04-O17.1,P04-O17,3,P04-C20,3,fixed force mass dependence,local rubric met
+P04-O18.1,P04-O18,4,P04-C23,4,isolated collisions,local rubric met
+P04-O19.1,P04-O19,4,P04-C24 P04-C25,4,angular speed and acceleration,local rubric met
+P04-O19.2,P04-O19,4,P04-C26,4,inward force and rotating frames,local rubric met
+P04-O20.1,P04-O20,4,P04-C27,4,circular dynamics,local rubric met
+P04-O21.1,P04-O21,4,P04-C28 P04-C29 P04-C30 P04-C31,4,period and frequency,local rubric met
+P04-O21.2,P04-O21,4,P04-C32,4,SHM velocity and acceleration,local rubric met
+P04-O22.1,P04-O22,4,P04-C33,4,SHM energy transfer,local rubric met
+P04-O23.1,P04-O23,4,P04-C34,4,forced vibration mechanisms,local rubric met
+P04-O24.1,P04-O24,4,P04-C34,4,resonance and applications,local rubric met
+C02-O01.1,C02-O01,1,C02-C01,1,carbon scale and formula mass,local rubric met
+C02-O01.2,C02-O01,1,C02-C01,1,convert mass and amount,local rubric met
+C02-O01.3,C02-O01,1,C02-C01,1,count specified entities,local rubric met
+C02-O01.4,C02-O01,1,C02-C01,1,composition and empirical formula,local rubric met
+C02-O02.1,C02-O02,1,C02-C01,1,constant composition,local rubric met
+C02-O02.2,C02-O02,1,C02-C01,1,multiple proportions,local rubric met
+C02-O02.3,C02-O02,1,C02-C01,1,reciprocal proportions,local rubric met
+C02-O02.4,C02-O02,1,C02-C01,1,closed mass balance,local rubric met
+C02-O02.5,C02-O02,1,C02-C01,1,combining volumes and equal gas amounts,local rubric met
+C02-O03.1,C02-O03,1,C02-C01,1,interpret mass and volume slopes,local rubric met
+C02-O04.1,C02-O04,1,C02-C01 C02-C02,1,derive reacting amounts,local rubric met
+C02-O04.2,C02-O04,1,C02-C01 C02-C02,1,gas stoichiometry,local rubric met
+C02-O04.3,C02-O04,1,C02-C01 C02-C02,1,limiting reagent,local rubric met
