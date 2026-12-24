@@ -636,70 +636,72 @@ Chemistry,Chemical combination and the mole,unverified,independent review pendin
 Chemistry,Chemical combination and the mole,unverified,independent review pending,practice,qykuntb-oiwpax,"Calculate the relative molecular mass of K₂CO₃. (K = 39, C = 12, O = 16)"
 Chemistry,Chemical combination and the mole,verified,independent arithmetic,practice,q1r31m1k-1crwzl0,"2H₂ + O₂ → 2H₂O. What mass of water is obtained from 8 g of hydrogen? (H = 1, O = 16; molar volume = 22.4 dm³)"
 Chemistry,Chemical combination and the mole,verified,independent arithmetic,practice,q1yrahr-1koqmed,"2H₂ + O₂ → 2H₂O. What mass of water is obtained from 40 g of hydrogen? (H = 1, O = 16; molar volume = 22.4 dm³)"
-Chemistry,Chemical equilibria,review,short explanation,practice,q1aigry0-wy34wg,"In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, the equilibrium is shifted to the right by ___."
-Chemistry,Chemical equilibria,review,short explanation,practice,q1rul116-1cmhhr4,The equilibrium constant expression for H₂ + I₂ ⇌ 2HI is ___.
-Chemistry,Chemical equilibria,review,short explanation,practice,q2886xq-sol4mc,Increasing the concentration of a reactant in an equilibrium mixture will ___.
-Chemistry,Chemical equilibria,review,short explanation,practice,qam7y8a-1cxhxrm,The equilibrium constant expression for 2SO₂ + O₂ ⇌ 2SO₃ is ___.
 Chemistry,Chemical equilibria,review,short explanation,practice,qi6aeaj-1auivd5,The value of the equilibrium constant changes with ___.
-Chemistry,Chemical equilibria,review,short explanation,practice,qikl8ra-1dec28s,The equilibrium constant expression for N₂ + 3H₂ ⇌ 2NH₃ is ___.
 Chemistry,Chemical equilibria,review,short explanation,practice,qrp4tz8-1nz1kz8,A catalyst has ___ on the position of equilibrium.
-Chemistry,Chemical equilibria,review,short explanation,practice,qz67nc1-ihn5kd,The equilibrium constant expression for N₂O₄ ⇌ 2NO₂ is ___.
+Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q16ls0w7-1fvimil,More H₂ is added to N₂ + 3H₂ ⇌ 2NH₃ at fixed volume and temperature. What happens initially to the reaction quotient Q and to K?
 Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q19u7u5o-1vln64w,A catalyst at equilibrium ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q1q2vrp8-1yvwmhs,"For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure at constant temperature shifts equilibrium:"
+Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q1phbr90-kf0rzw,"For an exothermic forward reaction, cooling an equilibrium mixture has what effect on its forward equilibrium constant?"
+Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q1q2vrp8-1yvwmhs,"For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), decreasing volume at constant temperature shifts equilibrium:"
 Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q1uls5wf-hmvex9,"For a system at equilibrium, the forward and reverse reactions:"
 Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q1vua8sw-1cms23q,"For an exothermic forward reaction, increasing temperature shifts equilibrium ___."
+Chemistry,Chemical equilibria,unverified,independent review pending,lesson,q1yca37k-h823ey,A sealed tube containing colourless N₂O₄ and brown NO₂ darkens on warming. What does this imply about N₂O₄(g) ⇌ 2NO₂(g) at the new equilibrium?
 Chemistry,Chemical equilibria,unverified,independent review pending,lesson,qeaziwr-1h6zbfx,"For an exothermic forward reaction at equilibrium, increasing temperature shifts the equilibrium:"
+Chemistry,Chemical equilibria,unverified,independent review pending,lesson,qnayq78-1bxlcbu,Argon is added to an ideal gas equilibrium at constant temperature and volume. What happens to the equilibrium position?
 Chemistry,Chemical equilibria,unverified,independent review pending,lesson,qztam06-1m2d5qm,"At dynamic equilibrium, the forward and reverse reaction rates are ___."
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,q11oz2t1-1urnf6p,"At equilibrium, ___."
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q14stmwz-hlocnr,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the pressure is increased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q14usvb6-18x3x18,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the pressure is increased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q15zg620-13pkfxw,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when a catalyst is added?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1893p3g-8xhck6,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q14stmwz-hlocnr,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q14usvb6-18x3x18,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q15zg620-13pkfxw,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q16ls0w7-1fvimil,More H₂ is added to N₂ + 3H₂ ⇌ 2NH₃ at fixed volume and temperature. What happens initially to the reaction quotient Q and to K?
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1893p3g-8xhck6,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is raised?"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,q19u7u5o-1vln64w,A catalyst at equilibrium ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q19zbcmv-z7nlqv,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is lowered?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1ah7w35-1nbonan,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is raised?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1aigry0-wy34wg,"In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, the equilibrium is shifted to the right by ___."
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1bpefo1-raz1g5,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is raised?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1i8hggb-1e525j,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the pressure is decreased?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q19zbcmv-z7nlqv,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1ah7w35-1nbonan,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1aigry0-wy34wg,"In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, with both solids present and temperature fixed, the equilibrium is shifted to the right by ___."
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1bpefo1-raz1g5,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1i8hggb-1e525j,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1kauv3j-17os9qd,"For N₂O₄(g) ⇌ 2NO₂(g), the forward reaction is endothermic. Raising the temperature will ___."
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1oizrmu-11s9h8s,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the pressure is increased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1q2vrp8-1yvwmhs,"For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure at constant temperature shifts equilibrium:"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1q788ty-1r2o83s,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the pressure is decreased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1q8txbf-z0wj9f,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is raised?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1rul116-1cmhhr4,The equilibrium constant expression for H₂ + I₂ ⇌ 2HI is ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1s4rpen-13qvtj9,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is lowered?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1s7hiv2-ia4kqi,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when a catalyst is added?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1tpvvjn-sg2pm9,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the pressure is decreased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1uads9i-1ksycky,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the pressure is decreased?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1oizrmu-11s9h8s,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1phbr90-kf0rzw,"For an exothermic forward reaction, cooling an equilibrium mixture has what effect on its forward equilibrium constant?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1q2vrp8-1yvwmhs,"For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), decreasing volume at constant temperature shifts equilibrium:"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1q788ty-1r2o83s,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1q8txbf-z0wj9f,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1rul116-1cmhhr4,The concentration expression Kc for the gas equilibrium H₂ + I₂ ⇌ 2HI is ___.
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1s4rpen-13qvtj9,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1s7hiv2-ia4kqi,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1tpvvjn-sg2pm9,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1uads9i-1ksycky,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1uls5wf-hmvex9,"For a system at equilibrium, the forward and reverse reactions:"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1utkt2i-138hu8k,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the pressure is increased?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1utkt2i-138hu8k,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1vua8sw-1cms23q,"For an exothermic forward reaction, increasing temperature shifts equilibrium ___."
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1y03lzw-j6ovyu,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when a catalyst is added?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1yedmxg-1xok47e,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is lowered?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q2886xq-sol4mc,Increasing the concentration of a reactant in an equilibrium mixture will ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q2srnib-1ah0hlz,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q5g9nw-1tln19g,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the pressure is decreased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q68z4sc-1e923oc,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is lowered?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,q6ip29o-1nuphf0,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when a catalyst is added?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qam7y8a-1cxhxrm,The equilibrium constant expression for 2SO₂ + O₂ ⇌ 2SO₃ is ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qc2ggp6-1ungbam,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the pressure is increased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qcbodl5-5z9zeh,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when a catalyst is added?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qe4g6q9-c2md61,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1y03lzw-j6ovyu,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1yca37k-h823ey,A sealed tube containing colourless N₂O₄ and brown NO₂ darkens on warming. What does this imply about N₂O₄(g) ⇌ 2NO₂(g) at the new equilibrium?
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q1yedmxg-1xok47e,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q2886xq-sol4mc,"In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___."
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q2srnib-1ah0hlz,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q5g9nw-1tln19g,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q68z4sc-1e923oc,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,q6ip29o-1nuphf0,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qam7y8a-1cxhxrm,The concentration expression Kc for the gas equilibrium 2SO₂ + O₂ ⇌ 2SO₃ is ___.
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qc2ggp6-1ungbam,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qcbodl5-5z9zeh,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qe4g6q9-c2md61,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is lowered?"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,qeaziwr-1h6zbfx,"For an exothermic forward reaction at equilibrium, increasing temperature shifts the equilibrium:"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,qi6aeaj-1auivd5,The value of the equilibrium constant changes with ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qi6c0fo-9u2tvm,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the pressure is increased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qikl8ra-1dec28s,The equilibrium constant expression for N₂ + 3H₂ ⇌ 2NH₃ is ___.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qjltbii-n16wkq,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the pressure is decreased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qlpeltp-flj3v1,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qnyxfgb-1vg7wqp,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the pressure is increased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qp1emlq-1lyhf16,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the pressure is decreased?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qqvr5cx-1cr37xr,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qi6c0fo-9u2tvm,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qikl8ra-1dec28s,The concentration expression Kc for the gas equilibrium N₂ + 3H₂ ⇌ 2NH₃ is ___.
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qjltbii-n16wkq,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qlpeltp-flj3v1,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qnayq78-1bxlcbu,Argon is added to an ideal gas equilibrium at constant temperature and volume. What happens to the equilibrium position?
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qnyxfgb-1vg7wqp,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qp1emlq-1lyhf16,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qqvr5cx-1cr37xr,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when a catalyst is added?"
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,qrp4tz8-1nz1kz8,A catalyst has ___ on the position of equilibrium.
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qua51gk-1y8vu4g,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is raised?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,quy6pvj-jgsgvz,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is lowered?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qw51ip5-160gbst,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is raised?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qyi3t5w-zyovb8,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when a catalyst is added?"
-Chemistry,Chemical equilibria,unverified,independent review pending,practice,qz67nc1-ihn5kd,The equilibrium constant expression for N₂O₄ ⇌ 2NO₂ is ___.
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qua51gk-1y8vu4g,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,quy6pvj-jgsgvz,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is lowered?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qw51ip5-160gbst,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is raised?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qyi3t5w-zyovb8,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when a catalyst is added?"
+Chemistry,Chemical equilibria,unverified,independent review pending,practice,qz67nc1-ihn5kd,The concentration expression Kc for the gas equilibrium N₂O₄ ⇌ 2NO₂ is ___.
 Chemistry,Chemical equilibria,unverified,independent review pending,practice,qztam06-1m2d5qm,"At dynamic equilibrium, the forward and reverse reaction rates are ___."
 Chemistry,Chemistry and industry,unverified,independent review pending,lesson,q17ye66s-1wdoe2g,Which process still qualifies as biotechnology when no intact cells are present?
 Chemistry,Chemistry and industry,unverified,independent review pending,lesson,q1dxnuki-1adspqe,Which chain correctly connects a chemical product to a practical need?
@@ -5347,62 +5349,29 @@ Mathematics,Permutation and combination,review,short explanation,lesson,q1t6xs4v
 Mathematics,Permutation and combination,review,short explanation,lesson,q1xxg9ll-1yl2xex,How many ordered selections of two different objects can be made from seven?
 Mathematics,Permutation and combination,review,short explanation,lesson,qd5w3wu-1mf736e,How many ways can 4 books be arranged on a shelf?
 Mathematics,Permutation and combination,review,short explanation,lesson,qqmm484-1piei7k,How many committees of three can be selected from ten people?
-Mathematics,Permutation and combination,review,short explanation,lesson,qxp7srw-16bcghu,Arrangements of the letters of LEVEL.
-Mathematics,Permutation and combination,review,short explanation,practice,q10pn7mj-diwzpr,Find 6C4.
-Mathematics,Permutation and combination,review,short explanation,practice,q10ymgr1-ql14kd,In how many ways can 7 different books be arranged on a shelf?
-Mathematics,Permutation and combination,review,short explanation,practice,q12ehfln-1ftxxm7,Find 6P2.
-Mathematics,Permutation and combination,review,short explanation,practice,q13yrkq6-10o93p0,How many 2-digit numbers can be formed from 6 different non-zero digits if no digit is repeated?
-Mathematics,Permutation and combination,review,short explanation,practice,q1479u7f-yw5x43,12 people shake hands once with each other. How many handshakes occur?
-Mathematics,Permutation and combination,review,short explanation,practice,q14kqvz6-1p1hke8,Find 10C2.
-Mathematics,Permutation and combination,review,short explanation,practice,q15p4cfw-1n9uf0i,How many 3-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?
 Mathematics,Permutation and combination,review,short explanation,practice,q1ayzccu-1hkqpz0,In how many ways can 3 prefects be chosen from 7 candidates?
-Mathematics,Permutation and combination,review,short explanation,practice,q1i3deuq-zsm43a,10 people shake hands once with each other. How many handshakes occur?
-Mathematics,Permutation and combination,review,short explanation,practice,q1ic4jxn-bhdqod,In how many ways can 4 different books be arranged on a shelf?
-Mathematics,Permutation and combination,review,short explanation,practice,q1j3n4tl-sibw71,Find 5C4.
-Mathematics,Permutation and combination,review,short explanation,practice,q1kfsv63-1s46q9j,How many 3-digit numbers can be formed from 7 different non-zero digits if no digit is repeated?
-Mathematics,Permutation and combination,review,short explanation,practice,q1knx67c-1e0fc48,Find 11C3.
 Mathematics,Permutation and combination,review,short explanation,practice,q1ow2jrb-z7da5n,In how many ways can 6 distinct people sit around a round table?
-Mathematics,Permutation and combination,review,short explanation,practice,q1p3jli-353foa,How many 2-digit numbers can be formed from 9 different non-zero digits if no digit is repeated?
 Mathematics,Permutation and combination,review,short explanation,practice,q1pdjf53-1p5jcf5,Find 6C2.
-Mathematics,Permutation and combination,review,short explanation,practice,q1qhwu1u-6hr9ks,Find 10C3.
-Mathematics,Permutation and combination,review,short explanation,practice,q1qt0q2-14ja9po,Find 5P3.
 Mathematics,Permutation and combination,review,short explanation,practice,q1t6xs4v-417mql,Five people sit around a round table. In how many arrangements can they sit?
-Mathematics,Permutation and combination,review,short explanation,practice,q1u2mh7z-17lbbgf,How many 3-digit numbers can be formed from 9 different non-zero digits if no digit is repeated?
-Mathematics,Permutation and combination,review,short explanation,practice,q1vefdb5-1nkcd2p,How many 2-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?
 Mathematics,Permutation and combination,review,short explanation,practice,q1xxg9ll-1yl2xex,How many ordered selections of two different objects can be made from seven?
-Mathematics,Permutation and combination,review,short explanation,practice,q3wsbnu-1i25of4,In how many ways can 6 different books be arranged on a shelf?
-Mathematics,Permutation and combination,review,short explanation,practice,q4cw4gj-1sjticv,In how many ways can 3 different books be arranged on a shelf?
-Mathematics,Permutation and combination,review,short explanation,practice,q4gnzuj-h23ci1,Find 10P3.
-Mathematics,Permutation and combination,review,short explanation,practice,q8qfu31-12k0nv7,Find 8C4.
-Mathematics,Permutation and combination,review,short explanation,practice,q9fw256-1ubmp8i,Find 10P2.
-Mathematics,Permutation and combination,review,short explanation,practice,qaxqto5-1mk8hr3,How many 3-digit numbers can be formed from 8 different non-zero digits if no digit is repeated?
 Mathematics,Permutation and combination,review,short explanation,practice,qd5w3wu-1mf736e,How many ways can 4 books be arranged on a shelf?
-Mathematics,Permutation and combination,review,short explanation,practice,qd9avaf-b18kij,7 people shake hands once with each other. How many handshakes occur?
-Mathematics,Permutation and combination,review,short explanation,practice,qddys1c-12dgbau,Find 7C2.
-Mathematics,Permutation and combination,review,short explanation,practice,qgq9hdh-f94khp,How many 2-digit numbers can be formed from 4 different non-zero digits if no digit is repeated?
-Mathematics,Permutation and combination,review,short explanation,practice,qm3fcue-sz1z6,Find 7P2.
-Mathematics,Permutation and combination,review,short explanation,practice,qn1lcmq-1b58kks,Find 7P3.
-Mathematics,Permutation and combination,review,short explanation,practice,qo5j7qe-genyo0,Find 6C3.
 Mathematics,Permutation and combination,review,short explanation,practice,qqmm484-1piei7k,How many committees of three can be selected from ten people?
-Mathematics,Permutation and combination,review,short explanation,practice,qrb235t-zfohax,6 people shake hands once with each other. How many handshakes occur?
-Mathematics,Permutation and combination,review,short explanation,practice,qs0v2xu-lpbgrw,11 people shake hands once with each other. How many handshakes occur?
-Mathematics,Permutation and combination,review,short explanation,practice,qshmkcg-1htsj58,Find 7C4.
-Mathematics,Permutation and combination,review,short explanation,practice,qsqbf80-wxqrpo,Find 8P2.
-Mathematics,Permutation and combination,review,short explanation,practice,quwubfz-1pycjfj,In how many ways can 8 different books be arranged on a shelf?
-Mathematics,Permutation and combination,review,short explanation,practice,qvuprdw-ie8jiw,Find 8C2.
-Mathematics,Permutation and combination,review,short explanation,practice,qxp7srw-16bcghu,Arrangements of the letters of LEVEL.
 Mathematics,Permutation and combination,review,similar stem and key x2,practice,q13j14cm-1sowifq,In how many ways can 5 people sit round a circular table?
 Mathematics,Permutation and combination,review,similar stem and key x2,practice,qqy6xaa-h0za5i,In how many ways can 5 people sit round a circular table?
+Mathematics,Permutation and combination,unverified,independent review pending,lesson,q17xmtmb-raqbp5,A team of three is chosen from five pupils. One member is then named captain. How many outcomes are possible?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,q1dv7pqs-t0hp8i,Six people sit around a round table. In how many arrangements can two specified people sit together?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,q1ow2jrb-z7da5n,In how many ways can 6 distinct people sit around a round table?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,q1pdjf53-1p5jcf5,Find 6C2.
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,q1t6xs4v-417mql,Five people sit around a round table. In how many arrangements can they sit?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,q1xxg9ll-1yl2xex,How many ordered selections of two different objects can be made from seven?
+Mathematics,Permutation and combination,unverified,independent review pending,lesson,q73kt3u-29otd0,"How many three-digit even numbers use distinct digits from 0, 1, 2 and 3?"
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,q9k3h7e-iqxmuc,Seven people sit around a round table. How many arrangements have two specified people NOT together?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,qd5w3wu-1mf736e,How many ways can 4 books be arranged on a shelf?
+Mathematics,Permutation and combination,unverified,independent review pending,lesson,qiuc8y8-13a0mum,Four distinct people sit at a circular table. Rotations count as identical. How many arrangements put Ada opposite Bisi?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,qlhgjsz-1nu8wn1,How many distinct arrangements can be made from the letters of LEVEL?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,qqmm484-1piei7k,How many committees of three can be selected from ten people?
 Mathematics,Permutation and combination,unverified,independent review pending,lesson,qxp7srw-16bcghu,Arrangements of the letters of LEVEL.
+Mathematics,Permutation and combination,unverified,independent review pending,lesson,qy5fzkk-17cmoh6,How many distinct arrangements of MAMA have the two Ms together?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q10pn7mj-diwzpr,Find 6C4.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q10ymgr1-ql14kd,In how many ways can 7 different books be arranged on a shelf?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q118nxa1-1fu5for,A committee of 6 is chosen from 7 men and 6 women. How many committees have 3 men and 3 women?
@@ -5413,6 +5382,7 @@ Mathematics,Permutation and combination,unverified,independent review pending,pr
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q1479u7f-yw5x43,12 people shake hands once with each other. How many handshakes occur?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q14kqvz6-1p1hke8,Find 10C2.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q15p4cfw-1n9uf0i,How many 3-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?
+Mathematics,Permutation and combination,unverified,independent review pending,practice,q17xmtmb-raqbp5,A team of three is chosen from five pupils. One member is then named captain. How many outcomes are possible?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q197e243-1b7jbwv,A committee of 2 is chosen from 7 men and 6 women. How many committees have 1 man and 1 woman?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q19cznfv-1be3m47,A committee of 3 is chosen from 5 men and 6 women. How many committees have 1 man and 2 women?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q1ayzccu-1hkqpz0,In how many ways can 3 prefects be chosen from 7 candidates?
@@ -5443,6 +5413,7 @@ Mathematics,Permutation and combination,unverified,independent review pending,pr
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q4gnzuj-h23ci1,Find 10P3.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q5q9xad-1yao3g1,A committee of 3 is chosen from 6 men and 4 women. How many committees have 2 men and 1 woman?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q6gu3ix-dcfmmv,A committee of 4 is chosen from 7 men and 4 women. How many committees have 1 man and 3 women?
+Mathematics,Permutation and combination,unverified,independent review pending,practice,q73kt3u-29otd0,"How many three-digit even numbers use distinct digits from 0, 1, 2 and 3?"
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q8qfu31-12k0nv7,Find 8C4.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q9fw256-1ubmp8i,Find 10P2.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,q9k3h7e-iqxmuc,Seven people sit around a round table. How many arrangements have two specified people NOT together?
@@ -5453,6 +5424,7 @@ Mathematics,Permutation and combination,unverified,independent review pending,pr
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qddys1c-12dgbau,Find 7C2.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qg2myoi-xvsg5o,In how many ways can 9 people sit round a circular table?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qgq9hdh-f94khp,How many 2-digit numbers can be formed from 4 different non-zero digits if no digit is repeated?
+Mathematics,Permutation and combination,unverified,independent review pending,practice,qiuc8y8-13a0mum,Four distinct people sit at a circular table. Rotations count as identical. How many arrangements put Ada opposite Bisi?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qkfdp0g-mcsgx8,In how many ways can the letters of the word SUCCESS be arranged?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,ql9v06u-4mpgpi,In how many ways can 4 people sit round a circular table?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qlhgjsz-1nu8wn1,How many distinct arrangements can be made from the letters of LEVEL?
@@ -5475,6 +5447,7 @@ Mathematics,Permutation and combination,unverified,independent review pending,pr
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qvuprdw-ie8jiw,Find 8C2.
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qwbfegg-1yx2368,A committee of 2 is chosen from 5 men and 4 women. How many committees have 1 man and 1 woman?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qxp7srw-16bcghu,Arrangements of the letters of LEVEL.
+Mathematics,Permutation and combination,unverified,independent review pending,practice,qy5fzkk-17cmoh6,How many distinct arrangements of MAMA have the two Ms together?
 Mathematics,Permutation and combination,unverified,independent review pending,practice,qynnpqp-h6haad,In how many ways can the letters of the word ADDRESS be arranged?
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,repeated numerical template x8,practice,q17hif98-isgfl8,Evaluate 10² − 1² using a² − b² = (a − b)(a + b).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",review,repeated numerical template x8,practice,q19fdl4m-1uagt1c,Evaluate 5² − 4² using a² − b² = (a − b)(a + b).
@@ -5684,51 +5657,25 @@ Mathematics,Probability,review,short explanation,lesson,qgxa12z-9cmejv,A fair di
 Mathematics,Probability,review,short explanation,lesson,qij40te-1f23rao,"Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B)."
 Mathematics,Probability,review,short explanation,lesson,ql895zp-2t23xx,A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?
 Mathematics,Probability,review,short explanation,lesson,qy6vzxb-1pnn1cz,A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___
-Mathematics,Probability,review,short explanation,practice,q10srm3f-18qpzpv,"The probability that Ada passes is 1/3 and that Bola passes is 3/7. If the events are independent, find the probability that both pass."
 Mathematics,Probability,review,short explanation,practice,q13k3nt8-16ehovk,Two fair dice are thrown. Find the probability that the sum is 7.
-Mathematics,Probability,review,short explanation,practice,q149uznc-1ueo5oa,"The probability that Ada passes is 3/5 and that Bola passes is 2/5. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,q15foy75-18jkuuh,A bag has 4 red and 3 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q15yiibk-oenny8,A bag has 7 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q16213jv-1kwv6ij,A card is drawn from a pack of 52. Find the probability of getting a red card.
-Mathematics,Probability,review,short explanation,practice,q17x8aku-4elazo,"The probability that Ada passes is 3/5 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,q1aiqvul-14sgxg1,A bag has 3 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q1caji31-1naypb9,A bag has 5 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q1jxreot-1balq9z,"The probability that Ada passes is 1/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,q1k4bf7o-xegwlo,A bag has 6 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q1po62zh-l9ut4z,"The probability that Ada passes is 2/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,q1ppk1f1-1gkw9pf,"A card is drawn from a pack of 52. Find the probability of getting a picture card (J, Q or K)."
-Mathematics,Probability,review,short explanation,practice,q1s18upl-17xh1zp,"The probability that Ada passes is 1/4 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
 Mathematics,Probability,review,short explanation,practice,q3a2isc-r0ji7m,"If P(A)=0.27, find the probability that A does not occur."
 Mathematics,Probability,review,short explanation,practice,q3r1xwk-1gwxgyc,"P(A)=0.6, P(B)=0.5 and P(A∩B)=0.2. Find P(A or B)."
-Mathematics,Probability,review,short explanation,practice,q3t8j7j-gd6kyz,A bag has 5 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,review,short explanation,practice,q4kizut-c3bu6n,"P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___"
-Mathematics,Probability,review,short explanation,practice,q7x99m0-17rh7pc,A bag has 7 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q8chj4x-13cztt9,A bag has 5 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,q8jywvr-exgr6j,"The probability that Ada passes is 1/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,qapgm64-1sdq88o,A bag has 4 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,qc439nn-1aadasn,A card is drawn from a pack of 52. Find the probability of getting a heart.
 Mathematics,Probability,review,short explanation,practice,qgxa12z-9cmejv,A fair die is thrown. P(a number greater than 4) = ___
 Mathematics,Probability,review,short explanation,practice,qij40te-1f23rao,"Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B)."
-Mathematics,Probability,review,short explanation,practice,qj5ajtj-9ddi7p,"The probability that Ada passes is 3/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,qjzpqr3-w096zv,"The probability that Ada passes is 2/5 and that Bola passes is 3/7. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,ql82dm7-4ql3wp,"The probability that Ada passes is 2/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
 Mathematics,Probability,review,short explanation,practice,ql895zp-2t23xx,A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?
-Mathematics,Probability,review,short explanation,practice,qmthdtb-m0wxc7,A card is drawn from a pack of 52. Find the probability of getting a king.
-Mathematics,Probability,review,short explanation,practice,qpg7tz9-1yn45sf,"The probability that Ada passes is 1/4 and that Bola passes is 3/7. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,qr8bkdv-kxoq4p,A bag has 4 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,qrnxwlp-8wf1e9,A bag has 3 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,qtng5c5-12hhqjh,"The probability that Ada passes is 2/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,qtxfcc6-19hgzv2,A bag has 6 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,review,short explanation,practice,quf9yem-xq4uco,"The probability that Ada passes is 1/4 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
-Mathematics,Probability,review,short explanation,practice,qxfcctt-1cb8ud,A card is drawn from a pack of 52. Find the probability of getting an ace.
 Mathematics,Probability,review,short explanation,practice,qy6vzxb-1pnn1cz,A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___
+Mathematics,Probability,unverified,independent review pending,lesson,q1syf4wk-dv8yd2,A bag contains three red and two green counters. Two are drawn randomly without replacement. What is the probability of one of each colour?
 Mathematics,Probability,unverified,independent review pending,lesson,q3a2isc-r0ji7m,"If P(A)=0.27, find the probability that A does not occur."
 Mathematics,Probability,unverified,independent review pending,lesson,q3r1xwk-1gwxgyc,"P(A)=0.6, P(B)=0.5 and P(A∩B)=0.2. Find P(A or B)."
 Mathematics,Probability,unverified,independent review pending,lesson,q4kizut-c3bu6n,"P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___"
+Mathematics,Probability,unverified,independent review pending,lesson,q86ili5-qvwcn5,A and B are mutually exclusive and each has positive probability. Why are they not independent?
 Mathematics,Probability,unverified,independent review pending,lesson,q9hv9nh-29bye3,A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.
 Mathematics,Probability,unverified,independent review pending,lesson,qgxa12z-9cmejv,A fair die is thrown. P(a number greater than 4) = ___
 Mathematics,Probability,unverified,independent review pending,lesson,qij40te-1f23rao,"Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B)."
 Mathematics,Probability,unverified,independent review pending,lesson,ql895zp-2t23xx,A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?
+Mathematics,Probability,unverified,independent review pending,lesson,qtfi2s5-4g8di1,In 80 trials a spinner lands on green 18 times. It lands on green 12 more times in 20 further trials. Estimate P(green) using all trials.
+Mathematics,Probability,unverified,independent review pending,lesson,qxan6km-e366lg,"Of 40 pupils, 24 play football, 18 play tennis and 9 play both. Find the probability that a randomly selected pupil plays neither."
 Mathematics,Probability,unverified,independent review pending,lesson,qy6vzxb-1pnn1cz,A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___
 Mathematics,Probability,unverified,independent review pending,practice,q10cz5mz-c51s33,"A box has 1 white, 3 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black."
 Mathematics,Probability,unverified,independent review pending,practice,q10fktrr-pjz589,Two fair dice are thrown. Find the probability that the sum is 8.
@@ -5737,7 +5684,7 @@ Mathematics,Probability,unverified,independent review pending,practice,q13k3nt8-
 Mathematics,Probability,unverified,independent review pending,practice,q149uznc-1ueo5oa,"The probability that Ada passes is 3/5 and that Bola passes is 2/5. If the events are independent, find the probability that both pass."
 Mathematics,Probability,unverified,independent review pending,practice,q15foy75-18jkuuh,A bag has 4 red and 3 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,q15yiibk-oenny8,A bag has 7 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
-Mathematics,Probability,unverified,independent review pending,practice,q16213jv-1kwv6ij,A card is drawn from a pack of 52. Find the probability of getting a red card.
+Mathematics,Probability,unverified,independent review pending,practice,q16213jv-1kwv6ij,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a red card.
 Mathematics,Probability,unverified,independent review pending,practice,q17dfucm-9m0bni,Two fair dice are thrown. Find the probability that the sum is 3.
 Mathematics,Probability,unverified,independent review pending,practice,q17dw19n-1x6mugh,A fair die is thrown once. Find the probability of getting a number less than 3.
 Mathematics,Probability,unverified,independent review pending,practice,q17x8aku-4elazo,"The probability that Ada passes is 3/5 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
@@ -5753,8 +5700,9 @@ Mathematics,Probability,unverified,independent review pending,practice,q1f4s534-
 Mathematics,Probability,unverified,independent review pending,practice,q1jxreot-1balq9z,"The probability that Ada passes is 1/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
 Mathematics,Probability,unverified,independent review pending,practice,q1k4bf7o-xegwlo,A bag has 6 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,q1po62zh-l9ut4z,"The probability that Ada passes is 2/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
-Mathematics,Probability,unverified,independent review pending,practice,q1ppk1f1-1gkw9pf,"A card is drawn from a pack of 52. Find the probability of getting a picture card (J, Q or K)."
+Mathematics,Probability,unverified,independent review pending,practice,q1ppk1f1-1gkw9pf,"A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a picture card (J, Q or K)."
 Mathematics,Probability,unverified,independent review pending,practice,q1s18upl-17xh1zp,"The probability that Ada passes is 1/4 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
+Mathematics,Probability,unverified,independent review pending,practice,q1syf4wk-dv8yd2,A bag contains three red and two green counters. Two are drawn randomly without replacement. What is the probability of one of each colour?
 Mathematics,Probability,unverified,independent review pending,practice,q1v0uejd-1iheo1j,Two fair dice are thrown. Find the probability that the sum is 6.
 Mathematics,Probability,unverified,independent review pending,practice,q1vjnvl9-1mg5i4v,Two fair dice are thrown. Find the probability that the sum is 5.
 Mathematics,Probability,unverified,independent review pending,practice,q1w1980d-1ay1yjx,"A box has 2 white, 3 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black."
@@ -5764,6 +5712,7 @@ Mathematics,Probability,unverified,independent review pending,practice,q3r1xwk-1
 Mathematics,Probability,unverified,independent review pending,practice,q3t8j7j-gd6kyz,A bag has 5 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,q4kizut-c3bu6n,"P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___"
 Mathematics,Probability,unverified,independent review pending,practice,q7x99m0-17rh7pc,A bag has 7 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
+Mathematics,Probability,unverified,independent review pending,practice,q86ili5-qvwcn5,A and B are mutually exclusive and each has positive probability. Why are they not independent?
 Mathematics,Probability,unverified,independent review pending,practice,q8chj4x-13cztt9,A bag has 5 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,q8jywvr-exgr6j,"The probability that Ada passes is 1/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
 Mathematics,Probability,unverified,independent review pending,practice,q8lxx2q-73yvhw,"A box has 2 white, 4 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black."
@@ -5773,7 +5722,7 @@ Mathematics,Probability,unverified,independent review pending,practice,qam8a54-j
 Mathematics,Probability,unverified,independent review pending,practice,qapgdzx-9nfpzh,"The probability that Ada passes is 3/5 and that Bola passes is 2/3, independently. Find the probability that exactly one of them passes."
 Mathematics,Probability,unverified,independent review pending,practice,qapgm64-1sdq88o,A bag has 4 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,qb6ps02-1ewjz56,A fair coin is tossed 4 times. Find the probability of getting at least one head.
-Mathematics,Probability,unverified,independent review pending,practice,qc439nn-1aadasn,A card is drawn from a pack of 52. Find the probability of getting a heart.
+Mathematics,Probability,unverified,independent review pending,practice,qc439nn-1aadasn,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a heart.
 Mathematics,Probability,unverified,independent review pending,practice,qdz8hur-7ceej1,A fair die is thrown once. Find the probability of getting a number greater than 4.
 Mathematics,Probability,unverified,independent review pending,practice,qeoqhxw-15fe7cw,A fair coin is tossed 2 times. Find the probability of getting at least one head.
 Mathematics,Probability,unverified,independent review pending,practice,qfl1ymg-rp4xz2,"A box has 2 white, 2 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black."
@@ -5788,17 +5737,19 @@ Mathematics,Probability,unverified,independent review pending,practice,qknzloy-1
 Mathematics,Probability,unverified,independent review pending,practice,ql82dm7-4ql3wp,"The probability that Ada passes is 2/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
 Mathematics,Probability,unverified,independent review pending,practice,ql895zp-2t23xx,A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?
 Mathematics,Probability,unverified,independent review pending,practice,qlxxt4m-b6h8jg,"A box has 1 white, 5 black and 3 green balls. One ball is picked at random. Find the probability that it is white or black."
-Mathematics,Probability,unverified,independent review pending,practice,qmthdtb-m0wxc7,A card is drawn from a pack of 52. Find the probability of getting a king.
+Mathematics,Probability,unverified,independent review pending,practice,qmthdtb-m0wxc7,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a king.
 Mathematics,Probability,unverified,independent review pending,practice,qpg7tz9-1yn45sf,"The probability that Ada passes is 1/4 and that Bola passes is 3/7. If the events are independent, find the probability that both pass."
 Mathematics,Probability,unverified,independent review pending,practice,qr8bkdv-kxoq4p,A bag has 4 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,qrj2fv5-hv8bff,"A box has 2 white, 5 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black."
 Mathematics,Probability,unverified,independent review pending,practice,qrnxwlp-8wf1e9,A bag has 3 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,qsnd7ft-vj6umb,Two fair dice are thrown. Find the probability that the sum is 9.
+Mathematics,Probability,unverified,independent review pending,practice,qtfi2s5-4g8di1,In 80 trials a spinner lands on green 18 times. It lands on green 12 more times in 20 further trials. Estimate P(green) using all trials.
 Mathematics,Probability,unverified,independent review pending,practice,qtng5c5-12hhqjh,"The probability that Ada passes is 2/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass."
 Mathematics,Probability,unverified,independent review pending,practice,qtvr456-4ilcba,"A box has 1 white, 5 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black."
 Mathematics,Probability,unverified,independent review pending,practice,qtxfcc6-19hgzv2,A bag has 6 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.
 Mathematics,Probability,unverified,independent review pending,practice,quf9yem-xq4uco,"The probability that Ada passes is 1/4 and that Bola passes is 1/2. If the events are independent, find the probability that both pass."
-Mathematics,Probability,unverified,independent review pending,practice,qxfcctt-1cb8ud,A card is drawn from a pack of 52. Find the probability of getting an ace.
+Mathematics,Probability,unverified,independent review pending,practice,qxan6km-e366lg,"Of 40 pupils, 24 play football, 18 play tennis and 9 play both. Find the probability that a randomly selected pupil plays neither."
+Mathematics,Probability,unverified,independent review pending,practice,qxfcctt-1cb8ud,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting an ace.
 Mathematics,Probability,unverified,independent review pending,practice,qy6vzxb-1pnn1cz,A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___
 Mathematics,Probability,unverified,independent review pending,practice,qyz2te-1caarsq,P(A) = 1/4 and P(B) = 1/3 for mutually exclusive events. Find P(A or B).
 Mathematics,Progression (A.P. and G.P.),review,repeated numerical template x12,practice,q14qoyb3-z8qmdr,"Find the sum of the first 12 terms of the A.P. 9, 10, 11, …"
@@ -9152,17 +9103,26 @@ Physics,Heat transfer,review,short explanation,practice,qtkgykb-12smd09,Heat fro
 Physics,Heat transfer,review,similar stem and key x2,practice,q1vtu0ag-13u2hc0,Heat from the Sun reaches the Earth by ___.
 Physics,Heat transfer,review,similar stem and key x2,practice,qtkgykb-12smd09,Heat from the Sun reaches Earth by ___.
 Physics,Heat transfer,unverified,independent review pending,lesson,q11c5ad3-1nmnsrp,Which mode of heat transfer can occur through a vacuum?
+Physics,Heat transfer,unverified,independent review pending,lesson,q13v7spp-1boo6bd,"On a sunny afternoon, air over the coast rises as land warms rapidly. Which way does the replacement air flow near the surface?"
+Physics,Heat transfer,unverified,independent review pending,lesson,q17iodj9-1k1nb2r,"Along a rod, temperature falls from 90°C at x = 0 to 30°C at x = 0.20 m. Find the signed mean temperature gradient in the positive x direction."
 Physics,Heat transfer,unverified,independent review pending,lesson,q1hd8qy0-8wm39g,The silvered walls of a vacuum flask reduce ___.
 Physics,Heat transfer,unverified,independent review pending,lesson,q1mvbvz3-36w9ep,Why is a cooking-pot handle commonly made from wood or heat-resistant plastic?
+Physics,Heat transfer,unverified,independent review pending,lesson,q1r2k807-1em7xj1,In a four-stroke petrol engine which stroke normally delivers useful work from the expanding hot gases?
+Physics,Heat transfer,unverified,independent review pending,lesson,q1t0mrtr-zrv76r,Heat crosses a 4 cm slab steadily at 200 W/m² for a 10 K temperature difference. Determine its thermal conductivity.
+Physics,Heat transfer,unverified,independent review pending,lesson,qbpk5jx-pad5sd,Two identical metal cans contain equal masses of hot water at the same temperature. Only their outer finishes differ. Which comparison best tests emission?
 Physics,Heat transfer,unverified,independent review pending,lesson,qfy0i1n-kemii7,"A wall has area 10 m², thickness 0.2 m and thermal conductivity 0.5 W m⁻¹ K⁻¹. If the temperature difference is 20 K, the steady heat flow rate is ___."
 Physics,Heat transfer,unverified,independent review pending,lesson,qitzzjs-mj8wf6,Two slabs have the same material and thickness. Slab X has twice the cross-sectional area of slab Y and the same temperature difference. Compare their conduction rates.
 Physics,Heat transfer,unverified,independent review pending,lesson,qkgtfw6-1bu14by,Heat transfer through a vacuum flask's vacuum space is reduced mainly by limiting ___.
+Physics,Heat transfer,unverified,independent review pending,lesson,qqxq2j3-lu6yn3,A panel of area 0.25 m² transfers 120 J in 4 s. Find its mean heat flux magnitude.
+Physics,Heat transfer,unverified,independent review pending,lesson,qslye3z-l63ggt,Why can a chemical rocket operate in a vacuum while an ordinary turbojet cannot?
 Physics,Heat transfer,unverified,independent review pending,lesson,qtkgykb-12smd09,Heat from the Sun reaches Earth by ___.
 Physics,Heat transfer,unverified,independent review pending,practice,q10khlb4-1czlt0i,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q11c5ad3-1nmnsrp,Which mode of heat transfer can occur through a vacuum?
 Physics,Heat transfer,unverified,independent review pending,practice,q12zkqek-1pvyurk,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q13dijcj-50cio5,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 50 K."
+Physics,Heat transfer,unverified,independent review pending,practice,q13v7spp-1boo6bd,"On a sunny afternoon, air over the coast rises as land warms rapidly. Which way does the replacement air flow near the surface?"
 Physics,Heat transfer,unverified,independent review pending,practice,q1598jq3-1ty4ho5,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 10 K."
+Physics,Heat transfer,unverified,independent review pending,practice,q17iodj9-1k1nb2r,"Along a rod, temperature falls from 90°C at x = 0 to 30°C at x = 0.20 m. Find the signed mean temperature gradient in the positive x direction."
 Physics,Heat transfer,unverified,independent review pending,practice,q180pazp-wskw97,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q19kvest-10skf7b,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q19lg45u-2nbl2u,"In a vacuum flask, the silvered walls reduce heat loss by ___."
@@ -9182,8 +9142,10 @@ Physics,Heat transfer,unverified,independent review pending,practice,q1ovcqe2-1y
 Physics,Heat transfer,unverified,independent review pending,practice,q1py4zjj-st247x,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 1 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q1q3sz50-1uzucwe,Convection occurs in ___.
 Physics,Heat transfer,unverified,independent review pending,practice,q1q91zsq-1a1g9tu,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 20 K."
+Physics,Heat transfer,unverified,independent review pending,practice,q1r2k807-1em7xj1,In a four-stroke petrol engine which stroke normally delivers useful work from the expanding hot gases?
 Physics,Heat transfer,unverified,independent review pending,practice,q1rv7185-1m3pp3x,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 0.2 m when the temperature difference is 10 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q1sa2owr-1i7ye8x,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 20 K."
+Physics,Heat transfer,unverified,independent review pending,practice,q1t0mrtr-zrv76r,Heat crosses a 4 cm slab steadily at 200 W/m² for a 10 K temperature difference. Determine its thermal conductivity.
 Physics,Heat transfer,unverified,independent review pending,practice,q1t8j2pl-17iphk5,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q1u55qkw-1q186du,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q1ug5y7-rani77,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.5 m when the temperature difference is 100 K."
@@ -9202,12 +9164,13 @@ Physics,Heat transfer,unverified,independent review pending,practice,q3q9kap-5qc
 Physics,Heat transfer,unverified,independent review pending,practice,q6ej9xg-9lvpgo,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 1 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,q7vdase-1sru6us,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 1 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qbcq0hl-kr9qfp,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K."
+Physics,Heat transfer,unverified,independent review pending,practice,qbpk5jx-pad5sd,Two identical metal cans contain equal masses of hot water at the same temperature. Only their outer finishes differ. Which comparison best tests emission?
 Physics,Heat transfer,unverified,independent review pending,practice,qbskypz-1v7lg8h,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qc9wz2m-1297586,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qcbe064-1fg1iky,"In a vacuum flask, heat loss by radiation is reduced by ___."
 Physics,Heat transfer,unverified,independent review pending,practice,qdeoq53-1d3drkj,A land breeze blows ___.
 Physics,Heat transfer,unverified,independent review pending,practice,qe4o7an-1yifq4z,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 100 K."
-Physics,Heat transfer,unverified,independent review pending,practice,qfh5m3o-1fnz70i,Which surface is the best absorber and emitter of radiation?
+Physics,Heat transfer,unverified,independent review pending,practice,qfh5m3o-1fnz70i,"For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?"
 Physics,Heat transfer,unverified,independent review pending,practice,qfv4rgf-t5n7gv,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.05 m² and length 1 m when the temperature difference is 10 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qfw0ldh-1u44579,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qfy0i1n-kemii7,"A wall has area 10 m², thickness 0.2 m and thermal conductivity 0.5 W m⁻¹ K⁻¹. If the temperature difference is 20 K, the steady heat flow rate is ___."
@@ -9221,7 +9184,9 @@ Physics,Heat transfer,unverified,independent review pending,practice,qlam4vb-1rr
 Physics,Heat transfer,unverified,independent review pending,practice,qleccup-1frdvkh,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qn3lnzz-17zqrwr,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 1 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qpa03vf-1uuut77,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 50 K."
+Physics,Heat transfer,unverified,independent review pending,practice,qqxq2j3-lu6yn3,A panel of area 0.25 m² transfers 120 J in 4 s. Find its mean heat flux magnitude.
 Physics,Heat transfer,unverified,independent review pending,practice,qrls5wj-38jm9x,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 100 K."
+Physics,Heat transfer,unverified,independent review pending,practice,qslye3z-l63ggt,Why can a chemical rocket operate in a vacuum while an ordinary turbojet cannot?
 Physics,Heat transfer,unverified,independent review pending,practice,qt58bkn-i236ll,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 50 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qtgg9mo-1acelrk,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 100 K."
 Physics,Heat transfer,unverified,independent review pending,practice,qtkgykb-12smd09,Heat from the Sun reaches Earth by ___.

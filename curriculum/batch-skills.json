@@ -477,5 +477,59 @@
   "C17-O29": [
     "13:classify amines by nitrogen substitution",
     "13:explain basicity"
+  ],
+  "M22-O01": [
+    "02:count ordered selections",
+    "02:choose unordered groups",
+    "02:identify rotations",
+    "03:count repeated symbols",
+    "02:apply seating constraints"
+  ],
+  "M23-O01": [
+    "02:estimate from observed frequencies",
+    "02:enumerate equally likely outcomes",
+    "03:add with or without overlap",
+    "03:multiply independent probabilities",
+    "03:update after sampling without replacement",
+    "03:use complements"
+  ],
+  "P21-O01": [
+    "02:distinguish modes"
+  ],
+  "P21-O02": [
+    "03:determine rate",
+    "03:find temperature gradient",
+    "03:calculate heat flux",
+    "03:infer thermal conductivity"
+  ],
+  "P21-O03": [
+    "04:compare surface finishes"
+  ],
+  "P21-O04": [
+    "05:compare materials"
+  ],
+  "P21-O05": [
+    "06:relate flask design to heat paths"
+  ],
+  "P21-O06": [
+    "07:explain coastal circulation"
+  ],
+  "P21-O07": [
+    "08:interpret engine cycle",
+    "08:compare jet and rocket propulsion"
+  ],
+  "C14-O01": [
+    "01+02:distinguish dynamic balance",
+    "02:separate catalyst and equilibrium effects"
+  ],
+  "C14-O02": [
+    "02:temperature shifts",
+    "02:compression and expansion",
+    "02:concentration changes"
+  ],
+  "C14-O03": [
+    "02:distinguish K from position",
+    "02:write K expressions",
+    "02:predict temperature effect on K"
   ]
 }

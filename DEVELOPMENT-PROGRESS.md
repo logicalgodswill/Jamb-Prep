@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Counting, heat and equilibrium after 46a5f7b
+
+49 topics, 145 full and seven partially reviewed statements out of 594. The remaining 442 have provisional matches only. 341/361 mapped skills meet the local rubric. 2,654 keys were calculated and 1,255 desk checked out of 6,754 distinct identities. Another 239 are author checked and 2,606 pending. The topic pool contains 2,758 slots plus separate passage practice. CI 51532433744 passed for the preceding milestone.
+
+M22 and M23 p. 5 cover all 144 historical keys through integer counting, enumeration and exact rational comparisons in scripts/counting_check.py. The probability tree distinguishes ordered paths and the experimental example pools unequal samples. P21 p. 10 includes 54 computed rates, 15 conceptual checks, a controlled radiation comparison, flask and breeze mechanisms, petrol and diesel cycles, jets and rockets. Retired duplicate 2738 remains outside practice. Two older choice-rank mappings were reconciled when replacing artificial one-watt distractors. C14 p. 7 covers 51 earlier equilibrium records using gas counts, reaction enthalpy and quotient reasoning in scripts/transfer_check.py. The prompts distinguish compression from inert gas addition and specify fixed temperature for steam over iron. No numerical equilibrium constant problems were required. See OpenStax Chemistry 2e ch. 13 and College Physics 2e ch. 14. The 19 additions are provisional.
+
+Across the three milestones after 37fb849, the exported 6,624 prior slots retained question ID, ordered choice IDs and answer index. 455 existing records changed, with 450 explanation, 74 stem and 60 option edits overlapping. Source, offline and both 1,000-paper tests passed, including upgrades from 37fb849 and 46a5f7b. Next are M16 differentiation and M18 integration, with a separate equivalent-option check.
 ## Cross-subject review after 3ad6f97
 
 The English hosted run 51531806519 passed. The local total is 45 topics and 134/594 full objectives with 311/331 defined skills. Of 6,735 identities, 2,557 have computed keys, 1,189 have desk checks, 220 are author checked and 2,769 are pending. Reviewed topic practice has 2,494 entries plus the separate reading blocks.

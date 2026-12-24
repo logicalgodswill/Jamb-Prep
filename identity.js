@@ -12,6 +12,108 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['qd5kqg6-1qdb8da','q2886xq-sol4mc'],
+  ['qyhop9p-17ndm23','q1q2vrp8-1yvwmhs'],
+  ['q1wlftb9-1liifst','qmthdtb-m0wxc7'],
+  ['q1tkv74r-r9z6pr','qxfcctt-1cb8ud'],
+  ['q1a799lc-1djwv0k','qj5ajtj-9ddi7p'],
+  ['q18u3e4v-1ukdvh5','q1ppk1f1-1gkw9pf'],
+  ['q1rsn2uz-107b7p','q1po62zh-l9ut4z'],
+  ['q2kscad-1bt1z29','q16213jv-1kwv6ij'],
+  ['qpv31xp-gp5bml','qc439nn-1aadasn'],
+  ['qr2vd7t-ieumyz','q1rv7185-1m3pp3x'],
+  ['q1wcgkv2-o7jf4y','qfh5m3o-1fnz70i'],
+  ['qflobp9-hctbz5','q1whg670-kzwspe'],
+  ['q1bba89n-1ss35z5','q1598jq3-1ty4ho5'],
+  ['q177krge-f7swd6','q7vdase-1sru6us'],
+  ['qwqfpgx-1qqv38l','q1ug5y7-rani77'],
+  ['q14z51j7-kixhdh','qbcq0hl-kr9qfp'],
+  ['qippyqs-4cqts6','q6ej9xg-9lvpgo'],
+  ['q8fae89-1i02y9z','qlam4vb-1rrmnor'],
+  ['qzri8yq-d751lw','q13dijcj-50cio5'],
+  ['q18hob9g-uafif4','q1e6tv1q-hlwww'],
+  ['q2f90cm-kf6uu6','q1b6r5zq-1f2iaow'],
+  ['q1d0714o-ujc33o','q1ovcqe2-1y3ezle'],
+  ['q1ru008y-n7nno0','q12zkqek-1pvyurk'],
+  ['qbmm1go-1csku8y','qbskypz-1v7lg8h'],
+  ['qpd21la-1nv5go0','qrls5wj-38jm9x'],
+  ['q1gbhimr-1l59ccp','q1gipu2t-1pnrwsv'],
+  ['q1wmg4sh-w6yj6z','q1cvg9r5-1j2vy89'],
+  ['q6rsjz4-1evsm2s','q1q91zsq-1a1g9tu'],
+  ['q11jumut-1u5fdkt','qfv4rgf-t5n7gv'],
+  ['qloiydo-1hg3wpi','qkfu0ma-1h9lt5s'],
+  ['qs2xqtn-1g5f98l','q19kvest-10skf7b'],
+  ['q1c2jm59-1ns4d6j','qleccup-1frdvkh'],
+  ['q1kilqdi-97d8l8','q1wybngn-1mvhfc9'],
+  ['q1ut0ds6-16nkzri','q180pazp-wskw97'],
+  ['q1wlrunb-j8buyb','q1sa2owr-1i7ye8x'],
+  ['q1dhmojw-k1cxg6','q1u55qkw-1q186du'],
+  ['q1820780-1hwzecs','q1py4zjj-st247x'],
+  ['qukd2nv-1hcbt8j','q1cyrgnc-16p5ovc'],
+  ['qzsnjfi-zjwjie','q1xu2qun-wxhxmd'],
+  ['q1kpjg6t-1ryqc9h','q10khlb4-1czlt0i'],
+  ['qgkzyg4-nfzk4','q3fb6fe-1i8ga7m'],
+  ['q4jv92k-2w3q1u','q1w24hn0-az5b9c'],
+  ['q1qax0hk-11s2y5w','q1t8j2pl-17iphk5'],
+  ['q153dziv-1xkqjgh','q1jjkdaz-1hxpe6v'],
+  ['q4oo0s5-d80k41','qtgg9mo-1acelrk'],
+  ['q12xowjb-rg2mcn','qpa03vf-1uuut77'],
+  ['q1cqtrg4-azgnc2','q1urrr1g-xfgfcw'],
+  ['q1unicyt-dlf8nf','q1wz7llr-1bnp2l3'],
+  ['q1wh9hsk-165266o','qn3lnzz-17zqrwr'],
+  ['q1qajb7v-12bfhgb','qc9wz2m-1297586'],
+  ['qyrxdne-15qy11s','qt58bkn-i236ll'],
+  ['q1vboa5d-1jk82ol','qfw0ldh-1u44579'],
+  ['q1209rah-1mfepvx','qkymp0g-20njfg'],
+  ['qszdyzk-xx7k18','q1m7e31p-sepjpl'],
+  ['q2khrrp-1rzl19z','q1w7prge-vaz4f8'],
+  ['q1rkztrj-kxne4j','q1o8fyhi-tp4ctq'],
+  ['q1n1qz1p-1fil5ir','q384rjh-1f4bb8z'],
+  ['q18j6ik7-zq5z1l','q1fsigea-ywhj1m'],
+  ['qr96nbi-1kh4skg','qhlp5s3-103ie5j'],
+  ['q1t8it4d-1yvn1df','q3q9kap-5qcktv'],
+  ['q1he6x2y-zks0is','q1v4vmxd-fwdmd3'],
+  ['q107yp1x-1eyzelh','qe4o7an-1yifq4z'],
+  ['qu6yqks-1l4v394','qlpeltp-flj3v1'],
+  ['ql29kjg-dcpl9u','q2srnib-1ah0hlz'],
+  ['q1433ib3-10kw6zb','q1oizrmu-11s9h8s'],
+  ['qns6gi9-gvoqwj','qjltbii-n16wkq'],
+  ['q8g50kh-rrr35t','q15zg620-13pkfxw'],
+  ['qa3l73v-ayfmxh','qua51gk-1y8vu4g'],
+  ['q1oib8ox-18o167z','q1yedmxg-1xok47e'],
+  ['qxatr44-a8qtve','qnyxfgb-1vg7wqp'],
+  ['q1nrwtl6-t88me6','q1i8hggb-1e525j'],
+  ['qib87zi-3w0r3g','qcbodl5-5z9zeh'],
+  ['qyt2rag-1p1bmja','q1q8txbf-z0wj9f'],
+  ['qu6l0u8-1t13xgc','qe4g6q9-c2md61'],
+  ['qu7lkoz-1rgz9tl','qi6c0fo-9u2tvm'],
+  ['qo2t9fx-1a5pqvx','q5g9nw-1tln19g'],
+  ['qrhip25-dvlcrz','q1s7hiv2-ia4kqi'],
+  ['qt6cm84-zcjkp4','qw51ip5-160gbst'],
+  ['q14w4bas-1jli41u','q19zbcmv-z7nlqv'],
+  ['q16ipi6v-1wb5j1j','q14usvb6-18x3x18'],
+  ['q1bvxfq1-7lc2o3','qp1emlq-1lyhf16'],
+  ['q1e4ny21-1lp1a5t','qyi3t5w-zyovb8'],
+  ['q1rg8no5-1ghamql','q1bpefo1-raz1g5'],
+  ['q1yvukez-18gg7hz','quy6pvj-jgsgvz'],
+  ['qff6wfe-riqd4i','q1utkt2i-138hu8k'],
+  ['q160mjjc-2r9fva','q1uads9i-1ksycky'],
+  ['qr6z974-egmuas','q6ip29o-1nuphf0'],
+  ['q17uwfsz-1r7sx4z','q1893p3g-8xhck6'],
+  ['qzv0ofd-au1wix','q68z4sc-1e923oc'],
+  ['qwdhlek-15oprxo','q14stmwz-hlocnr'],
+  ['q1rorb7m-ro92rs','q1tpvvjn-sg2pm9'],
+  ['qink9om-k1qpfe','qqvr5cx-1cr37xr'],
+  ['qzw8wua-1clwj22','q1ah7w35-1nbonan'],
+  ['qhrtue2-149jipc','q1s4rpen-13qvtj9'],
+  ['q1lvxtbl-1xq1pn9','qc2ggp6-1ungbam'],
+  ['qwxjzbf-1lpe2gh','q1q788ty-1r2o83s'],
+  ['qy5ybe7-173don7','q1y03lzw-j6ovyu'],
+  ['qjikcf5-1hx9hyj','q1rul116-1cmhhr4'],
+  ['q94lkds-kgt0hy','qz67nc1-ihn5kd'],
+  ['q8gyj3d-18kr7iv','qikl8ra-1dec28s'],
+  ['q8c5r2b-1v04kd5','qam7y8a-1cxhxrm'],
+  ['qa8xdxt-8yzh5n','q1aigry0-wy34wg'],
   ['q18vb4fi-18jmgf8','qt460cl-cipjij'],
   ['q8irco5-r5clsv','q1hl0541-1yi2fqn'],
   ['q18p6j5k-1kb4avk','q7ryh23-p20jqj'],
@@ -567,6 +669,57 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['q1v4vmxd-fwdmd3','0321'],
+  ['q3q9kap-5qcktv','3021'],
+  ['qhlp5s3-103ie5j','1302'],
+  ['q1fsigea-ywhj1m','2031'],
+  ['q384rjh-1f4bb8z','0132'],
+  ['q1o8fyhi-tp4ctq','2310'],
+  ['q1w7prge-vaz4f8','0231'],
+  ['q1m7e31p-sepjpl','1203'],
+  ['qkymp0g-20njfg','2301'],
+  ['qfw0ldh-1u44579','3021'],
+  ['qt58bkn-i236ll','3102'],
+  ['qc9wz2m-1297586','3021'],
+  ['qn3lnzz-17zqrwr','3102'],
+  ['q1wz7llr-1bnp2l3','1302'],
+  ['q1urrr1g-xfgfcw','1203'],
+  ['qpa03vf-1uuut77','0132'],
+  ['qtgg9mo-1acelrk','0213'],
+  ['q1jjkdaz-1hxpe6v','3120'],
+  ['q1t8j2pl-17iphk5','2310'],
+  ['q1w24hn0-az5b9c','1302'],
+  ['q3fb6fe-1i8ga7m','1032'],
+  ['q10khlb4-1czlt0i','2013'],
+  ['q1xu2qun-wxhxmd','3210'],
+  ['q1cyrgnc-16p5ovc','3012'],
+  ['q1py4zjj-st247x','0321'],
+  ['q1u55qkw-1q186du','3210'],
+  ['q1sa2owr-1i7ye8x','2301'],
+  ['q180pazp-wskw97','1203'],
+  ['q1wybngn-1mvhfc9','1032'],
+  ['qleccup-1frdvkh','1203'],
+  ['q19kvest-10skf7b','0213'],
+  ['qkfu0ma-1h9lt5s','1023'],
+  ['qfv4rgf-t5n7gv','2103'],
+  ['q1q91zsq-1a1g9tu','1302'],
+  ['q1cvg9r5-1j2vy89','2031'],
+  ['q1gipu2t-1pnrwsv','0213'],
+  ['qrls5wj-38jm9x','3102'],
+  ['qbskypz-1v7lg8h','0321'],
+  ['q12zkqek-1pvyurk','0213'],
+  ['q1ovcqe2-1y3ezle','1032'],
+  ['q1b6r5zq-1f2iaow','2103'],
+  ['q1e6tv1q-hlwww','1023'],
+  ['q13dijcj-50cio5','0213'],
+  ['qlam4vb-1rrmnor','1023'],
+  ['q6ej9xg-9lvpgo','0231'],
+  ['qbcq0hl-kr9qfp','2310'],
+  ['q7vdase-1sru6us','2310'],
+  ['q1598jq3-1ty4ho5','1302'],
+  ['q1whg670-kzwspe','0132'],
+  ['q1rv7185-1m3pp3x','1320'],
+  ['q1po62zh-l9ut4z','0132'],
   ['ql19q5e-14s58ya','0231'],
   ['q1w3czd1-180816h','0213'],
   ['q1bunpmy-1gcvsbo','0312'],
@@ -784,8 +937,6 @@ const priorRanks=new Map([
   ['q1mvpdzt-10pyo51','0231'],
   ['qxsl4lp-1k4ca6x','1230'],
   ['q16l35w8-nn7x1q','2013'],
-  ['q19kvest-10skf7b','0312'],
-  ['q1t8j2pl-17iphk5','0312'],
   ['q107j854-1mmrlu','0312'],
   ['q1khkpc0-1qa7126','0231'],
   ['q15v7apg-sy1u4c','0132'],
@@ -804,7 +955,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:10, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:11, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -956,6 +1107,32 @@ const batchEightCredit = {
     "c2"
   ]
 };
+const batchNineCredit = {
+  "q2886xq-sol4mc": [
+    "c0"
+  ],
+  "q1q2vrp8-1yvwmhs": [
+    "c0"
+  ],
+  "q1oizrmu-11s9h8s": [
+    "c0"
+  ],
+  "qnyxfgb-1vg7wqp": [
+    "c0"
+  ],
+  "qi6c0fo-9u2tvm": [
+    "c0"
+  ],
+  "q1utkt2i-138hu8k": [
+    "c0"
+  ],
+  "q14stmwz-hlocnr": [
+    "c0"
+  ],
+  "q1aigry0-wy34wg": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1046,6 +1223,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9].includes(record.revision)) &&
        batchEightCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10].includes(record.revision)) &&
+       batchNineCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

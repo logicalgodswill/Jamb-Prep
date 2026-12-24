@@ -96,9 +96,9 @@ q1r1b72s-11hwb1m,Mathematics,Representation of data,True,calculated,M19-O02.2,"I
 q1uykbfr-2eyiqn,Mathematics,Measures of location,True,calculated,M20-O01.2,"Find the median of 3, 9, 4, 7, 5, 8, 6, 10.",6.5
 q1xhpomz-1fz2f4x,Mathematics,Measures of location,True,calculated,M20-O01.4,"Find the mean of x = 1, 2, 3, 4 with frequencies 2, 3, 4, 1 respectively.",2.4
 q1oa0yqr-wbzsf3,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 2, 4, 6, 8 (use Σ(x − mean)²/n).",5
-qd08eln-19jvlbr,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word BANANA be arranged?,60
-q19f2ihx-1fgekip,Mathematics,Probability,True,pending,,A bag contains 4 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/15
-qapgdzx-9nfpzh,Mathematics,Probability,True,pending,,"The probability that Ada passes is 3/5 and that Bola passes is 2/3, independently. Find the probability that exactly one of them passes.",7/15
+qd08eln-19jvlbr,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word BANANA be arranged?,60
+q19f2ihx-1fgekip,Mathematics,Probability,True,calculated,M23-O01.5,A bag contains 4 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/15
+qapgdzx-9nfpzh,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 3/5 and that Bola passes is 2/3, independently. Find the probability that exactly one of them passes.",7/15
 qm5nkmh-1panydp,Physics,Measurements and units,True,pending,,The dimensions of pressure are ___.,ML⁻¹T⁻²
 qnruvvd-3z8089,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.,10 N
 q4ezmba-nq4gtg,Physics,Motion,True,pending,,A stone is thrown vertically upwards at 20 m/s. Find the maximum height reached. (g = 10 m/s²),20 m
@@ -119,7 +119,7 @@ qse5bgn-wo9b79,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat 
 qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
 qoab9it-r9vip7,Physics,Vapours,True,pending,,Relative humidity is the ratio of ___.,the actual vapour pressure to the saturated vapour pressure at the same temperature
 q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.2,"According to the kinetic theory, the pressure exerted by a gas is caused by ___.",collisions of its molecules with the walls of the container
-qcbe064-1fg1iky,Physics,Heat transfer,True,pending,,"In a vacuum flask, heat loss by radiation is reduced by ___.",the silvered walls
+qcbe064-1fg1iky,Physics,Heat transfer,True,physics desk review,P21-O05.1,"In a vacuum flask, heat loss by radiation is reduced by ___.",the silvered walls
 q1cfm166-10bqux8,Physics,Waves,True,calculated,"rule 121, 330 m/s",A wave has a frequency of 500 Hz and a wavelength of 0.66 m. Find its speed.,330 m/s
 q1h6koyd-3gqh5d,Physics,Propagation of sound waves,True,pending,,A man 170 m from a cliff claps and hears the echo after 1 s. Find the speed of sound.,340 m/s
 qcpavs1-6ol49n,Physics,Characteristics of sound waves,True,pending,,Find the fundamental frequency of a closed pipe 0.25 m long. (speed of sound = 340 m/s),340 Hz
@@ -172,7 +172,7 @@ q1bfq3dp-c15iib,Chemistry,Electrolysis and electrochemical cells,True,pending,,"
 q1dfb8kd-tn5a1r,Chemistry,Electrolysis and electrochemical cells,True,pending,,Attaching a block of magnesium to an iron pipe protects the pipe from rusting by ___.,cathodic (sacrificial) protection
 qdkffdn-1gdx7hb,Chemistry,Energy changes,True,pending,,"For a reaction, ΔH = −50 kJ/mol and ΔS = −100 J/mol/K. Calculate ΔG at 300 K.",−20 kJ/mol
 qhgwhdq-1wteaaq,Chemistry,Rates of chemical reaction,True,pending,,Which change would NOT increase the rate of reaction between marble chips and dilute hydrochloric acid?,using larger lumps of marble
-q1kauv3j-17os9qd,Chemistry,Chemical equilibria,True,pending,,"For N₂O₄(g) ⇌ 2NO₂(g), the forward reaction is endothermic. Raising the temperature will ___.",shift the equilibrium to the right
+q1kauv3j-17os9qd,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For N₂O₄(g) ⇌ 2NO₂(g), the forward reaction is endothermic. Raising the temperature will ___.",shift the equilibrium to the right
 q13jv9jg-1yuj6wa,Chemistry,Non-metals and their compounds,True,pending,,Which catalyst is used in the Haber process for ammonia?,finely divided iron
 q1a3q312-1neqoiy,Chemistry,Non-metals and their compounds,True,pending,,Concentrated tetraoxosulphate(VI) acid turns sugar black because it acts as a ___.,dehydrating agent
 q1mi3xdt-pi0byp,Chemistry,Non-metals and their compounds,True,pending,,Carbon(II) oxide is poisonous because it ___.,forms a stable compound with haemoglobin and prevents oxygen transport
@@ -232,9 +232,9 @@ qsnjcl7-f2j4h,Mathematics,Representation of data,True,calculated,M19-O02.2,"In a
 qfbiiee-wlmdz0,Mathematics,Measures of location,True,calculated,M20-O01.3,"Find the mode of 2, 3, 3, 4, 5, 3, 6, 5.",3
 q5m5cal-rdev1p,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Find the range of 12, 7, 19, 4, 15.",15
 q1iehtui-14xi8q0,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 2, 4, 6, 8.",2
-q1ayzccu-1hkqpz0,Mathematics,Permutation and combination,True,pending,,In how many ways can 3 prefects be chosen from 7 candidates?,35
-q13j14cm-1sowifq,Mathematics,Permutation and combination,True,pending,,In how many ways can 5 people sit round a circular table?,24
-q13k3nt8-16ehovk,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 7.,1/6
+q1ayzccu-1hkqpz0,Mathematics,Permutation and combination,True,calculated,M22-O01.2,In how many ways can 3 prefects be chosen from 7 candidates?,35
+q13j14cm-1sowifq,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 5 people sit round a circular table?,24
+q13k3nt8-16ehovk,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 7.,1/6
 q1o1upv6-1gizofk,Physics,Measurements and units,True,pending,,Which of these is a derived unit?,newton
 q1l01kfr-1p4nni9,Physics,Measurements and units,True,pending,,Express 0.000452 in standard form.,4.52 × 10⁻⁴
 qyq4byw-3cerpq,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Which of these is a vector quantity?,velocity
@@ -269,8 +269,8 @@ qbm778n-1sq5jal,Physics,Vapours,True,pending,,The dew point is the temperature a
 q156257n-j3i79n,Physics,Vapours,True,pending,,An instrument used to measure humidity is the ___.,hygrometer
 qv220j0-mbermo,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O02.1,Brownian motion provides evidence for ___.,the random motion of molecules
 qvb81p5-161gsjb,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,A rise in temperature of a gas increases the ___ of its molecules.,average kinetic energy
-qdeoq53-1d3drkj,Physics,Heat transfer,True,pending,,A land breeze blows ___.,from land to sea at night
-qv95zdt-1xq85w9,Physics,Heat transfer,True,pending,,Which of these is the best conductor of heat?,copper
+qdeoq53-1d3drkj,Physics,Heat transfer,True,physics desk review,P21-O06.1,A land breeze blows ___.,from land to sea at night
+qv95zdt-1xq85w9,Physics,Heat transfer,True,physics desk review,P21-O04.1,Which of these is the best conductor of heat?,copper
 q5qp26c-1l4ml50,Physics,Waves,True,pending,,Which of these is a transverse wave?,light
 q1ydl58w-1bsqmpw,Physics,Waves,True,pending,,A wave has a period of 0.05 s. Its frequency is ___.,20 Hz
 q1ubzmem-1pua5cq,Physics,Propagation of sound waves,True,pending,,Sound cannot travel through ___.,a vacuum
@@ -330,8 +330,8 @@ q1akp4uk-sdkq22,Chemistry,Energy changes,True,pending,,Dissolving ammonium chlor
 q1bet9a4-1wt4hvu,Chemistry,Energy changes,True,pending,,An exothermic reaction has a ΔH that is ___.,negative
 q18vkxaw-e5fuw8,Chemistry,Rates of chemical reaction,True,pending,,A catalyst increases the rate of a reaction by ___.,lowering the activation energy
 q7rgad3-1f7zow5,Chemistry,Rates of chemical reaction,True,pending,,The rate of a reaction rises with temperature mainly because ___.,a larger fraction of collisions has enough energy to react
-q2886xq-sol4mc,Chemistry,Chemical equilibria,True,pending,,Increasing the concentration of a reactant in an equilibrium mixture will ___.,shift the equilibrium towards the products
-qrp4tz8-1nz1kz8,Chemistry,Chemical equilibria,True,pending,,A catalyst has ___ on the position of equilibrium.,no effect
+q2886xq-sol4mc,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.3,"In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___.",shift the equilibrium towards the products
+qrp4tz8-1nz1kz8,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,A catalyst has ___ on the position of equilibrium.,no effect
 qw3tkx3-1m4y0qh,Chemistry,Metals and their compounds,True,pending,,Iron is extracted from its ores in a ___.,blast furnace
 q1uub6pp-1l7djpv,Chemistry,Metals and their compounds,True,pending,,Brass is an alloy of ___.,copper and zinc
 q13qh757-apjg2p,Chemistry,Organic compounds: nomenclature and hydrocarbons,True,pending,,The general formula of the alkenes is ___.,CₙH₂ₙ
@@ -1606,126 +1606,126 @@ qqocqy0-h41lm6,Mathematics,Measures of dispersion,True,calculated,M21-O01.1,"Fin
 qv6nsle-ropz3g,Mathematics,Measures of dispersion,True,calculated,M21-O01.3,"Find the variance of 1, 1, 9, 9. (Use Σ(x − mean)²/n.)",16
 q29xeqb-wird8v,Mathematics,Measures of dispersion,True,calculated,M21-O01.4,"Find the standard deviation of 13, 13, 25, 25.",6
 q6vz098-arwr8i,Mathematics,Measures of dispersion,True,calculated,M21-O01.2,"Find the mean deviation of 5, 5, 7, 7.",1
-q4gnzuj-h23ci1,Mathematics,Permutation and combination,True,pending,,Find 10P3.,720
-q1j3n4tl-sibw71,Mathematics,Permutation and combination,True,calculated,"rule 1608, 5",Find 5C4.,5
-qynnpqp-h6haad,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word ADDRESS be arranged?,1260
-qqvjxt1-1us9rkz,Mathematics,Permutation and combination,True,pending,,In how many ways can 6 people sit round a circular table?,120
-q118nxa1-1fu5for,Mathematics,Permutation and combination,True,pending,,A committee of 6 is chosen from 7 men and 6 women. How many committees have 3 men and 3 women?,700
-q13yrkq6-10o93p0,Mathematics,Permutation and combination,True,pending,,How many 2-digit numbers can be formed from 6 different non-zero digits if no digit is repeated?,30
-q1479u7f-yw5x43,Mathematics,Permutation and combination,True,pending,,12 people shake hands once with each other. How many handshakes occur?,66
-q3wsbnu-1i25of4,Mathematics,Permutation and combination,True,pending,,In how many ways can 6 different books be arranged on a shelf?,720
-q10pn7mj-diwzpr,Mathematics,Permutation and combination,True,calculated,"rule 1608, 15",Find 6C4.,15
-qtlcefp-23ms61,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word LETTER be arranged?,180
-q1crnmce-e93zx2,Mathematics,Permutation and combination,True,pending,,In how many ways can 7 people sit round a circular table?,720
-q1jex2eq-1r2v9rw,Mathematics,Permutation and combination,True,pending,,A committee of 3 is chosen from 5 men and 5 women. How many committees have 1 man and 2 women?,50
-q1p3jli-353foa,Mathematics,Permutation and combination,True,pending,,How many 2-digit numbers can be formed from 9 different non-zero digits if no digit is repeated?,72
-qs0v2xu-lpbgrw,Mathematics,Permutation and combination,True,pending,,11 people shake hands once with each other. How many handshakes occur?,55
-q10ymgr1-ql14kd,Mathematics,Permutation and combination,True,pending,,In how many ways can 7 different books be arranged on a shelf?,5040
-qn1lcmq-1b58kks,Mathematics,Permutation and combination,True,pending,,Find 7P3.,210
-qo5j7qe-genyo0,Mathematics,Permutation and combination,True,calculated,"rule 1608, 20",Find 6C3.,20
-qr9bmbz-rrc077,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word PARALLEL be arranged?,3360
-ql9v06u-4mpgpi,Mathematics,Permutation and combination,True,pending,,In how many ways can 4 people sit round a circular table?,6
-q197e243-1b7jbwv,Mathematics,Permutation and combination,True,pending,,A committee of 2 is chosen from 7 men and 6 women. How many committees have 1 man and 1 woman?,42
-q15p4cfw-1n9uf0i,Mathematics,Permutation and combination,True,pending,,How many 3-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?,60
-qm3fcue-sz1z6,Mathematics,Permutation and combination,True,pending,,Find 7P2.,42
-q14kqvz6-1p1hke8,Mathematics,Permutation and combination,True,calculated,"rule 1608, 45",Find 10C2.,45
-qqy6xaa-h0za5i,Mathematics,Permutation and combination,True,pending,,In how many ways can 5 people sit round a circular table?,24
-q6gu3ix-dcfmmv,Mathematics,Permutation and combination,True,pending,,A committee of 4 is chosen from 7 men and 4 women. How many committees have 1 man and 3 women?,28
-qaxqto5-1mk8hr3,Mathematics,Permutation and combination,True,pending,,How many 3-digit numbers can be formed from 8 different non-zero digits if no digit is repeated?,336
-q1i3deuq-zsm43a,Mathematics,Permutation and combination,True,pending,,10 people shake hands once with each other. How many handshakes occur?,45
-q4cw4gj-1sjticv,Mathematics,Permutation and combination,True,pending,,In how many ways can 3 different books be arranged on a shelf?,6
-q1qt0q2-14ja9po,Mathematics,Permutation and combination,True,pending,,Find 5P3.,60
-q1knx67c-1e0fc48,Mathematics,Permutation and combination,True,calculated,"rule 1608, 165",Find 11C3.,165
-q1le1y97-em13nr,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word CARRIAGE be arranged?,10080
-q5q9xad-1yao3g1,Mathematics,Permutation and combination,True,pending,,A committee of 3 is chosen from 6 men and 4 women. How many committees have 2 men and 1 woman?,60
-qgq9hdh-f94khp,Mathematics,Permutation and combination,True,pending,,How many 2-digit numbers can be formed from 4 different non-zero digits if no digit is repeated?,12
-q12ehfln-1ftxxm7,Mathematics,Permutation and combination,True,pending,,Find 6P2.,30
-qvuprdw-ie8jiw,Mathematics,Permutation and combination,True,calculated,"rule 1608, 28",Find 8C2.,28
-qocnvn5-z7xn4z,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word COMMITTEE be arranged?,45360
-q1rpcw50-6n3v18,Mathematics,Permutation and combination,True,pending,,A committee of 5 is chosen from 5 men and 5 women. How many committees have 2 men and 3 women?,100
-q1u2mh7z-17lbbgf,Mathematics,Permutation and combination,True,pending,,How many 3-digit numbers can be formed from 9 different non-zero digits if no digit is repeated?,504
-q1ic4jxn-bhdqod,Mathematics,Permutation and combination,True,pending,,In how many ways can 4 different books be arranged on a shelf?,24
-qsqbf80-wxqrpo,Mathematics,Permutation and combination,True,pending,,Find 8P2.,56
-qshmkcg-1htsj58,Mathematics,Permutation and combination,True,calculated,"rule 1608, 35",Find 7C4.,35
-qt7lwsl-1rxle6r,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word BOOKKEEPER be arranged?,151200
-q1vhm7ww-1xzfw30,Mathematics,Permutation and combination,True,pending,,A committee of 5 is chosen from 5 men and 3 women. How many committees have 3 men and 2 women?,30
-quwubfz-1pycjfj,Mathematics,Permutation and combination,True,pending,,In how many ways can 8 different books be arranged on a shelf?,40320
-q8qfu31-12k0nv7,Mathematics,Permutation and combination,True,calculated,"rule 1608, 70",Find 8C4.,70
-qkfdp0g-mcsgx8,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word SUCCESS be arranged?,420
-qg2myoi-xvsg5o,Mathematics,Permutation and combination,True,pending,,In how many ways can 9 people sit round a circular table?,40320
-q1fnloyy-1evry,Mathematics,Permutation and combination,True,pending,,A committee of 2 is chosen from 6 men and 3 women. How many committees have 1 man and 1 woman?,18
-q1kfsv63-1s46q9j,Mathematics,Permutation and combination,True,pending,,How many 3-digit numbers can be formed from 7 different non-zero digits if no digit is repeated?,210
-qrb235t-zfohax,Mathematics,Permutation and combination,True,pending,,6 people shake hands once with each other. How many handshakes occur?,15
-q1qhwu1u-6hr9ks,Mathematics,Permutation and combination,True,calculated,"rule 1608, 120",Find 10C3.,120
-qvpurhy-1gbrx1g,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word PEOPLE be arranged?,180
-q19cznfv-1be3m47,Mathematics,Permutation and combination,True,pending,,A committee of 3 is chosen from 5 men and 6 women. How many committees have 1 man and 2 women?,75
-qd9avaf-b18kij,Mathematics,Permutation and combination,True,pending,,7 people shake hands once with each other. How many handshakes occur?,21
-q9fw256-1ubmp8i,Mathematics,Permutation and combination,True,pending,,Find 10P2.,90
-qddys1c-12dgbau,Mathematics,Permutation and combination,True,calculated,"rule 1608, 21",Find 7C2.,21
-q1vw361b-1j3ztlb,Mathematics,Permutation and combination,True,pending,,In how many ways can 8 people sit round a circular table?,5040
-q1vefdb5-1nkcd2p,Mathematics,Permutation and combination,True,pending,,How many 2-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?,20
-q13mgmwh-g5l765,Mathematics,Permutation and combination,True,pending,,In how many ways can the letters of the word SEVEN be arranged?,60
-qwbfegg-1yx2368,Mathematics,Permutation and combination,True,pending,,A committee of 2 is chosen from 5 men and 4 women. How many committees have 1 man and 1 woman?,20
-qhqe60x-19d4tip,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of getting a multiple of 3.,1/3
-q1v0uejd-1iheo1j,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 6.,5/36
-q1caji31-1naypb9,Mathematics,Probability,True,calculated,"rule 1669, 0.2222222222",A bag has 5 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/9
-q149uznc-1ueo5oa,Mathematics,Probability,True,calculated,"rule 1670, 0.24","The probability that Ada passes is 3/5 and that Bola passes is 2/5. If the events are independent, find the probability that both pass.",6/25
-qeoqhxw-15fe7cw,Mathematics,Probability,True,pending,,A fair coin is tossed 2 times. Find the probability of getting at least one head.,3/4
-qmthdtb-m0wxc7,Mathematics,Probability,True,pending,,A card is drawn from a pack of 52. Find the probability of getting a king.,1/13
-q9y7s6w-1s5b53u,Mathematics,Probability,True,calculated,"rule 1673, 0.7777777778","A box has 2 white, 5 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",7/9
-qyz2te-1caarsq,Mathematics,Probability,True,pending,,P(A) = 1/4 and P(B) = 1/3 for mutually exclusive events. Find P(A or B).,7/12
-qrnxwlp-8wf1e9,Mathematics,Probability,True,calculated,"rule 1669, 0.1071428571",A bag has 3 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,3/28
-ql82dm7-4ql3wp,Mathematics,Probability,True,calculated,"rule 1670, 0.2","The probability that Ada passes is 2/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/5
-qfl1ymg-rp4xz2,Mathematics,Probability,True,calculated,"rule 1673, 0.4444444444","A box has 2 white, 2 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black.",4/9
-q10fktrr-pjz589,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 8.,5/36
-q8chj4x-13cztt9,Mathematics,Probability,True,calculated,"rule 1669, 0.1818181818",A bag has 5 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/11
-q1s18upl-17xh1zp,Mathematics,Probability,True,calculated,"rule 1670, 0.05","The probability that Ada passes is 1/4 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",1/20
-q19v13uo-bu5gi8,Mathematics,Probability,True,pending,,A fair coin is tossed 3 times. Find the probability of getting at least one head.,7/8
-qxfcctt-1cb8ud,Mathematics,Probability,True,pending,,A card is drawn from a pack of 52. Find the probability of getting an ace.,1/13
-q1c8a5vs-pdhwx8,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of getting an even number.,1/2
-q1vjnvl9-1mg5i4v,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 5.,1/9
-q3t8j7j-gd6kyz,Mathematics,Probability,True,calculated,"rule 1669, 0.1515151515",A bag has 5 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,5/33
-qj5ajtj-9ddi7p,Mathematics,Probability,True,calculated,"rule 1670, 0.3","The probability that Ada passes is 3/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",3/10
-qam8a54-j1mwqm,Mathematics,Probability,True,calculated,"rule 1673, 0.6","A box has 2 white, 4 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black.",3/5
-q17dw19n-1x6mugh,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of getting a number less than 3.,1/3
-qjol82j-8eqmqz,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 4.,1/12
-q7x99m0-17rh7pc,Mathematics,Probability,True,calculated,"rule 1669, 0.2692307692",A bag has 7 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,7/26
-qpg7tz9-1yn45sf,Mathematics,Probability,True,calculated,"rule 1670, 0.1071428571","The probability that Ada passes is 1/4 and that Bola passes is 3/7. If the events are independent, find the probability that both pass.",3/28
-q1ppk1f1-1gkw9pf,Mathematics,Probability,True,pending,,"A card is drawn from a pack of 52. Find the probability of getting a picture card (J, Q or K).",3/13
-qtvr456-4ilcba,Mathematics,Probability,True,calculated,"rule 1673, 0.75","A box has 1 white, 5 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",3/4
-qr8bkdv-kxoq4p,Mathematics,Probability,True,calculated,"rule 1669, 0.1090909091",A bag has 4 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,6/55
-q17x8aku-4elazo,Mathematics,Probability,True,calculated,"rule 1670, 0.12","The probability that Ada passes is 3/5 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",3/25
-q1byhvo8-3ayhb0,Mathematics,Probability,True,pending,,A fair coin is tossed 5 times. Find the probability of getting at least one head.,31/32
-q1axu738-xbh27u,Mathematics,Probability,True,calculated,"rule 1673, 0.6666666667","A box has 1 white, 3 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",2/3
-qdz8hur-7ceej1,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of getting a number greater than 4.,1/3
-qknzloy-13kg6pq,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 10.,1/12
-q15yiibk-oenny8,Mathematics,Probability,True,calculated,"rule 1669, 0.3181818182",A bag has 7 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,7/22
-quf9yem-xq4uco,Mathematics,Probability,True,calculated,"rule 1670, 0.125","The probability that Ada passes is 1/4 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/8
-q1f4s534-n4oj80,Mathematics,Probability,True,calculated,"rule 1673, 0.6666666667","A box has 2 white, 4 black and 3 green balls. One ball is picked at random. Find the probability that it is white or black.",2/3
-q1a6watt-1go23a1,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of getting a prime number.,1/2
-qsnd7ft-vj6umb,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 9.,1/9
-qtxfcc6-19hgzv2,Mathematics,Probability,True,calculated,"rule 1669, 0.1923076923",A bag has 6 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,5/26
-q1po62zh-l9ut4z,Mathematics,Probability,True,calculated,"rule 1670, 0.3333333333","The probability that Ada passes is 2/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/3
-qb6ps02-1ewjz56,Mathematics,Probability,True,pending,,A fair coin is tossed 4 times. Find the probability of getting at least one head.,15/16
-qhyrflf-a4jz6h,Mathematics,Probability,True,calculated,"rule 1673, 0.5555555556","A box has 1 white, 4 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black.",5/9
-qjzpqr3-w096zv,Mathematics,Probability,True,calculated,"rule 1670, 0.1714285714","The probability that Ada passes is 2/5 and that Bola passes is 3/7. If the events are independent, find the probability that both pass.",6/35
-q1aiqvul-14sgxg1,Mathematics,Probability,True,calculated,"rule 1669, 0.06666666667",A bag has 3 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,1/15
-qrj2fv5-hv8bff,Mathematics,Probability,True,calculated,"rule 1673, 0.5833333333","A box has 2 white, 5 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black.",7/12
-q15foy75-18jkuuh,Mathematics,Probability,True,calculated,"rule 1669, 0.2857142857",A bag has 4 red and 3 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/7
-q16213jv-1kwv6ij,Mathematics,Probability,True,pending,,A card is drawn from a pack of 52. Find the probability of getting a red card.,1/2
-q1w1980d-1ay1yjx,Mathematics,Probability,True,calculated,"rule 1673, 0.7142857143","A box has 2 white, 3 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",5/7
-q331w09-dc90gl,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of getting the number 6.,1/6
-qapgm64-1sdq88o,Mathematics,Probability,True,calculated,"rule 1669, 0.1666666667",A bag has 4 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,1/6
-q8jywvr-exgr6j,Mathematics,Probability,True,calculated,"rule 1670, 0.06666666667","The probability that Ada passes is 1/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",1/15
-q8lxx2q-73yvhw,Mathematics,Probability,True,calculated,"rule 1673, 0.5454545455","A box has 2 white, 4 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black.",6/11
-q1k4bf7o-xegwlo,Mathematics,Probability,True,calculated,"rule 1669, 0.2272727273",A bag has 6 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,5/22
-qtng5c5-12hhqjh,Mathematics,Probability,True,calculated,"rule 1670, 0.1333333333","The probability that Ada passes is 2/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",2/15
-q10cz5mz-c51s33,Mathematics,Probability,True,calculated,"rule 1673, 0.5","A box has 1 white, 3 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black.",1/2
-q17dfucm-9m0bni,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 3.,1/18
-q10srm3f-18qpzpv,Mathematics,Probability,True,calculated,"rule 1670, 0.1428571429","The probability that Ada passes is 1/3 and that Bola passes is 3/7. If the events are independent, find the probability that both pass.",1/7
-qlxxt4m-b6h8jg,Mathematics,Probability,True,calculated,"rule 1673, 0.6666666667","A box has 1 white, 5 black and 3 green balls. One ball is picked at random. Find the probability that it is white or black.",2/3
-q1jxreot-1balq9z,Mathematics,Probability,True,calculated,"rule 1670, 0.1666666667","The probability that Ada passes is 1/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/6
-qc439nn-1aadasn,Mathematics,Probability,True,pending,,A card is drawn from a pack of 52. Find the probability of getting a heart.,1/4
+q4gnzuj-h23ci1,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 10P3.,720
+q1j3n4tl-sibw71,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 5C4.,5
+qynnpqp-h6haad,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word ADDRESS be arranged?,1260
+qqvjxt1-1us9rkz,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 6 people sit round a circular table?,120
+q118nxa1-1fu5for,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 6 is chosen from 7 men and 6 women. How many committees have 3 men and 3 women?,700
+q13yrkq6-10o93p0,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 2-digit numbers can be formed from 6 different non-zero digits if no digit is repeated?,30
+q1479u7f-yw5x43,Mathematics,Permutation and combination,True,calculated,M22-O01.2,12 people shake hands once with each other. How many handshakes occur?,66
+q3wsbnu-1i25of4,Mathematics,Permutation and combination,True,calculated,M22-O01.1,In how many ways can 6 different books be arranged on a shelf?,720
+q10pn7mj-diwzpr,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 6C4.,15
+qtlcefp-23ms61,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word LETTER be arranged?,180
+q1crnmce-e93zx2,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 7 people sit round a circular table?,720
+q1jex2eq-1r2v9rw,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 3 is chosen from 5 men and 5 women. How many committees have 1 man and 2 women?,50
+q1p3jli-353foa,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 2-digit numbers can be formed from 9 different non-zero digits if no digit is repeated?,72
+qs0v2xu-lpbgrw,Mathematics,Permutation and combination,True,calculated,M22-O01.2,11 people shake hands once with each other. How many handshakes occur?,55
+q10ymgr1-ql14kd,Mathematics,Permutation and combination,True,calculated,M22-O01.1,In how many ways can 7 different books be arranged on a shelf?,5040
+qn1lcmq-1b58kks,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 7P3.,210
+qo5j7qe-genyo0,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 6C3.,20
+qr9bmbz-rrc077,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word PARALLEL be arranged?,3360
+ql9v06u-4mpgpi,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 4 people sit round a circular table?,6
+q197e243-1b7jbwv,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 2 is chosen from 7 men and 6 women. How many committees have 1 man and 1 woman?,42
+q15p4cfw-1n9uf0i,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 3-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?,60
+qm3fcue-sz1z6,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 7P2.,42
+q14kqvz6-1p1hke8,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 10C2.,45
+qqy6xaa-h0za5i,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 5 people sit round a circular table?,24
+q6gu3ix-dcfmmv,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 4 is chosen from 7 men and 4 women. How many committees have 1 man and 3 women?,28
+qaxqto5-1mk8hr3,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 3-digit numbers can be formed from 8 different non-zero digits if no digit is repeated?,336
+q1i3deuq-zsm43a,Mathematics,Permutation and combination,True,calculated,M22-O01.2,10 people shake hands once with each other. How many handshakes occur?,45
+q4cw4gj-1sjticv,Mathematics,Permutation and combination,True,calculated,M22-O01.1,In how many ways can 3 different books be arranged on a shelf?,6
+q1qt0q2-14ja9po,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 5P3.,60
+q1knx67c-1e0fc48,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 11C3.,165
+q1le1y97-em13nr,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word CARRIAGE be arranged?,10080
+q5q9xad-1yao3g1,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 3 is chosen from 6 men and 4 women. How many committees have 2 men and 1 woman?,60
+qgq9hdh-f94khp,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 2-digit numbers can be formed from 4 different non-zero digits if no digit is repeated?,12
+q12ehfln-1ftxxm7,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 6P2.,30
+qvuprdw-ie8jiw,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 8C2.,28
+qocnvn5-z7xn4z,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word COMMITTEE be arranged?,45360
+q1rpcw50-6n3v18,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 5 is chosen from 5 men and 5 women. How many committees have 2 men and 3 women?,100
+q1u2mh7z-17lbbgf,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 3-digit numbers can be formed from 9 different non-zero digits if no digit is repeated?,504
+q1ic4jxn-bhdqod,Mathematics,Permutation and combination,True,calculated,M22-O01.1,In how many ways can 4 different books be arranged on a shelf?,24
+qsqbf80-wxqrpo,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 8P2.,56
+qshmkcg-1htsj58,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 7C4.,35
+qt7lwsl-1rxle6r,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word BOOKKEEPER be arranged?,151200
+q1vhm7ww-1xzfw30,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 5 is chosen from 5 men and 3 women. How many committees have 3 men and 2 women?,30
+quwubfz-1pycjfj,Mathematics,Permutation and combination,True,calculated,M22-O01.1,In how many ways can 8 different books be arranged on a shelf?,40320
+q8qfu31-12k0nv7,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 8C4.,70
+qkfdp0g-mcsgx8,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word SUCCESS be arranged?,420
+qg2myoi-xvsg5o,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 9 people sit round a circular table?,40320
+q1fnloyy-1evry,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 2 is chosen from 6 men and 3 women. How many committees have 1 man and 1 woman?,18
+q1kfsv63-1s46q9j,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 3-digit numbers can be formed from 7 different non-zero digits if no digit is repeated?,210
+qrb235t-zfohax,Mathematics,Permutation and combination,True,calculated,M22-O01.2,6 people shake hands once with each other. How many handshakes occur?,15
+q1qhwu1u-6hr9ks,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 10C3.,120
+qvpurhy-1gbrx1g,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word PEOPLE be arranged?,180
+q19cznfv-1be3m47,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 3 is chosen from 5 men and 6 women. How many committees have 1 man and 2 women?,75
+qd9avaf-b18kij,Mathematics,Permutation and combination,True,calculated,M22-O01.2,7 people shake hands once with each other. How many handshakes occur?,21
+q9fw256-1ubmp8i,Mathematics,Permutation and combination,True,calculated,M22-O01.1,Find 10P2.,90
+qddys1c-12dgbau,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 7C2.,21
+q1vw361b-1j3ztlb,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 8 people sit round a circular table?,5040
+q1vefdb5-1nkcd2p,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many 2-digit numbers can be formed from 5 different non-zero digits if no digit is repeated?,20
+q13mgmwh-g5l765,Mathematics,Permutation and combination,True,calculated,M22-O01.4,In how many ways can the letters of the word SEVEN be arranged?,60
+qwbfegg-1yx2368,Mathematics,Permutation and combination,True,calculated,M22-O01.2,A committee of 2 is chosen from 5 men and 4 women. How many committees have 1 man and 1 woman?,20
+qhqe60x-19d4tip,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown once. Find the probability of getting a multiple of 3.,1/3
+q1v0uejd-1iheo1j,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 6.,5/36
+q1caji31-1naypb9,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 5 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/9
+q149uznc-1ueo5oa,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 3/5 and that Bola passes is 2/5. If the events are independent, find the probability that both pass.",6/25
+qeoqhxw-15fe7cw,Mathematics,Probability,True,calculated,M23-O01.6,A fair coin is tossed 2 times. Find the probability of getting at least one head.,3/4
+qmthdtb-m0wxc7,Mathematics,Probability,True,calculated,M23-O01.2,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a king.,1/13
+q9y7s6w-1s5b53u,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 5 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",7/9
+qyz2te-1caarsq,Mathematics,Probability,True,calculated,M23-O01.3,P(A) = 1/4 and P(B) = 1/3 for mutually exclusive events. Find P(A or B).,7/12
+qrnxwlp-8wf1e9,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 3 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,3/28
+ql82dm7-4ql3wp,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 2/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/5
+qfl1ymg-rp4xz2,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 2 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black.",4/9
+q10fktrr-pjz589,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 8.,5/36
+q8chj4x-13cztt9,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 5 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/11
+q1s18upl-17xh1zp,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 1/4 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",1/20
+q19v13uo-bu5gi8,Mathematics,Probability,True,calculated,M23-O01.6,A fair coin is tossed 3 times. Find the probability of getting at least one head.,7/8
+qxfcctt-1cb8ud,Mathematics,Probability,True,calculated,M23-O01.2,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting an ace.,1/13
+q1c8a5vs-pdhwx8,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown once. Find the probability of getting an even number.,1/2
+q1vjnvl9-1mg5i4v,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 5.,1/9
+q3t8j7j-gd6kyz,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 5 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,5/33
+qj5ajtj-9ddi7p,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 3/5 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",3/10
+qam8a54-j1mwqm,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 4 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black.",3/5
+q17dw19n-1x6mugh,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown once. Find the probability of getting a number less than 3.,1/3
+qjol82j-8eqmqz,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 4.,1/12
+q7x99m0-17rh7pc,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 7 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,7/26
+qpg7tz9-1yn45sf,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 1/4 and that Bola passes is 3/7. If the events are independent, find the probability that both pass.",3/28
+q1ppk1f1-1gkw9pf,Mathematics,Probability,True,calculated,M23-O01.2,"A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a picture card (J, Q or K).",3/13
+qtvr456-4ilcba,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 1 white, 5 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",3/4
+qr8bkdv-kxoq4p,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 4 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,6/55
+q17x8aku-4elazo,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 3/5 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",3/25
+q1byhvo8-3ayhb0,Mathematics,Probability,True,calculated,M23-O01.6,A fair coin is tossed 5 times. Find the probability of getting at least one head.,31/32
+q1axu738-xbh27u,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 1 white, 3 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",2/3
+qdz8hur-7ceej1,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown once. Find the probability of getting a number greater than 4.,1/3
+qknzloy-13kg6pq,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 10.,1/12
+q15yiibk-oenny8,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 7 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,7/22
+quf9yem-xq4uco,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 1/4 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/8
+q1f4s534-n4oj80,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 4 black and 3 green balls. One ball is picked at random. Find the probability that it is white or black.",2/3
+q1a6watt-1go23a1,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown once. Find the probability of getting a prime number.,1/2
+qsnd7ft-vj6umb,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 9.,1/9
+qtxfcc6-19hgzv2,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 6 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,5/26
+q1po62zh-l9ut4z,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 2/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/3
+qb6ps02-1ewjz56,Mathematics,Probability,True,calculated,M23-O01.6,A fair coin is tossed 4 times. Find the probability of getting at least one head.,15/16
+qhyrflf-a4jz6h,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 1 white, 4 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black.",5/9
+qjzpqr3-w096zv,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 2/5 and that Bola passes is 3/7. If the events are independent, find the probability that both pass.",6/35
+q1aiqvul-14sgxg1,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 3 red and 7 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,1/15
+qrj2fv5-hv8bff,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 5 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black.",7/12
+q15foy75-18jkuuh,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 4 red and 3 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/7
+q16213jv-1kwv6ij,Mathematics,Probability,True,calculated,M23-O01.2,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a red card.,1/2
+q1w1980d-1ay1yjx,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 3 black and 2 green balls. One ball is picked at random. Find the probability that it is white or black.",5/7
+q331w09-dc90gl,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown once. Find the probability of getting the number 6.,1/6
+qapgm64-1sdq88o,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 4 red and 5 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,1/6
+q8jywvr-exgr6j,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 1/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",1/15
+q8lxx2q-73yvhw,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 2 white, 4 black and 5 green balls. One ball is picked at random. Find the probability that it is white or black.",6/11
+q1k4bf7o-xegwlo,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 6 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,5/22
+qtng5c5-12hhqjh,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 2/3 and that Bola passes is 1/5. If the events are independent, find the probability that both pass.",2/15
+q10cz5mz-c51s33,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 1 white, 3 black and 4 green balls. One ball is picked at random. Find the probability that it is white or black.",1/2
+q17dfucm-9m0bni,Mathematics,Probability,True,calculated,M23-O01.2,Two fair dice are thrown. Find the probability that the sum is 3.,1/18
+q10srm3f-18qpzpv,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 1/3 and that Bola passes is 3/7. If the events are independent, find the probability that both pass.",1/7
+qlxxt4m-b6h8jg,Mathematics,Probability,True,calculated,M23-O01.3,"A box has 1 white, 5 black and 3 green balls. One ball is picked at random. Find the probability that it is white or black.",2/3
+q1jxreot-1balq9z,Mathematics,Probability,True,calculated,M23-O01.4,"The probability that Ada passes is 1/3 and that Bola passes is 1/2. If the events are independent, find the probability that both pass.",1/6
+qc439nn-1aadasn,Mathematics,Probability,True,calculated,M23-O01.2,A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a heart.,1/4
 q17is07e-1bcd90q,Physics,Measurements and units,True,calculated,integrity.py independent arithmetic,Convert 60 mm to cm.,6 cm
 qavosd8-hb4qt8,Physics,Measurements and units,True,calculated,integrity.py independent arithmetic,Convert 324 km/h to m/s.,90 m/s
 q1szlo72-1axvac8,Physics,Measurements and units,True,pending,,The dimensions of acceleration are ___.,LT⁻²
@@ -2732,65 +2732,65 @@ q6a0ggy-hq6ea6,Physics,Structure of matter and kinetic theory,True,calculated,P2
 qbvjv3x-1k4264t,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 4. The average kinetic energy of its molecules is multiplied by ___.,4
 q1ik5vlu-10jc5xw,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.1,The absolute temperature of a gas is multiplied by 3. The average kinetic energy of its molecules is multiplied by ___.,3
 qtz4szj-7630ff,Physics,Structure of matter and kinetic theory,True,calculated,P20-O04.2,"If the volume of a fixed amount of ideal gas is reduced to 1/2 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___.",increases (about 2 times)
-q1rv7185-1m3pp3x,Physics,Heat transfer,True,calculated,"rule 2733, 200 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 0.2 m when the temperature difference is 10 K.",200 W
-q1vtu0ag-13u2hc0,Physics,Heat transfer,True,pending,,Heat from the Sun reaches the Earth by ___.,radiation
-qip16s4-gls8im,Physics,Heat transfer,True,pending,,Which of the following is the best conductor of heat?,copper
-qfh5m3o-1fnz70i,Physics,Heat transfer,True,pending,,Which surface is the best absorber and emitter of radiation?,dull black
-q19lg45u-2nbl2u,Physics,Heat transfer,True,pending,,"In a vacuum flask, the silvered walls reduce heat loss by ___.",radiation
-q1q3sz50-1uzucwe,Physics,Heat transfer,True,pending,,Convection occurs in ___.,liquids and gases
-q1i0ar1j-1snohw3,Physics,Heat transfer,True,pending,,The rate of conduction through a rod does NOT depend on ___.,the colour of the rod
-q1whg670-kzwspe,Physics,Heat transfer,True,calculated,"rule 2733, 200 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 10 K.",200 W
-q1598jq3-1ty4ho5,Physics,Heat transfer,True,calculated,"rule 2733, 500 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 10 K.",500 W
-q7vdase-1sru6us,Physics,Heat transfer,True,calculated,"rule 2733, 800 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 1 m when the temperature difference is 20 K.",800 W
-q1ug5y7-rani77,Physics,Heat transfer,True,calculated,"rule 2733, 4000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.5 m when the temperature difference is 100 K.",4000 W
-qbcq0hl-kr9qfp,Physics,Heat transfer,True,calculated,"rule 2733, 20 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K.",20 W
-q6ej9xg-9lvpgo,Physics,Heat transfer,True,calculated,"rule 2733, 800 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 1 m when the temperature difference is 100 K.",800 W
-qlam4vb-1rrmnor,Physics,Heat transfer,True,calculated,"rule 2733, 8000 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 20 K.",8000 W
-q13dijcj-50cio5,Physics,Heat transfer,True,calculated,"rule 2733, 250 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 50 K.",250 W
-q1e6tv1q-hlwww,Physics,Heat transfer,True,calculated,"rule 2733, 160 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K.",160 W
-q1b6r5zq-1f2iaow,Physics,Heat transfer,True,calculated,"rule 2733, 250 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 1 m when the temperature difference is 100 K.",250 W
-q1ovcqe2-1y3ezle,Physics,Heat transfer,True,calculated,"rule 2733, 50 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 10 K.",50 W
-q12zkqek-1pvyurk,Physics,Heat transfer,True,calculated,"rule 2733, 2500 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 100 K.",2500 W
-qbskypz-1v7lg8h,Physics,Heat transfer,True,calculated,"rule 2733, 200 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K.",200 W
-qrls5wj-38jm9x,Physics,Heat transfer,True,calculated,"rule 2733, 2000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 100 K.",2000 W
-q1gipu2t-1pnrwsv,Physics,Heat transfer,True,calculated,"rule 2733, 320 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 20 K.",320 W
-q1cvg9r5-1j2vy89,Physics,Heat transfer,True,calculated,"rule 2733, 2000 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 1 m when the temperature difference is 50 K.",2000 W
-q1q91zsq-1a1g9tu,Physics,Heat transfer,True,calculated,"rule 2733, 40 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 20 K.",40 W
-qfv4rgf-t5n7gv,Physics,Heat transfer,True,calculated,"rule 2733, 200 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.05 m² and length 1 m when the temperature difference is 10 K.",200 W
-qkfu0ma-1h9lt5s,Physics,Heat transfer,True,calculated,"rule 2733, 500 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K.",500 W
-q19kvest-10skf7b,Physics,Heat transfer,True,calculated,"rule 2733, 10000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 100 K.",10000 W
-qleccup-1frdvkh,Physics,Heat transfer,True,calculated,"rule 2733, 4000 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K.",4000 W
-q1wybngn-1mvhfc9,Physics,Heat transfer,True,calculated,"rule 2733, 1000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 1 m when the temperature difference is 100 K.",1000 W
-q180pazp-wskw97,Physics,Heat transfer,True,calculated,"rule 2733, 2000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K.",2000 W
-q1sa2owr-1i7ye8x,Physics,Heat transfer,True,calculated,"rule 2733, 80 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 20 K.",80 W
-q1u55qkw-1q186du,Physics,Heat transfer,True,calculated,"rule 2733, 100 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K.",100 W
-q1py4zjj-st247x,Physics,Heat transfer,True,calculated,"rule 2733, 100 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 1 m when the temperature difference is 20 K.",100 W
-qzl06fx-3qnuxh,Physics,Heat transfer,True,calculated,"rule 2733, 500 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 10 K.",500 W
-q1cyrgnc-16p5ovc,Physics,Heat transfer,True,calculated,"rule 2733, 40 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.02 m² and length 1 m when the temperature difference is 20 K.",40 W
-q1xu2qun-wxhxmd,Physics,Heat transfer,True,calculated,"rule 2733, 10000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 50 K.",10000 W
-q10khlb4-1czlt0i,Physics,Heat transfer,True,calculated,"rule 2733, 1000 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 20 K.",1000 W
-q3fb6fe-1i8ga7m,Physics,Heat transfer,True,calculated,"rule 2733, 500 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 100 K.",500 W
-q1w24hn0-az5b9c,Physics,Heat transfer,True,calculated,"rule 2733, 500 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 20 K.",500 W
-q1t8j2pl-17iphk5,Physics,Heat transfer,True,calculated,"rule 2733, 40000 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 100 K.",40000 W
-q1jjkdaz-1hxpe6v,Physics,Heat transfer,True,calculated,"rule 2733, 400 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K.",400 W
-qtgg9mo-1acelrk,Physics,Heat transfer,True,calculated,"rule 2733, 1000 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 100 K.",1000 W
-qpa03vf-1uuut77,Physics,Heat transfer,True,calculated,"rule 2733, 1000 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 50 K.",1000 W
-q1urrr1g-xfgfcw,Physics,Heat transfer,True,calculated,"rule 2733, 250 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 10 K.",250 W
-q1wz7llr-1bnp2l3,Physics,Heat transfer,True,calculated,"rule 2733, 800 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 10 K.",800 W
-qn3lnzz-17zqrwr,Physics,Heat transfer,True,calculated,"rule 2733, 400 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 1 m when the temperature difference is 100 K.",400 W
-qc9wz2m-1297586,Physics,Heat transfer,True,calculated,"rule 2733, 8000 W","Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 100 K.",8000 W
-qt58bkn-i236ll,Physics,Heat transfer,True,calculated,"rule 2733, 625 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 50 K.",625 W
-qfw0ldh-1u44579,Physics,Heat transfer,True,calculated,"rule 2733, 40 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 20 K.",40 W
-qkymp0g-20njfg,Physics,Heat transfer,True,calculated,"rule 2733, 200 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 50 K.",200 W
-q1m7e31p-sepjpl,Physics,Heat transfer,True,calculated,"rule 2733, 100 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 1 m when the temperature difference is 10 K.",100 W
-q1w7prge-vaz4f8,Physics,Heat transfer,True,calculated,"rule 2733, 100 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 20 K.",100 W
-q1o8fyhi-tp4ctq,Physics,Heat transfer,True,calculated,"rule 2733, 40 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 10 K.",40 W
-q384rjh-1f4bb8z,Physics,Heat transfer,True,calculated,"rule 2733, 40 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K.",40 W
-q1fsigea-ywhj1m,Physics,Heat transfer,True,calculated,"rule 2733, 500 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 1 m when the temperature difference is 100 K.",500 W
-qhlp5s3-103ie5j,Physics,Heat transfer,True,calculated,"rule 2733, 100 W","Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 10 K.",100 W
-q3q9kap-5qcktv,Physics,Heat transfer,True,calculated,"rule 2733, 80 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 20 K.",80 W
-q1v4vmxd-fwdmd3,Physics,Heat transfer,True,calculated,"rule 2733, 100 W","Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 20 K.",100 W
-qe4o7an-1yifq4z,Physics,Heat transfer,True,calculated,"rule 2733, 400 W","Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 100 K.",400 W
+q1rv7185-1m3pp3x,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 0.2 m when the temperature difference is 10 K.",200 W
+q1vtu0ag-13u2hc0,Physics,Heat transfer,True,physics desk review,P21-O01.1,Heat from the Sun reaches the Earth by ___.,radiation
+qip16s4-gls8im,Physics,Heat transfer,True,physics desk review,P21-O04.1,Which of the following is the best conductor of heat?,copper
+qfh5m3o-1fnz70i,Physics,Heat transfer,True,physics desk review,P21-O03.1,"For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?",dull black
+q19lg45u-2nbl2u,Physics,Heat transfer,True,physics desk review,P21-O05.1,"In a vacuum flask, the silvered walls reduce heat loss by ___.",radiation
+q1q3sz50-1uzucwe,Physics,Heat transfer,True,physics desk review,P21-O01.1,Convection occurs in ___.,liquids and gases
+q1i0ar1j-1snohw3,Physics,Heat transfer,True,physics desk review,P21-O04.1,The rate of conduction through a rod does NOT depend on ___.,the colour of the rod
+q1whg670-kzwspe,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 10 K.",200 W
+q1598jq3-1ty4ho5,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 10 K.",500 W
+q7vdase-1sru6us,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 1 m when the temperature difference is 20 K.",800 W
+q1ug5y7-rani77,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.5 m when the temperature difference is 100 K.",4000 W
+qbcq0hl-kr9qfp,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K.",20 W
+q6ej9xg-9lvpgo,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 1 m when the temperature difference is 100 K.",800 W
+qlam4vb-1rrmnor,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 20 K.",8000 W
+q13dijcj-50cio5,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 50 K.",250 W
+q1e6tv1q-hlwww,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K.",160 W
+q1b6r5zq-1f2iaow,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 1 m when the temperature difference is 100 K.",250 W
+q1ovcqe2-1y3ezle,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 10 K.",50 W
+q12zkqek-1pvyurk,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 100 K.",2500 W
+qbskypz-1v7lg8h,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K.",200 W
+qrls5wj-38jm9x,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 100 K.",2000 W
+q1gipu2t-1pnrwsv,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 20 K.",320 W
+q1cvg9r5-1j2vy89,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 1 m when the temperature difference is 50 K.",2000 W
+q1q91zsq-1a1g9tu,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 20 K.",40 W
+qfv4rgf-t5n7gv,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.05 m² and length 1 m when the temperature difference is 10 K.",200 W
+qkfu0ma-1h9lt5s,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K.",500 W
+q19kvest-10skf7b,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 100 K.",10000 W
+qleccup-1frdvkh,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K.",4000 W
+q1wybngn-1mvhfc9,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 1 m when the temperature difference is 100 K.",1000 W
+q180pazp-wskw97,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 20 K.",2000 W
+q1sa2owr-1i7ye8x,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 20 K.",80 W
+q1u55qkw-1q186du,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K.",100 W
+q1py4zjj-st247x,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 1 m when the temperature difference is 20 K.",100 W
+qzl06fx-3qnuxh,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 10 K.",500 W
+q1cyrgnc-16p5ovc,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.02 m² and length 1 m when the temperature difference is 20 K.",40 W
+q1xu2qun-wxhxmd,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 50 K.",10000 W
+q10khlb4-1czlt0i,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.1 m when the temperature difference is 20 K.",1000 W
+q3fb6fe-1i8ga7m,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 100 K.",500 W
+q1w24hn0-az5b9c,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 20 K.",500 W
+q1t8j2pl-17iphk5,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.1 m² and length 0.1 m when the temperature difference is 100 K.",40000 W
+q1jjkdaz-1hxpe6v,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K.",400 W
+qtgg9mo-1acelrk,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 100 K.",1000 W
+qpa03vf-1uuut77,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 50 K.",1000 W
+q1urrr1g-xfgfcw,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.1 m² and length 0.2 m when the temperature difference is 10 K.",250 W
+q1wz7llr-1bnp2l3,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 10 K.",800 W
+qn3lnzz-17zqrwr,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.01 m² and length 1 m when the temperature difference is 100 K.",400 W
+qc9wz2m-1297586,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.1 m when the temperature difference is 100 K.",8000 W
+qt58bkn-i236ll,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 0.2 m when the temperature difference is 50 K.",625 W
+qfw0ldh-1u44579,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 20 K.",40 W
+qkymp0g-20njfg,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 50 K.",200 W
+q1m7e31p-sepjpl,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 1 m when the temperature difference is 10 K.",100 W
+q1w7prge-vaz4f8,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 20 K.",100 W
+q1o8fyhi-tp4ctq,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 10 K.",40 W
+q384rjh-1f4bb8z,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 10 K.",40 W
+q1fsigea-ywhj1m,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 1 m when the temperature difference is 100 K.",500 W
+qhlp5s3-103ie5j,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 100 W/m K, area 0.05 m² and length 0.5 m when the temperature difference is 10 K.",100 W
+q3q9kap-5qcktv,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 20 K.",80 W
+q1v4vmxd-fwdmd3,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 20 K.",100 W
+qe4o7an-1yifq4z,Physics,Heat transfer,True,calculated,P21-O02.1,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.5 m when the temperature difference is 100 K.",400 W
 qgew35z-cz8975,Physics,Waves,True,calculated,"rule 121, 50 m/s",A wave has a frequency of 50 Hz and a wavelength of 1 m. Find its speed.,50 m/s
 q1ynzzn3-1pslltl,Physics,Waves,True,pending,,A wave travels at 360 m/s with a frequency of 600 Hz. Find its wavelength.,0.6 m
 qxq5dic-bu0dqy,Physics,Waves,True,pending,,A wave has a period of 0.01 s. Find its frequency.,100 Hz
@@ -4604,48 +4604,48 @@ q1yf8u24-1azxxjs,Chemistry,Rates of chemical reaction,True,calculated,"rule 4554
 qcjimf4-m2hbzi,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 160 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 10 units at 25 °C, what is the rate at 65 °C?",160 units
 q10fqkna-1cmai50,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 16 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 50 °C?",16 units
 qczame1-13zykaj,Chemistry,Rates of chemical reaction,True,calculated,"rule 4553, 40 units","The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 20 °C, what is the rate at 50 °C?",40 units
-qlpeltp-flj3v1,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
-q2srnib-1ah0hlz,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
-q1oizrmu-11s9h8s,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the pressure is increased?",the equilibrium shifts to the right
-qjltbii-n16wkq,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the pressure is decreased?",the equilibrium shifts to the left
-q15zg620-13pkfxw,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-qua51gk-1y8vu4g,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
-q1yedmxg-1xok47e,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
-qnyxfgb-1vg7wqp,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the pressure is increased?",the equilibrium shifts to the left
-q1i8hggb-1e525j,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the pressure is decreased?",the equilibrium shifts to the right
-qcbodl5-5z9zeh,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-q1q8txbf-z0wj9f,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
-qe4g6q9-c2md61,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
-qi6c0fo-9u2tvm,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the pressure is increased?",the equilibrium shifts to the right
-q5g9nw-1tln19g,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the pressure is decreased?",the equilibrium shifts to the left
-q1s7hiv2-ia4kqi,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-qw51ip5-160gbst,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
-q19zbcmv-z7nlqv,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
-q14usvb6-18x3x18,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the pressure is increased?",no effect on the position of equilibrium
-qp1emlq-1lyhf16,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the pressure is decreased?",no effect on the position of equilibrium
-qyi3t5w-zyovb8,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-q1bpefo1-raz1g5,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
-quy6pvj-jgsgvz,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
-q1utkt2i-138hu8k,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the pressure is increased?",the equilibrium shifts to the left
-q1uads9i-1ksycky,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the pressure is decreased?",the equilibrium shifts to the right
-q6ip29o-1nuphf0,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-q1893p3g-8xhck6,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
-q68z4sc-1e923oc,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
-q14stmwz-hlocnr,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the pressure is increased?",the equilibrium shifts to the left
-q1tpvvjn-sg2pm9,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the pressure is decreased?",the equilibrium shifts to the right
-qqvr5cx-1cr37xr,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-q1ah7w35-1nbonan,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
-q1s4rpen-13qvtj9,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
-qc2ggp6-1ungbam,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the pressure is increased?",no effect on the position of equilibrium
-q1q788ty-1r2o83s,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the pressure is decreased?",no effect on the position of equilibrium
-q1y03lzw-j6ovyu,Chemistry,Chemical equilibria,True,pending,,"For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
-q1rul116-1cmhhr4,Chemistry,Chemical equilibria,True,pending,,The equilibrium constant expression for H₂ + I₂ ⇌ 2HI is ___.,[HI]²/([H₂][I₂])
-q11oz2t1-1urnf6p,Chemistry,Chemical equilibria,True,pending,,"At equilibrium, ___.",the forward and reverse reaction rates are equal
-qi6aeaj-1auivd5,Chemistry,Chemical equilibria,True,pending,,The value of the equilibrium constant changes with ___.,temperature
-q1aigry0-wy34wg,Chemistry,Chemical equilibria,True,pending,,"In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, the equilibrium is shifted to the right by ___.",removing the hydrogen formed
-qz67nc1-ihn5kd,Chemistry,Chemical equilibria,True,pending,,The equilibrium constant expression for N₂O₄ ⇌ 2NO₂ is ___.,[NO₂]²/[N₂O₄]
-qikl8ra-1dec28s,Chemistry,Chemical equilibria,True,pending,,The equilibrium constant expression for N₂ + 3H₂ ⇌ 2NH₃ is ___.,[NH₃]²/([N₂][H₂]³)
-qam7y8a-1cxhxrm,Chemistry,Chemical equilibria,True,pending,,The equilibrium constant expression for 2SO₂ + O₂ ⇌ 2SO₃ is ___.,[SO₃]²/([SO₂]²[O₂])
+qlpeltp-flj3v1,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
+q2srnib-1ah0hlz,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
+q1oizrmu-11s9h8s,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?",the equilibrium shifts to the right
+qjltbii-n16wkq,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?",the equilibrium shifts to the left
+q15zg620-13pkfxw,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+qua51gk-1y8vu4g,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
+q1yedmxg-1xok47e,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
+qnyxfgb-1vg7wqp,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?",the equilibrium shifts to the left
+q1i8hggb-1e525j,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?",the equilibrium shifts to the right
+qcbodl5-5z9zeh,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+q1q8txbf-z0wj9f,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
+qe4g6q9-c2md61,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
+qi6c0fo-9u2tvm,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?",the equilibrium shifts to the right
+q5g9nw-1tln19g,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?",the equilibrium shifts to the left
+q1s7hiv2-ia4kqi,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+qw51ip5-160gbst,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is raised?",the equilibrium shifts to the left
+q19zbcmv-z7nlqv,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is lowered?",the equilibrium shifts to the right
+q14usvb6-18x3x18,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?",no effect on the position of equilibrium
+qp1emlq-1lyhf16,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?",no effect on the position of equilibrium
+qyi3t5w-zyovb8,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+q1bpefo1-raz1g5,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
+quy6pvj-jgsgvz,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
+q1utkt2i-138hu8k,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?",the equilibrium shifts to the left
+q1uads9i-1ksycky,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?",the equilibrium shifts to the right
+q6ip29o-1nuphf0,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+q1893p3g-8xhck6,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
+q68z4sc-1e923oc,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
+q14stmwz-hlocnr,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?",the equilibrium shifts to the left
+q1tpvvjn-sg2pm9,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?",the equilibrium shifts to the right
+qqvr5cx-1cr37xr,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+q1ah7w35-1nbonan,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is raised?",the equilibrium shifts to the right
+q1s4rpen-13qvtj9,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is lowered?",the equilibrium shifts to the left
+qc2ggp6-1ungbam,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?",no effect on the position of equilibrium
+q1q788ty-1r2o83s,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?",no effect on the position of equilibrium
+q1y03lzw-j6ovyu,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,"For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when a catalyst is added?",no effect on the position of equilibrium
+q1rul116-1cmhhr4,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O03.2,The concentration expression Kc for the gas equilibrium H₂ + I₂ ⇌ 2HI is ___.,[HI]²/([H₂][I₂])
+q11oz2t1-1urnf6p,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.1,"At equilibrium, ___.",the forward and reverse reaction rates are equal
+qi6aeaj-1auivd5,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O03.1,The value of the equilibrium constant changes with ___.,temperature
+q1aigry0-wy34wg,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.3,"In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, with both solids present and temperature fixed, the equilibrium is shifted to the right by ___.",removing the hydrogen formed
+qz67nc1-ihn5kd,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O03.2,The concentration expression Kc for the gas equilibrium N₂O₄ ⇌ 2NO₂ is ___.,[NO₂]²/[N₂O₄]
+qikl8ra-1dec28s,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O03.2,The concentration expression Kc for the gas equilibrium N₂ + 3H₂ ⇌ 2NH₃ is ___.,[NH₃]²/([N₂][H₂]³)
+qam7y8a-1cxhxrm,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O03.2,The concentration expression Kc for the gas equilibrium 2SO₂ + O₂ ⇌ 2SO₃ is ___.,[SO₃]²/([SO₂]²[O₂])
 qtlsjr4-1s9gh3k,Chemistry,Non-metals and their compounds,True,pending,,Hydrogen is prepared in the laboratory from ___.,zinc and dilute hydrochloric acid
 qlh2d9d-1cjp2hb,Chemistry,Non-metals and their compounds,True,pending,,Oxygen is prepared in the laboratory from ___.,heating potassium chlorate(V) with manganese(IV) oxide
 q1k2cu3c-opyo70,Chemistry,Non-metals and their compounds,True,pending,,Chlorine is prepared in the laboratory from ___.,manganese(IV) oxide and concentrated hydrochloric acid
@@ -5902,24 +5902,24 @@ q1aqglvn-aasy09,Mathematics,Measures of dispersion,True,mathematics desk review,
 qluo53u-a85hoe,Mathematics,Measures of dispersion,True,calculated,M21-O01.8,"Values 2, 4 and 6 have frequencies 1, 2 and 1. Find the population variance.",2
 q1wwg40-o50yoo,Mathematics,Measures of dispersion,True,calculated,M21-O01.7,"For values 2, 4 and 6 with frequencies 1, 2 and 1, find the grouped mean deviation about the mean.",1
 qz5sbrm-1hpt80c,Mathematics,Measures of dispersion,True,calculated,M21-O01.9,"For values 2, 4 and 6 with frequencies 1, 2 and 1, find the population standard deviation.",√2
-qd5w3wu-1mf736e,Mathematics,Permutation and combination,True,pending,,How many ways can 4 books be arranged on a shelf?,24
-q1pdjf53-1p5jcf5,Mathematics,Permutation and combination,True,calculated,"rule 1608, 15",Find 6C2.,15
-qxp7srw-16bcghu,Mathematics,Permutation and combination,True,pending,,Arrangements of the letters of LEVEL.,30
-q1xxg9ll-1yl2xex,Mathematics,Permutation and combination,True,pending,,How many ordered selections of two different objects can be made from seven?,42
-qqmm484-1piei7k,Mathematics,Permutation and combination,True,pending,,How many committees of three can be selected from ten people?,120
-qlhgjsz-1nu8wn1,Mathematics,Permutation and combination,True,pending,,How many distinct arrangements can be made from the letters of LEVEL?,30
-q1ow2jrb-z7da5n,Mathematics,Permutation and combination,True,pending,,In how many ways can 6 distinct people sit around a round table?,120
-q1t6xs4v-417mql,Mathematics,Permutation and combination,True,pending,,Five people sit around a round table. In how many arrangements can they sit?,24
-q1dv7pqs-t0hp8i,Mathematics,Permutation and combination,True,pending,,Six people sit around a round table. In how many arrangements can two specified people sit together?,48
-q9k3h7e-iqxmuc,Mathematics,Permutation and combination,True,pending,,Seven people sit around a round table. How many arrangements have two specified people NOT together?,480
-qgxa12z-9cmejv,Mathematics,Probability,True,pending,,A fair die is thrown. P(a number greater than 4) = ___,1/3
-q4kizut-c3bu6n,Mathematics,Probability,True,pending,,"P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___",0.15
-qy6vzxb-1pnn1cz,Mathematics,Probability,True,pending,,A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___,1/10
-ql895zp-2t23xx,Mathematics,Probability,True,pending,,A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?,0.58
-qij40te-1f23rao,Mathematics,Probability,True,pending,,"Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B).",0.60
-q3r1xwk-1gwxgyc,Mathematics,Probability,True,pending,,"P(A)=0.6, P(B)=0.5 and P(A∩B)=0.2. Find P(A or B).",0.9
-q3a2isc-r0ji7m,Mathematics,Probability,True,pending,,"If P(A)=0.27, find the probability that A does not occur.",0.73
-q9hv9nh-29bye3,Mathematics,Probability,True,pending,,A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.,2/3
+qd5w3wu-1mf736e,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many ways can 4 books be arranged on a shelf?,24
+q1pdjf53-1p5jcf5,Mathematics,Permutation and combination,True,calculated,M22-O01.2,Find 6C2.,15
+qxp7srw-16bcghu,Mathematics,Permutation and combination,True,calculated,M22-O01.4,Arrangements of the letters of LEVEL.,30
+q1xxg9ll-1yl2xex,Mathematics,Permutation and combination,True,calculated,M22-O01.1,How many ordered selections of two different objects can be made from seven?,42
+qqmm484-1piei7k,Mathematics,Permutation and combination,True,calculated,M22-O01.2,How many committees of three can be selected from ten people?,120
+qlhgjsz-1nu8wn1,Mathematics,Permutation and combination,True,calculated,M22-O01.4,How many distinct arrangements can be made from the letters of LEVEL?,30
+q1ow2jrb-z7da5n,Mathematics,Permutation and combination,True,calculated,M22-O01.3,In how many ways can 6 distinct people sit around a round table?,120
+q1t6xs4v-417mql,Mathematics,Permutation and combination,True,calculated,M22-O01.3,Five people sit around a round table. In how many arrangements can they sit?,24
+q1dv7pqs-t0hp8i,Mathematics,Permutation and combination,True,calculated,M22-O01.5,Six people sit around a round table. In how many arrangements can two specified people sit together?,48
+q9k3h7e-iqxmuc,Mathematics,Permutation and combination,True,calculated,M22-O01.5,Seven people sit around a round table. How many arrangements have two specified people NOT together?,480
+qgxa12z-9cmejv,Mathematics,Probability,True,calculated,M23-O01.2,A fair die is thrown. P(a number greater than 4) = ___,1/3
+q4kizut-c3bu6n,Mathematics,Probability,True,calculated,M23-O01.4,"P(A) = 0.3, P(B) = 0.5, independent. P(A and B) = ___",0.15
+qy6vzxb-1pnn1cz,Mathematics,Probability,True,calculated,M23-O01.5,A bag has 3 red and 2 blue balls. Two are drawn without replacement. P(both blue) = ___,1/10
+ql895zp-2t23xx,Mathematics,Probability,True,calculated,M23-O01.1,A coin is tossed 100 times and lands heads 58 times. What is the experimental probability of heads?,0.58
+qij40te-1f23rao,Mathematics,Probability,True,calculated,M23-O01.3,"Events A and B are mutually exclusive. If P(A)=0.35 and P(B)=0.25, find P(A or B).",0.60
+q3r1xwk-1gwxgyc,Mathematics,Probability,True,calculated,M23-O01.3,"P(A)=0.6, P(B)=0.5 and P(A∩B)=0.2. Find P(A or B).",0.9
+q3a2isc-r0ji7m,Mathematics,Probability,True,calculated,M23-O01.6,"If P(A)=0.27, find the probability that A does not occur.",0.73
+q9hv9nh-29bye3,Mathematics,Probability,True,calculated,M23-O01.3,A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.,2/3
 q1xhcyur-1pk24s7,Physics,Measurements and units,True,pending,,0.0072 in standard form is ___.,7.2 × 10⁻³
 q14ypazb-yr0rbd,Physics,Measurements and units,True,pending,,A vernier reading is 2.36 cm and its zero error is +0.04 cm. The corrected reading is ___.,2.32 cm
 q678dol-i575nd,Physics,Measurements and units,True,pending,,A car travels 150 m in 10 s. Its average speed is ___.,15 m/s
@@ -6053,13 +6053,13 @@ qgzecr7-1k9uyr3,Physics,Structure of matter and kinetic theory,True,physics desk
 qpeb5zb-1gyuavz,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"According to kinetic theory, the average kinetic energy of gas molecules is proportional to the ___.",absolute temperature
 q1r8v01-n5ygq7,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"At the same temperature, the ratio of the mean translational kinetic energies of hydrogen and oxygen molecules is ___.",1:1
 q6l6vwt-bvxrjh,Physics,Structure of matter and kinetic theory,True,physics desk review,P20-O04.1,"At constant temperature, the average kinetic energy of gas molecules ___.",is the same for all ideal gases
-qtkgykb-12smd09,Physics,Heat transfer,True,pending,,Heat from the Sun reaches Earth by ___.,radiation
-q1hd8qy0-8wm39g,Physics,Heat transfer,True,pending,,The silvered walls of a vacuum flask reduce ___.,radiation
-q11c5ad3-1nmnsrp,Physics,Heat transfer,True,pending,,Which mode of heat transfer can occur through a vacuum?,Radiation
-qfy0i1n-kemii7,Physics,Heat transfer,True,pending,,"A wall has area 10 m², thickness 0.2 m and thermal conductivity 0.5 W m⁻¹ K⁻¹. If the temperature difference is 20 K, the steady heat flow rate is ___.",500 W
-qkgtfw6-1bu14by,Physics,Heat transfer,True,pending,,Heat transfer through a vacuum flask's vacuum space is reduced mainly by limiting ___.,conduction and convection
-qitzzjs-mj8wf6,Physics,Heat transfer,True,pending,,Two slabs have the same material and thickness. Slab X has twice the cross-sectional area of slab Y and the same temperature difference. Compare their conduction rates.,X is twice Y
-q1mvbvz3-36w9ep,Physics,Heat transfer,True,pending,,Why is a cooking-pot handle commonly made from wood or heat-resistant plastic?,They are poor thermal conductors
+qtkgykb-12smd09,Physics,Heat transfer,True,physics desk review,P21-O01.1,Heat from the Sun reaches Earth by ___.,radiation
+q1hd8qy0-8wm39g,Physics,Heat transfer,True,physics desk review,P21-O05.1,The silvered walls of a vacuum flask reduce ___.,radiation
+q11c5ad3-1nmnsrp,Physics,Heat transfer,True,physics desk review,P21-O01.1,Which mode of heat transfer can occur through a vacuum?,Radiation
+qfy0i1n-kemii7,Physics,Heat transfer,True,calculated,P21-O02.1,"A wall has area 10 m², thickness 0.2 m and thermal conductivity 0.5 W m⁻¹ K⁻¹. If the temperature difference is 20 K, the steady heat flow rate is ___.",500 W
+qkgtfw6-1bu14by,Physics,Heat transfer,True,physics desk review,P21-O05.1,Heat transfer through a vacuum flask's vacuum space is reduced mainly by limiting ___.,conduction and convection
+qitzzjs-mj8wf6,Physics,Heat transfer,True,physics desk review,P21-O02.1,Two slabs have the same material and thickness. Slab X has twice the cross-sectional area of slab Y and the same temperature difference. Compare their conduction rates.,X is twice Y
+q1mvbvz3-36w9ep,Physics,Heat transfer,True,physics desk review,P21-O04.1,Why is a cooking-pot handle commonly made from wood or heat-resistant plastic?,They are poor thermal conductors
 q109h4dj-1qio16n,Physics,Waves,True,pending,,Which is a transverse wave?,light
 q1eqt1z9-u9puev,Physics,Waves,True,pending,,A wave has frequency 50 Hz and wavelength 0.4 m. Its speed is ___.,20 m/s
 qt7xldt-k3hsg3,Physics,Waves,True,pending,,A wave has frequency 50 Hz and wavelength 0.8 m. Its speed is ___.,40 m/s
@@ -6358,12 +6358,12 @@ qc6anhr-p9y7xx,Chemistry,Rates of chemical reaction,True,pending,,Which sample r
 q1fk521w-101wwe6,Chemistry,Rates of chemical reaction,True,pending,,Increasing the temperature usually increases reaction rate because particles:,have a greater fraction with energy at least the activation energy
 qces2ri-10c1fl0,Chemistry,Rates of chemical reaction,True,pending,,"For a reaction involving a solid reactant, powdered solid usually reacts faster than the same mass of large lumps because it has:",greater exposed surface area
 qyx8sg3-14yvo1,Chemistry,Rates of chemical reaction,True,pending,,A catalyst increases reaction rate mainly by:,lowering activation energy
-qztam06-1m2d5qm,Chemistry,Chemical equilibria,True,pending,,"At dynamic equilibrium, the forward and reverse reaction rates are ___.",equal
-q1vua8sw-1cms23q,Chemistry,Chemical equilibria,True,pending,,"For an exothermic forward reaction, increasing temperature shifts equilibrium ___.",towards reactants
-q19u7u5o-1vln64w,Chemistry,Chemical equilibria,True,pending,,A catalyst at equilibrium ___.,does not change equilibrium composition
-q1q2vrp8-1yvwmhs,Chemistry,Chemical equilibria,True,pending,,"For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure at constant temperature shifts equilibrium:",to the right
-qeaziwr-1h6zbfx,Chemistry,Chemical equilibria,True,pending,,"For an exothermic forward reaction at equilibrium, increasing temperature shifts the equilibrium:",towards reactants
-q1uls5wf-hmvex9,Chemistry,Chemical equilibria,True,pending,,"For a system at equilibrium, the forward and reverse reactions:",occur at equal rates
+qztam06-1m2d5qm,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.1,"At dynamic equilibrium, the forward and reverse reaction rates are ___.",equal
+q1vua8sw-1cms23q,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For an exothermic forward reaction, increasing temperature shifts equilibrium ___.",towards reactants
+q19u7u5o-1vln64w,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.2,A catalyst at equilibrium ___.,does not change equilibrium composition
+q1q2vrp8-1yvwmhs,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.2,"For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), decreasing volume at constant temperature shifts equilibrium:",to the right
+qeaziwr-1h6zbfx,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O02.1,"For an exothermic forward reaction at equilibrium, increasing temperature shifts the equilibrium:",towards reactants
+q1uls5wf-hmvex9,Chemistry,Chemical equilibria,True,chemistry desk review,C14-O01.1,"For a system at equilibrium, the forward and reverse reactions:",occur at equal rates
 q5vkimb-1g37avj,Chemistry,Non-metals and their compounds,True,pending,,Which gas relights a glowing splint?,oxygen
 q1y4k294-fb9qiy,Chemistry,Non-metals and their compounds,True,pending,,Ammonia reacts with hydrogen chloride to form ___.,ammonium chloride
 q1bxguot-1uklhs9,Chemistry,Non-metals and their compounds,True,pending,,The characteristic colour of chlorine gas is ___.,greenish-yellow
@@ -6647,6 +6647,25 @@ q176dyzf-5nhil3,Chemistry,"Alkanoates, soaps and amines",True,"new, author check
 q1mn3i9w-epeq5g,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O29.1,Which compound is a tertiary amine?,(CH₃)₃N
 q1p0saq3-j2swld,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O29.2,What species forms when methylamine accepts a proton from dilute hydrochloric acid?,CH₃NH₃⁺
 qxazrie-166ypzq,Chemistry,"Alkanoates, soaps and amines",True,"new, author checked",C17-O28.1,Equal volumes of two cleaning solutions lather in distilled water. Only X gives a curdy precipitate on adding calcium chloride. What does this suggest?,X is a fatty acid soap.
+q73kt3u-29otd0,Mathematics,Permutation and combination,True,"new, author checked",M22-O01.1,"How many three-digit even numbers use distinct digits from 0, 1, 2 and 3?",10
+q17xmtmb-raqbp5,Mathematics,Permutation and combination,True,"new, author checked",M22-O01.2,A team of three is chosen from five pupils. One member is then named captain. How many outcomes are possible?,30
+qiuc8y8-13a0mum,Mathematics,Permutation and combination,True,"new, author checked",M22-O01.5,Four distinct people sit at a circular table. Rotations count as identical. How many arrangements put Ada opposite Bisi?,2
+qy5fzkk-17cmoh6,Mathematics,Permutation and combination,True,"new, author checked",M22-O01.4,How many distinct arrangements of MAMA have the two Ms together?,3
+qtfi2s5-4g8di1,Mathematics,Probability,True,"new, author checked",M23-O01.1,In 80 trials a spinner lands on green 18 times. It lands on green 12 more times in 20 further trials. Estimate P(green) using all trials.,0.30
+qxan6km-e366lg,Mathematics,Probability,True,"new, author checked",M23-O01.3,"Of 40 pupils, 24 play football, 18 play tennis and 9 play both. Find the probability that a randomly selected pupil plays neither.",7/40
+q86ili5-qvwcn5,Mathematics,Probability,True,"new, author checked",M23-O01.4,A and B are mutually exclusive and each has positive probability. Why are they not independent?,Their intersection is zero but the product of their probabilities is positive.
+q1syf4wk-dv8yd2,Mathematics,Probability,True,"new, author checked",M23-O01.5,A bag contains three red and two green counters. Two are drawn randomly without replacement. What is the probability of one of each colour?,3/5
+q17iodj9-1k1nb2r,Physics,Heat transfer,True,"new, author checked",P21-O02.2,"Along a rod, temperature falls from 90°C at x = 0 to 30°C at x = 0.20 m. Find the signed mean temperature gradient in the positive x direction.",−300 K/m
+qqxq2j3-lu6yn3,Physics,Heat transfer,True,"new, author checked",P21-O02.3,A panel of area 0.25 m² transfers 120 J in 4 s. Find its mean heat flux magnitude.,120 W/m²
+q1t0mrtr-zrv76r,Physics,Heat transfer,True,"new, author checked",P21-O02.4,Heat crosses a 4 cm slab steadily at 200 W/m² for a 10 K temperature difference. Determine its thermal conductivity.,0.8 W/(m K)
+q1r2k807-1em7xj1,Physics,Heat transfer,True,"new, author checked",P21-O07.1,In a four-stroke petrol engine which stroke normally delivers useful work from the expanding hot gases?,Power
+qslye3z-l63ggt,Physics,Heat transfer,True,"new, author checked",P21-O07.2,Why can a chemical rocket operate in a vacuum while an ordinary turbojet cannot?,A rocket carries oxidiser and ejects mass backwards.
+q13v7spp-1boo6bd,Physics,Heat transfer,True,"new, author checked",P21-O06.1,"On a sunny afternoon, air over the coast rises as land warms rapidly. Which way does the replacement air flow near the surface?",From sea to land
+qbpk5jx-pad5sd,Physics,Heat transfer,True,"new, author checked",P21-O03.1,Two identical metal cans contain equal masses of hot water at the same temperature. Only their outer finishes differ. Which comparison best tests emission?,Compare cooling in the same still room with identical lids.
+q1phbr90-kf0rzw,Chemistry,Chemical equilibria,True,"new, author checked",C14-O03.3,"For an exothermic forward reaction, cooling an equilibrium mixture has what effect on its forward equilibrium constant?",It rises.
+q16ls0w7-1fvimil,Chemistry,Chemical equilibria,True,"new, author checked",C14-O03.1,More H₂ is added to N₂ + 3H₂ ⇌ 2NH₃ at fixed volume and temperature. What happens initially to the reaction quotient Q and to K?,Q falls and K stays fixed.
+qnayq78-1bxlcbu,Chemistry,Chemical equilibria,True,"new, author checked",C14-O02.2,Argon is added to an ideal gas equilibrium at constant temperature and volume. What happens to the equilibrium position?,No shift
+q1yca37k-h823ey,Chemistry,Chemical equilibria,True,"new, author checked",C14-O02.1,A sealed tube containing colourless N₂O₄ and brown NO₂ darkens on warming. What does this imply about N₂O₄(g) ⇌ 2NO₂(g) at the new equilibrium?,The forward reaction absorbs heat.
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

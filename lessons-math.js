@@ -494,7 +494,7 @@ L('Permutation and combination','Permutation and combination',[
 ],'Arrangements of MATHEMATICS are 11!/(2! 2! 2!), because M, A and T each appear twice.',[
  ['How many ways can 4 books be arranged on a shelf?',['24','16','12','4'],0,'4!.'],
  ['Find 6C2.',['15','30','12','8'],0,'6!/(2! 4!).'],
- ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'5!/(2! 2!).'],
+ ['Arrangements of the letters of LEVEL.',['30','60','120','15'],0,'The five positions would give 120 permutations if all letters differed. Divide by two for the two Ls and by two again for the two Es to get 30.'],
  ["How many ordered selections of two different objects can be made from seven?",["42","21","14","49"],0,"⁷P₂=7×6=42."],
  ["How many committees of three can be selected from ten people?",["120","720","30","90"],0,"¹⁰C₃=120."],
  ["How many distinct arrangements can be made from the letters of LEVEL?",["30","60","120","20"],0,"5!/(2!×2!)=30 because L and E each repeat twice."],

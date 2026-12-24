@@ -7,6 +7,10 @@
     "The teacher suggested that the student ___ the form.",
     "Use the mandative subjunctive. The teacher suggested that the student ___ the form."
   ],
+  "331": [
+    "Increasing the concentration of a reactant in an equilibrium mixture will ___.",
+    "In an ideal gas equilibrium at fixed temperature and volume, adding one reactant gas while leaving the other amounts initially unchanged will ___."
+  ],
   "689": [
     "y varies inversely as x. y = 6 when x = 4. Find y when x = 4.",
     "y varies inversely as x. y = 3 when x = 8. Find y when x = 4."
@@ -66,6 +70,26 @@
   "1540": [
     "Find the mode of 2, 2, 5, 3, 2, 5, 3.",
     "Find the mode of 2, 1, 5, 3, 3, 5, 3."
+  ],
+  "1672": [
+    "A card is drawn from a pack of 52. Find the probability of getting a king.",
+    "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a king."
+  ],
+  "1682": [
+    "A card is drawn from a pack of 52. Find the probability of getting an ace.",
+    "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting an ace."
+  ],
+  "1692": [
+    "A card is drawn from a pack of 52. Find the probability of getting a picture card (J, Q or K).",
+    "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a picture card (J, Q or K)."
+  ],
+  "1713": [
+    "A card is drawn from a pack of 52. Find the probability of getting a red card.",
+    "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a red card."
+  ],
+  "1726": [
+    "A card is drawn from a pack of 52. Find the probability of getting a heart.",
+    "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a heart."
   ],
   "1788": [
     "Two forces of 6 N and 17 N act in opposite directions along the same line. The resultant is ___.",
@@ -282,6 +306,10 @@
   "2732": [
     "If the volume of a gas is reduced to 1/2 at constant temperature, the number of molecular collisions per second on the walls ___.",
     "If the volume of a fixed amount of ideal gas is reduced to 1/2 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___."
+  ],
+  "2736": [
+    "Which surface is the best absorber and emitter of radiation?",
+    "For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?"
   ],
   "3901": [
     "The best method of separating common salt from salt solution is ___.",
@@ -610,6 +638,166 @@
   "4322": [
     "The major effect of chlorofluorocarbons on the environment is ___.",
     "Which effect follows directly from chlorine radicals released by CFCs reacting with stratospheric ozone?"
+  ],
+  "4612": [
+    "For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?",
+    "For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is raised?"
+  ],
+  "4613": [
+    "For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",
+    "For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the temperature is lowered?"
+  ],
+  "4614": [
+    "For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the pressure is increased?",
+    "For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4615": [
+    "For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the pressure is decreased?",
+    "For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4616": [
+    "For the reversible reaction N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when a catalyst is added?",
+    "For the gas-phase equilibrium N₂ + 3H₂ ⇌ 2NH₃ (the forward reaction is exothermic), what happens when a catalyst is added?"
+  ],
+  "4617": [
+    "For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is raised?",
+    "For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is raised?"
+  ],
+  "4618": [
+    "For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is lowered?",
+    "For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the temperature is lowered?"
+  ],
+  "4619": [
+    "For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the pressure is increased?",
+    "For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4620": [
+    "For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the pressure is decreased?",
+    "For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4621": [
+    "For the reversible reaction N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when a catalyst is added?",
+    "For the gas-phase equilibrium N₂O₄ ⇌ 2NO₂ (the forward reaction is endothermic), what happens when a catalyst is added?"
+  ],
+  "4622": [
+    "For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is raised?",
+    "For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is raised?"
+  ],
+  "4623": [
+    "For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is lowered?",
+    "For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the temperature is lowered?"
+  ],
+  "4624": [
+    "For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the pressure is increased?",
+    "For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4625": [
+    "For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the pressure is decreased?",
+    "For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4626": [
+    "For the reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when a catalyst is added?",
+    "For the gas-phase equilibrium 2SO₂ + O₂ ⇌ 2SO₃ (the forward reaction is exothermic), what happens when a catalyst is added?"
+  ],
+  "4627": [
+    "For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is raised?",
+    "For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is raised?"
+  ],
+  "4628": [
+    "For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is lowered?",
+    "For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the temperature is lowered?"
+  ],
+  "4629": [
+    "For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the pressure is increased?",
+    "For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4630": [
+    "For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the pressure is decreased?",
+    "For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4631": [
+    "For the reversible reaction H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when a catalyst is added?",
+    "For the gas-phase equilibrium H₂ + I₂ ⇌ 2HI (the forward reaction is exothermic), what happens when a catalyst is added?"
+  ],
+  "4632": [
+    "For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is raised?",
+    "With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is raised?"
+  ],
+  "4633": [
+    "For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is lowered?",
+    "With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the temperature is lowered?"
+  ],
+  "4634": [
+    "For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the pressure is increased?",
+    "With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4635": [
+    "For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the pressure is decreased?",
+    "With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4636": [
+    "For the reversible reaction CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when a catalyst is added?",
+    "With both solids present in the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g) (the forward reaction is endothermic), what happens when a catalyst is added?"
+  ],
+  "4637": [
+    "For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is raised?",
+    "For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is raised?"
+  ],
+  "4638": [
+    "For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is lowered?",
+    "For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the temperature is lowered?"
+  ],
+  "4639": [
+    "For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the pressure is increased?",
+    "For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4640": [
+    "For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the pressure is decreased?",
+    "For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4641": [
+    "For the reversible reaction PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when a catalyst is added?",
+    "For the gas-phase equilibrium PCl₅ ⇌ PCl₃ + Cl₂ (the forward reaction is endothermic), what happens when a catalyst is added?"
+  ],
+  "4642": [
+    "For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is raised?",
+    "For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is raised?"
+  ],
+  "4643": [
+    "For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is lowered?",
+    "For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the temperature is lowered?"
+  ],
+  "4644": [
+    "For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the pressure is increased?",
+    "For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the volume is reduced at constant temperature?"
+  ],
+  "4645": [
+    "For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the pressure is decreased?",
+    "For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when the volume is increased at constant temperature?"
+  ],
+  "4646": [
+    "For the reversible reaction N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when a catalyst is added?",
+    "For the gas-phase equilibrium N₂ + O₂ ⇌ 2NO (the forward reaction is endothermic), what happens when a catalyst is added?"
+  ],
+  "4647": [
+    "The equilibrium constant expression for H₂ + I₂ ⇌ 2HI is ___.",
+    "The concentration expression Kc for the gas equilibrium H₂ + I₂ ⇌ 2HI is ___."
+  ],
+  "4650": [
+    "In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, the equilibrium is shifted to the right by ___.",
+    "In the reaction of steam with red-hot iron, 3Fe + 4H₂O ⇌ Fe₃O₄ + 4H₂, with both solids present and temperature fixed, the equilibrium is shifted to the right by ___."
+  ],
+  "4651": [
+    "The equilibrium constant expression for N₂O₄ ⇌ 2NO₂ is ___.",
+    "The concentration expression Kc for the gas equilibrium N₂O₄ ⇌ 2NO₂ is ___."
+  ],
+  "4652": [
+    "The equilibrium constant expression for N₂ + 3H₂ ⇌ 2NH₃ is ___.",
+    "The concentration expression Kc for the gas equilibrium N₂ + 3H₂ ⇌ 2NH₃ is ___."
+  ],
+  "4653": [
+    "The equilibrium constant expression for 2SO₂ + O₂ ⇌ 2SO₃ is ___.",
+    "The concentration expression Kc for the gas equilibrium 2SO₂ + O₂ ⇌ 2SO₃ is ___."
   ],
   "4834": [
     "Soap is made by heating fats or oils with ___.",
@@ -1398,5 +1586,9 @@
   "6323": [
     "Which substance is commonly used to remove temporary hardness by boiling?",
     "Which treatment can remove temporary hardness from water without adding a chemical?"
+  ],
+  "6369": [
+    "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure at constant temperature shifts equilibrium:",
+    "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), decreasing volume at constant temperature shifts equilibrium:"
   ]
 }
