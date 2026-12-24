@@ -607,3 +607,17 @@ M12-O03.3,M12-O03,4,M12-C05,4,pyramid volume and surface,local rubric met
 M12-O03.4,M12-O03,4,M12-C05,4,composite solids,local rubric met
 M12-O04.1,M12-O04,4,M12-C06 M12-C07,4,great circle and meridian,local rubric met
 M12-O04.2,M12-O04,4,M12-C06 M12-C07,4,distance along a parallel,local rubric met
+P06-O01.1,P06-O01,5,P06-C02 P06-C03,5,coplanar force balance,local rubric met
+P06-O02.1,P06-O02,5,P06-C04,5,closed triangle and polygon,local rubric met
+P06-O03.1,P06-O03,5,P06-C05,5,Lami theorem conditions,local rubric met
+P06-O03.2,P06-O03,5,P06-C05,5,calculate tension ratios,local rubric met
+P06-O04.1,P06-O04,5,P06-C06 P06-C07,5,moment balance,local rubric met
+P06-O05.1,P06-O05,5,P06-C07,5,perpendicular arm,local rubric met
+P06-O05.2,P06-O05,5,P06-C08,5,couple magnitude,local rubric met
+P06-O06.1,P06-O06,5,P06-C09,5,turning applications,local rubric met
+P06-O07.1,P06-O07,5,P06-C10,5,balance a rigid beam,local rubric met
+P06-O07.2,P06-O07,5,P06-C10,5,nonparallel support forces,local rubric met
+P06-O08.1,P06-O08,5,P06-C11,5,orthogonal resolution,local rubric met
+P06-O09.1,P06-O09,5,P06-C12,5,resultant magnitude,local rubric met
+P06-O09.2,P06-O09,5,P06-C12,5,equilibrant direction,local rubric met
+P06-O10.1,P06-O10,5,P06-C13 P06-C14,5,stability and centre of gravity,local rubric met

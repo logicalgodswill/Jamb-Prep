@@ -1106,5 +1106,39 @@
   "M12-O04": [
     "06+07:great circle and meridian",
     "06+07:distance along a parallel"
+  ],
+  "P06-O01": [
+    "02+03:coplanar force balance"
+  ],
+  "P06-O02": [
+    "04:closed triangle and polygon"
+  ],
+  "P06-O03": [
+    "05:Lami theorem conditions",
+    "05:calculate tension ratios"
+  ],
+  "P06-O04": [
+    "06+07:moment balance"
+  ],
+  "P06-O05": [
+    "07:perpendicular arm",
+    "08:couple magnitude"
+  ],
+  "P06-O06": [
+    "09:turning applications"
+  ],
+  "P06-O07": [
+    "10:balance a rigid beam",
+    "10:nonparallel support forces"
+  ],
+  "P06-O08": [
+    "11:orthogonal resolution"
+  ],
+  "P06-O09": [
+    "12:resultant magnitude",
+    "12:equilibrant direction"
+  ],
+  "P06-O10": [
+    "13+14:stability and centre of gravity"
   ]
 }

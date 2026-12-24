@@ -105,7 +105,7 @@ q4ezmba-nq4gtg,Physics,Motion,True,physics desk review,P04-O08.1,A stone is thro
 qokqm3f-1hceosf,Physics,Motion,True,physics desk review,P04-O12.1,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)",4 s
 qzw0bpn-1btbzhh,Physics,Motion,True,physics desk review,P04-O07.1,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.,2 m/s²
 qjdfs4p-3xkpdn,Physics,Gravitational field,True,physics desk review,P05-O02.1,"A planet has 4 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",g
-qcj8a7a-1a41mdi,Physics,Equilibrium of forces,True,pending,,A uniform metre rule is pivoted at the 50 cm mark. A 30 N weight hangs at the 20 cm mark. At which mark must a 20 N weight hang to balance the rule?,95 cm
+qcj8a7a-1a41mdi,Physics,Equilibrium of forces,True,physics desk review,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 30 N weight hangs at the 20 cm mark. At which mark must a 20 N weight hang to balance the rule?,95 cm
 q1hc7qlk-15lwqg6,Physics,"Work, energy and power",True,physics desk review,P07-O06.3,A pump raises 200 kg of water through 15 m in 20 s. Find its power. (g = 10 m/s²),1500 W
 q1dxpf2p-jqdc7l,Physics,Friction,True,calculated,P09-O02.1,A 5 kg body rests on a rough horizontal surface. The limiting friction is 20 N. Find the coefficient of limiting friction. (g = 10 m/s²),0.4
 qi6l69a-fwb6xq,Physics,Simple machines,True,pending,,A machine of velocity ratio 5 needs an effort of 40 N to raise a load of 150 N. Its efficiency is ___.,75%
@@ -241,8 +241,8 @@ qyq4byw-3cerpq,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Wh
 q1g11s8s-1dhr9ce,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 20 N acts at 30° to the horizontal. Find its horizontal component.,17.3 N
 q13fzz68-mv4mpc,Physics,Gravitational field,True,physics desk review,P05-O06.1,Find the weight of a 60 kg body on Earth. (g = 10 m/s²),600 N
 qe6uyfe-1rmelh2,Physics,Gravitational field,True,physics desk review,P05-O07.1,The escape velocity from a planet depends on ___.,the mass and radius of the planet
-q1i49vvm-wt71cw,Physics,Equilibrium of forces,True,pending,,Lami’s theorem applies to ___ coplanar forces in equilibrium.,three
-q1h5p5ph-vc1mk1,Physics,Equilibrium of forces,True,pending,,"Two parallel forces of 10 N each, 0.5 m apart, act in opposite directions. The moment of the couple is ___.",5 N m
+q1i49vvm-wt71cw,Physics,Equilibrium of forces,True,physics desk review,P06-O03.1,Lami’s theorem applies to ___ coplanar forces in equilibrium.,three
+q1h5p5ph-vc1mk1,Physics,Equilibrium of forces,True,physics desk review,P06-O05.2,"Two parallel forces of 10 N each, 0.5 m apart, act in opposite directions. The moment of the couple is ___.",5 N m
 q1durjmy-1knvkig,Physics,"Work, energy and power",True,physics desk review,P07-O03.1,A 2 kg body falls from rest through 5 m. Find its kinetic energy just before it lands. (g = 10 m/s²),100 J
 q1k3k9z8-ft8bw8,Physics,"Work, energy and power",True,physics desk review,P08-O02.1,Which of these is a renewable source of energy?,wind
 q16drut4-1r9trg8,Physics,Friction,True,physics desk review,P09-O04.1,Friction between surfaces can be reduced by ___.,lubrication
@@ -1966,66 +1966,66 @@ q1abx88o-7vn7dy,Physics,Gravitational field,True,calculated,P05-O06.1,Find the w
 qxwbl0g-3j9tx0,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 2 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",1/2g
 qxriz7t-15cjehx,Physics,Gravitational field,True,calculated,P05-O06.1,Find the weight of a 67 kg body on Earth. (g = 10 m/s²),670 N
 q1qawzbf-1crh9x9,Physics,Gravitational field,True,calculated,P05-O02.1,"A planet has 4 times the mass and 4 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___.",1/4g
-q1z0mnwk-106o98e,Physics,Equilibrium of forces,True,calculated,"rule 1967, 72 N",A uniform metre rule is pivoted at the 50 cm mark. A 45 N weight is at a distance of 40 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,72 N
-q1m2g5sm-13p6oy8,Physics,Equilibrium of forces,True,calculated,"rule 1968, 18 N m",Find the moment of a 4 N force about a point 4.5 m from its line of action.,18 N m
-qdti497-faajcj,Physics,Equilibrium of forces,True,calculated,"rule 1969, 10 N m","A couple consists of two forces of 20 N, 0.5 m apart. Find the moment of the couple.",10 N m
-qehbyfq-14o5e24,Physics,Equilibrium of forces,True,calculated,"rule 1970, 40 cm",A 40 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,40 cm
-qdcaz6e-404zg0,Physics,Equilibrium of forces,True,pending,,The equilibrium of a ball in a bowl is ___.,stable
-q1bwnj92-17pshi4,Physics,Equilibrium of forces,True,pending,,Three coplanar forces keep a particle in equilibrium. Their resultant is ___.,zero
-q522455-1a2sytf,Physics,Equilibrium of forces,True,calculated,"rule 1967, 10 N",A uniform metre rule is pivoted at the 50 cm mark. A 10 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,10 N
-q2cl0w0-xgvzc,Physics,Equilibrium of forces,True,calculated,"rule 1968, 11 N m",Find the moment of a 11 N force about a point 1 m from its line of action.,11 N m
-qr4kifo-b02sdq,Physics,Equilibrium of forces,True,calculated,"rule 1969, 12.5 N m","A couple consists of two forces of 25 N, 0.5 m apart. Find the moment of the couple.",12.5 N m
-qx41r1r-eirh3d,Physics,Equilibrium of forces,True,calculated,"rule 1970, 30 cm",A 30 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 30 N effort act to balance it?,30 cm
-qcp91jt-1fqpfj3,Physics,Equilibrium of forces,True,calculated,"rule 1967, 48 N",A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,48 N
-qrympd6-1bncxhs,Physics,Equilibrium of forces,True,calculated,"rule 1968, 6 N m",Find the moment of a 3 N force about a point 2 m from its line of action.,6 N m
-q3i9z56-1dyiklw,Physics,Equilibrium of forces,True,calculated,"rule 1969, 12 N m","A couple consists of two forces of 15 N, 0.8 m apart. Find the moment of the couple.",12 N m
-q1l572ya-1pu4ask,Physics,Equilibrium of forces,True,calculated,"rule 1970, 40 cm",A 20 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,40 cm
-q1eyn5a4-1y2z0vu,Physics,Equilibrium of forces,True,pending,,The equilibrium of a sphere on a horizontal table is ___.,neutral
-qf8r3ig-1cxc1b0,Physics,Equilibrium of forces,True,calculated,"rule 1967, 48 N",A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 60 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,48 N
-qyrlsdq-104fw0a,Physics,Equilibrium of forces,True,calculated,"rule 1968, 9.5 N m",Find the moment of a 19 N force about a point 0.5 m from its line of action.,9.5 N m
-q25epx3-ernwut,Physics,Equilibrium of forces,True,calculated,"rule 1969, 15 N m","A couple consists of two forces of 30 N, 0.5 m apart. Find the moment of the couple.",15 N m
-q16s9wl9-lo81mr,Physics,Equilibrium of forces,True,calculated,"rule 1970, 80 cm",A 40 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,80 cm
-qvn8rbv-1m6ie8h,Physics,Equilibrium of forces,True,pending,,The equilibrium of a pencil standing on its point is ___.,unstable
-q1630aqa-1ctta9q,Physics,Equilibrium of forces,True,calculated,"rule 1967, 40 N",A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,40 N
-q1ae6vin-6q2tb7,Physics,Equilibrium of forces,True,calculated,"rule 1968, 52 N m",Find the moment of a 13 N force about a point 4 m from its line of action.,52 N m
-q150mqwq-pzm8zu,Physics,Equilibrium of forces,True,calculated,"rule 1969, 2 N m","A couple consists of two forces of 5 N, 0.4 m apart. Find the moment of the couple.",2 N m
-q15na9uf-1yyrvo1,Physics,Equilibrium of forces,True,calculated,"rule 1970, 60 cm",A 30 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,60 cm
-q1bpzbt6-1dkuxji,Physics,Equilibrium of forces,True,pending,,The equilibrium of a cone resting on its base is ___.,stable
-q1e4vulf-1f7davd,Physics,Equilibrium of forces,True,calculated,"rule 1967, 9 N",A uniform metre rule is pivoted at the 50 cm mark. A 15 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,9 N
-qdd8kni-1t8k1w8,Physics,Equilibrium of forces,True,calculated,"rule 1968, 24 N m",Find the moment of a 6 N force about a point 4 m from its line of action.,24 N m
-q1hpe4il-jrvn13,Physics,Equilibrium of forces,True,calculated,"rule 1969, 2 N m","A couple consists of two forces of 10 N, 0.2 m apart. Find the moment of the couple.",2 N m
-q19rrhe2-1qlqfre,Physics,Equilibrium of forces,True,calculated,"rule 1970, 60 cm",A 40 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,60 cm
-q1j03457-s24p93,Physics,Equilibrium of forces,True,calculated,"rule 1967, 20 N",A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 20 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,20 N
-q7ikpiq-1vyzgx4,Physics,Equilibrium of forces,True,calculated,"rule 1968, 30 N m",Find the moment of a 12 N force about a point 2.5 m from its line of action.,30 N m
-q4ao0s9-oootkl,Physics,Equilibrium of forces,True,calculated,"rule 1969, 16 N m","A couple consists of two forces of 20 N, 0.8 m apart. Find the moment of the couple.",16 N m
-q6fctht-14fplf7,Physics,Equilibrium of forces,True,calculated,"rule 1970, 160 cm",A 40 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,160 cm
-qvivsgn-v5djbl,Physics,Equilibrium of forces,True,calculated,"rule 1967, 60 N",A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,60 N
-q1juvsa5-6cl6tl,Physics,Equilibrium of forces,True,calculated,"rule 1968, 25 N m",Find the moment of a 5 N force about a point 5 m from its line of action.,25 N m
-q1ib2f67-19b2gvb,Physics,Equilibrium of forces,True,calculated,"rule 1969, 4 N m","A couple consists of two forces of 5 N, 0.8 m apart. Find the moment of the couple.",4 N m
-q174q9fu-1jx1wtc,Physics,Equilibrium of forces,True,calculated,"rule 1967, 50 N",A uniform metre rule is pivoted at the 50 cm mark. A 50 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,50 N
-q16lntn2-qf5d9i,Physics,Equilibrium of forces,True,calculated,"rule 1968, 17.5 N m",Find the moment of a 5 N force about a point 3.5 m from its line of action.,17.5 N m
-q100u1ut-ykrlcz,Physics,Equilibrium of forces,True,calculated,"rule 1970, 120 cm",A 60 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,120 cm
-q1qsar89-1pltwjz,Physics,Equilibrium of forces,True,calculated,"rule 1967, 16 N",A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 10 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,16 N
-qtszh9r-6dbl7z,Physics,Equilibrium of forces,True,calculated,"rule 1970, 60 cm",A 20 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,60 cm
-qeuctf7-jg5j6b,Physics,Equilibrium of forces,True,calculated,"rule 1967, 50 N",A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,50 N
-q1h4cmi7-il2gyj,Physics,Equilibrium of forces,True,calculated,"rule 1968, 21 N m",Find the moment of a 6 N force about a point 3.5 m from its line of action.,21 N m
-qhqms5e-17einyc,Physics,Equilibrium of forces,True,calculated,"rule 1970, 30 cm",A 30 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,30 cm
-q1k1x1pz-1q8n1dh,Physics,Equilibrium of forces,True,calculated,"rule 1968, 44 N m",Find the moment of a 11 N force about a point 4 m from its line of action.,44 N m
-quq1o3z-1skvr33,Physics,Equilibrium of forces,True,calculated,"rule 1969, 7.5 N m","A couple consists of two forces of 15 N, 0.5 m apart. Find the moment of the couple.",7.5 N m
-q1np3jt5-wxn1i5,Physics,Equilibrium of forces,True,calculated,"rule 1967, 35 N",A uniform metre rule is pivoted at the 50 cm mark. A 35 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,35 N
-q14rwsi7-s5rfhd,Physics,Equilibrium of forces,True,calculated,"rule 1968, 18 N m",Find the moment of a 18 N force about a point 1 m from its line of action.,18 N m
-qfbjatf-lg7har,Physics,Equilibrium of forces,True,calculated,"rule 1967, 40 N",A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 40 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,40 N
-q1chyud9-1t57su9,Physics,Equilibrium of forces,True,calculated,"rule 1968, 49.5 N m",Find the moment of a 11 N force about a point 4.5 m from its line of action.,49.5 N m
-q10nbwqy-1c6vtt4,Physics,Equilibrium of forces,True,calculated,"rule 1969, 10 N m","A couple consists of two forces of 25 N, 0.4 m apart. Find the moment of the couple.",10 N m
-q178e1xt-t4cgxd,Physics,Equilibrium of forces,True,calculated,"rule 1970, 240 cm",A 60 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,240 cm
-q13lcbb-q6t7p,Physics,Equilibrium of forces,True,pending,,The equilibrium of a cone balanced on its apex is ___.,unstable
-q1dq4qzz-eekprt,Physics,Equilibrium of forces,True,calculated,"rule 1967, 16 N",A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 20 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,16 N
-q32mfoe-xzkqa8,Physics,Equilibrium of forces,True,calculated,"rule 1968, 40.5 N m",Find the moment of a 9 N force about a point 4.5 m from its line of action.,40.5 N m
-qjat1j1-1pr9y8p,Physics,Equilibrium of forces,True,calculated,"rule 1969, 20 N m","A couple consists of two forces of 25 N, 0.8 m apart. Find the moment of the couple.",20 N m
-qi5h3rj-nnlmy3,Physics,Equilibrium of forces,True,calculated,"rule 1970, 30 cm",A 20 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,30 cm
-qsgzs5z-yja9l9,Physics,Equilibrium of forces,True,calculated,"rule 1967, 75 N",A uniform metre rule is pivoted at the 50 cm mark. A 15 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 10 cm on the other side balances it?,75 N
-qol2zn1-1yfcn57,Physics,Equilibrium of forces,True,calculated,"rule 1968, 15 N m",Find the moment of a 15 N force about a point 1 m from its line of action.,15 N m
-q1uqd8mh-1f085ef,Physics,Equilibrium of forces,True,calculated,"rule 1970, 40 cm",A 40 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 30 N effort act to balance it?,40 cm
+q1z0mnwk-106o98e,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 45 N weight is at a distance of 40 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,72 N
+q1m2g5sm-13p6oy8,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 4 N force about a point 4.5 m from its line of action.,18 N m
+qdti497-faajcj,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 20 N, 0.5 m apart. Find the moment of the couple.",10 N m
+qehbyfq-14o5e24,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 40 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,40 cm
+qdcaz6e-404zg0,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,The equilibrium of a ball in a bowl is ___.,stable
+q1bwnj92-17pshi4,Physics,Equilibrium of forces,True,physics desk review,P06-O01.1,Three coplanar forces keep a particle in equilibrium. Their resultant is ___.,zero
+q522455-1a2sytf,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 10 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,10 N
+q2cl0w0-xgvzc,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 11 N force about a point 1 m from its line of action.,11 N m
+qr4kifo-b02sdq,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 25 N, 0.5 m apart. Find the moment of the couple.",12.5 N m
+qx41r1r-eirh3d,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 30 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 30 N effort act to balance it?,30 cm
+qcp91jt-1fqpfj3,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,48 N
+qrympd6-1bncxhs,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 3 N force about a point 2 m from its line of action.,6 N m
+q3i9z56-1dyiklw,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 15 N, 0.8 m apart. Find the moment of the couple.",12 N m
+q1l572ya-1pu4ask,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 20 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,40 cm
+q1eyn5a4-1y2z0vu,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,The equilibrium of a sphere on a horizontal table is ___.,neutral
+qf8r3ig-1cxc1b0,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform beam is pivoted at its centre with 75 cm on each side. A 40 N weight is at a distance of 60 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,48 N
+qyrlsdq-104fw0a,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 19 N force about a point 0.5 m from its line of action.,9.5 N m
+q25epx3-ernwut,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 30 N, 0.5 m apart. Find the moment of the couple.",15 N m
+q16s9wl9-lo81mr,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 40 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,80 cm
+qvn8rbv-1m6ie8h,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,The equilibrium of a pencil standing on its point is ___.,unstable
+q1630aqa-1ctta9q,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,40 N
+q1ae6vin-6q2tb7,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 13 N force about a point 4 m from its line of action.,52 N m
+q150mqwq-pzm8zu,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 5 N, 0.4 m apart. Find the moment of the couple.",2 N m
+q15na9uf-1yyrvo1,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 30 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,60 cm
+q1bpzbt6-1dkuxji,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,The equilibrium of a cone resting on its base is ___.,stable
+q1e4vulf-1f7davd,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 15 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,9 N
+qdd8kni-1t8k1w8,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 6 N force about a point 4 m from its line of action.,24 N m
+q1hpe4il-jrvn13,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 10 N, 0.2 m apart. Find the moment of the couple.",2 N m
+q19rrhe2-1qlqfre,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 40 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,60 cm
+q1j03457-s24p93,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 20 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,20 N
+q7ikpiq-1vyzgx4,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 12 N force about a point 2.5 m from its line of action.,30 N m
+q4ao0s9-oootkl,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 20 N, 0.8 m apart. Find the moment of the couple.",16 N m
+q6fctht-14fplf7,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 40 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,160 cm
+qvivsgn-v5djbl,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,60 N
+q1juvsa5-6cl6tl,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 5 N force about a point 5 m from its line of action.,25 N m
+q1ib2f67-19b2gvb,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 5 N, 0.8 m apart. Find the moment of the couple.",4 N m
+q174q9fu-1jx1wtc,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 50 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,50 N
+q16lntn2-qf5d9i,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 5 N force about a point 3.5 m from its line of action.,17.5 N m
+q100u1ut-ykrlcz,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 60 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,120 cm
+q1qsar89-1pltwjz,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 10 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,16 N
+qtszh9r-6dbl7z,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 20 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,60 cm
+qeuctf7-jg5j6b,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,50 N
+q1h4cmi7-il2gyj,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 6 N force about a point 3.5 m from its line of action.,21 N m
+qhqms5e-17einyc,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 30 N load is placed 20 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,30 cm
+q1k1x1pz-1q8n1dh,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 11 N force about a point 4 m from its line of action.,44 N m
+quq1o3z-1skvr33,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 15 N, 0.5 m apart. Find the moment of the couple.",7.5 N m
+q1np3jt5-wxn1i5,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 35 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?,35 N
+q14rwsi7-s5rfhd,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 18 N force about a point 1 m from its line of action.,18 N m
+qfbjatf-lg7har,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 40 cm from the pivot on one side. What weight placed 20 cm on the other side balances it?,40 N
+q1chyud9-1t57su9,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 11 N force about a point 4.5 m from its line of action.,49.5 N m
+q10nbwqy-1c6vtt4,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 25 N, 0.4 m apart. Find the moment of the couple.",10 N m
+q178e1xt-t4cgxd,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 60 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?,240 cm
+q13lcbb-q6t7p,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,The equilibrium of a cone balanced on its apex is ___.,unstable
+q1dq4qzz-eekprt,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 20 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?,16 N
+q32mfoe-xzkqa8,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 9 N force about a point 4.5 m from its line of action.,40.5 N m
+qjat1j1-1pr9y8p,Physics,Equilibrium of forces,True,calculated,P06-O05.2,"A couple consists of two forces of 25 N, 0.8 m apart. Find the moment of the couple.",20 N m
+qi5h3rj-nnlmy3,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 20 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 20 N effort act to balance it?,30 cm
+qsgzs5z-yja9l9,Physics,Equilibrium of forces,True,calculated,P06-O07.1,A uniform metre rule is pivoted at the 50 cm mark. A 15 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 10 cm on the other side balances it?,75 N
+qol2zn1-1yfcn57,Physics,Equilibrium of forces,True,calculated,P06-O05.1,Find the moment of a 15 N force about a point 1 m from its line of action.,15 N m
+q1uqd8mh-1f085ef,Physics,Equilibrium of forces,True,calculated,P06-O04.1,A 40 N load is placed 30 cm from the pivot of a light lever. At what distance on the other side must a 30 N effort act to balance it?,40 cm
 qnt1csb-1jor081,Physics,"Work, energy and power",True,calculated,P07-O06.1,Find the work done by a force of 31 N moving a body 4 m in the direction of the force.,124 J
 q1s4f42k-xud4jq,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the kinetic energy of a 9 kg body moving at 6 m/s.,162 J
 qw8ek0n-1f62gb5,Physics,"Work, energy and power",True,calculated,P07-O06.2,Find the potential energy gained by a 16 kg body raised through 19 m. (g = 10 m/s²),3040 J
@@ -5963,17 +5963,17 @@ qajyz3r-13m3xbz,Physics,Gravitational field,True,physics desk review,P05-O02.1,A
 qe7bapw-152z47w,Physics,Gravitational field,True,physics desk review,P05-O02.1,"At a height equal to Earth's radius above its surface, gravitational field strength is ___.",g/4
 q18s61l5-11n32e9,Physics,Gravitational field,True,physics desk review,P05-O04.1,The gravitational potential at distance r from a mass M is ___.,−GM/r
 q191olyj-4zi9l,Physics,Gravitational field,True,physics desk review,P05-O03.1,A gravitational field is conservative because the work done by gravity between two points ___.,is independent of the path
-qrorg93-srmz7t,Physics,Equilibrium of forces,True,pending,,A 20 N force acts 0.5 m from a pivot. Its moment is ___.,10 N m
-q24ehbs-1b8yoa0,Physics,Equilibrium of forces,True,pending,,A cone standing on its point is in ___ equilibrium.,unstable
-qz3izp0-bjtzei,Physics,Equilibrium of forces,True,pending,,Two perpendicular forces of 3 N and 4 N act at a point. Their resultant is ___.,5 N
-q15qota7-1vhc4kh,Physics,Equilibrium of forces,True,pending,,"A uniform beam is in equilibrium under three vertical forces. If 40 N acts upward and 15 N downward, the other downward force is ___.",25 N
-q135u7f7-1qk9jth,Physics,Equilibrium of forces,True,pending,,Three coplanar forces keep a particle in equilibrium. Their vector sum is ___.,zero
-q2z574d-pujlux,Physics,Equilibrium of forces,True,pending,,"Three forces of 6 N, 8 N and 10 N keep a particle in equilibrium. The angle opposite the 10 N force in the force triangle is ___.",90°
-q1yzshuv-tqi7q9,Physics,Equilibrium of forces,True,pending,,"In Lami’s theorem, each force is divided by the sine of the angle ___.",between the other two forces
-q1n2m60g-1r6x6po,Physics,Equilibrium of forces,True,pending,,Two equal and opposite parallel forces of 12 N act 0.25 m apart. The moment of the couple is ___.,3.0 N m
-q1b6yljs-1cmohq0,Physics,Equilibrium of forces,True,pending,,"Three coplanar concurrent forces keep a particle in equilibrium. If their magnitudes are 5 N, 12 N and 13 N, the angle opposite the 13 N force is ___.",90°
-q1mharow-1sg3aoq,Physics,Equilibrium of forces,True,pending,,A body is in equilibrium under four coplanar forces. The correct force-polygon representation is ___.,a closed polygon
-q1hfwvco-19rt5zg,Physics,Equilibrium of forces,True,pending,,A body is made more stable by ___.,lowering its centre of gravity and widening its base
+qrorg93-srmz7t,Physics,Equilibrium of forces,True,physics desk review,P06-O05.1,The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___.,10 N m
+q24ehbs-1b8yoa0,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,A cone standing on its point is in ___ equilibrium.,unstable
+qz3izp0-bjtzei,Physics,Equilibrium of forces,True,physics desk review,P06-O09.1,Two perpendicular forces of 3 N and 4 N act at a point. Their resultant is ___.,5 N
+q15qota7-1vhc4kh,Physics,Equilibrium of forces,True,physics desk review,P06-O01.1,"A uniform beam is in equilibrium under three vertical forces. If 40 N acts upward and 15 N downward, the other downward force is ___.",25 N
+q135u7f7-1qk9jth,Physics,Equilibrium of forces,True,physics desk review,P06-O01.1,Three coplanar forces keep a particle in equilibrium. Their vector sum is ___.,zero
+q2z574d-pujlux,Physics,Equilibrium of forces,True,physics desk review,P06-O02.1,"Three forces of 6 N, 8 N and 10 N keep a particle in equilibrium. The angle opposite the 10 N force in the force triangle is ___.",90°
+q1yzshuv-tqi7q9,Physics,Equilibrium of forces,True,physics desk review,P06-O03.1,"In Lami’s theorem, each force is divided by the sine of the angle ___.",between the other two forces
+q1n2m60g-1r6x6po,Physics,Equilibrium of forces,True,physics desk review,P06-O05.2,Two equal and opposite parallel forces of 12 N act 0.25 m apart. The moment of the couple is ___.,3.0 N m
+q1b6yljs-1cmohq0,Physics,Equilibrium of forces,True,physics desk review,P06-O02.1,"Three coplanar concurrent forces keep a particle in equilibrium. If their magnitudes are 5 N, 12 N and 13 N, the angle opposite the 13 N force is ___.",90°
+q1mharow-1sg3aoq,Physics,Equilibrium of forces,True,physics desk review,P06-O02.1,A body is in equilibrium under four coplanar forces. The correct force-polygon representation is ___.,a closed polygon
+q1hfwvco-19rt5zg,Physics,Equilibrium of forces,True,physics desk review,P06-O10.1,A body is made more stable by ___.,lowering its centre of gravity and widening its base
 q1m3lypp-1npgupf,Physics,"Work, energy and power",True,physics desk review,P07-O06.2,The kinetic energy of a 4 kg body moving at 3 m/s is ___.,18 J
 q16jqbtu-kodpy6,Physics,"Work, energy and power",True,physics desk review,P08-O02.1,Which is a renewable source of energy?,wind
 qnngnst-1nav8dz,Physics,"Work, energy and power",True,physics desk review,P07-O06.1,A force of 20 N moves an object 3 m in its direction. Work done is ___.,60 J
@@ -6853,6 +6853,12 @@ q136szqz-18gviql,Mathematics,Mensuration,True,"new, author checked",M12-O03.3,A 
 qurayw7-13nfwdv,Mathematics,Mensuration,True,"new, author checked",M12-O03.2,"A closed cylinder of radius 3 cm and height 6 cm and a sphere of radius 3 cm have total surface areas in what ratio, cylinder first?",3 to 2
 q1ckimz9-cd0ulp,Mathematics,Mensuration,True,"new, author checked",M12-O03.4,A solid cone of radius 3 cm and vertical height 4 cm is joined at its base to a hemisphere of equal radius. Find the combined volume.,30π cm³
 qkbdwff-z0mi61,Mathematics,Mensuration,True,"new, author checked",M12-O04.2,A ship follows the equator from longitude 170° E to 160° W by the shorter route. Take Earth radius 6300 km. Find the distance.,1050π km
+q1tdlehb-1dhjnrz,Physics,Equilibrium of forces,True,"new, author checked",P06-O03.2,Three concurrent forces balance. The angle between the other two forces is 150° for force F and 90° for the 40 N force. Find F.,20 N
+q16ou1lt-1nogcer,Physics,Equilibrium of forces,True,"new, author checked",P06-O06.1,"Two hands apply equal, opposite tangential forces to opposite ends of a steering wheel diameter. Why can it turn without a resultant push?",The forces cancel in translation but their moments add.
+q1u6wk6c-4ddjuu,Physics,Equilibrium of forces,True,"new, author checked",P06-O07.2,A light horizontal 2 m beam is hinged at one end. A load of 30 N hangs 1 m from the hinge. A cable at the far end pulls upwards at 30° to the beam. Find its tension.,30 N
+qno29eu-1orrmcq,Physics,Equilibrium of forces,True,"new, author checked",P06-O08.1,A rope pulls with 50 N at 30° above the positive horizontal. Find the horizontal and vertical components respectively.,25√3 N and 25 N
+q1hx4fps-1ebhojy,Physics,Equilibrium of forces,True,"new, author checked",P06-O09.2,A ring experiences pulls of 6 N east and 8 N north. Which force will balance them?,10 N with components 6 N west and 8 N south
+qrk64vt-f2x487,Physics,Equilibrium of forces,True,"new, author checked",P06-O07.1,A uniform 4 m plank weighs 80 N and rests on supports at its ends. A child weighing 200 N stands 1 m from the left end. Find the left support force.,190 N
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

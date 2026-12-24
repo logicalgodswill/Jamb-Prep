@@ -57,6 +57,8 @@ def check_bank(page):
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='de3fb1c204a8fc1af362be47d0392d5256d2a5e071fa16e0fc8aa5b4ce9e8aba'
     prior=page.evaluate('examSlots.slice(0,6842).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='4b8444af9b78ee9f7a23ca42804666679cd56deebd729046d021c54b1446b9a5'
+    prior=page.evaluate('examSlots.slice(0,6861).map(q=>[q.id,q.choices,q.a])')
+    assert hashlib.sha256(json.dumps(prior,separators=(',',':')).encode()).hexdigest()=='40d309ef8728b3b7a8aab9ef82a6594e3ac382c009ad512915b50c8612d6b50c'
     original=page.evaluate('examSlots.slice(0,6474).map(q=>[q.id,q.choices,q.a])')
     assert hashlib.sha256(json.dumps(original,separators=(',',':')).encode()).hexdigest()=='f58bc5c79271523935fa9a7f8dd588dd639726a3bb78a8f560eca4e211702abb'
     # dc8af5b includes the first 18 Phase 3 additions.
@@ -83,7 +85,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,942], Mathematics:[29,415,1843],
-        Physics:[45,496,2752], Chemistry:[30,271,1317]
+        Physics:[45,502,2758], Chemistry:[30,271,1317]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -91,7 +93,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1335','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1341','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -253,7 +255,7 @@ def check_browser(browser, url):
         document.querySelector('[data-answer]').click();
         if(!$('lessonFeedback').textContent)return false;
       }
-      for(const [subject,topic] of [['Mathematics','Euclidean geometry and construction'],['Mathematics','Mensuration'],['Mathematics','Coordinate geometry'],['Mathematics','Trigonometry'],['Physics','Motion'],
+      for(const [subject,topic] of [['Mathematics','Euclidean geometry and construction'],['Mathematics','Mensuration'],['Mathematics','Coordinate geometry'],['Mathematics','Trigonometry'],['Physics','Motion'],['Physics','Equilibrium of forces'],
           ['Chemistry','Solubility, solutions and colloids'],['Chemistry','Energy changes'],['Chemistry','Chemical combination and the mole']]){
         openCourse(subject,lessonIndex(subject,topic));
         const graph=$('learningPanel').querySelector('svg[role="img"][aria-label][viewBox="0 0 320 190"]');

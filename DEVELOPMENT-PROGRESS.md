@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Equilibrium after 0165e5e
+
+Hosted audit 51611669181 passed. Confirmed 54 numerical items and 20 desk keys. Slot 1982 placed a weight 60 cm from the central pivot of a metre rule. Replaced the impossible setup with a uniform 150 cm beam, retaining the 48 N answer. The recomputation now constrains both lever arms. Slot 5971 specifies perpendicular distance. Both retain aliases. Six new applications, a metre rule diagram and worked Lami and hinge examples address P06.
+
+310/594 detailed objectives locally supported, 2 partial, 282 candidates. 622 mapped skills and 80 reviewed groups. Across 6947 identities, 3639 computational checks, 1655 desk checks, 430 author-only and 1223 pending. 4536 standalone and 60 grouped keys. Source and prior-slot checks, 2000 papers, offline graphs, recovery and upgrade from 0165e5e passed. Next C09 acids, bases and salts with exact concentration calculations.
+
 ## Mathematics objective milestone after beecdc9
 
 Hosted audit 51611112668 passed. M11 and M12 cover all remaining eight Mathematics objectives under the local rubric. Verified 120 generated keys and 24 desk cases including a separate lesson-only exterior-angle identity. Reviewed all 18 prerequisite items in a separate fingerprint file. These do not contribute new official coverage. Replaced twelve bare placeholders on eleven items with dimensionally consistent distractors, preserving old identities. Added nineteen author-only questions on construction, chords, tangents, composite boundaries, solids and Earth distances. New equal-circle, intersecting-chord and segment drawings use inline SVG. The repeated exterior angle lesson is retained for saved progress.

@@ -235,6 +235,10 @@
     "A projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
     "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
   ],
+  "1982": [
+    "A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 60 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?",
+    "A uniform beam is pivoted at its centre with 75 cm on each side. A 40 N weight is at a distance of 60 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?"
+  ],
   "2087": [
     "A 2 kg block rests on a rough surface with coefficient of limiting friction 0.5. Find the limiting friction. (g = 10 m/s²)",
     "A 2 kg block rests on a rough horizontal surface with coefficient of limiting friction 0.5. Find the limiting friction. (g = 10 m/s²)"
@@ -1918,6 +1922,10 @@
   "5957": [
     "A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",
     "A projectile is launched with a horizontal component of 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?"
+  ],
+  "5971": [
+    "A 20 N force acts 0.5 m from a pivot. Its moment is ___.",
+    "The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___."
   ],
   "6282": [
     "How many molecules are in 0.25 mol of a substance?",
