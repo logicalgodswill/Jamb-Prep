@@ -6942,45 +6942,45 @@ q1btppym-cprkss,Mathematics,Trigonometric ratios in right-angled triangles,False
 qwx2kh2-1bwbp7o,Mathematics,Inequalities,False,calculated,"rule 709, 5",How many integers satisfy −2 < x ≤ 3?,5
 q15p7ftz-1glo4cr,Mathematics,Euclidean geometry and construction,False,mathematics desk review,M11-O02.3,The exterior angle of a regular polygon is 24°. How many sides has it?,15
 q4rh8et-1raihnh,Mathematics,Loci,False,geometry desk review,M13-O01.4,The locus of points 4 cm from a fixed point O is ___.,a circle of radius 4 cm
-q1ev7a50-1u4tuhi,Physics,Physical quantities: scalars and vectors,False,pending,,Which quantity is a vector?,Force
-qoujrjp-20mcdn,Physics,Physical quantities: scalars and vectors,False,pending,,"A person walks 4 m east, then 4 m west. What is the displacement?",0 m
-q6heyin-18bmzcz,Physics,Physical quantities: scalars and vectors,False,pending,,Which statement describes a scalar?,Magnitude only
-q1k7ant7-ozdzal,Physics,"Motion: speed, velocity and acceleration",False,pending,,A runner covers 100 m in 20 s. Find average speed.,5 m/s
-q10mg3da-11y4zg2,Physics,"Motion: speed, velocity and acceleration",False,pending,,Velocity changes from 10 m/s to 22 m/s in 3 s. Find acceleration.,4 m/s²
-qewlq60-1ocr4mq,Physics,"Motion: speed, velocity and acceleration",False,pending,,The area under a velocity-time graph represents ___.,displacement
-q1cse0k1-h2pagf,Physics,Newton’s laws and resultant force,False,pending,,A net force of 20 N acts on a 5 kg body. Find its acceleration.,4 m/s²
-q1fg8vhw-5lqt72,Physics,Newton’s laws and resultant force,False,pending,,The SI unit of weight is the ___.,newton
-q13jpj2b-fqm743,Physics,Newton’s laws and resultant force,False,pending,,Action and reaction forces act on ___.,different bodies
+q1ev7a50-1u4tuhi,Physics,Physical quantities: scalars and vectors,False,physics desk review,Foundation lesson only,Which quantity is a vector?,Force
+qoujrjp-20mcdn,Physics,Physical quantities: scalars and vectors,False,physics desk review,Foundation lesson only,"A person walks 4 m east, then 4 m west. What is the displacement?",0 m
+q6heyin-18bmzcz,Physics,Physical quantities: scalars and vectors,False,physics desk review,Foundation lesson only,Which statement describes a scalar?,Magnitude only
+q1k7ant7-ozdzal,Physics,"Motion: speed, velocity and acceleration",False,physics desk review,Foundation lesson only,A runner covers 100 m in 20 s. Find average speed.,5 m/s
+q10mg3da-11y4zg2,Physics,"Motion: speed, velocity and acceleration",False,physics desk review,Foundation lesson only,Velocity changes from 10 m/s to 22 m/s in 3 s. Find acceleration.,4 m/s²
+qewlq60-1ocr4mq,Physics,"Motion: speed, velocity and acceleration",False,physics desk review,Foundation lesson only,The area under a velocity-time graph represents ___.,displacement
+q1cse0k1-h2pagf,Physics,Newton’s laws and resultant force,False,physics desk review,Foundation lesson only,A net force of 20 N acts on a 5 kg body. Find its acceleration.,4 m/s²
+q1fg8vhw-5lqt72,Physics,Newton’s laws and resultant force,False,physics desk review,Foundation lesson only,The SI unit of weight is the ___.,newton
+q13jpj2b-fqm743,Physics,Newton’s laws and resultant force,False,physics desk review,Foundation lesson only,Action and reaction forces act on ___.,different bodies
 q5uue0v-34k32b,Physics,"Work, energy and power",False,physics desk review,P07-O06.1,A force of 5 N moves an object 3 m in its direction. Work done is ___.,15 J
 qaipnr1-rp5f8l,Physics,"Work, energy and power",False,physics desk review,P07-O01.1,The SI unit of power is the ___.,watt
 qkizkov-usvwwl,Physics,"Work, energy and power",False,physics desk review,P07-O06.2,Kinetic energy depends on mass and ___.,speed squared
-qd6mr7c-1bupoum,Physics,"Waves, sound and wave properties",False,pending,,The SI unit of frequency is ___.,hertz
-q16to95e-1g52gxi,Physics,"Waves, sound and wave properties",False,pending,,A wave has frequency 4 Hz and wavelength 3 m. Find its speed.,12 m/s
-qrl8a13-do9ph7,Physics,"Waves, sound and wave properties",False,pending,,Sound cannot travel through ___.,vacuum
-qcjcupc-12s1sgu,Physics,Electric circuits and Ohm’s law,False,pending,,A 10 V supply is connected across a 5 Ω resistor. Current is ___.,2 A
-q16vveq0-th2i46,Physics,Electric circuits and Ohm’s law,False,pending,,"In a series circuit, the same quantity through each component is ___.",current
-qjtpofg-1htl1x6,Physics,Electric circuits and Ohm’s law,False,pending,,The SI unit of resistance is ___.,ohm
-qzlkvw4-lcrjdc,Physics,Measurements and units,False,pending,,The dimensions of force are ___.,MLT⁻²
+qd6mr7c-1bupoum,Physics,"Waves, sound and wave properties",False,physics desk review,Foundation lesson only,The SI unit of frequency is ___.,hertz
+q16to95e-1g52gxi,Physics,"Waves, sound and wave properties",False,physics desk review,Foundation lesson only,A wave has frequency 4 Hz and wavelength 3 m. Find its speed.,12 m/s
+qrl8a13-do9ph7,Physics,"Waves, sound and wave properties",False,physics desk review,Foundation lesson only,Sound cannot travel through ___.,vacuum
+qcjcupc-12s1sgu,Physics,Electric circuits and Ohm’s law,False,physics desk review,Foundation lesson only,A 10 V supply is connected across a 5 Ω resistor. Current is ___.,2 A
+q16vveq0-th2i46,Physics,Electric circuits and Ohm’s law,False,physics desk review,Foundation lesson only,"In a series circuit, the same quantity through each component is ___.",current
+qjtpofg-1htl1x6,Physics,Electric circuits and Ohm’s law,False,physics desk review,Foundation lesson only,The SI unit of resistance is ___.,ohm
+qzlkvw4-lcrjdc,Physics,Measurements and units,False,physics desk review,Foundation lesson only,The dimensions of force are ___.,MLT⁻²
 qs60dye-z9iwze,Physics,Elasticity,False,physics desk review,P11-O02.2,Young’s modulus is defined as ___.,stress ÷ strain
-q1jpcupt-od7xpf,Physics,Vapours,False,pending,,The dew point is the temperature at which ___.,air becomes saturated
-qu0j8e3-ubwyxf,Physics,Characteristics of sound waves,False,pending,,The pitch of a note depends on its ___.,frequency
-q137yh5-nzccnb,Physics,Dispersion of light and electromagnetic spectrum,False,pending,,The primary colours of light are ___.,"red, green, blue"
-q5i2krb-14huz9n,Physics,Electromagnetic induction,False,pending,,A step-up transformer has ___.,more turns on the secondary
-q5y5x7f-1ps9mmj,Chemistry,Matter and its particle model,False,pending,,Which statement best defines matter?,Anything that has mass and occupies space
-q2fmw4i-cxlzuc,Chemistry,Matter and its particle model,False,pending,,What happens during melting?,Solid to liquid
-q1gu4f9k-1tkfvs2,Chemistry,Matter and its particle model,False,pending,,In which state are particles generally farthest apart?,Gas
-qcodzmr-1voz2yz,Chemistry,Atomic structure and the periodic table,False,pending,,The atomic number of an element equals its number of ___.,protons
-q1myci5i-1g1accq,Chemistry,Atomic structure and the periodic table,False,pending,,An atom has mass number 27 and atomic number 13. How many neutrons?,14
-qe652j8-1dkhx3w,Chemistry,Atomic structure and the periodic table,False,pending,,Isotopes of an element have the same number of ___.,protons
+q1jpcupt-od7xpf,Physics,Vapours,False,physics desk review,Foundation lesson only,The dew point is the temperature at which ___.,air becomes saturated
+qu0j8e3-ubwyxf,Physics,Characteristics of sound waves,False,physics desk review,Foundation lesson only,The pitch of a note depends on its ___.,frequency
+q137yh5-nzccnb,Physics,Dispersion of light and electromagnetic spectrum,False,physics desk review,Foundation lesson only,The primary colours of light are ___.,"red, green, blue"
+q5i2krb-14huz9n,Physics,Electromagnetic induction,False,physics desk review,Foundation lesson only,A step-up transformer has ___.,more turns on the secondary
+q5y5x7f-1ps9mmj,Chemistry,Matter and its particle model,False,chemistry desk review,Foundation lesson only,Which statement best defines matter?,Anything that has mass and occupies space
+q2fmw4i-cxlzuc,Chemistry,Matter and its particle model,False,chemistry desk review,Foundation lesson only,What happens during melting?,Solid to liquid
+q1gu4f9k-1tkfvs2,Chemistry,Matter and its particle model,False,chemistry desk review,Foundation lesson only,In which state are particles generally farthest apart?,Gas
+qcodzmr-1voz2yz,Chemistry,Atomic structure and the periodic table,False,chemistry desk review,Foundation lesson only,The atomic number of an element equals its number of ___.,protons
+q1myci5i-1g1accq,Chemistry,Atomic structure and the periodic table,False,chemistry desk review,Foundation lesson only,An atom has mass number 27 and atomic number 13. How many neutrons?,14
+qe652j8-1dkhx3w,Chemistry,Atomic structure and the periodic table,False,chemistry desk review,Foundation lesson only,Isotopes of an element have the same number of ___.,protons
 qmhg3t5-brv897,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O13.1,An ionic bond is formed mainly by ___.,transfer of electrons and electrostatic attraction
 q11qg6fr-k3l7vx,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O13.1,Which substance contains covalent bonds?,Water
 q1mf36tz-2j81vv,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O15.1,Electrical conductivity of metals is associated with ___.,delocalised electrons
 q1y8ffhy-1f7sjdu,Chemistry,"Acids, bases, salts and indicators",False,chemistry desk review,C09-O09.1,A solution with pH 3 is ___.,acidic
 qsyebho-1yn01hk,Chemistry,"Acids, bases, salts and indicators",False,chemistry desk review,C09-O05.1,Acid + base generally produces salt and ___.,water
 q1f8dxfl-1dcl68n,Chemistry,"Acids, bases, salts and indicators",False,chemistry desk review,C09-O04.1,Which indicator is colourless in acid and pink in alkali?,phenolphthalein
-qfzlrhv-1t8ocjz,Chemistry,The mole concept and chemical calculations,False,pending,,One mole contains approximately ___.,6.02×10²³ entities
-qf6lcxl-1gqy6pd,Chemistry,The mole concept and chemical calculations,False,pending,,Find the amount in moles in 20 g of a substance with molar mass 10 g mol⁻¹.,2 mol
-q1ba4ro0-1car3f6,Chemistry,The mole concept and chemical calculations,False,pending,,Balanced equation coefficients represent ___.,mole ratios
+qfzlrhv-1t8ocjz,Chemistry,The mole concept and chemical calculations,False,chemistry desk review,Foundation lesson only,One mole contains approximately ___.,6.02×10²³ entities
+qf6lcxl-1gqy6pd,Chemistry,The mole concept and chemical calculations,False,chemistry desk review,Foundation lesson only,Find the amount in moles in 20 g of a substance with molar mass 10 g mol⁻¹.,2 mol
+q1ba4ro0-1car3f6,Chemistry,The mole concept and chemical calculations,False,chemistry desk review,Foundation lesson only,Balanced equation coefficients represent ___.,mole ratios
 q1qxc5a7-gez4q1,Chemistry,Introduction to organic chemistry,False,chemistry desk review,C17-O04.1,The functional group of alcohols is ___.,–OH
 qx3cm21-1172ch3,Chemistry,Introduction to organic chemistry,False,chemistry desk review,C17-O09.1,Alkenes contain at least one ___.,C=C double bond
 q1okev57-1r8s185,Chemistry,Introduction to organic chemistry,False,chemistry desk review,C17-O01.1,Successive members of a homologous series differ by ___.,CH₂

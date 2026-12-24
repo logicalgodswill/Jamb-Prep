@@ -1,5 +1,9 @@
 # JAMB Prep development progress
 
+## Science prerequisites after a7c2f5e
+
+Hosted audit 51656758364 passed. Pages still showed 51539433821 on Study-release. Checked 20 Physics and nine Chemistry lesson-only records against definitions, units and arithmetic (including speed, acceleration, wave speed, resistance, neutron count and amount of substance). Improved six explanations including signed graph areas and dew point. Fingerprints protect stems, keys, options and feedback. No objective or CBT credit for these drills. Now 1907 desk, 681 pending. Local regression, identity, integrity and offline upgrades from a7c2f5e passed. Next P25 light.
+
 ## C17 completion after 8426dec
 
 Reviewed 78 existing records across C17-O20–25 and O30–41. Preserved earlier soap and amine work. Added 12 provisional applications, an oxidation map, test interpretation, polymer diagrams and worked acid and peptide calculations. Distinguished Lucas substitution from oxidation, clarified the primary amine and carbonyl tests, corrected the cellulose hydrolysis product to free glucose, disambiguated protein tests and specified nylon-6,6. Revision 16 protects prior credit on five revised questions. No deleted slots.

@@ -74,6 +74,9 @@ def digest(q):
 fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if not direct[i].startswith(('P36-','E02-','C05-')) and direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
 # Prerequisite drills are lesson-only and do not confer objective coverage.
 foundation=json.loads((base/'math-foundations.json').read_text())
+science=json.loads((base/'science-foundations.json').read_text())
+assert len(science)==29 and not science.keys() & foundation.keys()
+foundation.update(science)
 assert not foundation.keys() & bank.keys()
 assert {i:digest(pool[i]) for i in foundation}==foundation
 snapshot=base/'desk-review.json'
@@ -149,7 +152,7 @@ for id,q in pool.items():
         status='calculated'
         detail='integrity.py independent arithmetic'
     if id in foundation:
-        status='mathematics desk review'
+        status=q['subject'].lower()+' desk review'
         detail='Foundation lesson only'
     if id in manual:status='English desk review'
     if id in direct:status='new, author checked'
