@@ -5036,3 +5036,84 @@ q13llaou-1acos70,Physics,Electrical energy and power,P34-O02.1,desk,It falls fro
 q1564aio-dcx89s,Physics,Electrical energy and power,P34-O02.1,authored,1/25,8f3596ce07cde2d118e8df96c4fe34de5273afb6967894c7af3579daf1d0a009,application
 q71u7m3-1r7iqhb,Physics,Electrical energy and power,P34-O03.1,authored,It halves.,d7ef6267b00e2e00abd5b16dc4cdf3f8fdeb599f89c27e2183ba5dec5756fb9d,application
 q10xsdaq-1mvu1t8,Physics,Electrical energy and power,P34-O05.1,authored,10 A,7e43f966671f728c9983871dc49b124af5000e171253061b50ccd8084fd376ef,application
+q16xico8-17fwjk8,Physics,Simple a.c. circuits,P38-O02.1,desk,220 V,48bad3132f69c910e2f40428b8fdbdaccd4b84876b0760cab3d22328d415b8a9,foundation
+qre3tyn-1r3oan3,Physics,Simple a.c. circuits,P38-O06.1,desk,10 Ω,a889bfe6363f299927d506cf3faeae1dc14ec0c6ba157ef9eaaa77337d72a15e,foundation
+qithyek-1w4yteo,Physics,Simple a.c. circuits,P38-O07.1,desk,a minimum (equal to R),f527f461ba99db2d7337920e12491f1ad6a9aeaf92556c713301faa46cc263b8,foundation
+q1p9g41h-19rachh,Physics,Simple a.c. circuits,P38-O02.1,calculated,12√2 V,5cd5544597ea0ba50a3e8ae8882a77430dd0fb47dd13ac6bcde1813edd69fd4b,procedure
+q1nhc4y2-1wq3m82,Physics,Simple a.c. circuits,P38-O06.1,calculated,10π Ω,e9a5bd1919a6072dde915fdfefcbe61787d4f2032012f6e577a07c707d5652ea,procedure
+qnt7cbm-13vl7si,Physics,Simple a.c. circuits,P38-O06.2,calculated,10 Ω,4844d5c1e67596a23be926e350c2674a6d291ea7af4f4c100d16fc68fc00a01e,procedure
+q1poijdm-1nfxqaw,Physics,Simple a.c. circuits,P38-O09.1,calculated,3/5,bb5c55e289ae5b430330c01b22a0b8170849be563c19cdb300df788dbf95683c,procedure
+q19ykaac-zjkhba,Physics,Simple a.c. circuits,P38-O04.1,calculated,22 A,be25e6931ce7bfa0868878fa5ce78c6c1b35228f66522662b11badccec819e5b,procedure
+q15y9x60-8d0ryg,Physics,Simple a.c. circuits,P38-O03.1,desk,lags,c4d08a1012115ec25cb80cfcd28adea887507e2ddd50079f0b12d1af05335bc3,foundation
+qtt6laq-1h9uyr6,Physics,Simple a.c. circuits,P38-O03.1,desk,leads,9aa556047474a69be8ff6b7ac1cef4e61cad7d44828ca569f8162bec679f1b4a,foundation
+q4m2apw-ybp1im,Physics,Simple a.c. circuits,P38-O02.1,calculated,5√2 A,e6e74563177daf1895221fcd6c6d415f5e3d503d8cb3a49cc241a7fd02fb8605,procedure
+q1aifrbp-17rbzgj,Physics,Simple a.c. circuits,P38-O01.1,calculated,25 Hz,e8d00d52937a8ef84065d73be3f93feffb1462bcd25dcf060480a1cd37f198e5,procedure
+qrro4cu-1her4b2,Physics,Simple a.c. circuits,P38-O09.1,calculated,110 W,20a651cfa1b834f83a3be264bd0089f1394cc5a04105e355c2aaa138e3f35bb4,procedure
+qr4q799-1kev3bd,Physics,Simple a.c. circuits,P38-O01.1,calculated,100π rad/s,15e41273d0e1cc57059e1f5ee06edada6490c9fd48a6c80265b3a62a57489854,procedure
+q1rbqgt0-yiausw,Physics,Simple a.c. circuits,P38-O06.1,calculated,2,3c8eb7e1e8bf79fb15e76ee8207511a6e91f240c48e7f0eecdbef4c2adace9d5,procedure
+qlizfhf-1ftpqof,Physics,Simple a.c. circuits,P38-O02.1,calculated,240√2 V,7cfadd64dcbe24d1c27a77cf700c116394e8ea980487438571315445ad5a1049,procedure
+qsd2395-2lv263,Physics,Simple a.c. circuits,P38-O06.1,calculated,24π Ω,4b0c739aa150aa792a3af7168545e27a185238c89d093f2cbe1e3d0c76849678,procedure
+qoznouy-cj29v6,Physics,Simple a.c. circuits,P38-O06.2,calculated,10 Ω,f3a78115a0c57a42825ff1b78f637c6aa8acc5d4d3bfa27d8d3f0fd7227d509d,procedure
+qf73m65-yhfduz,Physics,Simple a.c. circuits,P38-O04.1,calculated,10 A,5c8f9a0eaa5663ad4a5ad9b83575a32bffac8fc62987b7d2bd3d42ab8ac0ad69,procedure
+q1j36aeo-s8mhr0,Physics,Simple a.c. circuits,P38-O01.1,calculated,100 Hz,22c95b5b792bd244e09c9af14c53b4d3eacff7223cfd849fbb2c8431d0d7c0df,procedure
+q1tf03fw-1f0edqe,Physics,Simple a.c. circuits,P38-O09.1,calculated,960 W,ea651956499c4fa55e85bfb78782345844d27dc3e3518f74e41634974f58409c,procedure
+q1mymhdr-1sv5l8r,Physics,Simple a.c. circuits,P38-O01.1,calculated,120π rad/s,536ecd1567fb1b0cb348a26e65c1dba65573f7d5d958f7b455da959b93c2e43f,procedure
+q1a5c4vo-4kbrzw,Physics,Simple a.c. circuits,P38-O06.1,calculated,3,cd4c6a2ad5c3a2a481f34414b210d3b435524cf08fca1f62fd912536327a6b0c,procedure
+qnxaxen-1v6seyr,Physics,Simple a.c. circuits,P38-O02.1,calculated,220√2 V,00efba056f5f0b364d59c1e683d7228f8c4aa11e960e19ad6d2a4de494623c9c,procedure
+qyy59jp-1s9dsrx,Physics,Simple a.c. circuits,P38-O06.1,calculated,40π Ω,3a7817dc4b5205414f3bd9c62c19308ee9886754972a3444c7e3355895d9467b,procedure
+q1lj6h5p-urpnpf,Physics,Simple a.c. circuits,P38-O06.2,calculated,15 Ω,dc78f907c828da8e7b9732d114476c16cd7bf51f73e3d8218838b11de4d37505,procedure
+q1mg6p06-1r9ooak,Physics,Simple a.c. circuits,P38-O04.1,calculated,2 A,c0208f3e01c7cf60943d561163b68471f92c0d33e1cd7b95cfcdd6571d54d5ea,procedure
+q14j45s5-19mzdv1,Physics,Simple a.c. circuits,P38-O02.1,calculated,10√2 A,dec3dd52bb43cbb91775d1ef7e9a4018c573570cba6f9fe75e6395da7567d301,procedure
+qowu1k0-1btun84,Physics,Simple a.c. circuits,P38-O09.1,calculated,264 W,f745c88d16f835db2789b3d22ff016d61d5647d8524c1514a5b6391d40b5fbc8,procedure
+qqbs7jy-1x06alq,Physics,Simple a.c. circuits,P38-O01.1,calculated,200π rad/s,3bef0f486c8c2c2bd0447f085853f96c0a751dcf57368e567b69aa77201d580f,procedure
+qr1uve7-lhyft1,Physics,Simple a.c. circuits,P38-O06.1,calculated,4,f078e434efaf9b6c22dac03fd8d1c8d049ea40a29c8918effe107001facc74dd,procedure
+qo32sjb-1juxrlt,Physics,Simple a.c. circuits,P38-O09.1,calculated,5/13,44fddedd7cc0e28247a03ce06f0aa568118304eca280919c723a2ad6771596e7,procedure
+q2xrqkr-11k13qj,Physics,Simple a.c. circuits,P38-O02.1,calculated,20√2 A,c309dc265cbb52edb51c96da4e5535d43f261c37e133d651d9e2ca5ce7e02f00,procedure
+q1ez0n0r-86txt9,Physics,Simple a.c. circuits,P38-O09.1,calculated,440 W,f85554bf9400d19f36f5dd31c7cc569055eb5906cc5e6d2fecdd894eb4b67d91,procedure
+qhjzst1-tu6pf,Physics,Simple a.c. circuits,P38-O06.1,calculated,20π Ω,e814a64edc25c9a3fde5e7f83431ec7b539647255ce7f0c4337ddc16e3211ca9,procedure
+q114f4si-evd7xk,Physics,Simple a.c. circuits,P38-O06.2,calculated,5 Ω,c54a087de9ec62787225916b8c9e5f74fc95cfb911caf895375c8558933cb84d,procedure
+q19cqt0p-6db2yb,Physics,Simple a.c. circuits,P38-O04.1,calculated,4.4 A,f8b9ef1e101426217d46f004690a99c5f774cdc683910b24bd4b60782dc312cd,procedure
+q3q4kdg-ijuk2u,Physics,Simple a.c. circuits,P38-O09.1,calculated,704 W,a98b8230d0e3aa70642102c5cb4eab14d1453ff12dda73a755e0f3c28cade00e,procedure
+q5c84zl-1h404y7,Physics,Simple a.c. circuits,P38-O09.1,calculated,4/5,629a3244044355c35f7a3cd7d16a8638234ef0fdf7e8c7bef69536085cd1ebb4,procedure
+qwtg9q9-vo4ba1,Physics,Simple a.c. circuits,P38-O09.1,calculated,720 W,46c914d2401c5302364193aa0851818e4324527115f372094392f97dd7ddac92,procedure
+qwwj86-1j4srjk,Physics,Simple a.c. circuits,P38-O04.1,calculated,11 A,baea7d2b733779cdaeae6221bda35f8a9a9b3877ff00e19534b3460028f78a3c,procedure
+q1inmvpd-1page6b,Physics,Simple a.c. circuits,P38-O09.1,calculated,176 W,94768d9a4a33e5627032eebebe6f17798469f60553e62da35524573949fad40c,procedure
+qskpm9-9lwkdd,Physics,Simple a.c. circuits,P38-O09.1,calculated,3/5,133cba45239ca559ed98ad3e953ac35052ecbbdd6c4ed5efede5ba66041b56eb,procedure
+qkza4ki-10hm8o,Physics,Simple a.c. circuits,P38-O04.1,calculated,4.8 A,76968fc4394239c81fd9a9ba334ec366cf42550e11e59101766c4d90ed2e6bc2,procedure
+q11s9omy-asuhum,Physics,Simple a.c. circuits,P38-O01.1,calculated,50 Hz,bce5f86ec865f1d3171bd713057732fd0e44a3e4843759f66c7548853f366f84,procedure
+qrgtsym-1ouz5gk,Physics,Simple a.c. circuits,P38-O09.1,calculated,480 W,0fdb82990413b548d5de5e1d51e3f667b7ec8baade5f0c2d44c43423c96ab131,procedure
+q12lvlbz-1hbrwvb,Physics,Simple a.c. circuits,P38-O06.1,calculated,12π Ω,4abd8a8b4ab2ce5efb0321bc80b83b86e113e6633d37ea22a243f0ecaa51820f,procedure
+q18chu9-1u1c95f,Physics,Simple a.c. circuits,P38-O04.1,calculated,12 A,c8fef2bbd3f7a78c329e695c01e943f4845fa29bcd916a55d2f9c66265161a9f,procedure
+q1wvevry-1geiu94,Physics,Simple a.c. circuits,P38-O09.1,calculated,440 W,a49af3f99aad1848e7b5debef4dc66bb1b06f54135cca3fcfc3fc94fe79d4092,procedure
+q1q5cnhy-7h28j6,Physics,Simple a.c. circuits,P38-O06.1,calculated,20π Ω,7b4faedd2b72faa06534a58daf145f552194b494f8d4e0031e71a56f02131ab3,procedure
+qug9qsx-1n2rwh7,Physics,Simple a.c. circuits,P38-O04.1,calculated,5 A,9996ba967fc19dfea4e8a80a5a34f2a9b3b89e47ef8dc3b7c1a5cfb5c61256cd,procedure
+q1s2e2d0-1tnk32a,Physics,Simple a.c. circuits,P38-O09.1,calculated,264 W,bfcfdf9d403ca396d12bf7146f734096ef2d7a62e77b5a25faf92910dad166c1,procedure
+q1ayculi-wdyb3y,Physics,Simple a.c. circuits,P38-O09.1,calculated,240 W,3eb6073b63aa9fcd5af75d959b0320a87d525a0bf78c1fca7055779733fc9fc5,procedure
+qzz1mt0-s284s4,Physics,Simple a.c. circuits,P38-O09.1,calculated,880 W,69016fce30e7f434cb58ed2a9fc6efff78926aadd0617683f6ec2ac42edd0168,procedure
+q18aqpqo-1tahl0q,Physics,Simple a.c. circuits,P38-O04.1,calculated,24 A,9e98be44ee3a2d3a2fe062d11be3e975c58d5428498a64170fb9821c452d25bd,procedure
+qzsduh1-2svflb,Physics,Simple a.c. circuits,P38-O09.1,calculated,220 W,dac0b14f8a87c3ba5ed0e411839ea1334e1b3a0d4525854c973d7af37205ff8f,procedure
+qbg15tx-mbgt8x,Physics,Simple a.c. circuits,P38-O06.2,calculated,20 Ω,360ec7a58e51eea7c57109bcbc40a51affd363e288be7a111ae603ed3871d605,procedure
+q1cqk0td-6rqyab,Physics,Simple a.c. circuits,P38-O09.1,calculated,1100 W,6af7161a43cc3341be256621c0f19b9e14516a2aeee600213bf7e1b7c79fb2d6,procedure
+q1l3pact-q6r03f,Physics,Simple a.c. circuits,P38-O02.1,calculated,2√2 A,d9f3aad8f0c8b557537c7f83276708fc2a26bd7790568ef6996abe667f01e421,procedure
+q13v8rcc-1a5nn24,Physics,Simple a.c. circuits,P38-O09.1,calculated,288 W,8c8116462235ca80872416402aac7eed927331bb96bc865f1fef5289d7c2c0ba,procedure
+q8ydy2r-vzed37,Physics,Simple a.c. circuits,P38-O02.1,calculated,110√2 V,2d2a6d9918605993a999f97ae48234818193cb765c0c9045799b71e8709d0b43,procedure
+q1nl65wf-wb0dp9,Physics,Simple a.c. circuits,P38-O09.1,calculated,660 W,644d01c4c1f843c180155af541e5b76a3d50b5b9f130b99d3c5e47b7207b243f,procedure
+qsh16nc-5i3wm8,Physics,Simple a.c. circuits,P38-O02.1,desk,100√2 V,789969c6b5a85e543efc7e51860c2532cfdeddd39f0143f1928a7ff6fe9f1103,foundation
+q13apigg-m414v8,Physics,Simple a.c. circuits,P38-O07.1,desk,a minimum,8d0375ca72090d24e7ec7ff68a0e66ff1144ba0e86dce77024ded21e0db27e3e,foundation
+qgmf30y-bc8anw,Physics,Simple a.c. circuits,P38-O02.1,desk,70.7 V,a09f697e55c59bbcd86f577088b5c89b462d7b8a0dacc78c8ca06b6ffdae1c80,foundation
+quezwtv-wufx31,Physics,Simple a.c. circuits,P38-O02.1,desk,141 V,f07917d06b6bed757d69c0886f27647f19046467d550c649d19b83b0ee947ec3,foundation
+q1i7m2zr-1lrfkh7,Physics,Simple a.c. circuits,P38-O02.1,desk,7.07 A,a5b2836f88008252e4184d984e922e378f01068c77616a4cc44e7eb1c1c460d8,foundation
+qpdwyos-1eo3s6,Physics,Simple a.c. circuits,P38-O06.2,desk,10 Ω,6f6d26da87915a394fafe984bda1119ca8df6ae5d9226c82ea218aaa7a2b7dd2,foundation
+q1mmk59x-1boc3qp,Physics,Simple a.c. circuits,P38-O09.1,desk,0.8,d677d7739cce997c10b4eb6b05ce7d119b293812d231f002a9f8eb40d89dcb95,foundation
+q7i5vgk-1p09o2g,Physics,Simple a.c. circuits,P38-O01.1,desk,0.02 s,1805052ce3411a88ceeb1c6f500ec2b90b303eacc6a36c8ebf37bd7277716ef2,foundation
+qvf8jio-vh4d7g,Physics,Simple a.c. circuits,P38-O06.1,desk,31.4 Ω,36e2e7ae6be4e4c1ddba3c83760de7475287bb14c52d5c962687fb7d3d53a350,foundation
+qbgl1hi-j6700k,Physics,Simple a.c. circuits,P38-O06.1,desk,31.8 Ω,c23e653270980dbb83965e4b89784106c0e4d496d4675631b3506df38c8ef059,foundation
+qg7vsl0-1q3z8yo,Physics,Simple a.c. circuits,P38-O08.1,desk,50.3 Hz,c661ee27ad546a5d0e9b1a3eb1cfb9a995eb25dd3998946d216de4f1baec613d,foundation
+qy8j8yd-1min9tj,Physics,Simple a.c. circuits,P38-O03.1,desk,leads the voltage by 90°,8d216a0d972846ec536a82c99cc589ccec3ef6480aed407d78fad4f5437a29a4,foundation
+q13de6ej-1f3bbrf,Physics,Simple a.c. circuits,P38-O07.1,desk,Xᴸ=Xᶜ and the impedance equals R,833a3a92b2806554f99218b3a476b026fe20dfc3c76115d49b64b1dedd0839fc,foundation
+qafu1k9-1n7284p,Physics,Simple a.c. circuits,P38-O01.2,authored,A current varying repeatedly from 1 A to 3 A and back,414e3cd0c66dd1c51ac354a0e986f108469492b04e5c12ccb699ecfe79d5b686,application
+qi0m6j0-1hizqls,Physics,Simple a.c. circuits,P38-O04.2,authored,Current leads and impedance is 13 Ω.,8b031252e7c344793612a1f1386be21d9f555387cba36ac6f9ba471a1cae5ec9,application
+q125k4q0-1na5326,Physics,Simple a.c. circuits,P38-O05.1,authored,Right and down,0ded31aa6bad879e1362c776b85d9787cf3da49ad8cd3f08e684d45c03eede2e,application
+qc3a7gp-egneox,Physics,Simple a.c. circuits,P38-O06.3,authored,13 V,4862d12e7fe06601f4abd7442cf2833df04247910c7daecfd06b237aa0971e31,application
+q5ifdtg-1fg2rfi,Physics,Simple a.c. circuits,P38-O08.1,authored,200 Hz,7f5d5de3af4c25d61500d360284f9e88217ec7763acb8ccb41e378a98b167097,application
+quopcqj-ddq6fv,Physics,Simple a.c. circuits,P38-O09.2,authored,−120 W,b363df1cba041f680b2f4130e940f73c90dfdd1cc669d1d5f9571138ddbbc2c3,application

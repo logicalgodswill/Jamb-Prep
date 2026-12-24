@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from ac_check import assess as ac
 from current_check import assess as circuits
 from electro_check import assess as electrolysis
 from acid_check import assess as acids
@@ -29,6 +30,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (ac,('Simple a.c. circuits',)),
     (circuits,('Current electricity','Electrical energy and power')),
     (electrolysis,('Conduction of electricity through liquids and gases','Electrolysis and electrochemical cells')),
     (acids,('Acids, bases and salts',)),

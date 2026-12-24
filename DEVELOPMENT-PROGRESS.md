@@ -1,10 +1,22 @@
 # JAMB Prep development progress
 
+## Alternating current after 8ff6b68
+
+Hosted run 51613089224 passed for abadefe. P38 now has 14 mapped skills with desk or calculation evidence plus six provisional applications. Qualified peak-to-rms conversions as sinusoidal, included phasor addition, phase sign, average versus instantaneous power and the resonance condition. The working PDF’s broken frequency layout is interpreted by solving 2πfL=1/(2πfC). The retired duplicate at 3665 remains excluded. Prior slots, 2000 papers, mobile offline diagrams, failure recovery and upgrades from abadefe and 8ff6b68 passed.
+
+### Checkpoint from the synchronized English baseline 29dea16
+
+19 further groups reviewed for a cumulative 86. Mapped 695 skills so far. This is an evolving inventory. Detailed objectives locally supported are 66/66 Mathematics, 156/300 Physics, 128/216 Chemistry and 12/12 English. Overall 362/594 (60.94%) supported by the local rubric, 2 partially reviewed and 230 candidates. Objective acceptance includes author-checked applications. Independent review of all associated material is a different standard.
+
+Of 6984 distinct records, 3884 have computational evidence and 1773 have desk checks. 467 are author-only and 860 await review (598 Physics and 262 Chemistry). The 6897 practice identities include 4975 standalone reviewed entries plus 60 in ten checked reading groups. Reviewed slot counts by subject are 1723 Mathematics, 1497 Physics, 967 Chemistry and 848 English including passages. This pool still favours reviewed topics. Remaining queue flags include procedural repetition. Physical device performance, 2027 applicability and external academic moderation are unconfirmed. No production publication authorised.
+
+Next review C17 nomenclature and hydrocarbons. Start with the 69 pending records, check each structural formula, locant, reaction condition and isomer against the applicable objectives, then address missing structural diagrams.
+
 ## Current and electrical power after abadefe
 
-Hosted joint electrolysis run 51613089224 passed. Recomputed 117 generated cases and desk-checked 36 records. Added ten provisional applications and a series-parallel network diagram. The syllabus wording “electromagnetic force” for emf is interpreted as electromotive force, measured in volts. Addressed potentiometer methods, conductivity, mesh equations, transmission losses and circuit protection. Passed 6888 previous slots, 2000 mock selections, offline network diagram, failed update and upgrade from abadefe.
+Hosted joint electrolysis run 51613089224 passed. Recomputed 117 generated cases and desk-checked 35 records. Added ten provisional applications and a series-parallel network diagram. The syllabus wording “electromagnetic force” for emf is interpreted as electromotive force, measured in volts. Addressed potentiometer methods, conductivity, mesh equations, transmission losses and circuit protection. Passed 6888 previous slots, 2000 mock selections, offline network diagram, failed update and upgrade from abadefe.
 
-353/594 locally supported objectives, 2 partial and 239 candidate only. 680 skills mapped. 85 groups and 4900 standalone plus 60 grouped slots. Of 6978 records, 3843 calculated, 1755 desk, 461 author-only and 919 pending. Next P38 alternating current.
+353/594 locally supported objectives, 2 partial and 239 candidate only. 681 skills mapped. 85 groups and 4900 standalone plus 60 grouped slots. Of 6978 records, 3843 calculated, 1755 desk, 461 author-only and 919 pending. Next P38 alternating current.
 
 ## Joint electrolysis milestone after e1dc295
 

@@ -1285,5 +1285,37 @@
   ],
   "P34-O05": [
     "07:fuse placement and rating"
+  ],
+  "P38-O01": [
+    "02:period frequency and angular rate",
+    "02:direct and alternating waveforms"
+  ],
+  "P38-O02": [
+    "03:sinusoidal peak and rms"
+  ],
+  "P38-O03": [
+    "04+05+06:phase lead and lag"
+  ],
+  "P38-O04": [
+    "04+07:resistive current",
+    "07:net circuit character"
+  ],
+  "P38-O05": [
+    "08:phasor components"
+  ],
+  "P38-O06": [
+    "05+06:reactance",
+    "09:impedance",
+    "10:effective supply voltage"
+  ],
+  "P38-O07": [
+    "11:series resonance"
+  ],
+  "P38-O08": [
+    "11:resonant frequency"
+  ],
+  "P38-O09": [
+    "08:power factor and average power",
+    "08:instantaneous power"
   ]
 }

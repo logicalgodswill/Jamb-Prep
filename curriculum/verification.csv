@@ -135,7 +135,7 @@ q1c1614w-12curp6,Physics,Current electricity,True,physics desk review,P33-O01.1,
 qtvi63l-121tdq7,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
 qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
 qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,"rule 135, 60 V",An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,60 V
-q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,pending,,The peak value of an alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
+q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,The peak value of a sinusoidal alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
 q646myq-1myed7u,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 4 days. What fraction remains after 12 days?,1/8
 q1pv5yjc-ghm4l0,Physics,Elementary modern physics,True,pending,,Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
 qt75f28-196g5ii,Physics,Introductory electronics,True,pending,,"In a p-type semiconductor, the majority charge carriers are ___.",holes
@@ -304,8 +304,8 @@ q1nzb5l7-1l76ckv,Physics,Force on a current-carrying conductor,True,physics desk
 qf6l7b2-17f7i4y,Physics,Force on a current-carrying conductor,True,physics desk review,P36-O02.1,Two parallel wires carrying currents in the same direction ___.,attract each other
 q1wwn37t-159hz7r,Physics,Electromagnetic induction,True,pending,,Lenz’s law is an example of the conservation of ___.,energy
 qhybmsp-tx5mqd,Physics,Electromagnetic induction,True,pending,,A step-up transformer has ___.,more turns on the secondary coil than on the primary
-qre3tyn-1r3oan3,Physics,Simple a.c. circuits,True,pending,,Find the inductive reactance of a coil of inductance 0.1/π H at 50 Hz.,10 Ω
-qithyek-1w4yteo,Physics,Simple a.c. circuits,True,pending,,"In a series R-L-C circuit at resonance, the impedance is ___.",a minimum (equal to R)
+qre3tyn-1r3oan3,Physics,Simple a.c. circuits,True,physics desk review,P38-O06.1,Find the inductive reactance of a coil of inductance 0.1/π H at 50 Hz.,10 Ω
+qithyek-1w4yteo,Physics,Simple a.c. circuits,True,physics desk review,P38-O07.1,"In a series R-L-C circuit at resonance, the impedance is ___.",a minimum (equal to R)
 q7zd750-4a1xoq,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O03.1,"According to Faraday’s first law, the mass deposited during electrolysis is proportional to ___.",the quantity of charge passed
 q1hyra6e-7rs2ws,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O01.1,Which of these is a non-electrolyte?,sugar solution
 qynxpdx-1xt4bit,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O05.1,Which device uses the conduction of electricity through a gas at low pressure?,fluorescent tube
@@ -3654,65 +3654,65 @@ qwjo6f5-3wjstb,Physics,Electromagnetic induction,True,calculated,"rule 3602, 50 
 qd79hzs-6f1oly,Physics,Electromagnetic induction,True,calculated,"rule 135, 110 V",An ideal transformer has 100 primary turns and 50 secondary turns. The primary voltage is 220 V. Find the secondary voltage.,110 V
 q6ytg1p-18zwwfn,Physics,Electromagnetic induction,True,pending,,An ideal transformer steps 200 V down to 20 V. The secondary current is 10 A. Find the primary current.,1 A
 q1f1e9jo-1sqhfsw,Physics,Electromagnetic induction,True,pending,,A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.,1 V
-q1p9g41h-19rachh,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating voltage is 12 V. Its peak value is ___.,12√2 V
-q1nhc4y2-1wq3m82,Physics,Simple a.c. circuits,True,pending,,"Find the inductive reactance of a 0.1 H inductor at 50 Hz, in terms of π.",10π Ω
-qnt7cbm-13vl7si,Physics,Simple a.c. circuits,True,pending,,A resistor of 6 Ω is in series with a net reactance of 8 Ω. Find the impedance.,10 Ω
-q1poijdm-1nfxqaw,Physics,Simple a.c. circuits,True,pending,,A series circuit has R = 6 Ω and net reactance 8 Ω. Find the power factor.,3/5
-q19ykaac-zjkhba,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 220 V is applied across a 10 Ω resistor. Find the r.m.s. current.,22 A
-q15y9x60-8d0ryg,Physics,Simple a.c. circuits,True,pending,,"In a purely inductive a.c. circuit, the current ___ the voltage by 90°.",lags
-qtt6laq-1h9uyr6,Physics,Simple a.c. circuits,True,pending,,"In a purely capacitive a.c. circuit, the current ___ the voltage by 90°.",leads
-q4m2apw-ybp1im,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating current is 5 A. Its peak value is ___.,5√2 A
-q1aifrbp-17rbzgj,Physics,Simple a.c. circuits,True,pending,,An alternating current has a period of 0.04 s. Find its frequency.,25 Hz
-qrro4cu-1her4b2,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 110 W","An a.c. circuit has V(rms) = 110 V, I(rms) = 2 A and power factor 0.5. Find the average power.",110 W
-qr4q799-1kev3bd,Physics,Simple a.c. circuits,True,pending,,"Find the angular frequency of an a.c. supply of frequency 50 Hz, in terms of π.",100π rad/s
-q1rbqgt0-yiausw,Physics,Simple a.c. circuits,True,pending,,The frequency of an a.c. supply through an inductor is multiplied by 2. The inductive reactance is multiplied by ___.,2
-qlizfhf-1ftpqof,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating voltage is 240 V. Its peak value is ___.,240√2 V
-qsd2395-2lv263,Physics,Simple a.c. circuits,True,pending,,"Find the inductive reactance of a 0.2 H inductor at 60 Hz, in terms of π.",24π Ω
-qoznouy-cj29v6,Physics,Simple a.c. circuits,True,pending,,A resistor of 8 Ω is in series with a net reactance of 6 Ω. Find the impedance.,10 Ω
-qf73m65-yhfduz,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 100 V is applied across a 10 Ω resistor. Find the r.m.s. current.,10 A
-q1j36aeo-s8mhr0,Physics,Simple a.c. circuits,True,pending,,An alternating current has a period of 0.01 s. Find its frequency.,100 Hz
-q1tf03fw-1f0edqe,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 960 W","An a.c. circuit has V(rms) = 240 V, I(rms) = 4 A and power factor 1. Find the average power.",960 W
-q1mymhdr-1sv5l8r,Physics,Simple a.c. circuits,True,pending,,"Find the angular frequency of an a.c. supply of frequency 60 Hz, in terms of π.",120π rad/s
-q1a5c4vo-4kbrzw,Physics,Simple a.c. circuits,True,pending,,The frequency of an a.c. supply through an inductor is multiplied by 3. The inductive reactance is multiplied by ___.,3
-qnxaxen-1v6seyr,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating voltage is 220 V. Its peak value is ___.,220√2 V
-qyy59jp-1s9dsrx,Physics,Simple a.c. circuits,True,pending,,"Find the inductive reactance of a 0.2 H inductor at 100 Hz, in terms of π.",40π Ω
-q1lj6h5p-urpnpf,Physics,Simple a.c. circuits,True,pending,,A resistor of 9 Ω is in series with a net reactance of 12 Ω. Find the impedance.,15 Ω
-q1mg6p06-1r9ooak,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 100 V is applied across a 50 Ω resistor. Find the r.m.s. current.,2 A
-q14j45s5-19mzdv1,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating current is 10 A. Its peak value is ___.,10√2 A
-qowu1k0-1btun84,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 264 W","An a.c. circuit has V(rms) = 220 V, I(rms) = 2 A and power factor 0.6. Find the average power.",264 W
-qqbs7jy-1x06alq,Physics,Simple a.c. circuits,True,pending,,"Find the angular frequency of an a.c. supply of frequency 100 Hz, in terms of π.",200π rad/s
-qr1uve7-lhyft1,Physics,Simple a.c. circuits,True,pending,,The frequency of an a.c. supply through an inductor is multiplied by 4. The inductive reactance is multiplied by ___.,4
-qo32sjb-1juxrlt,Physics,Simple a.c. circuits,True,pending,,A series circuit has R = 5 Ω and net reactance 12 Ω. Find the power factor.,5/13
-q2xrqkr-11k13qj,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating current is 20 A. Its peak value is ___.,20√2 A
-q1ez0n0r-86txt9,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 440 W","An a.c. circuit has V(rms) = 110 V, I(rms) = 4 A and power factor 1. Find the average power.",440 W
-qhjzst1-tu6pf,Physics,Simple a.c. circuits,True,pending,,"Find the inductive reactance of a 0.1 H inductor at 100 Hz, in terms of π.",20π Ω
-q114f4si-evd7xk,Physics,Simple a.c. circuits,True,pending,,A resistor of 3 Ω is in series with a net reactance of 4 Ω. Find the impedance.,5 Ω
-q19cqt0p-6db2yb,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 220 V is applied across a 50 Ω resistor. Find the r.m.s. current.,4.4 A
-q3q4kdg-ijuk2u,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 704 W","An a.c. circuit has V(rms) = 220 V, I(rms) = 4 A and power factor 0.8. Find the average power.",704 W
-q5c84zl-1h404y7,Physics,Simple a.c. circuits,True,pending,,A series circuit has R = 8 Ω and net reactance 6 Ω. Find the power factor.,4/5
-qwtg9q9-vo4ba1,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 720 W","An a.c. circuit has V(rms) = 240 V, I(rms) = 5 A and power factor 0.6. Find the average power.",720 W
-qwwj86-1j4srjk,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 220 V is applied across a 20 Ω resistor. Find the r.m.s. current.,11 A
-q1inmvpd-1page6b,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 176 W","An a.c. circuit has V(rms) = 110 V, I(rms) = 2 A and power factor 0.8. Find the average power.",176 W
-qskpm9-9lwkdd,Physics,Simple a.c. circuits,True,pending,,A series circuit has R = 3 Ω and net reactance 4 Ω. Find the power factor.,3/5
-qkza4ki-10hm8o,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 240 V is applied across a 50 Ω resistor. Find the r.m.s. current.,4.8 A
-q11s9omy-asuhum,Physics,Simple a.c. circuits,True,pending,,An alternating current has a period of 0.02 s. Find its frequency.,50 Hz
-qrgtsym-1ouz5gk,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 480 W","An a.c. circuit has V(rms) = 240 V, I(rms) = 4 A and power factor 0.5. Find the average power.",480 W
-q12lvlbz-1hbrwvb,Physics,Simple a.c. circuits,True,pending,,"Find the inductive reactance of a 0.1 H inductor at 60 Hz, in terms of π.",12π Ω
-q18chu9-1u1c95f,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 240 V is applied across a 20 Ω resistor. Find the r.m.s. current.,12 A
-q1wvevry-1geiu94,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 440 W","An a.c. circuit has V(rms) = 220 V, I(rms) = 4 A and power factor 0.5. Find the average power.",440 W
-q1q5cnhy-7h28j6,Physics,Simple a.c. circuits,True,pending,,"Find the inductive reactance of a 0.2 H inductor at 50 Hz, in terms of π.",20π Ω
-qug9qsx-1n2rwh7,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 100 V is applied across a 20 Ω resistor. Find the r.m.s. current.,5 A
-q1s2e2d0-1tnk32a,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 264 W","An a.c. circuit has V(rms) = 110 V, I(rms) = 4 A and power factor 0.6. Find the average power.",264 W
-q1ayculi-wdyb3y,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 240 W","An a.c. circuit has V(rms) = 240 V, I(rms) = 2 A and power factor 0.5. Find the average power.",240 W
-qzz1mt0-s284s4,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 880 W","An a.c. circuit has V(rms) = 220 V, I(rms) = 5 A and power factor 0.8. Find the average power.",880 W
-q18aqpqo-1tahl0q,Physics,Simple a.c. circuits,True,pending,,An r.m.s. voltage of 240 V is applied across a 10 Ω resistor. Find the r.m.s. current.,24 A
-qzsduh1-2svflb,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 220 W","An a.c. circuit has V(rms) = 110 V, I(rms) = 2 A and power factor 1. Find the average power.",220 W
-qbg15tx-mbgt8x,Physics,Simple a.c. circuits,True,pending,,A resistor of 12 Ω is in series with a net reactance of 16 Ω. Find the impedance.,20 Ω
-q1cqk0td-6rqyab,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 1100 W","An a.c. circuit has V(rms) = 220 V, I(rms) = 5 A and power factor 1. Find the average power.",1100 W
-q1l3pact-q6r03f,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating current is 2 A. Its peak value is ___.,2√2 A
-q13v8rcc-1a5nn24,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 288 W","An a.c. circuit has V(rms) = 240 V, I(rms) = 2 A and power factor 0.6. Find the average power.",288 W
-q8ydy2r-vzed37,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of an alternating voltage is 110 V. Its peak value is ___.,110√2 V
-q1nl65wf-wb0dp9,Physics,Simple a.c. circuits,True,calculated,"rule 3670, 660 W","An a.c. circuit has V(rms) = 220 V, I(rms) = 5 A and power factor 0.6. Find the average power.",660 W
+q1p9g41h-19rachh,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___.,12√2 V
+q1nhc4y2-1wq3m82,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.1 H inductor at 50 Hz, in terms of π.",10π Ω
+qnt7cbm-13vl7si,Physics,Simple a.c. circuits,True,calculated,P38-O06.2,A resistor of 6 Ω is in series with a net reactance of 8 Ω. Find the impedance.,10 Ω
+q1poijdm-1nfxqaw,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,A series circuit has R = 6 Ω and net reactance 8 Ω. Find the power factor.,3/5
+q19ykaac-zjkhba,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 220 V is applied across a 10 Ω resistor. Find the r.m.s. current.,22 A
+q15y9x60-8d0ryg,Physics,Simple a.c. circuits,True,physics desk review,P38-O03.1,"In a purely inductive a.c. circuit, the current ___ the voltage by 90°.",lags
+qtt6laq-1h9uyr6,Physics,Simple a.c. circuits,True,physics desk review,P38-O03.1,"In a purely capacitive a.c. circuit, the current ___ the voltage by 90°.",leads
+q4m2apw-ybp1im,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating current is 5 A. Its peak value is ___.,5√2 A
+q1aifrbp-17rbzgj,Physics,Simple a.c. circuits,True,calculated,P38-O01.1,An alternating current has a period of 0.04 s. Find its frequency.,25 Hz
+qrro4cu-1her4b2,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 110 V, I(rms) = 2 A and power factor 0.5. Find the average power.",110 W
+qr4q799-1kev3bd,Physics,Simple a.c. circuits,True,calculated,P38-O01.1,"Find the angular frequency of an a.c. supply of frequency 50 Hz, in terms of π.",100π rad/s
+q1rbqgt0-yiausw,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,The frequency of an a.c. supply through an inductor is multiplied by 2. The inductive reactance is multiplied by ___.,2
+qlizfhf-1ftpqof,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating voltage is 240 V. Its peak value is ___.,240√2 V
+qsd2395-2lv263,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.2 H inductor at 60 Hz, in terms of π.",24π Ω
+qoznouy-cj29v6,Physics,Simple a.c. circuits,True,calculated,P38-O06.2,A resistor of 8 Ω is in series with a net reactance of 6 Ω. Find the impedance.,10 Ω
+qf73m65-yhfduz,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 100 V is applied across a 10 Ω resistor. Find the r.m.s. current.,10 A
+q1j36aeo-s8mhr0,Physics,Simple a.c. circuits,True,calculated,P38-O01.1,An alternating current has a period of 0.01 s. Find its frequency.,100 Hz
+q1tf03fw-1f0edqe,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 240 V, I(rms) = 4 A and power factor 1. Find the average power.",960 W
+q1mymhdr-1sv5l8r,Physics,Simple a.c. circuits,True,calculated,P38-O01.1,"Find the angular frequency of an a.c. supply of frequency 60 Hz, in terms of π.",120π rad/s
+q1a5c4vo-4kbrzw,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,The frequency of an a.c. supply through an inductor is multiplied by 3. The inductive reactance is multiplied by ___.,3
+qnxaxen-1v6seyr,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating voltage is 220 V. Its peak value is ___.,220√2 V
+qyy59jp-1s9dsrx,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.2 H inductor at 100 Hz, in terms of π.",40π Ω
+q1lj6h5p-urpnpf,Physics,Simple a.c. circuits,True,calculated,P38-O06.2,A resistor of 9 Ω is in series with a net reactance of 12 Ω. Find the impedance.,15 Ω
+q1mg6p06-1r9ooak,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 100 V is applied across a 50 Ω resistor. Find the r.m.s. current.,2 A
+q14j45s5-19mzdv1,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating current is 10 A. Its peak value is ___.,10√2 A
+qowu1k0-1btun84,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 220 V, I(rms) = 2 A and power factor 0.6. Find the average power.",264 W
+qqbs7jy-1x06alq,Physics,Simple a.c. circuits,True,calculated,P38-O01.1,"Find the angular frequency of an a.c. supply of frequency 100 Hz, in terms of π.",200π rad/s
+qr1uve7-lhyft1,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,The frequency of an a.c. supply through an inductor is multiplied by 4. The inductive reactance is multiplied by ___.,4
+qo32sjb-1juxrlt,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,A series circuit has R = 5 Ω and net reactance 12 Ω. Find the power factor.,5/13
+q2xrqkr-11k13qj,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating current is 20 A. Its peak value is ___.,20√2 A
+q1ez0n0r-86txt9,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 110 V, I(rms) = 4 A and power factor 1. Find the average power.",440 W
+qhjzst1-tu6pf,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.1 H inductor at 100 Hz, in terms of π.",20π Ω
+q114f4si-evd7xk,Physics,Simple a.c. circuits,True,calculated,P38-O06.2,A resistor of 3 Ω is in series with a net reactance of 4 Ω. Find the impedance.,5 Ω
+q19cqt0p-6db2yb,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 220 V is applied across a 50 Ω resistor. Find the r.m.s. current.,4.4 A
+q3q4kdg-ijuk2u,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 220 V, I(rms) = 4 A and power factor 0.8. Find the average power.",704 W
+q5c84zl-1h404y7,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,A series circuit has R = 8 Ω and net reactance 6 Ω. Find the power factor.,4/5
+qwtg9q9-vo4ba1,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 240 V, I(rms) = 5 A and power factor 0.6. Find the average power.",720 W
+qwwj86-1j4srjk,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 220 V is applied across a 20 Ω resistor. Find the r.m.s. current.,11 A
+q1inmvpd-1page6b,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 110 V, I(rms) = 2 A and power factor 0.8. Find the average power.",176 W
+qskpm9-9lwkdd,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,A series circuit has R = 3 Ω and net reactance 4 Ω. Find the power factor.,3/5
+qkza4ki-10hm8o,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 240 V is applied across a 50 Ω resistor. Find the r.m.s. current.,4.8 A
+q11s9omy-asuhum,Physics,Simple a.c. circuits,True,calculated,P38-O01.1,An alternating current has a period of 0.02 s. Find its frequency.,50 Hz
+qrgtsym-1ouz5gk,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 240 V, I(rms) = 4 A and power factor 0.5. Find the average power.",480 W
+q12lvlbz-1hbrwvb,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.1 H inductor at 60 Hz, in terms of π.",12π Ω
+q18chu9-1u1c95f,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 240 V is applied across a 20 Ω resistor. Find the r.m.s. current.,12 A
+q1wvevry-1geiu94,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 220 V, I(rms) = 4 A and power factor 0.5. Find the average power.",440 W
+q1q5cnhy-7h28j6,Physics,Simple a.c. circuits,True,calculated,P38-O06.1,"Find the inductive reactance of a 0.2 H inductor at 50 Hz, in terms of π.",20π Ω
+qug9qsx-1n2rwh7,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 100 V is applied across a 20 Ω resistor. Find the r.m.s. current.,5 A
+q1s2e2d0-1tnk32a,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 110 V, I(rms) = 4 A and power factor 0.6. Find the average power.",264 W
+q1ayculi-wdyb3y,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 240 V, I(rms) = 2 A and power factor 0.5. Find the average power.",240 W
+qzz1mt0-s284s4,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 220 V, I(rms) = 5 A and power factor 0.8. Find the average power.",880 W
+q18aqpqo-1tahl0q,Physics,Simple a.c. circuits,True,calculated,P38-O04.1,An r.m.s. voltage of 240 V is applied across a 10 Ω resistor. Find the r.m.s. current.,24 A
+qzsduh1-2svflb,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 110 V, I(rms) = 2 A and power factor 1. Find the average power.",220 W
+qbg15tx-mbgt8x,Physics,Simple a.c. circuits,True,calculated,P38-O06.2,A resistor of 12 Ω is in series with a net reactance of 16 Ω. Find the impedance.,20 Ω
+q1cqk0td-6rqyab,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 220 V, I(rms) = 5 A and power factor 1. Find the average power.",1100 W
+q1l3pact-q6r03f,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating current is 2 A. Its peak value is ___.,2√2 A
+q13v8rcc-1a5nn24,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 240 V, I(rms) = 2 A and power factor 0.6. Find the average power.",288 W
+q8ydy2r-vzed37,Physics,Simple a.c. circuits,True,calculated,P38-O02.1,The r.m.s. value of a sinusoidal alternating voltage is 110 V. Its peak value is ___.,110√2 V
+q1nl65wf-wb0dp9,Physics,Simple a.c. circuits,True,calculated,P38-O09.1,"An a.c. circuit has V(rms) = 220 V, I(rms) = 5 A and power factor 0.6. Find the average power.",660 W
 q1kojpz5-7i1n2z,Physics,Conduction of electricity through liquids and gases,True,calculated,P39-O03.1,The electrochemical equivalent of a metal is 0.0004 g/C. Find the mass deposited when 5 A flows for 100 s.,0.2 g
 q1p7c0fq-1vxnnes,Physics,Conduction of electricity through liquids and gases,True,calculated,P39-O03.1,A current of 10 A flows for 600 s. Find the quantity of charge passed.,6000 C
 q7ww8s0-171jfxk,Physics,Conduction of electricity through liquids and gases,True,calculated,P39-O03.1,"In electrolysis, the mass deposited is 4 g for a certain charge. If the charge is multiplied by 2, the mass deposited becomes ___.",8 g
@@ -6226,19 +6226,19 @@ q1v7evbn-1360onl,Physics,Electromagnetic induction,True,pending,,A transformer h
 q1w8qw17-eyhu9r,Physics,Electromagnetic induction,True,pending,,A 0.4 H inductor carries a current that falls uniformly from 3 A to 1 A in 0.2 s. The magnitude of the induced e.m.f. is ___.,4 V
 q1lpokyn-1qcmc47,Physics,Electromagnetic induction,True,pending,,An inductor of 0.5 H carries a current of 4 A. The energy stored in its magnetic field is ___.,4 J
 q1nz00l4-kovofw,Physics,Electromagnetic induction,True,pending,,The current in a primary coil changes and induces an e.m.f. in a nearby secondary coil. This is an example of ___.,mutual induction
-qsh16nc-5i3wm8,Physics,Simple a.c. circuits,True,pending,,The r.m.s. value of a voltage with peak 200 V is ___.,100√2 V
-q13apigg-m414v8,Physics,Simple a.c. circuits,True,pending,,"At resonance in a series R-L-C circuit, the impedance is ___.",a minimum
-qgmf30y-bc8anw,Physics,Simple a.c. circuits,True,pending,,An alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.,70.7 V
-quezwtv-wufx31,Physics,Simple a.c. circuits,True,pending,,An alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.,141 V
-q1i7m2zr-1lrfkh7,Physics,Simple a.c. circuits,True,pending,,A sinusoidal alternating current has a peak value of 10 A. Its r.m.s. value is approximately ___.,7.07 A
-qpdwyos-1eo3s6,Physics,Simple a.c. circuits,True,pending,,"A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its impedance is ___.",10 Ω
-q1mmk59x-1boc3qp,Physics,Simple a.c. circuits,True,pending,,"A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its power factor is ___.",0.8
-q7i5vgk-1p09o2g,Physics,Simple a.c. circuits,True,pending,,An a.c. supply has a frequency of 50 Hz. Its period is ___.,0.02 s
-qvf8jio-vh4d7g,Physics,Simple a.c. circuits,True,pending,,An inductor of 0.1 H is connected to a 50 Hz a.c. supply. Its inductive reactance is approximately ___.,31.4 Ω
-qbgl1hi-j6700k,Physics,Simple a.c. circuits,True,pending,,A 100 μF capacitor is connected to a 50 Hz a.c. supply. Its capacitive reactance is approximately ___.,31.8 Ω
-qg7vsl0-1q3z8yo,Physics,Simple a.c. circuits,True,pending,,A series RLC circuit has L=0.2 H and C=50 μF. Its resonant frequency is approximately ___.,50.3 Hz
-qy8j8yd-1min9tj,Physics,Simple a.c. circuits,True,pending,,"In a pure capacitor connected to an a.c. source, the current ___.",leads the voltage by 90°
-q13de6ej-1f3bbrf,Physics,Simple a.c. circuits,True,pending,,A series RLC circuit is at resonance. Which statement is correct?,Xᴸ=Xᶜ and the impedance equals R
+qsh16nc-5i3wm8,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,The r.m.s. value of a sinusoidal voltage with peak 200 V is ___.,100√2 V
+q13apigg-m414v8,Physics,Simple a.c. circuits,True,physics desk review,P38-O07.1,"At resonance in a series R-L-C circuit, the impedance is ___.",a minimum
+qgmf30y-bc8anw,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,A sinusoidal alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.,70.7 V
+quezwtv-wufx31,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,A sinusoidal alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.,141 V
+q1i7m2zr-1lrfkh7,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,A sinusoidal alternating current has a peak value of 10 A. Its r.m.s. value is approximately ___.,7.07 A
+qpdwyos-1eo3s6,Physics,Simple a.c. circuits,True,physics desk review,P38-O06.2,"A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its impedance is ___.",10 Ω
+q1mmk59x-1boc3qp,Physics,Simple a.c. circuits,True,physics desk review,P38-O09.1,"A series R-L-C circuit has R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω. Its power factor is ___.",0.8
+q7i5vgk-1p09o2g,Physics,Simple a.c. circuits,True,physics desk review,P38-O01.1,An a.c. supply has a frequency of 50 Hz. Its period is ___.,0.02 s
+qvf8jio-vh4d7g,Physics,Simple a.c. circuits,True,physics desk review,P38-O06.1,An inductor of 0.1 H is connected to a 50 Hz a.c. supply. Its inductive reactance is approximately ___.,31.4 Ω
+qbgl1hi-j6700k,Physics,Simple a.c. circuits,True,physics desk review,P38-O06.1,A 100 μF capacitor is connected to a 50 Hz a.c. supply. Its capacitive reactance is approximately ___.,31.8 Ω
+qg7vsl0-1q3z8yo,Physics,Simple a.c. circuits,True,physics desk review,P38-O08.1,A series RLC circuit has L=0.2 H and C=50 μF. Its resonant frequency is approximately ___.,50.3 Hz
+qy8j8yd-1min9tj,Physics,Simple a.c. circuits,True,physics desk review,P38-O03.1,"In a pure capacitor connected to an a.c. source, the current ___.",leads the voltage by 90°
+q13de6ej-1f3bbrf,Physics,Simple a.c. circuits,True,physics desk review,P38-O07.1,A series RLC circuit is at resonance. Which statement is correct?,Xᴸ=Xᶜ and the impedance equals R
 qpjr8cg-bfd622,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O02.1,In electroplating the object to be plated is the ___.,cathode
 qx5mq6o-1dp5vcm,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O05.1,Which device uses a gas discharge?,fluorescent tube
 q1g5imen-tj14dn,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O02.1,"During electrolysis, reduction takes place at the ___.",cathode
@@ -6890,6 +6890,12 @@ qfvlquk-18p0yqk,Physics,Current electricity,True,"new, author checked",P33-O08.2
 q1564aio-dcx89s,Physics,Electrical energy and power,True,"new, author checked",P34-O02.1,A transmission line carries constant power at unity power factor. Its voltage is increased fivefold without changing line resistance. What fraction of the original heating loss remains?,1/25
 q71u7m3-1r7iqhb,Physics,Electrical energy and power,True,"new, author checked",P34-O03.1,At fixed voltage a heater element is replaced by one with twice the resistance. How does the heat produced in the same time change?,It halves.
 q10xsdaq-1mvu1t8,Physics,Electrical energy and power,True,"new, author checked",P34-O05.1,"A 1.84 kW resistive load operates at 230 V with negligible surge. The cable is rated 12 A. Among these ratings, which smallest fuse exceeds operating current without exceeding the cable rating?",10 A
+qafu1k9-1n7284p,Physics,Simple a.c. circuits,True,"new, author checked",P38-O01.2,Which current is pulsating direct current?,A current varying repeatedly from 1 A to 3 A and back
+qi0m6j0-1hizqls,Physics,Simple a.c. circuits,True,"new, author checked",P38-O04.2,"In a series circuit R=5 Ω, Xᴸ=4 Ω and Xᶜ=16 Ω. Which statement is correct?",Current leads and impedance is 13 Ω.
+q125k4q0-1na5326,Physics,Simple a.c. circuits,True,"new, author checked",P38-O05.1,"Take current as a horizontal rightward reference. A series circuit has Vᴿ=40 V, Vᴸ=30 V and Vᶜ=60 V. In which direction does the resultant voltage point?",Right and down
+qc3a7gp-egneox,Physics,Simple a.c. circuits,True,"new, author checked",P38-O06.3,"Rms voltages across series R, L and C are 12 V, 13 V and 8 V. Find the rms supply voltage.",13 V
+q5ifdtg-1fg2rfi,Physics,Simple a.c. circuits,True,"new, author checked",P38-O08.1,The capacitance in a series resonant circuit is quadrupled with inductance unchanged. The old resonance was 400 Hz. Find the new resonance.,200 Hz
+quopcqj-ddq6fv,Physics,Simple a.c. circuits,True,"new, author checked",P38-O09.2,At an instant a passive circuit has v=−60 V and i=+2 A with current referenced into the positive voltage terminal. Find the instantaneous absorbed power.,−120 W
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

@@ -7,6 +7,10 @@
     "A projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)",
     "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)"
   ],
+  "136": [
+    "The peak value of an alternating voltage is 311 V. Its r.m.s. value is approximately ___.",
+    "The peak value of a sinusoidal alternating voltage is 311 V. Its r.m.s. value is approximately ___."
+  ],
   "198": [
     "The teacher suggested that the student ___ the form.",
     "Use the mandative subjunctive. The teacher suggested that the student ___ the form."
@@ -450,6 +454,38 @@
   "2736": [
     "Which surface is the best absorber and emitter of radiation?",
     "For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?"
+  ],
+  "3660": [
+    "The r.m.s. value of an alternating voltage is 12 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___."
+  ],
+  "3668": [
+    "The r.m.s. value of an alternating current is 5 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 5 A. Its peak value is ___."
+  ],
+  "3673": [
+    "The r.m.s. value of an alternating voltage is 240 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 240 V. Its peak value is ___."
+  ],
+  "3681": [
+    "The r.m.s. value of an alternating voltage is 220 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 220 V. Its peak value is ___."
+  ],
+  "3685": [
+    "The r.m.s. value of an alternating current is 10 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 10 A. Its peak value is ___."
+  ],
+  "3690": [
+    "The r.m.s. value of an alternating current is 20 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 20 A. Its peak value is ___."
+  ],
+  "3716": [
+    "The r.m.s. value of an alternating current is 2 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 2 A. Its peak value is ___."
+  ],
+  "3718": [
+    "The r.m.s. value of an alternating voltage is 110 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 110 V. Its peak value is ___."
   ],
   "3901": [
     "The best method of separating common salt from salt solution is ___.",
@@ -2042,6 +2078,18 @@
   "5971": [
     "A 20 N force acts 0.5 m from a pivot. Its moment is ___.",
     "The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___."
+  ],
+  "6234": [
+    "The r.m.s. value of a voltage with peak 200 V is ___.",
+    "The r.m.s. value of a sinusoidal voltage with peak 200 V is ___."
+  ],
+  "6236": [
+    "An alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.",
+    "A sinusoidal alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___."
+  ],
+  "6237": [
+    "An alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.",
+    "A sinusoidal alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___."
   ],
   "6282": [
     "How many molecules are in 0.25 mol of a substance?",

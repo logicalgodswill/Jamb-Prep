@@ -680,3 +680,17 @@ P34-O02.1,P34-O02,15,P34-C04,15,transmission loss and voltage,local rubric met
 P34-O03.1,P34-O03,15,P34-C05,15,Joule heating,local rubric met
 P34-O04.1,P34-O04,15,P34-C06,15,parallel wiring,local rubric met
 P34-O05.1,P34-O05,15,P34-C07,15,fuse placement and rating,local rubric met
+P38-O01.1,P38-O01,17,P38-C02,17,period frequency and angular rate,local rubric met
+P38-O01.2,P38-O01,17,P38-C02,17,direct and alternating waveforms,local rubric met
+P38-O02.1,P38-O02,17,P38-C03,17,sinusoidal peak and rms,local rubric met
+P38-O03.1,P38-O03,17,P38-C04 P38-C05 P38-C06,17,phase lead and lag,local rubric met
+P38-O04.1,P38-O04,17,P38-C04 P38-C07,17,resistive current,local rubric met
+P38-O04.2,P38-O04,17,P38-C07,17,net circuit character,local rubric met
+P38-O05.1,P38-O05,17,P38-C08,17,phasor components,local rubric met
+P38-O06.1,P38-O06,17,P38-C05 P38-C06,17,reactance,local rubric met
+P38-O06.2,P38-O06,17,P38-C09,17,impedance,local rubric met
+P38-O06.3,P38-O06,17,P38-C10,17,effective supply voltage,local rubric met
+P38-O07.1,P38-O07,17,P38-C11,17,series resonance,local rubric met
+P38-O08.1,P38-O08,17,P38-C11,17,resonant frequency,local rubric met
+P38-O09.1,P38-O09,17,P38-C08,17,power factor and average power,local rubric met
+P38-O09.2,P38-O09,17,P38-C08,17,instantaneous power,local rubric met
