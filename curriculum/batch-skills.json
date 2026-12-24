@@ -364,5 +364,65 @@
     "04:recover overlaps and outside counts",
     "04:compute three-set totals",
     "04:remove overlapping regions"
+  ],
+  "P03-O01": [
+    "02:explain why direction matters"
+  ],
+  "P03-O02": [
+    "03:classify physical examples"
+  ],
+  "P03-O03": [
+    "05:combine collinear vectors",
+    "05:combine perpendicular vectors",
+    "05:infer direction or non-right resultant",
+    "05:add three vectors by components"
+  ],
+  "P03-O04": [
+    "04:subtract signed velocities",
+    "04:compose river and boat velocities"
+  ],
+  "P03-O05": [
+    "05:horizontal projection",
+    "05:vertical projection"
+  ],
+  "P03-O06": [
+    "05+06:measure a scaled resultant",
+    "05+06:read projections graphically"
+  ],
+  "C04-O13": [
+    "06:distinguish ionic metallic and shared bonding",
+    "06:identify donor and acceptor",
+    "06:classify intermolecular attractions"
+  ],
+  "C04-O14": [
+    "06:predict ion charges and formula",
+    "06:deduce shared pairs from outer shells"
+  ],
+  "C04-O15": [
+    "06:relate structure to bulk properties"
+  ],
+  "C04-O16": [
+    "07:linear molecules",
+    "07:distinguish lone pair effects"
+  ],
+  "C04-O17": [
+    "08+10:distinguish nuclear and electronic changes"
+  ],
+  "C04-O18": [
+    "09+10:distinguish natural and induced activity"
+  ],
+  "C04-O19": [
+    "09:contrast alpha beta and gamma"
+  ],
+  "C04-O20": [
+    "09:find remaining amount",
+    "09:infer half-life"
+  ],
+  "C04-O21": [
+    "10:conserve mass number and charge",
+    "10:balance a production reaction"
+  ],
+  "C04-O22": [
+    "10:match isotope uses to properties"
   ]
 }

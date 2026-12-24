@@ -100,7 +100,7 @@ qd08eln-19jvlbr,Mathematics,Permutation and combination,True,pending,,In how man
 q19f2ihx-1fgekip,Mathematics,Probability,True,pending,,A bag contains 4 red and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.,2/15
 qapgdzx-9nfpzh,Mathematics,Probability,True,pending,,"The probability that Ada passes is 3/5 and that Bola passes is 2/3, independently. Find the probability that exactly one of them passes.",7/15
 qm5nkmh-1panydp,Physics,Measurements and units,True,pending,,The dimensions of pressure are ___.,ML⁻¹T⁻²
-qnruvvd-3z8089,Physics,Scalars and vectors,True,pending,,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.,10 N
+qnruvvd-3z8089,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.,10 N
 q4ezmba-nq4gtg,Physics,Motion,True,pending,,A stone is thrown vertically upwards at 20 m/s. Find the maximum height reached. (g = 10 m/s²),20 m
 qokqm3f-1hceosf,Physics,Motion,True,pending,,A projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²),4 s
 qzw0bpn-1btbzhh,Physics,Motion,True,pending,,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.,2 m/s²
@@ -150,10 +150,10 @@ q1xb676x-1wfg1t9,Chemistry,Kinetic theory of matter and gas laws,True,pending,,H
 q8zxrwr-g2lhf7,Chemistry,Atomic structure and isotopes,True,chemistry desk review,C04-O04.2,"An element X has the electronic configuration 2, 8, 3. Its ion is ___.",X³⁺
 q5vfhh-1if2j3x,Chemistry,Atomic structure and isotopes,True,calculated,C04-O07.1,Chlorine consists of 75% ³⁵Cl and 25% ³⁷Cl. Calculate its relative atomic mass.,35.5
 q146qd90-15kg9hy,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O12.1,Which property decreases across Period 3 from sodium to chlorine?,atomic radius
-q54ia8j-192rqjj,Chemistry,Chemical bonding and shapes of molecules,True,pending,,A bond in which both electrons of the shared pair come from one atom is called a ___.,coordinate (dative) covalent bond
-q10o8l28-1txelx2,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the ammonia molecule is ___.,pyramidal
-q8btrnz-ey8z0t,Chemistry,Nuclear chemistry,True,pending,,Uranium-238 (atomic number 92) emits an alpha particle. The atomic number and mass number of the product are ___ respectively.,90 and 234
-q7k8a7o-1ub94pu,Chemistry,Nuclear chemistry,True,pending,,A radioactive isotope has a half-life of 6 hours. What mass of an 80 g sample remains after 24 hours?,5 g
+q54ia8j-192rqjj,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.2,A bond in which both electrons of the shared pair come from one atom is called a ___.,coordinate (dative) covalent bond
+q10o8l28-1txelx2,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of the ammonia molecule is ___.,pyramidal
+q8btrnz-ey8z0t,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,Uranium-238 (atomic number 92) emits an alpha particle. The atomic number and mass number of the product are ___ respectively.,90 and 234
+q7k8a7o-1ub94pu,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive isotope has a half-life of 6 hours. What mass of an 80 g sample remains after 24 hours?,5 g
 qg4jgae-1rhvwok,Chemistry,"Alkanoates, soaps and amines",True,pending,,Ethanoic acid reacts with ethanol in the presence of concentrated acid to give water and ___.,ethyl ethanoate
 qpjlj3y-ivcy0i,Chemistry,Water,True,chemistry desk review,C06-O04.1,Temporary hardness of water is caused by ___.,calcium hydrogen trioxocarbonate(IV)
 qadc7tu-rkzj8w,Chemistry,Water,True,chemistry desk review,C06-O07.1,A substance that absorbs moisture from the air without dissolving in it is described as ___.,hygroscopic
@@ -237,8 +237,8 @@ q13j14cm-1sowifq,Mathematics,Permutation and combination,True,pending,,In how ma
 q13k3nt8-16ehovk,Mathematics,Probability,True,pending,,Two fair dice are thrown. Find the probability that the sum is 7.,1/6
 q1o1upv6-1gizofk,Physics,Measurements and units,True,pending,,Which of these is a derived unit?,newton
 q1l01kfr-1p4nni9,Physics,Measurements and units,True,pending,,Express 0.000452 in standard form.,4.52 × 10⁻⁴
-qyq4byw-3cerpq,Physics,Scalars and vectors,True,pending,,Which of these is a vector quantity?,velocity
-q1g11s8s-1dhr9ce,Physics,Scalars and vectors,True,calculated,"rule 239, 17.3 N",A force of 20 N acts at 30° to the horizontal. Find its horizontal component.,17.3 N
+qyq4byw-3cerpq,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Which of these is a vector quantity?,velocity
+q1g11s8s-1dhr9ce,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 20 N acts at 30° to the horizontal. Find its horizontal component.,17.3 N
 q13fzz68-mv4mpc,Physics,Gravitational field,True,calculated,"rule 240, 600 N",Find the weight of a 60 kg body on Earth. (g = 10 m/s²),600 N
 qe6uyfe-1rmelh2,Physics,Gravitational field,True,pending,,The escape velocity from a planet depends on ___.,the mass and radius of the planet
 q1i49vvm-wt71cw,Physics,Equilibrium of forces,True,pending,,Lami’s theorem applies to ___ coplanar forces in equilibrium.,three
@@ -316,8 +316,8 @@ qsgb1a9-3g83f7,Chemistry,Separation of mixtures and purification,True,chemistry 
 q1ddomkv-1i2x5sh,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,How many neutrons are in an atom of ²⁷₁₃Al?,14
 q1q47hsp-1sq9539,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O11.1,Which of these is a noble gas?,argon
 qk07abq-1uq9oa4,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O11.1,The Group I elements are called the ___.,alkali metals
-qmjvz0g-1wlsvhy,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Which of these molecules is linear?,carbon(IV) oxide
-qmkupto-1bd6ctu,Chemistry,Nuclear chemistry,True,pending,,Which radiation is the most penetrating?,gamma rays
+qmjvz0g-1wlsvhy,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.1,Which of these molecules is linear?,carbon(IV) oxide
+qmkupto-1bd6ctu,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O19.1,Which radiation is the most penetrating?,gamma rays
 q1kskj33-pq54qz,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage of oxygen in dry air by volume is ___.,21%
 qd4kzcl-1a56s0v,Chemistry,Air,True,chemistry desk review,C05-O04.2,Which noble gas is used to fill electric bulbs?,argon
 q9rs5c5-1b1ef7b,Chemistry,Air,True,chemistry desk review,C05-O02.2,The components of air are separated industrially by ___.,fractional distillation of liquid air
@@ -1786,66 +1786,66 @@ q1u1vzch-1hmp6eh,Physics,Measurements and units,True,pending,,The dimensions of 
 qwn4aeu-1s6pezg,Physics,Measurements and units,True,pending,,Convert 250 mg to g.,0.25 g
 q1n5p35r-k2suol,Physics,Measurements and units,True,pending,,Convert 750 km to m.,750000 m
 q8e31oy-1hrec32,Physics,Measurements and units,True,calculated,integrity.py independent arithmetic,Convert 360 km/h to m/s.,100 m/s
-qy513ia-q5y62m,Physics,Scalars and vectors,True,pending,,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.,10 N
-q1jz1n1c-13eu5u2,Physics,Scalars and vectors,True,pending,,Two forces of 6 N and 17 N act in opposite directions along the same line. The resultant is ___.,11 N
-q1pu7r7c-cbmlw4,Physics,Scalars and vectors,True,calculated,"rule 239, 50 N",A force of 100 N acts at 60° to the horizontal. Find its horizontal component.,50 N
-q1r9kdy7-lu0c6p,Physics,Scalars and vectors,True,calculated,"rule 239, 8.7 N",A force of 10 N acts at 30° to the horizontal. Find its horizontal component.,5√3 N
-qdcqmkv-bhnq4f,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 60 m/s and 29 m/s. The relative velocity of the faster car with respect to the slower one is ___.,31 m/s
-qduck3j-fxfqpn,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 28 m/s and 31 m/s. Their relative speed is ___.,59 m/s
-q7sh0uq-uqvup8,Physics,Scalars and vectors,True,pending,,A boat moves at 3 m/s across a river whose current flows at 4 m/s. Find the resultant speed of the boat relative to the bank.,5 m/s
-qyawzpx-1fr54nh,Physics,Scalars and vectors,True,pending,,Energy is a ___ quantity.,scalar
-q19qsvyp-wvkn7z,Physics,Scalars and vectors,True,pending,,Two forces of 9 N and 12 N act at right angles to each other. Find the magnitude of their resultant.,15 N
-q4s1nbg-6mk8e6,Physics,Scalars and vectors,True,pending,,Two forces of 14 N and 11 N act in opposite directions along the same line. The resultant is ___.,3 N
-q1ktxkz-1tnvfun,Physics,Scalars and vectors,True,calculated,"rule 239, 15 N",A force of 30 N acts at 60° to the horizontal. Find its horizontal component.,15 N
-q15el9y8-1vkpqpg,Physics,Scalars and vectors,True,calculated,"rule 239, 34.6 N",A force of 40 N acts at 30° to the horizontal. Find its horizontal component.,20√3 N
-q1n23pon-1i3tz4f,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 86 m/s and 51 m/s. The relative velocity of the faster car with respect to the slower one is ___.,35 m/s
-qpq4dtp-x8aap3,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 37 m/s and 18 m/s. Their relative speed is ___.,55 m/s
-qwwemn1-orn6mf,Physics,Scalars and vectors,True,pending,,A boat moves at 9 m/s across a river whose current flows at 12 m/s. Find the resultant speed of the boat relative to the bank.,15 m/s
-qp3l06l-141k11p,Physics,Scalars and vectors,True,pending,,Acceleration is a ___ quantity.,vector
-q1n0vpqd-1nkjb2l,Physics,Scalars and vectors,True,pending,,Two forces of 8 N and 8 N act in opposite directions along the same line. The resultant is ___.,0 N
-q1barxz3-lrolil,Physics,Scalars and vectors,True,calculated,"rule 239, 40 N",A force of 80 N acts at 60° to the horizontal. Find its horizontal component.,40 N
-q1tjf48x-1lzd8wl,Physics,Scalars and vectors,True,calculated,"rule 239, 43.3 N",A force of 50 N acts at 30° to the horizontal. Find its horizontal component.,25√3 N
-q1kh4af9-19g9pk3,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 77 m/s and 49 m/s. The relative velocity of the faster car with respect to the slower one is ___.,28 m/s
-qyt9bg4-119a1s2,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 40 m/s and 12 m/s. Their relative speed is ___.,52 m/s
-q1yzh7rj-1vuyjsb,Physics,Scalars and vectors,True,pending,,A boat moves at 8 m/s across a river whose current flows at 15 m/s. Find the resultant speed of the boat relative to the bank.,17 m/s
-q1kbqkw6-1i60n88,Physics,Scalars and vectors,True,pending,,Displacement is a ___ quantity.,vector
-q11az04v-gwdrcz,Physics,Scalars and vectors,True,pending,,Two forces of 7 N and 25 N act in opposite directions along the same line. The resultant is ___.,18 N
-q1ig2oqw-1khcpwg,Physics,Scalars and vectors,True,calculated,"rule 239, 30 N",A force of 60 N acts at 60° to the horizontal. Find its horizontal component.,30 N
-q7zi2nc-l1zws8,Physics,Scalars and vectors,True,calculated,"rule 239, 69.3 N",A force of 80 N acts at 30° to the horizontal. Find its horizontal component.,40√3 N
-q1q17kfg-1wiyo2k,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 44 m/s and 29 m/s. The relative velocity of the faster car with respect to the slower one is ___.,15 m/s
-q1yjy2u2-4zitlq,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 45 m/s and 27 m/s. Their relative speed is ___.,72 m/s
-qz9gb4o-13gk91q,Physics,Scalars and vectors,True,pending,,Work is a ___ quantity.,scalar
-q1o2l4ft-10eqjcr,Physics,Scalars and vectors,True,pending,,Two forces of 20 N and 21 N act at right angles to each other. Find the magnitude of their resultant.,29 N
-q1awg7uv-1am7lvv,Physics,Scalars and vectors,True,pending,,Two forces of 20 N and 8 N act in opposite directions along the same line. The resultant is ___.,12 N
-qn5u4z7-1rkmdqx,Physics,Scalars and vectors,True,calculated,"rule 239, 25 N",A force of 50 N acts at 60° to the horizontal. Find its horizontal component.,25 N
-q172fyjg-1kqepna,Physics,Scalars and vectors,True,calculated,"rule 239, 52 N",A force of 60 N acts at 30° to the horizontal. Find its horizontal component.,30√3 N
-qge7vwu-1grwac6,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 46 m/s and 28 m/s. The relative velocity of the faster car with respect to the slower one is ___.,18 m/s
-qilm7tm-1meef5w,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 44 m/s and 47 m/s. Their relative speed is ___.,91 m/s
-qifn15r-1cqxiiv,Physics,Scalars and vectors,True,pending,,Momentum is a ___ quantity.,vector
-q1sl72hw-89024e,Physics,Scalars and vectors,True,pending,,Two forces of 22 N and 21 N act in opposite directions along the same line. The resultant is ___.,1 N
-qjl92jo-yo4w7o,Physics,Scalars and vectors,True,calculated,"rule 239, 20 N",A force of 40 N acts at 60° to the horizontal. Find its horizontal component.,20 N
-q4d7mhb-59w9wp,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 62 m/s and 48 m/s. The relative velocity of the faster car with respect to the slower one is ___.,14 m/s
-q7dk4l3-i1dzl9,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 34 m/s and 39 m/s. Their relative speed is ___.,73 m/s
-q1acnblv-1xvcwon,Physics,Scalars and vectors,True,pending,,Two forces of 15 N and 12 N act in opposite directions along the same line. The resultant is ___.,3 N
-q13g0bjy-1ync0c0,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 68 m/s and 11 m/s. The relative velocity of the faster car with respect to the slower one is ___.,57 m/s
-q10gj4ap-zosvkr,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 30 m/s and 50 m/s. Their relative speed is ___.,80 m/s
-qgy599y-vo0qeu,Physics,Scalars and vectors,True,pending,,A boat moves at 6 m/s across a river whose current flows at 8 m/s. Find the resultant speed of the boat relative to the bank.,10 m/s
-qacqv74-151kmzi,Physics,Scalars and vectors,True,pending,,Two forces of 12 N and 16 N act at right angles to each other. Find the magnitude of their resultant.,20 N
-q1eh13oj-1syqglj,Physics,Scalars and vectors,True,pending,,Two forces of 23 N and 7 N act in opposite directions along the same line. The resultant is ___.,16 N
-q1xwhveq-fs7ano,Physics,Scalars and vectors,True,calculated,"rule 239, 5 N",A force of 10 N acts at 60° to the horizontal. Find its horizontal component.,5 N
-quhi0no-3frnwa,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 58 m/s and 41 m/s. The relative velocity of the faster car with respect to the slower one is ___.,17 m/s
-q17kpkxi-1kiy0r0,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 44 m/s and 40 m/s. Their relative speed is ___.,84 m/s
-q886ogz-gotl85,Physics,Scalars and vectors,True,pending,,A boat moves at 12 m/s across a river whose current flows at 16 m/s. Find the resultant speed of the boat relative to the bank.,20 m/s
-qaucvya-1foyc8,Physics,Scalars and vectors,True,pending,,Velocity is a ___ quantity.,vector
-qzeqv2t-p5c4a9,Physics,Scalars and vectors,True,pending,,Two forces of 23 N and 3 N act in opposite directions along the same line. The resultant is ___.,20 N
-qi6d20f-tdeeah,Physics,Scalars and vectors,True,calculated,"rule 239, 10 N",A force of 20 N acts at 60° to the horizontal. Find its horizontal component.,10 N
-q15tnnx9-jiy721,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 53 m/s and 25 m/s. The relative velocity of the faster car with respect to the slower one is ___.,28 m/s
-q1s0jadd-14otzhx,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 50 m/s and 37 m/s. Their relative speed is ___.,87 m/s
-q11f9hxf-11ta92f,Physics,Scalars and vectors,True,pending,,Two forces of 16 N and 30 N act at right angles to each other. Find the magnitude of their resultant.,34 N
-q18wp39y-1ckcu36,Physics,Scalars and vectors,True,pending,,Two forces of 20 N and 3 N act in opposite directions along the same line. The resultant is ___.,17 N
-q1387tav-kyfve5,Physics,Scalars and vectors,True,pending,,Two cars travel in the same direction at 83 m/s and 32 m/s. The relative velocity of the faster car with respect to the slower one is ___.,51 m/s
-q113miiu-15zbuzy,Physics,Scalars and vectors,True,pending,,Two trains approach each other on parallel tracks at 27 m/s and 14 m/s. Their relative speed is ___.,41 m/s
-q1uznwle-wd05c6,Physics,Scalars and vectors,True,pending,,Two forces of 5 N and 12 N act at right angles to each other. Find the magnitude of their resultant.,13 N
+qy513ia-q5y62m,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.,10 N
+q1jz1n1c-13eu5u2,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 6 N and 17 N act in opposite directions along the same line. The magnitude of the resultant is ___.,11 N
+q1pu7r7c-cbmlw4,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 100 N acts at 60° to the horizontal. Find its horizontal component.,50 N
+q1r9kdy7-lu0c6p,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 10 N acts at 30° to the horizontal. Find its horizontal component.,5√3 N
+qdcqmkv-bhnq4f,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 60 m/s and 29 m/s. The relative velocity of the faster car with respect to the slower one is ___.,31 m/s
+qduck3j-fxfqpn,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 28 m/s and 31 m/s. Their relative speed is ___.,59 m/s
+q7sh0uq-uqvup8,Physics,Scalars and vectors,True,calculated,P03-O04.2,"A boat moves at 3 m/s relative to the water, perpendicular to the banks of a river whose current flows at 4 m/s. Find the resultant speed of the boat relative to the bank.",5 m/s
+qyawzpx-1fr54nh,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Energy is a ___ quantity.,scalar
+q19qsvyp-wvkn7z,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 9 N and 12 N act at right angles to each other. Find the magnitude of their resultant.,15 N
+q4s1nbg-6mk8e6,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 14 N and 11 N act in opposite directions along the same line. The magnitude of the resultant is ___.,3 N
+q1ktxkz-1tnvfun,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 30 N acts at 60° to the horizontal. Find its horizontal component.,15 N
+q15el9y8-1vkpqpg,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 40 N acts at 30° to the horizontal. Find its horizontal component.,20√3 N
+q1n23pon-1i3tz4f,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 86 m/s and 51 m/s. The relative velocity of the faster car with respect to the slower one is ___.,35 m/s
+qpq4dtp-x8aap3,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 37 m/s and 18 m/s. Their relative speed is ___.,55 m/s
+qwwemn1-orn6mf,Physics,Scalars and vectors,True,calculated,P03-O04.2,"A boat moves at 9 m/s relative to the water, perpendicular to the banks of a river whose current flows at 12 m/s. Find the resultant speed of the boat relative to the bank.",15 m/s
+qp3l06l-141k11p,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Acceleration is a ___ quantity.,vector
+q1n0vpqd-1nkjb2l,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 8 N and 8 N act in opposite directions along the same line. The magnitude of the resultant is ___.,0 N
+q1barxz3-lrolil,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 80 N acts at 60° to the horizontal. Find its horizontal component.,40 N
+q1tjf48x-1lzd8wl,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 50 N acts at 30° to the horizontal. Find its horizontal component.,25√3 N
+q1kh4af9-19g9pk3,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 77 m/s and 49 m/s. The relative velocity of the faster car with respect to the slower one is ___.,28 m/s
+qyt9bg4-119a1s2,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 40 m/s and 12 m/s. Their relative speed is ___.,52 m/s
+q1yzh7rj-1vuyjsb,Physics,Scalars and vectors,True,calculated,P03-O04.2,"A boat moves at 8 m/s relative to the water, perpendicular to the banks of a river whose current flows at 15 m/s. Find the resultant speed of the boat relative to the bank.",17 m/s
+q1kbqkw6-1i60n88,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Displacement is a ___ quantity.,vector
+q11az04v-gwdrcz,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 7 N and 25 N act in opposite directions along the same line. The magnitude of the resultant is ___.,18 N
+q1ig2oqw-1khcpwg,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 60 N acts at 60° to the horizontal. Find its horizontal component.,30 N
+q7zi2nc-l1zws8,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 80 N acts at 30° to the horizontal. Find its horizontal component.,40√3 N
+q1q17kfg-1wiyo2k,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 44 m/s and 29 m/s. The relative velocity of the faster car with respect to the slower one is ___.,15 m/s
+q1yjy2u2-4zitlq,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 45 m/s and 27 m/s. Their relative speed is ___.,72 m/s
+qz9gb4o-13gk91q,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Work is a ___ quantity.,scalar
+q1o2l4ft-10eqjcr,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 20 N and 21 N act at right angles to each other. Find the magnitude of their resultant.,29 N
+q1awg7uv-1am7lvv,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 20 N and 8 N act in opposite directions along the same line. The magnitude of the resultant is ___.,12 N
+qn5u4z7-1rkmdqx,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 50 N acts at 60° to the horizontal. Find its horizontal component.,25 N
+q172fyjg-1kqepna,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 60 N acts at 30° to the horizontal. Find its horizontal component.,30√3 N
+qge7vwu-1grwac6,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 46 m/s and 28 m/s. The relative velocity of the faster car with respect to the slower one is ___.,18 m/s
+qilm7tm-1meef5w,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 44 m/s and 47 m/s. Their relative speed is ___.,91 m/s
+qifn15r-1cqxiiv,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Momentum is a ___ quantity.,vector
+q1sl72hw-89024e,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 22 N and 21 N act in opposite directions along the same line. The magnitude of the resultant is ___.,1 N
+qjl92jo-yo4w7o,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 40 N acts at 60° to the horizontal. Find its horizontal component.,20 N
+q4d7mhb-59w9wp,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 62 m/s and 48 m/s. The relative velocity of the faster car with respect to the slower one is ___.,14 m/s
+q7dk4l3-i1dzl9,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 34 m/s and 39 m/s. Their relative speed is ___.,73 m/s
+q1acnblv-1xvcwon,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 15 N and 12 N act in opposite directions along the same line. The magnitude of the resultant is ___.,3 N
+q13g0bjy-1ync0c0,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 68 m/s and 11 m/s. The relative velocity of the faster car with respect to the slower one is ___.,57 m/s
+q10gj4ap-zosvkr,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 30 m/s and 50 m/s. Their relative speed is ___.,80 m/s
+qgy599y-vo0qeu,Physics,Scalars and vectors,True,calculated,P03-O04.2,"A boat moves at 6 m/s relative to the water, perpendicular to the banks of a river whose current flows at 8 m/s. Find the resultant speed of the boat relative to the bank.",10 m/s
+qacqv74-151kmzi,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 12 N and 16 N act at right angles to each other. Find the magnitude of their resultant.,20 N
+q1eh13oj-1syqglj,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 23 N and 7 N act in opposite directions along the same line. The magnitude of the resultant is ___.,16 N
+q1xwhveq-fs7ano,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 10 N acts at 60° to the horizontal. Find its horizontal component.,5 N
+quhi0no-3frnwa,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 58 m/s and 41 m/s. The relative velocity of the faster car with respect to the slower one is ___.,17 m/s
+q17kpkxi-1kiy0r0,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 44 m/s and 40 m/s. Their relative speed is ___.,84 m/s
+q886ogz-gotl85,Physics,Scalars and vectors,True,calculated,P03-O04.2,"A boat moves at 12 m/s relative to the water, perpendicular to the banks of a river whose current flows at 16 m/s. Find the resultant speed of the boat relative to the bank.",20 m/s
+qaucvya-1foyc8,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Velocity is a ___ quantity.,vector
+qzeqv2t-p5c4a9,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 23 N and 3 N act in opposite directions along the same line. The magnitude of the resultant is ___.,20 N
+qi6d20f-tdeeah,Physics,Scalars and vectors,True,calculated,P03-O05.1,A force of 20 N acts at 60° to the horizontal. Find its horizontal component.,10 N
+q15tnnx9-jiy721,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 53 m/s and 25 m/s. The relative velocity of the faster car with respect to the slower one is ___.,28 m/s
+q1s0jadd-14otzhx,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 50 m/s and 37 m/s. Their relative speed is ___.,87 m/s
+q11f9hxf-11ta92f,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 16 N and 30 N act at right angles to each other. Find the magnitude of their resultant.,34 N
+q18wp39y-1ckcu36,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 20 N and 3 N act in opposite directions along the same line. The magnitude of the resultant is ___.,17 N
+q1387tav-kyfve5,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two cars travel in the same direction at 83 m/s and 32 m/s. The relative velocity of the faster car with respect to the slower one is ___.,51 m/s
+q113miiu-15zbuzy,Physics,Scalars and vectors,True,calculated,P03-O04.1,Two trains approach each other on parallel tracks at 27 m/s and 14 m/s. Their relative speed is ___.,41 m/s
+q1uznwle-wd05c6,Physics,Scalars and vectors,True,calculated,P03-O03.2,Two forces of 5 N and 12 N act at right angles to each other. Find the magnitude of their resultant.,13 N
 q9plv7n-3a2gzr,Physics,Motion,True,pending,,A body with initial velocity 3 m/s accelerates at 1 m/s² for 10 s. Find its final velocity.,13 m/s
 qyg0fej-1o3t0ph,Physics,Motion,True,pending,,A car starts with a velocity of 5 m/s and accelerates uniformly at 4 m/s² for 4 s. Find the distance covered.,52 m
 q5vemqr-13yplmx,Physics,Motion,True,pending,,A body accelerates uniformly at 1 m/s² from 2 m/s to 8 m/s. Find the distance travelled.,30 m
@@ -4131,89 +4131,89 @@ q1de45cy-1ez34vq,Chemistry,Periodic table and periodicity,True,calculated,C04-O1
 q1ipsrzd-1pdbjl3,Chemistry,Periodic table and periodicity,True,calculated,C04-O10.1,"An atom has shell arrangement 2,5. Using traditional main-group numbers 1–7, which position is correct?","group 5, period 2"
 q5bdecs-5bkg5u,Chemistry,Periodic table and periodicity,True,calculated,C04-O10.1,"An atom has shell arrangement 2,8,7. Using traditional main-group numbers 1–7, which position is correct?","group 7, period 3"
 q1vd31kj-xrrvxh,Chemistry,Periodic table and periodicity,True,calculated,C04-O10.1,"An atom has shell arrangement 2,3. Using traditional main-group numbers 1–7, which position is correct?","group 3, period 2"
-q62ighj-1gd06x1,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in sodium chloride is ___.,ionic
-qkjcvqs-1e23nk8,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in hydrogen chloride is ___.,polar covalent
-q1shxezo-17ppaa4,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in methane is ___.,covalent
-qltivph-zyszjz,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in copper is ___.,metallic
-q1m5ehvo-pimk50,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in the ammonium ion (NH₄⁺) is ___.,coordinate (dative) covalent in the fourth N–H bond
-qhysujl-xxw35d,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in calcium oxide is ___.,ionic
-q1pkrgj4-kws1r6,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in iron is ___.,metallic
-q14pzvc3-sa5s0z,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in oxygen gas is ___.,covalent (double bond)
-q1lu1ai8-1htciv6,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The bonding in magnesium chloride is ___.,ionic
-q6lkx6a-1k8yof4,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the methane molecule is ___.,tetrahedral
-q1oc09g0-1xflrna,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the ammonia molecule is ___.,pyramidal
-q1f3scq9-qoftaj,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the water molecule is ___.,non-linear (V-shaped)
-q3gxno0-1s39elo,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the carbon(IV) oxide molecule is ___.,linear
-qc3zjga-1tmeag8,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the hydrogen chloride molecule is ___.,linear
-qt977bq-p7pows,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the oxygen molecule is ___.,linear
-q18ekm67-1culj8z,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of the ammonium ion is ___.,tetrahedral
-qo5xkjy-1occm8w,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Which of the following has a high melting point and conducts electricity when molten?,sodium chloride
-q1fxyz75-1k5wlkf,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Hydrogen bonding is responsible for the ___.,relatively high boiling point of water
-q1yo8g88-t8y4w,Chemistry,Chemical bonding and shapes of molecules,True,pending,,A metallic bond results from ___.,attraction between positive ions and a sea of delocalised electrons
-q1opyhk6-fxk8v0,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Van der Waals’ forces are the ___.,weak attractive forces between molecules
-q9ftfyv-1fn50bb,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Which of the following compounds contains both ionic and covalent bonds?,sodium hydroxide
-qpaw46m-1caynoe,Chemistry,Chemical bonding and shapes of molecules,True,pending,,A coordinate bond is formed when ___.,one atom supplies both electrons of the shared pair
-q1b8e28p-1dzmygv,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Diamond is very hard because ___.,each carbon atom is covalently bonded to four others in a giant lattice
-qkntmig-sg6ufy,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 6 g",A radioactive element has a half-life of 3 days. What mass of a 96 g sample remains after 12 days?,6 g
-q1o133si-1tbuf5u,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 4 hours",A sample of 64 g of a radioactive isotope decays to 8 g in 12 hours. Find its half-life.,4 hours
-q1mzsb3s-1xq835y,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 232 and atomic number 90 emits 3 alpha particles. The mass number and atomic number of the product are ___ respectively.,220 and 84
-q9huzcs-d8hgmk,Chemistry,Nuclear chemistry,True,pending,,The most penetrating of the three radiations is ___.,gamma rays
-q1920q7b-14vpykf,Chemistry,Nuclear chemistry,True,pending,,Alpha particles are ___.,helium nuclei
-qs5dgpc-1fak4c6,Chemistry,Nuclear chemistry,True,pending,,Which of these radiations is deflected towards the positive plate of an electric field?,beta particles
-q1xvhgle-1800j08,Chemistry,Nuclear chemistry,True,pending,,Radioactive decay is ___ affected by temperature and pressure.,not
-q34b839-1iiip8d,Chemistry,Nuclear chemistry,True,pending,,Which of the following is a use of radioactive isotopes?,sterilising medical equipment
-q1bqxa70-4aqasu,Chemistry,Nuclear chemistry,True,pending,,A nuclear reaction differs from an ordinary chemical reaction because it involves ___.,changes in the nucleus
-q1vdv1oy-11a8iyw,Chemistry,Nuclear chemistry,True,pending,,Carbon-14 dating is based on ___.,the decay of a radioactive isotope with a known half-life
-q1cv4g89-63sjgx,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 10 g",A radioactive element has a half-life of 6 days. What mass of a 160 g sample remains after 24 days?,10 g
-qkpu3gs-1f9pk10,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 238 and atomic number 88 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.,230 and 84
-q1n53nx8-a1wwry,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 20 g",A radioactive element has a half-life of 4 days. What mass of a 80 g sample remains after 8 days?,20 g
-q1j3faw4-1ny4ck0,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 3 hours",A sample of 96 g of a radioactive isotope decays to 6 g in 12 hours. Find its half-life.,3 hours
-q1p6ro0-1nt7dt4,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 238 and atomic number 84 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.,230 and 80
-q11r6gn8-om05b0,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 20 g",A radioactive element has a half-life of 12 days. What mass of a 160 g sample remains after 36 days?,20 g
-qnz0m0l-1ge1oj5,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 3 hours",A sample of 128 g of a radioactive isotope decays to 32 g in 6 hours. Find its half-life.,3 hours
-q1bkf2jg-11gqbow,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 214 and atomic number 92 emits 2 alpha particles and 1 beta particle. The mass number and atomic number of the product are ___ respectively.,206 and 89
-q1rqu949-gxayax,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 20 g",A radioactive element has a half-life of 2 days. What mass of a 320 g sample remains after 8 days?,20 g
-q1b0iuos-yaqjf6,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 218 and atomic number 90 emits 1 alpha particle and 2 beta particles. The mass number and atomic number of the product are ___ respectively.,214 and 90
-q57itr1-hz4zdt,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 20 g",A radioactive element has a half-life of 10 days. What mass of a 80 g sample remains after 20 days?,20 g
-q6llsxf-187aoxz,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 5 hours",A sample of 128 g of a radioactive isotope decays to 16 g in 15 hours. Find its half-life.,5 hours
-q16rphb4-13betow,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 226 and atomic number 90 emits 1 alpha particle. The mass number and atomic number of the product are ___ respectively.,222 and 88
-q1ui6usf-1v2er05,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 3 g",A radioactive element has a half-life of 6 days. What mass of a 96 g sample remains after 30 days?,3 g
-q531abe-kjtorm,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 5 hours",A sample of 96 g of a radioactive isotope decays to 6 g in 20 hours. Find its half-life.,5 hours
-q1nkvwxq-15eskf4,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 218 and atomic number 90 emits 1 alpha particle and 1 beta particle. The mass number and atomic number of the product are ___ respectively.,214 and 89
-q1s8dljy-5j7iea,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 10 g",A radioactive element has a half-life of 6 days. What mass of a 80 g sample remains after 18 days?,10 g
-q10c7lsx-1ugxyid,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 3 hours",A sample of 128 g of a radioactive isotope decays to 16 g in 9 hours. Find its half-life.,3 hours
-q1fgxo7t-fl2mvn,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 232 and atomic number 84 emits 1 alpha particle. The mass number and atomic number of the product are ___ respectively.,228 and 82
-qvsc1hy-bkl2tm,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 24 g",A radioactive element has a half-life of 3 days. What mass of a 96 g sample remains after 6 days?,24 g
-qid7fje-1i3gnn0,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 2 hours",A sample of 80 g of a radioactive isotope decays to 5 g in 8 hours. Find its half-life.,2 hours
-q1o7rf9t-1h9570h,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 232 and atomic number 92 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.,224 and 88
-qg4rpqd-1huylzl,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 16 g",A radioactive element has a half-life of 12 days. What mass of a 64 g sample remains after 24 days?,16 g
-q1m4vm3-gzpizv,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 2 hours",A sample of 64 g of a radioactive isotope decays to 8 g in 6 hours. Find its half-life.,2 hours
-qj5oreh-blqukp,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 214 and atomic number 92 emits 3 alpha particles. The mass number and atomic number of the product are ___ respectively.,202 and 86
-qshi9mi-1r5ztzc,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 5 g",A radioactive element has a half-life of 10 days. What mass of a 160 g sample remains after 50 days?,5 g
-q340g8e-rabrwg,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 3 hours",A sample of 80 g of a radioactive isotope decays to 10 g in 9 hours. Find its half-life.,3 hours
-q6nohnx-bff1wt,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 218 and atomic number 92 emits 3 alpha particles and 2 beta particles. The mass number and atomic number of the product are ___ respectively.,206 and 88
-q12bwfan-ges8wn,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 16 g",A radioactive element has a half-life of 10 days. What mass of a 64 g sample remains after 20 days?,16 g
-qej64e2-1a20ylo,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 238 and atomic number 92 emits 2 alpha particles and 2 beta particles. The mass number and atomic number of the product are ___ respectively.,230 and 90
-q1t2kz38-g7k2wk,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 40 g",A radioactive element has a half-life of 2 days. What mass of a 160 g sample remains after 4 days?,40 g
-q1micf87-aovgxp,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 2 hours",A sample of 96 g of a radioactive isotope decays to 12 g in 6 hours. Find its half-life.,2 hours
-q5z10k9-1v28gol,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 218 and atomic number 90 emits 1 alpha particle. The mass number and atomic number of the product are ___ respectively.,214 and 88
-q6auum4-z9cvqw,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 16 g",A radioactive element has a half-life of 4 days. What mass of a 64 g sample remains after 8 days?,16 g
-qfr6ce6-oogej6,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 5 hours",A sample of 80 g of a radioactive isotope decays to 10 g in 15 hours. Find its half-life.,5 hours
-q19ii94g-7jz9cu,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 238 and atomic number 92 emits 2 alpha particles and 1 beta particle. The mass number and atomic number of the product are ___ respectively.,230 and 89
-q1jo3yju-1ahan8k,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 20 g",A radioactive element has a half-life of 2 days. What mass of a 80 g sample remains after 4 days?,20 g
-q1kfedaa-hfypgk,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 238 and atomic number 84 emits 1 alpha particle and 1 beta particle. The mass number and atomic number of the product are ___ respectively.,234 and 83
-qq52ste-1toxf3m,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 16 g",A radioactive element has a half-life of 2 days. What mass of a 64 g sample remains after 4 days?,16 g
-qm2l9ye-nebtwy,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 2 hours",A sample of 128 g of a radioactive isotope decays to 8 g in 8 hours. Find its half-life.,2 hours
-q1os6235-1muz7c7,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 226 and atomic number 84 emits 3 alpha particles. The mass number and atomic number of the product are ___ respectively.,214 and 78
-q19esxbg-16mp0to,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 5 g",A radioactive element has a half-life of 6 days. What mass of a 80 g sample remains after 24 days?,5 g
-q76bt1v-19k2li3,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 4 hours",A sample of 128 g of a radioactive isotope decays to 8 g in 16 hours. Find its half-life.,4 hours
-qj02pvm-1x2b96u,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 232 and atomic number 88 emits 1 alpha particle and 1 beta particle. The mass number and atomic number of the product are ___ respectively.,228 and 87
-qxpyam4-qolqcu,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 12 g",A radioactive element has a half-life of 4 days. What mass of a 96 g sample remains after 12 days?,12 g
-qd5ps7r-h98og5,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 4 hours",A sample of 80 g of a radioactive isotope decays to 5 g in 16 hours. Find its half-life.,4 hours
-q4aokxk-uk5lsc,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 24 g",A radioactive element has a half-life of 10 days. What mass of a 96 g sample remains after 20 days?,24 g
-qvanpcu-ax26hg,Chemistry,Nuclear chemistry,True,calculated,"rule 4163, 4 hours",A sample of 96 g of a radioactive isotope decays to 12 g in 12 hours. Find its half-life.,4 hours
-q1tx3acu-i836o4,Chemistry,Nuclear chemistry,True,pending,,An atom of mass number 232 and atomic number 90 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.,224 and 86
-qmbv345-13m7k3x,Chemistry,Nuclear chemistry,True,calculated,"rule 4162, 2 g",A radioactive element has a half-life of 4 days. What mass of a 64 g sample remains after 20 days?,2 g
+q62ighj-1gd06x1,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in sodium chloride is ___.,ionic
+qkjcvqs-1e23nk8,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bond within a hydrogen chloride molecule is ___.,polar covalent
+q1shxezo-17ppaa4,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in methane is ___.,covalent
+qltivph-zyszjz,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in copper is ___.,metallic
+q1m5ehvo-pimk50,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.2,"When NH₃ accepts H⁺ to form NH₄⁺, how is the new bond formed?",both bonding electrons come from nitrogen
+qhysujl-xxw35d,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in calcium oxide is ___.,ionic
+q1pkrgj4-kws1r6,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in iron is ___.,metallic
+q14pzvc3-sa5s0z,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in oxygen gas is ___.,covalent (double bond)
+q1lu1ai8-1htciv6,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,The bonding in magnesium chloride is ___.,ionic
+q6lkx6a-1k8yof4,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of the methane molecule is ___.,tetrahedral
+q1oc09g0-1xflrna,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of the ammonia molecule is ___.,pyramidal
+q1f3scq9-qoftaj,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of the water molecule is ___.,non-linear (V-shaped)
+q3gxno0-1s39elo,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.1,The shape of the carbon(IV) oxide molecule is ___.,linear
+qc3zjga-1tmeag8,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.1,The shape of the hydrogen chloride molecule is ___.,linear
+qt977bq-p7pows,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.1,The shape of the oxygen molecule is ___.,linear
+q18ekm67-1culj8z,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of the ammonium ion is ___.,tetrahedral
+qo5xkjy-1occm8w,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O15.1,Which of the following has a high melting point and conducts electricity when molten?,sodium chloride
+q1fxyz75-1k5wlkf,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.3,Hydrogen bonding is responsible for the ___.,relatively high boiling point of water
+q1yo8g88-t8y4w,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,A metallic bond results from ___.,attraction between positive ions and a sea of delocalised electrons
+q1opyhk6-fxk8v0,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.3,Van der Waals’ forces are the ___.,weak attractive forces between molecules
+q9ftfyv-1fn50bb,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,Which of the following compounds contains both ionic and covalent bonds?,sodium hydroxide
+qpaw46m-1caynoe,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.2,A coordinate bond is formed when ___.,one atom supplies both electrons of the shared pair
+q1b8e28p-1dzmygv,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O15.1,Diamond is very hard because ___.,each carbon atom is covalently bonded to four others in a giant lattice
+qkntmig-sg6ufy,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 3 days. What mass of the parent isotope in a 96 g sample remains after 12 days?,6 g
+q1o133si-1tbuf5u,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 64 g of a radioactive isotope decays to 8 g in 12 hours. Find its half-life.,4 hours
+q1mzsb3s-1xq835y,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 232 and atomic number 90 emits 3 alpha particles. The mass number and atomic number of the product are ___ respectively.",220 and 84
+q9huzcs-d8hgmk,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O19.1,The most penetrating of the three radiations is ___.,gamma rays
+q1920q7b-14vpykf,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O19.1,Alpha particles are ___.,helium nuclei
+qs5dgpc-1fak4c6,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O19.1,"Of α, β⁻ and γ, which radiation bends towards a positive plate in an electric field?",beta particles
+q1xvhgle-1800j08,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O17.1,Under ordinary laboratory conditions the alpha decay rate of uranium is ___ appreciably affected by temperature and pressure.,not
+q34b839-1iiip8d,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O22.1,Which of the following is a use of radioactive isotopes?,sterilising medical equipment
+q1bqxa70-4aqasu,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O17.1,A nuclear reaction differs from an ordinary chemical reaction because it involves ___.,changes in the nucleus
+q1vdv1oy-11a8iyw,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O22.1,Carbon-14 dating is based on ___.,the decay of a radioactive isotope with a known half-life
+q1cv4g89-63sjgx,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 6 days. What mass of the parent isotope in a 160 g sample remains after 24 days?,10 g
+qkpu3gs-1f9pk10,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 238 and atomic number 88 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.",230 and 84
+q1n53nx8-a1wwry,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 4 days. What mass of the parent isotope in a 80 g sample remains after 8 days?,20 g
+q1j3faw4-1ny4ck0,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 96 g of a radioactive isotope decays to 6 g in 12 hours. Find its half-life.,3 hours
+q1p6ro0-1nt7dt4,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 238 and atomic number 84 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.",230 and 80
+q11r6gn8-om05b0,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 12 days. What mass of the parent isotope in a 160 g sample remains after 36 days?,20 g
+qnz0m0l-1ge1oj5,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 128 g of a radioactive isotope decays to 32 g in 6 hours. Find its half-life.,3 hours
+q1bkf2jg-11gqbow,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 214 and atomic number 92 emits 2 alpha particles and 1 beta-minus particle. The mass number and atomic number of the product are ___ respectively.",206 and 89
+q1rqu949-gxayax,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 2 days. What mass of the parent isotope in a 320 g sample remains after 8 days?,20 g
+q1b0iuos-yaqjf6,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 218 and atomic number 90 emits 1 alpha particle and 2 beta-minus particles. The mass number and atomic number of the product are ___ respectively.",214 and 90
+q57itr1-hz4zdt,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 10 days. What mass of the parent isotope in a 80 g sample remains after 20 days?,20 g
+q6llsxf-187aoxz,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 128 g of a radioactive isotope decays to 16 g in 15 hours. Find its half-life.,5 hours
+q16rphb4-13betow,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 226 and atomic number 90 emits 1 alpha particle. The mass number and atomic number of the product are ___ respectively.",222 and 88
+q1ui6usf-1v2er05,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 6 days. What mass of the parent isotope in a 96 g sample remains after 30 days?,3 g
+q531abe-kjtorm,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 96 g of a radioactive isotope decays to 6 g in 20 hours. Find its half-life.,5 hours
+q1nkvwxq-15eskf4,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 218 and atomic number 90 emits 1 alpha particle and 1 beta-minus particle. The mass number and atomic number of the product are ___ respectively.",214 and 89
+q1s8dljy-5j7iea,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 6 days. What mass of the parent isotope in a 80 g sample remains after 18 days?,10 g
+q10c7lsx-1ugxyid,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 128 g of a radioactive isotope decays to 16 g in 9 hours. Find its half-life.,3 hours
+q1fgxo7t-fl2mvn,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 232 and atomic number 84 emits 1 alpha particle. The mass number and atomic number of the product are ___ respectively.",228 and 82
+qvsc1hy-bkl2tm,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 3 days. What mass of the parent isotope in a 96 g sample remains after 6 days?,24 g
+qid7fje-1i3gnn0,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 80 g of a radioactive isotope decays to 5 g in 8 hours. Find its half-life.,2 hours
+q1o7rf9t-1h9570h,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 232 and atomic number 92 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.",224 and 88
+qg4rpqd-1huylzl,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 12 days. What mass of the parent isotope in a 64 g sample remains after 24 days?,16 g
+q1m4vm3-gzpizv,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 64 g of a radioactive isotope decays to 8 g in 6 hours. Find its half-life.,2 hours
+qj5oreh-blqukp,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 214 and atomic number 92 emits 3 alpha particles. The mass number and atomic number of the product are ___ respectively.",202 and 86
+qshi9mi-1r5ztzc,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 10 days. What mass of the parent isotope in a 160 g sample remains after 50 days?,5 g
+q340g8e-rabrwg,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 80 g of a radioactive isotope decays to 10 g in 9 hours. Find its half-life.,3 hours
+q6nohnx-bff1wt,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 218 and atomic number 92 emits 3 alpha particles and 2 beta-minus particles. The mass number and atomic number of the product are ___ respectively.",206 and 88
+q12bwfan-ges8wn,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 10 days. What mass of the parent isotope in a 64 g sample remains after 20 days?,16 g
+qej64e2-1a20ylo,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 238 and atomic number 92 emits 2 alpha particles and 2 beta-minus particles. The mass number and atomic number of the product are ___ respectively.",230 and 90
+q1t2kz38-g7k2wk,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 2 days. What mass of the parent isotope in a 160 g sample remains after 4 days?,40 g
+q1micf87-aovgxp,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 96 g of a radioactive isotope decays to 12 g in 6 hours. Find its half-life.,2 hours
+q5z10k9-1v28gol,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 218 and atomic number 90 emits 1 alpha particle. The mass number and atomic number of the product are ___ respectively.",214 and 88
+q6auum4-z9cvqw,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 4 days. What mass of the parent isotope in a 64 g sample remains after 8 days?,16 g
+qfr6ce6-oogej6,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 80 g of a radioactive isotope decays to 10 g in 15 hours. Find its half-life.,5 hours
+q19ii94g-7jz9cu,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 238 and atomic number 92 emits 2 alpha particles and 1 beta-minus particle. The mass number and atomic number of the product are ___ respectively.",230 and 89
+q1jo3yju-1ahan8k,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 2 days. What mass of the parent isotope in a 80 g sample remains after 4 days?,20 g
+q1kfedaa-hfypgk,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 238 and atomic number 84 emits 1 alpha particle and 1 beta-minus particle. The mass number and atomic number of the product are ___ respectively.",234 and 83
+qq52ste-1toxf3m,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 2 days. What mass of the parent isotope in a 64 g sample remains after 4 days?,16 g
+qm2l9ye-nebtwy,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 128 g of a radioactive isotope decays to 8 g in 8 hours. Find its half-life.,2 hours
+q1os6235-1muz7c7,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 226 and atomic number 84 emits 3 alpha particles. The mass number and atomic number of the product are ___ respectively.",214 and 78
+q19esxbg-16mp0to,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 6 days. What mass of the parent isotope in a 80 g sample remains after 24 days?,5 g
+q76bt1v-19k2li3,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 128 g of a radioactive isotope decays to 8 g in 16 hours. Find its half-life.,4 hours
+qj02pvm-1x2b96u,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 232 and atomic number 88 emits 1 alpha particle and 1 beta-minus particle. The mass number and atomic number of the product are ___ respectively.",228 and 87
+qxpyam4-qolqcu,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 4 days. What mass of the parent isotope in a 96 g sample remains after 12 days?,12 g
+qd5ps7r-h98og5,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 80 g of a radioactive isotope decays to 5 g in 16 hours. Find its half-life.,4 hours
+q4aokxk-uk5lsc,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 10 days. What mass of the parent isotope in a 96 g sample remains after 20 days?,24 g
+qvanpcu-ax26hg,Chemistry,Nuclear chemistry,True,calculated,C04-O20.2,A sample of 96 g of a radioactive isotope decays to 12 g in 12 hours. Find its half-life.,4 hours
+q1tx3acu-i836o4,Chemistry,Nuclear chemistry,True,calculated,C04-O21.1,"In a hypothetical decay sequence, a nucleus of mass number 232 and atomic number 90 emits 2 alpha particles. The mass number and atomic number of the product are ___ respectively.",224 and 86
+qmbv345-13m7k3x,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive element has a half-life of 4 days. What mass of the parent isotope in a 64 g sample remains after 20 days?,2 g
 q5nlpmo-3qex4c,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of nitrogen in dry air is ___.,about 78%
 q1ks14pi-sfyt1o,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of oxygen in dry air is ___.,about 21%
 qfmkweb-90vn3v,Chemistry,Air,True,chemistry desk review,C05-O01.2,The approximate percentage by volume of argon in dry air is ___.,about 0.9%
@@ -5928,15 +5928,15 @@ q1p4df9s-1ljh2y4,Physics,Measurements and units,True,pending,,A position-time gr
 q15lv1pn-1e7tvy5,Physics,Measurements and units,True,pending,,A micrometer screw gauge has a positive zero error of 0.03 mm. It reads 5.68 mm for a wire. What is the corrected diameter?,5.65 mm
 q118km28-1h85j84,Physics,Measurements and units,True,pending,,A length is measured as (20.0 ± 0.2) cm. What is the percentage uncertainty?,1%
 q19n4ny5-16ukucl,Physics,Measurements and units,True,pending,,A stone is lowered completely into a measuring cylinder. The water level rises from 35 cm³ to 58 cm³. What is the volume of the stone?,23 cm³
-qp23vqr-17b8dn7,Physics,Scalars and vectors,True,pending,,Which is a vector?,velocity
-q1s02nyw-1u50z42,Physics,Scalars and vectors,True,pending,,A 20 N force acts at 60° to the horizontal. Its horizontal component is ___.,10 N
-qqc9xol-1kglr7p,Physics,Scalars and vectors,True,pending,,A displacement of 6 m east and 8 m north has magnitude ___.,10 m
-q13lagth-1by6fjj,Physics,Scalars and vectors,True,pending,,Two forces of 10 N and 10 N act at 120° to each other. Their resultant magnitude is ___.,10 N
-q17ad0a1-otakq5,Physics,Scalars and vectors,True,pending,,A vector of magnitude 10 N makes 30° with the horizontal. Its vertical component is ___.,5 N
-qlp20b7-yqwoct,Physics,Scalars and vectors,True,pending,,Two forces of 12 N east and 5 N west act on an object. The resultant is ___.,7 N east
-qpjv915-10jean,Physics,Scalars and vectors,True,pending,,A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.,5 m/s
-q1luy2z9-13etf0j,Physics,Scalars and vectors,True,calculated,"rule 5943, 5 N",A 10 N force acts at 30° above the horizontal. What is its vertical component?,5 N
-qhrofqs-1f6ox96,Physics,Scalars and vectors,True,pending,,A vector has components 6 units east and 8 units north. What is its direction north of east?,53.1°
+qp23vqr-17b8dn7,Physics,Scalars and vectors,True,physics desk review,P03-O02.1,Which is a vector?,velocity
+q1s02nyw-1u50z42,Physics,Scalars and vectors,True,calculated,P03-O05.1,A 20 N force acts at 60° to the horizontal. Its horizontal component is ___.,10 N
+qqc9xol-1kglr7p,Physics,Scalars and vectors,True,calculated,P03-O03.2,A displacement of 6 m east and 8 m north has magnitude ___.,10 m
+q13lagth-1by6fjj,Physics,Scalars and vectors,True,calculated,P03-O03.3,Two forces of 10 N and 10 N act at 120° to each other. Their resultant magnitude is ___.,10 N
+q17ad0a1-otakq5,Physics,Scalars and vectors,True,calculated,P03-O05.2,A vector of magnitude 10 N makes 30° with the horizontal. Its vertical component is ___.,5 N
+qlp20b7-yqwoct,Physics,Scalars and vectors,True,calculated,P03-O03.1,Two forces of 12 N east and 5 N west act on an object. The resultant is ___.,7 N east
+qpjv915-10jean,Physics,Scalars and vectors,True,calculated,P03-O04.2,A boat moves north at 4 m/s relative to the water while the current flows east at 3 m/s. Its speed relative to the bank is ___.,5 m/s
+q1luy2z9-13etf0j,Physics,Scalars and vectors,True,calculated,P03-O05.2,A 10 N force acts at 30° above the horizontal. What is its vertical component?,5 N
+qhrofqs-1f6ox96,Physics,Scalars and vectors,True,calculated,P03-O03.3,A vector has components 6 units east and 8 units north. What is its direction north of east?,53.1°
 q2ljk82-1rhz1io,Physics,Motion,True,pending,,A car accelerates from rest at 3 m/s² for 4 s. The distance covered is ___.,24 m
 q18l0qvs-wddhdy,Physics,Motion,True,pending,,A 2 kg body moves at 5 m/s and hits a 3 kg body at rest; they stick. Their velocity is ___.,2 m/s
 q3kkmxm-e6n7n2,Physics,Motion,True,pending,,A body has initial velocity 5 m/s and accelerates at 2 m/s² for 4 s. Find its final velocity.,13 m/s
@@ -6287,24 +6287,24 @@ q1wu7ivj-15i5nvl,Chemistry,Periodic table and periodicity,True,chemistry desk re
 qtbq2kn-17ghx49,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O12.2,"Across a period from left to right, the first ionisation energy generally increases because:",atomic radius generally decreases
 qd0bwja-8isa9u,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O12.1,"Which element has the largest atomic radius among Li, Na, K and Rb?",Rb
 q15lyq2j-1wupwet,Chemistry,Periodic table and periodicity,True,chemistry desk review,C04-O11.2,Which element is expected to form a 2− ion?,Oxygen
-q1s7ol5q-myzv2,Chemistry,Chemical bonding and shapes of molecules,True,pending,,An ionic bond is primarily the attraction between ___.,oppositely charged ions
-q1a2xqw6-11bu9lm,Chemistry,Chemical bonding and shapes of molecules,True,pending,,A covalent bond involves ___.,sharing electron pairs
-q1pt5lkv-14cprh,Chemistry,Chemical bonding and shapes of molecules,True,pending,,The shape of methane is ___.,tetrahedral
-q1a0ahda-1qmb2f6,Chemistry,Chemical bonding and shapes of molecules,True,pending,,"What is the molecular shape of methane, CH₄?",Tetrahedral
-q1oy7sy2-1viofse,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Which substance contains predominantly ionic bonding?,NaCl
-qt5331b-1xhrvgt,Chemistry,Chemical bonding and shapes of molecules,True,pending,,"The bond in a chlorine molecule, Cl₂, is:",non-polar covalent
+q1s7ol5q-myzv2,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,An ionic bond is primarily the attraction between ___.,oppositely charged ions
+q1a2xqw6-11bu9lm,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,A covalent bond involves ___.,sharing electron pairs
+q1pt5lkv-14cprh,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,The shape of methane is ___.,tetrahedral
+q1a0ahda-1qmb2f6,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O16.2,"What is the molecular shape of methane, CH₄?",Tetrahedral
+q1oy7sy2-1viofse,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,Which substance contains predominantly ionic bonding?,NaCl
+qt5331b-1xhrvgt,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.1,"The bond in a chlorine molecule, Cl₂, is:",non-polar covalent
 qb24mtg-87x1q2,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,An atom has atomic number 13 and mass number 27. How many neutrons does it contain?,14
 qp7rvnk-2r2g22,Chemistry,Atomic structure and isotopes,True,chemistry desk review,C04-O06.1,Isotopes of an element have the same number of ___.,protons
 q14xfcap-b7hqpf,Chemistry,Atomic structure and isotopes,True,chemistry desk review,C04-O04.2,"A neutral atom with electron arrangement 2,8,1 is most likely to form ___.",a 1+ ion
 qiw33so-1wbg1jo,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,An atom has 17 protons and 18 neutrons. What is its nucleon number?,35
 qdb95c6-1sdbeue,Chemistry,Atomic structure and isotopes,True,chemistry desk review,C04-O10.1,"An atom has electronic configuration 2,8,7. Which group does it belong to in the simple periodic classification?",Group 7
 q1nguefk-1o3a3ru,Chemistry,Atomic structure and isotopes,True,chemistry desk review,C04-O06.1,Isotopes of an element have the same number of:,protons
-qzx0s81-28qeph,Chemistry,Nuclear chemistry,True,pending,,"After three half-lives, what fraction of the original radioactive sample remains?",1/8
-qyfe232-6hl13u,Chemistry,Nuclear chemistry,True,pending,,An alpha particle is a nucleus of ___.,helium-4
-q1kwqcbn-58oj07,Chemistry,Nuclear chemistry,True,pending,,"In beta-minus emission, the atomic number of the daughter nucleus ___.",increases by 1
-q1yl9oaf-ygtg1,Chemistry,Nuclear chemistry,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?,1/8
-q1sy6lps-8tfrtc,Chemistry,Nuclear chemistry,True,pending,,Which emission decreases the mass number of a nucleus by four and its atomic number by two?,Alpha
-qnh01zl-u1m27b,Chemistry,Nuclear chemistry,True,pending,,A nucleus emits a beta-minus particle. Its atomic number:,increases by one
+qzx0s81-28qeph,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,"After three half-lives, what fraction of the original radioactive sample remains?",1/8
+qyfe232-6hl13u,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O19.1,An alpha particle is a nucleus of ___.,helium-4
+q1kwqcbn-58oj07,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O21.1,"In beta-minus emission, the atomic number of the daughter nucleus ___.",increases by 1
+q1yl9oaf-ygtg1,Chemistry,Nuclear chemistry,True,calculated,C04-O20.1,A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?,1/8
+q1sy6lps-8tfrtc,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O21.1,Which emission decreases the mass number of a nucleus by four and its atomic number by two?,Alpha
+qnh01zl-u1m27b,Chemistry,Nuclear chemistry,True,chemistry desk review,C04-O21.1,A nucleus emits a beta-minus particle. Its atomic number:,increases by one
 q1ww3ipe-w63l5s,Chemistry,Air,True,chemistry desk review,C05-O01.2,The most abundant gas in dry air is ___.,nitrogen
 qllw57c-1tyu3b2,Chemistry,Air,True,chemistry desk review,C05-O03.2,Carbon dioxide turns limewater milky because it forms ___.,calcium carbonate
 q1x9pt76-15go07c,Chemistry,Air,True,chemistry desk review,C05-O03.2,Which pollutant combines strongly with haemoglobin?,carbon monoxide
@@ -6412,7 +6412,7 @@ qbc8x34-18284q0,English,Main points and topic sentences,True,pending,,A detail t
 q9p1acy-1s8k3e0,English,Implied meaning and inference,True,pending,,“He hardly ever visits us” implies that he ___.,rarely visits
 q14nv21z-1pjgy8h,English,"Words, phrases, clauses and idioms in context",True,pending,,"In “The boy who won is my cousin”, “who won” is a ___.",relative (adjectival) clause
 q1oh5gdm-17f7puw,English,Cloze test,True,pending,,"After “will” in “They will arrive soon”, the verb “arrive” is in the ___ form.",base
-qfm0dhp-zpv0ut,Chemistry,Chemical bonding and shapes of molecules,True,pending,,Which species forms when ammonia donates a lone pair to a proton?,NH₄⁺
+qfm0dhp-zpv0ut,Chemistry,Chemical bonding and shapes of molecules,True,chemistry desk review,C04-O13.2,Which species forms when ammonia donates a lone pair to a proton?,NH₄⁺
 qessb6x-1ejpz99,Chemistry,Atomic structure and isotopes,True,calculated,C04-O03.1,The number of neutrons in ²³₁₁Na is ___.,12
 q1t0nym6-21vnvy,Chemistry,Rates of chemical reaction,True,pending,,"With equal masses of marble and identical excess acid, why does powdered marble react faster than lumps?",a greater exposed surface area
 quj97bo-fa3y22,Chemistry,"Alkanoates, soaps and amines",True,pending,,(CH₃)₂NH is a ___ amine.,secondary
@@ -6597,6 +6597,21 @@ q1rw3o5i-umehwo,Mathematics,Sets and Venn diagrams,True,"new, author checked",M0
 qjm6vua-1qu4ri0,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O01.2,"For S = {2, 4}, which statement is true?",{2} ⊆ S
 q1s7aun8-fp7ka0,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O03.3,"Within a fixed universe, which region represents people who swim (S) but do not run (R)?",S ∩ R′
 qf6k4c6-dy0q3w,Mathematics,Sets and Venn diagrams,True,"new, author checked",M04-O04.3,"Three clubs have 20, 18 and 16 members. Each pair shares 6 members, including 2 in all three. How many belong to exactly one club?",24
+qm116uv-1q1q5at,Physics,Scalars and vectors,True,"new, author checked",P03-O01.1,A cyclist turns a corner at constant speed. Why does the velocity change?,The direction changes
+qg7gbz4-1d25t9m,Physics,Scalars and vectors,True,"new, author checked",P03-O03.4,"A hiker walks 11 km east, 6 km north and 3 km west. Find the final displacement.",10 km at 36.9° north of east
+q14ofxd6-1rnxaiu,Physics,Scalars and vectors,True,"new, author checked",P03-O06.1,A scale diagram uses 1 cm for 4 N. Two arrows drawn head to tail give a line of 5.5 cm from start to finish. What is the resultant magnitude?,22 N
+q1ekccug-8g1upe,Physics,Scalars and vectors,True,"new, author checked",P03-O06.2,"On a scale drawing, the tip is 3 squares west and 4 squares north of the tail. Each square represents 2 m. What are the signed components (east, north)?","(−6, 8) m"
+qaumwnh-1f103pf,Physics,Scalars and vectors,True,"new, author checked",P03-O04.2,"A boat moves at 5 m/s relative to water flowing east at 3 m/s. To arrive due north of the start, what northward speed can it achieve?",4 m/s
+q1h8c6ze-1solcxq,Chemistry,Chemical bonding and shapes of molecules,True,"new, author checked",C04-O14.1,"X and Y have electron arrangements 2,8,2 and 2,7. Predict the simplest formula and bonding.",XY₂ ionic
+qosz4yg-107regs,Chemistry,Chemical bonding and shapes of molecules,True,"new, author checked",C04-O14.2,"Two identical atoms each have electron arrangement 2,6. How many pairs must they share with each other to complete both octets?",Two
+q1sd64i8-h9ap5c,Chemistry,Chemical bonding and shapes of molecules,True,"new, author checked",C04-O13.2,"In [Fe(CN)₆]⁴⁻, each cyanide ion has charge −1. Which description is correct?",Fe(II) accepts six donor pairs
+qeeazms-1vzzg8e,Chemistry,Chemical bonding and shapes of molecules,True,"new, author checked",C04-O15.1,A solid is a poor conductor. It melts at high temperature and the melt conducts. Which observation best explains this change for an ionic solid?,Ions become mobile
+qlix7x3-10eo3xt,Chemistry,Chemical bonding and shapes of molecules,True,"new, author checked",C04-O16.2,Why is H₂O bent while CO₂ is linear?,Oxygen in water has two lone pairs and two bonding regions
+qubkzk9-denxnh,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O18.1,A stable target becomes radioactive after neutron capture. Its activity persists after the beam is switched off. What has happened?,Induced radioactivity
+qcfywia-1kxx3xu,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O21.2,"In ²⁷₁₃Al + ⁴₂He → ³⁰₁₅P + X, identify X.",Neutron
+q1ra8duz-115vyd7,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O19.1,"A source gives three beams. Paper stops X, a few millimetres of aluminium stop Y, and thick lead attenuates Z. Which is the typical order X, Y, Z?","α, β, γ"
+q1jnk8uj-1honqel,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O22.1,A factory monitors paper thickness with a source and detector on opposite sides. The corrected count falls as paper gets thicker. Why choose a suitable beta source?,Paper absorbs a measurable fraction of the beam
+q1qp8t2o-qj355k,Chemistry,Nuclear chemistry,True,"new, author checked",C04-O20.2,A detector reads 260 counts/min initially and 50 counts/min after 9 hours. Background is 20 counts/min. Find the half-life.,3 hours
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9
@@ -6648,9 +6663,9 @@ q1gu4f9k-1tkfvs2,Chemistry,Matter and its particle model,False,pending,,In which
 qcodzmr-1voz2yz,Chemistry,Atomic structure and the periodic table,False,pending,,The atomic number of an element equals its number of ___.,protons
 q1myci5i-1g1accq,Chemistry,Atomic structure and the periodic table,False,pending,,An atom has mass number 27 and atomic number 13. How many neutrons?,14
 qe652j8-1dkhx3w,Chemistry,Atomic structure and the periodic table,False,pending,,Isotopes of an element have the same number of ___.,protons
-qmhg3t5-brv897,Chemistry,Chemical bonding and structure,False,pending,,An ionic bond is formed mainly by ___.,transfer of electrons and electrostatic attraction
-q11qg6fr-k3l7vx,Chemistry,Chemical bonding and structure,False,pending,,Which substance contains covalent bonds?,Water
-q1mf36tz-2j81vv,Chemistry,Chemical bonding and structure,False,pending,,Electrical conductivity of metals is associated with ___.,delocalised electrons
+qmhg3t5-brv897,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O13.1,An ionic bond is formed mainly by ___.,transfer of electrons and electrostatic attraction
+q11qg6fr-k3l7vx,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O13.1,Which substance contains covalent bonds?,Water
+q1mf36tz-2j81vv,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O15.1,Electrical conductivity of metals is associated with ___.,delocalised electrons
 q1y8ffhy-1f7sjdu,Chemistry,"Acids, bases, salts and indicators",False,pending,,A solution with pH 3 is ___.,acidic
 qsyebho-1yn01hk,Chemistry,"Acids, bases, salts and indicators",False,pending,,Acid + base generally produces salt and ___.,water
 q1f8dxfl-1dcl68n,Chemistry,"Acids, bases, salts and indicators",False,pending,,Which indicator is colourless in acid and pink in alkali?,phenolphthalein

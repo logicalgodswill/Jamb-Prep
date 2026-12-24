@@ -276,3 +276,31 @@ M04-O04.1,M04-O04,2,M04-C04,2,find exclusive regions,local rubric met
 M04-O04.2,M04-O04,2,M04-C04,2,recover overlaps and outside counts,local rubric met
 M04-O04.3,M04-O04,2,M04-C04,2,compute three-set totals,local rubric met
 M04-O04.4,M04-O04,2,M04-C04,2,remove overlapping regions,local rubric met
+P03-O01.1,P03-O01,2,P03-C02,2,explain why direction matters,local rubric met
+P03-O02.1,P03-O02,2,P03-C03,2,classify physical examples,local rubric met
+P03-O03.1,P03-O03,2,P03-C05,2,combine collinear vectors,local rubric met
+P03-O03.2,P03-O03,2,P03-C05,2,combine perpendicular vectors,local rubric met
+P03-O03.3,P03-O03,2,P03-C05,2,infer direction or non-right resultant,local rubric met
+P03-O03.4,P03-O03,2,P03-C05,2,add three vectors by components,local rubric met
+P03-O04.1,P03-O04,3,P03-C04,2,subtract signed velocities,local rubric met
+P03-O04.2,P03-O04,3,P03-C04,2,compose river and boat velocities,local rubric met
+P03-O05.1,P03-O05,3,P03-C05,2,horizontal projection,local rubric met
+P03-O05.2,P03-O05,3,P03-C05,2,vertical projection,local rubric met
+P03-O06.1,P03-O06,3,P03-C05 P03-C06,2 3,measure a scaled resultant,local rubric met
+P03-O06.2,P03-O06,3,P03-C05 P03-C06,2 3,read projections graphically,local rubric met
+C04-O13.1,C04-O13,2,C04-C06,2,distinguish ionic metallic and shared bonding,local rubric met
+C04-O13.2,C04-O13,2,C04-C06,2,identify donor and acceptor,local rubric met
+C04-O13.3,C04-O13,2,C04-C06,2,classify intermolecular attractions,local rubric met
+C04-O14.1,C04-O14,2,C04-C06,2,predict ion charges and formula,local rubric met
+C04-O14.2,C04-O14,2,C04-C06,2,deduce shared pairs from outer shells,local rubric met
+C04-O15.1,C04-O15,2,C04-C06,2,relate structure to bulk properties,local rubric met
+C04-O16.1,C04-O16,2,C04-C07,2,linear molecules,local rubric met
+C04-O16.2,C04-O16,2,C04-C07,2,distinguish lone pair effects,local rubric met
+C04-O17.1,C04-O17,3,C04-C08 C04-C10,3,distinguish nuclear and electronic changes,local rubric met
+C04-O18.1,C04-O18,3,C04-C09 C04-C10,3,distinguish natural and induced activity,local rubric met
+C04-O19.1,C04-O19,3,C04-C09,3,contrast alpha beta and gamma,local rubric met
+C04-O20.1,C04-O20,3,C04-C09,3,find remaining amount,local rubric met
+C04-O20.2,C04-O20,3,C04-C09,3,infer half-life,local rubric met
+C04-O21.1,C04-O21,3,C04-C10,3,conserve mass number and charge,local rubric met
+C04-O21.2,C04-O21,3,C04-C10,3,balance a production reaction,local rubric met
+C04-O22.1,C04-O22,3,C04-C10,3,match isotope uses to properties,local rubric met

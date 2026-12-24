@@ -1,5 +1,14 @@
 # JAMB Prep development progress
 
+## Science milestone after 09f2076
+
+36 topics, 122/594 local full statements and 271/305 mapped skills. Of 6,700 identities there are 2,479 calculated keys, 940 desk checks, 185 author checks and 3,096 pending. Reviewed practice has 2,152 records. The previous hosted run 51529041325 passed. Local source and browser regression passed including 1,000 papers and recovery from 865f6b3, 09f2076 and failed installation.
+
+P03 pp. 2–3 adds a scale diagram, signed projections, a three-vector example and current compensation. Of 72 earlier entries, scripts/science_check.py recalculates 64 by components or relative velocity and checks eight definitions against the classification ledger. Five new applications remain author checked. See OpenStax College Physics 2e sections 3.2–3.5 for vector conventions.
+
+C04 pp. 2–3 now includes O13–22. The 36 bonding desk checks distinguish electron donation during formation from equivalent N–H bonds after formation. Oxygen now has disjoint alternatives. Revision 8 retains prior credit on both. The 69 nuclear records include 57 computed checks of halving or conservation and 12 conceptual checks. Hypothetical decay chains exercise bookkeeping without claiming observed isotope pathways. Beta-minus and ordinary laboratory conditions are explicit. Compare OpenStax Chemistry 2e chapters 7, 10, 19 and 21. Ten additions including background correction and neutron production await separate review. No external moderation is implied.
+
+Next, verify complete passage blocks against the English blueprint and fill missing quota categories. Retain the provisional mock label.
 ## Sets and Concord after 865f6b3
 
 33 topics, 106/594 full local objectives and 243/277 defined skills. Reviewed practice contains 1,978 records. Of 6,685 identities, 2,409 keys were calculated, 884 desk reviewed, 170 author checked and 3,222 pending.
