@@ -12,6 +12,22 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q1uxjbpg-xm6dbg','q19tngz4-jnbhby'],
+  ['q1s55xkv-1axilvh','quyhu2w-1ubygam'],
+  ['qkzqkro-1i4obr0','q1bl5n15-1flf5jz'],
+  ['qnl1ut3-1bn5x2j','qwbjmpg-xgbvqg'],
+  ['q19ychmm-1ypbvcw','q8a84lt-uud81v'],
+  ['qw14p7y-12atmg4','q10qm6ff-25fvpj'],
+  ['q2c5f3r-1beajk7','qu7xqio-1nncr2c'],
+  ['q1fkfcj8-1jkpbbm','q1jxh1ax-1517q5t'],
+  ['q2ocdzu-1eo8r4e','qwdz1il-vhc9ql'],
+  ['qos2p3t-1iznz37','q1af2876-z3ex5s'],
+  ['q6klakj-9zfwhb','q13wu1o6-1jyonik'],
+  ['q157awwg-1at3i1u','q16im9lh-1xcqdxd'],
+  ['q3y20vr-m9lx1h','q10qlzc-mxjz0m'],
+  ['q1grq9s4-7e0m6i','q111rrdj-1ct6io9'],
+  ['qqzr6qu-2ngo44','q1negye5-xcga6v'],
+  ['q1widbgg-1081egm','qunxli4-i83n8w'],
   ['qvnzfzq-ol6eb8','q1mwiy1e-1rowfni'],
   ['qpzr9sj-178tz35','q1wwv4p6-1q3os3c'],
   ['q1vrtay-1n3erwo','qxux996-1vc5k9i'],
@@ -1014,7 +1030,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:11, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:12, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1192,6 +1208,14 @@ const batchNineCredit = {
     "c1"
   ]
 };
+const batchTenCredit = {
+  "q19tngz4-jnbhby": [
+    "c1"
+  ],
+  "qunxli4-i83n8w": [
+    "c0"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1286,6 +1310,10 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10].includes(record.revision)) &&
        batchNineCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11].includes(record.revision)) &&
+       batchTenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

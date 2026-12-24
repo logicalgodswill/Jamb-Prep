@@ -396,3 +396,32 @@ C13-O09.1,C13-O09,7,C13-C10,7,collision frequency orientation and energy,local r
 C13-O10.1,C13-O10,7,C13-C10 C13-C11,7,energy barriers and initiation by light,local rubric met
 C13-O11.1,C13-O11,7,C13-C09 C13-C10,7,read activation energy from an energy profile,local rubric met
 C13-O11.2,C13-O11,7,C13-C09 C13-C10,7,infer activation energy from an Arrhenius slope,local rubric met
+M07-O01.1,M07-O01,3,M07-C02,3,solve linear inequalities,local rubric met
+M07-O01.2,M07-O01,3,M07-C02,3,identify integer solutions,local rubric met
+M07-O01.3,M07-O01,3,M07-C03 M07-C04,3,use quadratic sign intervals,local rubric met
+M07-O02.1,M07-O02,3,M07-C02,3,read solid and dashed boundaries,local rubric met
+M07-O02.2,M07-O02,3,M07-C02,3,identify feasible points,local rubric met
+M07-O02.3,M07-O02,3,M07-C02,3,interpret a number line,local rubric met
+P14-O01.1,P14-O01,7,P14-C02 P14-C03,7,link measurable property to temperature,local rubric met
+P14-O02.1,P14-O02,7,P14-C04,7,calibrate a linear instrument,local rubric met
+P14-O03.1,P14-O03,7,P14-C05,7,distinguish temperature intervals and origins,local rubric met
+P14-O04.1,P14-O04,7,P14-C06,7,select a thermometer,local rubric met
+P14-O05.1,P14-O05,7,P14-C07,7,kelvin and Celsius,local rubric met
+P14-O05.2,P14-O05,7,P14-C07,7,Fahrenheit conversions,local rubric met
+P15-O01.1,P15-O01,8,P15-C02 P15-C03,8,linear expansion,local rubric met
+P15-O01.2,P15-O01,8,P15-C03,8,area and volume expansion,local rubric met
+P15-O02.1,P15-O02,8,P15-C04,8,allow for dimensional change,local rubric met
+P15-O03.1,P15-O03,8,P15-C05 P15-C06,8,relate expansion coefficients,local rubric met
+P15-O04.1,P15-O04,8,P15-C07 P15-C08 P15-C09 P15-C10,8,recover real expansivity,local rubric met
+P15-O04.2,P15-O04,8,P15-C09 P15-C10,8,measure apparent expansion,local rubric met
+P15-O05.1,P15-O05,8,P15-C11,8,explain water density anomaly,local rubric met
+C10-O01.1,C10-O01,5,C10-C04 C10-C05,5,electron and number changes,local rubric met
+C10-O01.2,C10-O01,5,C10-C02 C10-C03,5,oxygen and hydrogen changes,local rubric met
+C10-O02.1,C10-O02,5,C10-C04 C10-C05,5,classify oxidation and reduction,local rubric met
+C10-O03.1,C10-O03,5,C10-C04 C10-C05,5,balance a redox equation,local rubric met
+C10-O04.1,C10-O04,5,C10-C05,5,deduce oxidation numbers,local rubric met
+C10-O05.1,C10-O05,5,C10-C04 C10-C05,5,count electrons transferred,local rubric met
+C10-O06.1,C10-O06,5,C10-C04,5,identify changing species,local rubric met
+C10-O07.1,C10-O07,5,C10-C04 C10-C07,5,identify agents,local rubric met
+C10-O08.1,C10-O08,5,C10-C06,5,name compounds by oxidation state,local rubric met
+C10-O09.1,C10-O09,5,C10-C07,5,interpret reagent tests,local rubric met

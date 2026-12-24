@@ -74,7 +74,7 @@ qnxvuk6-1hmvaqq,Mathematics,"Polynomials, factor/remainder theorems and simultan
 qaavkit-lccacb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Factorise x³ − 4x completely.,x(x − 2)(x + 2)
 qjdvzs7-1u1h1vv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",True,pending,,Solve the simultaneous equations y = x + 1 and x² + y² = 25. The values of x are ___.,3 or −4
 qtokur2-1t792r6,Mathematics,Variation,True,calculated,M06-O01.4,"y varies directly as x² and inversely as z. If y = 12 when x = 2 and z = 3, find y when x = 3 and z = 6.",13.5
-qe2m4ns-7a9en2,Mathematics,Inequalities,True,pending,,Find the range of values of x for which x² − 5x + 6 < 0.,2 < x < 3
+qe2m4ns-7a9en2,Mathematics,Inequalities,True,calculated,M07-O01.3,Find the range of values of x for which x² − 5x + 6 < 0.,2 < x < 3
 qi76hob-a3bxvx,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O01.4,The 3rd term of a G.P. is 12 and the 6th term is 96. Find the first term.,3
 qj5feds-9puwv0,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O03.1,Find the sum to infinity of the series 8 + 4 + 2 + 1 + …,16
 q1iejpvm-7k65u4,Mathematics,Binary operations,True,calculated,M09-O02.1,A binary operation * is defined on the real numbers by a * b = a + b − ab. Find its identity element.,0
@@ -112,8 +112,8 @@ qi6l69a-fwb6xq,Physics,Simple machines,True,pending,,A machine of velocity ratio
 q1iy1xzt-n9w1rx,Physics,Elasticity,True,calculated,P11-O04.1,"A spring extends by 4 cm under a load of 10 N. Assuming Hooke’s law, find the energy stored when it is extended by 6 cm.",0.45 J
 q1jzvp38-lr2q1i,Physics,Pressure,True,calculated,P12-O05.1,"Find the pressure due to water alone at a depth of 5 m. (density of water = 1000 kg/m³, g = 10 m/s²)",5 × 10⁴ Pa
 q1fgij7t-dqke9l,Physics,Liquids at rest,True,calculated,P13-O03.1,A block of density 600 kg/m³ floats in water of density 1000 kg/m³. What fraction of its volume is submerged?,3/5
-q19bqcd-8ezkjr,Physics,Temperature and its measurement,True,pending,,A mercury column is 25 mm long at the ice point and 175 mm long at the steam point. Find the temperature when the column is 70 mm long.,30 °C
-q1x9su1p-nbbteb,Physics,Thermal expansion,True,pending,,A metal rod 2 m long expands by 1.2 mm when heated through 50 °C. Find its linear expansivity.,1.2 × 10⁻⁵ K⁻¹
+q19bqcd-8ezkjr,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A mercury column is 25 mm long at the ice point and 175 mm long at the steam point. Find the temperature when the column is 70 mm long.,30 °C
+q1x9su1p-nbbteb,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod 2 m long expands by 1.2 mm when heated through 50 °C. Find its linear expansivity.,1.2 × 10⁻⁵ K⁻¹
 qyity5f-n9mlbv,Physics,Gas laws,True,pending,,A gas occupies 600 cm³ at 27 °C and 1 atm. Find its volume at 127 °C and the same pressure.,800 cm³
 qse5bgn-wo9b79,Physics,Quantity of heat,True,calculated,P17-O03.1,How much heat raises the temperature of 0.5 kg of water from 20 °C to 60 °C? (c = 4200 J/kg K),8.4 × 10⁴ J
 qumnwv5-l8l4s9,Physics,Change of state,True,calculated,P18-O04.1,How much heat is needed to change 200 g of ice at 0 °C to water at 0 °C? (specific latent heat of fusion = 3.4 × 10⁵ J/kg),6.8 × 10⁴ J
@@ -164,8 +164,8 @@ q19ecgre-1vtfj54,Chemistry,"Acids, bases and salts",True,pending,,"The basicity 
 qpc00tk-1g3ravk,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of 0.001 M HCl solution.,3
 q1nnrdye-17ux364,Chemistry,"Acids, bases and salts",True,pending,,A volume of 25.0 cm³ of 0.1 M NaOH neutralises 20.0 cm³ of HCl solution. Find the concentration of the HCl.,0.125 M
 q1nq8tx6-47r4d2,Chemistry,"Acids, bases and salts",True,pending,,An aqueous solution of ammonium chloride is ___.,acidic
-qn8rk9f-bdgfvv,Chemistry,Oxidation and reduction,True,pending,,Determine the oxidation number of chromium in K₂Cr₂O₇.,+6
-q1m7ebv3-1mx94x1,Chemistry,Oxidation and reduction,True,pending,,"In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is ___.",CuSO₄ (Cu²⁺ ions)
+qn8rk9f-bdgfvv,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,Determine the oxidation number of chromium in K₂Cr₂O₇.,+6
+q1m7ebv3-1mx94x1,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,"In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is ___.",CuSO₄ (Cu²⁺ ions)
 q17km5up-aswus7,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Find the mass of copper deposited when a current of 2 A flows for 965 s through copper(II) tetraoxosulphate(VI) solution. (Cu = 64; 1 F = 96,500 C)",0.64 g
 qkav6vn-16mmdf1,Chemistry,Electrolysis and electrochemical cells,True,pending,,"During the electrolysis of concentrated sodium chloride solution with inert electrodes, the product at the anode is ___.",chlorine
 q1bfq3dp-c15iib,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V, the standard e.m.f. of the Zn–Cu cell is ___.",1.10 V
@@ -209,8 +209,8 @@ qm8ahxd-ujqdax,Mathematics,Sets and Venn diagrams,True,calculated,M04-O03.1,"U =
 qn8yl2-yr3yc4,Mathematics,Sets and Venn diagrams,True,calculated,M04-O04.2,"Of 100 people, 60 like rice, 45 like beans and 20 like both. How many like neither?",15
 q1hn8e22-19bw2a2,Mathematics,Variation,True,calculated,M06-O01.3,"p varies inversely as q. If p = 6 when q = 4, find p when q = 8.",3
 q1bd4yp6-2zjaw4,Mathematics,Variation,True,calculated,M06-O01.1,"The cost of a cable varies directly as its length. A 12 m cable costs ₦3,000. Find the cost of a 20 m cable.","₦5,000"
-q9say2x-1mf0lcr,Mathematics,Inequalities,True,pending,,Solve 3x − 5 < 7.,x < 4
-qyc1h3z-1maq2rf,Mathematics,Inequalities,True,pending,,Find the solution of 2 − x ≥ 5.,x ≤ −3
+q9say2x-1mf0lcr,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 3x − 5 < 7.,x < 4
+qyc1h3z-1maq2rf,Mathematics,Inequalities,True,calculated,M07-O01.1,Find the solution of 2 − x ≥ 5.,x ≤ −3
 qlx773s-vh23li,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O02.1,"Find the sum of the first 10 terms of the A.P. 3, 7, 11, …",210
 q11jsoid-5m58r1,Mathematics,Binary operations,True,calculated,M09-O01.1,A binary operation is defined by a * b = 2a + b. Evaluate 3 * (2 * 1).,11
 qfrfy1a-12anfmi,Mathematics,Binary operations,True,calculated,M09-O02.2,"On the integers, a * b = a + b + 1 has identity −1. Find the inverse of 3.",−5
@@ -255,10 +255,10 @@ q1lqjaln-uwll9v,Physics,Pressure,True,calculated,P12-O01.1,Atmospheric pressure 
 qoycwzh-1pvwj4l,Physics,Pressure,True,calculated,P12-O01.2,A force of 500 N acts on an area of 0.25 m². Find the pressure.,"2,000 Pa"
 q1bykp29-wgqihx,Physics,Liquids at rest,True,calculated,P13-O01.1,"A substance has a density of 2,700 kg/m³. Its relative density is ___. (water = 1,000 kg/m³)",2.7
 q12ldrli-1h4gx9m,Physics,Liquids at rest,True,calculated,P13-O02.1,A body weighs 10 N in air and 6 N in water. Find the upthrust.,4 N
-qzpjkz8-1ppbbna,Physics,Temperature and its measurement,True,pending,,0 °C is equal to ___ on the kelvin scale.,273 K
-q12jhr21-10ar249,Physics,Temperature and its measurement,True,pending,,Which thermometer is suitable for measuring very high temperatures?,optical pyrometer
-q1y96nrw-mxcuko,Physics,Thermal expansion,True,pending,,Water has its maximum density at ___.,4 °C
-q122nm7u-1yro3vu,Physics,Thermal expansion,True,pending,,The area expansivity of a solid is approximately ___ times its linear expansivity.,2
+qzpjkz8-1ppbbna,Physics,Temperature and its measurement,True,calculated,P14-O05.1,0 °C is equal to ___ on the kelvin scale.,273 K
+q12jhr21-10ar249,Physics,Temperature and its measurement,True,physics desk review,P14-O04.1,Which thermometer is suitable for measuring very high temperatures?,optical pyrometer
+q1y96nrw-mxcuko,Physics,Thermal expansion,True,physics desk review,P15-O05.1,Water has its maximum density at ___.,4 °C
+q122nm7u-1yro3vu,Physics,Thermal expansion,True,calculated,P15-O03.1,The area expansivity of a solid is approximately ___ times its linear expansivity.,2
 q11vy873-1hpcf71,Physics,Gas laws,True,pending,,A gas at 300 K and 2 atm is heated at constant volume to 600 K. Find its new pressure.,4 atm
 q10q4yow-1n7g3p0,Physics,Gas laws,True,pending,,Absolute zero of temperature is ___.,−273 °C
 q1phj629-4ergwz,Physics,Quantity of heat,True,calculated,P17-O01.1,Find the heat capacity of 2 kg of a substance of specific heat capacity 400 J/kg K.,800 J/K
@@ -325,7 +325,7 @@ qnadyz7-8je9q3,Chemistry,Water,True,chemistry desk review,C06-O05.1,Permanent ha
 q1lchjmm-1jw73ja,Chemistry,"Solubility, solutions and colloids",True,pending,,A solution that has dissolved all the solute it can at a given temperature is ___.,saturated
 q1oeqyqs-7ecc64,Chemistry,Environmental pollution,True,chemistry desk review,C08-O03.1,Which of these is a non-biodegradable pollutant?,plastic
 qd80o7s-5srow,Chemistry,Environmental pollution,True,chemistry desk review,C08-O04.1,Which of these substances depletes the ozone layer?,chlorofluorocarbons
-qfm2odt-bipwbl,Chemistry,Oxidation and reduction,True,pending,,Oxidation in terms of electrons is ___.,loss of electrons
+qfm2odt-bipwbl,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O01.1,Oxidation in terms of electrons is ___.,loss of electrons
 q1akp4uk-sdkq22,Chemistry,Energy changes,True,pending,,Dissolving ammonium chloride in water is ___.,endothermic
 q1bet9a4-1wt4hvu,Chemistry,Energy changes,True,pending,,An exothermic reaction has a ΔH that is ___.,negative
 q18vkxaw-e5fuw8,Chemistry,Rates of chemical reaction,True,chemistry desk review,C13-O05.1,A catalyst increases the rate of a reaction by ___.,lowering the activation energy
@@ -706,66 +706,66 @@ q1sqmogz-171ype9,Mathematics,Variation,True,calculated,M06-O01.2,y varies direct
 qzp07q9-x4zt8l,Mathematics,Variation,True,calculated,M06-O01.4,y varies jointly as x and z. y = 90 when x = 5 and z = 3. Find y when x = 4 and z = 6.,144
 qzdhas-a4r8gm,Mathematics,Variation,True,calculated,M06-O01.5,y is partly constant and partly varies as x². y = 5 when x = 1 and y = 8 when x = 2. Find y when x = 4.,20
 qp3aq7n-hms5kv,Mathematics,Variation,True,calculated,M06-O01.2,y varies as √x. y = 20 when x = 16. Find y when x = 64.,40
-qzr57mt-kv2nq3,Mathematics,Inequalities,True,pending,,Solve 3x + 8 ≤ 11.,x ≤ 1
-qpdewqj-1370blb,Mathematics,Inequalities,True,pending,,Solve x² − x − 6 < 0.,−2 < x < 3
-q1ccxlof-2gb6cb,Mathematics,Inequalities,True,calculated,"rule 709, 7",How many integers satisfy −5 < x ≤ 2?,7
-qplu454-jkmtes,Mathematics,Inequalities,True,calculated,"rule 710, 2",What is the largest integer x satisfying 5x + 3 < 18?,2
-qwctpax-1erm9cf,Mathematics,Inequalities,True,calculated,"rule 711, 10",Find the smallest integer x for which 4x + 4 > 40.,10
-q1ncq199-86rool,Mathematics,Inequalities,True,pending,,Solve −5x + 1 ≤ −19.,x ≥ 4
-q1jxxjni-jp7jzk,Mathematics,Inequalities,True,pending,,Solve x² − 5x + 4 < 0.,1 < x < 4
-q1w7jfo1-1ssx81j,Mathematics,Inequalities,True,calculated,"rule 709, 8",How many integers satisfy −5 < x ≤ 3?,8
-qcti0sw-ua77im,Mathematics,Inequalities,True,calculated,"rule 710, 5",What is the largest integer x satisfying 4x + 6 < 30?,5
-qfwnwsq-qgigju,Mathematics,Inequalities,True,calculated,"rule 711, 2",Find the smallest integer x for which 5x + 7 > 12.,2
-qb5oml8-19mgxsc,Mathematics,Inequalities,True,pending,,Solve 3x − 2 > 7.,x > 3
-q17qmp4u-avk8iw,Mathematics,Inequalities,True,pending,,Solve x² − x − 2 < 0.,−1 < x < 2
-qmc2fbj-pp35sl,Mathematics,Inequalities,True,calculated,"rule 709, 8",How many integers satisfy 2 < x ≤ 10?,8
-q1a9y17u-1urzswc,Mathematics,Inequalities,True,calculated,"rule 710, 2",What is the largest integer x satisfying 2x + 4 < 10?,2
-q3l2hkr-ts8rjt,Mathematics,Inequalities,True,calculated,"rule 711, 9",Find the smallest integer x for which 6x + 5 > 53.,9
-q3j742x-as4frl,Mathematics,Inequalities,True,pending,,Solve x² − 4x + 3 > 0.,x < 1 or x > 3
-q19ksuks-b34it2,Mathematics,Inequalities,True,calculated,"rule 709, 3",How many integers satisfy −5 < x ≤ −2?,3
-q15b5pzo-1x0o58u,Mathematics,Inequalities,True,calculated,"rule 710, 4",What is the largest integer x satisfying 6x + 4 < 34?,4
-q1csoiv9-1rcxrbt,Mathematics,Inequalities,True,calculated,"rule 711, 9",Find the smallest integer x for which 3x + 3 > 27.,9
-q1y18oa8-1hk90p6,Mathematics,Inequalities,True,pending,,Solve −3x − 2 < 10.,x > −4
-qugnklq-vv270,Mathematics,Inequalities,True,pending,,Solve x² − 2x > 0.,x < 0 or x > 2
-q1y5rfci-sv4qhm,Mathematics,Inequalities,True,calculated,"rule 709, 7",How many integers satisfy 1 < x ≤ 8?,7
-qntuhjr-wkjkj1,Mathematics,Inequalities,True,calculated,"rule 710, 4",What is the largest integer x satisfying 4x + 7 < 27?,4
-q1xp4uob-19c2tbj,Mathematics,Inequalities,True,calculated,"rule 711, 5",Find the smallest integer x for which 3x + 1 > 13.,5
-q9scne1-1nhqsyh,Mathematics,Inequalities,True,pending,,Solve −5x − 4 ≤ 16.,x ≥ −4
-qmi0nay-1bsds62,Mathematics,Inequalities,True,pending,,Solve x² − 3x − 4 > 0.,x < −1 or x > 4
-qx7wzkj-8viqir,Mathematics,Inequalities,True,calculated,"rule 709, 9",How many integers satisfy 1 < x ≤ 10?,9
-q1ef1s0e-1fcut9i,Mathematics,Inequalities,True,calculated,"rule 710, 6",What is the largest integer x satisfying 4x + 7 < 35?,6
-qy91d2g-betyp6,Mathematics,Inequalities,True,calculated,"rule 711, 4",Find the smallest integer x for which 3x + 2 > 11.,4
-q1w7thae-j9s4ci,Mathematics,Inequalities,True,pending,,Solve x² + 8x + 15 < 0.,−5 < x < −3
-q13jaxkf-131c2mb,Mathematics,Inequalities,True,calculated,"rule 710, 6",What is the largest integer x satisfying 3x + 4 < 25?,6
-q1iop7ka-9cuchy,Mathematics,Inequalities,True,calculated,"rule 711, 5",Find the smallest integer x for which 3x + 8 > 20.,5
-qv3mql6-y94xy6,Mathematics,Inequalities,True,pending,,Solve 3x − 9 < 9.,x < 6
-q143qafh-zyqvj3,Mathematics,Inequalities,True,pending,,Solve x² − 6x < 0.,0 < x < 6
-qd66io1-c1tr9f,Mathematics,Inequalities,True,calculated,"rule 709, 4",How many integers satisfy −2 < x ≤ 2?,4
-q1ro948p-1oazwll,Mathematics,Inequalities,True,calculated,"rule 710, 5",What is the largest integer x satisfying 6x + 6 < 42?,5
-q1fq1z9o-n6hdre,Mathematics,Inequalities,True,calculated,"rule 711, 7",Find the smallest integer x for which 2x + 6 > 18.,7
-qi9vja9-1kdbaa7,Mathematics,Inequalities,True,pending,,Solve 4x + 2 < 26.,x < 6
-qpze0ij-1wk36ov,Mathematics,Inequalities,True,pending,,Solve x² + 4x + 3 < 0.,−3 < x < −1
-ql6i2a8-1yjujae,Mathematics,Inequalities,True,calculated,"rule 709, 5",How many integers satisfy −2 < x ≤ 3?,5
-qrpi1xn-yh814z,Mathematics,Inequalities,True,calculated,"rule 710, 6",What is the largest integer x satisfying 6x + 4 < 46?,6
-q8gpdz8-19pqy4s,Mathematics,Inequalities,True,calculated,"rule 711, 8",Find the smallest integer x for which 2x + 3 > 17.,8
-q1hb2c65-wn335n,Mathematics,Inequalities,True,pending,,Solve x² − 2x − 3 < 0.,−1 < x < 3
-q9d8kxj-15k0pnl,Mathematics,Inequalities,True,calculated,"rule 709, 7",How many integers satisfy 2 < x ≤ 9?,7
-q1g2jths-rb0inc,Mathematics,Inequalities,True,calculated,"rule 710, 2",What is the largest integer x satisfying 3x + 7 < 16?,2
-q1ynu1sk-f7ygo2,Mathematics,Inequalities,True,calculated,"rule 711, 8",Find the smallest integer x for which 4x + 8 > 36.,8
-qde0jil-149x3gb,Mathematics,Inequalities,True,pending,,Solve x² − 6x + 8 > 0.,x < 2 or x > 4
-qcjvqt-e9mypp,Mathematics,Inequalities,True,calculated,"rule 710, 8",What is the largest integer x satisfying 3x + 4 < 31?,8
-qi93qk-2ldt7q,Mathematics,Inequalities,True,calculated,"rule 711, 10",Find the smallest integer x for which 4x + 3 > 39.,10
-q1fdr1ne-1wpcxgq,Mathematics,Inequalities,True,pending,,Solve 2x + 1 < −9.,x < −5
-qhr5m47-3tov27,Mathematics,Inequalities,True,calculated,"rule 710, 8",What is the largest integer x satisfying 6x + 2 < 56?,8
-q7mpk2o-1pox7fa,Mathematics,Inequalities,True,calculated,"rule 711, 9",Find the smallest integer x for which 3x + 8 > 32.,9
-q1u9x9r4-1g2fwau,Mathematics,Inequalities,True,pending,,Solve 2x + 7 < 5.,x < −1
-q1p6tz76-r9hmic,Mathematics,Inequalities,True,pending,,Solve x² − 2x − 8 > 0.,x < −2 or x > 4
-qnvcgzx-15r8k3r,Mathematics,Inequalities,True,calculated,"rule 709, 8",How many integers satisfy −4 < x ≤ 4?,8
-qf6lh5m-nwj6h8,Mathematics,Inequalities,True,calculated,"rule 710, 2",What is the largest integer x satisfying 4x + 4 < 16?,2
-qwllomd-5v6jxh,Mathematics,Inequalities,True,calculated,"rule 711, 7",Find the smallest integer x for which 4x + 2 > 26.,7
-q6jhmm6-ktvyi6,Mathematics,Inequalities,True,pending,,Solve −3x − 7 > −16.,x < 3
-qmh3rpa-nbbf1u,Mathematics,Inequalities,True,pending,,Solve x² + 3x < 0.,−3 < x < 0
-qx3kevf-1twntzn,Mathematics,Inequalities,True,calculated,"rule 709, 5",How many integers satisfy −5 < x ≤ 0?,5
+qzr57mt-kv2nq3,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 3x + 8 ≤ 11.,x ≤ 1
+qpdewqj-1370blb,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − x − 6 < 0.,−2 < x < 3
+q1ccxlof-2gb6cb,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −5 < x ≤ 2?,7
+qplu454-jkmtes,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 5x + 3 < 18?,2
+qwctpax-1erm9cf,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 4x + 4 > 40.,10
+q1ncq199-86rool,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve −5x + 1 ≤ −19.,x ≥ 4
+q1jxxjni-jp7jzk,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 5x + 4 < 0.,1 < x < 4
+q1w7jfo1-1ssx81j,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −5 < x ≤ 3?,8
+qcti0sw-ua77im,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 4x + 6 < 30?,5
+qfwnwsq-qgigju,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 5x + 7 > 12.,2
+qb5oml8-19mgxsc,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 3x − 2 > 7.,x > 3
+q17qmp4u-avk8iw,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − x − 2 < 0.,−1 < x < 2
+qmc2fbj-pp35sl,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy 2 < x ≤ 10?,8
+q1a9y17u-1urzswc,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 2x + 4 < 10?,2
+q3l2hkr-ts8rjt,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 6x + 5 > 53.,9
+q3j742x-as4frl,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 4x + 3 > 0.,x < 1 or x > 3
+q19ksuks-b34it2,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −5 < x ≤ −2?,3
+q15b5pzo-1x0o58u,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 6x + 4 < 34?,4
+q1csoiv9-1rcxrbt,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 3x + 3 > 27.,9
+q1y18oa8-1hk90p6,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve −3x − 2 < 10.,x > −4
+qugnklq-vv270,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 2x > 0.,x < 0 or x > 2
+q1y5rfci-sv4qhm,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy 1 < x ≤ 8?,7
+qntuhjr-wkjkj1,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 4x + 7 < 27?,4
+q1xp4uob-19c2tbj,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 3x + 1 > 13.,5
+q9scne1-1nhqsyh,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve −5x − 4 ≤ 16.,x ≥ −4
+qmi0nay-1bsds62,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 3x − 4 > 0.,x < −1 or x > 4
+qx7wzkj-8viqir,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy 1 < x ≤ 10?,9
+q1ef1s0e-1fcut9i,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 4x + 7 < 35?,6
+qy91d2g-betyp6,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 3x + 2 > 11.,4
+q1w7thae-j9s4ci,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² + 8x + 15 < 0.,−5 < x < −3
+q13jaxkf-131c2mb,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 3x + 4 < 25?,6
+q1iop7ka-9cuchy,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 3x + 8 > 20.,5
+qv3mql6-y94xy6,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 3x − 9 < 9.,x < 6
+q143qafh-zyqvj3,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 6x < 0.,0 < x < 6
+qd66io1-c1tr9f,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −2 < x ≤ 2?,4
+q1ro948p-1oazwll,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 6x + 6 < 42?,5
+q1fq1z9o-n6hdre,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 2x + 6 > 18.,7
+qi9vja9-1kdbaa7,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 4x + 2 < 26.,x < 6
+qpze0ij-1wk36ov,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² + 4x + 3 < 0.,−3 < x < −1
+ql6i2a8-1yjujae,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −2 < x ≤ 3?,5
+qrpi1xn-yh814z,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 6x + 4 < 46?,6
+q8gpdz8-19pqy4s,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 2x + 3 > 17.,8
+q1hb2c65-wn335n,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 2x − 3 < 0.,−1 < x < 3
+q9d8kxj-15k0pnl,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy 2 < x ≤ 9?,7
+q1g2jths-rb0inc,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 3x + 7 < 16?,2
+q1ynu1sk-f7ygo2,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 4x + 8 > 36.,8
+qde0jil-149x3gb,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 6x + 8 > 0.,x < 2 or x > 4
+qcjvqt-e9mypp,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 3x + 4 < 31?,8
+qi93qk-2ldt7q,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 4x + 3 > 39.,10
+q1fdr1ne-1wpcxgq,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 2x + 1 < −9.,x < −5
+qhr5m47-3tov27,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 6x + 2 < 56?,8
+q7mpk2o-1pox7fa,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 3x + 8 > 32.,9
+q1u9x9r4-1g2fwau,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 2x + 7 < 5.,x < −1
+q1p6tz76-r9hmic,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 2x − 8 > 0.,x < −2 or x > 4
+qnvcgzx-15r8k3r,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −4 < x ≤ 4?,8
+qf6lh5m-nwj6h8,Mathematics,Inequalities,True,calculated,M07-O01.2,What is the largest integer x satisfying 4x + 4 < 16?,2
+qwllomd-5v6jxh,Mathematics,Inequalities,True,calculated,M07-O01.2,Find the smallest integer x for which 4x + 2 > 26.,7
+q6jhmm6-ktvyi6,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve −3x − 7 > −16.,x < 3
+qmh3rpa-nbbf1u,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² + 3x < 0.,−3 < x < 0
+qx3kevf-1twntzn,Mathematics,Inequalities,True,calculated,M07-O01.2,How many integers satisfy −5 < x ≤ 0?,5
 q1i92ppl-28jqp,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O01.1,"Find the 11th term of the A.P. 6, 9, 12, …",36
 q1pzlw8z-1trgkt,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O02.1,"Find the sum of the first 18 terms of the A.P. 4, 5, 6, …",225
 qllu9c3-wvh3ox,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O01.2,The 3rd term of an A.P. is 9 and the 7th term is 25. Find the common difference.,4
@@ -2386,126 +2386,126 @@ q193aq5v-d81x2x,Physics,Liquids at rest,True,calculated,P13-O02.1,A body weighs 
 q18kkwrj-1ymcmb3,Physics,Liquids at rest,True,calculated,P13-O01.2,A body of mass 500 g and volume 200 cm³ has a density of ___ g/cm³.,2.5 g/cm³
 q1bl2tmc-wdswjo,Physics,Liquids at rest,True,calculated,P13-O02.1,A body weighs 9 N in air and 1 N when completely immersed in water. Find the upthrust.,8 N
 q1q7tolr-1gw5dsd,Physics,Liquids at rest,True,calculated,P13-O02.1,A body weighs 11 N in air and 9 N when completely immersed in water. Find the upthrust.,2 N
-q61hfez-k22kbz,Physics,Temperature and its measurement,True,calculated,"rule 2387, 313 K",Convert 40 °C to kelvin.,313 K
-q6z5xcj-1h8byf9,Physics,Temperature and its measurement,True,calculated,"rule 2388, 113 °C",Convert 386 K to degrees Celsius.,113 °C
-q1rromlr-1jkmq2d,Physics,Temperature and its measurement,True,pending,,Convert 5 °C to degrees Fahrenheit.,41 °F
-q1l3qn4f-mpaj89,Physics,Temperature and its measurement,True,pending,,A temperature rises by 47 K. The same rise in degrees Celsius is ___.,47 °C
-qa3808t-1m96a03,Physics,Temperature and its measurement,True,pending,,Which thermometer is best suited to measuring the temperature of a furnace?,optical pyrometer
-q1vflvmm-9cgmiy,Physics,Temperature and its measurement,True,pending,,The thermometric property of a mercury-in-glass thermometer is ___.,the length of the mercury column
-q1ikg3lx-1i372nr,Physics,Temperature and its measurement,True,calculated,"rule 2387, 312 K",Convert 39 °C to kelvin.,312 K
-qe86x23-1snqqut,Physics,Temperature and its measurement,True,calculated,"rule 2388, 29 °C",Convert 302 K to degrees Celsius.,29 °C
-q1n73rhz-1p1iilt,Physics,Temperature and its measurement,True,pending,,Convert 40 °C to degrees Fahrenheit.,104 °F
-qfjoozy-1dj0xgm,Physics,Temperature and its measurement,True,pending,,A thermometer column is 20 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 33 mm.,10 °C
-q9vjsbz-glt95,Physics,Temperature and its measurement,True,pending,,A temperature rises by 29 K. The same rise in degrees Celsius is ___.,29 °C
-q69fu8d-woa9pl,Physics,Temperature and its measurement,True,calculated,"rule 2387, 333 K",Convert 60 °C to kelvin.,333 K
-q1mmuklx-17r7trb,Physics,Temperature and its measurement,True,calculated,"rule 2388, -14 °C",Convert 259 K to degrees Celsius.,−14 °C
-q4nnr0c-9ax6ys,Physics,Temperature and its measurement,True,pending,,Convert 50 °C to degrees Fahrenheit.,122 °F
-qyql88u-1so4oi0,Physics,Temperature and its measurement,True,pending,,A thermometer column is 25 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 76 mm.,60 °C
-qexjvsh-cshnzt,Physics,Temperature and its measurement,True,pending,,A temperature rises by 34 K. The same rise in degrees Celsius is ___.,34 °C
-q102g049-1u4gi51,Physics,Temperature and its measurement,True,calculated,"rule 2387, 357 K",Convert 84 °C to kelvin.,357 K
-q6k4t37-1hfnbkf,Physics,Temperature and its measurement,True,calculated,"rule 2388, -17 °C",Convert 256 K to degrees Celsius.,−17 °C
-q8zo93g-snhxis,Physics,Temperature and its measurement,True,pending,,Convert 25 °C to degrees Fahrenheit.,77 °F
-qtj4851-1s871xh,Physics,Temperature and its measurement,True,pending,,A thermometer column is 20 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 46 mm.,20 °C
-q1wyy956-134fmm4,Physics,Temperature and its measurement,True,pending,,A temperature rises by 51 K. The same rise in degrees Celsius is ___.,51 °C
-qlfg0g8-94j87m,Physics,Temperature and its measurement,True,calculated,"rule 2387, 322 K",Convert 49 °C to kelvin.,322 K
-q1oqn73z-ecqwpf,Physics,Temperature and its measurement,True,calculated,"rule 2388, 46 °C",Convert 319 K to degrees Celsius.,46 °C
-qnd8sqv-g96ebr,Physics,Temperature and its measurement,True,pending,,Convert 45 °C to degrees Fahrenheit.,113 °F
-q4xvrhv-omtv2j,Physics,Temperature and its measurement,True,pending,,A thermometer column is 20 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 92 mm.,80 °C
-qkqcw4s-qncq6s,Physics,Temperature and its measurement,True,pending,,A temperature rises by 46 K. The same rise in degrees Celsius is ___.,46 °C
-q1qnb1s7-czv1yp,Physics,Temperature and its measurement,True,calculated,"rule 2387, 360 K",Convert 87 °C to kelvin.,360 K
-qno4mbm-1kesz8y,Physics,Temperature and its measurement,True,calculated,"rule 2388, 52 °C",Convert 325 K to degrees Celsius.,52 °C
-q12mvi4y-r4dlqw,Physics,Temperature and its measurement,True,pending,,Convert 65 °C to degrees Fahrenheit.,149 °F
-q106ell1-5vth51,Physics,Temperature and its measurement,True,pending,,A thermometer column is 10 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 24 mm.,10 °C
-q1krnysq-11y9hwg,Physics,Temperature and its measurement,True,pending,,A temperature rises by 15 K. The same rise in degrees Celsius is ___.,15 °C
-q1fjf8j9-coaso1,Physics,Temperature and its measurement,True,calculated,"rule 2387, 294 K",Convert 21 °C to kelvin.,294 K
-q4y3n46-18lup2k,Physics,Temperature and its measurement,True,calculated,"rule 2388, 26 °C",Convert 299 K to degrees Celsius.,26 °C
-q138ah3p-z043ez,Physics,Temperature and its measurement,True,pending,,Convert 70 °C to degrees Fahrenheit.,158 °F
-q16kl1lp-1f9wuip,Physics,Temperature and its measurement,True,pending,,A thermometer column is 20 mm at the ice point and 120 mm at the steam point. Find the temperature when the column is 30 mm.,10 °C
-q1p1p2wq-sp05t4,Physics,Temperature and its measurement,True,calculated,"rule 2387, 292 K",Convert 19 °C to kelvin.,292 K
-q195wgry-vpnpty,Physics,Temperature and its measurement,True,calculated,"rule 2388, 8 °C",Convert 281 K to degrees Celsius.,8 °C
-q1jgkhan-12o69l7,Physics,Temperature and its measurement,True,pending,,A thermometer column is 25 mm at the ice point and 125 mm at the steam point. Find the temperature when the column is 55 mm.,30 °C
-q21fkk4-1qx5th2,Physics,Temperature and its measurement,True,pending,,A temperature rises by 44 K. The same rise in degrees Celsius is ___.,44 °C
-q1tx3i5i-1st04mk,Physics,Temperature and its measurement,True,calculated,"rule 2387, 307 K",Convert 34 °C to kelvin.,307 K
-q4vwhps-17kdyvu,Physics,Temperature and its measurement,True,calculated,"rule 2388, 66 °C",Convert 339 K to degrees Celsius.,66 °C
-q1t27dpp-192jepb,Physics,Temperature and its measurement,True,pending,,A thermometer column is 20 mm at the ice point and 200 mm at the steam point. Find the temperature when the column is 128 mm.,60 °C
-qm10r3l-1e0wurz,Physics,Temperature and its measurement,True,pending,,A temperature rises by 50 K. The same rise in degrees Celsius is ___.,50 °C
-q1l6er3x-14p63dl,Physics,Temperature and its measurement,True,calculated,"rule 2387, 356 K",Convert 83 °C to kelvin.,356 K
-qu3hpu8-rvmxxu,Physics,Temperature and its measurement,True,calculated,"rule 2388, 44 °C",Convert 317 K to degrees Celsius.,44 °C
-q9s2yrv-xmcbeh,Physics,Temperature and its measurement,True,pending,,Convert 20 °C to degrees Fahrenheit.,68 °F
-q1grm7gk-mn5vxg,Physics,Temperature and its measurement,True,pending,,A thermometer column is 20 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 83 mm.,70 °C
-qnypatt-1b8vcf,Physics,Temperature and its measurement,True,pending,,A temperature rises by 59 K. The same rise in degrees Celsius is ___.,59 °C
-q13q6vg6-awa6rm,Physics,Temperature and its measurement,True,calculated,"rule 2387, 278 K",Convert 5 °C to kelvin.,278 K
-qiszj2u-mxhu3c,Physics,Temperature and its measurement,True,calculated,"rule 2388, 93 °C",Convert 366 K to degrees Celsius.,93 °C
-q1gyp7r7-1r758xb,Physics,Temperature and its measurement,True,pending,,Convert 85 °C to degrees Fahrenheit.,185 °F
-q1qru503-1x1ixmv,Physics,Temperature and its measurement,True,pending,,A thermometer column is 10 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 60 mm.,50 °C
-q1ile8mm-r4ublu,Physics,Temperature and its measurement,True,pending,,A temperature rises by 5 K. The same rise in degrees Celsius is ___.,5 °C
-qserndf-1ted4n5,Physics,Temperature and its measurement,True,calculated,"rule 2387, 309 K",Convert 36 °C to kelvin.,309 K
-qmv3ee5-12ebu6z,Physics,Temperature and its measurement,True,calculated,"rule 2388, -3 °C",Convert 270 K to degrees Celsius.,−3 °C
-q15yf7mo-7dbm9o,Physics,Temperature and its measurement,True,pending,,Convert 10 °C to degrees Fahrenheit.,50 °F
-q1dqisd4-1dwe03y,Physics,Temperature and its measurement,True,pending,,A thermometer column is 25 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 75 mm.,40 °C
-q1vubizb-13ehrml,Physics,Temperature and its measurement,True,pending,,A temperature rises by 38 K. The same rise in degrees Celsius is ___.,38 °C
-q1qyafds-13ghr3w,Physics,Temperature and its measurement,True,calculated,"rule 2387, 345 K",Convert 72 °C to kelvin.,345 K
-q1sszz9-1ly1vgr,Physics,Temperature and its measurement,True,calculated,"rule 2388, 115 °C",Convert 388 K to degrees Celsius.,115 °C
-qdk46pl-ohztdp,Physics,Thermal expansion,True,calculated,"rule 2447, 5 mm",A metal rod of length 10 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,5 mm
-q12lttdd-rkk7ll,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 2.5 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,7.5 × 10⁻⁵ K⁻¹
-qz4imfa-1d5133q,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 2 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,4 × 10⁻⁵ K⁻¹
-q2eeq9e-1srg62k,Physics,Thermal expansion,True,pending,,Gaps are left between railway lines to ___.,allow for expansion in hot weather
-q336ars-42zt82,Physics,Thermal expansion,True,calculated,"rule 2451, 10 mm",A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,10 mm
-qa5j3o2-vnw9t0,Physics,Thermal expansion,True,calculated,"rule 2447, 4.8 mm",A metal rod of length 2 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,4.8 mm
-qxi6nwo-e6mtt8,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 1.2 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,3.6 × 10⁻⁵ K⁻¹
-q1u3656u-1k7r3as,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 2.5 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,5 × 10⁻⁵ K⁻¹
-q1pwqvds-k6gdv8,Physics,Thermal expansion,True,calculated,"rule 2451, 4 mm",A steel rail of length 20 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,4 mm
-q14l9k3l-1ewm62r,Physics,Thermal expansion,True,calculated,"rule 2447, 0.5 mm",A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,0.5 mm
-q610np5-3j3aqh,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 1 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,2 × 10⁻⁵ K⁻¹
-qy9pf3k-1b9e2b6,Physics,Thermal expansion,True,calculated,"rule 2451, 10 mm",A steel rail of length 20 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,10 mm
-qfense6-138k5gk,Physics,Thermal expansion,True,calculated,"rule 2447, 4.8 mm",A metal rod of length 10 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,4.8 mm
-qgl68yo-ntsteq,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 3 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,9 × 10⁻⁵ K⁻¹
-q1y2ysww-1efxmps,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 3 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,6 × 10⁻⁵ K⁻¹
-qkojxyg-3p7j3o,Physics,Thermal expansion,True,calculated,"rule 2451, 4 mm",A steel rail of length 20 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,4 mm
-qrllvzt-pmitm9,Physics,Thermal expansion,True,calculated,"rule 2447, 0.4 mm",A metal rod of length 2 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.4 mm
-qh83lst-1ijsxk5,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 2 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,6 × 10⁻⁵ K⁻¹
-q6gjspc-1mlllec,Physics,Thermal expansion,True,calculated,"rule 2451, 20 mm",A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,20 mm
-qtxaxkg-10gurfc,Physics,Thermal expansion,True,calculated,"rule 2447, 0.2 mm",A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.2 mm
-qnm4w0o-vu84us,Physics,Thermal expansion,True,calculated,"rule 2451, 20 mm",A steel rail of length 20 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,20 mm
-q1gpg1p0-14k03k0,Physics,Thermal expansion,True,calculated,"rule 2447, 6 mm",A metal rod of length 5 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,6 mm
-qljzbdu-1dchb3e,Physics,Thermal expansion,True,calculated,"rule 2447, 3 mm",A metal rod of length 1 m has linear expansivity 3 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,3 mm
-qfox21z-1s2x8cj,Physics,Thermal expansion,True,calculated,"rule 2451, 20 mm",A steel rail of length 100 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,20 mm
-qgpyatv-16elzhj,Physics,Thermal expansion,True,calculated,"rule 2447, 10 mm",A metal rod of length 10 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,10 mm
-q1s2wya4-1gpwww2,Physics,Thermal expansion,True,calculated,"rule 2451, 100 mm",A steel rail of length 100 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,100 mm
-q17a100b-gunqhp,Physics,Thermal expansion,True,calculated,"rule 2447, 5 mm",A metal rod of length 5 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,5 mm
-q1j9vz1n-1fi5hid,Physics,Thermal expansion,True,calculated,"rule 2451, 10 mm",A steel rail of length 100 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,10 mm
-q1e2f3v5-19bjuq9,Physics,Thermal expansion,True,calculated,"rule 2447, 2.5 mm",A metal rod of length 5 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,2.5 mm
-qxvmg9i-1yvgtbe,Physics,Thermal expansion,True,calculated,"rule 2447, 5 mm",A metal rod of length 5 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,5 mm
-qr3sad0-140nnd4,Physics,Thermal expansion,True,calculated,"rule 2451, 5 mm",A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,5 mm
-qqy3wt1-13o3wbj,Physics,Thermal expansion,True,calculated,"rule 2447, 2 mm",A metal rod of length 5 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,2 mm
-q1yhrgbf-15orsm9,Physics,Thermal expansion,True,calculated,"rule 2451, 50 mm",A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,50 mm
-q1ckxiql-3xko8j,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 1 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,3 × 10⁻⁵ K⁻¹
-q1txmfj4-mlc5vu,Physics,Thermal expansion,True,calculated,"rule 2451, 40 mm",A steel rail of length 100 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,40 mm
-qfkcjhj-t5zky9,Physics,Thermal expansion,True,calculated,"rule 2447, 0.8 mm",A metal rod of length 2 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.8 mm
-q82xxds-103hbw2,Physics,Thermal expansion,True,calculated,"rule 2451, 10 mm",A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,10 mm
-qfh714z-1dwhhjt,Physics,Thermal expansion,True,calculated,"rule 2447, 1 mm",A metal rod of length 2 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,1 mm
-qcqr4zm-jw8xau,Physics,Thermal expansion,True,calculated,"rule 2451, 50 mm",A steel rail of length 100 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,50 mm
-q3wbf4a-ek21ym,Physics,Thermal expansion,True,calculated,"rule 2447, 1 mm",A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,1 mm
-qm97vya-1rrehcw,Physics,Thermal expansion,True,calculated,"rule 2447, 0.6 mm",A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,0.6 mm
-q17n9yxa-1j7u6zo,Physics,Thermal expansion,True,calculated,"rule 2447, 3 mm",A metal rod of length 5 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,3 mm
-qqm08rz-1goh3gj,Physics,Thermal expansion,True,calculated,"rule 2451, 20 mm",A steel rail of length 100 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,20 mm
-qclpph-48pnxh,Physics,Thermal expansion,True,calculated,"rule 2447, 12 mm",A metal rod of length 5 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,12 mm
-qzfp16l-hjdhe5,Physics,Thermal expansion,True,pending,,The linear expansivity of a metal is 1.2 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,2.4 × 10⁻⁵ K⁻¹
-q1qq07mv-1lhkp03,Physics,Thermal expansion,True,calculated,"rule 2447, 1.2 mm",A metal rod of length 2 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,1.2 mm
-q5z75ey-1c6noay,Physics,Thermal expansion,True,calculated,"rule 2451, 25 mm",A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,25 mm
-q16lwhft-1v2wc65,Physics,Thermal expansion,True,calculated,"rule 2451, 2 mm",A steel rail of length 20 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,2 mm
-q2jtppp-1bzoqu1,Physics,Thermal expansion,True,calculated,"rule 2447, 2.4 mm",A metal rod of length 5 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,2.4 mm
-q1qzireb-l7k0ad,Physics,Thermal expansion,True,calculated,"rule 2447, 1.2 mm",A metal rod of length 1 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,1.2 mm
-qim4xz-iqnmsn,Physics,Thermal expansion,True,calculated,"rule 2447, 7.5 mm",A metal rod of length 5 m has linear expansivity 3 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,7.5 mm
-q1c6umww-4f3ohw,Physics,Thermal expansion,True,calculated,"rule 2451, 8 mm",A steel rail of length 20 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,8 mm
-qtkqttu-k1dll4,Physics,Thermal expansion,True,calculated,"rule 2447, 2 mm",A metal rod of length 2 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,2 mm
-qg648yi-3351k0,Physics,Thermal expansion,True,calculated,"rule 2447, 6 mm",A metal rod of length 10 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,6 mm
-q11nnpea-3dmma8,Physics,Thermal expansion,True,calculated,"rule 2447, 10 mm",A metal rod of length 10 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,10 mm
-qtqpx6y-dz5agm,Physics,Thermal expansion,True,calculated,"rule 2447, 20 mm",A metal rod of length 10 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,20 mm
-q1uomxe2-1gw6rv2,Physics,Thermal expansion,True,calculated,"rule 2447, 2.4 mm",A metal rod of length 1 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,2.4 mm
-q1fogp7g-1fpsm84,Physics,Thermal expansion,True,calculated,"rule 2447, 1.2 mm",A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,1.2 mm
-q85whnf-si4xrt,Physics,Thermal expansion,True,calculated,"rule 2447, 2.4 mm",A metal rod of length 2 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,2.4 mm
-qg9m6d6-369hw2,Physics,Thermal expansion,True,calculated,"rule 2447, 0.24 mm",A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.24 mm
+q61hfez-k22kbz,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 40 °C to kelvin.,313 K
+q6z5xcj-1h8byf9,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 386 K to degrees Celsius.,113 °C
+q1rromlr-1jkmq2d,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 5 °C to degrees Fahrenheit.,41 °F
+q1l3qn4f-mpaj89,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 47 K. The same rise in degrees Celsius is ___.,47 °C
+qa3808t-1m96a03,Physics,Temperature and its measurement,True,physics desk review,P14-O04.1,Which thermometer is best suited to measuring the temperature of a furnace?,optical pyrometer
+q1vflvmm-9cgmiy,Physics,Temperature and its measurement,True,physics desk review,P14-O01.1,The thermometric property of a mercury-in-glass thermometer is ___.,the length of the mercury column
+q1ikg3lx-1i372nr,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 39 °C to kelvin.,312 K
+qe86x23-1snqqut,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 302 K to degrees Celsius.,29 °C
+q1n73rhz-1p1iilt,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 40 °C to degrees Fahrenheit.,104 °F
+qfjoozy-1dj0xgm,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 20 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 33 mm.,10 °C
+q9vjsbz-glt95,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 29 K. The same rise in degrees Celsius is ___.,29 °C
+q69fu8d-woa9pl,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 60 °C to kelvin.,333 K
+q1mmuklx-17r7trb,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 259 K to degrees Celsius.,−14 °C
+q4nnr0c-9ax6ys,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 50 °C to degrees Fahrenheit.,122 °F
+qyql88u-1so4oi0,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 25 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 76 mm.,60 °C
+qexjvsh-cshnzt,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 34 K. The same rise in degrees Celsius is ___.,34 °C
+q102g049-1u4gi51,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 84 °C to kelvin.,357 K
+q6k4t37-1hfnbkf,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 256 K to degrees Celsius.,−17 °C
+q8zo93g-snhxis,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 25 °C to degrees Fahrenheit.,77 °F
+qtj4851-1s871xh,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 20 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 46 mm.,20 °C
+q1wyy956-134fmm4,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 51 K. The same rise in degrees Celsius is ___.,51 °C
+qlfg0g8-94j87m,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 49 °C to kelvin.,322 K
+q1oqn73z-ecqwpf,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 319 K to degrees Celsius.,46 °C
+qnd8sqv-g96ebr,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 45 °C to degrees Fahrenheit.,113 °F
+q4xvrhv-omtv2j,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 20 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 92 mm.,80 °C
+qkqcw4s-qncq6s,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 46 K. The same rise in degrees Celsius is ___.,46 °C
+q1qnb1s7-czv1yp,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 87 °C to kelvin.,360 K
+qno4mbm-1kesz8y,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 325 K to degrees Celsius.,52 °C
+q12mvi4y-r4dlqw,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 65 °C to degrees Fahrenheit.,149 °F
+q106ell1-5vth51,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 10 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 24 mm.,10 °C
+q1krnysq-11y9hwg,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 15 K. The same rise in degrees Celsius is ___.,15 °C
+q1fjf8j9-coaso1,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 21 °C to kelvin.,294 K
+q4y3n46-18lup2k,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 299 K to degrees Celsius.,26 °C
+q138ah3p-z043ez,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 70 °C to degrees Fahrenheit.,158 °F
+q16kl1lp-1f9wuip,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 20 mm at the ice point and 120 mm at the steam point. Find the temperature when the column is 30 mm.,10 °C
+q1p1p2wq-sp05t4,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 19 °C to kelvin.,292 K
+q195wgry-vpnpty,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 281 K to degrees Celsius.,8 °C
+q1jgkhan-12o69l7,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 25 mm at the ice point and 125 mm at the steam point. Find the temperature when the column is 55 mm.,30 °C
+q21fkk4-1qx5th2,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 44 K. The same rise in degrees Celsius is ___.,44 °C
+q1tx3i5i-1st04mk,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 34 °C to kelvin.,307 K
+q4vwhps-17kdyvu,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 339 K to degrees Celsius.,66 °C
+q1t27dpp-192jepb,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 20 mm at the ice point and 200 mm at the steam point. Find the temperature when the column is 128 mm.,60 °C
+qm10r3l-1e0wurz,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 50 K. The same rise in degrees Celsius is ___.,50 °C
+q1l6er3x-14p63dl,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 83 °C to kelvin.,356 K
+qu3hpu8-rvmxxu,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 317 K to degrees Celsius.,44 °C
+q9s2yrv-xmcbeh,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 20 °C to degrees Fahrenheit.,68 °F
+q1grm7gk-mn5vxg,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 20 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 83 mm.,70 °C
+qnypatt-1b8vcf,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 59 K. The same rise in degrees Celsius is ___.,59 °C
+q13q6vg6-awa6rm,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 5 °C to kelvin.,278 K
+qiszj2u-mxhu3c,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 366 K to degrees Celsius.,93 °C
+q1gyp7r7-1r758xb,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 85 °C to degrees Fahrenheit.,185 °F
+q1qru503-1x1ixmv,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 10 mm at the ice point and 110 mm at the steam point. Find the temperature when the column is 60 mm.,50 °C
+q1ile8mm-r4ublu,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 5 K. The same rise in degrees Celsius is ___.,5 °C
+qserndf-1ted4n5,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 36 °C to kelvin.,309 K
+qmv3ee5-12ebu6z,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 270 K to degrees Celsius.,−3 °C
+q15yf7mo-7dbm9o,Physics,Temperature and its measurement,True,calculated,P14-O05.2,Convert 10 °C to degrees Fahrenheit.,50 °F
+q1dqisd4-1dwe03y,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer column is 25 mm at the ice point and 150 mm at the steam point. Find the temperature when the column is 75 mm.,40 °C
+q1vubizb-13ehrml,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rises by 38 K. The same rise in degrees Celsius is ___.,38 °C
+q1qyafds-13ghr3w,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 72 °C to kelvin.,345 K
+q1sszz9-1ly1vgr,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 388 K to degrees Celsius.,115 °C
+qdk46pl-ohztdp,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 10 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,5 mm
+q12lttdd-rkk7ll,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 2.5 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,7.5 × 10⁻⁵ K⁻¹
+qz4imfa-1d5133q,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 2 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,4 × 10⁻⁵ K⁻¹
+q2eeq9e-1srg62k,Physics,Thermal expansion,True,physics desk review,P15-O02.1,Gaps are left between railway lines to ___.,allow for expansion in hot weather
+q336ars-42zt82,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,10 mm
+qa5j3o2-vnw9t0,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,4.8 mm
+qxi6nwo-e6mtt8,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 1.2 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,3.6 × 10⁻⁵ K⁻¹
+q1u3656u-1k7r3as,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 2.5 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,5 × 10⁻⁵ K⁻¹
+q1pwqvds-k6gdv8,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 20 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,4 mm
+q14l9k3l-1ewm62r,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,0.5 mm
+q610np5-3j3aqh,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 1 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,2 × 10⁻⁵ K⁻¹
+qy9pf3k-1b9e2b6,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 20 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,10 mm
+qfense6-138k5gk,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 10 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,4.8 mm
+qgl68yo-ntsteq,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 3 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,9 × 10⁻⁵ K⁻¹
+q1y2ysww-1efxmps,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 3 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,6 × 10⁻⁵ K⁻¹
+qkojxyg-3p7j3o,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 20 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,4 mm
+qrllvzt-pmitm9,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.4 mm
+qh83lst-1ijsxk5,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 2 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,6 × 10⁻⁵ K⁻¹
+q6gjspc-1mlllec,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,20 mm
+qtxaxkg-10gurfc,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.2 mm
+qnm4w0o-vu84us,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 20 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,20 mm
+q1gpg1p0-14k03k0,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,6 mm
+qljzbdu-1dchb3e,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 3 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,3 mm
+qfox21z-1s2x8cj,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 100 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,20 mm
+qgpyatv-16elzhj,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 10 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,10 mm
+q1s2wya4-1gpwww2,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 100 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,100 mm
+q17a100b-gunqhp,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,5 mm
+q1j9vz1n-1fi5hid,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 100 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,10 mm
+q1e2f3v5-19bjuq9,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,2.5 mm
+qxvmg9i-1yvgtbe,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,5 mm
+qr3sad0-140nnd4,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,5 mm
+qqy3wt1-13o3wbj,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,2 mm
+q1yhrgbf-15orsm9,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,50 mm
+q1ckxiql-3xko8j,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 1 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.,3 × 10⁻⁵ K⁻¹
+q1txmfj4-mlc5vu,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 100 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,40 mm
+qfkcjhj-t5zky9,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.8 mm
+q82xxds-103hbw2,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,10 mm
+qfh714z-1dwhhjt,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,1 mm
+qcqr4zm-jw8xau,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 100 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,50 mm
+q3wbf4a-ek21ym,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,1 mm
+qm97vya-1rrehcw,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,0.6 mm
+q17n9yxa-1j7u6zo,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,3 mm
+qqm08rz-1goh3gj,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 100 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,20 mm
+qclpph-48pnxh,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,12 mm
+qzfp16l-hjdhe5,Physics,Thermal expansion,True,calculated,P15-O03.1,The linear expansivity of a metal is 1.2 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.,2.4 × 10⁻⁵ K⁻¹
+q1qq07mv-1lhkp03,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,1.2 mm
+q5z75ey-1c6noay,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.,25 mm
+q16lwhft-1v2wc65,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 20 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 10 K. Find the expansion in mm.,2 mm
+q2jtppp-1bzoqu1,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,2.4 mm
+q1qzireb-l7k0ad,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,1.2 mm
+qim4xz-iqnmsn,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 5 m has linear expansivity 3 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,7.5 mm
+q1c6umww-4f3ohw,Physics,Thermal expansion,True,calculated,P15-O01.1,A steel rail of length 20 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.,8 mm
+qtkqttu-k1dll4,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,2 mm
+qg648yi-3351k0,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 10 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,6 mm
+q11nnpea-3dmma8,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 10 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,10 mm
+qtqpx6y-dz5agm,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 10 m has linear expansivity 2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,20 mm
+q1uomxe2-1gw6rv2,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,2.4 mm
+q1fogp7g-1fpsm84,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.,1.2 mm
+q85whnf-si4xrt,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 2 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 50 °C.,2.4 mm
+qg9m6d6-369hw2,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1 m has linear expansivity 1.2 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.,0.24 mm
 qttthn8-sgxxjm,Physics,Gas laws,True,calculated,"rule 2507, 6 atm",A gas at 400 K and 4 atm is heated at constant volume to 600 K. Find the new pressure.,6 atm
 q4pync6-szuwtk,Physics,Gas laws,True,pending,,How many litres does 3 mol of an ideal gas occupy at s.t.p.? (molar volume = 22.4 dm³),67.2 dm³
 qu5sidt-1myirjb,Physics,Gas laws,True,calculated,"rule 2509, 4 atm","A gas has P₁ = 2 atm, V₁ = 4 L and T₁ = 300 K. Find P₂ when V₂ = 4 L and T₂ = 600 K.",4 atm
@@ -4386,44 +4386,44 @@ q1yjl3yt-19bycn1,Chemistry,"Acids, bases and salts",True,pending,,Calculate the 
 q2jg72k-o8ss0w,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻² mol/dm³ solution of NaOH.,12
 q1wqueo0-1e0wos4,Chemistry,"Acids, bases and salts",True,pending,,25 cm³ of 0.1 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.13 mol/dm³
 q7i1zyd-1drffbf,Chemistry,"Acids, bases and salts",True,pending,,What volume of 0.05 mol/dm³ H₂SO₄ neutralises 20 cm³ of 0.1 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),20 cm³
-qyvk1k7-din6o5,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Mn in KMnO₄ is ___.,+7
-q13ut119-b5ayyn,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Cr in K₂Cr₂O₇ is ___.,+6
-qhzsa3o-3l6fkq,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of S in H₂SO₄ is ___.,+6
-qybuj9-1hur34f,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of N in NH₃ is ___.,−3
-qeoth1q-3ul2qs,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of N in HNO₃ is ___.,+5
-q17bbrmz-megtmx,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of S in SO₂ is ___.,+4
-q1rg736l-1gayyr1,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Fe in Fe₂O₃ is ___.,+3
-q1bphfys-5cvumu,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Mn in MnO₂ is ___.,+4
-qohdlpx-1wm2t1d,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Cl in NaClO is ___.,+1
-q6dlhgw-ysoyr4,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of O in H₂O₂ is ___.,−1
-qplhh8z-1ubwo4b,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Cl in KClO₃ is ___.,+5
-qgshmlh-1q6vlvv,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of N in NO₂ is ___.,+4
-q19tngz4-jnbhby,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of S in Na₂S₂O₃ is ___.,+2
-qwx8j1a-17hxn4o,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Cl in HClO₄ is ___.,+7
-qzv9mx8-oc642a,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of N in NH₄⁺ is ___.,−3
-qht2zmy-6oibni,Chemistry,Oxidation and reduction,True,pending,,The oxidation number of Cr in CrO₄²⁻ is ___.,+6
-quyhu2w-1ubygam,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of FeCl₂ is ___.,iron(II) chloride
-q1bl5n15-1flf5jz,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of FeCl₃ is ___.,iron(III) chloride
-qwbjmpg-xgbvqg,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of CuO is ___.,copper(II) oxide
-q8a84lt-uud81v,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of Cu₂O is ___.,copper(I) oxide
-q10qm6ff-25fvpj,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of PbO₂ is ___.,lead(IV) oxide
-qu7xqio-1nncr2c,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of SnCl₂ is ___.,tin(II) chloride
-q1jxh1ax-1517q5t,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of Fe₂O₃ is ___.,iron(III) oxide
-qwdz1il-vhc9ql,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of KMnO₄ is ___.,potassium tetraoxomanganate(VII)
-q1af2876-z3ex5s,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of Na₂CO₃ is ___.,sodium trioxocarbonate(IV)
-q13wu1o6-1jyonik,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of KNO₃ is ___.,potassium trioxonitrate(V)
-q16im9lh-1xcqdxd,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of Na₂SO₃ is ___.,sodium trioxosulphate(IV)
-q10qlzc-mxjz0m,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of KClO₃ is ___.,potassium chlorate(V)
-q111rrdj-1ct6io9,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of NaNO₂ is ___.,sodium dioxonitrate(III)
-q1negye5-xcga6v,Chemistry,Oxidation and reduction,True,pending,,The IUPAC name of K₂Cr₂O₇ is ___.,potassium heptaoxodichromate(VI)
-q1vndz25-1jpd4rl,Chemistry,Oxidation and reduction,True,pending,,"In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is ___.",Cu²⁺
-q1tsiwwq-cnywlg,Chemistry,Oxidation and reduction,True,pending,,"In the reaction 2Fe³⁺ + Sn²⁺ → 2Fe²⁺ + Sn⁴⁺, the reducing agent is ___.",Sn²⁺
-q1nnstzc-1airyoq,Chemistry,Oxidation and reduction,True,pending,,Oxidation is defined as ___.,loss of electrons
-q3oi97u-x70hxe,Chemistry,Oxidation and reduction,True,pending,,Reduction is ___.,gain of electrons or decrease in oxidation number
-qls4hli-1t4t1hu,Chemistry,Oxidation and reduction,True,pending,,Acidified potassium tetraoxomanganate(VII) is decolourised by ___.,a reducing agent such as iron(II) sulphate
-qunxli4-i83n8w,Chemistry,Oxidation and reduction,True,pending,,Hydrogen peroxide acts as an oxidising agent when it ___.,oxidises iron(II) to iron(III)
-q3xti9h-1v906zl,Chemistry,Oxidation and reduction,True,pending,,Which of the following is an oxidation process?,Fe²⁺ → Fe³⁺ + e⁻
-q1tcouzm-1fq78lc,Chemistry,Oxidation and reduction,True,pending,,Which reagent turns from orange to green when it oxidises a substance?,acidified potassium dichromate(VI)
+qyvk1k7-din6o5,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Mn in KMnO₄ is ___.,+7
+q13ut119-b5ayyn,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Cr in K₂Cr₂O₇ is ___.,+6
+qhzsa3o-3l6fkq,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of S in H₂SO₄ is ___.,+6
+qybuj9-1hur34f,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of N in NH₃ is ___.,−3
+qeoth1q-3ul2qs,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of N in HNO₃ is ___.,+5
+q17bbrmz-megtmx,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of S in SO₂ is ___.,+4
+q1rg736l-1gayyr1,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Fe in Fe₂O₃ is ___.,+3
+q1bphfys-5cvumu,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Mn in MnO₂ is ___.,+4
+qohdlpx-1wm2t1d,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Cl in NaClO is ___.,+1
+q6dlhgw-ysoyr4,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of O in H₂O₂ is ___.,−1
+qplhh8z-1ubwo4b,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Cl in KClO₃ is ___.,+5
+qgshmlh-1q6vlvv,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of N in NO₂ is ___.,+4
+q19tngz4-jnbhby,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,What is the mean oxidation number of the two S atoms in Na₂S₂O₃?,+2
+qwx8j1a-17hxn4o,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Cl in HClO₄ is ___.,+7
+qzv9mx8-oc642a,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of N in NH₄⁺ is ___.,−3
+qht2zmy-6oibni,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Cr in CrO₄²⁻ is ___.,+6
+quyhu2w-1ubygam,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of FeCl₂ is ___.,iron(II) chloride
+q1bl5n15-1flf5jz,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of FeCl₃ is ___.,iron(III) chloride
+qwbjmpg-xgbvqg,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of CuO is ___.,copper(II) oxide
+q8a84lt-uud81v,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of Cu₂O is ___.,copper(I) oxide
+q10qm6ff-25fvpj,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of PbO₂ is ___.,lead(IV) oxide
+qu7xqio-1nncr2c,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of SnCl₂ is ___.,tin(II) chloride
+q1jxh1ax-1517q5t,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of Fe₂O₃ is ___.,iron(III) oxide
+qwdz1il-vhc9ql,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of KMnO₄ is ___.,potassium tetraoxomanganate(VII)
+q1af2876-z3ex5s,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of Na₂CO₃ is ___.,sodium trioxocarbonate(IV)
+q13wu1o6-1jyonik,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of KNO₃ is ___.,potassium trioxonitrate(V)
+q16im9lh-1xcqdxd,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of Na₂SO₃ is ___.,sodium trioxosulphate(IV)
+q10qlzc-mxjz0m,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of KClO₃ is ___.,potassium chlorate(V)
+q111rrdj-1ct6io9,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of NaNO₂ is ___.,sodium dioxonitrate(III)
+q1negye5-xcga6v,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O08.1,The oxidation-state name used in this exercise of K₂Cr₂O₇ is ___.,potassium heptaoxodichromate(VI)
+q1vndz25-1jpd4rl,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,"In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is ___.",Cu²⁺
+q1tsiwwq-cnywlg,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,"In the reaction 2Fe³⁺ + Sn²⁺ → 2Fe²⁺ + Sn⁴⁺, the reducing agent is ___.",Sn²⁺
+q1nnstzc-1airyoq,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O01.1,Oxidation is defined as ___.,loss of electrons
+q3oi97u-x70hxe,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O01.1,Reduction is ___.,gain of electrons or decrease in oxidation number
+qls4hli-1t4t1hu,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O09.1,Acidified potassium tetraoxomanganate(VII) is decolourised by ___.,a reducing agent such as iron(II) sulphate
+qunxli4-i83n8w,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O09.1,In which reaction does hydrogen peroxide act solely as an oxidising agent rather than disproportionating?,oxidises iron(II) to iron(III)
+q3xti9h-1v906zl,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O02.1,Which of the following is an oxidation process?,Fe²⁺ → Fe³⁺ + e⁻
+q1tcouzm-1fq78lc,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O09.1,Which reagent turns from orange to green when it oxidises a substance?,acidified potassium dichromate(VI)
 qd1loc9-hwn325,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Calculate the mass of Cu deposited when a current of 3 A flows for 1930 s through a solution of its ions. (Cu = 64; 1 F = 96,500 C; charge on the ion = 2+)",1.92 g
 qxx1a0r-1tzxbmb,Chemistry,Electrolysis and electrochemical cells,True,pending,,"What volume of hydrogen at s.t.p. is liberated at the cathode when 5 A flows for 1930 s through dilute H₂SO₄? (1 F = 96,500 C; molar volume = 22.4 dm³)",1.12 dm³
 q1o3acng-1cdoere,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Given E° (Al³⁺/Al) = −1.66 V and E° (Mg²⁺/Mg) = −2.37 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",0.71 V
@@ -5767,15 +5767,15 @@ q1cm02w9-q64i0p,Mathematics,Variation,True,calculated,M06-O01.2,y varies as x³ 
 qdh6muk-1e11ahm,Mathematics,Variation,True,calculated,M06-O01.4,"y varies directly as x² and inversely as z. If y=12 when x=2,z=2, find y when x=3,z=3.",18
 q1a7qrpq-1j7dehm,Mathematics,Variation,True,calculated,M06-O01.5,"y=a+bx². If y=7 when x=1 and y=16 when x=2, find y when x=3.",31
 q1kheuq-n3rcbu,Mathematics,Variation,True,calculated,M06-O02.2,"If y varies as x² and x decreases by 10%, what is the percentage change in y?",19% decrease
-q1vwzu5o-1h0nubi,Mathematics,Inequalities,True,pending,,Solve 5 − 2x > 1.,x < 2
-qdgth91-8zxkjf,Mathematics,Inequalities,True,pending,,Solve x² − 4 > 0.,x < −2 or x > 2
-q1bn2h9r-1uitxix,Mathematics,Inequalities,True,pending,,Solve 3(2x−1)≤9.,x≤2
-q662xrt-nmu5qh,Mathematics,Inequalities,True,pending,,Solve 2−5x>17.,x<−3
-qf11jbi-w7dbi4,Mathematics,Inequalities,True,pending,,Solve 2x²−5x−3>0.,x<−1/2 or x>3
-qerax4y-1slidzs,Mathematics,Inequalities,True,pending,,"For y≥2x−1, which boundary line should be drawn?",A solid line y=2x−1
-q1398dac-riw7sa,Mathematics,Inequalities,True,pending,,The boundaries y=2x−1 and y=−x+5 intersect at which point?,"(2,3)"
-q1x98c7o-5rdvq,Mathematics,Inequalities,True,pending,,Which point satisfies both y≥2x−1 and y<−x+5?,"(0,0)"
-qn0txr0-1omzwqq,Mathematics,Inequalities,True,pending,,"For y<−x+5, which point is on the boundary and therefore not part of the solution?","(0,5)"
+q1vwzu5o-1h0nubi,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 5 − 2x > 1.,x < 2
+qdgth91-8zxkjf,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve x² − 4 > 0.,x < −2 or x > 2
+q1bn2h9r-1uitxix,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 3(2x−1)≤9.,x≤2
+q662xrt-nmu5qh,Mathematics,Inequalities,True,calculated,M07-O01.1,Solve 2−5x>17.,x<−3
+qf11jbi-w7dbi4,Mathematics,Inequalities,True,calculated,M07-O01.3,Solve 2x²−5x−3>0.,x<−1/2 or x>3
+qerax4y-1slidzs,Mathematics,Inequalities,True,mathematics desk review,M07-O02.1,"For y≥2x−1, which boundary line should be drawn?",A solid line y=2x−1
+q1398dac-riw7sa,Mathematics,Inequalities,True,calculated,M07-O02.2,The boundaries y=2x−1 and y=−x+5 intersect at which point?,"(2,3)"
+q1x98c7o-5rdvq,Mathematics,Inequalities,True,calculated,M07-O02.2,Which point satisfies both y≥2x−1 and y<−x+5?,"(0,0)"
+qn0txr0-1omzwqq,Mathematics,Inequalities,True,calculated,M07-O02.2,"For y<−x+5, which point is on the boundary and therefore not part of the solution?","(0,5)"
 q1mcef3z-orohft,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O01.1,"Find the 10th term of 2, 5, 8, …",29
 q1psri3e-187xdty,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O03.1,Find the sum to infinity of 9 + 3 + 1 + …,13.5
 q1sgtu31-aznfup,Mathematics,Progression (A.P. and G.P.),True,calculated,M08-O01.4,The 4th term of a G.P. is 24 and the common ratio is 2. The first term is ___.,3
@@ -6005,18 +6005,18 @@ q1cf7v59-19sr50v,Physics,Liquids at rest,True,physics desk review,P13-O02.2,Upth
 q1ju1t1q-j5glri,Physics,Liquids at rest,True,calculated,P13-O02.2,"A body displaces 0.02 m³ of water. Taking water density as 1,000 kg/m³ and g=10 m/s², the upthrust is ___.",200 N
 q11o76zy-19eiz7u,Physics,Liquids at rest,True,calculated,P13-O02.2,"A cube of side 0.1 m is fully immersed in water. Taking ρ=1000 kg/m³ and g=10 m/s², the upthrust is ___.",10 N
 qxgkho7-ntcc99,Physics,Liquids at rest,True,calculated,P13-O03.1,A body floats in water with 60% of its volume submerged. Its average density is ___.,600 kg/m³
-qyvvrze-tgqmck,Physics,Temperature and its measurement,True,pending,,27 °C in kelvin is ___.,300 K
-q4uk8p9-rkhys3,Physics,Temperature and its measurement,True,pending,,Which thermometer measures a furnace temperature?,optical pyrometer
-qbcl41b-1pzbb25,Physics,Temperature and its measurement,True,pending,,Convert 27°C to kelvin.,300 K
-q1ucxg94-1vxvmwi,Physics,Temperature and its measurement,True,pending,,A thermometer reads 20 mm at 0°C and 120 mm at 100°C. A reading of 65 mm corresponds to ___.,45°C
-qa8ry1z-cex1rn,Physics,Temperature and its measurement,True,pending,,A temperature rise of 25°C is equivalent to a rise of ___.,25 K
-qagefa3-13bgssp,Physics,Thermal expansion,True,pending,,The cubic expansivity of a solid is about ___ times its linear expansivity.,3
-q7yjhj7-1nnlurr,Physics,Thermal expansion,True,pending,,Water has its greatest density at ___.,4 °C
-q1qxl9ia-imgr58,Physics,Thermal expansion,True,pending,,A 2 m rod has linear expansivity 2×10⁻⁵ K⁻¹. Find its extension for a 50 K rise.,0.002 m
-q6nahcu-lf92l0,Physics,Thermal expansion,True,pending,,A metal rod of length 1.5 m and expansivity 2×10⁻⁵ K⁻¹ is heated by 40 K. Its increase in length is ___.,1.2 mm
-qac1ldh-rb3zar,Physics,Thermal expansion,True,pending,,A brass rod expands by 0.2 mm when heated through 50 K. Its expansion for 100 K (same conditions) is ___.,0.4 mm
-qzvz67s-vzal7c,Physics,Thermal expansion,True,pending,,A 1.5 m rod has linear expansivity 2.0 × 10⁻⁵ K⁻¹. Its temperature rises by 40 K. Find its increase in length.,1.2 mm
-qdm5d1f-1rwpn13,Physics,Thermal expansion,True,pending,,"A metal plate has a circular hole. When heated uniformly, the hole's diameter",increases
+qyvvrze-tgqmck,Physics,Temperature and its measurement,True,calculated,P14-O05.1,27 °C in kelvin is ___.,300 K
+q4uk8p9-rkhys3,Physics,Temperature and its measurement,True,physics desk review,P14-O04.1,Which thermometer measures a furnace temperature?,optical pyrometer
+qbcl41b-1pzbb25,Physics,Temperature and its measurement,True,calculated,P14-O05.1,Convert 27°C to kelvin.,300 K
+q1ucxg94-1vxvmwi,Physics,Temperature and its measurement,True,calculated,P14-O02.1,A thermometer reads 20 mm at 0°C and 120 mm at 100°C. A reading of 65 mm corresponds to ___.,45°C
+qa8ry1z-cex1rn,Physics,Temperature and its measurement,True,calculated,P14-O03.1,A temperature rise of 25°C is equivalent to a rise of ___.,25 K
+qagefa3-13bgssp,Physics,Thermal expansion,True,calculated,P15-O03.1,The cubic expansivity of a solid is about ___ times its linear expansivity.,3
+q7yjhj7-1nnlurr,Physics,Thermal expansion,True,physics desk review,P15-O05.1,Water has its greatest density at ___.,4 °C
+q1qxl9ia-imgr58,Physics,Thermal expansion,True,calculated,P15-O01.1,A 2 m rod has linear expansivity 2×10⁻⁵ K⁻¹. Find its extension for a 50 K rise.,0.002 m
+q6nahcu-lf92l0,Physics,Thermal expansion,True,calculated,P15-O01.1,A metal rod of length 1.5 m and expansivity 2×10⁻⁵ K⁻¹ is heated by 40 K. Its increase in length is ___.,1.2 mm
+qac1ldh-rb3zar,Physics,Thermal expansion,True,calculated,P15-O01.1,A brass rod expands by 0.2 mm when heated through 50 K. Its expansion for 100 K (same conditions) is ___.,0.4 mm
+qzvz67s-vzal7c,Physics,Thermal expansion,True,calculated,P15-O01.1,A 1.5 m rod has linear expansivity 2.0 × 10⁻⁵ K⁻¹. Its temperature rises by 40 K. Find its increase in length.,1.2 mm
+qdm5d1f-1rwpn13,Physics,Thermal expansion,True,physics desk review,P15-O02.1,"A metal plate has a circular hole. When heated uniformly, the hole's diameter",increases
 q1y2v20x-xkmjkh,Physics,Gas laws,True,pending,,A gas at 2 atm is compressed isothermally from 600 cm³ to 300 cm³. The new pressure is ___.,4 atm
 qs4zipu-1k3t3p6,Physics,Gas laws,True,pending,,"At constant volume, a gas at 300 K and 1 atm is heated to 600 K. The pressure is ___.",2 atm
 qcxie8x-1rcxi8h,Physics,Gas laws,True,pending,,A gas at 100 kPa occupies 2 L at constant temperature. What pressure will it exert at 1 L?,200 kPa
@@ -6334,12 +6334,12 @@ qr4eno-1g6qsjw,Chemistry,"Acids, bases and salts",True,pending,,Which salt is fo
 q1wd5m5r-urt1x5,Chemistry,"Acids, bases and salts",True,pending,,"In the reaction H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, the mole ratio acid:base is ___.",1:2
 qalan82-1rwrea6,Chemistry,"Acids, bases and salts",True,pending,,"What is the pH of a 1.0 × 10⁻³ mol dm⁻³ strong monoprotic acid, assuming complete dissociation?",3
 q3o8ikw-u2fnmu,Chemistry,"Acids, bases and salts",True,pending,,Which salt solution is expected to be acidic due to hydrolysis?,Ammonium chloride
-q1c1ubo7-ifyru1,Chemistry,Oxidation and reduction,True,pending,,Reduction is the ___.,gain of electrons
-q1vmt9ss-14yldwg,Chemistry,Oxidation and reduction,True,pending,,"In Fe²⁺ → Fe³⁺ + e⁻, iron is ___.",oxidised
-q67uvqa-ho2ohc,Chemistry,Oxidation and reduction,True,pending,,An oxidising agent is a substance that ___.,accepts electrons and is reduced
-q84gj3m-1cec9be,Chemistry,Oxidation and reduction,True,pending,,"In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which species is reduced?",Cu²⁺
-q15fc8g1-1y4cwfx,Chemistry,Oxidation and reduction,True,pending,,What is the oxidation number of sulfur in H₂SO₄?,+6
-q1jt66hl-1bh14x3,Chemistry,Oxidation and reduction,True,pending,,"In a redox reaction, the reducing agent is the species that:",donates electrons and is oxidised
+q1c1ubo7-ifyru1,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O01.1,Reduction is the ___.,gain of electrons
+q1vmt9ss-14yldwg,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O02.1,"In Fe²⁺ → Fe³⁺ + e⁻, iron is ___.",oxidised
+q67uvqa-ho2ohc,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,An oxidising agent is a substance that ___.,accepts electrons and is reduced
+q84gj3m-1cec9be,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O06.1,"In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which species is reduced?",Cu²⁺
+q15fc8g1-1y4cwfx,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,What is the oxidation number of sulfur in H₂SO₄?,+6
+q1jt66hl-1bh14x3,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,"In a redox reaction, the reducing agent is the species that:",donates electrons and is oxidised
 q1ds77p4-1xpnv3o,Chemistry,Electrolysis and electrochemical cells,True,pending,,Oxidation takes place at the ___ during electrolysis.,anode
 q1knjdsz-13xvf27,Chemistry,Electrolysis and electrochemical cells,True,pending,,Calculate the charge passed by a 2 A current in 5 minutes.,600 C
 qdr16t5-1a2dobh,Chemistry,Electrolysis and electrochemical cells,True,pending,,"In molten lead(II) bromide, the cathode product is ___.",lead
@@ -6686,6 +6686,25 @@ q1hoh179-xaafb,Chemistry,Rates of chemical reaction,True,"new, author checked",C
 q9ke2bw-ocmgue,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O03.1,"An iodine clock reaches the same colour endpoint in 40 s and then 16 s after concentration is changed. With all other conditions matched, estimate the second rate divided by the first.",2.5
 q13pnvd5-3t39pf,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O05.1,"Adding MnO₂ to a sample of hydrogen peroxide causes faster oxygen evolution. For equal initial amounts of peroxide fully decomposed, which statement is correct?",The same final yield is reached sooner.
 q5ew2hy-17225v2,Chemistry,Rates of chemical reaction,True,"new, author checked",C13-O09.1,Two particles collide with energy above the activation barrier but do not react. What can explain this?,Their orientation was unsuitable.
+q1nhk2xd-15e4ltz,Mathematics,Inequalities,True,"new, author checked",M07-O02.3,"A number line has an open circle at −2, a filled circle at 4 and only the segment between them shaded. Which inequality is shown?",−2 < x ≤ 4
+qp6o4rd-7yzeg9,Mathematics,Inequalities,True,"new, author checked",M07-O01.3,Solve (x − 3)² ≤ 0 for real x.,x = 3
+qgev0v0-1nlnwd8,Mathematics,Inequalities,True,"new, author checked",M07-O02.2,A shaded region is below y = 4 and above or on y = x. The top edge is dashed. Which point belongs to it?,"(2, 2)"
+q10l3fe2-1c0ckyo,Mathematics,Inequalities,True,"new, author checked",M07-O01.2,"A bus costs ₦500 to hire plus ₦80 per passenger. What is the largest number of passengers for a budget of ₦1,750?",15
+qie7z2k-40aj70,Physics,Temperature and its measurement,True,"new, author checked",P14-O01.1,Which pair correctly links a thermometer to its measured property?,Thermocouple and electromotive force
+qhoyrcq-dqh0wg,Physics,Temperature and its measurement,True,"new, author checked",P14-O02.1,A linear thermometer reads −8 at the ice point and 112 at the steam point under standard pressure. What Celsius temperature corresponds to 52?,50°C
+q1qtnke9-xa2gkd,Physics,Temperature and its measurement,True,"new, author checked",P14-O04.1,Which instrument is most suitable for following rapid temperature changes in a small gas jet by contact?,Fine junction thermocouple
+qhckvix-1a6d4lf,Physics,Temperature and its measurement,True,"new, author checked",P14-O05.2,A temperature reading is 68°F. What is the approximate absolute temperature?,293 K
+q107h7zg-1qruk3s,Physics,Thermal expansion,True,"new, author checked",P15-O01.2,A 2 m² sheet has linear expansivity 1.5 × 10⁻⁵ K⁻¹. Find its approximate increase in area for a 40 K rise.,0.0024 m²
+q1bkymiw-cmweeo,Physics,Thermal expansion,True,"new, author checked",P15-O04.1,A liquid has apparent expansivity 7.0 × 10⁻⁴ K⁻¹ in glass of volume expansivity 3.0 × 10⁻⁵ K⁻¹. Estimate its real expansivity.,7.3 × 10⁻⁴ K⁻¹
+q1qty7pa-ymq5ho,Physics,Thermal expansion,True,"new, author checked",P15-O04.2,A vessel full of 250 cm³ of liquid overflows by 5 cm³ on warming through 40 K. Estimate the apparent volume expansivity.,5 × 10⁻⁴ K⁻¹
+q11oi0wy-he63v4,Physics,Thermal expansion,True,"new, author checked",P15-O05.1,A fixed mass of fresh water warms from 0°C to 4°C under normal pressure. Which change occurs?,Volume falls and density rises.
+q19xnwbn-17ggt77,Physics,Thermal expansion,True,"new, author checked",P15-O02.1,A straight brass–steel strip is heated uniformly. Brass has the higher expansivity. Where is the brass after bending?,On the longer outer arc
+qcvnsc0-sk3wne,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O01.2,"In CuO + H₂ → Cu + H₂O, which statement is correct?",CuO loses oxygen and is reduced.
+q1541otu-1vdz1pw,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O03.1,"For MnO₄⁻ + Fe²⁺ + H⁺ → Mn²⁺ + Fe³⁺ + H₂O in acid, what are the coefficients of Fe²⁺ and H⁺ per MnO₄⁻?",5 and 8
+q48p3o1-b4imy7,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O05.1,How many moles of electrons are transferred when 2 mol Al react completely according to 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu?,6
+qozw9ew-c9zk5k,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O09.1,An aqueous reagent turns iodide into iodine. A fresh sample turns moist blue litmus red. Which observation establishes oxidising ability?,The formation of iodine
+qzu3oq2-4p1tmc,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O02.1,Which reaction involves no change in oxidation number?,HCl + NaOH → NaCl + H₂O
+qlarnb5-hv72mj,Chemistry,Oxidation and reduction,True,"new, author checked",C10-O06.1,"In 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂, which species is oxidised?",I⁻
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,pending,,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,pending,,Evaluate: 5 − (−4).,9

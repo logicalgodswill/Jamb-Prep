@@ -609,5 +609,76 @@
   "C13-O11": [
     "09+10:read activation energy from an energy profile",
     "09+10:infer activation energy from an Arrhenius slope"
+  ],
+  "M07-O01": [
+    "02:solve linear inequalities",
+    "02:identify integer solutions",
+    "03+04:use quadratic sign intervals"
+  ],
+  "M07-O02": [
+    "02:read solid and dashed boundaries",
+    "02:identify feasible points",
+    "02:interpret a number line"
+  ],
+  "P14-O01": [
+    "02+03:link measurable property to temperature"
+  ],
+  "P14-O02": [
+    "04:calibrate a linear instrument"
+  ],
+  "P14-O03": [
+    "05:distinguish temperature intervals and origins"
+  ],
+  "P14-O04": [
+    "06:select a thermometer"
+  ],
+  "P14-O05": [
+    "07:kelvin and Celsius",
+    "07:Fahrenheit conversions"
+  ],
+  "P15-O01": [
+    "02+03:linear expansion",
+    "03:area and volume expansion"
+  ],
+  "P15-O02": [
+    "04:allow for dimensional change"
+  ],
+  "P15-O03": [
+    "05+06:relate expansion coefficients"
+  ],
+  "P15-O04": [
+    "07+08+09+10:recover real expansivity",
+    "09+10:measure apparent expansion"
+  ],
+  "P15-O05": [
+    "11:explain water density anomaly"
+  ],
+  "C10-O01": [
+    "04+05:electron and number changes",
+    "02+03:oxygen and hydrogen changes"
+  ],
+  "C10-O02": [
+    "04+05:classify oxidation and reduction"
+  ],
+  "C10-O03": [
+    "04+05:balance a redox equation"
+  ],
+  "C10-O04": [
+    "05:deduce oxidation numbers"
+  ],
+  "C10-O05": [
+    "04+05:count electrons transferred"
+  ],
+  "C10-O06": [
+    "04:identify changing species"
+  ],
+  "C10-O07": [
+    "04+07:identify agents"
+  ],
+  "C10-O08": [
+    "06:name compounds by oxidation state"
+  ],
+  "C10-O09": [
+    "07:interpret reagent tests"
   ]
 }

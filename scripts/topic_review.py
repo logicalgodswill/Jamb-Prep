@@ -5,6 +5,9 @@ from counting_check import assess as counting
 from transfer_check import assess as transfer
 from calculus_check import assess as calculus
 from vapour_rates_check import assess as rates
+from temperature_check import assess as temperature
+from inequality_check import assess as inequalities
+from redox_check import assess as redox
 from sets_check import assess as sets
 from math_check import assess as stats, topics
 from physics_check import assess as thermal
@@ -18,6 +21,7 @@ calculators={name:method for method,names in (
     (applications,('Application of differentiation','Structure of matter and kinetic theory')),
     (counting,('Permutation and combination','Probability')),(transfer,('Heat transfer','Chemical equilibria')),
     (calculus,('Differentiation','Integration')),(rates,('Vapours','Rates of chemical reaction')),
+    (temperature,('Temperature and its measurement','Thermal expansion')),(inequalities,('Inequalities',)),(redox,('Oxidation and reduction',)),
     (sets,('Sets and Venn diagrams',)),(stats,topics),(thermal,('Quantity of heat','Change of state')),
     (matrices,matrix_topics),(mechanics,('Friction','Elasticity')),
     (sequences,algebra),(fluids,('Pressure','Liquids at rest'))

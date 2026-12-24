@@ -119,7 +119,7 @@ const GEN_PHYS={
  r=>{return [`The thermometric property of a mercury-in-glass thermometer is ___.`,'the length of the mercury column',['the colour of mercury','the mass of the mercury','the width of the glass'],'The expansion of mercury makes the column length change with temperature.'];}
 ],
 'Thermal expansion':[
- r=>{const k=r.pick([1,1.2,2,2.4,3]),L=r.pick([1,2,5,10]),dt=r.pick([20,50,100]);const d=k*L*dt/100;return P(`A metal rod of length ${L} m has linear expansivity ${k} × 10⁻⁵ K⁻¹. Find its increase in length when heated through ${dt} °C.`,d,'mm',[d*10,d/10,d*2],`ΔL = αLΔθ = ${k}×10⁻⁵ × ${L} × ${dt} = ${clean(d/1000)} m = ${clean(d)} mm.`);},
+ r=>{const k=r.pick([1,1.2,2,2.4,3]),L=r.pick([1,2,5,10]),dt=r.pick([20,50,100]);const d=k*L*dt/100;return P(`A metal rod of length ${L} m has linear expansivity ${k} × 10⁻⁵ K⁻¹. Find its increase in length when heated through ${dt} °C.`,d,'mm',[d*10,d/10,d*2],`ΔL = αLΔθ = ${k}×10⁻⁵ × ${L} × ${dt} = ${Number((d/1000).toPrecision(10))} m = ${clean(d)} mm.`);},
  r=>{const a=r.pick([1,1.2,2,2.5,3]);return [`The linear expansivity of a metal is ${a} × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.`,`${clean(a*3)} × 10⁻⁵ K⁻¹`,[`${clean(a*2)} × 10⁻⁵ K⁻¹`,`${a} × 10⁻⁵ K⁻¹`,`${clean(a*6)} × 10⁻⁵ K⁻¹`],`γ ≈ 3α = ${clean(a*3)} × 10⁻⁵ K⁻¹.`];},
  r=>{const a=r.pick([1,1.2,2,2.5,3]);return [`The linear expansivity of a metal is ${a} × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.`,`${clean(a*2)} × 10⁻⁵ K⁻¹`,[`${clean(a*3)} × 10⁻⁵ K⁻¹`,`${a} × 10⁻⁵ K⁻¹`,`${clean(a*4)} × 10⁻⁵ K⁻¹`],`β ≈ 2α = ${clean(a*2)} × 10⁻⁵ K⁻¹.`];},
  r=>{return [`Water has its maximum density at ___.`,'4 °C',['0 °C','100 °C','−4 °C'],'Water contracts on warming from 0 °C to 4 °C, then expands.'];},

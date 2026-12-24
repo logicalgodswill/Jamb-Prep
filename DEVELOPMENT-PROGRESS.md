@@ -1,5 +1,12 @@
 # JAMB Prep development progress
 
+## Inequalities, temperature, expansion and redox after a173ab0
+
+The previous hosted run 51533905936 passed. Local acceptance now covers 57 topics, 188/594 full objectives and 406/426 defined skills. There are 2,875 calculated keys, 1,333 desk reviews, 278 author checks and 2,307 pending across 6,793 identities. The topic pool contains 3,283 entries and passage practice contains 55 more.
+
+M07 p. 3 checks 71 earlier keys using roots, interval tests and integer enumeration plus one desk check. Strict boundaries and the repeated-root exception have separate applications. P14–15 pp. 7–8 include 130 calculated keys and eight desk checks. Twenty-eight wrong intermediate metre values were identified among 32 worked rod conversions. Their final millimetre keys were correct. The generator rounded metre values to two decimal places. Both the generator and frozen explanations were corrected. C10 p. 5 includes 18 charge calculations and 29 conceptual checks. Mean oxidation state in thiosulphate is now distinguished from individual sites. The peroxide question specifies a single oxidant role. Revision 12 protects the earlier alternatives. Reference conventions include OpenStax Chemistry 2e sections 4.2 and 17.1 and College Physics 2e sections 13.1–13.2.
+
+The 19 new questions remain author checked. Local identity, source and browser checks passed, including 2,000 seeded papers and offline upgrade recovery from 37fb849 and a173ab0. Next, repair the incorrect largest-share generator in M02 and review gas laws jointly across P16 and C03.
 ## Calculus, vapours and rates after c8a9c6c
 
 Hosted CI 51533205225 passed. Local total 53 topics, 166/594 full statements, seven partial reviews and 421 provisional matches. The defined skills are 377 met out of 397. The 6,774 distinct identities include 2,768 computed keys, 1,295 desk checks, 259 author checks and 2,452 pending. Reviewed practice now contains 1,087 mathematics, 741 English, 695 physics and 503 chemistry items, with a separate 55 passage items. CBT enforces additional eligibility filters.
