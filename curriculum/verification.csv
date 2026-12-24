@@ -130,7 +130,7 @@ q1pbwd93-1ozjgvz,Physics,Optical instruments,True,pending,,A lens has a focal le
 qodofx0-cw3n7s,Physics,Dispersion of light and electromagnetic spectrum,True,pending,,Which of these electromagnetic radiations has the shortest wavelength?,gamma rays
 q1rvyycf-edgksp,Physics,Electrostatics,True,calculated,"rule 3196, 0.6 N",Two point charges of +2 μC and +3 μC are 0.3 m apart in air. Find the force between them. (k = 9 × 10⁹ N m²/C²),0.6 N
 q1lzgdk9-kined,Physics,Capacitors,True,pending,,Two capacitors of 4 μF and 12 μF are connected in series. Their effective capacitance is ___.,3 μF
-qi0pc8-2r9wn6,Physics,Electric cells,True,pending,,Which of the following is a secondary cell?,lead-acid accumulator
+qi0pc8-2r9wn6,Physics,Electric cells,True,physics desk review,P32-O02.1,Which of the following is a secondary cell?,lead-acid accumulator
 q1c1614w-12curp6,Physics,Current electricity,True,physics desk review,P33-O01.1,A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the terminal potential difference.,5 V
 qtvi63l-121tdq7,Physics,Electrical energy and power,True,physics desk review,P34-O01.2,"A 2 kW heater is used for 3 hours daily. At ₦60 per kWh, find the cost of using it for 5 days.","₦1,800"
 qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
@@ -291,8 +291,8 @@ q1a5iklr-1wjablb,Physics,Electrostatics,True,pending,,"In charging by induction,
 q1a5kxp6-hlqfsa,Physics,Electrostatics,True,pending,,A force of 6 N acts on a charge of 2 C in an electric field. Find the field intensity.,3 N/C
 q11qd2mn-1qavqwh,Physics,Capacitors,True,pending,,Capacitors of 2 μF and 3 μF are connected in parallel. Their total capacitance is ___.,5 μF
 q10c1xzt-s2p6o9,Physics,Capacitors,True,calculated,"rule 291, 0.005 J",Find the energy stored in a 100 μF capacitor charged to 10 V.,5 × 10⁻³ J
-qhdfpde-1b0lwve,Physics,Electric cells,True,pending,,Local action in a simple cell is caused by ___.,impurities in the zinc plate
-q14jmt94-sn0pma,Physics,Electric cells,True,pending,,Polarisation in a simple cell is reduced by ___.,a depolariser such as manganese(IV) oxide
+qhdfpde-1b0lwve,Physics,Electric cells,True,physics desk review,P32-O01.1,Local action in a simple cell is caused by ___.,impurities in the zinc plate
+q14jmt94-sn0pma,Physics,Electric cells,True,physics desk review,P32-O01.2,Polarisation in a simple cell is reduced by ___.,a depolariser such as manganese(IV) oxide
 q1d56zeb-fri901,Physics,Current electricity,True,physics desk review,P33-O04.2,Three 6 Ω resistors are connected in parallel. Their effective resistance is ___.,2 Ω
 qwbegk6-uiya9o,Physics,Current electricity,True,physics desk review,P33-O02.1,Find the current through a 12 Ω resistor connected to a 24 V supply.,2 A
 qsuaasf-165z55d,Physics,Electrical energy and power,True,physics desk review,P34-O01.1,A 60 W bulb operates on a 240 V supply. Find the current.,0.25 A
@@ -3310,66 +3310,66 @@ qqdmj7x-1701aen,Physics,Capacitors,True,calculated,"rule 3258, 10 μC",Find the 
 q940rqu-1x37k7g,Physics,Capacitors,True,calculated,"rule 3257, 18 μF",Two capacitors of 8 μF and 10 μF are connected in parallel. Find the total capacitance.,18 μF
 qljars1-17qo8yt,Physics,Capacitors,True,calculated,"rule 3258, 1000 μC",Find the charge stored in a 20 μF capacitor connected to a 50 V supply.,1000 μC
 q8sobom-3mjez0,Physics,Capacitors,True,calculated,"rule 291, 0.02 J",Find the energy stored in a 100 μF capacitor charged to 20 V.,20000 μJ
-qqsi18j-1lpf2rt,Physics,Electric cells,True,calculated,"rule 3316, 10 V","5 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",10 V
-qxijwe7-uacxh7,Physics,Electric cells,True,calculated,"rule 3317, 0.8 Ω","5 identical cells, each of e.m.f. 3 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/5 Ω
-q4t7dte-1hwyvqe,Physics,Electric cells,True,pending,,Local action in a simple voltaic cell is caused by ___.,impurities in the zinc plate
-q6v2ep4-at01k0,Physics,Electric cells,True,pending,,Polarisation in a simple voltaic cell can be reduced by ___.,a depolariser such as manganese(IV) oxide
-q9ravqx-3oxl49,Physics,Electric cells,True,pending,,Which of the following is a secondary cell?,lead-acid accumulator
-q1non4co-id4sao,Physics,Electric cells,True,pending,,The electrolyte in a lead-acid accumulator is ___.,dilute sulphuric acid
-qn556jr-ofqgut,Physics,Electric cells,True,pending,,A cell of e.m.f. 6 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.,4 V
-q857pvs-1trq9a0,Physics,Electric cells,True,calculated,"rule 3316, 12 V","4 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",12 V
-q1efwnrz-1fa9yzl,Physics,Electric cells,True,calculated,"rule 3317, 0.25 Ω","4 identical cells, each of e.m.f. 6 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/4 Ω
-q5a9edb-18p220f,Physics,Electric cells,True,calculated,"rule 3325, 1 A",A cell of e.m.f. 12 V and internal resistance 2 Ω is connected to a 10 Ω resistor. Find the current.,1 A
-q1o9gjfh-hporcr,Physics,Electric cells,True,pending,,A cell of e.m.f. 6 V and internal resistance 2 Ω supplies a 10 Ω resistor. Find the terminal voltage.,5 V
-qb6paht-1frfnpx,Physics,Electric cells,True,calculated,"rule 3316, 8 V","4 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",8 V
-qf1jb50-xa29og,Physics,Electric cells,True,calculated,"rule 3317, 1 Ω","4 identical cells, each of e.m.f. 2 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",1 Ω
-qrgguuu-tah7qs,Physics,Electric cells,True,calculated,"rule 3325, 0.5 A",A cell of e.m.f. 6 V and internal resistance 2 Ω is connected to a 10 Ω resistor. Find the current.,0.5 A
-q260fec-10drigu,Physics,Electric cells,True,calculated,"rule 3317, 0.6 Ω","5 identical cells, each of e.m.f. 6 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/5 Ω
-q147b2zz-1j7nelr,Physics,Electric cells,True,calculated,"rule 3316, 15 V","5 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",15 V
-q8wbgnr-1h7s1ox,Physics,Electric cells,True,calculated,"rule 3317, 1.333333333 Ω","3 identical cells, each of e.m.f. 6 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/3 Ω
-q12ajfv6-1g9qycw,Physics,Electric cells,True,pending,,A cell of e.m.f. 12 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.,10 V
-qs2z23m-12qck24,Physics,Electric cells,True,calculated,"rule 3317, 2 Ω","2 identical cells, each of e.m.f. 1.5 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",2 Ω
-q5ptobf-35gqnx,Physics,Electric cells,True,calculated,"rule 3325, 2 A",A cell of e.m.f. 9 V and internal resistance 0.5 Ω is connected to a 4 Ω resistor. Find the current.,2 A
-q1828iuj-psd4kl,Physics,Electric cells,True,calculated,"rule 3316, 7.5 V","5 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",7.5 V
-q89fvwo-1mlk96i,Physics,Electric cells,True,calculated,"rule 3325, 3 A",A cell of e.m.f. 12 V and internal resistance 2 Ω is connected to a 2 Ω resistor. Find the current.,3 A
-qct9ovx-15wt00r,Physics,Electric cells,True,calculated,"rule 3316, 4.5 V","3 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",4.5 V
-q1cy2l0n-oi6t09,Physics,Electric cells,True,pending,,A cell of e.m.f. 24 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.,16 V
-qnx79on-qwcz7h,Physics,Electric cells,True,calculated,"rule 3317, 0.25 Ω","4 identical cells, each of e.m.f. 1.5 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/4 Ω
-qan8kyv-14mx9tz,Physics,Electric cells,True,calculated,"rule 3316, 9 V","3 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",9 V
-qi56cv6-bj9dvk,Physics,Electric cells,True,calculated,"rule 3317, 0.6666666667 Ω","3 identical cells, each of e.m.f. 6 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",2/3 Ω
-q1ikp3xp-19sshgr,Physics,Electric cells,True,pending,,A cell of e.m.f. 12 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.,8 V
-q1j776hs-1u78aka,Physics,Electric cells,True,calculated,"rule 3316, 4 V","2 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",4 V
-qyr4hnd-10kbiqp,Physics,Electric cells,True,calculated,"rule 3316, 6 V","4 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",6 V
-q1xynbwv-16pjgot,Physics,Electric cells,True,calculated,"rule 3317, 1.5 Ω","2 identical cells, each of e.m.f. 1.5 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/2 Ω
-q6m5091-ijcadv,Physics,Electric cells,True,calculated,"rule 3325, 2 A",A cell of e.m.f. 12 V and internal resistance 2 Ω is connected to a 4 Ω resistor. Find the current.,2 A
-qldlcfo-q33o2s,Physics,Electric cells,True,calculated,"rule 3317, 0.5 Ω","2 identical cells, each of e.m.f. 3 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/2 Ω
-qo03m56-sr03kq,Physics,Electric cells,True,calculated,"rule 3317, 0.8 Ω","5 identical cells, each of e.m.f. 2 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/5 Ω
-qtr6li7-1bmbqvz,Physics,Electric cells,True,calculated,"rule 3325, 0.25 A",A cell of e.m.f. 3 V and internal resistance 2 Ω is connected to a 10 Ω resistor. Find the current.,0.25 A
-qhorii0-1ckt4cw,Physics,Electric cells,True,pending,,A cell of e.m.f. 24 V and internal resistance 2 Ω supplies a 10 Ω resistor. Find the terminal voltage.,20 V
-q17l2v3q-164vac8,Physics,Electric cells,True,calculated,"rule 3316, 12 V","6 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",12 V
-qaan6ii-sbzb2o,Physics,Electric cells,True,calculated,"rule 3317, 2 Ω","2 identical cells, each of e.m.f. 6 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",2 Ω
-qqr3l3h-aw8kk7,Physics,Electric cells,True,calculated,"rule 3325, 2.4 A",A cell of e.m.f. 6 V and internal resistance 0.5 Ω is connected to a 2 Ω resistor. Find the current.,2.4 A
-qsa5he3-i1oe0d,Physics,Electric cells,True,calculated,"rule 3317, 0.5 Ω","4 identical cells, each of e.m.f. 3 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",1/2 Ω
-qhyj3v7-3o8elx,Physics,Electric cells,True,calculated,"rule 3325, 0.3 A",A cell of e.m.f. 1.5 V and internal resistance 1 Ω is connected to a 4 Ω resistor. Find the current.,0.3 A
-qhdrvfk-1vfjh52,Physics,Electric cells,True,calculated,"rule 3317, 0.2 Ω","5 identical cells, each of e.m.f. 3 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/5 Ω
-q1uq8n9o-1xmlbh2,Physics,Electric cells,True,calculated,"rule 3325, 2.25 A",A cell of e.m.f. 9 V and internal resistance 2 Ω is connected to a 2 Ω resistor. Find the current.,2.25 A
-qwrdtku-b7pb6i,Physics,Electric cells,True,pending,,A cell of e.m.f. 6 V and internal resistance 1 Ω supplies a 4 Ω resistor. Find the terminal voltage.,4.8 V
-qw9l51o-1be1wmi,Physics,Electric cells,True,calculated,"rule 3316, 9 V","6 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",9 V
-q18sq25q-dp1ojo,Physics,Electric cells,True,calculated,"rule 3317, 0.6666666667 Ω","3 identical cells, each of e.m.f. 2 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",2/3 Ω
-qanh558-xnm064,Physics,Electric cells,True,calculated,"rule 3325, 1.8 A",A cell of e.m.f. 9 V and internal resistance 1 Ω is connected to a 4 Ω resistor. Find the current.,1.8 A
-q1jh249v-19v3bk9,Physics,Electric cells,True,calculated,"rule 3317, 0.4 Ω","5 identical cells, each of e.m.f. 1.5 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",2/5 Ω
-qrum1qa-hl8dnq,Physics,Electric cells,True,pending,,A cell of e.m.f. 24 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.,20 V
-qsvliyj-faf7fp,Physics,Electric cells,True,calculated,"rule 3317, 1.5 Ω","2 identical cells, each of e.m.f. 2 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/2 Ω
-q18vm359-6sg1kv,Physics,Electric cells,True,calculated,"rule 3325, 2 A",A cell of e.m.f. 12 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the current.,2 A
-qkvlhts-hfm5es,Physics,Electric cells,True,calculated,"rule 3317, 1.5 Ω","2 identical cells, each of e.m.f. 3 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/2 Ω
-qxddk8p-1ssd9dd,Physics,Electric cells,True,pending,,A cell of e.m.f. 24 V and internal resistance 1 Ω supplies a 4 Ω resistor. Find the terminal voltage.,19.2 V
-quf6flq-148r92c,Physics,Electric cells,True,calculated,"rule 3316, 18 V","6 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",18 V
-q1mmojqo-1hih1zs,Physics,Electric cells,True,calculated,"rule 3317, 1 Ω","4 identical cells, each of e.m.f. 1.5 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",1 Ω
-qpgivxm-clqdl0,Physics,Electric cells,True,calculated,"rule 3325, 1.5 A",A cell of e.m.f. 6 V and internal resistance 2 Ω is connected to a 2 Ω resistor. Find the current.,1.5 A
-qotjw6w-1urnl8s,Physics,Electric cells,True,pending,,A cell of e.m.f. 6 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.,5 V
-q42sajz-kkuav9,Physics,Electric cells,True,calculated,"rule 3325, 0.5 A",A cell of e.m.f. 3 V and internal resistance 2 Ω is connected to a 4 Ω resistor. Find the current.,0.5 A
-q1bk2zhj-j7etz7,Physics,Electric cells,True,calculated,"rule 3317, 0.2 Ω","5 identical cells, each of e.m.f. 6 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/5 Ω
-qemes1l-1bownd9,Physics,Electric cells,True,calculated,"rule 3325, 0.25 A",A cell of e.m.f. 1.5 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the current.,0.25 A
+qqsi18j-1lpf2rt,Physics,Electric cells,True,calculated,P32-O04.1,"5 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___.",10 V
+qxijwe7-uacxh7,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 3 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/5 Ω
+q4t7dte-1hwyvqe,Physics,Electric cells,True,physics desk review,P32-O01.1,An open-circuit simple cell still loses zinc around tiny dark inclusions. Which factor explains this loss?,impurities in the zinc plate
+q6v2ep4-at01k0,Physics,Electric cells,True,physics desk review,P32-O01.2,Hydrogen collects on the positive plate and current falls. Which measure counters this effect?,a depolariser such as manganese(IV) oxide
+q9ravqx-3oxl49,Physics,Electric cells,True,physics desk review,P32-O02.1,Which conventional cell stores energy again when its discharge reaction is reversed by charging?,lead-acid accumulator
+q1non4co-id4sao,Physics,Electric cells,True,physics desk review,P32-O02.1,The electrolyte in a lead-acid accumulator is ___.,dilute sulphuric acid
+qn556jr-ofqgut,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.,4 V
+q857pvs-1trq9a0,Physics,Electric cells,True,calculated,P32-O04.1,"4 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___.",12 V
+q1efwnrz-1fa9yzl,Physics,Electric cells,True,calculated,P32-O04.2,"4 identical cells, each of e.m.f. 6 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/4 Ω
+q5a9edb-18p220f,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 12 V and internal resistance 2 Ω is connected to a 10 Ω resistor. Find the current.,1 A
+q1o9gjfh-hporcr,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 2 Ω supplies a 10 Ω resistor. Find the terminal voltage.,5 V
+qb6paht-1frfnpx,Physics,Electric cells,True,calculated,P32-O04.1,"4 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___.",8 V
+qf1jb50-xa29og,Physics,Electric cells,True,calculated,P32-O04.2,"4 identical cells, each of e.m.f. 2 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",1 Ω
+qrgguuu-tah7qs,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 2 Ω is connected to a 10 Ω resistor. Find the current.,0.5 A
+q260fec-10drigu,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 6 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/5 Ω
+q147b2zz-1j7nelr,Physics,Electric cells,True,calculated,P32-O04.1,"5 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___.",15 V
+q8wbgnr-1h7s1ox,Physics,Electric cells,True,calculated,P32-O04.2,"3 identical cells, each of e.m.f. 6 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/3 Ω
+q12ajfv6-1g9qycw,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 12 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.,10 V
+qs2z23m-12qck24,Physics,Electric cells,True,calculated,P32-O04.2,"2 identical cells, each of e.m.f. 1.5 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",2 Ω
+q5ptobf-35gqnx,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 9 V and internal resistance 0.5 Ω is connected to a 4 Ω resistor. Find the current.,2 A
+q1828iuj-psd4kl,Physics,Electric cells,True,calculated,P32-O04.1,"5 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___.",7.5 V
+q89fvwo-1mlk96i,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 12 V and internal resistance 2 Ω is connected to a 2 Ω resistor. Find the current.,3 A
+qct9ovx-15wt00r,Physics,Electric cells,True,calculated,P32-O04.1,"3 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___.",4.5 V
+q1cy2l0n-oi6t09,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 24 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.,16 V
+qnx79on-qwcz7h,Physics,Electric cells,True,calculated,P32-O04.2,"4 identical cells, each of e.m.f. 1.5 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/4 Ω
+qan8kyv-14mx9tz,Physics,Electric cells,True,calculated,P32-O04.1,"3 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___.",9 V
+qi56cv6-bj9dvk,Physics,Electric cells,True,calculated,P32-O04.2,"3 identical cells, each of e.m.f. 6 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",2/3 Ω
+q1ikp3xp-19sshgr,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 12 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.,8 V
+q1j776hs-1u78aka,Physics,Electric cells,True,calculated,P32-O04.1,"2 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___.",4 V
+qyr4hnd-10kbiqp,Physics,Electric cells,True,calculated,P32-O04.1,"4 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___.",6 V
+q1xynbwv-16pjgot,Physics,Electric cells,True,calculated,P32-O04.2,"2 identical cells, each of e.m.f. 1.5 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/2 Ω
+q6m5091-ijcadv,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 12 V and internal resistance 2 Ω is connected to a 4 Ω resistor. Find the current.,2 A
+qldlcfo-q33o2s,Physics,Electric cells,True,calculated,P32-O04.2,"2 identical cells, each of e.m.f. 3 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/2 Ω
+qo03m56-sr03kq,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 2 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",4/5 Ω
+qtr6li7-1bmbqvz,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 3 V and internal resistance 2 Ω is connected to a 10 Ω resistor. Find the current.,0.25 A
+qhorii0-1ckt4cw,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 24 V and internal resistance 2 Ω supplies a 10 Ω resistor. Find the terminal voltage.,20 V
+q17l2v3q-164vac8,Physics,Electric cells,True,calculated,P32-O04.1,"6 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___.",12 V
+qaan6ii-sbzb2o,Physics,Electric cells,True,calculated,P32-O04.2,"2 identical cells, each of e.m.f. 6 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",2 Ω
+qqr3l3h-aw8kk7,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 0.5 Ω is connected to a 2 Ω resistor. Find the current.,2.4 A
+qsa5he3-i1oe0d,Physics,Electric cells,True,calculated,P32-O04.2,"4 identical cells, each of e.m.f. 3 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",1/2 Ω
+qhyj3v7-3o8elx,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 1.5 V and internal resistance 1 Ω is connected to a 4 Ω resistor. Find the current.,0.3 A
+qhdrvfk-1vfjh52,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 3 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/5 Ω
+q1uq8n9o-1xmlbh2,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 9 V and internal resistance 2 Ω is connected to a 2 Ω resistor. Find the current.,2.25 A
+qwrdtku-b7pb6i,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 1 Ω supplies a 4 Ω resistor. Find the terminal voltage.,4.8 V
+qw9l51o-1be1wmi,Physics,Electric cells,True,calculated,P32-O04.1,"6 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___.",9 V
+q18sq25q-dp1ojo,Physics,Electric cells,True,calculated,P32-O04.2,"3 identical cells, each of e.m.f. 2 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",2/3 Ω
+qanh558-xnm064,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 9 V and internal resistance 1 Ω is connected to a 4 Ω resistor. Find the current.,1.8 A
+q1jh249v-19v3bk9,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 1.5 V and internal resistance 2 Ω, are connected in parallel. The effective internal resistance is ___.",2/5 Ω
+qrum1qa-hl8dnq,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 24 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.,20 V
+qsvliyj-faf7fp,Physics,Electric cells,True,calculated,P32-O04.2,"2 identical cells, each of e.m.f. 2 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/2 Ω
+q18vm359-6sg1kv,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 12 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the current.,2 A
+qkvlhts-hfm5es,Physics,Electric cells,True,calculated,P32-O04.2,"2 identical cells, each of e.m.f. 3 V and internal resistance 3 Ω, are connected in parallel. The effective internal resistance is ___.",3/2 Ω
+qxddk8p-1ssd9dd,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 24 V and internal resistance 1 Ω supplies a 4 Ω resistor. Find the terminal voltage.,19.2 V
+quf6flq-148r92c,Physics,Electric cells,True,calculated,P32-O04.1,"6 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___.",18 V
+q1mmojqo-1hih1zs,Physics,Electric cells,True,calculated,P32-O04.2,"4 identical cells, each of e.m.f. 1.5 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___.",1 Ω
+qpgivxm-clqdl0,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 2 Ω is connected to a 2 Ω resistor. Find the current.,1.5 A
+qotjw6w-1urnl8s,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 6 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.,5 V
+q42sajz-kkuav9,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 3 V and internal resistance 2 Ω is connected to a 4 Ω resistor. Find the current.,0.5 A
+q1bk2zhj-j7etz7,Physics,Electric cells,True,calculated,P32-O04.2,"5 identical cells, each of e.m.f. 6 V and internal resistance 1 Ω, are connected in parallel. The effective internal resistance is ___.",1/5 Ω
+qemes1l-1bownd9,Physics,Electric cells,True,calculated,P32-O04.3,A cell of e.m.f. 1.5 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the current.,0.25 A
 q1nyrtba-1mb2l66,Physics,Current electricity,True,calculated,P33-O02.1,A current of 3 A flows through a 20 Ω resistor. Find the potential difference across it.,60 V
 q1rd6rpi-tvefoo,Physics,Current electricity,True,calculated,P33-O04.2,Resistors of 4 Ω and 12 Ω are connected in parallel. Find the effective resistance.,3 Ω
 qgr20w7-mctokh,Physics,Current electricity,True,calculated,P33-O04.2,5 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.,2 Ω
@@ -6159,15 +6159,15 @@ q1elasy1-1o68t9r,Physics,Capacitors,True,pending,,A 5 μF capacitor is connected
 q10yxs1o-n2lino,Physics,Capacitors,True,pending,,"A charged capacitor is disconnected from its battery and the plate separation is doubled. Assuming a uniform field and no dielectric, its stored charge ___.",remains constant
 qegi3qr-1avkmir,Physics,Capacitors,True,pending,,A 6 μF capacitor and a 3 μF capacitor are connected in parallel across 10 V. The total charge supplied is ___.,90 μC
 qua7hh0-15hq4ne,Physics,Capacitors,True,pending,,A capacitor stores 40 μC when the potential difference is 8 V. The capacitance is ___.,5 μF
-qoxa2bz-be7e4r,Physics,Electric cells,True,pending,,Polarisation is reduced by ___.,a depolariser
-qjcc40s-15tnium,Physics,Electric cells,True,pending,,Four identical cells (r = 2 Ω each) in parallel have internal resistance ___.,0.5 Ω
-q1hr98hw-lba44c,Physics,Electric cells,True,pending,,"When identical cells are connected in series aiding, their total e.m.f. is ___.",the sum of their e.m.f.s
-q1igyonv-1q20ex1,Physics,Electric cells,True,pending,,Three identical cells each of emf 1.5 V are connected in series aiding. Their total emf is ___.,4.5 V
-qpenx60-10pff5a,Physics,Electric cells,True,pending,,A cell has e.m.f. 2.0 V and internal resistance 0.4 Ω. It supplies a 3.6 Ω external resistor. The current is ___.,0.50 A
-q1pjyzo7-1022ro7,Physics,Electric cells,True,pending,,"For a cell delivering current, its terminal potential difference is ___.",less than its e.m.f. because of the internal voltage drop
-qjdcyz6-9p0pq8,Physics,Electric cells,True,pending,,Two identical cells connected in parallel with the same polarity have a combined e.m.f. that is ___.,equal to the e.m.f. of one cell
-qk72q1r-12zd1rr,Physics,Electric cells,True,pending,,A cell has e.m.f. 1.5 V and terminal voltage 1.2 V while supplying 0.6 A. Its internal resistance is ___.,0.5 Ω
-qr427hk-19oph4,Physics,Electric cells,True,pending,,Which change most directly reduces the internal resistance of a simple cell?,increasing the effective area of the electrodes immersed in the electrolyte
+qoxa2bz-be7e4r,Physics,Electric cells,True,physics desk review,P32-O01.2,Polarisation is reduced by ___.,a depolariser
+qjcc40s-15tnium,Physics,Electric cells,True,calculated,P32-O04.2,Four identical cells (r = 2 Ω each) in parallel have internal resistance ___.,0.5 Ω
+q1hr98hw-lba44c,Physics,Electric cells,True,physics desk review,P32-O04.1,"When identical cells are connected in series aiding, their total e.m.f. is ___.",the sum of their e.m.f.s
+q1igyonv-1q20ex1,Physics,Electric cells,True,calculated,P32-O04.1,Three identical cells each of emf 1.5 V are connected in series aiding. Their total emf is ___.,4.5 V
+qpenx60-10pff5a,Physics,Electric cells,True,calculated,P32-O04.3,A cell has e.m.f. 2.0 V and internal resistance 0.4 Ω. It supplies a 3.6 Ω external resistor. The current is ___.,0.50 A
+q1pjyzo7-1022ro7,Physics,Electric cells,True,physics desk review,P32-O04.3,"For a cell delivering current, its terminal potential difference is ___.",less than its e.m.f. because of the internal voltage drop
+qjdcyz6-9p0pq8,Physics,Electric cells,True,physics desk review,P32-O04.2,Two identical cells connected in parallel with the same polarity have a combined e.m.f. that is ___.,equal to the e.m.f. of one cell
+qk72q1r-12zd1rr,Physics,Electric cells,True,calculated,P32-O04.3,A cell has e.m.f. 1.5 V and terminal voltage 1.2 V while supplying 0.6 A. Its internal resistance is ___.,0.5 Ω
+qr427hk-19oph4,Physics,Electric cells,True,physics desk review,P32-O04.3,Which change most directly reduces the internal resistance of a simple cell?,increasing the effective area of the electrodes immersed in the electrolyte
 qxkmvt-1nj982l,Physics,Current electricity,True,physics desk review,P33-O04.2,Three 6 Ω resistors in parallel give ___.,2 Ω
 qguz65r-eb0gpf,Physics,Current electricity,True,physics desk review,P33-O05.1,A wire is doubled in length with the same area. Its resistance is ___.,doubled
 q2ldwn4-v2qgp6,Physics,Current electricity,True,physics desk review,P33-O02.1,A 12 V battery is connected across a 4 Ω resistor. The current is ___.,3 A
@@ -6936,6 +6936,14 @@ q104d1yd-12b6ph5,Physics,Magnets and magnetic fields,True,"new, author checked",
 quqwqva-1hymhyy,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O10.1,Magnetic north is 7° west of true north. A corrected magnetic bearing is 004°. Find the true bearing.,357°
 qfetyu2-1g1czq,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O10.2,A survey finds a persistent narrow magnetic anomaly. Which conclusion is justified first?,Magnetic rocks or buried metal warrant investigation
 qshxxcm-glqmnm,Physics,Magnets and magnetic fields,True,"new, author checked",P35-O06.2,Conventional current runs clockwise round a circular loop as you face it. Which way is the field at its centre?,Away from you
+q1v74wy9-1fyx6kj,Physics,Electric cells,True,"new, author checked",P32-O02.1,Which feature makes a zinc-carbon dry cell easier to carry than a wet Leclanché cell?,Its electrolyte is immobilised in a paste
+q1pf9yzl-19dzd5r,Physics,Electric cells,True,"new, author checked",P32-O02.1,What happens at the copper electrode while a Daniell cell supplies current?,Copper ions gain electrons and deposit
+q1uo6nq1-sdvvqf,Physics,Electric cells,True,"new, author checked",P32-O02.2,A solar garden light operates at night. Which component normally supplied the stored energy to the lamp after sunset?,Rechargeable cell
+qhhgobr-yt7pdx,Physics,Electric cells,True,"new, author checked",P32-O02.3,A sealed lithium-ion battery begins to swell. What is the appropriate response?,Stop use and obtain qualified disposal advice
+q10n9nbd-jt8eb9,Physics,Electric cells,True,"new, author checked",P32-O03.1,Why might a remote installation favour nickel–iron over lead–acid when energy efficiency is less important?,Greater tolerance of repeated deep discharge
+qzu20bj-p4fom1,Physics,Electric cells,True,"new, author checked",P32-O04.1,"Three ideal 1.5 V cells are in series, one reversed. What is the magnitude of the net emf?",1.5 V
+qpg468a-183ta6,Physics,Electric cells,True,"new, author checked",P32-O04.2,A 2 Ω load is connected to two identical 3 V cells in parallel with matching polarity. Each has 2 Ω internal resistance. Find the load current.,1 A
+qq89487-1kef7kh,Physics,Electric cells,True,"new, author checked",P32-O04.4,A cell delivers 0.4 A at 1.2 V from an emf of 1.5 V. What percentage of the supplied electrical power reaches the load?,80%
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

@@ -1487,5 +1487,23 @@
   "P35-O10": [
     "11:navigation corrections",
     "11:magnetic surveys"
+  ],
+  "P32-O01": [
+    "02:diagnose local action",
+    "02:identify polarisation"
+  ],
+  "P32-O02": [
+    "03+04:distinguish primary and secondary designs",
+    "03:compare photovoltaic and chemical sources",
+    "05:choose safe battery care"
+  ],
+  "P32-O03": [
+    "04:compare lead acid with nickel iron"
+  ],
+  "P32-O04": [
+    "06:series aiding and opposing",
+    "06:matched parallel sources",
+    "06:internal loss and load",
+    "07:useful power fraction"
   ]
 }

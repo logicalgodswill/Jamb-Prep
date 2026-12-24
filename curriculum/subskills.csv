@@ -760,3 +760,13 @@ P35-O08.1,P35-O08,15,P35-C08,15,declination dip and horizontal component,local r
 P35-O09.1,P35-O09,15,P35-C10,15,variation with latitude,local rubric met
 P35-O10.1,P35-O10,15,P35-C11,15,navigation corrections,local rubric met
 P35-O10.2,P35-O10,15,P35-C11,15,magnetic surveys,local rubric met
+P32-O01.1,P32-O01,14,P32-C02,14,diagnose local action,local rubric met
+P32-O01.2,P32-O01,14,P32-C02,14,identify polarisation,local rubric met
+P32-O02.1,P32-O02,14,P32-C03 P32-C04,14,distinguish primary and secondary designs,local rubric met
+P32-O02.2,P32-O02,14,P32-C03,14,compare photovoltaic and chemical sources,local rubric met
+P32-O02.3,P32-O02,14,P32-C05,14,choose safe battery care,local rubric met
+P32-O03.1,P32-O03,14,P32-C04,14,compare lead acid with nickel iron,local rubric met
+P32-O04.1,P32-O04,14,P32-C06,14,series aiding and opposing,local rubric met
+P32-O04.2,P32-O04,14,P32-C06,14,matched parallel sources,local rubric met
+P32-O04.3,P32-O04,14,P32-C06,14,internal loss and load,local rubric met
+P32-O04.4,P32-O04,14,P32-C07,14,useful power fraction,local rubric met

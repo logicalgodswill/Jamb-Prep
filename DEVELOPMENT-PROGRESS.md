@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Electric cells after c38bd06
+
+Hosted 51657436924 passed for magnetism. Checked P32-O01–04 on page 14. Recomputed 60 source and load records including 46 previously calculated. Checked 12 conceptual keys. Specified series aiding and clarified local action, polarisation and electrolyte changes. Corrected the overly general water top-up recommendation. Added eight provisional applications, a terminal-voltage plot and comparison of load-dependent arrangements. Interpret the source’s ambiguous “Mercury cadmium” as separate mercury oxide and nickel–cadmium examples pending clarification.
+
+Local checks passed including 2,000 papers, offline launch, recovery and update failure from c38bd06. Now 418/594 objectives locally supported, two partial and 174 candidates. 771 skills, 92 reviewed groups. 3956 calculated, 1949 desk, 515 author-only and 612 pending. 5319 standalone plus 60 grouped slots. Next P31 capacitors.
+
 ## Magnets and magnetic fields after 06a8a60
 
 Hosted run 51657175947 passed for Light Energy. P35-O01–10, page 15. Rechecked 38 calculations including prior flux variants plus 20 conceptual records. Specified normal field in 16 inverse flux problems. Reworked six recall stems to include relay release, bearings and domain disruption. Added ten provisional items, facing pole diagram, neutral point reasoning and field survey interpretation. The 36 earlier numerical variants represent two methods, not 36 different skills.
