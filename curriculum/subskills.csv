@@ -809,3 +809,23 @@ P41-O04.2,P41-O04,18,P41-C05 P41-C06,18,transistor junctions and current balance
 P41-O04.3,P41-O04,18,P41-C04,18,solar junction applications,local rubric met
 P41-O05.1,P41-O05,18,P41-C04,18,analyse rectification,local rubric met
 P41-O05.2,P41-O05,18,P41-C04,18,transistor gain and load,local rubric met
+P40-O01.1,P40-O01,17,P40-C02,17,models and observations,local rubric met
+P40-O02.1,P40-O02,17,P40-C03,17,atomic charge and constituents,local rubric met
+P40-O03.1,P40-O03,17,P40-C04,17,level transitions and spectra,local rubric met
+P40-O04.1,P40-O04,18,P40-C05,17,thermal and light emission,local rubric met
+P40-O05.1,P40-O05,18,P40-C06,18,photon energy accounting,local rubric met
+P40-O06.1,P40-O06,18,P40-C06,18,stopping voltage,local rubric met
+P40-O07.1,P40-O07,18,P40-C07,18,emission applications,local rubric met
+P40-O08.1,P40-O08,18,P40-C08,18,X-ray tube,local rubric met
+P40-O09.1,P40-O09,18,P40-C08,18,X-ray properties and uses,local rubric met
+P40-O10.1,P40-O10,18,P40-C09,18,decay equations,local rubric met
+P40-O11.1,P40-O11,18,P40-C11,18,stability and nuclear change,local rubric met
+P40-O13.1,P40-O13,18,P40-C09,18,radiation properties,local rubric met
+P40-O13.2,P40-O13,18,P40-C09,18,radiation applications,local rubric met
+P40-O14.1,P40-O14,18,P40-C10,18,half-life and survival,local rubric met
+P40-O14.2,P40-O14,18,P40-C10,18,decay constant,local rubric met
+P40-O15.1,P40-O15,18,P40-C11 P40-C12,18,binding energy and mass defect,local rubric met
+P40-O15.2,P40-O15,18,P40-C11,18,fusion and fission,local rubric met
+P40-O16.1,P40-O16,18,P40-C13 P40-C14,18,photon and electron evidence,local rubric met
+P40-O17.1,P40-O17,18,P40-C13 P40-C15,18,matter wavelength,local rubric met
+P40-O17.2,P40-O17,18,P40-C15,18,uncertainty bound,local rubric met

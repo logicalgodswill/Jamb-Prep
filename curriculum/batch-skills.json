@@ -1608,5 +1608,57 @@
   "P41-O05": [
     "04:analyse rectification",
     "04:transistor gain and load"
+  ],
+  "P40-O01": [
+    "02:models and observations"
+  ],
+  "P40-O02": [
+    "03:atomic charge and constituents"
+  ],
+  "P40-O03": [
+    "04:level transitions and spectra"
+  ],
+  "P40-O04": [
+    "05:thermal and light emission"
+  ],
+  "P40-O05": [
+    "06:photon energy accounting"
+  ],
+  "P40-O06": [
+    "06:stopping voltage"
+  ],
+  "P40-O07": [
+    "07:emission applications"
+  ],
+  "P40-O08": [
+    "08:X-ray tube"
+  ],
+  "P40-O09": [
+    "08:X-ray properties and uses"
+  ],
+  "P40-O10": [
+    "09:decay equations"
+  ],
+  "P40-O11": [
+    "11:stability and nuclear change"
+  ],
+  "P40-O13": [
+    "09:radiation properties",
+    "09:radiation applications"
+  ],
+  "P40-O14": [
+    "10:half-life and survival",
+    "10:decay constant"
+  ],
+  "P40-O15": [
+    "11+12:binding energy and mass defect",
+    "11:fusion and fission"
+  ],
+  "P40-O16": [
+    "13+14:photon and electron evidence"
+  ],
+  "P40-O17": [
+    "13+15:matter wavelength",
+    "15:uncertainty bound"
   ]
 }

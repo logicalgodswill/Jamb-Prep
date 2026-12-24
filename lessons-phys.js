@@ -267,13 +267,13 @@ LP('Conduction of electricity through liquids and gases','Conduction of electric
 
 LP('Elementary modern physics','Elementary modern physics',[
  ['Atom and quanta','Models: Thomson (plum pudding), Rutherford (nucleus), Bohr (energy levels). Photon energy E = hf (h = 6.6 × 10⁻³⁴ J s). Photoelectric effect: hf = φ + ½mv²_max; threshold frequency f₀ = φ/h; stopping potential eV_s = ½mv²_max. Thermionic emission releases electrons from a hot metal.'],
- ['Radioactivity','Alpha (helium nucleus, strongly ionising, stopped by paper), beta (electron, stopped by aluminium) and gamma (EM wave, penetrating, stopped by lead). Half-life T½ and decay constant λ: T½ = 0.693/λ. After n half-lives the fraction left is (1/2)ⁿ.'],
- ['Nuclear energy, X-rays and duality','Binding energy and mass defect: E = Δmc². Fission and fusion release energy. X-rays are produced when fast electrons hit a metal target. de Broglie: λ = h/p; electron diffraction shows wave–particle duality; the uncertainty principle limits the precision of simultaneous measurements.'],
+ ['Radioactivity','Alpha (helium nucleus, strongly ionising, stopped by paper), beta (electron or positron, often absorbed by a few millimetres of aluminium) and gamma (penetrating photons attenuated by thick lead). Half-life T½ and decay constant λ: T½ = 0.693/λ. After n half-lives the fraction left is (1/2)ⁿ.'],
+ ['Nuclear energy, X-rays and duality','Binding energy and mass defect: E = Δmc². Fission of heavy nuclei and fusion of light nuclei can release energy. X-rays are produced when fast electrons hit a metal target. de Broglie: λ = h/p; electron diffraction shows wave–particle duality; the uncertainty principle limits the precision of simultaneous measurements.'],
  ['Method','Count half-lives and use E = hf for photon problems.']
 ],'Half-life 4 days: after 12 days (3 half-lives) 1/8 remains.',[
- ['After 3 half-lives the fraction remaining is ___.',['1/8','1/6','1/3','1/4'],0,'(1/2)³.'],
+ ['A tracer starts with many undecayed nuclei. After 3 half-lives, what fraction is expected to remain undecayed?',['1/8','1/6','1/3','1/4'],0,'The surviving fractions progress through one half, one quarter and one eighth. This is an expectation for a large population.'],
  ['Gamma rays are ___.',['electromagnetic waves','helium nuclei','electrons','neutrons'],0,'They are high-energy photons.'],
- ["A radioactive sample has a half-life of 4 hours. What mass remains from 80 g after 8 hours?",["20 g","40 g","10 g","5 g"],0,"Eight hours is two half-lives: 80→40→20 g."],
+ ["A radioactive sample has a half-life of 4 hours. What mass of parent isotope remains from 80 g after 8 hours?",["20 g","40 g","10 g","5 g"],0,"Eight hours is two half-lives: 80→40→20 g."],
  ["A photon has frequency 6×10¹⁴ Hz. Taking h=6.6×10⁻³⁴ J s, its energy is ___.",["3.96×10⁻¹⁹ J","1.1×10⁻¹⁹ J","6.6×10⁻²⁰ J","3.96×10⁻²⁰ J"],0,"E=hf=6.6×10⁻³⁴×6×10¹⁴=3.96×10⁻¹⁹ J."],
  ["In the photoelectric effect, increasing the frequency of incident light above the threshold frequency increases the maximum kinetic energy of emitted electrons because ___.",["photon energy increases","light intensity must decrease","the work function increases","the electron charge increases"],0,"Photon energy E=hf; greater frequency gives greater energy and hence greater maximum kinetic energy."]]),
 

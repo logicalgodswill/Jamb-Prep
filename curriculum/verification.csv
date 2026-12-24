@@ -136,8 +136,8 @@ qtvi63l-121tdq7,Physics,Electrical energy and power,True,physics desk review,P34
 qcyfx57-d9etrl,Physics,Force on a current-carrying conductor,True,calculated,P36-O01.2,A conductor 0.5 m long carries a current of 4 A at right angles to a magnetic field of 0.3 T. Find the force on it.,0.6 N
 qbppzdm-i19d0e,Physics,Electromagnetic induction,True,calculated,P37-O06.1,An ideal transformer has 200 primary turns and 50 secondary turns. The primary voltage is 240 V. Find the secondary voltage.,60 V
 q16xico8-17fwjk8,Physics,Simple a.c. circuits,True,physics desk review,P38-O02.1,The peak value of a sinusoidal alternating voltage is 311 V. Its r.m.s. value is approximately ___.,220 V
-q646myq-1myed7u,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 4 days. What fraction remains after 12 days?,1/8
-q1pv5yjc-ghm4l0,Physics,Elementary modern physics,True,pending,,Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
+q646myq-1myed7u,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 4 days. What fraction remains after 12 days?,1/8
+q1pv5yjc-ghm4l0,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
 qt75f28-196g5ii,Physics,Introductory electronics,True,physics desk review,P41-O03.1,"In a p-type semiconductor, the majority charge carriers are ___.",holes
 qal94ia-t1bmi8,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.3,Which technique is most suitable for separating two miscible liquids with boiling points of 78 °C and 100 °C?,fractional distillation
 q14oqzcm-10u2ime,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O02.1,A pure solid substance is characterised by ___.,"a sharp, fixed melting point"
@@ -309,7 +309,7 @@ qithyek-1w4yteo,Physics,Simple a.c. circuits,True,physics desk review,P38-O07.1,
 q7zd750-4a1xoq,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O03.1,"According to Faraday’s first law, the mass deposited during electrolysis is proportional to ___.",the quantity of charge passed
 q1hyra6e-7rs2ws,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O01.1,Which of these is a non-electrolyte?,sugar solution
 qynxpdx-1xt4bit,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O05.1,Which device uses the conduction of electricity through a gas at low pressure?,fluorescent tube
-q1f5h0wh-i0wjdv,Physics,Elementary modern physics,True,pending,,Which radiation is not deflected by electric or magnetic fields?,gamma rays
+q1f5h0wh-i0wjdv,Physics,Elementary modern physics,True,physics desk review,P40-O13.1,Which radiation is not deflected by electric or magnetic fields?,gamma rays
 qstcu3x-ccsj0j,Physics,Introductory electronics,True,physics desk review,P41-O04.1,A p-n junction diode allows current to flow mainly in ___.,one direction
 q12krb92-1dkh0qm,Physics,Introductory electronics,True,physics desk review,P41-O05.2,A transistor is mainly used for ___.,amplification
 qsgb1a9-3g83f7,Chemistry,Separation of mixtures and purification,True,chemistry desk review,C01-O06.5,Chromatography separates substances according to their ___.,different rates of movement through a solvent
@@ -3772,66 +3772,66 @@ q254lnx-m8zinl,Physics,Conduction of electricity through liquids and gases,True,
 q1w43z4h-19f7r3x,Physics,Conduction of electricity through liquids and gases,True,calculated,P39-O03.1,The electrochemical equivalent of a metal is 0.001 g/C. How long must a current of 2 A flow to deposit 0.4 g?,200 s
 q185ng4b-1695g71,Physics,Conduction of electricity through liquids and gases,True,calculated,P39-O03.1,A metal of electrochemical equivalent 0.0004 g/C is deposited at 0.4 g in 100 s. Find the current.,10 A
 qy0rb14-53zmnm,Physics,Conduction of electricity through liquids and gases,True,calculated,P39-O03.1,A charge of 1000 C passes through an electrolyte in 20 s. Find the average current.,50 A
-q1g9z3ci-gehq9o,Physics,Elementary modern physics,True,pending,,Light of frequency 3 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),1.65 × 10⁻¹⁸ J
-qhfenkc-1p8kyku,Physics,Elementary modern physics,True,calculated,"rule 137, 0.0625",A radioactive sample has a half-life of 6 days. What fraction remains after 24 days?,1/16
-q1upln7i-165a1ig,Physics,Elementary modern physics,True,calculated,"rule 3782, 5 g",A sample of mass 80 g has a half-life of 5 h. What mass remains after 20 h?,5 g
-qrmci6j-zi18jx,Physics,Elementary modern physics,True,pending,,Which of the following radiations is the most penetrating?,gamma rays
-qiynk3k-d0dox6,Physics,Elementary modern physics,True,pending,,An alpha particle is ___.,a helium nucleus
-q1hg6ep6-jij3nc,Physics,Elementary modern physics,True,pending,,Emission of a beta particle from a nucleus changes the atomic number by ___.,+1
-q1mwp6uv-1slzv5h,Physics,Elementary modern physics,True,pending,,Einstein’s photoelectric equation is ___.,hf = φ + ½mv²
-q8ghksr-1hfhkol,Physics,Elementary modern physics,True,pending,,X-rays are produced when ___.,fast electrons strike a metal target
-q1u4fp0m-1h4kmes,Physics,Elementary modern physics,True,calculated,"rule 3782, 16 g",A sample of mass 64 g has a half-life of 10 h. What mass remains after 20 h?,16 g
-q19wiqak-g4m830,Physics,Elementary modern physics,True,pending,,Light of frequency 2 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),9.9 × 10⁻¹⁹ J
-q1u5wy78-ca8qdw,Physics,Elementary modern physics,True,calculated,"rule 137, 0.0625",A radioactive sample has a half-life of 2 days. What fraction remains after 8 days?,1/16
-q1ftkeie-6ve1jw,Physics,Elementary modern physics,True,calculated,"rule 3782, 10 g",A sample of mass 80 g has a half-life of 10 h. What mass remains after 30 h?,10 g
-q1jayp1e-1qziani,Physics,Elementary modern physics,True,pending,,Light of frequency 2 × 10¹⁵ Hz falls on a metal of work function 9.9 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
-qi2j26v-1epbagd,Physics,Elementary modern physics,True,calculated,"rule 137, 0.0625",A radioactive sample has a half-life of 4 days. What fraction remains after 16 days?,1/16
-q1z01u77-zzm85j,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 80 g has a half-life of 2 h. What mass remains after 4 h?,20 g
-qa1s81l-xsz0tt,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 6 days. What fraction remains after 18 days?,1/8
-q1x28bex-tcbxer,Physics,Elementary modern physics,True,calculated,"rule 3782, 2 g",A sample of mass 32 g has a half-life of 4 h. What mass remains after 16 h?,2 g
-q1rtw3k9-1drjvdr,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?,1/8
-qh1pntb-x2wt5z,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 32 g has a half-life of 2 h. What mass remains after 6 h?,4 g
-q15cipnm-1nrk9uw,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 160 g has a half-life of 5 h. What mass remains after 15 h?,20 g
-q97gsta-1x2szvu,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 2 days. What fraction remains after 6 days?,1/8
-qf1xyvl-ur1o1h,Physics,Elementary modern physics,True,calculated,"rule 3782, 2 g",A sample of mass 32 g has a half-life of 10 h. What mass remains after 40 h?,2 g
-q1npbts-1opxhry,Physics,Elementary modern physics,True,pending,,Light of frequency 3 × 10¹⁵ Hz falls on a metal of work function 6.6 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),1.32 × 10⁻¹⁸ J
-qqbmt7d-13hxoad,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 80 g has a half-life of 5 h. What mass remains after 10 h?,20 g
-q2jfcul-zg8asl,Physics,Elementary modern physics,True,pending,,Light of frequency 1.5 × 10¹⁵ Hz falls on a metal of work function 6.6 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
-ql48qis-do5tse,Physics,Elementary modern physics,True,calculated,"rule 137, 0.0625",A radioactive sample has a half-life of 3 days. What fraction remains after 12 days?,1/16
-qnx7fhe-1f3azai,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 64 g has a half-life of 10 h. What mass remains after 40 h?,4 g
-q1bns438-fncxg4,Physics,Elementary modern physics,True,calculated,"rule 137, 0.03125",A radioactive sample has a half-life of 3 days. What fraction remains after 15 days?,1/32
-q1da7dxa-q9mhq0,Physics,Elementary modern physics,True,calculated,"rule 3782, 8 g",A sample of mass 32 g has a half-life of 2 h. What mass remains after 4 h?,8 g
-q4zog2u-m41sky,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 32 g has a half-life of 5 h. What mass remains after 15 h?,4 g
-q1icf2hs-7gyce2,Physics,Elementary modern physics,True,calculated,"rule 3782, 2 g",A sample of mass 32 g has a half-life of 2 h. What mass remains after 8 h?,2 g
-q1m0997r-zzx7ah,Physics,Elementary modern physics,True,calculated,"rule 137, 0.0625",A radioactive sample has a half-life of 5 days. What fraction remains after 20 days?,1/16
-q1522ap8-1dhij18,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 64 g has a half-life of 4 h. What mass remains after 16 h?,4 g
-q481z9h-1gd84sd,Physics,Elementary modern physics,True,calculated,"rule 3782, 8 g",A sample of mass 32 g has a half-life of 10 h. What mass remains after 20 h?,8 g
-q1gfp9d6-16synu8,Physics,Elementary modern physics,True,calculated,"rule 137, 0.03125",A radioactive sample has a half-life of 2 days. What fraction remains after 10 days?,1/32
-q1w3h7un-148c8sh,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 32 g has a half-life of 10 h. What mass remains after 30 h?,4 g
-qd1tru4-5xipv6,Physics,Elementary modern physics,True,calculated,"rule 3782, 40 g",A sample of mass 160 g has a half-life of 10 h. What mass remains after 20 h?,40 g
-q1skkjwe-1cvvmny,Physics,Elementary modern physics,True,calculated,"rule 3782, 8 g",A sample of mass 64 g has a half-life of 5 h. What mass remains after 15 h?,8 g
-qtmoxtd-118jy0h,Physics,Elementary modern physics,True,calculated,"rule 3782, 10 g",A sample of mass 160 g has a half-life of 4 h. What mass remains after 16 h?,10 g
-q9u6e0d-48u4fl,Physics,Elementary modern physics,True,calculated,"rule 3782, 16 g",A sample of mass 64 g has a half-life of 2 h. What mass remains after 4 h?,16 g
-qi0era8-1y4lauu,Physics,Elementary modern physics,True,calculated,"rule 137, 0.03125",A radioactive sample has a half-life of 6 days. What fraction remains after 30 days?,1/32
-qwapu91-5ljzd1,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 64 g has a half-life of 2 h. What mass remains after 8 h?,4 g
-qnmdgmr-10cqqxn,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 160 g has a half-life of 10 h. What mass remains after 30 h?,20 g
-q7cuknt-1in9gw7,Physics,Elementary modern physics,True,pending,,Light of frequency 1.5 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),6.6 × 10⁻¹⁹ J
-q1moitkf-1u4rdmv,Physics,Elementary modern physics,True,calculated,"rule 3782, 2 g",A sample of mass 32 g has a half-life of 5 h. What mass remains after 20 h?,2 g
-qcsqo8j-19mthw1,Physics,Elementary modern physics,True,calculated,"rule 137, 0.03125",A radioactive sample has a half-life of 5 days. What fraction remains after 25 days?,1/32
-qfsu3jb-e2nf5p,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 160 g has a half-life of 2 h. What mass remains after 6 h?,20 g
-qsizk9h-1vx364r,Physics,Elementary modern physics,True,calculated,"rule 3782, 8 g",A sample of mass 64 g has a half-life of 2 h. What mass remains after 6 h?,8 g
-q1fueac5-1k0l03x,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 80 g has a half-life of 4 h. What mass remains after 8 h?,20 g
-qs2h7b8-1ax14oe,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 160 g has a half-life of 4 h. What mass remains after 12 h?,20 g
-q19whcs4-1ncsg4k,Physics,Elementary modern physics,True,calculated,"rule 137, 0.125",A radioactive sample has a half-life of 3 days. What fraction remains after 9 days?,1/8
-qfph4xe-qn3s3e,Physics,Elementary modern physics,True,calculated,"rule 3782, 10 g",A sample of mass 80 g has a half-life of 2 h. What mass remains after 6 h?,10 g
-q1nyj2p0-1lbj6js,Physics,Elementary modern physics,True,calculated,"rule 3782, 10 g",A sample of mass 160 g has a half-life of 2 h. What mass remains after 8 h?,10 g
-qhp6li4-1lx79is,Physics,Elementary modern physics,True,calculated,"rule 3782, 4 g",A sample of mass 32 g has a half-life of 4 h. What mass remains after 12 h?,4 g
-q19qq080-147e7kc,Physics,Elementary modern physics,True,calculated,"rule 3782, 5 g",A sample of mass 80 g has a half-life of 4 h. What mass remains after 16 h?,5 g
-qqnm9cu-1sq4u5e,Physics,Elementary modern physics,True,calculated,"rule 3782, 20 g",A sample of mass 80 g has a half-life of 10 h. What mass remains after 20 h?,20 g
-qd8a9el-18wzvl9,Physics,Elementary modern physics,True,calculated,"rule 3782, 8 g",A sample of mass 64 g has a half-life of 10 h. What mass remains after 30 h?,8 g
-q152engh-1gk5hh,Physics,Elementary modern physics,True,calculated,"rule 3782, 40 g",A sample of mass 160 g has a half-life of 5 h. What mass remains after 10 h?,40 g
-q1dptymp-1jraeqx,Physics,Elementary modern physics,True,calculated,"rule 3782, 10 g",A sample of mass 80 g has a half-life of 4 h. What mass remains after 12 h?,10 g
-q1deca1d-17sexp1,Physics,Elementary modern physics,True,calculated,"rule 3782, 5 g",A sample of mass 80 g has a half-life of 2 h. What mass remains after 8 h?,5 g
+q1g9z3ci-gehq9o,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 3 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),1.65 × 10⁻¹⁸ J
+qhfenkc-1p8kyku,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 6 days. What fraction remains after 24 days?,1/16
+q1upln7i-165a1ig,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 5 h. What mass of parent isotope remains after 20 h?,5 g
+qrmci6j-zi18jx,Physics,Elementary modern physics,True,physics desk review,P40-O13.1,"For typical emissions from radioactive sources, which of these generally has the greatest penetrating power?",gamma rays
+qiynk3k-d0dox6,Physics,Elementary modern physics,True,physics desk review,P40-O13.1,An alpha particle is ___.,a helium nucleus
+q1hg6ep6-jij3nc,Physics,Elementary modern physics,True,physics desk review,P40-O10.1,Emission of a beta-minus particle changes the parent atomic number by ___.,+1
+q1mwp6uv-1slzv5h,Physics,Elementary modern physics,True,physics desk review,P40-O05.1,In the photoelectric equation let v be the maximum electron speed. Which relation conserves energy?,hf = φ + ½mv²
+q8ghksr-1hfhkol,Physics,Elementary modern physics,True,physics desk review,P40-O08.1,"In a conventional X-ray tube, X-rays are produced when ___.",fast electrons strike a metal target
+q1u4fp0m-1h4kmes,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?,16 g
+q19wiqak-g4m830,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 2 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),9.9 × 10⁻¹⁹ J
+q1u5wy78-ca8qdw,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 2 days. What fraction remains after 8 days?,1/16
+q1ftkeie-6ve1jw,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?,10 g
+q1jayp1e-1qziani,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 2 × 10¹⁵ Hz falls on a metal of work function 9.9 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
+qi2j26v-1epbagd,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 4 days. What fraction remains after 16 days?,1/16
+q1z01u77-zzm85j,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?,20 g
+qa1s81l-xsz0tt,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 6 days. What fraction remains after 18 days?,1/8
+q1x28bex-tcbxer,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?,2 g
+q1rtw3k9-1drjvdr,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?,1/8
+qh1pntb-x2wt5z,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?,4 g
+q15cipnm-1nrk9uw,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?,20 g
+q97gsta-1x2szvu,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 2 days. What fraction remains after 6 days?,1/8
+qf1xyvl-ur1o1h,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 40 h?,2 g
+q1npbts-1opxhry,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 3 × 10¹⁵ Hz falls on a metal of work function 6.6 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),1.32 × 10⁻¹⁸ J
+qqbmt7d-13hxoad,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 5 h. What mass of parent isotope remains after 10 h?,20 g
+q2jfcul-zg8asl,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 1.5 × 10¹⁵ Hz falls on a metal of work function 6.6 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),3.3 × 10⁻¹⁹ J
+ql48qis-do5tse,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 3 days. What fraction remains after 12 days?,1/16
+qnx7fhe-1f3azai,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 40 h?,4 g
+q1bns438-fncxg4,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 3 days. What fraction remains after 15 days?,1/32
+q1da7dxa-q9mhq0,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?,8 g
+q4zog2u-m41sky,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?,4 g
+q1icf2hs-7gyce2,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?,2 g
+q1m0997r-zzx7ah,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 5 days. What fraction remains after 20 days?,1/16
+q1522ap8-1dhij18,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?,4 g
+q481z9h-1gd84sd,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?,8 g
+q1gfp9d6-16synu8,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 2 days. What fraction remains after 10 days?,1/32
+q1w3h7un-148c8sh,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?,4 g
+qd1tru4-5xipv6,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?,40 g
+q1skkjwe-1cvvmny,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?,8 g
+qtmoxtd-118jy0h,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?,10 g
+q9u6e0d-48u4fl,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?,16 g
+qi0era8-1y4lauu,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 6 days. What fraction remains after 30 days?,1/32
+qwapu91-5ljzd1,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?,4 g
+qnmdgmr-10cqqxn,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?,20 g
+q7cuknt-1in9gw7,Physics,Elementary modern physics,True,calculated,P40-O05.1,Light of frequency 1.5 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s),6.6 × 10⁻¹⁹ J
+q1moitkf-1u4rdmv,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 5 h. What mass of parent isotope remains after 20 h?,2 g
+qcsqo8j-19mthw1,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 5 days. What fraction remains after 25 days?,1/32
+qfsu3jb-e2nf5p,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?,20 g
+qsizk9h-1vx364r,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?,8 g
+q1fueac5-1k0l03x,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 8 h?,20 g
+qs2h7b8-1ax14oe,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?,20 g
+q19whcs4-1ncsg4k,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 3 days. What fraction remains after 9 days?,1/8
+qfph4xe-qn3s3e,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?,10 g
+q1nyj2p0-1lbj6js,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?,10 g
+qhp6li4-1lx79is,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 32 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?,4 g
+q19qq080-147e7kc,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?,5 g
+qqnm9cu-1sq4u5e,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?,20 g
+qd8a9el-18wzvl9,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?,8 g
+q152engh-1gk5hh,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 160 g has a half-life of 5 h. What mass of parent isotope remains after 10 h?,40 g
+q1dptymp-1jraeqx,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?,10 g
+q1deca1d-17sexp1,Physics,Elementary modern physics,True,calculated,P40-O14.1,A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?,5 g
 q6sk0z-lnhejf,Physics,Introductory electronics,True,calculated,P41-O05.2,A transistor has a base current of 40 μA and a current gain of 20. Find the collector current.,0.8 mA
 q1yappin-11y9nzp,Physics,Introductory electronics,True,physics desk review,P41-O03.1,Silicon is doped with a small amount of boron. Which mobile carriers now predominate?,holes
 q4tsqgp-3gkvqd,Physics,Introductory electronics,True,physics desk review,P41-O03.1,In an n-type semiconductor the majority carriers are ___.,electrons
@@ -6249,11 +6249,11 @@ q1je7f5j-puepm7,Physics,Conduction of electricity through liquids and gases,True
 qfyfn7q-1h5e2to,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O02.1,"In an electrolytic cell, anions move towards the ___.",anode
 qxvlvmd-10mnuch,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O03.2,The charge needed to deposit one mole of a divalent metal from its ions is ___.,2F
 qfcb9m6-a8w41a,Physics,Conduction of electricity through liquids and gases,True,physics desk review,P39-O04.1,"In a gas-discharge tube, the glow is mainly associated with ___.",excited atoms or ions emitting light
-qaer953-o311of,Physics,Elementary modern physics,True,pending,,After 3 half-lives the fraction remaining is ___.,1/8
-qt0ggxc-4vhz1c,Physics,Elementary modern physics,True,pending,,Gamma rays are ___.,electromagnetic waves
-qxdu3xv-1bk1wfp,Physics,Elementary modern physics,True,pending,,A radioactive sample has a half-life of 4 hours. What mass remains from 80 g after 8 hours?,20 g
-qmv842f-1n036pr,Physics,Elementary modern physics,True,pending,,"A photon has frequency 6×10¹⁴ Hz. Taking h=6.6×10⁻³⁴ J s, its energy is ___.",3.96×10⁻¹⁹ J
-q6nqlqa-qij45s,Physics,Elementary modern physics,True,pending,,"In the photoelectric effect, increasing the frequency of incident light above the threshold frequency increases the maximum kinetic energy of emitted electrons because ___.",photon energy increases
+qaer953-o311of,Physics,Elementary modern physics,True,calculated,P40-O14.1,"A tracer starts with many undecayed nuclei. After 3 half-lives, what fraction is expected to remain undecayed?",1/8
+qt0ggxc-4vhz1c,Physics,Elementary modern physics,True,physics desk review,P40-O13.1,Gamma rays are ___.,electromagnetic waves
+qxdu3xv-1bk1wfp,Physics,Elementary modern physics,True,calculated,P40-O14.1,A radioactive sample has a half-life of 4 hours. What mass of parent isotope remains from 80 g after 8 hours?,20 g
+qmv842f-1n036pr,Physics,Elementary modern physics,True,calculated,P40-O16.1,"A photon has frequency 6×10¹⁴ Hz. Taking h=6.6×10⁻³⁴ J s, its energy is ___.",3.96×10⁻¹⁹ J
+q6nqlqa-qij45s,Physics,Elementary modern physics,True,physics desk review,P40-O05.1,"In the photoelectric effect, increasing the frequency of incident light above the threshold frequency increases the maximum kinetic energy of emitted electrons because ___.",photon energy increases
 q16m6m0t-cgg8un,Physics,Introductory electronics,True,physics desk review,P41-O03.1,Which mobile carriers in silicon correspond to missing electrons in otherwise filled bonds?,holes
 q1o5rgbw-1bee1yi,Physics,Introductory electronics,True,physics desk review,P41-O05.2,A microphone supplies a weak signal to a biased transistor which drives a stronger copy into a load. This function is ___.,amplification
 qawqtb6-1ej70wo,Physics,Introductory electronics,True,physics desk review,P41-O04.1,The p side of a silicon diode is held 0.8 V above its n side through a current-limiting circuit. How is the diode biased?,forward biased
@@ -6964,6 +6964,21 @@ q9xmu2n-1wisuaj,Physics,Introductory electronics,True,"new, author checked",P41-
 q196x6q1-xruih9,Physics,Introductory electronics,True,"new, author checked",P41-O03.1,Why is a piece of n-type silicon normally neutral despite the excess of mobile electrons over holes?,Fixed positive donor ions balance the additional electrons
 qyfpr2o-v7r8zo,Physics,Introductory electronics,True,"new, author checked",P41-O05.1,"A full-wave bridge fed at 50 Hz develops one open diode. With a resistive load and no filter, what pulse rate remains?",50 pulses per second
 qrd1rxj-1ao1zh9,Physics,Introductory electronics,True,"new, author checked",P41-O05.2,A common-emitter amplifier has a 2 kΩ collector resistor to a fixed positive supply. Collector current rises by 0.5 mA in the active region. How does the collector voltage change?,Falls by 1 V
+q1s6vxvg-8hd6eu,Physics,Elementary modern physics,True,"new, author checked",P40-O01.1,Which observation most directly challenged the diffuse positive charge in the Thomson model?,Rare large-angle alpha scattering
+q1syd9mk-1n3ah72,Physics,Elementary modern physics,True,"new, author checked",P40-O02.1,"An ion has mass number 23, proton number 11 and ten electrons. What are its neutron count and charge?",12 and +1
+qlfph1-1yca5nz,Physics,Elementary modern physics,True,"new, author checked",P40-O03.1,An atom drops from −1.5 eV to −5.5 eV. What happens?,4 eV is emitted
+q18tflbx-1ginirh,Physics,Elementary modern physics,True,"new, author checked",P40-O04.1,One surface releases electrons in darkness when hot. Another emits at low temperature under ultraviolet light. Which mechanisms apply respectively?,Thermionic and photoelectric
+q1d8pm0g-ykl3mo,Physics,Elementary modern physics,True,"new, author checked",P40-O06.1,Photons of 5.1 eV strike a metal with work function 2.8 eV. Find the stopping voltage magnitude.,2.3 V
+q134ypcj-d554l7,Physics,Elementary modern physics,True,"new, author checked",P40-O07.1,A photoemissive safety detector senses a light beam crossing a doorway. Why does its current fall when the beam is interrupted?,Fewer photons eject electrons per second
+q14twqb1-1k77jur,Physics,Elementary modern physics,True,"new, author checked",P40-O09.1,Why does bone normally appear brighter than surrounding soft tissue on a conventional radiograph?,Bone attenuates more X-rays
+q1cwlomd-1f52h1v,Physics,Elementary modern physics,True,"new, author checked",P40-O11.1,Which statement distinguishes a radioactive nucleus from a stable one?,It can undergo spontaneous nuclear transformation
+qm3ye2n-vk5tvl,Physics,Elementary modern physics,True,"new, author checked",P40-O13.2,Which emission is generally suitable for monitoring thin paper thickness by partial absorption?,Beta particles
+q14dksvo-11n2c96,Physics,Elementary modern physics,True,"new, author checked",P40-O14.2,A source has a decay constant of 0.231 per hour. Find its half-life using ln 2 = 0.693.,3 h
+qs8rh92-mem6nk,Physics,Elementary modern physics,True,"new, author checked",P40-O15.1,A nucleus has mass 4.002 u while its separated nucleons total 4.032 u. Use 1 u equivalent to 931 MeV. Estimate the binding energy.,27.9 MeV
+qb07hc0-ugbbvq,Physics,Elementary modern physics,True,"new, author checked",P40-O15.2,How can both fusion of light nuclei and fission of heavy nuclei release energy?,Both can increase binding energy per nucleon
+q1p2a8w9-1viw0lb,Physics,Elementary modern physics,True,"new, author checked",P40-O16.1,Which observation gives direct evidence of wave behaviour in a beam of electrons?,Diffraction rings from a crystal
+qyn4gdt-1ensurd,Physics,Elementary modern physics,True,"new, author checked",P40-O17.1,"For momentum 3.3 × 10⁻²⁴ kg m/s, find the matter wavelength using h = 6.6 × 10⁻³⁴ J s.",0.20 nm
+q1php6zc-1hh75f8,Physics,Elementary modern physics,True,"new, author checked",P40-O17.2,"If Δx = 2 × 10⁻¹⁰ m and h/(4π) ≈ 5.3 × 10⁻³⁵ J s, what is the lower bound on Δp in kg m/s?",2.65 × 10⁻²⁵
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9

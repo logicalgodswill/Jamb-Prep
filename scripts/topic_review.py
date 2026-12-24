@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from modern_check import assess as modern
 from electronics_check import assess as electronics
 from induction_check import assess as induction
 from static_check import assess as static_field
@@ -38,6 +39,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (modern,('Elementary modern physics',)),
     (electronics,('Introductory electronics',)),
     (induction,('Electromagnetic induction',)),
     (static_field,('Electrostatics',)),

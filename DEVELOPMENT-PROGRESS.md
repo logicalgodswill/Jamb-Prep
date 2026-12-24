@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Modern physics after 8b1c51a
+
+Hosted 51658941744 passed for electronics. P40 pages 17–18 preserves the two provisional isotope items. Rechecked 60 calculations including 50 previously evaluated half-life records plus eight conceptual decisions. Specified beta-minus, retained beta-plus credit on older saves through revision 18, corrected gamma attenuation and distinguished parent isotope mass from the total sample. Added an energy ladder and 15 provisional questions covering model limitations, emission, X-rays, decay, mass defect, diffraction and uncertainty.
+
+The local baseline hash initially used the wrong slice length. Comparing all 6972 previous records found zero changed identity, key or choice codes. Corrected the slice to the measured length, retained the original expected hash and passed regression, 2,000 selections, storage and offline upgrades including 8b1c51a. 466/594 objectives locally supported, two partial and 126 candidates. 830 skills, 97 groups, 5680 standalone plus 60 grouped slots. 4079 calculated, 1997 desk, 550 provisional, 441 pending. Next C16 metals.
+
 ## Introductory electronics after b8a0d97
 
 Hosted 51658664720 passed for induction. Checked 49 BJT and load calculations, 23 conceptual keys. Changed carrier recall into bond and doping scenarios. Distinguished controller low-voltage disconnect from charging alone. Added four provisional problems, rectifier waveforms and an amplifier saturation check. Local slot preservation, 2000 mock selections, storage and offline checks including upgrade from b8a0d97 passed.
