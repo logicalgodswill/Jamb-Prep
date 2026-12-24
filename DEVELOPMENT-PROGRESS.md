@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+## Acids, bases and salts after 0e17717
+
+69 existing bank and four lesson-only checks. Corrected four concentration choices to the exact 0.025 or 0.125 mol/dm³. Specified indicator pH and precipitation conditions, preserved question and choice mappings and added eleven applications. Added a weak-acid curve and explicit hydrolysis balances. Source, old identities, 2000 paper selections, offline diagrams, recovery and upgrades from 0165e5e and 0e17717 passed.
+
+81 groups with 4605 standalone and 60 grouped keys. 324/594 detailed objectives locally supported, 640 mapped skills. 3687 calculated, 1680 desk, 441 author-only and 1150 pending. Next P39 and C11 together. A 2 A, five-minute question at slot 6353 is keyed to 300 C despite the 600 C explanation. Fix the source and test old saves before accepting the topic.
+
 ## Equilibrium after 0165e5e
 
 Hosted audit 51611669181 passed. Confirmed 54 numerical items and 20 desk keys. Slot 1982 placed a weight 60 cm from the central pivot of a metre rule. Replaced the impossible setup with a uniform 150 cm beam, retaining the 48 N answer. The recomputation now constrains both lever arms. Slot 5971 specifies perpendicular distance. Both retain aliases. Six new applications, a metre rule diagram and worked Lami and hinge examples address P06.

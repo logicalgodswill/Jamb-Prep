@@ -160,10 +160,10 @@ qadc7tu-rkzj8w,Chemistry,Water,True,chemistry desk review,C06-O07.1,A substance 
 q1gemmk1-12tjy1t,Chemistry,"Solubility, solutions and colloids",True,chemistry desk review,C07-O03.1,The solubility of a salt is 36 g per 100 g of water at 25 °C. What mass of the salt saturates 250 g of water at that temperature?,90 g
 q12ep1oh-1pnaz8v,Chemistry,"Solubility, solutions and colloids",True,chemistry desk review,C07-O08.1,Which of the following is an emulsion colloid?,milk
 q1x8f3qi-1xa5dbw,Chemistry,Environmental pollution,True,chemistry desk review,C08-O04.1,Which gas is mainly responsible for acid rain?,sulphur(IV) oxide
-q19ecgre-1vtfj54,Chemistry,"Acids, bases and salts",True,pending,,"The basicity of tetraoxophosphate(V) acid, H₃PO₄, is ___.",3
-qpc00tk-1g3ravk,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of 0.001 M HCl solution.,3
-q1nnrdye-17ux364,Chemistry,"Acids, bases and salts",True,pending,,A volume of 25.0 cm³ of 0.1 M NaOH neutralises 20.0 cm³ of HCl solution. Find the concentration of the HCl.,0.125 M
-q1nq8tx6-47r4d2,Chemistry,"Acids, bases and salts",True,pending,,An aqueous solution of ammonium chloride is ___.,acidic
+q19ecgre-1vtfj54,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O03.1,"The basicity of tetraoxophosphate(V) acid, H₃PO₄, is ___.",3
+qpc00tk-1g3ravk,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O09.1,Calculate the pH of 0.001 M HCl solution.,3
+q1nnrdye-17ux364,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O12.1,A volume of 25.0 cm³ of 0.1 M NaOH neutralises 20.0 cm³ of HCl solution. Find the concentration of the HCl.,0.125 M
+q1nq8tx6-47r4d2,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O14.1,An aqueous solution of ammonium chloride is ___.,acidic
 qn8rk9f-bdgfvv,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,Determine the oxidation number of chromium in K₂Cr₂O₇.,+6
 q1m7ebv3-1mx94x1,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,"In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, the oxidising agent is ___.",CuSO₄ (Cu²⁺ ions)
 q17km5up-aswus7,Chemistry,Electrolysis and electrochemical cells,True,pending,,"Find the mass of copper deposited when a current of 2 A flows for 965 s through copper(II) tetraoxosulphate(VI) solution. (Cu = 64; 1 F = 96,500 C)",0.64 g
@@ -4326,66 +4326,66 @@ qlk4dpd-1rgzflr,Chemistry,Environmental pollution,True,chemistry desk review,C08
 qjzz8mb-1buhb41,Chemistry,Environmental pollution,True,chemistry desk review,C08-O04.2,Eutrophication of rivers is caused by ___.,excess nitrates and phosphates from fertilisers and detergents
 q1beaazs-qtmxzs,Chemistry,Environmental pollution,True,chemistry desk review,C08-O01.2,Soil pollution can result from ___.,oil spillage and the dumping of non-biodegradable wastes
 qw2is8m-1e84mae,Chemistry,Environmental pollution,True,chemistry desk review,C08-O01.1,Harmattan dust is an example of ___ pollution.,air
-qkbgp5g-17hgibg,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 10⁻³ mol/dm³ solution of hydrochloric acid (a strong acid).,3
-q1d6hdos-1jwr7jo,Chemistry,"Acids, bases and salts",True,pending,,"Find the pH of 0.0005 mol/dm³ H₂SO₄, assuming complete ionisation.",3
-qxxraiv-kpa19n,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻¹ mol/dm³ solution of KOH.,13
-qtec5b2-160qp18,Chemistry,"Acids, bases and salts",True,pending,,A solution has a pOH of 3. Its pH is ___.,11
-qmijwko-140i1uy,Chemistry,"Acids, bases and salts",True,pending,,10 cm³ of 0.2 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.1 mol/dm³
-q1awrmna-vl3ncq,Chemistry,"Acids, bases and salts",True,pending,,100 cm³ of 2 mol/dm³ acid is diluted to 500 cm³. Find the new concentration.,0.4 mol/dm³
-q147ebxa-135vbs8,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.5 mol/dm³ solution of HCl in g/dm³. (M = 36.5 g/mol),18.25 g/dm³
-q1sdarj8-5dmrw2,Chemistry,"Acids, bases and salts",True,pending,,The colour of litmus in acid is ___.,red
-q13xjavx-13xhyvz,Chemistry,"Acids, bases and salts",True,pending,,The colour of litmus in alkali is ___.,blue
-qejcetf-8rdlpd,Chemistry,"Acids, bases and salts",True,pending,,The colour of methyl orange in acid is ___.,red
-q1kox5bf-jt6eqr,Chemistry,"Acids, bases and salts",True,pending,,The colour of methyl orange in alkali is ___.,yellow
-q1d5iab9-1kaw7hv,Chemistry,"Acids, bases and salts",True,pending,,The colour of phenolphthalein in acid is ___.,colourless
-qx1gqxj-6atvtn,Chemistry,"Acids, bases and salts",True,pending,,The colour of phenolphthalein in alkali is ___.,pink
-q1x3mf2n-vi59g9,Chemistry,"Acids, bases and salts",True,pending,,Which of the following is a double salt?,alum
-q1mbhlga-m58xc4,Chemistry,"Acids, bases and salts",True,pending,,NaHSO₄ is an example of ___.,an acid salt
-qeef1mv-zx2icz,Chemistry,"Acids, bases and salts",True,pending,,Which of the following is a strong acid?,hydrochloric acid
-q1kznwo5-13k7bc3,Chemistry,"Acids, bases and salts",True,pending,,Equal volumes of 0.1 mol/dm³ HCl and 0.1 mol/dm³ CH₃COOH differ in conductance because ___.,HCl is almost completely ionised
-q1wciimn-e6d62x,Chemistry,"Acids, bases and salts",True,pending,,Which method is used to prepare an insoluble salt such as lead(II) chloride?,precipitation
-qrhvj0n-1jjj76l,Chemistry,"Acids, bases and salts",True,pending,,"Citric acid, tartaric acid and ethanoic acid are ___.",naturally occurring organic acids
-q14tg7nr-1txh997,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 10⁻² mol/dm³ solution of hydrochloric acid (a strong acid).,2
-q1a4zjge-634sd6,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻³ mol/dm³ solution of NaOH.,11
-q1tje0xs-1pjhpu,Chemistry,"Acids, bases and salts",True,pending,,A solution has a pOH of 4. Its pH is ___.,10
-qwbrfdr-fdlbuf,Chemistry,"Acids, bases and salts",True,pending,,25 cm³ of 0.05 mol/dm³ HCl neutralises 25 cm³ of NaOH solution. Find the concentration of the NaOH.,0.05 mol/dm³
-q1ry7i7-1t41ud5,Chemistry,"Acids, bases and salts",True,pending,,20 cm³ of 1 mol/dm³ acid is diluted to 500 cm³. Find the new concentration.,0.04 mol/dm³
-qsf8pk1-ilzs75,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.25 mol/dm³ solution of NaOH in g/dm³. (M = 40 g/mol),10 g/dm³
-qkeg3it-12m7go1,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 10⁻⁵ mol/dm³ solution of hydrochloric acid (a strong acid).,5
-q2fi8g9-14nyybv,Chemistry,"Acids, bases and salts",True,pending,,20 cm³ of 0.05 mol/dm³ HCl neutralises 40 cm³ of NaOH solution. Find the concentration of the NaOH.,0.03 mol/dm³
-q1weiwg9-g354pp,Chemistry,"Acids, bases and salts",True,pending,,What volume of 0.05 mol/dm³ H₂SO₄ neutralises 50 cm³ of 0.2 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),100 cm³
-q1jbcuoo-1y568ss,Chemistry,"Acids, bases and salts",True,pending,,50 cm³ of 2 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.,0.4 mol/dm³
-q19fi5wj-10ad4h9,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.2 mol/dm³ solution of NaOH in g/dm³. (M = 40 g/mol),8 g/dm³
-q5rpgc6-tiiz8k,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻² mol/dm³ solution of KOH.,12
-q1bwx5kh-1pmd01h,Chemistry,"Acids, bases and salts",True,pending,,20 cm³ of 0.1 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.1 mol/dm³
-q11qnjuu-ncoz7c,Chemistry,"Acids, bases and salts",True,pending,,50 cm³ of 0.5 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.,0.13 mol/dm³
-qeutdug-1wxm83m,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.25 mol/dm³ solution of KOH in g/dm³. (M = 56 g/mol),14 g/dm³
-qil6n4v-jjxkej,Chemistry,"Acids, bases and salts",True,pending,,A solution has a pOH of 5. Its pH is ___.,9
-q9zpbz7-e6nurf,Chemistry,"Acids, bases and salts",True,pending,,10 cm³ of 0.2 mol/dm³ HCl neutralises 50 cm³ of NaOH solution. Find the concentration of the NaOH.,0.04 mol/dm³
-qr399hr-1qriv9p,Chemistry,"Acids, bases and salts",True,pending,,What volume of 0.1 mol/dm³ H₂SO₄ neutralises 20 cm³ of 0.1 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),10 cm³
-q10dtw9f-1hbae1p,Chemistry,"Acids, bases and salts",True,pending,,20 cm³ of 0.5 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.,0.05 mol/dm³
-qvdqyt1-1ohs7ij,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.2 mol/dm³ solution of H₂SO₄ in g/dm³. (M = 98 g/mol),19.6 g/dm³
-q9pbz8v-1am8qgt,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 10⁻⁴ mol/dm³ solution of hydrochloric acid (a strong acid).,4
-q19vjkjy-a8ceps,Chemistry,"Acids, bases and salts",True,pending,,A solution has a pOH of 6. Its pH is ___.,8
-qvigj1b-221jm1,Chemistry,"Acids, bases and salts",True,pending,,20 cm³ of 0.1 mol/dm³ HCl neutralises 40 cm³ of NaOH solution. Find the concentration of the NaOH.,0.05 mol/dm³
-qgicbre-8yrlcy,Chemistry,"Acids, bases and salts",True,pending,,What volume of 0.2 mol/dm³ H₂SO₄ neutralises 50 cm³ of 0.2 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),25 cm³
-qu0jr8q-9fv8s2,Chemistry,"Acids, bases and salts",True,pending,,20 cm³ of 0.5 mol/dm³ acid is diluted to 500 cm³. Find the new concentration.,0.02 mol/dm³
-q2vavip-rhp9e5,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.1 mol/dm³ solution of KOH in g/dm³. (M = 56 g/mol),5.6 g/dm³
-qr2ojm8-1d0ip6o,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 10⁻⁶ mol/dm³ solution of hydrochloric acid (a strong acid).,6
-q2b4h8x-zoi39n,Chemistry,"Acids, bases and salts",True,pending,,10 cm³ of 0.1 mol/dm³ HCl neutralises 40 cm³ of NaOH solution. Find the concentration of the NaOH.,0.03 mol/dm³
-q1h1kq72-md1s5y,Chemistry,"Acids, bases and salts",True,pending,,100 cm³ of 1 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.,0.4 mol/dm³
-q1bo379n-1lrsbin,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻¹ mol/dm³ solution of NaOH.,13
-qpkmf0k-1u1hoss,Chemistry,"Acids, bases and salts",True,pending,,25 cm³ of 0.2 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.25 mol/dm³
-q17pqiif-1he9svp,Chemistry,"Acids, bases and salts",True,pending,,50 cm³ of 0.5 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.,0.1 mol/dm³
-q9wrqxj-7l4fn1,Chemistry,"Acids, bases and salts",True,pending,,Express a 0.25 mol/dm³ solution of H₂SO₄ in g/dm³. (M = 98 g/mol),24.5 g/dm³
-q18ui47e-hh3eq,Chemistry,"Acids, bases and salts",True,pending,,"Find the pH of 0.005 mol/dm³ H₂SO₄, assuming complete ionisation.",2
-q1c43dol-rskzgx,Chemistry,"Acids, bases and salts",True,pending,,10 cm³ of 0.1 mol/dm³ HCl neutralises 25 cm³ of NaOH solution. Find the concentration of the NaOH.,0.04 mol/dm³
-qpp5dy8-16hwy6g,Chemistry,"Acids, bases and salts",True,pending,,What volume of 0.1 mol/dm³ H₂SO₄ neutralises 50 cm³ of 0.2 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),50 cm³
-qztonnc-11k6hz4,Chemistry,"Acids, bases and salts",True,pending,,100 cm³ of 2 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.,1 mol/dm³
-q1yjl3yt-19bycn1,Chemistry,"Acids, bases and salts",True,pending,,Calculate the pH of a 0.1 mol/dm³ solution of hydrochloric acid (a strong acid).,1
-q2jg72k-o8ss0w,Chemistry,"Acids, bases and salts",True,pending,,Find the pH of a 10⁻² mol/dm³ solution of NaOH.,12
-q1wqueo0-1e0wos4,Chemistry,"Acids, bases and salts",True,pending,,25 cm³ of 0.1 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.13 mol/dm³
-q7i1zyd-1drffbf,Chemistry,"Acids, bases and salts",True,pending,,What volume of 0.05 mol/dm³ H₂SO₄ neutralises 20 cm³ of 0.1 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),20 cm³
+qkbgp5g-17hgibg,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,Calculate the pH of a 10⁻³ mol/dm³ solution of hydrochloric acid (a strong acid).,3
+q1d6hdos-1jwr7jo,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,"Find the pH of 0.0005 mol/dm³ H₂SO₄, assuming complete ionisation.",3
+qxxraiv-kpa19n,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,Find the pH of a 10⁻¹ mol/dm³ solution of KOH.,13
+qtec5b2-160qp18,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,A solution has a pOH of 3. Its pH is ___.,11
+qmijwko-140i1uy,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,10 cm³ of 0.2 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.1 mol/dm³
+q1awrmna-vl3ncq,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,100 cm³ of 2 mol/dm³ acid is diluted to 500 cm³. Find the new concentration.,0.4 mol/dm³
+q147ebxa-135vbs8,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.5 mol/dm³ solution of HCl in g/dm³. (M = 36.5 g/mol),18.25 g/dm³
+q1sdarj8-5dmrw2,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O04.1,The colour of litmus at pH 2 is ___.,red
+q13xjavx-13xhyvz,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O04.1,The colour of litmus at pH 10 is ___.,blue
+qejcetf-8rdlpd,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O04.1,The colour of methyl orange at pH 2 is ___.,red
+q1kox5bf-jt6eqr,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O04.1,The colour of methyl orange at pH 10 is ___.,yellow
+q1d5iab9-1kaw7hv,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O04.1,The colour of phenolphthalein at pH 2 is ___.,colourless
+qx1gqxj-6atvtn,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O04.1,The colour of phenolphthalein at pH 10 is ___.,pink
+q1x3mf2n-vi59g9,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O06.1,Which of the following is a double salt?,alum
+q1mbhlga-m58xc4,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O06.1,NaHSO₄ is an example of ___.,an acid salt
+qeef1mv-zx2icz,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O07.1,Which of the following is a strong acid?,hydrochloric acid
+q1kznwo5-13k7bc3,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O08.1,Equal volumes of 0.1 mol/dm³ HCl and 0.1 mol/dm³ CH₃COOH differ in conductance because ___.,HCl is almost completely ionised
+q1wciimn-e6d62x,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O05.1,Which method is used to prepare lead(II) chloride by combining cold solutions of two soluble salts?,precipitation
+qrhvj0n-1jjj76l,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O02.1,"Citric acid, tartaric acid and ethanoic acid are ___.",naturally occurring organic acids
+q14tg7nr-1txh997,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,Calculate the pH of a 10⁻² mol/dm³ solution of hydrochloric acid (a strong acid).,2
+q1a4zjge-634sd6,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,Find the pH of a 10⁻³ mol/dm³ solution of NaOH.,11
+q1tje0xs-1pjhpu,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,A solution has a pOH of 4. Its pH is ___.,10
+qwbrfdr-fdlbuf,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,25 cm³ of 0.05 mol/dm³ HCl neutralises 25 cm³ of NaOH solution. Find the concentration of the NaOH.,0.05 mol/dm³
+q1ry7i7-1t41ud5,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,20 cm³ of 1 mol/dm³ acid is diluted to 500 cm³. Find the new concentration.,0.04 mol/dm³
+qsf8pk1-ilzs75,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.25 mol/dm³ solution of NaOH in g/dm³. (M = 40 g/mol),10 g/dm³
+qkeg3it-12m7go1,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,Calculate the pH of a 10⁻⁵ mol/dm³ solution of hydrochloric acid (a strong acid).,5
+q2fi8g9-14nyybv,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,20 cm³ of 0.05 mol/dm³ HCl neutralises 40 cm³ of NaOH solution. Find the concentration of the NaOH.,0.025 mol/dm³
+q1weiwg9-g354pp,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,What volume of 0.05 mol/dm³ H₂SO₄ neutralises 50 cm³ of 0.2 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),100 cm³
+q1jbcuoo-1y568ss,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,50 cm³ of 2 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.,0.4 mol/dm³
+q19fi5wj-10ad4h9,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.2 mol/dm³ solution of NaOH in g/dm³. (M = 40 g/mol),8 g/dm³
+q5rpgc6-tiiz8k,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,Find the pH of a 10⁻² mol/dm³ solution of KOH.,12
+q1bwx5kh-1pmd01h,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,20 cm³ of 0.1 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.1 mol/dm³
+q11qnjuu-ncoz7c,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,50 cm³ of 0.5 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.,0.125 mol/dm³
+qeutdug-1wxm83m,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.25 mol/dm³ solution of KOH in g/dm³. (M = 56 g/mol),14 g/dm³
+qil6n4v-jjxkej,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,A solution has a pOH of 5. Its pH is ___.,9
+q9zpbz7-e6nurf,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,10 cm³ of 0.2 mol/dm³ HCl neutralises 50 cm³ of NaOH solution. Find the concentration of the NaOH.,0.04 mol/dm³
+qr399hr-1qriv9p,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,What volume of 0.1 mol/dm³ H₂SO₄ neutralises 20 cm³ of 0.1 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),10 cm³
+q10dtw9f-1hbae1p,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,20 cm³ of 0.5 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.,0.05 mol/dm³
+qvdqyt1-1ohs7ij,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.2 mol/dm³ solution of H₂SO₄ in g/dm³. (M = 98 g/mol),19.6 g/dm³
+q9pbz8v-1am8qgt,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,Calculate the pH of a 10⁻⁴ mol/dm³ solution of hydrochloric acid (a strong acid).,4
+q19vjkjy-a8ceps,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,A solution has a pOH of 6. Its pH is ___.,8
+qvigj1b-221jm1,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,20 cm³ of 0.1 mol/dm³ HCl neutralises 40 cm³ of NaOH solution. Find the concentration of the NaOH.,0.05 mol/dm³
+qgicbre-8yrlcy,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,What volume of 0.2 mol/dm³ H₂SO₄ neutralises 50 cm³ of 0.2 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),25 cm³
+qu0jr8q-9fv8s2,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,20 cm³ of 0.5 mol/dm³ acid is diluted to 500 cm³. Find the new concentration.,0.02 mol/dm³
+q2vavip-rhp9e5,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.1 mol/dm³ solution of KOH in g/dm³. (M = 56 g/mol),5.6 g/dm³
+qr2ojm8-1d0ip6o,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,Calculate the pH of a 10⁻⁶ mol/dm³ solution of hydrochloric acid (a strong acid).,6
+q2b4h8x-zoi39n,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,10 cm³ of 0.1 mol/dm³ HCl neutralises 40 cm³ of NaOH solution. Find the concentration of the NaOH.,0.025 mol/dm³
+q1h1kq72-md1s5y,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,100 cm³ of 1 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.,0.4 mol/dm³
+q1bo379n-1lrsbin,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,Find the pH of a 10⁻¹ mol/dm³ solution of NaOH.,13
+qpkmf0k-1u1hoss,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,25 cm³ of 0.2 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.25 mol/dm³
+q17pqiif-1he9svp,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,50 cm³ of 0.5 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.,0.1 mol/dm³
+q9wrqxj-7l4fn1,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,Express a 0.25 mol/dm³ solution of H₂SO₄ in g/dm³. (M = 98 g/mol),24.5 g/dm³
+q18ui47e-hh3eq,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,"Find the pH of 0.005 mol/dm³ H₂SO₄, assuming complete ionisation.",2
+q1c43dol-rskzgx,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,10 cm³ of 0.1 mol/dm³ HCl neutralises 25 cm³ of NaOH solution. Find the concentration of the NaOH.,0.04 mol/dm³
+qpp5dy8-16hwy6g,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,What volume of 0.1 mol/dm³ H₂SO₄ neutralises 50 cm³ of 0.2 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),50 cm³
+qztonnc-11k6hz4,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.2,100 cm³ of 2 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.,1 mol/dm³
+q1yjl3yt-19bycn1,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.1,Calculate the pH of a 0.1 mol/dm³ solution of hydrochloric acid (a strong acid).,1
+q2jg72k-o8ss0w,Chemistry,"Acids, bases and salts",True,calculated,C09-O09.2,Find the pH of a 10⁻² mol/dm³ solution of NaOH.,12
+q1wqueo0-1e0wos4,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,25 cm³ of 0.1 mol/dm³ HCl neutralises 20 cm³ of NaOH solution. Find the concentration of the NaOH.,0.125 mol/dm³
+q7i1zyd-1drffbf,Chemistry,"Acids, bases and salts",True,calculated,C09-O12.1,What volume of 0.05 mol/dm³ H₂SO₄ neutralises 20 cm³ of 0.1 mol/dm³ NaOH? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O),20 cm³
 qyvk1k7-din6o5,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Mn in KMnO₄ is ___.,+7
 q13ut119-b5ayyn,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of Cr in K₂Cr₂O₇ is ___.,+6
 qhzsa3o-3l6fkq,Chemistry,Oxidation and reduction,True,calculated,C10-O04.1,The oxidation number of S in H₂SO₄ is ___.,+6
@@ -6329,11 +6329,11 @@ q18y8g3s-ncjou0,Chemistry,Environmental pollution,True,chemistry desk review,C08
 q1vwgyno-jvig8i,Chemistry,Environmental pollution,True,chemistry desk review,C08-O04.1,Which gas is a major contributor to acid rain?,Sulfur dioxide
 qph4tam-1wlf3eq,Chemistry,Environmental pollution,True,chemistry desk review,C08-O04.2,Which pollutant is most directly associated with eutrophication of lakes?,Excess nitrate and phosphate ions
 q96pym7-ybf1ur,Chemistry,Environmental pollution,True,chemistry desk review,C08-O05.1,Which practice most directly reduces carbon monoxide emissions from vehicles?,Proper engine tuning and complete combustion
-q1afsm2e-ai9rqs,Chemistry,"Acids, bases and salts",True,pending,,"What is the pH of a 1.0 × 10⁻³ mol dm⁻³ strong monoprotic acid, assuming complete ionisation?",3
-qr4eno-1g6qsjw,Chemistry,"Acids, bases and salts",True,pending,,Which salt is formed when hydrochloric acid reacts completely with sodium hydroxide?,sodium chloride
-q1wd5m5r-urt1x5,Chemistry,"Acids, bases and salts",True,pending,,"In the reaction H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, the mole ratio acid:base is ___.",1:2
-qalan82-1rwrea6,Chemistry,"Acids, bases and salts",True,pending,,"What is the pH of a 1.0 × 10⁻³ mol dm⁻³ strong monoprotic acid, assuming complete dissociation?",3
-q3o8ikw-u2fnmu,Chemistry,"Acids, bases and salts",True,pending,,Which salt solution is expected to be acidic due to hydrolysis?,Ammonium chloride
+q1afsm2e-ai9rqs,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O09.1,"What is the pH of a 1.0 × 10⁻³ mol dm⁻³ strong monoprotic acid, assuming complete ionisation?",3
+qr4eno-1g6qsjw,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O05.1,Which salt is formed when hydrochloric acid reacts completely with sodium hydroxide?,sodium chloride
+q1wd5m5r-urt1x5,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O12.1,"In the reaction H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, the mole ratio acid:base is ___.",1:2
+qalan82-1rwrea6,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O09.1,"What is the pH of a 1.0 × 10⁻³ mol dm⁻³ strong monoprotic acid, assuming complete dissociation?",3
+q3o8ikw-u2fnmu,Chemistry,"Acids, bases and salts",True,chemistry desk review,C09-O14.1,Which salt solution is expected to be acidic due to hydrolysis?,Ammonium chloride
 q1c1ubo7-ifyru1,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O01.1,Reduction is the ___.,gain of electrons
 q1vmt9ss-14yldwg,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O02.1,"In Fe²⁺ → Fe³⁺ + e⁻, iron is ___.",oxidised
 q67uvqa-ho2ohc,Chemistry,Oxidation and reduction,True,chemistry desk review,C10-O07.1,An oxidising agent is a substance that ___.,accepts electrons and is reduced
@@ -6859,6 +6859,17 @@ q1u6wk6c-4ddjuu,Physics,Equilibrium of forces,True,"new, author checked",P06-O07
 qno29eu-1orrmcq,Physics,Equilibrium of forces,True,"new, author checked",P06-O08.1,A rope pulls with 50 N at 30° above the positive horizontal. Find the horizontal and vertical components respectively.,25√3 N and 25 N
 q1hx4fps-1ebhojy,Physics,Equilibrium of forces,True,"new, author checked",P06-O09.2,A ring experiences pulls of 6 N east and 8 N north. Which force will balance them?,10 N with components 6 N west and 8 N south
 qrk64vt-f2x487,Physics,Equilibrium of forces,True,"new, author checked",P06-O07.1,A uniform 4 m plank weighs 80 N and rests on supports at its ends. A child weighing 200 N stands 1 m from the left end. Find the left support force.,190 N
+q1bn7vrb-1jpcmzz,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O01.1,"In NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, which species donates a proton in the forward reaction?",H₂O
+q1iklw55-1u4atr7,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O02.2,Which is a base but is not normally classed as an alkali?,Copper(II) oxide
+q1u7raw4-rvqfge,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O03.1,Why is ethanoic acid monobasic although CH₃COOH contains four H atoms?,Only the carboxyl proton is readily donated in water.
+q1o1cquf-1lgjorp,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O05.2,Which observation distinguishes adding dilute hydrochloric acid to zinc carbonate from adding it to zinc oxide?,Only the carbonate releases CO₂.
+q8yujop-w41efh,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O06.1,Which formula represents a basic salt retaining hydroxide groups after partial neutralisation?,Cu₂(OH)₂CO₃
+q1l0earo-xcaq7a,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O08.1,"At equal molarity and temperature, why does dilute NaOH generally conduct better than aqueous ammonia in the same cell?",NaOH dissociates almost completely while NH₃ reacts only partly with water.
+qjo4p8r-bpqlv9,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O10.1,A weak acid is titrated with a strong base. The steep pH rise is from 7.7 to 10.6. Which indicator interval is best?,Phenolphthalein 8.2–10.0
+q160ag9i-zq4m7a,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O11.1,"A titration curve rises slowly from pH 3, then steeply near 25 cm³ with equivalence at pH 8.7. Which pairing best explains it?",Weak acid with strong base
+q8iicrk-1l1efzo,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O12.1,Titration of 25.0 cm³ of a dibasic acid requires 20.0 cm³ of 0.150 mol/dm³ NaOH for complete neutralisation. Find the acid concentration.,0.060 mol/dm³
+q7r3d5h-w8wv6r,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O13.1,Which equation describes the first hydrolysis of carbonate in sodium carbonate solution?,CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻
+qkf70wa-182hntg,Chemistry,"Acids, bases and salts",True,"new, author checked",C09-O14.1,"Which list gives the solutions of AlCl₃, NaCl and CH₃COONa in that order at 25 °C?","Acidic, neutral, alkaline"
 q1kstwt5-19sxsm3,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Which of these is an integer?,−7
 q138lrbt-1wrddbd,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: (−6) + 9.,3
 qhk7t60-1queo66,Mathematics,Number foundations: integers and signs,False,mathematics desk review,Foundation lesson only,Evaluate: 5 − (−4).,9
@@ -6913,16 +6924,16 @@ qe652j8-1dkhx3w,Chemistry,Atomic structure and the periodic table,False,pending,
 qmhg3t5-brv897,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O13.1,An ionic bond is formed mainly by ___.,transfer of electrons and electrostatic attraction
 q11qg6fr-k3l7vx,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O13.1,Which substance contains covalent bonds?,Water
 q1mf36tz-2j81vv,Chemistry,Chemical bonding and structure,False,chemistry desk review,C04-O15.1,Electrical conductivity of metals is associated with ___.,delocalised electrons
-q1y8ffhy-1f7sjdu,Chemistry,"Acids, bases, salts and indicators",False,pending,,A solution with pH 3 is ___.,acidic
-qsyebho-1yn01hk,Chemistry,"Acids, bases, salts and indicators",False,pending,,Acid + base generally produces salt and ___.,water
-q1f8dxfl-1dcl68n,Chemistry,"Acids, bases, salts and indicators",False,pending,,Which indicator is colourless in acid and pink in alkali?,phenolphthalein
+q1y8ffhy-1f7sjdu,Chemistry,"Acids, bases, salts and indicators",False,chemistry desk review,C09-O09.1,A solution with pH 3 is ___.,acidic
+qsyebho-1yn01hk,Chemistry,"Acids, bases, salts and indicators",False,chemistry desk review,C09-O05.1,Acid + base generally produces salt and ___.,water
+q1f8dxfl-1dcl68n,Chemistry,"Acids, bases, salts and indicators",False,chemistry desk review,C09-O04.1,Which indicator is colourless in acid and pink in alkali?,phenolphthalein
 qfzlrhv-1t8ocjz,Chemistry,The mole concept and chemical calculations,False,pending,,One mole contains approximately ___.,6.02×10²³ entities
 qf6lcxl-1gqy6pd,Chemistry,The mole concept and chemical calculations,False,pending,,Find the amount in moles in 20 g of a substance with molar mass 10 g mol⁻¹.,2 mol
 q1ba4ro0-1car3f6,Chemistry,The mole concept and chemical calculations,False,pending,,Balanced equation coefficients represent ___.,mole ratios
 q1qxc5a7-gez4q1,Chemistry,Introduction to organic chemistry,False,pending,,The functional group of alcohols is ___.,–OH
 qx3cm21-1172ch3,Chemistry,Introduction to organic chemistry,False,pending,,Alkenes contain at least one ___.,C=C double bond
 q1okev57-1r8s185,Chemistry,Introduction to organic chemistry,False,pending,,Successive members of a homologous series differ by ___.,CH₂
-q1371dv4-1c14ug4,Chemistry,"Acids, bases and salts",False,pending,,Which salt is formed when hydrochloric acid reacts completely with sodium hydroxide?,Sodium chloride
+q1371dv4-1c14ug4,Chemistry,"Acids, bases and salts",False,chemistry desk review,C09-O05.1,Which salt is formed when hydrochloric acid reacts completely with sodium hydroxide?,Sodium chloride
 q128ytwy-rooxzy,English,"Parts of speech: nouns, verbs and adjectives",False,English desk review,E01-O03.1,Which word is the verb in: “The technician repaired the phone”?,repaired
 q1h8oaic-nv4p04,English,"Parts of speech: nouns, verbs and adjectives",False,English desk review,E01-O03.1,Which word is an adjective in: “She bought a durable phone”?,durable
 q1e1ah8k-1s45b62,English,"Parts of speech: nouns, verbs and adjectives",False,English desk review,E01-O03.1,Which of these is an abstract noun?,Honesty

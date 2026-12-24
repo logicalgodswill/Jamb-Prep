@@ -621,3 +621,21 @@ P06-O08.1,P06-O08,5,P06-C11,5,orthogonal resolution,local rubric met
 P06-O09.1,P06-O09,5,P06-C12,5,resultant magnitude,local rubric met
 P06-O09.2,P06-O09,5,P06-C12,5,equilibrant direction,local rubric met
 P06-O10.1,P06-O10,5,P06-C13 P06-C14,5,stability and centre of gravity,local rubric met
+C09-O01.1,C09-O01,4,C09-C02,4,proton transfer and properties,local rubric met
+C09-O02.1,C09-O02,4,C09-C02,4,natural and mineral acids,local rubric met
+C09-O02.2,C09-O02,4,C09-C02,4,soluble and insoluble bases,local rubric met
+C09-O03.1,C09-O03,4,C09-C02,4,count ionisable hydrogens,local rubric met
+C09-O04.1,C09-O04,4,C09-C02,4,indicator colours,local rubric met
+C09-O05.1,C09-O05,4,C09-C02,4,precipitation and neutralisation,local rubric met
+C09-O05.2,C09-O05,4,C09-C02,4,metal oxide carbonate and metal routes,local rubric met
+C09-O06.1,C09-O06,4,C09-C02,4,normal acid basic and double salts,local rubric met
+C09-O07.1,C09-O07,4,C09-C03,4,strength and dissociation,local rubric met
+C09-O08.1,C09-O08,4,C09-C03,4,conductance at controlled concentration,local rubric met
+C09-O09.1,C09-O09,5,C09-C04,5,acid pH,local rubric met
+C09-O09.2,C09-O09,5,C09-C04,5,alkali pOH,local rubric met
+C09-O10.1,C09-O10,5,C09-C05,5,choose endpoint indicator,local rubric met
+C09-O11.1,C09-O11,5,C09-C05,5,read equivalence and steep interval,local rubric met
+C09-O12.1,C09-O12,5,C09-C05,5,titration stoichiometry,local rubric met
+C09-O12.2,C09-O12,5,C09-C04 C09-C05,5,dilution and mass concentration,local rubric met
+C09-O13.1,C09-O13,5,C09-C06,5,balance ionic hydrolysis,local rubric met
+C09-O14.1,C09-O14,5,C09-C06,5,predict salt solution pH,local rubric met

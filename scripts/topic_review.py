@@ -1,4 +1,5 @@
 """Check the evidence behind topic acceptance and reviewed practice."""
+from acid_check import assess as acids
 from equilibrium_check import assess as equilibrium
 from plane_solid_check import assess as geometry
 from solubility_check import assess as solubility
@@ -26,6 +27,7 @@ from mechanics_check import assess as mechanics
 from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
+    (acids,('Acids, bases and salts',)),
     (equilibrium,('Equilibrium of forces',)),
     (geometry,('Euclidean geometry and construction','Mensuration')),
     (solubility,('Solubility, solutions and colloids',)),

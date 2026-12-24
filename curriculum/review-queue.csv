@@ -1,5 +1,5 @@
 Subject,Topic,Practice,ID,Flags,Key status,Action
-Chemistry,"Acids, bases and salts",True,qr4eno-1g6qsjw,short explanation | similar stem and key,pending,Review within topic
+Chemistry,"Acids, bases and salts",True,qr4eno-1g6qsjw,short explanation | similar stem and key,chemistry desk review,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q184niyv-5afjhd,short explanation | similar stem and key,pending,Review within topic
 Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",True,q1on13zr-y6vrdb,short explanation | similar stem and key,pending,Review within topic
 Physics,Capacitors,True,q14swwsr-114njwx,repeated numerical template | short explanation,calculated,Review within topic
@@ -285,48 +285,26 @@ Physics,Waves,True,qlyp49l-t40kf,repeated numerical template | short explanation
 Physics,Waves,True,qrnnjbe-1tf5heo,repeated numerical template | short explanation,pending,Review within topic
 Physics,Waves,True,qsumco1-rib4fp,repeated numerical template | short explanation,calculated,Review within topic
 Physics,Waves,True,qt7hdij-s91m97,repeated numerical template | short explanation,calculated,Review within topic
-Chemistry,"Acids, bases and salts",True,q10dtw9f-1hbae1p,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q11qnjuu-ncoz7c,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q13xjavx-13xhyvz,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q14tg7nr-1txh997,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q17pqiif-1he9svp,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q19vjkjy-a8ceps,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1awrmna-vl3ncq,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1bwx5kh-1pmd01h,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1c43dol-rskzgx,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1d5iab9-1kaw7hv,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1h1kq72-md1s5y,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1jbcuoo-1y568ss,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1kox5bf-jt6eqr,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1kznwo5-13k7bc3,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1mbhlga-m58xc4,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1ry7i7-1t41ud5,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1sdarj8-5dmrw2,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1tje0xs-1pjhpu,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1wciimn-e6d62x,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1wqueo0-1e0wos4,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1x3mf2n-vi59g9,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q1yjl3yt-19bycn1,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q2b4h8x-zoi39n,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q2fi8g9-14nyybv,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q9pbz8v-1am8qgt,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,q9zpbz7-e6nurf,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qalan82-1rwrea6,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qeef1mv-zx2icz,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qejcetf-8rdlpd,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qil6n4v-jjxkej,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qkbgp5g-17hgibg,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qkeg3it-12m7go1,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qmijwko-140i1uy,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qpkmf0k-1u1hoss,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qr2ojm8-1d0ip6o,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qrhvj0n-1jjj76l,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qtec5b2-160qp18,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qu0jr8q-9fv8s2,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qvigj1b-221jm1,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qwbrfdr-fdlbuf,repeated numerical template,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qx1gqxj-6atvtn,short explanation,pending,Review within topic
-Chemistry,"Acids, bases and salts",True,qztonnc-11k6hz4,repeated numerical template,pending,Review within topic
+Chemistry,"Acids, bases and salts",True,q10dtw9f-1hbae1p,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q11qnjuu-ncoz7c,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q17pqiif-1he9svp,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1awrmna-vl3ncq,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1bwx5kh-1pmd01h,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1c43dol-rskzgx,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1h1kq72-md1s5y,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1jbcuoo-1y568ss,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1ry7i7-1t41ud5,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q1wqueo0-1e0wos4,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q2b4h8x-zoi39n,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q2fi8g9-14nyybv,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,q9zpbz7-e6nurf,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,qalan82-1rwrea6,short explanation,chemistry desk review,Review within topic
+Chemistry,"Acids, bases and salts",True,qmijwko-140i1uy,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,qpkmf0k-1u1hoss,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,qu0jr8q-9fv8s2,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,qvigj1b-221jm1,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,qwbrfdr-fdlbuf,repeated numerical template,calculated,Review within topic
+Chemistry,"Acids, bases and salts",True,qztonnc-11k6hz4,repeated numerical template,calculated,Review within topic
 Chemistry,Air,True,q9rs5c5-1b1ef7b,short explanation,chemistry desk review,Review within topic
 Chemistry,"Alkanoates, soaps and amines",True,q1il98he-1vcxphe,short explanation,chemistry desk review,Review within topic
 Chemistry,"Alkanoates, soaps and amines",True,q1s4gl9i-9f2m2g,short explanation,chemistry desk review,Review within topic
@@ -3286,9 +3264,9 @@ Physics,"Work, energy and power",True,qrdtnzr-prfh4n,repeated numerical template
 Physics,"Work, energy and power",True,qurriwa-1fznf2k,repeated numerical template,calculated,Review within topic
 Physics,"Work, energy and power",True,qw8ek0n-1f62gb5,repeated numerical template,calculated,Review within topic
 English,"Writer’s intention, mood and attitude",True,q1ngmw16-cyyur6,short explanation,English desk review,Review within topic
-Chemistry,"Acids, bases and salts",False,q1371dv4-1c14ug4,short explanation | similar stem and key,pending,Review within topic
+Chemistry,"Acids, bases and salts",False,q1371dv4-1c14ug4,short explanation | similar stem and key,chemistry desk review,Review within topic
 English,Antonyms,False,q1lptfst-158r575,short explanation | similar stem and key,English desk review,Review within topic
-Chemistry,"Acids, bases, salts and indicators",False,qsyebho-1yn01hk,short explanation,pending,Review within topic
+Chemistry,"Acids, bases, salts and indicators",False,qsyebho-1yn01hk,short explanation,chemistry desk review,Review within topic
 Chemistry,Atomic structure and the periodic table,False,q1myci5i-1g1accq,short explanation,pending,Review within topic
 Physics,Characteristics of sound waves,False,qu0j8e3-ubwyxf,short explanation,pending,Review within topic
 English,"Comprehension: inference, tone and main idea",False,qgkzv2t-9cmz67,short explanation,English desk review,Review within topic

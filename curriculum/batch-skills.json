@@ -1140,5 +1140,51 @@
   ],
   "P06-O10": [
     "13+14:stability and centre of gravity"
+  ],
+  "C09-O01": [
+    "02:proton transfer and properties"
+  ],
+  "C09-O02": [
+    "02:natural and mineral acids",
+    "02:soluble and insoluble bases"
+  ],
+  "C09-O03": [
+    "02:count ionisable hydrogens"
+  ],
+  "C09-O04": [
+    "02:indicator colours"
+  ],
+  "C09-O05": [
+    "02:precipitation and neutralisation",
+    "02:metal oxide carbonate and metal routes"
+  ],
+  "C09-O06": [
+    "02:normal acid basic and double salts"
+  ],
+  "C09-O07": [
+    "03:strength and dissociation"
+  ],
+  "C09-O08": [
+    "03:conductance at controlled concentration"
+  ],
+  "C09-O09": [
+    "04:acid pH",
+    "04:alkali pOH"
+  ],
+  "C09-O10": [
+    "05:choose endpoint indicator"
+  ],
+  "C09-O11": [
+    "05:read equivalence and steep interval"
+  ],
+  "C09-O12": [
+    "05:titration stoichiometry",
+    "04+05:dilution and mass concentration"
+  ],
+  "C09-O13": [
+    "06:balance ionic hydrolysis"
+  ],
+  "C09-O14": [
+    "06:predict salt solution pH"
   ]
 }
