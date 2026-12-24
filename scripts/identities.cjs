@@ -31,7 +31,9 @@ for(const version of ['2.6.0','2.6.1','2.6.2','2.7.0']){
   for(const [i,j] of run.order.entries()){
     const old=slots[ids[j]],current=reversed[restored.ids[j]];
     assert.equal(current.id,old.id);
-    assert.equal(current.o[restored.picks[i]],old.o[run.picks[i]]);
+    // Before revision 6, "stop" could also mean "abandon" without context.
+    const alternative=version!=='2.7.0' && ids[j]+347===4941 && run.picks[i]===1;
+    assert.equal(current.o[restored.picks[i]],old.o[alternative?old.a:run.picks[i]]);
   }
   assert.equal(restored.endAt,run.endAt);
 }
@@ -99,6 +101,19 @@ for(const [slot,option] of [[5435,1],[5435,2],[5435,3],[5436,0],[5436,1],[5436,2
   r.picks[179-j]=option;
   const save=encodeRun(r,slots);
   for(const raw of [{...save,revision:4},{...r,ids:r.ids.map(i=>i+347),bankVersion:'2.6.2'}]){
+    const restored=decodeRun(raw,reversed,indexFor(reversed));
+    assert.equal(restored.picks[179-j],reversed[restored.ids[j]].a);
+  }
+  assert.equal(decodeRun(save,slots,indexFor(slots)).picks[179-j],option);
+}
+
+for(const [slot,option] of [[4941,1],[4976,0],[4978,3],[4980,2]]){
+  const r={...run,ids:ids.slice(),picks:run.picks.slice()};
+  const j=slot===4941?ids.indexOf(4941-347):1;
+  r.ids[j]=slot-347;
+  r.picks[179-j]=option;
+  const save=encodeRun(r,slots);
+  for(const raw of [{...save,revision:5},{...r,ids:r.ids.map(i=>i+347),bankVersion:'2.6.2'}]){
     const restored=decodeRun(raw,reversed,indexFor(reversed));
     assert.equal(restored.picks[179-j],reversed[restored.ids[j]].a);
   }

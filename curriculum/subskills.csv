@@ -69,8 +69,8 @@ E01-O04.4,E01-O04,1,E01-C08,1,separate opinion from evidence,review pending
 E02-O01.1,E02-O01,2,E02-C08,2,ordinary usage,review pending
 E02-O01.2,E02-O01,2,E02-C08,2,figurative usage,review pending
 E02-O01.3,E02-O01,2,E02-C08 E02-C09,2,formal idioms,review pending
-E02-O02.1,E02-O02,2,E02-C02,2,contextual synonyms,review pending
-E02-O02.2,E02-O02,2,E02-C03,2,contextual antonyms,review pending
+E02-O02.1,E02-O02,2,E02-C02,2,contextual synonyms,local rubric met
+E02-O02.2,E02-O02,2,E02-C03,2,contextual antonyms,local rubric met
 E02-O03.1,E02-O03,2,E02-C07,2,recognise correct spelling,local rubric met
 E02-O03.2,E02-O03,2,E02-C07,2,correct misspellings,local rubric met
 E02-O04.1,E02-O04,2,E02-C04,2,clause structure,review pending
@@ -212,3 +212,53 @@ C18-O04.1,C18-O04,12,C18-C01,12,link products to social needs,local rubric met
 C18-O04.2,C18-O04,12,C18-C01,12,assess location and environmental constraints,local rubric met
 C18-O05.1,C18-O05,12,C18-C01,12,distinguish biological from conventional processes,local rubric met
 C18-O05.2,C18-O05,12,C18-C01,12,apply fermentation principles,local rubric met
+M09-O01.1,M09-O01,3,M09-C02,3,substitute and respect brackets,local rubric met
+M09-O01.2,M09-O01,3,M09-C02,3,test closure on a stated set,local rubric met
+M09-O01.3,M09-O01,3,M09-C02,3,prove or refute commutativity,local rubric met
+M09-O01.4,M09-O01,3,M09-C02,3,compare grouping orders,local rubric met
+M09-O01.5,M09-O01,3,M09-C02,3,test distributivity,local rubric met
+M09-O02.1,M09-O02,3,M09-C03,3,identify two-sided identity,local rubric met
+M09-O02.2,M09-O02,3,M09-C03,3,solve for inverses and check membership,local rubric met
+M10-O01.1,M10-O01,3,M10-C02,3,decide product dimensions,local rubric met
+M10-O01.2,M10-O01,3,M10-C02,3,add subtract and scale,local rubric met
+M10-O01.3,M10-O01,3,M10-C02,3,compute a row by column product,local rubric met
+M10-O01.4,M10-O01,3,M10-C02,3,solve a matrix equation by inverse multiplication,local rubric met
+M10-O02.1,M10-O02,3,M10-C03,3,two by two determinant,local rubric met
+M10-O02.2,M10-O02,3,M10-C03,3,three by three determinant,local rubric met
+M10-O02.3,M10-O02,3,M10-C03,3,use the singularity condition,local rubric met
+M10-O03.1,M10-O03,3,M10-C04,3,compute and verify a two by two inverse,local rubric met
+P09-O01.1,P09-O01,6,P09-C02,6,distinguish actual static friction and sliding friction,local rubric met
+P09-O02.1,P09-O02,6,P09-C03,6,normal reaction and limiting friction,local rubric met
+P09-O02.2,P09-O02,6,P09-C03,6,angle of repose,local rubric met
+P09-O03.1,P09-O03,6,P09-C04,6,beneficial grip and wear,local rubric met
+P09-O04.1,P09-O04,6,P09-C05,6,reduce unwanted friction,local rubric met
+P09-O05.1,P09-O05,6,P09-C06,6,temperature and viscosity,local rubric met
+P09-O05.2,P09-O05,6,P09-C06,6,interpret terminal motion,local rubric met
+P09-O06.1,P09-O06,6,P09-C07,6,Stokes drag and scaling,local rubric met
+P11-O01.1,P11-O01,7,P11-C02,7,proportional and elastic limits,local rubric met
+P11-O01.2,P11-O01,7,P11-C02,7,yield and fracture,local rubric met
+P11-O02.1,P11-O02,7,P11-C02,7,Hooke law and stiffness,local rubric met
+P11-O02.2,P11-O02,7,P11-C02,7,stress strain and Young modulus,local rubric met
+P11-O03.1,P11-O03,7,P11-C03,7,calibrate and read spring balances,local rubric met
+P11-O04.1,P11-O04,7,P11-C03,7,stored elastic energy,local rubric met
+P11-O04.2,P11-O04,7,P11-C03,7,work per original volume,local rubric met
+C04-O01.1,C04-O01,2,C04-C02,2,identify atoms molecules and ions,local rubric met
+C04-O02.1,C04-O02,2,C04-C02,2,identify experimental contributions,local rubric met
+C04-O02.2,C04-O02,2,C04-C02,2,atomic models and their limits,local rubric met
+C04-O03.1,C04-O03,2,C04-C03,2,count nucleons and neutrons,local rubric met
+C04-O03.2,C04-O03,2,C04-C03,2,count electrons in ions,local rubric met
+C04-O04.1,C04-O04,2,C04-C03,2,fill shells and subshells,local rubric met
+C04-O04.2,C04-O04,2,C04-C03,2,apply valence configurations,local rubric met
+C04-O05.1,C04-O05,2,C04-C03,2,identify common isotopes,local rubric met
+C04-O06.1,C04-O06,2,C04-C03,2,relate isotopy to mass number,local rubric met
+C04-O07.1,C04-O07,2,C04-C03,2,weight isotope masses,local rubric met
+C04-O07.2,C04-O07,2,C04-C03,2,derive isotope abundance,local rubric met
+C04-O08.1,C04-O08,2,C04-C04,2,distinguish s and p shapes,local rubric met
+C04-O09.1,C04-O09,2,C04-C04,2,orbital and subshell capacities,local rubric met
+C04-O10.1,C04-O10,2,C04-C05,2,deduce group and period,local rubric met
+C04-O10.2,C04-O10,2,C04-C05,2,order by atomic number,local rubric met
+C04-O11.1,C04-O11,2,C04-C05,2,identify periodic families,local rubric met
+C04-O11.2,C04-O11,2,C04-C05,2,compare chemical properties,local rubric met
+C04-O12.1,C04-O12,2,C04-C05,2,explain atomic and ionic radii,local rubric met
+C04-O12.2,C04-O12,2,C04-C05,2,explain ionisation energy and exceptions,local rubric met
+C04-O12.3,C04-O12,2,C04-C05,2,compare electronegativity and electron affinity,local rubric met

@@ -234,5 +234,113 @@
   "C18-O05": [
     "01:distinguish biological from conventional processes",
     "01:apply fermentation principles"
+  ],
+  "E02-O02": [
+    "02:contextual synonyms",
+    "03:contextual antonyms"
+  ],
+  "M09-O01": [
+    "02:substitute and respect brackets",
+    "02:test closure on a stated set",
+    "02:prove or refute commutativity",
+    "02:compare grouping orders",
+    "02:test distributivity"
+  ],
+  "M09-O02": [
+    "03:identify two-sided identity",
+    "03:solve for inverses and check membership"
+  ],
+  "M10-O01": [
+    "02:decide product dimensions",
+    "02:add subtract and scale",
+    "02:compute a row by column product",
+    "02:solve a matrix equation by inverse multiplication"
+  ],
+  "M10-O02": [
+    "03:two by two determinant",
+    "03:three by three determinant",
+    "03:use the singularity condition"
+  ],
+  "M10-O03": [
+    "04:compute and verify a two by two inverse"
+  ],
+  "P09-O01": [
+    "02:distinguish actual static friction and sliding friction"
+  ],
+  "P09-O02": [
+    "03:normal reaction and limiting friction",
+    "03:angle of repose"
+  ],
+  "P09-O03": [
+    "04:beneficial grip and wear"
+  ],
+  "P09-O04": [
+    "05:reduce unwanted friction"
+  ],
+  "P09-O05": [
+    "06:temperature and viscosity",
+    "06:interpret terminal motion"
+  ],
+  "P09-O06": [
+    "07:Stokes drag and scaling"
+  ],
+  "P11-O01": [
+    "02:proportional and elastic limits",
+    "02:yield and fracture"
+  ],
+  "P11-O02": [
+    "02:Hooke law and stiffness",
+    "02:stress strain and Young modulus"
+  ],
+  "P11-O03": [
+    "03:calibrate and read spring balances"
+  ],
+  "P11-O04": [
+    "03:stored elastic energy",
+    "03:work per original volume"
+  ],
+  "C04-O01": [
+    "02:identify atoms molecules and ions"
+  ],
+  "C04-O02": [
+    "02:identify experimental contributions",
+    "02:atomic models and their limits"
+  ],
+  "C04-O03": [
+    "03:count nucleons and neutrons",
+    "03:count electrons in ions"
+  ],
+  "C04-O04": [
+    "03:fill shells and subshells",
+    "03:apply valence configurations"
+  ],
+  "C04-O05": [
+    "03:identify common isotopes"
+  ],
+  "C04-O06": [
+    "03:relate isotopy to mass number"
+  ],
+  "C04-O07": [
+    "03:weight isotope masses",
+    "03:derive isotope abundance"
+  ],
+  "C04-O08": [
+    "04:distinguish s and p shapes"
+  ],
+  "C04-O09": [
+    "04:orbital and subshell capacities"
+  ],
+  "C04-O10": [
+    "05:deduce group and period",
+    "05:order by atomic number"
+  ],
+  "C04-O11": [
+    "05:identify periodic families",
+    "05:compare chemical properties"
+  ],
+  "C04-O12": [
+    "05:explain atomic and ionic radii",
+    "05:explain ionisation energy and exceptions",
+    "05:compare electronegativity and electron affinity"
   ]
 }

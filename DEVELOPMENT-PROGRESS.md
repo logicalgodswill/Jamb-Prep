@@ -1,5 +1,17 @@
 # JAMB Prep development progress
 
+## Curriculum milestone after 83b425d
+
+Eight more lesson topics met the local rubric. Synonyms and antonyms, binary operations and matrices, friction and elasticity, atomic structure and the periodic table account for 521 earlier identities and 36 new applications. See curriculum/english-batch.md, binary-batch.md, mechanics-wave.md and chem-final.md for methods and exceptions. Corrections include four impossible electron distributions, friction rounding, the distinction between elastic and proportional limits, and four explanations that confused examples with proof of commutativity.
+
+Across the three batches since 0617f27, 31 topics now meet the rubric including the original five. Of 594 detailed statements, 102 meet it, eight have partial review and 484 have only provisional matches. Of 263 defined skills, 228 meet it. The skill denominator omits undecomposed material. UTME 2027 applicability remains unconfirmed.
+
+Of 6,677 identities, 2,329 have calculated keys and 839 have desk review. Another 162 are author checked only and 3,347 await review. These categories do not certify distractors or whole papers. The 6,590 practice identities include provisional material. Comparing browser exports against 0617f27, curriculum/accelerated-changes.csv records 123 additions and 1,247 edited identities including 1,244 explanation, 252 prompt and 221 option changes with overlap. No original identities were lost. All 6,474 earlier exam slots retain ID, choice order by ID and key index.
+
+Local checks passed for source, identity, traceability, academic rules, 1,000 seeded papers, scoring, reviewed rounds, touch navigation, 18 offline assets, backup and recovery. Chromium resumed interrupted papers from 34d113e, d2a2cc8, bc1762d, 9026072, dc8af5b, 0617f27, 71c980e and 83b425d and recovered after a failed update. Hosted runs 51471459134 and 51472375124 passed for the first two batches. Physical itel A06 trials, external moderation and reviewed full mocks remain open.
+
+Next, map English concord to E02-O04, review each eligible item and exercise legacy responses. Parallel candidates are Sets, Scalars and vectors and C04-O13–22 bonding and nuclear chemistry. Recovery bundle phase3-31-topics.bundle is kept outside the worktree.
+
 ## Further topic review after 71c980e
 
 Local acceptance covers 23 topics cumulatively, including all five Oral Forms lesson topics, Variation, Progressions, Pressure, Liquids at rest, Separation and Chemistry and industry. The matrix records 74/594 local full statements and 176/213 defined skills. The previous eight-topic milestone passed hosted run 51471459134. A total of 1,338 older records are available in Reviewed practice across 151 topic-skill groups. The full simulation continues to include provisional questions.

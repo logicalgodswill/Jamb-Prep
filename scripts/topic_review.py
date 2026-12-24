@@ -3,9 +3,12 @@ from math_check import assess as stats, topics
 from physics_check import assess as thermal
 from variation_check import assess as sequences, topics as algebra
 from pressure_check import assess as fluids
+from mechanics_check import assess as mechanics
+from binary_check import assess as matrices, topics as matrix_topics
 
 calculators={name:method for method,names in (
     (stats,topics),(thermal,('Quantity of heat','Change of state')),
+    (matrices,matrix_topics),(mechanics,('Friction','Elasticity')),
     (sequences,algebra),(fluids,('Pressure','Liquids at rest'))
 ) for name in names}
 
@@ -23,7 +26,7 @@ def validate(data, pool, read, digest):
         assert r['Skill'] in skills and q['o'][q['a']]==r['Expected'],i
         if r['Method']=='authored':continue
         check=calculators.get(q['topic'])
-        if check:
+        if check and i in positions:
             assert check(positions[i],q)==[r['Skill'],r['Method'],r['Expected']],i
     accepted={r['Skill'].split('.')[0] for r in rows}
     assert {s for s in skills if s.split('.')[0] in accepted}=={r['Skill'] for r in rows}

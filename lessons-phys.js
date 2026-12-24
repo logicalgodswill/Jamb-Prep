@@ -41,11 +41,13 @@ LP('Work, energy and power','Work, energy and power',[
 
 LP('Friction','Friction',[
  ['Types','Static friction opposes the start of motion and rises to a maximum (limiting friction). Dynamic (sliding) friction acts when sliding occurs and is usually smaller. Rolling friction is smaller still.'],
- ['Coefficient','Limiting friction F = μR, where R is the normal reaction. On a horizontal surface R = mg. On a slope that is just about to slip, tan θ = μ.'],
- ['Advantages and reduction','Friction lets us walk, grip and brake. It wastes energy as heat and causes wear. Reduce it by lubrication, polishing, ball bearings or streamlining. Viscosity is the internal friction of a fluid; terminal velocity is reached when drag equals weight (Stokes’ law: F = 6πηrv).'],
+ ['Coefficient','Limiting friction F = μR, where R is the normal reaction. For a level block with no other vertical forces R = mg. On a slope that is just about to slip, tan θ = μ.'],
+ ['Advantages and reduction','Friction lets us walk, grip and brake. It wastes energy as heat and causes wear. Reduce it by lubrication, polishing, ball bearings or streamlining. Viscosity is the internal friction of a fluid; a sinking sphere reaches terminal velocity when drag plus upthrust balances weight (Stokes’ law: F = 6πηrv).'],
+ ['Measure friction','Pull a block horizontally with a spring balance. Before sliding, static friction equals the applied force and may be zero. Record the peak just before slipping and the steady reading while sliding at constant speed. For weight 40 N, peak 16 N and steady pull 12 N, the limiting coefficient is 16/40 = 0.40 and the sliding coefficient is 12/40 = 0.30. Repeat with different loads. On a tilting board the threshold gives μ = mg sin θ/(mg cos θ) = tan θ.'],
+ ['Settling through oil','For slow creeping flow around a small isolated sphere, drag D = 6πηrv. Viscosity η has units Pa s and usually decreases when a liquid warms. For η = 1 Pa s, radius 0.001 m and speed 0.01 m/s, drag is about 1.88 × 10⁻⁴ N. A dense sphere accelerates until drag plus buoyancy equals weight. Use equal distance markers in a wide transparent tube. Equal successive travel times indicate steady motion. At terminal speed 6πηrv = (4πr³/3)(ρsphere − ρliquid)g, so v increases with radius squared and density difference but decreases with viscosity.'],
  ['Steps','Draw the forces, find R, then use F = μR to find the friction or the force needed to start motion.']
-],'A 5 kg block with μ = 0.4: R = 50 N; limiting friction = 0.4 × 50 = 20 N.',[
- ['A body of weight 50 N needs 20 N to start sliding. μ is ___.',['0.4','2.5','0.25','4'],0,'20/50.'],
+],'On level ground with g = 10 m/s², a 5 kg block with μ = 0.4 and a horizontal pull: R = 50 N; limiting friction = 0.4 × 50 = 20 N.',[
+ ['A body of weight 50 N needs 20 N to start sliding. μ is ___.',['0.4','2.5','0.25','4'],0,'Assume a horizontal pull on level ground. The normal reaction equals the weight. Divide 20 by 50 to get 0.4.'],
  ['Friction is reduced by ___.',['lubrication','roughening the surface','adding load','using sandpaper'],0,'A lubricant separates the surfaces.'],
  ["A body has coefficient of limiting friction 0.4 and normal reaction 50 N. Limiting friction is ___.",["20 N","125 N","50.4 N","10 N"],0,"F=μR=0.4×50=20 N."],
  ["A 10 kg block rests on a horizontal surface where μ=0.3. Taking g=10 m/s², the limiting friction is ___.",["30 N","3 N","100 N","300 N"],0,"R=mg=100 N; F=μR=0.3×100=30 N."],
@@ -64,13 +66,15 @@ LP('Simple machines','Simple machines',[
  ["A machine has mechanical advantage 3 and velocity ratio 5. Its efficiency is ___.",["60%","150%","40%","8%"],0,"Efficiency=MA/VR×100=3/5×100=60%."]]),
 
 LP('Elasticity','Elasticity',[
- ['Hooke’s law','The extension e is proportional to the applied force F up to the elastic limit: F = ke, where k is the spring constant (N/m). Beyond the elastic limit the material is permanently deformed (plastic).'],
- ['Stress, strain, Young’s modulus','Stress = F/A (Pa); strain = extension/original length; Young’s modulus Y = stress/strain = FL/(Ae). The area under a force–extension graph is the work done: ½Fe = ½ke².'],
+ ['Hooke’s law','The extension e is proportional to the applied force F up to the limit of proportionality: F = ke, where k is the spring constant (N/m). Beyond the elastic limit the material is permanently deformed (plastic).'],
+ ['Stress, strain, Young’s modulus','Stress = F/A (Pa); strain = extension/original length; Young’s modulus Y = stress/strain = FL/(Ae). The area under a force–extension graph is the work done. For a linear spring starting unloaded this is ½Fe = ½ke².'],
  ['Force–extension curves','The graph is straight to the limit of proportionality, then curves; yield point, then breaking point. A spring balance uses Hooke’s law to measure force.'],
+ ['Read the graph','<svg viewBox="0 0 290 146" width="100%" role="img" aria-label="Load rises linearly from O to P, then curves to yield Y and ends at fracture B"><g stroke="currentColor" fill="none" stroke-width="2"><path d="M30 12V120H278 M30 120L95 55Q110 38 128 38H165Q200 10 242 28"/></g><g fill="currentColor" font-size="12"><text x="4" y="11">F/N</text><text x="20" y="134">O</text><text x="83" y="50">P</text><text x="130" y="32">Y</text><text x="246" y="28">B</text><text x="175" y="137">Extension / m</text></g></svg>In this schematic ductile test, slope OP is stiffness. After P, unloading may still restore original length until the elastic limit. Beyond it a permanent set remains. Near Y a large extension occurs with little load change. B marks fracture. For linear loading the stored energy per original volume is ½Fe/(AL) = ½ × stress × strain. At stress 10 MPa and strain 0.001 this is 5000 J/m³.'],
+ ['Calibrate a balance','Zero the unloaded pointer. Add known weights in steps and plot force vertically against extension measured from the unloaded length. If 2 N gives 1 cm within the linear range, 3.5 cm represents 7 N. Check that the pointer returns to zero and read at eye level. For a wire 2 m long stretched by 1 mm under stress 50 MPa, strain is 0.001/2 and Young modulus is 50 × 10⁶/0.0005 = 10¹¹ Pa.'],
  ['Method','Convert cm to m and mm² to m². Use ½ke² for energy stored.']
 ],'A spring of k = 200 N/m is stretched 5 cm: E = ½ × 200 × 0.05² = 0.25 J.',[
- ['A spring extends 2 cm under 10 N. The spring constant is ___.',['500 N/m','5 N/m','20 N/m','200 N/m'],0,'10/0.02.'],
- ['Young’s modulus is defined as ___.',['stress ÷ strain','strain ÷ stress','force × area','load ÷ extension'],0,'Y = stress/strain.'],
+ ['A spring extends 2 cm under 10 N. The spring constant is ___.',['500 N/m','5 N/m','20 N/m','200 N/m'],0,'Convert 2 cm to 0.02 m. Divide force by extension to obtain 10/0.02 = 500 N/m.'],
+ ['Young’s modulus is defined as ___.',['stress ÷ strain','strain ÷ stress','force × area','load ÷ extension'],0,'Divide tensile stress by strain in the linear region. Strain is dimensionless, so Young modulus is measured in pascals.'],
  ["A spring of force constant 200 N/m is extended by 0.05 m. The applied force is ___.",["10 N","4,000 N","250 N","0.25 N"],0,"Hooke’s law F=kx=200×0.05=10 N."],
  ["A wire of original length 2 m extends by 1 mm under a stress of 2×10⁷ Pa. Its Young's modulus is ___.",["4×10¹⁰ Pa","2×10¹⁰ Pa","4×10⁷ Pa","1×10¹⁰ Pa"],0,"Strain=0.001/2=5×10⁻⁴; Y=stress/strain=2×10⁷/(5×10⁻⁴)=4×10¹⁰ Pa."],
  ["A spring extends 4 cm under a force of 8 N. Assuming Hooke's law, the force needed for 7 cm extension is ___.",["14 N","12 N","16 N","7 N"],0,"F∝x; F=8×7/4=14 N."]]),
