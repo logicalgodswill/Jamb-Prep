@@ -48,7 +48,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
         browser=pw.chromium.launch(executable_path=os.getenv('CHROMIUM') or which('chromium'))
         page=browser.new_page()
         page.goto('http://127.0.0.1:%s/'%server.server_port)
-        d=page.evaluate('({reviewedGroups,courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
+        d=page.evaluate('({reviewedGroups,checkedIndices:[...reviewedSlots],courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
         browser.close()
     server.shutdown()
 bank={q['id']:q for q in d['practiceBank']}
@@ -203,7 +203,10 @@ for r in read('objectives.csv')+read('general.csv'):
         elif q['subject']==s and q['topic'] in scope and words(q['q'])&vocab:ids.append(id)
     status='partial candidate' if bodies or examples or ids else 'uncovered by scan'
     if key in direct.values():status='partial reviewed'
-    if key in ('M01-O02','P40-O12','C15-O27'):status='full reviewed'
+    if key in ('P40-O12','C15-O27'):
+        ids=[i for i,objective in direct.items() if objective==key]
+        assert ids
+        status='full reviewed'
     if key.startswith('M01-'):
         ids=[i for i,k in topic.items() if k.startswith(key+'.')]
         status='full reviewed'
@@ -240,3 +243,49 @@ assert len(set(r[0] for r in matrix))==len(matrix)==608
 write('coverage.csv','ID|Subject|From|To|Objective|Evidence status|Source group requirements|Lesson scope|Body candidates|Example candidates|SVG in scope|Question candidates',matrix)
 for s in d['courses']:
     print(s,collections.Counter(r[5] for r in matrix if r[1]==s and '-G' not in r[0]))
+
+# Evidence for selection is stricter than lesson coverage. Count explicit
+# links only. Grouped English passages may lack an individual skill label.
+skills={r['ID']:r for r in read('subskills.csv')}
+parents={r['Parent'] for r in skills.values()}
+duplicates={'P29-O04':'P05-O01','P29-O05':'P05-O02'}
+assert parents.isdisjoint(duplicates)
+assert parents|duplicates.keys()=={r['ID'] for r in read('objectives.csv')}
+checked={d['examSlots'][i]['id'] for i in d['checkedIndices']}
+statuses={row[0]:row[4] for row in ledger}
+assert all(statuses[i] not in ('pending','new, author checked') for i in checked)
+linked=collections.defaultdict(set)
+for groups in d['reviewedGroups'].values():
+    for sk,positions in groups.items():
+        linked[sk].update(d['examSlots'][i]['id'] for i in positions)
+for mapping in (topic,loci,{i:k for i,(k,_) in force.items()},
+                {i:k for i,(k,_) in desk.items()},
+                {i:r['Skill'] for i,r in reviews.items()},
+                {i:r['skill'] for i,r in extended.items()},
+                {i:k+'.1' for i,k in direct.items() if k in ('P40-O12','C15-O27','P02-O06','C15-O25')}):
+    for i,sk in mapping.items():
+        linked[sk].add(i)
+assert set(linked)==set(skills),set(linked)^set(skills)
+breakdown=[]
+for sk,skill in skills.items():
+    available=linked[sk]&checked
+    provisional={i for i in linked[sk] if statuses[i]=='new, author checked'}
+    breakdown.append([sk,skill['Parent'],skill['Skill'],len(available),len(provisional),
+                      ' '.join(sorted(available)),' '.join(sorted(provisional)),
+                      ' '.join(sorted(linked[sk]-available-provisional))])
+write('reviewed-skills.csv','Skill|Parent|Description|Reviewed pool|Author only|Reviewed pool IDs|Author only IDs|Other linked IDs',breakdown)
+by_parent=collections.defaultdict(list)
+for row in breakdown:
+    by_parent[row[1]].append(row)
+depth=[]
+for row in read('objectives.csv'):
+    key=row['ID']
+    parent=duplicates.get(key,key)
+    sub=by_parent[parent]
+    count=sum(bool(x[3]) for x in sub)
+    state='all' if count==len(sub) else 'some' if count else 'none'
+    depth.append([key,row['Subject'],row['First page'],parent,len(sub),count,state,
+                  ' '.join(x[0] for x in sub if not x[3])])
+write('reviewed-objectives.csv','Objective|Subject|Page|Evidence parent|Mapped skills|Skills in reviewed pool|Reviewed skill representation|Skills without reviewed pool links',depth)
+print('Reviewed pool',len(checked),'slots,',sum(bool(x[3]) for x in breakdown),'of',len(skills),'skills')
+print('Objective representation',collections.Counter(r[6] for r in depth))

@@ -1,10 +1,12 @@
-"""Assessable units for the first reviewed strand and English. Unmapped topics remain open."""
+"""Map detailed objectives to assessable skills, excluding repeated gravitation rows."""
 import csv,json
 from pathlib import Path
 base=Path(__file__).resolve().parents[1]/'curriculum'
 source={r['ID']:r for r in csv.DictReader((base/'objectives.csv').open())}
 content={r['ID']:r for r in csv.DictReader((base/'requirements.csv').open())}
 groups={
+'P40-O12':'03:identify isotopes from proton and neutron counts',
+'C15-O27':'21:distinguish uses of coke and synthesis gas',
 'C05-O01':'03:evidence for a mixture|02:identify dry volume proportions',
 'C05-O02':'02:remove condensable impurities|03:separate fractions by volatility',
 'C05-O03':'02:humidity and wet basis|02:biological and pollution sources',
@@ -43,4 +45,4 @@ with (base/'subskills.csv').open('w') as out:
             refs,name=unit.split(':')
             ids=[parent[:3]+'-C'+i for i in refs.split('+')]
             pages=sorted({content[i]['First page'] for i in ids})
-            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent in batch or parent.startswith(('M01','M13','P36','E02-O03','C05')) or parent=='E02-O04' else 'review pending'])
+            w.writerow([f'{parent}.{n}',parent,source[parent]['First page'],' '.join(ids),' '.join(pages),name,'local rubric met' if parent in batch or parent in ('P40-O12','C15-O27') or parent.startswith(('M01','M13','P36','E02-O03','C05')) or parent=='E02-O04' else 'review pending'])

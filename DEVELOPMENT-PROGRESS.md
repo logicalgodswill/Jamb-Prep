@@ -1,5 +1,13 @@
 # JAMB Prep development progress
 
+## Pool reconciliation after ebcd1a7
+
+GitHub head matched ebcd1a7 and hosted audit 51662406046 passed. Recovered the unfinished checked-pool reports. The stronger test caught quantitative Doppler extensions 6073 and 6077 in the reviewed practice rotation, despite their exclusion from CBT. Removed them from that rotation together with retired aliases 2738 and 3723. Historical exams and ordinary extension practice remain available. No current question or saved reference was deleted.
+
+The regenerated reviewed-skills and reviewed-objectives ledgers count explicit links to eligible slots, separately from the broad historical coverage rubric. Two earlier assessments P40-O12 and C15-O27 now have granular mappings. P29-O04 and O05 reuse P05 without duplicate skills. New release decisions should use these stricter reports. Next independently recompute provisional numerical applications and bring previously calculated base-conversion applications into the eligible rotation.
+
+Local audit, identity and cache checks, 2,000 seeded papers, navigation, storage, and offline recovery from be58705, 2793b18 and ebcd1a7 passed, including interrupted installation. 6411 eligible checked slots, 721/974 explicitly linked skills. Of 594 source rows, 367 have all skills represented, 92 some, 135 none. These counts describe question selection evidence only.
+
 ## Instruments and spectrum after 24901ad
 
 Hosted 51661933943 passed for mirrors. Verified the remaining 80 historical records, rechecking 34 previously calculated ones too. Added 11 provisional questions, telescope paths and filter diagram. Distinguished the conventional spectrum order from overlapping X-ray and gamma energies and replaced the misleading surgical sterilisation context. The historical 6139 lens-power slot stays in its original topic for compatibility, linked to P28-O03. P29-O04 and O05 repeat P05-O01 and O02 on page 13. Traceability reuses their page 4 evidence without adding skills. The science sampler now shuffles skill representatives after picking variants to reduce weighting by template volume. All eligible reviewed science topics appeared over 1,000 seeded reviewed papers. A further 1,000 standard papers, legacy identity, scoring, storage, offline startup and upgrade from 24901ad passed locally.

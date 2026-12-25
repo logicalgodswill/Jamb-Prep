@@ -161,6 +161,7 @@ def check_bank(page):
       check(baseSkills.flat().every(id=>slotIndex.has(id)),'review pool identity');
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
+      check([...reviewedSlots].every(i=>!retiredSlots.has(i)&&![4762,6073,6077].includes(i)),'ineligible reviewed slot');
       check(readingBlocks.length===10 && readingBlocks.flat().length===60,'complete reviewed blocks');
       document.getElementById('extendedReading').click();
       const longSet=extendedRound();
