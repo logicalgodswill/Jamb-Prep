@@ -1,7 +1,7 @@
 Objective,Subject,Page,Evidence parent,Mapped skills,Skills in reviewed pool,Reviewed skill representation,Skills without reviewed pool links
 M01-O01,Mathematics,2,M01-O01,4,4,all,
-M01-O02,Mathematics,2,M01-O02,5,3,some,M01-O02.3 M01-O02.5
-M01-O03,Mathematics,2,M01-O03,5,4,some,M01-O03.5
+M01-O02,Mathematics,2,M01-O02,5,5,all,
+M01-O03,Mathematics,2,M01-O03,5,5,all,
 M02-O01,Mathematics,2,M02-O01,2,2,all,
 M02-O02,Mathematics,2,M02-O02,2,2,all,
 M02-O03,Mathematics,2,M02-O03,4,4,all,
@@ -91,7 +91,7 @@ P03-O02,Physics,2,P03-O02,1,1,all,
 P03-O03,Physics,2,P03-O03,4,3,some,P03-O03.4
 P03-O04,Physics,3,P03-O04,2,2,all,
 P03-O05,Physics,3,P03-O05,2,2,all,
-P03-O06,Physics,3,P03-O06,2,0,none,P03-O06.1 P03-O06.2
+P03-O06,Physics,3,P03-O06,2,1,some,P03-O06.2
 P04-O01,Physics,3,P04-O01,1,0,none,P04-O01.1
 P04-O02,Physics,3,P04-O02,1,0,none,P04-O02.1
 P04-O03,Physics,3,P04-O03,1,0,none,P04-O03.1
@@ -108,12 +108,12 @@ P04-O13,Physics,3,P04-O13,1,1,all,
 P04-O14,Physics,3,P04-O14,1,1,all,
 P04-O15,Physics,3,P04-O15,1,0,none,P04-O15.1
 P04-O16,Physics,3,P04-O16,1,0,none,P04-O16.1
-P04-O17,Physics,3,P04-O17,1,0,none,P04-O17.1
+P04-O17,Physics,3,P04-O17,1,1,all,
 P04-O18,Physics,4,P04-O18,1,1,all,
 P04-O19,Physics,4,P04-O19,2,1,some,P04-O19.2
 P04-O20,Physics,4,P04-O20,1,1,all,
 P04-O21,Physics,4,P04-O21,2,2,all,
-P04-O22,Physics,4,P04-O22,1,0,none,P04-O22.1
+P04-O22,Physics,4,P04-O22,1,1,all,
 P04-O23,Physics,4,P04-O23,1,0,none,P04-O23.1
 P04-O24,Physics,4,P04-O24,1,1,all,
 P05-O01,Physics,4,P05-O01,1,0,none,P05-O01.1
@@ -125,11 +125,11 @@ P05-O06,Physics,4,P05-O06,1,1,all,
 P05-O07,Physics,4,P05-O07,1,1,all,
 P06-O01,Physics,5,P06-O01,1,1,all,
 P06-O02,Physics,5,P06-O02,1,1,all,
-P06-O03,Physics,5,P06-O03,2,1,some,P06-O03.2
+P06-O03,Physics,5,P06-O03,2,2,all,
 P06-O04,Physics,5,P06-O04,1,1,all,
 P06-O05,Physics,5,P06-O05,2,2,all,
 P06-O06,Physics,5,P06-O06,1,0,none,P06-O06.1
-P06-O07,Physics,5,P06-O07,2,1,some,P06-O07.2
+P06-O07,Physics,5,P06-O07,2,2,all,
 P06-O08,Physics,5,P06-O08,1,0,none,P06-O08.1
 P06-O09,Physics,5,P06-O09,2,1,some,P06-O09.2
 P06-O10,Physics,5,P06-O10,1,1,all,
@@ -159,16 +159,16 @@ P10-O01,Physics,6,P10-O01,1,0,none,P10-O01.1
 P10-O02,Physics,6,P10-O02,5,4,some,P10-O02.5
 P11-O01,Physics,7,P11-O01,2,1,some,P11-O01.2
 P11-O02,Physics,7,P11-O02,2,2,all,
-P11-O03,Physics,7,P11-O03,1,0,none,P11-O03.1
-P11-O04,Physics,7,P11-O04,2,1,some,P11-O04.2
+P11-O03,Physics,7,P11-O03,1,1,all,
+P11-O04,Physics,7,P11-O04,2,2,all,
 P12-O01,Physics,7,P12-O01,2,2,all,
 P12-O02,Physics,7,P12-O02,2,2,all,
 P12-O03,Physics,7,P12-O03,1,1,all,
-P12-O04,Physics,7,P12-O04,1,0,none,P12-O04.1
+P12-O04,Physics,7,P12-O04,1,1,all,
 P12-O05,Physics,7,P12-O05,1,1,all,
 P12-O06,Physics,7,P12-O06,1,1,all,
 P12-O07,Physics,7,P12-O07,2,1,some,P12-O07.2
-P13-O01,Physics,7,P13-O01,3,2,some,P13-O01.3
+P13-O01,Physics,7,P13-O01,3,3,all,
 P13-O02,Physics,7,P13-O02,2,2,all,
 P13-O03,Physics,7,P13-O03,3,2,some,P13-O03.3
 P14-O01,Physics,7,P14-O01,1,1,all,
@@ -179,7 +179,7 @@ P14-O05,Physics,7,P14-O05,2,2,all,
 P15-O01,Physics,8,P15-O01,2,1,some,P15-O01.2
 P15-O02,Physics,8,P15-O02,1,1,all,
 P15-O03,Physics,8,P15-O03,1,1,all,
-P15-O04,Physics,8,P15-O04,2,0,none,P15-O04.1 P15-O04.2
+P15-O04,Physics,8,P15-O04,2,1,some,P15-O04.1
 P15-O05,Physics,8,P15-O05,1,1,all,
 P16-O01,Physics,8,P16-O01,1,1,all,
 P16-O02,Physics,8,P16-O02,5,5,all,
@@ -286,9 +286,9 @@ P32-O04,Physics,14,P32-O04,4,3,some,P32-O04.4
 P33-O01,Physics,14,P33-O01,1,1,all,
 P33-O02,Physics,14,P33-O02,1,1,all,
 P33-O03,Physics,14,P33-O03,1,1,all,
-P33-O04,Physics,14,P33-O04,3,2,some,P33-O04.3
+P33-O04,Physics,14,P33-O04,3,3,all,
 P33-O05,Physics,14,P33-O05,2,1,some,P33-O05.2
-P33-O06,Physics,14,P33-O06,3,1,some,P33-O06.2 P33-O06.3
+P33-O06,Physics,14,P33-O06,3,3,all,
 P33-O07,Physics,15,P33-O07,1,0,none,P33-O07.1
 P33-O08,Physics,15,P33-O08,2,2,all,
 P34-O01,Physics,15,P34-O01,2,2,all,
@@ -306,9 +306,9 @@ P35-O07,Physics,15,P35-O07,1,0,none,P35-O07.1
 P35-O08,Physics,15,P35-O08,1,1,all,
 P35-O09,Physics,15,P35-O09,1,1,all,
 P35-O10,Physics,15,P35-O10,2,0,none,P35-O10.1 P35-O10.2
-P36-O01,Physics,16,P36-O01,4,3,some,P36-O01.4
+P36-O01,Physics,16,P36-O01,4,4,all,
 P36-O02,Physics,16,P36-O02,2,2,all,
-P36-O03,Physics,16,P36-O03,2,0,none,P36-O03.1 P36-O03.2
+P36-O03,Physics,16,P36-O03,2,1,some,P36-O03.2
 P36-O04,Physics,16,P36-O04,1,1,all,
 P36-O05,Physics,16,P36-O05,2,0,none,P36-O05.1 P36-O05.2
 P36-O06,Physics,16,P36-O06,1,0,none,P36-O06.1
@@ -354,7 +354,7 @@ P40-O08,Physics,18,P40-O08,1,1,all,
 P40-O09,Physics,18,P40-O09,1,0,none,P40-O09.1
 P40-O10,Physics,18,P40-O10,1,1,all,
 P40-O11,Physics,18,P40-O11,1,0,none,P40-O11.1
-P40-O12,Physics,18,P40-O12,1,0,none,P40-O12.1
+P40-O12,Physics,18,P40-O12,1,1,all,
 P40-O13,Physics,18,P40-O13,2,1,some,P40-O13.2
 P40-O14,Physics,18,P40-O14,2,1,some,P40-O14.2
 P40-O15,Physics,18,P40-O15,2,0,none,P40-O15.1 P40-O15.2

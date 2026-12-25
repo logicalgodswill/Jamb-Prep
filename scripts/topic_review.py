@@ -84,21 +84,34 @@ calculators={name:method for method,names in (
 ) for name in names}
 
 def validate(data, pool, read, digest):
+    from application_evidence import SOLUTIONS, verify
     rows=read('topic-review.csv')
     reviews={r['ID']:r for r in rows}
     assert len(rows)==len(reviews)
     skills={r['ID'] for r in read('subskills.csv')}
     slots=data['examSlots']
     positions={q['id']:i for i,q in enumerate(slots)}
+    applied=set()
+    for r in read('application-links.csv'):
+        pos=int(r['Slot'])
+        q=slots[pos]
+        assert positions[r['ID']]==pos and q['id'] not in reviews
+        reviews[q['id']]=dict(r,Subject=q['subject'],Topic=q['topic'],Expected=verify(pos,q),Method='calculated')
     for i,r in reviews.items():
         q=pool[i]
         assert digest(q)==r['Fingerprint'],i
         assert q['topic']==r['Topic'] and q['subject']==r['Subject']
         assert r['Skill'] in skills and q['o'][q['a']]==r['Expected'],i
+        pos=positions.get(i)
+        if pos in SOLUTIONS or pos==6435:
+            assert r['Method']=='calculated' and r['Expected']==verify(pos,q)
+            applied.add(pos)
+            continue
         if r['Method']=='authored':continue
         check=calculators.get(q['topic'])
         if check and i in positions:
             assert check(positions[i],q)==[r['Skill'],r['Method'],r['Expected']],i
+    assert applied==set(SOLUTIONS)|{6435}
     assessed={r['Skill'] for r in rows}
     accepted={s.split('.')[0] for s in assessed if all(t in assessed for t in skills if t.split('.')[0]==s.split('.')[0])}
     assert {s for s in skills if s.split('.')[0] in accepted}=={s for s in assessed if s.split('.')[0] in accepted}
@@ -113,4 +126,5 @@ def validate(data, pool, read, digest):
                 if q['id'] in reviews:
                     r=reviews[q['id']]
                     assert r['Skill']==skill and r['Method']!='authored'
+    assert all(slots[pos]['id'] in reviewed for pos in applied)
     return reviews,accepted,reviewed

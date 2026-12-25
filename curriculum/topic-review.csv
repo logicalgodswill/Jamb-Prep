@@ -379,10 +379,10 @@ q1t8g4kh-qs7p2l,Physics,Quantity of heat,P17-O02.2,calculated,"120,000 J",6f1d0b
 q18769m7-1u4btuf,Physics,Quantity of heat,P17-O02.2,calculated,28.6 K,b311066d89d6d7fbbbf9927f39138eee43790624b52c39571a733d9b424cf30c,procedure
 q13cji72-19r3ej8,Physics,Quantity of heat,P17-O02.3,calculated,60°C,b93ebf7f9409af6e1f50501646dc44a554d0114324e865de17ce937a9147e3a7,procedure
 q1bo6uaj-1e7v71b,Physics,Quantity of heat,P17-O01.2,authored,C is quartered and c is unchanged,304882a5b26fb08cc8760b4d96b00a77b775d9a78bcee9a37994b31b2b332d23,application
-qjco8h8-pzwfta,Physics,Quantity of heat,P17-O02.1,authored,400 J kg⁻¹ K⁻¹,bfe1a7d587049067ec26c07a0b0b10fb5875fbe26e9483c04221b7a2cc79d1d1,application
-qg838vq-4b4y8s,Physics,Quantity of heat,P17-O02.2,authored,2000 J kg⁻¹ K⁻¹,de4aacdd6f718ed8391fb1eee753d3c2e3d1781f2d5eabae4f80b4a582887969,application
-q1dfxuy2-1o0xfxk,Physics,Quantity of heat,P17-O02.3,authored,0.20 K/min,f0f33ed7127dc6a2c0f522c54b620b03e803e28fa91770a8e64849a6a113339b,application
-qbm3so2-797egc,Physics,Quantity of heat,P17-O03.1,authored,42 °C,e5de333ffb810a9c11ed1c3a12547f76df30aa161420f040a1917891288e0554,application
+qjco8h8-pzwfta,Physics,Quantity of heat,P17-O02.1,calculated,400 J kg⁻¹ K⁻¹,bfe1a7d587049067ec26c07a0b0b10fb5875fbe26e9483c04221b7a2cc79d1d1,application
+qg838vq-4b4y8s,Physics,Quantity of heat,P17-O02.2,calculated,2000 J kg⁻¹ K⁻¹,de4aacdd6f718ed8391fb1eee753d3c2e3d1781f2d5eabae4f80b4a582887969,application
+q1dfxuy2-1o0xfxk,Physics,Quantity of heat,P17-O02.3,calculated,0.20 K/min,f0f33ed7127dc6a2c0f522c54b620b03e803e28fa91770a8e64849a6a113339b,application
+qbm3so2-797egc,Physics,Quantity of heat,P17-O03.1,calculated,42 °C,e5de333ffb810a9c11ed1c3a12547f76df30aa161420f040a1917891288e0554,application
 qumnwv5-l8l4s9,Physics,Change of state,P18-O04.1,calculated,6.8 × 10⁴ J,53e923cd71887414354d3d11b30d25cb498a7fc99fb50a49886c2a90239bcf6c,procedure
 qkfg5lf-jhjlml,Physics,Change of state,P18-O03.1,desk,increases,252d426395f56dc8b9e2302386eced9fb175e84c8972310f0b07b684e5482f88,foundation
 qbt50sb-53ed1j,Physics,Change of state,P18-O03.2,desk,lower,a3aec528bd74fd0b99f918cb9c15d3bce3d6124add8844b7689c78aeb90b0b92,foundation
@@ -970,9 +970,9 @@ qykdb9h-l6epf1,Physics,Pressure,P12-O02.1,calculated,1.02×10⁵ Pa,40bdc1a43e71
 q16np532-1qaz4fu,Physics,Pressure,P12-O02.2,calculated,1.632×10⁴ Pa,1ca968a2c163d71cc891f7f4945f659d799585c13fcc1ca19ed87d4f98e3c484,procedure
 q9nda04-1gc4lcs,Physics,Pressure,P12-O01.1,authored,Normal force per unit area,372ea9f54cfe44ad733b83d36ca4163cea7d53b73dcdffe0d02efe24d473945c,application
 q1jpg0f4-3m7d48,Physics,Pressure,P12-O02.1,authored,Aneroid barometer,4599b14b2fe80ff033c0b51e6c1724096720f46462c1cad75d7e829ba10160f1,application
-qhf1bgh-1uvi1f3,Physics,Pressure,P12-O02.2,authored,101.2 kPa,e2a0a9f32a049ad81f5bff21ad1b0fc15e45c4586c94179544613e15977640b7,application
-q1u4zuif-r50v0b,Physics,Pressure,P12-O04.1,authored,200 m,2b99b6d9edc96f10c55847c1606fa27996e18c9b53e64c0f5fd0728f3fce647b,application
-q1pcmb0c-vf4o1m,Physics,Pressure,P12-O05.1,authored,7 kPa,867c936951c1431507b0d9fb9f6996794188d3faf90bce86db2049f72b4a6620,application
+qhf1bgh-1uvi1f3,Physics,Pressure,P12-O02.2,calculated,101.2 kPa,e2a0a9f32a049ad81f5bff21ad1b0fc15e45c4586c94179544613e15977640b7,application
+q1u4zuif-r50v0b,Physics,Pressure,P12-O04.1,calculated,200 m,2b99b6d9edc96f10c55847c1606fa27996e18c9b53e64c0f5fd0728f3fce647b,application
+q1pcmb0c-vf4o1m,Physics,Pressure,P12-O05.1,calculated,7 kPa,867c936951c1431507b0d9fb9f6996794188d3faf90bce86db2049f72b4a6620,application
 qnn71rg-kbrvxs,Physics,Pressure,P12-O07.2,authored,Pressure,04267f0d032d5c0feae3581194ca41e7e716b4da9685564f0bddb7b2cb21e458,application
 q1fgij7t-dqke9l,Physics,Liquids at rest,P13-O03.1,calculated,3/5,10907606c4b681d06d10f778f1e7d3288ce2468578b80bd2ce7dc717222cab9b,procedure
 q1bykp29-wgqihx,Physics,Liquids at rest,P13-O01.1,calculated,2.7,c298105a7c303094530f7d6222c50fa1046e57a5c72c3cffa14ac24c1458e318,procedure
@@ -1042,10 +1042,10 @@ q1cf7v59-19sr50v,Physics,Liquids at rest,P13-O02.2,desk,the weight of fluid disp
 q1ju1t1q-j5glri,Physics,Liquids at rest,P13-O02.2,calculated,200 N,531d4de74914c42944a44c41705b09f559a61218635df36a66696dcdc1e880c5,procedure
 q11o76zy-19eiz7u,Physics,Liquids at rest,P13-O02.2,calculated,10 N,fd92b4574a7a93067be93f039ca9640f4c0711d1f0fd6833eb71f1a627abadea,procedure
 qxgkho7-ntcc99,Physics,Liquids at rest,P13-O03.1,calculated,600 kg/m³,361d1945e1b0ad6946f779b0768f196e0296da3d11d7509201840961fc0644b0,procedure
-qx94l5x-x6im9z,Physics,Liquids at rest,P13-O01.2,authored,2700 kg/m³,996685830d9054dd75461fb53bd199ad17174f5bad07bd2982c0d2548db4ee5a,application
-q39i2s1-14npapx,Physics,Liquids at rest,P13-O01.3,authored,0.80,19083d9e6502fccfd9c40530127af32c6df07083208b1808b393426bad68f285,application
+qx94l5x-x6im9z,Physics,Liquids at rest,P13-O01.2,calculated,2700 kg/m³,996685830d9054dd75461fb53bd199ad17174f5bad07bd2982c0d2548db4ee5a,application
+q39i2s1-14npapx,Physics,Liquids at rest,P13-O01.3,calculated,0.80,19083d9e6502fccfd9c40530127af32c6df07083208b1808b393426bad68f285,application
 q1ffp2g5-6v0byn,Physics,Liquids at rest,P13-O02.2,authored,It is too low,1a334c638a6894836ec43d4b35971db31a689354d1f9701570e1531367414b05,application
-q1k0gftq-1ytut24,Physics,Liquids at rest,P13-O03.2,authored,102.5 m³,04b6ce9c2105580f231c525e0f8ce26c410bf98c6e23c6f2a11b3ad318983bc9,application
+q1k0gftq-1ytut24,Physics,Liquids at rest,P13-O03.2,calculated,102.5 m³,04b6ce9c2105580f231c525e0f8ce26c410bf98c6e23c6f2a11b3ad318983bc9,application
 ql2813n-1up6djz,Physics,Liquids at rest,P13-O03.3,authored,To magnify changes in immersion depth for small density differences,bff76845a595a49797218b90415c77d922b5f1a28b115d861718584daddd7abd,application
 qal94ia-t1bmi8,Chemistry,Separation of mixtures and purification,C01-O06.3,desk,fractional distillation,df42c16a2ca6c1c38c2dbdfcf2c1db194805348e7cd804c49ed5c043def0e508,foundation
 q14oqzcm-10u2ime,Chemistry,Separation of mixtures and purification,C01-O02.1,desk,"a sharp, fixed melting point",050c5b7e324970e025a2de96370c59771b6448eae8afab73c6cfb0f97fccf79a,foundation
@@ -1465,7 +1465,7 @@ q13eq36e-byhvfq,Physics,Friction,P09-O02.1,calculated,20 N,d4756832ff9bc6f6df2f0
 q1rk63it-mmt781,Physics,Friction,P09-O02.1,calculated,30 N,cb9347d1add59c17742d236505df2017e2b41755dcf2a08507c94e47336e5779,procedure
 qr85vv3-twirnd,Physics,Friction,P09-O02.1,calculated,0.3,6d55f03eb987bb4d78b231bf7376df9926cd373e9daa2bf9117b92f231341a31,procedure
 q1yez8f4-bmxur0,Physics,Friction,P09-O01.1,authored,It increases from 12 N to 20 N,173e451cb8db108fbd835f795861676b5f31a0c14ebdfee7b5c0b6d155bf9344,application
-qzjkpyg-1x57uhm,Physics,Friction,P09-O02.2,authored,0.75,8055036db223c581328040847db2c48fb4100e48bb9d86936f6ba4f6293ff7d3,application
+qzjkpyg-1x57uhm,Physics,Friction,P09-O02.2,calculated,0.75,8055036db223c581328040847db2c48fb4100e48bb9d86936f6ba4f6293ff7d3,application
 q1d6natn-1i4hrnr,Physics,Friction,P09-O03.1,authored,Oil reduces chain wear but can weaken braking,f9369e7c6c507eabc172021441a36f1ae216ea355839f78f64f6542db1bac6ae,application
 q104wsi5-1wbernd,Physics,Friction,P09-O05.1,authored,Lower viscosity reduces drag at a given speed,112ff6440f94dcf78bb2255b1a4c6e5b7fc8e0ca05a0b6c4fca84546c70ab2ac,application
 qi9lbyb-482jib,Physics,Friction,P09-O05.2,authored,0.55 N upwards,9dbb92fa436d1928cb5f947eac7ec1f2fa4c2f2e188510ae6056eed8d8c9be55,application
@@ -1540,9 +1540,9 @@ q1x12ykb-1qjpy7d,Physics,Elasticity,P11-O02.2,calculated,4×10¹⁰ Pa,a6af42f3d
 q1nzv5ss-1s4qaww,Physics,Elasticity,P11-O02.1,calculated,14 N,024f932033f49bbc9e9cd5366d5a86832b967ab1ca8a9a57fadf28f86a450f10,procedure
 quhcd1f-865xkx,Physics,Elasticity,P11-O01.1,authored,The proportional limit has been passed but the elastic limit has not,c927768eba7e44deeff3da007fda460391b302284c12e0bfd5eb45cca28c1aff,application
 q1kd0dhg-151xzhy,Physics,Elasticity,P11-O01.2,authored,Yielding,238ec6e21967d356e995abe8dc3bfcbd856f00e865bb4850845145bebf6c39f1,application
-q197q2sn-woyc05,Physics,Elasticity,P11-O03.1,authored,4.8 N,e5d9012bc3ef7408ca8f301f1af66e4cbc271078ea010328082818b1086515bb,application
-q15wcuck-d3jq2s,Physics,Elasticity,P11-O04.1,authored,0.60 J,9ad2bd937ade10ec099a4fa876d3dfeda21626e4734dc3fffda007d926094cfb,application
-q1kqp7ry-yeig6s,Physics,Elasticity,P11-O04.2,authored,80000 J/m³,1d7e7c10eddfa99b3cb9e24186a7fa6a93866fc13a4793d0ac972858ce2312cf,application
+q197q2sn-woyc05,Physics,Elasticity,P11-O03.1,calculated,4.8 N,e5d9012bc3ef7408ca8f301f1af66e4cbc271078ea010328082818b1086515bb,application
+q15wcuck-d3jq2s,Physics,Elasticity,P11-O04.1,calculated,0.60 J,9ad2bd937ade10ec099a4fa876d3dfeda21626e4734dc3fffda007d926094cfb,application
+q1kqp7ry-yeig6s,Physics,Elasticity,P11-O04.2,calculated,80000 J/m³,1d7e7c10eddfa99b3cb9e24186a7fa6a93866fc13a4793d0ac972858ce2312cf,application
 q8zxrwr-g2lhf7,Chemistry,Atomic structure and isotopes,C04-O04.2,desk,X³⁺,5ca9d502ba15847ed1fae767899297d0b9a8c065a4727183c13027004e1d6ed1,foundation
 q5vfhh-1if2j3x,Chemistry,Atomic structure and isotopes,C04-O07.1,calculated,35.5,5b4b370a395a2235862191603e9f005329b38154f49b92cee23953dfa6933ce7,procedure
 q1ddomkv-1i2x5sh,Chemistry,Atomic structure and isotopes,C04-O03.1,calculated,14,183477dc490f5abdaa411b8f2dc24cfcb57a037d18faaa57f9fc2320a114fe97,procedure
@@ -1878,7 +1878,7 @@ q1luy2z9-13etf0j,Physics,Scalars and vectors,P03-O05.2,calculated,5 N,bf0a768b93
 qhrofqs-1f6ox96,Physics,Scalars and vectors,P03-O03.3,calculated,53.1°,d3529d95ad3687ed556b00a657c9c857429102818a473180ee27bfc8f11ce08d,procedure
 qm116uv-1q1q5at,Physics,Scalars and vectors,P03-O01.1,authored,The direction changes,5529c58a17ee654dcb6f0a5246d2d8498cbe74fb033ae25fbaabeb07c4199692,application
 qg7gbz4-1d25t9m,Physics,Scalars and vectors,P03-O03.4,authored,10 km at 36.9° north of east,1007a38d6fa6c59c67fdd9c2afd3fd26a7766f1704981e247d6cc048f01a8f61,application
-q14ofxd6-1rnxaiu,Physics,Scalars and vectors,P03-O06.1,authored,22 N,318905ab61fad4bf6bf23404430fb1100aaafb903253931e8095baa20f0611c0,application
+q14ofxd6-1rnxaiu,Physics,Scalars and vectors,P03-O06.1,calculated,22 N,318905ab61fad4bf6bf23404430fb1100aaafb903253931e8095baa20f0611c0,application
 q1ekccug-8g1upe,Physics,Scalars and vectors,P03-O06.2,authored,"(−6, 8) m",298654990e573b16e85d0cc00f930119cdda27668e576d9bcabcd108b197317f,application
 qaumwnh-1f103pf,Physics,Scalars and vectors,P03-O04.2,authored,4 m/s,3652a0fa69c0b2db134aedc52a52cd62ff49fb13e2954502126c878e7f1d683a,application
 q54ia8j-192rqjj,Chemistry,Chemical bonding and shapes of molecules,C04-O13.2,desk,coordinate (dative) covalent bond,b87e43bcda808624f6e1f72d63d14cc2940fc00f9653781844a1499caff9afa8,foundation
@@ -3163,7 +3163,7 @@ qzvz67s-vzal7c,Physics,Thermal expansion,P15-O01.1,calculated,1.2 mm,87a2b32348b
 qdm5d1f-1rwpn13,Physics,Thermal expansion,P15-O02.1,desk,increases,5544b492f7e59edceae32f3b2845e4e67ed45be6349374341903b0a5458568d5,foundation
 q107h7zg-1qruk3s,Physics,Thermal expansion,P15-O01.2,authored,0.0024 m²,8af7194177ab2f0ad1487b0ac356aeeb3c349eeddfbb41cbeeba83415c9a1a97,application
 q1bkymiw-cmweeo,Physics,Thermal expansion,P15-O04.1,authored,7.3 × 10⁻⁴ K⁻¹,f60e779b51fda618c93fa5f27aaed6ff023c9100ed75be5cd806d9869d3eb47e,application
-q1qty7pa-ymq5ho,Physics,Thermal expansion,P15-O04.2,authored,5 × 10⁻⁴ K⁻¹,460c9d7059ff0fa0c8e9bbf8b9804e0db064fd941009e6639ddd4d55e3717e91,application
+q1qty7pa-ymq5ho,Physics,Thermal expansion,P15-O04.2,calculated,5 × 10⁻⁴ K⁻¹,460c9d7059ff0fa0c8e9bbf8b9804e0db064fd941009e6639ddd4d55e3717e91,application
 q11oi0wy-he63v4,Physics,Thermal expansion,P15-O05.1,authored,Volume falls and density rises.,c333515d3e6397377107c72cdfcb2c841c60a65b889b64e084f7b64594565959,application
 q19xnwbn-17ggt77,Physics,Thermal expansion,P15-O02.1,authored,On the longer outer arc,047ec61b48e5e76fa3bff5674c3ccc77a807a6ebc34876325fd157a1e900d071,application
 qn8rk9f-bdgfvv,Chemistry,Oxidation and reduction,C10-O04.1,calculated,+6,5b42b839a6b7536908fca27302543b582d2130eea6af0d7d9c8c96d8833d8fb4,procedure
@@ -3391,7 +3391,7 @@ q110a7nz-qz44vp,Physics,Gas laws,P16-O02.2,calculated,127 °C,82f19356fac4e65d3d
 q1l3xuql-18nctdv,Physics,Gas laws,P16-O02.1,calculated,2.0 × 10⁵ Pa,c0dc0b89e018896535106c1b03ace646c4d38c1c0666eb46c0d7ab5a9068518c,procedure
 q1jcns90-nhu96a,Physics,Gas laws,P16-O03.1,authored,Attraction reduces the measured wall pressure.,394135c6cd20c7b40e4b2009c4e8437564492af21eff51b7fd09ffca7064b52a,application
 qa0qd1c-11j1vag,Physics,Gas laws,P16-O03.1,authored,A large increase in volume,3d00c7ced3b97350f9cf5bb3c68a2aeb12caf031902e0e78062de2616fccbd2b,application
-qore2e4-13qgrky,Physics,Gas laws,P16-O02.5,authored,1 mol,eebe7c86fb771bc7bcf640791a17d0cfd74ddcb0e6d833a0bfa4c542ba3772cd,application
+qore2e4-13qgrky,Physics,Gas laws,P16-O02.5,calculated,1 mol,eebe7c86fb771bc7bcf640791a17d0cfd74ddcb0e6d833a0bfa4c542ba3772cd,application
 qeu01ai-qk1pag,Physics,Gas laws,P16-O01.1,authored,−273°C,78ea499f482896e98968b3a643bedb22c8e9b74e8700be602bd0f78e3e3bb251,application
 qf8jgca-ocvly0,Chemistry,Kinetic theory of matter and gas laws,C03-O06.1,calculated,200 cm³,e6262b3dabfbf94473f601d661fcb94c2d9f89d2ab09b5877b8747a54c548f73,procedure
 q1m8ogom-dquu6a,Chemistry,Kinetic theory of matter and gas laws,C03-O06.2,calculated,4,e9467c61da46d9d40c2496278f641ca81a6f34bfebcb3b94a0f17fae3aec566a,procedure
@@ -3746,13 +3746,13 @@ q19vq5ls-rzwbge,Physics,Motion,P04-O07.1,authored,ut + (v−u)t/2,3bce5fce1b8c6e
 q16p4wkw-px5sdg,Physics,Motion,P04-O09.1,authored,It rests for 3 s.,ba004df67356bc08163ac10c6b21e4d9ccaa905e1301994522cde119575bfdbe,application
 qjgsgmm-1l46c92,Physics,Motion,P04-O10.1,authored,4 m/s and −3 m/s²,c9614e8bb844b826e07ff186dfefef1b5dcd0a73f929bbabb030892cf2c66f9e,application
 qujf91i-10z6un0,Physics,Motion,P04-O11.1,authored,"2q/g, q²/(2g), 2pq/g",5e0b1f46a197fa0961341521f4c901b31e83aff56200a1849c2143b34ac82449,application
-q1xrdxgy-1fsybpi,Physics,Motion,P04-O14.1,authored,28 N s,91e1df022ae3f414486e7c55807a0b336fde75a918dac1f6a75f3fd3307cee9b,application
+q1xrdxgy-1fsybpi,Physics,Motion,P04-O14.1,calculated,28 N s,91e1df022ae3f414486e7c55807a0b336fde75a918dac1f6a75f3fd3307cee9b,application
 q1oya5y0-1rcfh0e,Physics,Motion,P04-O15.1,authored,The backward force acts on water.,df87eea7ed5b8864fd8748813638be69338f17b7b5deeea29f137d272027ce3c,application
 q1briujy-181sev8,Physics,Motion,P04-O16.1,authored,Its greater inertial mass,9f000a80c921b3223956cce7c4efd405b5e2898397366b2106fba0b7c772c435,application
-q1s2lapx-ale199,Physics,Motion,P04-O17.1,authored,1.2 m/s²,a87cf14add5531a93446c376a414d7822f472265d2e2d56731fcd32955bd6440,application
+q1s2lapx-ale199,Physics,Motion,P04-O17.1,calculated,1.2 m/s²,a87cf14add5531a93446c376a414d7822f472265d2e2d56731fcd32955bd6440,application
 q1rxwfv4-nbyv4k,Physics,Motion,P04-O19.1,authored,2π rad/s²,0bd52978e1a65d5cae5c2b97dc70709d15bcadd4938c1823a0032b497e1ccd2d,application
 qrsyxgn-xeb63r,Physics,Motion,P04-O19.2,authored,It moves along the tangent.,450174e8bf4143517c944acf9d82065ec8911d95703250ca36383822e3199a8f,application
-q4hh74j-1mtb8uh,Physics,Motion,P04-O22.1,authored,3/4,0ce1ba70da05366961a87f7fd005dd7a24e629c744ae4d49a5053e47283b3fa6,application
+q4hh74j-1mtb8uh,Physics,Motion,P04-O22.1,calculated,3/4,0ce1ba70da05366961a87f7fd005dd7a24e629c744ae4d49a5053e47283b3fa6,application
 qk3rn7m-lf1w3a,Physics,Motion,P04-O23.1,authored,A motor shaking its casing and a loudspeaker cone driven by alternating current,5ac85c75d8e90c11c9d0b0d608350a4417e3fb40d51d0c6d4ce75acb80479718,application
 q1x4yyjx-6ogj23,Physics,Motion,P04-O24.1,authored,Adjust its length until a natural frequency matches the fork.,6a689450b526972e1a7e12417ff2f21a16e1352cd5f923c06786e483d2fd3e25,application
 q1avpy9f-dqs5q7,Chemistry,Chemical combination and the mole,C02-O01.2,desk,25 g,eb8b6a7eca8b33fcd5966276a762e56e8acf42873453463598cab5cdf8c8416b,foundation
@@ -3994,7 +3994,7 @@ q1vcd1p8-1lznn6a,Physics,Gravitational field,P05-O02.2,authored,Astronaut and cr
 q1joytbd-te4q5f,Physics,Gravitational field,P05-O03.1,authored,Work against constant sliding friction,3391cf2e86b1a7a67c017a5bacba141612fff6fc3a6db6baec0b1ac4bc9e5db7,application
 q7y7w1j-gfuuub,Physics,Gravitational field,P05-O04.1,authored,GM/(2R),f179719073cb13f9adf1e6995d53804bd3beb1bee98f74d0fa7ec62e7a0edc53,application
 qcygggb-kvgwsj,Physics,Gravitational field,P05-O05.1,authored,Earth bulges there and rotation reduces apparent weight.,0a993862747e500f6d422d2e535b698b6f3813d92ee111250a058aa93fe82a66,application
-qq7fg78-1x9qeza,Physics,Gravitational field,P05-O07.1,authored,2 km/s,b6e7d6d16014cd1a88d969d7b763076d50d7dac5fdcc03ec23a4711f01195ec6,application
+qq7fg78-1x9qeza,Physics,Gravitational field,P05-O07.1,calculated,2 km/s,b6e7d6d16014cd1a88d969d7b763076d50d7dac5fdcc03ec23a4711f01195ec6,application
 qdkffdn-1gdx7hb,Chemistry,Energy changes,C12-O06.1,desk,−20 kJ/mol,709478c6b588a89d7107719f57a44b927470d0e76f49ebb28b2f928bc05be940,foundation
 q1akp4uk-sdkq22,Chemistry,Energy changes,C12-O01.1,desk,endothermic,50ef94a798bfbf97386d980406c5020a46c4a90eeef825327d4efb2c46b97131,foundation
 q1bet9a4-1wt4hvu,Chemistry,Energy changes,C12-O01.1,desk,negative,6d7a96f2d63cd5988215def0727dc0241f13928a12d20c6ade8d59ff24c104c8,foundation
@@ -4306,10 +4306,10 @@ qaipnr1-rp5f8l,Physics,"Work, energy and power",P07-O01.1,desk,watt,9c40f8adb072
 qkizkov-usvwwl,Physics,"Work, energy and power",P07-O06.2,desk,speed squared,61496c15053482828049a133e30cc565e98f7ea3a850e1212acc505caa917aa9,foundation
 qvd0wum-1p38fk6,Physics,"Work, energy and power",P07-O01.1,authored,twice the useful power,a92fce286f856808c12c26bfa3c3385688ad530a331bfca238bbf59962d1dd4a,application
 qc1cf8w-qo2mae,Physics,"Work, energy and power",P07-O02.1,authored,Kinetic and elastic,a0a22d58dc15039e24495fc6f214ca0de73c17c48c83ceff4f045618669d7abd,application
-qr43nly-1aygdmy,Physics,"Work, energy and power",P07-O03.1,authored,24 J,ebc9d44a0bda503b2ebf254c9989702f4f288bbf61bfe3a00a095ce3204d0b82,application
+qr43nly-1aygdmy,Physics,"Work, energy and power",P07-O03.1,calculated,24 J,ebc9d44a0bda503b2ebf254c9989702f4f288bbf61bfe3a00a095ce3204d0b82,application
 qbbl2h8-1gp11lc,Physics,"Work, energy and power",P07-O04.1,authored,Chemical to electrical to kinetic,a90328137d5320f2307ea7da08174dc0b7d2c537813f03f4bc6e9daf02340bf9,application
-qyc21lv-55gx5d,Physics,"Work, energy and power",P07-O05.1,authored,16 J,2d179962db3765b239364868fa7d002ef32aa50548e9ac248ff0d7a529074ebb,application
-qal79jo-h2yva4,Physics,"Work, energy and power",P07-O06.1,authored,120 J,c99fd0447a5844e813369687fbeb733f17e97a9342a6cbee488738491c171d91,application
+qyc21lv-55gx5d,Physics,"Work, energy and power",P07-O05.1,calculated,16 J,2d179962db3765b239364868fa7d002ef32aa50548e9ac248ff0d7a529074ebb,application
+qal79jo-h2yva4,Physics,"Work, energy and power",P07-O06.1,calculated,120 J,c99fd0447a5844e813369687fbeb733f17e97a9342a6cbee488738491c171d91,application
 q1984anj-1j72ijj,Physics,"Work, energy and power",P08-O01.1,authored,Sunlight and uranium,df946d0722e56a91495cc06155e2feaf42911c7952e4ae07bb5527cc5732ff05,application
 q1nv7qfi-ceelig,Physics,"Work, energy and power",P08-O03.1,authored,Add solar panels and storage with diesel backup.,99c9da02ad6e79d80c91d73a2d8927684be1fdb8774a48e25eac1afe5d63c2d4,application
 qr5615v-183n2ob,Physics,"Work, energy and power",P08-O04.1,authored,Vaccines remain within their required cold range during outages.,d105a4e74cb7fdf872921d4cdf08218e4cc51e461195df2004b826cbfac43585,application
@@ -4632,12 +4632,12 @@ q1n2m60g-1r6x6po,Physics,Equilibrium of forces,P06-O05.2,desk,3.0 N m,e78f7152db
 q1b6yljs-1cmohq0,Physics,Equilibrium of forces,P06-O02.1,desk,90°,e82abd2c5a93ea51dca3ba2f6e892c2845ed5867b7cc0dc8fa39e52488a582b6,foundation
 q1mharow-1sg3aoq,Physics,Equilibrium of forces,P06-O02.1,desk,a closed polygon,f26f0fc4786ac6459ede7f012407ffe4e51d8d0bf57b5be027e06e806f57b087,foundation
 q1hfwvco-19rt5zg,Physics,Equilibrium of forces,P06-O10.1,desk,lowering its centre of gravity and widening its base,8a202f4796aaba3d5e60603cea675208723ba800facd80d51a0153fedeb12b09,foundation
-q1tdlehb-1dhjnrz,Physics,Equilibrium of forces,P06-O03.2,authored,20 N,9368284f7e460056a3abc947d2f9e00be3964e15527569d014e8208cd7f8e848,application
+q1tdlehb-1dhjnrz,Physics,Equilibrium of forces,P06-O03.2,calculated,20 N,9368284f7e460056a3abc947d2f9e00be3964e15527569d014e8208cd7f8e848,application
 q16ou1lt-1nogcer,Physics,Equilibrium of forces,P06-O06.1,authored,The forces cancel in translation but their moments add.,601063c0eb39f296ddad8f210e571166ac1aee0c0b60e8b1c6e54b290fa144e3,application
-q1u6wk6c-4ddjuu,Physics,Equilibrium of forces,P06-O07.2,authored,30 N,b249e8f1ea353f5179058f846b18cdd5c6c82a125c8b59c12cf1ec456afd94e6,application
+q1u6wk6c-4ddjuu,Physics,Equilibrium of forces,P06-O07.2,calculated,30 N,b249e8f1ea353f5179058f846b18cdd5c6c82a125c8b59c12cf1ec456afd94e6,application
 qno29eu-1orrmcq,Physics,Equilibrium of forces,P06-O08.1,authored,25√3 N and 25 N,dbb600de958961b402125194b2dbbdacaeba54d78946f5e99770bcee0d2df66a,application
 q1hx4fps-1ebhojy,Physics,Equilibrium of forces,P06-O09.2,authored,10 N with components 6 N west and 8 N south,930627ac67b21af42a78861c30c5360038ed6ac5557b254016f687edec5bd979,application
-qrk64vt-f2x487,Physics,Equilibrium of forces,P06-O07.1,authored,190 N,0b11b04b136cbc6b054761fb1c9c22be29f411299d0e23c21546e56712ab0a1e,application
+qrk64vt-f2x487,Physics,Equilibrium of forces,P06-O07.1,calculated,190 N,0b11b04b136cbc6b054761fb1c9c22be29f411299d0e23c21546e56712ab0a1e,application
 q19ecgre-1vtfj54,Chemistry,"Acids, bases and salts",C09-O03.1,desk,3,16a5504196ab4b720ded9bcb578e606ec3e548ac354c8ce445e50c0247441b80,foundation
 qpc00tk-1g3ravk,Chemistry,"Acids, bases and salts",C09-O09.1,desk,3,855b0670c5eb2ec91d39006f3b9990eb2d206af92e21d6f7c7b6bfbbffba3499,foundation
 q1nnrdye-17ux364,Chemistry,"Acids, bases and salts",C09-O12.1,desk,0.125 M,d5df459dbed8cf8a1b37ad67c45a09af32865f9392750bab8c596a418d10c802,foundation
@@ -4795,7 +4795,7 @@ qfyfn7q-1h5e2to,Physics,Conduction of electricity through liquids and gases,P39-
 qxvlvmd-10mnuch,Physics,Conduction of electricity through liquids and gases,P39-O03.2,desk,2F,790282c2f91a53941acbb60d6ac4d0bc3e1364f4fd5715585d1548584b7bf6b0,foundation
 qfcb9m6-a8w41a,Physics,Conduction of electricity through liquids and gases,P39-O04.1,desk,excited atoms or ions emitting light,6dbae00dc2920a38b5c3f8e71d52a3c0827340a30e6f67ee882f8568a667d10f,foundation
 q1p0ztur-ekakhb,Physics,Conduction of electricity through liquids and gases,P39-O02.2,authored,Reads 0.10 A high,ffc462af396f27c7a9bded68ed92c96d95c7028c7168e42ab9bee3e8a44055ae,application
-q17up65u-1o3cdci,Physics,Conduction of electricity through liquids and gases,P39-O03.2,authored,3.2 g,bff51e3b45358e27d8749817692bc9b493e3632827dc2d02cff4d4698fc87074,application
+q17up65u-1o3cdci,Physics,Conduction of electricity through liquids and gases,P39-O03.2,calculated,3.2 g,bff51e3b45358e27d8749817692bc9b493e3632827dc2d02cff4d4698fc87074,application
 qcr9dsw-wcqw14,Physics,Conduction of electricity through liquids and gases,P39-O04.1,authored,Accelerated electrons ionise atoms in collisions.,98d65006de47d65ab39d17a42ac628346a2b1fa8bb9ca792084ac3e9f371c8b2,application
 q4kka2m-g34stc,Physics,Conduction of electricity through liquids and gases,P39-O05.1,authored,Excited gas atoms produce characteristic spectral lines.,375e9e2f527a57d9f3df3f88058cde2c0aaf3735910a31db19163ad23b9218c9,application
 q17km5up-aswus7,Chemistry,Electrolysis and electrochemical cells,C11-O02.1,desk,0.64 g,67dc94183b6969ab3e8f45b028c7af716ea94fad593cf111bbbbdf3dad3bfe8f,foundation
@@ -4951,13 +4951,13 @@ q3quuxk-1k75n94,Physics,Current electricity,P33-O06.1,desk,1.0 V,ab9210d501c0c32
 q1x0ese-1gkxmz2,Physics,Current electricity,P33-O01.1,desk,1.0 Ω,3fef9d01211df37061735368a879137abbfe1fb67c75a4591d5c96e2f2cb5d4c,foundation
 quxqd8z-1cr0yd,Physics,Current electricity,P33-O08.2,desk,4.2 A,cc7c407f385aa53a3713607119e66332fe3db94ec9675ab45839dd9dc6a04f8d,foundation
 q12tt0uh-1gr95gd,Physics,Current electricity,P33-O03.1,desk,6 Ω,aff4f4b99636de5948d7d9bd6e6d10806eafad77ad838850234618dae5663487,foundation
-q4amy6g-3fgkti,Physics,Current electricity,P33-O02.1,authored,12 Ω,0b8bf272177800bab5d44c210925161527277fcfe6146e5efddab6f16a1d6dab,application
-qu07wnr-1a7u4ux,Physics,Current electricity,P33-O04.3,authored,4/3 A,e2a50a74de613f9b553de71113ceb3f66d268f17d20421eaaec3239cea71c9f2,application
+q4amy6g-3fgkti,Physics,Current electricity,P33-O02.1,calculated,12 Ω,0b8bf272177800bab5d44c210925161527277fcfe6146e5efddab6f16a1d6dab,application
+qu07wnr-1a7u4ux,Physics,Current electricity,P33-O04.3,calculated,4/3 A,e2a50a74de613f9b553de71113ceb3f66d268f17d20421eaaec3239cea71c9f2,application
 qp6goax-dyugjp,Physics,Current electricity,P33-O05.2,authored,5×10⁷ S/m,3fd0b635ee876f735d4e4d3a3a5036f04a63e36c32e5f3a50f110e304b209a32,application
-q33k418-yhq3v8,Physics,Current electricity,P33-O06.2,authored,0.70 A,af29e2924ee10bf27737aee55e20c08a9e56072be47b065a7b5ba4352117c295,application
-qnffwta-4r0jts,Physics,Current electricity,P33-O06.3,authored,1 Ω,a56c93ec1eb1bbed742c7a6c6ad1374206abd959a5e5e805b26690503ddc8b11,application
+q33k418-yhq3v8,Physics,Current electricity,P33-O06.2,calculated,0.70 A,af29e2924ee10bf27737aee55e20c08a9e56072be47b065a7b5ba4352117c295,application
+qnffwta-4r0jts,Physics,Current electricity,P33-O06.3,calculated,1 Ω,a56c93ec1eb1bbed742c7a6c6ad1374206abd959a5e5e805b26690503ddc8b11,application
 q1l2fdul-1bu3ab9,Physics,Current electricity,P33-O07.1,authored,The test cell supplies no detector current at balance.,224f920dd8b6808f65bf7625afddf114ff3f451eed1e5618b94aa5bcd6a2c307,application
-qfvlquk-18p0yqk,Physics,Current electricity,P33-O08.2,authored,1.5 A,111465127c8c5625d9a27886139166063f1a3427a4ab1173ed6f9e0efb07bad3,application
+qfvlquk-18p0yqk,Physics,Current electricity,P33-O08.2,calculated,1.5 A,111465127c8c5625d9a27886139166063f1a3427a4ab1173ed6f9e0efb07bad3,application
 qtvi63l-121tdq7,Physics,Electrical energy and power,P34-O01.2,desk,"₦1,800",a37fe1da61862c68461a66236f70bf5d18e48a03eb8abe6cef329a3a65dc735f,foundation
 qsuaasf-165z55d,Physics,Electrical energy and power,P34-O01.1,desk,0.25 A,9c19b95777734fce45c77bf19fdd1e6846aca249577d78abb2a8065bb3ceead5,foundation
 q18941z1-i3cjex,Physics,Electrical energy and power,P34-O01.1,desk,10 A,19fa7f9ba90404992b25cff838f01ef8ade4124ff4ffb71888215da382ebba4a,foundation
@@ -5033,7 +5033,7 @@ q1f5dbuk-p1yvwc,Physics,Electrical energy and power,P34-O05.1,desk,a 2.5 kW heat
 q1wep7zb-6mxnlp,Physics,Electrical energy and power,P34-O02.1,desk,to reduce current and hence I²R power loss,57fb008b42dca0547b19012b74ad3e3337b313a3e717f7500e4de21df198bda5,foundation
 q1bhh89q-l7er6m,Physics,Electrical energy and power,P34-O02.1,desk,200 W,1193e35922c27f8043514ff6f9dc574b41fd1ca9d806a02c3526f5dd68461406,foundation
 q13llaou-1acos70,Physics,Electrical energy and power,P34-O02.1,desk,It falls from 50 A to 5 A,e8dd26ca0d88364fd48a9faa55ec3c863c6442f46b9583f1a8c16b28a2c5b92d,foundation
-q1564aio-dcx89s,Physics,Electrical energy and power,P34-O02.1,authored,1/25,8f3596ce07cde2d118e8df96c4fe34de5273afb6967894c7af3579daf1d0a009,application
+q1564aio-dcx89s,Physics,Electrical energy and power,P34-O02.1,calculated,1/25,8f3596ce07cde2d118e8df96c4fe34de5273afb6967894c7af3579daf1d0a009,application
 q71u7m3-1r7iqhb,Physics,Electrical energy and power,P34-O03.1,authored,It halves.,d7ef6267b00e2e00abd5b16dc4cdf3f8fdeb599f89c27e2183ba5dec5756fb9d,application
 q10xsdaq-1mvu1t8,Physics,Electrical energy and power,P34-O05.1,authored,10 A,7e43f966671f728c9983871dc49b124af5000e171253061b50ccd8084fd376ef,application
 q16xico8-17fwjk8,Physics,Simple a.c. circuits,P38-O02.1,desk,220 V,48bad3132f69c910e2f40428b8fdbdaccd4b84876b0760cab3d22328d415b8a9,foundation

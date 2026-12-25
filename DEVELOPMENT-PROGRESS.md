@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+
+### Physics applications and base conversion checkpoint
+
+Hosted audit 51742067373 passed for 0e26d36. Recalculated 41 previously provisional Physics records with key and option checks (seven direct links in application-links.csv). Added eight previously calculated base exercises to reviewed rotation. No records removed or rewritten. Of 7,152 records, 4,394 have computational evidence, 2,164 desk review and 594 author checks only. Reviewed rotation now has 6,460 entries covering 740/974 skills. Across 594 source rows, 381 have reviewed items for every mapped skill, 86 for some and 127 for none. This measures representation, not certification.
+Local source, identity, integrity, trace, seeded exam, mobile offline and upgrade checks passed including be58705 and interrupted installation. Next review provisional Chemistry calculations against independent quantities and units.
 ## Pool reconciliation after ebcd1a7
 
 GitHub head matched ebcd1a7 and hosted audit 51662406046 passed. Recovered the unfinished checked-pool reports. The stronger test caught quantitative Doppler extensions 6073 and 6077 in the reviewed practice rotation, despite their exclusion from CBT. Removed them from that rotation together with retired aliases 2738 and 3723. Historical exams and ordinary extension practice remain available. No current question or saved reference was deleted.
