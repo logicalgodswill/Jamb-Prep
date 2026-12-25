@@ -370,16 +370,16 @@ C01-O02,Chemistry,1,C01-O02,2,2,all,
 C01-O03,Chemistry,1,C01-O03,1,1,all,
 C01-O04,Chemistry,1,C01-O04,1,1,all,
 C01-O05,Chemistry,1,C01-O05,1,1,all,
-C01-O06,Chemistry,1,C01-O06,6,5,some,C01-O06.6
+C01-O06,Chemistry,1,C01-O06,6,6,all,
 C01-O07,Chemistry,1,C01-O07,1,1,all,
 C02-O01,Chemistry,1,C02-O01,4,4,all,
-C02-O02,Chemistry,1,C02-O02,5,1,some,C02-O02.1 C02-O02.3 C02-O02.4 C02-O02.5
-C02-O03,Chemistry,1,C02-O03,1,0,none,C02-O03.1
-C02-O04,Chemistry,1,C02-O04,3,2,some,C02-O04.3
+C02-O02,Chemistry,1,C02-O02,5,3,some,C02-O02.1 C02-O02.3
+C02-O03,Chemistry,1,C02-O03,1,1,all,
+C02-O04,Chemistry,1,C02-O04,3,3,all,
 C03-O01,Chemistry,1,C03-O01,1,0,none,C03-O01.1
 C03-O02,Chemistry,1,C03-O02,1,1,all,
 C03-O03,Chemistry,2,C03-O03,1,1,all,
-C03-O04,Chemistry,2,C03-O04,3,2,some,C03-O04.3
+C03-O04,Chemistry,2,C03-O04,3,3,all,
 C03-O05,Chemistry,2,C03-O05,1,0,none,C03-O05.1
 C03-O06,Chemistry,2,C03-O06,5,5,all,
 C04-O01,Chemistry,2,C04-O01,1,0,none,C04-O01.1
@@ -388,7 +388,7 @@ C04-O03,Chemistry,2,C04-O03,2,2,all,
 C04-O04,Chemistry,2,C04-O04,2,2,all,
 C04-O05,Chemistry,2,C04-O05,1,0,none,C04-O05.1
 C04-O06,Chemistry,2,C04-O06,1,1,all,
-C04-O07,Chemistry,2,C04-O07,2,1,some,C04-O07.2
+C04-O07,Chemistry,2,C04-O07,2,2,all,
 C04-O08,Chemistry,2,C04-O08,1,1,all,
 C04-O09,Chemistry,2,C04-O09,1,1,all,
 C04-O10,Chemistry,2,C04-O10,2,2,all,
@@ -445,9 +445,9 @@ C09-O13,Chemistry,5,C09-O13,1,0,none,C09-O13.1
 C09-O14,Chemistry,5,C09-O14,1,1,all,
 C10-O01,Chemistry,5,C10-O01,2,1,some,C10-O01.2
 C10-O02,Chemistry,5,C10-O02,1,1,all,
-C10-O03,Chemistry,5,C10-O03,1,0,none,C10-O03.1
+C10-O03,Chemistry,5,C10-O03,1,1,all,
 C10-O04,Chemistry,5,C10-O04,1,1,all,
-C10-O05,Chemistry,5,C10-O05,1,0,none,C10-O05.1
+C10-O05,Chemistry,5,C10-O05,1,1,all,
 C10-O06,Chemistry,5,C10-O06,1,1,all,
 C10-O07,Chemistry,5,C10-O07,1,1,all,
 C10-O08,Chemistry,5,C10-O08,1,1,all,
@@ -479,7 +479,7 @@ C13-O07,Chemistry,7,C13-O07,1,0,none,C13-O07.1
 C13-O08,Chemistry,7,C13-O08,2,2,all,
 C13-O09,Chemistry,7,C13-O09,1,1,all,
 C13-O10,Chemistry,7,C13-O10,1,1,all,
-C13-O11,Chemistry,7,C13-O11,2,0,none,C13-O11.1 C13-O11.2
+C13-O11,Chemistry,7,C13-O11,2,2,all,
 C14-O01,Chemistry,7,C14-O01,2,2,all,
 C14-O02,Chemistry,7,C14-O02,3,3,all,
 C14-O03,Chemistry,7,C14-O03,3,2,some,C14-O03.3
@@ -516,7 +516,7 @@ C16-O03,Chemistry,9,C16-O03,1,1,all,
 C16-O04,Chemistry,9,C16-O04,1,1,all,
 C16-O05,Chemistry,9,C16-O05,1,0,none,C16-O05.1
 C16-O06,Chemistry,9,C16-O06,2,2,all,
-C16-O07,Chemistry,9,C16-O07,3,2,some,C16-O07.3
+C16-O07,Chemistry,9,C16-O07,3,3,all,
 C16-O08,Chemistry,9,C16-O08,1,0,none,C16-O08.1
 C16-O09,Chemistry,9,C16-O09,1,0,none,C16-O09.1
 C16-O10,Chemistry,9,C16-O10,1,1,all,

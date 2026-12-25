@@ -466,7 +466,7 @@ q1wv1t5f-yu1mbr,Chemistry,Water,C06-O06.1,desk,chlorination,7f9c85b2ef99d3fe6867
 q13x0f55-5k3h7x,Chemistry,Water,C06-O04.1,desk,calcium and magnesium hydrogencarbonates,9acd317f848e444d21fb683aae9b1c0aeb44cc905d4d2ac6372030ad99e48889,foundation
 q9yz5gw-1iz76ha,Chemistry,Water,C06-O05.1,desk,Boiling itself,4bacbada0b0abc120eb2c255b7cba46f3beb8fb81167c16805bb577ba2b401c5,foundation
 qn87ql0-10fh5yu,Chemistry,Water,C06-O08.1,desk,white to blue,214e1d0532e74e75cda41b7640ce85f9e91b5ab485755d58a46725af0a1fdbca,foundation
-qclkyz5-4k1xkn,Chemistry,Water,C06-O01.1,authored,7 cm³,6a0178928d17ee28432e37d655f6ccf499c7b8689fb2aec9f16ef1ccf20d0846,application
+qclkyz5-4k1xkn,Chemistry,Water,C06-O01.1,calculated,7 cm³,6a0178928d17ee28432e37d655f6ccf499c7b8689fb2aec9f16ef1ccf20d0846,application
 q1bb330v-7oa01l,Chemistry,Water,C06-O02.1,authored,Less oxygen dissolves and plants use CO₂ for photosynthesis,3c9f6ace89dee1c8bbb1a11265de6ed8fe4491c0f3298268996145bb51575351,application
 q1qm4c89-n4kard,Chemistry,Water,C06-O03.1,authored,Q has more ions that precipitate soap,5de71e3d78334401a35ab2ae4c96b1a5c8df75459cfdf8725c6f5ff7a0a51b6b,application
 qqpw8a-jylpck,Chemistry,Water,C06-O05.1,authored,Both types of hardness,af3bd696b591cf127faa1b7286844d5e7cc96b5eb4368f31ca37d4dd6eafd085,application
@@ -1081,9 +1081,9 @@ qlw3pbk-1uaudo6,Chemistry,Separation of mixtures and purification,C01-O02.2,desk
 q1pxcgbc-7ux8zi,Chemistry,Separation of mixtures and purification,C01-O01.1,authored,At least two components were present,859d467e2b9f63abbcbd901fedaddaee90cbcc5f966c0a783b47bf2c432b0cbb,application
 q1hw4bdp-1fiiz3p,Chemistry,Separation of mixtures and purification,C01-O03.1,authored,"O₂, H₂O, air",eb8fae7009cf3a066293d3f312f879480f7236e9405003fc8741d16e56218052,application
 q19yz3ha-kphgzs,Chemistry,Separation of mixtures and purification,C01-O05.1,authored,Immiscibility and unequal density,10dd4d5f4506340353782dbfe8eb5df5eb55f1ffe36e3dba4aa5510e2ec273af,application
-q1srl4ng-1p6vmea,Chemistry,Separation of mixtures and purification,C01-O06.2,authored,40 g,d7773a9485725271dc0a2569a928847dd22fe9f01db8f265bef01be5ce55867d,application
-qzp4nyo-178jjz2,Chemistry,Separation of mixtures and purification,C01-O06.5,authored,0.50,39d59a5a9f928b45a596547295baf9b8d937d37d6de8ca0ee3341914e088e10b,application
-qnlzmp5-17gifxz,Chemistry,Separation of mixtures and purification,C01-O06.6,authored,30 g P only,b2ad9bcd7d28c743ca12f2d88fa8e22cc4a8319eaa0f80a91519376b57a4ecb2,application
+q1srl4ng-1p6vmea,Chemistry,Separation of mixtures and purification,C01-O06.2,calculated,40 g,d7773a9485725271dc0a2569a928847dd22fe9f01db8f265bef01be5ce55867d,application
+qzp4nyo-178jjz2,Chemistry,Separation of mixtures and purification,C01-O06.5,calculated,0.50,39d59a5a9f928b45a596547295baf9b8d937d37d6de8ca0ee3341914e088e10b,application
+qnlzmp5-17gifxz,Chemistry,Separation of mixtures and purification,C01-O06.6,calculated,30 g P only,b2ad9bcd7d28c743ca12f2d88fa8e22cc4a8319eaa0f80a91519376b57a4ecb2,application
 qgqwqzo-1irp9ny,Chemistry,Separation of mixtures and purification,C01-O07.1,authored,"Use a magnet, add water, filter, evaporate the filtrate",50e7b75fc13bba0a57668e4ba5a8f78a8d90ffb5f8765b8a17440c685dc4ee30,application
 q8s25tl-iqol21,Chemistry,Chemistry and industry,C18-O05.2,desk,yeast,35fbd1d8e4d80b73bf1e2167b697e81c4c68f1a5d7c88766c500bcdc253e0ee5,foundation
 qjuq269-1rkgc89,Chemistry,Chemistry and industry,C18-O03.1,desk,tetraoxosulphate(VI) acid,d5d94191b37f462275ba588aa2bd0bf4e8a1780c47d56e1f064a160adebfc986,foundation
@@ -1109,11 +1109,11 @@ qmzg9h7-14am6gp,Chemistry,Chemistry and industry,C18-O02.2,desk,iron,c236a2284b3
 q1n2squf-89rkk1,Chemistry,Chemistry and industry,C18-O02.1,desk,nitrogen and hydrogen,fb70e7f25a6a482f1d945e681dad77947ce0d5d19de2ab227457fe84c4f32cb2,foundation
 q1ewzmxo-1wivngk,Chemistry,Chemistry and industry,C18-O02.2,desk,vanadium(V) oxide,6e65681bcaf0200f0e6df03ae195e17329cb41a3b43950d106ed13da12518300,foundation
 q1u1svf4-1wbbv60,Chemistry,Chemistry and industry,C18-O01.1,authored,Cement for construction,4b8b2ee02f52e4b8ba6ef9c5957e5608e3f50664e6ec806967374ed995847d9a,application
-q1nxj0cg-kez12c,Chemistry,Chemistry and industry,C18-O02.2,authored,10 mol,47760b8437f4360eb16c05f52b73a8df757485446deec557fd527c52f3ac4088,application
+q1nxj0cg-kez12c,Chemistry,Chemistry and industry,C18-O02.2,calculated,10 mol,47760b8437f4360eb16c05f52b73a8df757485446deec557fd527c52f3ac4088,application
 q1qakbep-1ycm1zp,Chemistry,Chemistry and industry,C18-O03.1,authored,Small batches meet strict identity and impurity limits,36a203227067291187cfa2fd6c93e084c437750fe6e68bc26b4c1bd1e934b958,application
 q1dxnuki-1adspqe,Chemistry,Chemistry and industry,C18-O04.1,authored,Ammonia → nitrogen fertiliser → crop nutrition,404a7298c9a9f5e4973b6a9607bd0fec7a52a1eef4fb37cef6d8e20f602bb278,application
 q17ye66s-1wdoe2g,Chemistry,Chemistry and industry,C18-O05.1,authored,Using isolated lactase to hydrolyse lactose in milk,97e3e2f2c7d50551b84f60542bb206aae160deb3687afbb93712d6529f16cb95,application
-q1x5kts8-imta0e,Chemistry,Chemistry and industry,C18-O05.2,authored,92 g,6f1430f816a85aeb81dc5603da671cd60b97150fca2f0f4a9f0def3d0e46d0f3,application
+q1x5kts8-imta0e,Chemistry,Chemistry and industry,C18-O05.2,calculated,92 g,6f1430f816a85aeb81dc5603da671cd60b97150fca2f0f4a9f0def3d0e46d0f3,application
 qbrmgzr-lpib3v,English,Synonyms,E02-O02.1,desk,clear and unambiguous,e2cbd828de04b0d4c4985b29aaf12dd3540aabc480982aec5f08cb461dd9ed0b,foundation
 qz84tsa-1t9o68g,English,Synonyms,E02-O02.1,desk,thrifty,ac2c8bcf47125e4366cf95f5979eae6bd1b635c8087f4bbeeeb223bcc6c23c16,foundation
 q1jdh84d-1yum9ov,English,Synonyms,E02-O02.1,desk,frank,673a07c11ddeb78a8fe0a0088077b1b907253b890feb3cacd38ab6114e936bf6,foundation
@@ -1614,11 +1614,11 @@ q1w2ykm0-14z348s,Chemistry,Atomic structure and isotopes,C04-O03.2,calculated,10
 qnbrfdv-xeub7n,Chemistry,Atomic structure and isotopes,C04-O07.1,calculated,64,7fab507ed0e39cfc04987e4de6c88a82d8844a55d399f635f2793c44b64a83e1,procedure
 q1q0dlsk-16cnue2,Chemistry,Atomic structure and isotopes,C04-O04.2,calculated,5,60993a1a822c069d27c4cf38a363e2beff0f2b168670be7d774af3aea5c5436f,procedure
 qcodc50-7vbd1a,Chemistry,Atomic structure and isotopes,C04-O01.1,authored,"He, O₂, NH₄⁺",5e589a8bbde9d0356a5dafba1888ab37c5ee5f8491859305fce2fefd136fa6b6,application
-q11h4vn8-vdlt0g,Chemistry,Atomic structure and isotopes,C04-O03.2,authored,"17, 20, 18",a99930e421c6de5fd3690f927b4ddd197f09ccb384dd53c2c0e07172d4c3d482,application
+q11h4vn8-vdlt0g,Chemistry,Atomic structure and isotopes,C04-O03.2,calculated,"17, 20, 18",a99930e421c6de5fd3690f927b4ddd197f09ccb384dd53c2c0e07172d4c3d482,application
 q3obja3-1uv7bc7,Chemistry,Atomic structure and isotopes,C04-O05.1,authored,³⁵Cl and ³⁷Cl,c3370edb628aaf4102da87ce2002cc0c01aeacc477ab5a9b00062dc3fb88ceab,application
-q1wfq844-35tt12,Chemistry,Atomic structure and isotopes,C04-O07.2,authored,20%,921a6aaaf3ca0e79fa617ba1de4df600928d26ea07eb7783da7a350fbf0edaa4,application
+q1wfq844-35tt12,Chemistry,Atomic structure and isotopes,C04-O07.2,calculated,20%,921a6aaaf3ca0e79fa617ba1de4df600928d26ea07eb7783da7a350fbf0edaa4,application
 q81r0ie-1s0i2rq,Chemistry,Atomic structure and isotopes,C04-O04.1,authored,Three,771d9f9d77a7c6220cbc9866409d1cc1bdf2c8d4e65b070ac10ac25d9a2fd0b9,application
-q1v9w1tj-pu748v,Chemistry,Atomic structure and isotopes,C04-O09.1,authored,4 and 8,950899c5f21957d3a32f4fbf789b185378a461b18005961d28d2478f8f8be2d4,application
+q1v9w1tj-pu748v,Chemistry,Atomic structure and isotopes,C04-O09.1,calculated,4 and 8,950899c5f21957d3a32f4fbf789b185378a461b18005961d28d2478f8f8be2d4,application
 q146qd90-15kg9hy,Chemistry,Periodic table and periodicity,C04-O12.1,desk,atomic radius,baaabe089c38a0e6bc923a93f3d74dc76d691b4040a4e5821b65f5ed749d9b6d,foundation
 q1q47hsp-1sq9539,Chemistry,Periodic table and periodicity,C04-O11.1,desk,argon,8688fcf219b8a52c01a9323cbcd22698115a28c0695ff8c949a323a03f88df59,foundation
 qk07abq-1uq9oa4,Chemistry,Periodic table and periodicity,C04-O11.1,desk,alkali metals,192c698756bd46f4217e052994639c82266fd445dbc079265087a642930f96a2,foundation
@@ -1995,7 +1995,7 @@ qubkzk9-denxnh,Chemistry,Nuclear chemistry,C04-O18.1,authored,Induced radioactiv
 qcfywia-1kxx3xu,Chemistry,Nuclear chemistry,C04-O21.2,authored,Neutron,7021aa08f97111de0d5f414bf89a8539d11608a1d47a570d492dff95fc12bc60,application
 q1ra8duz-115vyd7,Chemistry,Nuclear chemistry,C04-O19.1,authored,"α, β, γ",5537f5cba4746abafa24b4906702b6ab0b3cf193daf4de529eb0dc2aec4d4302,application
 q1jnk8uj-1honqel,Chemistry,Nuclear chemistry,C04-O22.1,authored,Paper absorbs a measurable fraction of the beam,9b0ef3d57f38ba95d9e189ab86ef94c3788fd0b13cbc7e22eee9d438ee2c2f37,application
-q1qp8t2o-qj355k,Chemistry,Nuclear chemistry,C04-O20.2,authored,3 hours,21edd466d2dd29e7b3095f63f6557d4f3a77296b11ff6c15ff49d9e6115be260,application
+q1qp8t2o-qj355k,Chemistry,Nuclear chemistry,C04-O20.2,calculated,3 hours,21edd466d2dd29e7b3095f63f6557d4f3a77296b11ff6c15ff49d9e6115be260,application
 q9jw893-1w4btrr,English,Sentence interpretation,E02-O05.1,desk,lives more simply than his income would suggest,585004272243caad320bcd36732550d7efe52a00d500f04681dad25f034ebd4f,foundation
 q18s2h7m-1fj8q7q,English,Sentence interpretation,E02-O05.1,desk,the noise stopped immediately after the teacher entered,eaffedf29a7d091e85a053645b233a855c1fc3f849aaa593004925eba4e82513,foundation
 qzo4wtu-vl6j8w,English,Sentence interpretation,E02-O05.2,desk,any sensible person would accept the offer,4796117b6c23f5f3573536817c44087b95a7d6d944995ea725edabe5044eb820,foundation
@@ -2369,7 +2369,7 @@ qwfzs7m-vjabns,Chemistry,"Alkanoates, soaps and amines",C17-O29.1,desk,–NH₂,
 quj97bo-fa3y22,Chemistry,"Alkanoates, soaps and amines",C17-O29.1,desk,secondary,c263c92b01f0682e5c4f7b2ca77280dd721273b3826f224ca04f4ffbed4168bd,foundation
 q1e2sgay-shpwow,Chemistry,"Alkanoates, soaps and amines",C17-O26.1,authored,Palm oil,6c402188d007539b1124b1b00388caa25381feeaa5a5ddb5940b4d06661a6e6b,application
 qfi1ab9-8bs6qj,Chemistry,"Alkanoates, soaps and amines",C17-O27.2,authored,Sodium hydroxide solution,75f1c4117e174f095ffa71e26a6582f1639a3dbc9225b153217c661e393f7857,application
-q176dyzf-5nhil3,Chemistry,"Alkanoates, soaps and amines",C17-O27.1,authored,0.60 mol,d9447ebc6b0bc6d2b4bd478bd161bcc7714a33a0893f72720d07ec85145ca8c7,application
+q176dyzf-5nhil3,Chemistry,"Alkanoates, soaps and amines",C17-O27.1,calculated,0.60 mol,d9447ebc6b0bc6d2b4bd478bd161bcc7714a33a0893f72720d07ec85145ca8c7,application
 q1mn3i9w-epeq5g,Chemistry,"Alkanoates, soaps and amines",C17-O29.1,authored,(CH₃)₃N,41fb81eacadd6ecf19def1bbb496e090f8ae4305325c836a79ced7e19690e098,application
 q1p0saq3-j2swld,Chemistry,"Alkanoates, soaps and amines",C17-O29.2,authored,CH₃NH₃⁺,295df4281880729265ffe1a989bceb99f4cf4c3b5db6385ee9ed0a62a032da4e,application
 qxazrie-166ypzq,Chemistry,"Alkanoates, soaps and amines",C17-O28.1,authored,X is a fatty acid soap.,02463959e5d3ac07117114a5a045ec48afa5a8ce2acc9567bc909ec75eca077e,application
@@ -2938,9 +2938,9 @@ qyx8sg3-14yvo1,Chemistry,Rates of chemical reaction,C13-O05.1,desk,lowering acti
 q1t0nym6-21vnvy,Chemistry,Rates of chemical reaction,C13-O04.1,desk,a greater exposed surface area,a8066eef45cc4e6b11dc7b03981d50950c1bc28c7a839870fb5ef4e2e09518c2,foundation
 qorzpeh-1wc0aex,Chemistry,Rates of chemical reaction,C13-O06.1,authored,Use identical samples at the same temperature and shield one from light.,15772a6d90d34f3c7f25e7b9a3b8ba49f294532abd9870a8d8d9db0da5047d30,application
 q18fty9f-1eloinb,Chemistry,Rates of chemical reaction,C13-O07.1,authored,A has the greater initial rate.,0296989a2a8f3b1afd0178908ed42cee0f8a9d781cc29328b147457fc3aa9e22,application
-q1l44tnr-1ac3rnn,Chemistry,Rates of chemical reaction,C13-O11.1,authored,85 kJ/mol,103a66c6f454b8db8172d502b136582cea37af50a0fa19f74a116243fe679184,application
-q1hoh179-xaafb,Chemistry,Rates of chemical reaction,C13-O11.2,authored,49.9 kJ/mol,6936e7dc4ddec6675d7ec0da3f68cc2f9e1c6150ce3dd3fc0ec0385bf0b74d91,application
-q9ke2bw-ocmgue,Chemistry,Rates of chemical reaction,C13-O03.1,authored,2.5,8440f40b0b904b10eb60dc84cdba8bb16669a6c7a140cdb9ba9b304fdeee41b1,application
+q1l44tnr-1ac3rnn,Chemistry,Rates of chemical reaction,C13-O11.1,calculated,85 kJ/mol,103a66c6f454b8db8172d502b136582cea37af50a0fa19f74a116243fe679184,application
+q1hoh179-xaafb,Chemistry,Rates of chemical reaction,C13-O11.2,calculated,49.9 kJ/mol,6936e7dc4ddec6675d7ec0da3f68cc2f9e1c6150ce3dd3fc0ec0385bf0b74d91,application
+q9ke2bw-ocmgue,Chemistry,Rates of chemical reaction,C13-O03.1,calculated,2.5,8440f40b0b904b10eb60dc84cdba8bb16669a6c7a140cdb9ba9b304fdeee41b1,application
 q13pnvd5-3t39pf,Chemistry,Rates of chemical reaction,C13-O05.1,authored,The same final yield is reached sooner.,8a129814db0d2cf9546ddd9c145c7b5c5d05a1ce3f9366362d5e58f505c1bbd0,application
 q5ew2hy-17225v2,Chemistry,Rates of chemical reaction,C13-O09.1,authored,Their orientation was unsuitable.,5abfc9b954e87a1de9b7d09ca51326c0da01916a5b099a8ae1af8a3c1fd9f6b5,application
 qe2m4ns-7a9en2,Mathematics,Inequalities,M07-O01.3,calculated,2 < x < 3,004dee6e7c8270f0f21871946915ebed27a73212fd4591b7c8a2ab5538ace384,procedure
@@ -3214,8 +3214,8 @@ q84gj3m-1cec9be,Chemistry,Oxidation and reduction,C10-O06.1,desk,Cu²⁺,69420ed
 q15fc8g1-1y4cwfx,Chemistry,Oxidation and reduction,C10-O04.1,calculated,+6,aa95651d85c2f5db6edc8ccde3bed7ba9aa2bde8fbc81c0d6d440a1466724cdb,procedure
 q1jt66hl-1bh14x3,Chemistry,Oxidation and reduction,C10-O07.1,desk,donates electrons and is oxidised,e04943370723d3a9d0dafa27559f5a3b1afcb048bc645e0ae53222421b567d21,foundation
 qcvnsc0-sk3wne,Chemistry,Oxidation and reduction,C10-O01.2,authored,CuO loses oxygen and is reduced.,a1c3967762377d1fe51df5ff2bead451435daf84d87da2eb5b6827a7f55c32f6,application
-q1541otu-1vdz1pw,Chemistry,Oxidation and reduction,C10-O03.1,authored,5 and 8,978779209ec60160e9740b297f1c80763f73b44943ea8cf85355c7afce74b759,application
-q48p3o1-b4imy7,Chemistry,Oxidation and reduction,C10-O05.1,authored,6,19281c832f8d8828008a548b24282e2c3c6b9ca825815791447839042174b8b6,application
+q1541otu-1vdz1pw,Chemistry,Oxidation and reduction,C10-O03.1,calculated,5 and 8,978779209ec60160e9740b297f1c80763f73b44943ea8cf85355c7afce74b759,application
+q48p3o1-b4imy7,Chemistry,Oxidation and reduction,C10-O05.1,calculated,6,19281c832f8d8828008a548b24282e2c3c6b9ca825815791447839042174b8b6,application
 qozw9ew-c9zk5k,Chemistry,Oxidation and reduction,C10-O09.1,authored,The formation of iodine,2401c832e1a6d9405c0faa437a701ae1dfcd4e1e5eff87f01777d2b06b3a1ce7,application
 qzu3oq2-4p1tmc,Chemistry,Oxidation and reduction,C10-O02.1,authored,HCl + NaOH → NaCl + H₂O,ad6a86ec4010bee73bd9dd220be579f5b35705c8602422e54f31d273697736a6,application
 qlarnb5-hv72mj,Chemistry,Oxidation and reduction,C10-O06.1,authored,I⁻,affb3127936828190fcfa9cc70ef9c9156f68cd6a90a1195e6de622798d4548f,application
@@ -3466,10 +3466,10 @@ q1icfk4v-1ynznv7,Chemistry,Kinetic theory of matter and gas laws,C03-O02.1,desk,
 qo7zfwx-1hc4d4r,Chemistry,Kinetic theory of matter and gas laws,C03-O02.1,desk,Vapour bubbles can now persist against the lower external pressure,8f125417fa53aa52b2d3d09b79f47d5a19ed3d5ca66a069864aeeb65a1188bfa,foundation
 q1hbnml9-gjnxfr,Chemistry,Kinetic theory of matter and gas laws,C03-O01.1,authored,Its particles are close but move past one another.,89203d035ddff53e09211e820bdca111801528932aa0b5c98606a93471f23e05,application
 qae2me9-1rj7uzx,Chemistry,Kinetic theory of matter and gas laws,C03-O02.1,authored,Attractions lower the potential energy of the particles.,1b568e8593001a0b8a2439d28b2039b33c614432a59fe2f1be9165508aff078b,application
-qud14t3-1vkfukv,Chemistry,Kinetic theory of matter and gas laws,C03-O04.3,authored,3,a66ac2884676313c2cd70fc520a24be347131de7d73ff7cb2d9a0a85a8aa028a,application
+qud14t3-1vkfukv,Chemistry,Kinetic theory of matter and gas laws,C03-O04.3,calculated,3,a66ac2884676313c2cd70fc520a24be347131de7d73ff7cb2d9a0a85a8aa028a,application
 q1ib49kh-7jbs6n,Chemistry,Kinetic theory of matter and gas laws,C03-O05.1,authored,P against 1/V,90cace825df88b47117e798d353a0f9b4fc233c1abbf11b13bd3ef61200154e3,application
 q1m9p4uf-1qb4fxn,Chemistry,Kinetic theory of matter and gas laws,C03-O05.1,authored,V/T,cf49040cb111dae0c78cca4b7b94ec7ad48b1ef3044d6fffb8d31daa38847445,application
-q1bhwq4f-6huzot,Chemistry,Kinetic theory of matter and gas laws,C03-O06.4,authored,732 mmHg,5dd72a5763911903c57336252b5d0b9e5abf144a638a386a1e86bbcad6e765c0,application
+q1bhwq4f-6huzot,Chemistry,Kinetic theory of matter and gas laws,C03-O06.4,calculated,732 mmHg,5dd72a5763911903c57336252b5d0b9e5abf144a638a386a1e86bbcad6e765c0,application
 q1ege2lh-1r58lv,English,Implied meaning and inference,E01-O01.4,desk,argumentative,9aa1a65a4fd5409c1cb214ea4c03cc8b4aa023cb3b7a1df853e93b86d225cdb4,foundation
 qjb546n-687pcv,English,Implied meaning and inference,E01-O02.2,desk,they are more noticeable than maintenance,35c54fb1237b61d2d52ec0051a21f8069aded40da844d40a4a087e6de5ebdaa4,foundation
 qbs792g-ms05ja,English,Implied meaning and inference,E01-O02.2,desk,was worried it might not be enough,c351eff95fc626f5f9d5178ccda72e8df6adcde15f70ed7706f0adcab28fd019,foundation
@@ -3824,14 +3824,14 @@ q1oyk02w-nck9c,Chemistry,Chemical combination and the mole,C02-O01.3,desk,6.02 �
 q14vnpj4-1pupzem,Chemistry,Chemical combination and the mole,C02-O01.2,desk,0.25 mol,6d888ee1b74aa288ae7ba13cdcd45f71a182e127c0de96279d8949e27c97caec,foundation
 q6fi90o-cclq32,Chemistry,Chemical combination and the mole,C02-O01.2,desk,16 g,5699eca35795a098484af5bc4621558e8084c2f4116e22265ba5a411da5c12c3,foundation
 q1k3rsza-c1jthg,Chemistry,Chemical combination and the mole,C02-O01.3,desk,1.505 × 10²³,0e87b7bc2d59d08aff43817c75bfbde31139fae510649e36d1c1994d77ecfb53,foundation
-q17bqitn-blfclh,Chemistry,Chemical combination and the mole,C02-O01.1,authored,24,d0c48f29118134d0147ecc9a2a00dcaed9c23a728556f3ab9ed9859a7019776a,application
+q17bqitn-blfclh,Chemistry,Chemical combination and the mole,C02-O01.1,calculated,24,d0c48f29118134d0147ecc9a2a00dcaed9c23a728556f3ab9ed9859a7019776a,application
 q1pe0vzw-11d7tqc,Chemistry,Chemical combination and the mole,C02-O02.1,authored,Definite proportions,f6c60125c2807261e3f4d73b3f8d80f791a38f136acfe71d615738169bf54bae,application
 q2dny30-jqd9jk,Chemistry,Chemical combination and the mole,C02-O02.3,authored,Reciprocal proportions,2aef86b67a418d21568da51b79926f06ef4ecc27981c990e738eb1fa83dada50,application
-qr9d88s-1vadglw,Chemistry,Chemical combination and the mole,C02-O02.4,authored,128 g,456d148cd51b40f42aca7a715bc84ebe8ab9d611485af7ae64bd7a59dd0389c0,application
-qn96q0w-1p363tm,Chemistry,Chemical combination and the mole,C02-O02.5,authored,1 to 3 to 2,a798a466c042e3fb716fba7cf601c7a49a49f7f91875c82fb342aa214cbeb9df,application
-q8msme4-120tjog,Chemistry,Chemical combination and the mole,C02-O03.1,authored,14 g,5423e4735baabf6a83cfe49bf0a3220770f106d7c615d6d1888d9d7950589b21,application
-q1ga85u0-o45phq,Chemistry,Chemical combination and the mole,C02-O03.1,authored,6 dm³,3c850895a3f4e52527af8e25ebe72f48bada429ffeecd372d03b3b20527ff195,application
-q1jr4wwh-uu1sjl,Chemistry,Chemical combination and the mole,C02-O04.3,authored,1 mol N₂,05b9ea71a2d133c29647964c179f7d9a70c071a7fdde4481a46dbbbf66e4c85f,application
+qr9d88s-1vadglw,Chemistry,Chemical combination and the mole,C02-O02.4,calculated,128 g,456d148cd51b40f42aca7a715bc84ebe8ab9d611485af7ae64bd7a59dd0389c0,application
+qn96q0w-1p363tm,Chemistry,Chemical combination and the mole,C02-O02.5,calculated,1 to 3 to 2,a798a466c042e3fb716fba7cf601c7a49a49f7f91875c82fb342aa214cbeb9df,application
+q8msme4-120tjog,Chemistry,Chemical combination and the mole,C02-O03.1,calculated,14 g,5423e4735baabf6a83cfe49bf0a3220770f106d7c615d6d1888d9d7950589b21,application
+q1ga85u0-o45phq,Chemistry,Chemical combination and the mole,C02-O03.1,calculated,6 dm³,3c850895a3f4e52527af8e25ebe72f48bada429ffeecd372d03b3b20527ff195,application
+q1jr4wwh-uu1sjl,Chemistry,Chemical combination and the mole,C02-O04.3,calculated,1 mol N₂,05b9ea71a2d133c29647964c179f7d9a70c071a7fdde4481a46dbbbf66e4c85f,application
 qnxvuk6-1hmvaqq,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O02.1,desk,2,54a33ddaa133f04eff6188bce2b07969aea9325f55e667d45d2fc3940d56ff42,foundation
 qaavkit-lccacb,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O04.1,desk,x(x − 2)(x + 2),96f933bc9f638613d5528dfe7667bd022e7a969c72ef2557a5ba0a366126e806,foundation
 qjdvzs7-1u1h1vv,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O05.1,desk,3 or −4,eba0d4144c5d16fd984892108c6dc3cfb8e8417ffc209fa078a82ad72acf5019,foundation
@@ -4065,7 +4065,7 @@ qvvfz48-yaddfq,Chemistry,Energy changes,C12-O01.1,desk,negative,b38c8da0c7794a8c
 q1yiutbx-1y06ndl,Chemistry,Energy changes,C12-O01.1,desk,+50 kJ,15ec2b876407e6b0105f96ff443babf9d5afed000f1a52a2ecfefde507cde192,foundation
 qdn48ks-z4k5eu,Chemistry,Energy changes,C12-O02.1,desk,It lowers activation energy for forward and reverse reactions,8e2073627d2270ff02896e9b9d90ceba7fe283846ab5135b7342a46f08b57cff,foundation
 q12vk80w-1m9eze4,Chemistry,Energy changes,C12-O01.1,authored,"+, −",f06366c703cbf59ae973cb388883ca470a4644b5b128776f0eda83e5924e70c2,application
-q7gerjm-1aua0pi,Chemistry,Energy changes,C12-O02.1,authored,−30 and 120,7187c9999f12743bf2b599a32c55d0fce9072c9f051fd0d52e1005c477d58197,application
+q7gerjm-1aua0pi,Chemistry,Energy changes,C12-O02.1,calculated,−30 and 120,7187c9999f12743bf2b599a32c55d0fce9072c9f051fd0d52e1005c477d58197,application
 qed735p-laxr3x,Chemistry,Energy changes,C12-O03.2,authored,It increases as each species gains more accessible positions.,04a2e3b4eaa9bf0ab8f85baff9f1c230c9085c3f403e454f62acac2b816d307d,application
 qdtmqki-5kr832,Chemistry,Energy changes,C12-O05.1,authored,Above ΔH°/ΔS°,9d3801b2188b573e8461d164ad5c156b779193e909790c4bb8c8a575901ff051,application
 q1vl5itj-1iltf13,Chemistry,Energy changes,C12-O04.1,authored,Actual reaction ΔG is zero.,bfc5578963ab2e451b310ce68a113cb5531d56030ffeacc5a239ac69c7347e22,application
@@ -4389,10 +4389,10 @@ q18o1la2-tazu5k,Chemistry,"Solubility, solutions and colloids",C07-O08.1,desk,em
 q1ofvggo-1a2liti,Chemistry,"Solubility, solutions and colloids",C07-O03.2,desk,40,0598a864b1e9c03921af061c7682b241cd0ed626ba9ce9c316436cc2f89d8719,foundation
 q12q0er9-18g5opf,Chemistry,"Solubility, solutions and colloids",C07-O01.1,desk,contains the maximum dissolved solute in equilibrium with undissolved solute,add0c3c7db76f862830b5be9ba2d4c17dcead186b3fc2305e202c6a65d24b65d,foundation
 qdyrc74-qeppma,Chemistry,"Solubility, solutions and colloids",C07-O07.1,desk,Colloids scatter a beam of light,0edc33dd109d092152d2aae821f10b72f2a43c70c39789a56454cc69f8feae7f,foundation
-q1h097jv-1krc037,Chemistry,"Solubility, solutions and colloids",C07-O01.1,authored,2 g,08aaf2657fdd96147535101f48698e64141886d686e69edc2dc1b24f279ffa94,application
+q1h097jv-1krc037,Chemistry,"Solubility, solutions and colloids",C07-O01.1,calculated,2 g,08aaf2657fdd96147535101f48698e64141886d686e69edc2dc1b24f279ffa94,application
 q1b5ggs4-1x2jy6m,Chemistry,"Solubility, solutions and colloids",C07-O02.1,authored,Equal masses of water can dissolve equal maximum masses of each separately.,c4be35a9708e7d68f7902e8b445052fdd35c732a621ad9ad1de07b7a77834e55,application
-q1yfqd64-w1kv84,Chemistry,"Solubility, solutions and colloids",C07-O03.1,authored,100 g,56910020288b4ea4d24f49def6ac0ba900bff765254e7cf38ab444745750e13b,application
-q1jqqhp9-h3i09v,Chemistry,"Solubility, solutions and colloids",C07-O04.1,authored,6 g separates.,d0a2c02de28bf8f56e04dc890ce934fc11a607c8e9c97d0953e4304852e2acaa,application
+q1yfqd64-w1kv84,Chemistry,"Solubility, solutions and colloids",C07-O03.1,calculated,100 g,56910020288b4ea4d24f49def6ac0ba900bff765254e7cf38ab444745750e13b,application
+q1jqqhp9-h3i09v,Chemistry,"Solubility, solutions and colloids",C07-O04.1,calculated,6 g separates.,d0a2c02de28bf8f56e04dc890ce934fc11a607c8e9c97d0953e4304852e2acaa,application
 q1f3mreq-19pxcu8,Chemistry,"Solubility, solutions and colloids",C07-O05.1,authored,The binders differ in their compatibility with water.,2743ceb287596dea0ebb9c6b8f372866133cd56f776aa144d9e68e8433a2da08,application
 q1ndm9jb-4supz3,Chemistry,"Solubility, solutions and colloids",C07-O07.1,authored,"Suspension, colloid, true solution",783360b1220367d3a27e91572d2ccccd96e75b0304d7237df8ee2e17ceba0b9a,application
 q1dvzc8j-p1kvsn,Mathematics,Euclidean geometry and construction,M11-O03.2,desk,102°,88d398307b87de6b768dd943a25e14918206305945ea99dca8dbe71a15bc104d,foundation
@@ -4719,7 +4719,7 @@ q8yujop-w41efh,Chemistry,"Acids, bases and salts",C09-O06.1,authored,Cu₂(OH)�
 q1l0earo-xcaq7a,Chemistry,"Acids, bases and salts",C09-O08.1,authored,NaOH dissociates almost completely while NH₃ reacts only partly with water.,5f8d509a01d35e60dc6a3ba757d16409573e07d9bbeb2c6941a74697c0e51edf,application
 qjo4p8r-bpqlv9,Chemistry,"Acids, bases and salts",C09-O10.1,authored,Phenolphthalein 8.2–10.0,99e2dd41510a22934d367f13c13657c5664201b829b9f3faaf720d3365701e25,application
 q160ag9i-zq4m7a,Chemistry,"Acids, bases and salts",C09-O11.1,authored,Weak acid with strong base,1806d44dd092f9fc6e6b61c90f7765a1c7001084dcda389cd9a6ded3c110129b,application
-q8iicrk-1l1efzo,Chemistry,"Acids, bases and salts",C09-O12.1,authored,0.060 mol/dm³,3cfc510ff9aed85d2a72139e379c8803588c2c44548cc4e0682ca6eb75b896f1,application
+q8iicrk-1l1efzo,Chemistry,"Acids, bases and salts",C09-O12.1,calculated,0.060 mol/dm³,3cfc510ff9aed85d2a72139e379c8803588c2c44548cc4e0682ca6eb75b896f1,application
 q7r3d5h-w8wv6r,Chemistry,"Acids, bases and salts",C09-O13.1,authored,CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻,09b10932b177ec0359be045361b7b3f986c8ecb7069387bb2f7d75a7f2aa8382,application
 qkf70wa-182hntg,Chemistry,"Acids, bases and salts",C09-O14.1,authored,"Acidic, neutral, alkaline",39019c052260bde8a62cf0c5d185ec8ba3ae0e13d39e0f3dee519bf4b2fb1c93,application
 q7zd750-4a1xoq,Physics,Conduction of electricity through liquids and gases,P39-O03.1,desk,the quantity of charge passed,d76a8c46e7b0201030010cdb8f29d2af4b00c76f739c3c2e4754d7910e53b142,foundation
@@ -5248,7 +5248,7 @@ q16m4e3e-prkosi,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17
 q13hdu53-1512ex5,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17-O21.2,authored,Hydrating ethene with steam over a phosphoric acid catalyst,f8ea76c0d4e60d2b94fd7f57c6b9c9cb5c3780e5a5f1e01413b99f32af2bb5ea,application
 qyqzvda-1mt9mks,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17-O22.1,authored,"Energy per litre and emissions across farming, processing and use",266be7521e47130e10ef6e2bc0cedfbaeb1fcb130be9f17453153f41ea25eb9c,application
 qhrxam1-ljbxk9,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17-O23.1,authored,"Tertiary, secondary, primary",11e23042995052d8cf909816ce060eede91113947333cb79fd7f4dccc0716e9c,application
-q17yuvzl-9682lp,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17-O25.2,authored,0.20,e094d20778b2d7942e1129fefd1cc0e839f5302f2895b6b313c0090e9019a567,application
+q17yuvzl-9682lp,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17-O25.2,calculated,0.20,e094d20778b2d7942e1129fefd1cc0e839f5302f2895b6b313c0090e9019a567,application
 q1dp917v-1dcvh9v,Chemistry,"Alkanols, alkanals, alkanones and alkanoic acids",C17-O20.1,authored,Propan-1-ol and propanal,e549df31519a468ac07de873d2973b0142eb6b5ca32ad05352660b24eb948c3a,application
 qnme0fc-pq6lqg,Chemistry,"Carbohydrates, proteins and polymers",C17-O34.1,desk,iodine solution,4f3f7b0d6534c3c4232586bdf27eb6f46a269b3ac96acd6c500b66e7842f810d,foundation
 q1scmraz-1pvdq75,Chemistry,"Carbohydrates, proteins and polymers",C17-O35.1,desk,amino acids,5f249fcf6510fe4d3fb356403203560fc2c350f56e3447ed846a379afaca1ff4,foundation
@@ -5965,7 +5965,7 @@ q19c5oav-8g9c5b,Chemistry,Metals and their compounds,C16-O19.1,desk,Zinc,c3f325b
 q1yjet2x-aplw3x,Chemistry,Metals and their compounds,C16-O18.1,desk,Iron,b1b8bd1ed92884b1577e9a9f3c9ae438053c8256725ce174311bfdf3d9023f90,foundation
 q1b594iw-lt3nz8,Chemistry,Metals and their compounds,C16-O05.1,authored,It has low density and good conductivity,bc48b5a90d0515a9cd17b08d1e8e7d939b77ebd2886e6eabafbac6e8c69168a4,application
 qtoy6ba-1cn7t64,Chemistry,Metals and their compounds,C16-O07.1,authored,Water leaves until dissolved salt reaches saturation,27b017791794b1ec4e13e6aa8ce770a56a7cc756dc10ad3fdb2a2eac591d7e1d,application
-qli92lx-55llsp,Chemistry,Metals and their compounds,C16-O07.3,authored,28 g,15c5216d7d74e5fbdda741b94ff173b3fae3dc204a810312424b8a3125515fcb,application
+qli92lx-55llsp,Chemistry,Metals and their compounds,C16-O07.3,calculated,28 g,15c5216d7d74e5fbdda741b94ff173b3fae3dc204a810312424b8a3125515fcb,application
 qilhdwn-22p8fb,Chemistry,Metals and their compounds,C16-O08.1,authored,Zn²⁺,48a6657fcdd2e21c2b26fd7635d1fbb03e75cd7ad7e561824c4b00ce5756302c,application
 qftpec9-t0y8lz,Chemistry,Metals and their compounds,C16-O09.1,authored,It lowers the temperature needed to process silica,aab951c499c780bb8e1caa99485d90488f5224b0a64c5b64e6c94f5727bdcbab,application
 qezsz8u-1kj3g6q,Chemistry,Metals and their compounds,C16-O10.1,authored,Calcium silicates and calcium aluminates,4d81aa6e73d7e66e8595d8b54b8adc18fc3edfe05f10bd9cf847ce06b8b1645e,application

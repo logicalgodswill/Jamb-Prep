@@ -1,6 +1,10 @@
 # JAMB Prep development progress
 
 
+### Chemistry quantitative applications
+
+Hosted audit 51742483050 passed for 8e1b76b. Independently recomputed 31 existing keys and compared all distractors including species-specific residues, redox coefficients, isotope populations, reaction profiles and solution concentrations. No key corrections needed. Reviewed rotation 6,491, skills 752/974, objective rows all/some/no skills represented 390/81/123. Calculated 4,425, desk 2,164, author only 563. Local trace, identities, 2,000 seeded papers, storage, mobile offline and upgrade tests passed. Next extend checks to thermal physics, circuits and optics.
+
 ### Physics applications and base conversion checkpoint
 
 Hosted audit 51742067373 passed for 0e26d36. Recalculated 41 previously provisional Physics records with key and option checks (seven direct links in application-links.csv). Added eight previously calculated base exercises to reviewed rotation. No records removed or rewritten. Of 7,152 records, 4,394 have computational evidence, 2,164 desk review and 594 author checks only. Reviewed rotation now has 6,460 entries covering 740/974 skills. Across 594 source rows, 381 have reviewed items for every mapped skill, 86 for some and 127 for none. This measures representation, not certification.

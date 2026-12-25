@@ -1,10 +1,10 @@
-"""Independent solutions for previously provisional Physics applications.
+"""Independent solutions for previously provisional science applications.
 
 Inputs come from the frozen stems. No keyed option or supplied explanation
 enters a prediction. Compare all four alternatives, including units.
 """
 from fractions import Fraction
-from math import cos, sin, radians, sqrt, isclose
+from math import log2, cos, sin, radians, sqrt, isclose
 import re
 
 # Slot -> unit and predicted physical quantity. A blank unit means a ratio.
@@ -50,10 +50,54 @@ SOLUTIONS = {
     6892: ('Ω', 4*(80-64)/64),
     6894: ('A', (12-3)/(4+2)),
     6895: ('', (1/5)**2),
+    # Chemistry. Use reaction extents, conserved masses and measured differences.
+    6503: ('cm³',25-min(36/2,25)),
+    6551: ('g',65-25),
+    6552: ('',(5-1)/(9-1)),
+    6553: ('crystals',(max(0,45-15),max(0,30-40))),
+    6556: ('mol',2*min(15/3,8)),
+    6560: ('g',180/180*(180-2*44)),
+    6592: (', ',(17,37-17,17-(-1))),
+    6594: ('%',100*(11-10.8)/(11-10)),
+    6596: (' and ',(sum(2*l+1 for l in (0,1)),2*(1+3))),
+    6619: ('hours',9/log2((260-20)/(50-20))),
+    6651: ('mol',3*.20),
+    6689: ('kJ/mol',130-45),
+    6690: ('kJ/mol',round(-(-6000)*8.31/1000,1)),
+    6691: ('',(1/16)/(1/40)),
+    # Fe oxidation balances Mn(VII) reduction. Four water molecules require eight H+.
+    6708: (' and ',(7-2,2*4)),
+    6709: ('',3*2),
+    6724: ('',48/16),
+    6727: ('mmHg',755-23),
+    6784: ('',2/(1/12)),
+    6787: ('g',(128-4)+4),
+    6788: (' to ',(1,3,2)),
+    6789: ('g',21*(8-4)/(12-6)),
+    6790: ('dm³',3*2),
+    6791: ('remainder',(2-min(2,3/3),3-3*min(2,3/3))),
+    6803: (' and ',(10-40,130-10)),
+    6836: ('g',40*50/100-18),
+    6838: ('g',300*50/(100+50)),
+    6839: ('solid',28-22),
+    6875: ('mol/dm³',.150*20/(2*25)),
+    6920: ('',2*.10),
+    6989: ('g',50*(40+16)/(40+12+3*16)),
 }
 
 def magnitude(option, unit):
-    suffix=' '+unit if unit else ''
+    if unit=="hours" and option=="1 hour": return 1
+    if unit in (' and ', ', ', ' to '):
+        return tuple(int(n) for n in option.replace('−','-').split(unit))
+    if unit in ('crystals','remainder'):
+        species=('P','Q') if unit=='crystals' else ('N₂','H₂')
+        amounts={k:v for v,k in re.findall(r'(\d+) (?:mol|g) (P|Q|N₂|H₂)',option)}
+        assert amounts or option=='Nothing'
+        return tuple(int(amounts.get(k,0)) for k in species)
+    if unit=='solid':
+        amount,_,change=option.split(' ',2)
+        return int(amount)*{'separates.':1,'more dissolves.':-1,'remains dissolved.':0}[change]
+    suffix=' '+unit if unit and unit!='%' else unit
     assert option.endswith(suffix), (option,unit)
     number=option.removesuffix(suffix).replace('−','-')
     if '√' in number:
@@ -64,6 +108,9 @@ def magnitude(option, unit):
         return float(coefficient)*10**int(power.translate(str.maketrans('⁻⁰¹²³⁴⁵⁶⁷⁸⁹','-0123456789')))
     return float(Fraction(number))
 
+def equivalent(x,y):
+    return x==y if isinstance(x,tuple) else isclose(x,y)
+
 def verify(slot, q):
     if slot==6435:
         # Isotopes must have equal Z and different neutron counts, whatever the charge.
@@ -73,7 +120,7 @@ def verify(slot, q):
     else:
         unit,prediction=SOLUTIONS[slot]
         values=[magnitude(o,unit) for o in q['o']]
-        assert all(not isclose(x,y) for j,x in enumerate(values) for y in values[:j]),slot
-        matches=[j for j,x in enumerate(values) if isclose(x,prediction)]
+        assert all(not equivalent(x,y) for j,x in enumerate(values) for y in values[:j]),slot
+        matches=[j for j,x in enumerate(values) if equivalent(x,prediction)]
     assert matches==[q['a']],(slot,matches)
     return q['o'][matches[0]]
