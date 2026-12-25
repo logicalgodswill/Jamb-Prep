@@ -1,6 +1,11 @@
 # JAMB Prep development progress
 
 
+### Physics measurements, circuits, waves and optics
+
+Hosted audit 51742654479 passed for 52cbd07. Checked 65 further Physics keys, their units, signs, rounding, reasoning and distractors. No key change required. The trace now reverses alternatives and rejects three wrong keys and a duplicated distractor on each of 137 science applications. Local regression passed including 2,000 seeded exams and the offline upgrade from 52cbd07.
+Reviewed pool 6,556, skill reach 790/974, source rows all/some/none 420/71/103. Of 7,152 identities, 4,490 calculated, 2,164 desk reviewed, 498 author only (157 Physics, 143 Chemistry, 112 Mathematics, 86 English). Numerical verification alone cannot establish difficulty or external academic approval. Next check compound response formats, including limiting cases and vector direction.
+
 ### Chemistry quantitative applications
 
 Hosted audit 51742483050 passed for 8e1b76b. Independently recomputed 31 existing keys and compared all distractors including species-specific residues, redox coefficients, isotope populations, reaction profiles and solution concentrations. No key corrections needed. Reviewed rotation 6,491, skills 752/974, objective rows all/some/no skills represented 390/81/123. Calculated 4,425, desk 2,164, author only 563. Local trace, identities, 2,000 seeded papers, storage, mobile offline and upgrade tests passed. Next extend checks to thermal physics, circuits and optics.

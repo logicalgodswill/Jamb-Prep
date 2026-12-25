@@ -4,7 +4,7 @@ Inputs come from the frozen stems. No keyed option or supplied explanation
 enters a prediction. Compare all four alternatives, including units.
 """
 from fractions import Fraction
-from math import log2, cos, sin, radians, sqrt, isclose
+from math import pi, log2, cos, sin, radians, sqrt, isclose
 import re
 
 # Slot -> unit and predicted physical quantity. A blank unit means a ratio.
@@ -83,12 +83,97 @@ SOLUTIONS = {
     6875: ('mol/dm³',.150*20/(2*25)),
     6920: ('',2*.10),
     6989: ('g',50*(40+16)/(40+12+3*16)),
+    # Thermal physics, motion and forces
+    6580: ('N upwards',.80-.25),
+    6581: ('ratio',2**3/2),
+    6609: ('m/s',sqrt(5**2-3**2)),
+    6643: ('g',3*16/(2*1)),
+    6645: ('cm³',round(300*(77+273.15)/(27+273.15))),
+    6663: ('K/m',(30-90)/.2),
+    6664: ('W/m²',120/(.25*4)),
+    6665: ('W/(m K)',200/(10/.04)),
+    6684: ('mmHg',752-728),
+    6685: ('%',{2:82,5:66,8:52}[30-25]),
+    6699: ('°C',100*(52+8)/(112+8)),
+    6701: ('K',round((68-32)/1.8+273.15)),
+    6702: ('m²',2*2*1.5e-5*40),
+    6703: ('K⁻¹',7e-4+3e-5),
+    6721: ('°C',round(0-273.15)),
+    6766: ('m/s east',-12-18),
+    6773: ('gradients',(8/2,-6/2)),
+    6779: ('rad/s²',2*pi*(5-2)/3),
+    6864: ('components',(50*cos(radians(30)),50*sin(radians(30)))),
+    # Electrical and magnetic systems
+    6890: ('S/m',2/(.08*.50e-6)),
+    6897: ('A',min(x for x in (5,8,10,13) if 1840/230<x<=12)),
+    6901: ('V',sqrt(12**2+(13-8)**2)),
+    6902: ('Hz',400/sqrt(4)),
+    6903: ('W',-60*2),
+    6932: ('cm',6*2/3),
+    6939: ('μT',50*cos(radians(60))),
+    6941: ('°',(4-7)%360),
+    6949: ('V',abs(2*1.5-1.5)),
+    6950: ('A',3/(2+2/2)),
+    6951: ('%',100*(.4*1.2)/(.4*1.5)),
+    6957: ('V',80*.30/.60),
+    6963: ('H',12/4),
+    6964: ('H',1+1/(1/3+1/6)),
+    6970: ('pulses per second',50*(2-1)),
+    # Modern physics
+    6973: (' and ',(23-11,11-10)),
+    6974: ('eV is emitted',-1.5-(-5.5)),
+    6976: ('V',5.1-2.8),
+    6981: ('h',.693/.231),
+    6982: ('MeV',round((4.032-4.002)*931,1)),
+    6985: ('nm',6.6e-34/3.3e-24*1e9),
+    6986: ('',5.3e-35/2e-10),
+    # Measurement, machines, waves and optical instruments
+    7019: ('',250/100**2),
+    7020: ('cm',18.65-1.30),
+    7021: ('mm²',(18+12/2)*5**2),
+    7022: ('g',36.80-12.35),
+    7023: ('s',(18-2)/10),
+    7026: ('cm²',float(format(2.5*3.27,'.2g'))),
+    7028: ('°',270+35),
+    7032: ('%',100*180*5/(40*30)),
+    7033: ('',2*(22/7)*140/2),
+    7034: ('J',60*5-200*1.2),
+    7038: ('rad/m west',2*pi/.50),
+    7039: ('m/s',20*pi/(5*pi)),
+    7043: ('cm',6-4),
+    7044: ('Hz',256-2),  # positive frequency increment reduces the difference
+    7051: ('',.06/.02),
+    7053: ('°',2*12),
+    7055: ('mirror',1/(1/12-1/6)),
+    7056: ('',1.32/1),  # sin(i) per unit sin(r)
+    7057: ('',6/4),
+    7059: ('cm',sqrt(8*18)),
+    7060: ('cm and upright',-3*60/30),
+    7063: ('cm',100/(6-2)),
+    7064: ('cm',100/(9+1)),
+    7065: ('far point',100/(-2.5)),
 }
 
 def magnitude(option, unit):
+    if unit=='ratio':
+        a,b=option.split(':')
+        return int(a)/int(b)
+    if unit in ('components','gradients'):
+        return tuple(magnitude(v,u) for v,u in zip(option.split(' and '),
+                     ('N','N') if unit=='components' else ('m/s','m/s²'),strict=True))
+    if unit in ('mirror','far point'):
+        if option=='At infinity': return float('inf')
+        size,length,location=option.split(' ',2)
+        front=location=='in front'
+        return float(size)*{'cm':1,'m':100}[length]*(1 if front==(unit=='mirror') else -1)
+    if unit=='pulses per second' and option=='No pulses at all': return 0
+    opposite={'N upwards':'N downwards','m/s east':'m/s west','rad/m west':'rad/m east',
+              'eV is emitted':'eV is absorbed','cm and upright':'cm and inverted'}
+    if unit in opposite and option.endswith(' '+opposite[unit]):
+        return -magnitude(option,opposite[unit])
     if unit=="hours" and option=="1 hour": return 1
     if unit in (' and ', ', ', ' to '):
-        return tuple(int(n) for n in option.replace('−','-').split(unit))
+        return tuple(int(n.replace('zero','0')) for n in option.replace('−','-').split(unit))
     if unit in ('crystals','remainder'):
         species=('P','Q') if unit=='crystals' else ('N₂','H₂')
         amounts={k:v for v,k in re.findall(r'(\d+) (?:mol|g) (P|Q|N₂|H₂)',option)}
@@ -97,9 +182,11 @@ def magnitude(option, unit):
     if unit=='solid':
         amount,_,change=option.split(' ',2)
         return int(amount)*{'separates.':1,'more dissolves.':-1,'remains dissolved.':0}[change]
-    suffix=' '+unit if unit and unit!='%' else unit
+    suffix=' '+unit if unit and unit not in ('%','°','°C') else unit
     assert option.endswith(suffix), (option,unit)
     number=option.removesuffix(suffix).replace('−','-')
+    number=number.replace('×',' × ').replace('  ',' ')
+    if number.endswith('π'): return float(number[:-1] or 1)*pi
     if '√' in number:
         coefficient,root=number.split('√')
         return float(coefficient)*sqrt(float(root))
@@ -109,7 +196,8 @@ def magnitude(option, unit):
     return float(Fraction(number))
 
 def equivalent(x,y):
-    return x==y if isinstance(x,tuple) else isclose(x,y)
+    if isinstance(x,tuple): return len(x)==len(y) and all(isclose(a,b) for a,b in zip(x,y))
+    return isclose(x,y)
 
 def verify(slot, q):
     if slot==6435:
@@ -124,3 +212,18 @@ def verify(slot, q):
         matches=[j for j,x in enumerate(values) if equivalent(x,prediction)]
     assert matches==[q['a']],(slot,matches)
     return q['o'][matches[0]]
+
+
+def check_mutations(slot, q):
+    """A permutation must pass. Wrong keys and duplicate distractors must fail."""
+    correct=q['a']
+    others=[i for i in range(4) if i!=correct]
+    assert verify(slot,dict(q,o=q['o'][::-1],a=3-correct))==q['o'][correct]
+    duplicate=q['o'].copy()
+    duplicate[others[0]]=duplicate[others[1]]
+    for mutant in [dict(q,a=i) for i in others]+[dict(q,o=duplicate)]:
+        try:
+            verify(slot,mutant)
+        except AssertionError:
+            continue
+        raise AssertionError(('accepted corrupt alternative',slot))

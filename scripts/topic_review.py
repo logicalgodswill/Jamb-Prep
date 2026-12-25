@@ -84,7 +84,7 @@ calculators={name:method for method,names in (
 ) for name in names}
 
 def validate(data, pool, read, digest):
-    from application_evidence import SOLUTIONS, verify
+    from application_evidence import SOLUTIONS, verify, check_mutations
     rows=read('topic-review.csv')
     reviews={r['ID']:r for r in rows}
     assert len(rows)==len(reviews)
@@ -105,6 +105,7 @@ def validate(data, pool, read, digest):
         pos=positions.get(i)
         if pos in SOLUTIONS or pos==6435:
             assert r['Method']=='calculated' and r['Expected']==verify(pos,q)
+            check_mutations(pos,q)
             applied.add(pos)
             continue
         if r['Method']=='authored':continue

@@ -66,24 +66,24 @@ M21-O01,Mathematics,5,M21-O01,9,8,some,M21-O01.6
 M22-O01,Mathematics,5,M22-O01,5,5,all,
 M23-O01,Mathematics,5,M23-O01,6,6,all,
 P01-O01,Physics,1,P01-O01,1,1,all,
-P01-O02,Physics,1,P01-O02,1,0,none,P01-O02.1
-P01-O03,Physics,1,P01-O03,2,1,some,P01-O03.2
+P01-O02,Physics,1,P01-O02,1,1,all,
+P01-O03,Physics,1,P01-O03,2,2,all,
 P01-O04,Physics,1,P01-O04,1,1,all,
-P01-O05,Physics,1,P01-O05,1,0,none,P01-O05.1
+P01-O05,Physics,1,P01-O05,1,1,all,
 P01-O06,Physics,1,P01-O06,1,1,all,
-P01-O07,Physics,1,P01-O07,1,0,none,P01-O07.1
+P01-O07,Physics,1,P01-O07,1,1,all,
 P01-O08,Physics,1,P01-O08,1,0,none,P01-O08.1
 P01-O09,Physics,2,P01-O09,1,1,all,
 P01-O10,Physics,2,P01-O10,1,1,all,
 P01-O11,Physics,2,P01-O11,1,1,all,
 P01-O12,Physics,2,P01-O12,1,0,none,P01-O12.1
 P01-O13,Physics,2,P01-O13,1,1,all,
-P01-O14,Physics,2,P01-O14,2,1,some,P01-O14.2
+P01-O14,Physics,2,P01-O14,2,2,all,
 P01-O15,Physics,2,P01-O15,1,1,all,
 P02-O01,Physics,2,P02-O01,1,0,none,P02-O01.1
 P02-O02,Physics,2,P02-O02,1,1,all,
 P02-O03,Physics,2,P02-O03,1,1,all,
-P02-O04,Physics,2,P02-O04,1,0,none,P02-O04.1
+P02-O04,Physics,2,P02-O04,1,1,all,
 P02-O05,Physics,2,P02-O05,1,0,none,P02-O05.1
 P02-O06,Physics,2,P02-O06,1,1,all,
 P03-O01,Physics,2,P03-O01,1,0,none,P03-O01.1
@@ -93,7 +93,7 @@ P03-O04,Physics,3,P03-O04,2,2,all,
 P03-O05,Physics,3,P03-O05,2,2,all,
 P03-O06,Physics,3,P03-O06,2,1,some,P03-O06.2
 P04-O01,Physics,3,P04-O01,1,0,none,P04-O01.1
-P04-O02,Physics,3,P04-O02,1,0,none,P04-O02.1
+P04-O02,Physics,3,P04-O02,1,1,all,
 P04-O03,Physics,3,P04-O03,1,0,none,P04-O03.1
 P04-O04,Physics,3,P04-O04,1,0,none,P04-O04.1
 P04-O05,Physics,3,P04-O05,1,1,all,
@@ -101,7 +101,7 @@ P04-O06,Physics,3,P04-O06,1,1,all,
 P04-O07,Physics,3,P04-O07,1,1,all,
 P04-O08,Physics,3,P04-O08,1,1,all,
 P04-O09,Physics,3,P04-O09,2,1,some,P04-O09.1
-P04-O10,Physics,3,P04-O10,1,0,none,P04-O10.1
+P04-O10,Physics,3,P04-O10,1,1,all,
 P04-O11,Physics,3,P04-O11,1,0,none,P04-O11.1
 P04-O12,Physics,3,P04-O12,2,2,all,
 P04-O13,Physics,3,P04-O13,1,1,all,
@@ -130,7 +130,7 @@ P06-O04,Physics,5,P06-O04,1,1,all,
 P06-O05,Physics,5,P06-O05,2,2,all,
 P06-O06,Physics,5,P06-O06,1,0,none,P06-O06.1
 P06-O07,Physics,5,P06-O07,2,2,all,
-P06-O08,Physics,5,P06-O08,1,0,none,P06-O08.1
+P06-O08,Physics,5,P06-O08,1,1,all,
 P06-O09,Physics,5,P06-O09,2,1,some,P06-O09.2
 P06-O10,Physics,5,P06-O10,1,1,all,
 P07-O01,Physics,5,P07-O01,1,0,none,P07-O01.1
@@ -153,10 +153,10 @@ P09-O01,Physics,6,P09-O01,1,0,none,P09-O01.1
 P09-O02,Physics,6,P09-O02,2,2,all,
 P09-O03,Physics,6,P09-O03,1,1,all,
 P09-O04,Physics,6,P09-O04,1,1,all,
-P09-O05,Physics,6,P09-O05,2,0,none,P09-O05.1 P09-O05.2
-P09-O06,Physics,6,P09-O06,1,0,none,P09-O06.1
+P09-O05,Physics,6,P09-O05,2,1,some,P09-O05.1
+P09-O06,Physics,6,P09-O06,1,1,all,
 P10-O01,Physics,6,P10-O01,1,0,none,P10-O01.1
-P10-O02,Physics,6,P10-O02,5,4,some,P10-O02.5
+P10-O02,Physics,6,P10-O02,5,5,all,
 P11-O01,Physics,7,P11-O01,2,1,some,P11-O01.2
 P11-O02,Physics,7,P11-O02,2,2,all,
 P11-O03,Physics,7,P11-O03,1,1,all,
@@ -176,10 +176,10 @@ P14-O02,Physics,7,P14-O02,1,1,all,
 P14-O03,Physics,7,P14-O03,1,1,all,
 P14-O04,Physics,7,P14-O04,1,1,all,
 P14-O05,Physics,7,P14-O05,2,2,all,
-P15-O01,Physics,8,P15-O01,2,1,some,P15-O01.2
+P15-O01,Physics,8,P15-O01,2,2,all,
 P15-O02,Physics,8,P15-O02,1,1,all,
 P15-O03,Physics,8,P15-O03,1,1,all,
-P15-O04,Physics,8,P15-O04,2,1,some,P15-O04.1
+P15-O04,Physics,8,P15-O04,2,2,all,
 P15-O05,Physics,8,P15-O05,1,1,all,
 P16-O01,Physics,8,P16-O01,1,1,all,
 P16-O02,Physics,8,P16-O02,5,5,all,
@@ -195,14 +195,14 @@ P19-O01,Physics,9,P19-O01,1,1,all,
 P19-O02,Physics,9,P19-O02,1,1,all,
 P19-O03,Physics,9,P19-O03,1,1,all,
 P19-O04,Physics,9,P19-O04,2,2,all,
-P19-O05,Physics,9,P19-O05,2,1,some,P19-O05.2
+P19-O05,Physics,9,P19-O05,2,2,all,
 P19-O06,Physics,9,P19-O06,2,2,all,
-P20-O01,Physics,9,P20-O01,2,0,none,P20-O01.1 P20-O01.2
+P20-O01,Physics,9,P20-O01,2,1,some,P20-O01.1
 P20-O02,Physics,9,P20-O02,4,3,some,P20-O02.4
 P20-O03,Physics,9,P20-O03,1,1,all,
-P20-O04,Physics,9,P20-O04,5,3,some,P20-O04.3 P20-O04.5
+P20-O04,Physics,9,P20-O04,5,4,some,P20-O04.5
 P21-O01,Physics,10,P21-O01,1,1,all,
-P21-O02,Physics,10,P21-O02,4,1,some,P21-O02.2 P21-O02.3 P21-O02.4
+P21-O02,Physics,10,P21-O02,4,4,all,
 P21-O03,Physics,10,P21-O03,1,1,all,
 P21-O04,Physics,10,P21-O04,1,1,all,
 P21-O05,Physics,10,P21-O05,1,1,all,
@@ -243,16 +243,16 @@ P25-O05,Physics,12,P25-O05,2,1,some,P25-O05.2
 P26-O01,Physics,12,P26-O01,1,1,all,
 P26-O02,Physics,12,P26-O02,1,1,all,
 P26-O03,Physics,12,P26-O03,1,1,all,
-P26-O04,Physics,12,P26-O04,2,1,some,P26-O04.2
-P26-O05,Physics,12,P26-O05,1,0,none,P26-O05.1
+P26-O04,Physics,12,P26-O04,2,2,all,
+P26-O05,Physics,12,P26-O05,1,1,all,
 P27-O01,Physics,12,P27-O01,1,1,all,
 P27-O02,Physics,12,P27-O02,1,1,all,
 P27-O03,Physics,12,P27-O03,1,1,all,
 P27-O04,Physics,12,P27-O04,1,1,all,
 P27-O05,Physics,12,P27-O05,1,1,all,
 P27-O06,Physics,12,P27-O06,1,1,all,
-P27-O07,Physics,12,P27-O07,2,1,some,P27-O07.2
-P27-O08,Physics,12,P27-O08,1,0,none,P27-O08.1
+P27-O07,Physics,12,P27-O07,2,2,all,
+P27-O08,Physics,12,P27-O08,1,1,all,
 P27-O09,Physics,12,P27-O09,1,1,all,
 P28-O01,Physics,13,P28-O01,1,1,all,
 P28-O02,Physics,13,P28-O02,1,1,all,
@@ -282,12 +282,12 @@ P31-O06,Physics,14,P31-O06,1,1,all,
 P32-O01,Physics,14,P32-O01,2,2,all,
 P32-O02,Physics,14,P32-O02,3,1,some,P32-O02.2 P32-O02.3
 P32-O03,Physics,14,P32-O03,1,0,none,P32-O03.1
-P32-O04,Physics,14,P32-O04,4,3,some,P32-O04.4
+P32-O04,Physics,14,P32-O04,4,4,all,
 P33-O01,Physics,14,P33-O01,1,1,all,
 P33-O02,Physics,14,P33-O02,1,1,all,
 P33-O03,Physics,14,P33-O03,1,1,all,
 P33-O04,Physics,14,P33-O04,3,3,all,
-P33-O05,Physics,14,P33-O05,2,1,some,P33-O05.2
+P33-O05,Physics,14,P33-O05,2,2,all,
 P33-O06,Physics,14,P33-O06,3,3,all,
 P33-O07,Physics,15,P33-O07,1,0,none,P33-O07.1
 P33-O08,Physics,15,P33-O08,2,2,all,
@@ -305,7 +305,7 @@ P35-O06,Physics,15,P35-O06,3,3,all,
 P35-O07,Physics,15,P35-O07,1,0,none,P35-O07.1
 P35-O08,Physics,15,P35-O08,1,1,all,
 P35-O09,Physics,15,P35-O09,1,1,all,
-P35-O10,Physics,15,P35-O10,2,0,none,P35-O10.1 P35-O10.2
+P35-O10,Physics,15,P35-O10,2,1,some,P35-O10.2
 P36-O01,Physics,16,P36-O01,4,4,all,
 P36-O02,Physics,16,P36-O02,2,2,all,
 P36-O03,Physics,16,P36-O03,2,1,some,P36-O03.2
@@ -323,8 +323,8 @@ P37-O06,Physics,16,P37-O06,1,1,all,
 P37-O07,Physics,16,P37-O07,1,0,none,P37-O07.1
 P37-O08,Physics,16,P37-O08,1,0,none,P37-O08.1
 P37-O09,Physics,16,P37-O09,1,1,all,
-P37-O10,Physics,16,P37-O10,1,0,none,P37-O10.1
-P37-O11,Physics,16,P37-O11,1,0,none,P37-O11.1
+P37-O10,Physics,16,P37-O10,1,1,all,
+P37-O11,Physics,16,P37-O11,1,1,all,
 P37-O12,Physics,16,P37-O12,1,1,all,
 P37-O13,Physics,16,P37-O13,1,0,none,P37-O13.1
 P37-O14,Physics,17,P37-O14,1,1,all,
@@ -334,21 +334,21 @@ P38-O02,Physics,17,P38-O02,1,1,all,
 P38-O03,Physics,17,P38-O03,1,1,all,
 P38-O04,Physics,17,P38-O04,2,1,some,P38-O04.2
 P38-O05,Physics,17,P38-O05,1,0,none,P38-O05.1
-P38-O06,Physics,17,P38-O06,3,2,some,P38-O06.3
+P38-O06,Physics,17,P38-O06,3,3,all,
 P38-O07,Physics,17,P38-O07,1,1,all,
 P38-O08,Physics,17,P38-O08,1,1,all,
-P38-O09,Physics,17,P38-O09,2,1,some,P38-O09.2
+P38-O09,Physics,17,P38-O09,2,2,all,
 P39-O01,Physics,17,P39-O01,1,1,all,
 P39-O02,Physics,17,P39-O02,2,1,some,P39-O02.2
 P39-O03,Physics,17,P39-O03,2,2,all,
 P39-O04,Physics,17,P39-O04,1,1,all,
 P39-O05,Physics,17,P39-O05,1,1,all,
 P40-O01,Physics,17,P40-O01,1,0,none,P40-O01.1
-P40-O02,Physics,17,P40-O02,1,0,none,P40-O02.1
-P40-O03,Physics,17,P40-O03,1,0,none,P40-O03.1
+P40-O02,Physics,17,P40-O02,1,1,all,
+P40-O03,Physics,17,P40-O03,1,1,all,
 P40-O04,Physics,18,P40-O04,1,0,none,P40-O04.1
 P40-O05,Physics,18,P40-O05,1,1,all,
-P40-O06,Physics,18,P40-O06,1,0,none,P40-O06.1
+P40-O06,Physics,18,P40-O06,1,1,all,
 P40-O07,Physics,18,P40-O07,1,0,none,P40-O07.1
 P40-O08,Physics,18,P40-O08,1,1,all,
 P40-O09,Physics,18,P40-O09,1,0,none,P40-O09.1
@@ -356,10 +356,10 @@ P40-O10,Physics,18,P40-O10,1,1,all,
 P40-O11,Physics,18,P40-O11,1,0,none,P40-O11.1
 P40-O12,Physics,18,P40-O12,1,1,all,
 P40-O13,Physics,18,P40-O13,2,1,some,P40-O13.2
-P40-O14,Physics,18,P40-O14,2,1,some,P40-O14.2
-P40-O15,Physics,18,P40-O15,2,0,none,P40-O15.1 P40-O15.2
+P40-O14,Physics,18,P40-O14,2,2,all,
+P40-O15,Physics,18,P40-O15,2,1,some,P40-O15.2
 P40-O16,Physics,18,P40-O16,1,1,all,
-P40-O17,Physics,18,P40-O17,2,0,none,P40-O17.1 P40-O17.2
+P40-O17,Physics,18,P40-O17,2,2,all,
 P41-O01,Physics,18,P41-O01,1,1,all,
 P41-O02,Physics,18,P41-O02,1,1,all,
 P41-O03,Physics,18,P41-O03,1,1,all,
