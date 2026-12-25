@@ -92,6 +92,9 @@ def validate(data, pool, read, digest):
     slots=data['examSlots']
     positions={q['id']:i for i,q in enumerate(slots)}
     applied=set()
+    passes=read('second-pass.csv')
+    second={r['ID']:r for r in passes}
+    assert len(second)==len(passes) and second.keys()<=reviews.keys()
     for r in read('application-links.csv'):
         pos=int(r['Slot'])
         q=slots[pos]
@@ -107,6 +110,12 @@ def validate(data, pool, read, digest):
             assert r['Method']=='calculated' and r['Expected']==verify(pos,q)
             check_mutations(pos,q)
             applied.add(pos)
+            continue
+        if i in second:
+            entry=second[i]
+            assert pos is not None and pos>=6448 and r["Method"]=="desk",i
+            assert entry["Skill"]==r["Skill"] and entry["Selection"]=="ABCD"[q["a"]],i
+            assert entry["Reasoning"].strip() and len(set(q["o"]))==4,i
             continue
         if r['Method']=='authored':continue
         check=calculators.get(q['topic'])
@@ -128,4 +137,5 @@ def validate(data, pool, read, digest):
                     r=reviews[q['id']]
                     assert r['Skill']==skill and r['Method']!='authored'
     assert all(slots[pos]['id'] in reviewed for pos in applied)
+    assert second.keys()<=reviewed
     return reviews,accepted,reviewed

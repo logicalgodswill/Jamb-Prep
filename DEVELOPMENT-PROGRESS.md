@@ -1,6 +1,10 @@
 # JAMB Prep development progress
 
 
+### Motion, bonding and foundational science
+
+Resumed from clean 0a06fcd. Answered from stems and options before checking the stored key and explanation. The 56 second-pass desk selections all matched, including every remaining P04 and C04 gap. No new items. Each rationale in second-pass.csv is joined to a fingerprinted topic review. These are separate reasoning checks, not external moderation or empirical difficulty calibration. Reviewed reach 855/974, objective rows all/some/none 484/51/59, author only 426. Local audit, identity, trace, 2,000 simulated papers, offline and upgrade checks passed. Next apply the same process to electrochemistry, organic chemistry and metals.
+
 ### Compound responses and independent review handoff
 
 Hosted audit 51742830892 passed for 09fc65d. Sixteen further answers checked using component-wise predictions, including nuclear conservation, vector direction, coordination chemistry and meter error. Across four numerical batches 153 formerly provisional applications passed without key changes. Reversed options accepted, 459 incorrect keys and 153 repeated distractors rejected. Restored missing review links for five grouped English library questions without promoting them. Trace now enforces links for all provisional identities. Local source, stability, integrity, 2,000 exam draws, mobile offline, saved examination and interrupted upgrade tests passed from 09fc65d.
