@@ -255,6 +255,16 @@ checked={d['examSlots'][i]['id'] for i in d['checkedIndices']}
 statuses={row[0]:row[4] for row in ledger}
 assert all(statuses[i] not in ('pending','new, author checked') for i in checked)
 linked=collections.defaultdict(set)
+# Stable IDs for the original library report passage, whose five grouped
+# questions precede the explicit skill tags. Mapping does not confer review.
+for identity,skill in {
+    'q69tgns-1wdmumu':'E01-O01.7',   # synthesise timetable and trial evidence
+    'q1quwejb-1hl2517':'E01-O04.1',  # purpose of matching weekdays
+    'q8uhv8w-1hff4m':'E01-O03.3',    # time clause
+    'qqniz7u-bxivke':'E01-O04.3',    # cautious attitude
+    'qjvstk6-7gewfu':'E01-O02.2',    # infer examination confound
+}.items():
+    linked[skill].add(identity)
 for groups in d['reviewedGroups'].values():
     for sk,positions in groups.items():
         linked[sk].update(d['examSlots'][i]['id'] for i in positions)
@@ -266,6 +276,7 @@ for mapping in (topic,loci,{i:k for i,(k,_) in force.items()},
     for i,sk in mapping.items():
         linked[sk].add(i)
 assert set(linked)==set(skills),set(linked)^set(skills)
+assert set().union(*linked.values()) >= {i for i,status in statuses.items() if status=="new, author checked"}
 breakdown=[]
 for sk,skill in skills.items():
     available=linked[sk]&checked

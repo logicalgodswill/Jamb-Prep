@@ -84,14 +84,14 @@ P02-O01,Physics,2,P02-O01,1,0,none,P02-O01.1
 P02-O02,Physics,2,P02-O02,1,1,all,
 P02-O03,Physics,2,P02-O03,1,1,all,
 P02-O04,Physics,2,P02-O04,1,1,all,
-P02-O05,Physics,2,P02-O05,1,0,none,P02-O05.1
+P02-O05,Physics,2,P02-O05,1,1,all,
 P02-O06,Physics,2,P02-O06,1,1,all,
 P03-O01,Physics,2,P03-O01,1,0,none,P03-O01.1
 P03-O02,Physics,2,P03-O02,1,1,all,
-P03-O03,Physics,2,P03-O03,4,3,some,P03-O03.4
+P03-O03,Physics,2,P03-O03,4,4,all,
 P03-O04,Physics,3,P03-O04,2,2,all,
 P03-O05,Physics,3,P03-O05,2,2,all,
-P03-O06,Physics,3,P03-O06,2,1,some,P03-O06.2
+P03-O06,Physics,3,P03-O06,2,2,all,
 P04-O01,Physics,3,P04-O01,1,0,none,P04-O01.1
 P04-O02,Physics,3,P04-O02,1,1,all,
 P04-O03,Physics,3,P04-O03,1,0,none,P04-O03.1
@@ -131,7 +131,7 @@ P06-O05,Physics,5,P06-O05,2,2,all,
 P06-O06,Physics,5,P06-O06,1,0,none,P06-O06.1
 P06-O07,Physics,5,P06-O07,2,2,all,
 P06-O08,Physics,5,P06-O08,1,1,all,
-P06-O09,Physics,5,P06-O09,2,1,some,P06-O09.2
+P06-O09,Physics,5,P06-O09,2,2,all,
 P06-O10,Physics,5,P06-O10,1,1,all,
 P07-O01,Physics,5,P07-O01,1,0,none,P07-O01.1
 P07-O02,Physics,5,P07-O02,1,0,none,P07-O02.1
@@ -149,7 +149,7 @@ P08-O07,Physics,6,P08-O07,1,0,none,P08-O07.1
 P08-O08,Physics,6,P08-O08,1,0,none,P08-O08.1
 P08-O09,Physics,6,P08-O09,1,0,none,P08-O09.1
 P08-O10,Physics,6,P08-O10,2,0,none,P08-O10.1 P08-O10.2
-P09-O01,Physics,6,P09-O01,1,0,none,P09-O01.1
+P09-O01,Physics,6,P09-O01,1,1,all,
 P09-O02,Physics,6,P09-O02,2,2,all,
 P09-O03,Physics,6,P09-O03,1,1,all,
 P09-O04,Physics,6,P09-O04,1,1,all,
@@ -333,13 +333,13 @@ P38-O01,Physics,17,P38-O01,2,1,some,P38-O01.2
 P38-O02,Physics,17,P38-O02,1,1,all,
 P38-O03,Physics,17,P38-O03,1,1,all,
 P38-O04,Physics,17,P38-O04,2,1,some,P38-O04.2
-P38-O05,Physics,17,P38-O05,1,0,none,P38-O05.1
+P38-O05,Physics,17,P38-O05,1,1,all,
 P38-O06,Physics,17,P38-O06,3,3,all,
 P38-O07,Physics,17,P38-O07,1,1,all,
 P38-O08,Physics,17,P38-O08,1,1,all,
 P38-O09,Physics,17,P38-O09,2,2,all,
 P39-O01,Physics,17,P39-O01,1,1,all,
-P39-O02,Physics,17,P39-O02,2,1,some,P39-O02.2
+P39-O02,Physics,17,P39-O02,2,2,all,
 P39-O03,Physics,17,P39-O03,2,2,all,
 P39-O04,Physics,17,P39-O04,1,1,all,
 P39-O05,Physics,17,P39-O05,1,1,all,
@@ -395,14 +395,14 @@ C04-O10,Chemistry,2,C04-O10,2,2,all,
 C04-O11,Chemistry,2,C04-O11,2,2,all,
 C04-O12,Chemistry,2,C04-O12,3,3,all,
 C04-O13,Chemistry,2,C04-O13,3,3,all,
-C04-O14,Chemistry,2,C04-O14,2,0,none,C04-O14.1 C04-O14.2
+C04-O14,Chemistry,2,C04-O14,2,1,some,C04-O14.1
 C04-O15,Chemistry,2,C04-O15,1,1,all,
 C04-O16,Chemistry,2,C04-O16,2,2,all,
 C04-O17,Chemistry,3,C04-O17,1,1,all,
 C04-O18,Chemistry,3,C04-O18,1,0,none,C04-O18.1
 C04-O19,Chemistry,3,C04-O19,1,1,all,
 C04-O20,Chemistry,3,C04-O20,2,2,all,
-C04-O21,Chemistry,3,C04-O21,2,1,some,C04-O21.2
+C04-O21,Chemistry,3,C04-O21,2,2,all,
 C04-O22,Chemistry,3,C04-O22,1,1,all,
 C05-O01,Chemistry,3,C05-O01,2,2,all,
 C05-O02,Chemistry,3,C05-O02,2,2,all,
@@ -539,7 +539,7 @@ C17-O01,Chemistry,10,C17-O01,1,1,all,
 C17-O02,Chemistry,10,C17-O02,1,1,all,
 C17-O03,Chemistry,10,C17-O03,1,0,none,C17-O03.1
 C17-O04,Chemistry,10,C17-O04,1,1,all,
-C17-O05,Chemistry,10,C17-O05,2,1,some,C17-O05.2
+C17-O05,Chemistry,10,C17-O05,2,2,all,
 C17-O06,Chemistry,10,C17-O06,1,0,none,C17-O06.1
 C17-O07,Chemistry,10,C17-O07,1,1,all,
 C17-O08,Chemistry,11,C17-O08,1,1,all,

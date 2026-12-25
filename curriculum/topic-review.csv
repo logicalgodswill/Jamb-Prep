@@ -438,7 +438,7 @@ qwx56h0-187t7ti,Physics,Change of state,P18-O01.2,authored,Refrigerant evaporati
 q14eo6ld-1fuirj9,Physics,Change of state,P18-O02.2,authored,More vapour in the air reduces net evaporation,93ff3dcffb36c3ed75676a988efc147b587eb2b7c19b20d26741a30858c80824,application
 qz0tud4-k5mx8c,Physics,Change of state,P18-O03.1,authored,Melting temperature falls slightly and boiling temperature rises,338de3e96ef9c7ff3fbac14d6a5ec8e374ec93f649498424fb8a67eca3ca5718,application
 q1rlfj38-1hv5wxk,Physics,Change of state,P18-O03.2,authored,Freezes lower and boils higher,6e764493ca4714ddaa0dbefe356563c0305e468df7cac44504171afbf8c8c440,application
-qmjg8cp-1ug9xzp,Physics,Change of state,P18-O04.1,authored,0.10 kg of ice and 0.20 kg of water at 0 °C,9dd5ddca424c74bca37c76e9dde728cd8e06e11f8d594fb556bdd33eecf6ffaa,application
+qmjg8cp-1ug9xzp,Physics,Change of state,P18-O04.1,calculated,0.10 kg of ice and 0.20 kg of water at 0 °C,9dd5ddca424c74bca37c76e9dde728cd8e06e11f8d594fb556bdd33eecf6ffaa,application
 qpjlj3y-ivcy0i,Chemistry,Water,C06-O04.1,desk,calcium hydrogen trioxocarbonate(IV),08827e8cd084086c203b560f4e91253182b5fa241b3f632a1bfbb76d0da5e543,foundation
 qadc7tu-rkzj8w,Chemistry,Water,C06-O07.1,desk,hygroscopic,8974c16c91beb2f23419e77b04fabca137006b150e9a91d8a43372210659819b,foundation
 qnadyz7-8je9q3,Chemistry,Water,C06-O05.1,desk,sodium trioxocarbonate(IV) (washing soda),b652be384cf9c06ad03e99708aae45261317c0305ac02dcbeeee3429de0c1112,foundation
@@ -1464,7 +1464,7 @@ q1rao8ct-atzw5l,Physics,Friction,P09-O04.1,desk,lubrication,2ea734401443a9ae8cec
 q13eq36e-byhvfq,Physics,Friction,P09-O02.1,calculated,20 N,d4756832ff9bc6f6df2f01ff097f9ba2e03c4874124cb9f51b260399b3c5ca60,procedure
 q1rk63it-mmt781,Physics,Friction,P09-O02.1,calculated,30 N,cb9347d1add59c17742d236505df2017e2b41755dcf2a08507c94e47336e5779,procedure
 qr85vv3-twirnd,Physics,Friction,P09-O02.1,calculated,0.3,6d55f03eb987bb4d78b231bf7376df9926cd373e9daa2bf9117b92f231341a31,procedure
-q1yez8f4-bmxur0,Physics,Friction,P09-O01.1,authored,It increases from 12 N to 20 N,173e451cb8db108fbd835f795861676b5f31a0c14ebdfee7b5c0b6d155bf9344,application
+q1yez8f4-bmxur0,Physics,Friction,P09-O01.1,calculated,It increases from 12 N to 20 N,173e451cb8db108fbd835f795861676b5f31a0c14ebdfee7b5c0b6d155bf9344,application
 qzjkpyg-1x57uhm,Physics,Friction,P09-O02.2,calculated,0.75,8055036db223c581328040847db2c48fb4100e48bb9d86936f6ba4f6293ff7d3,application
 q1d6natn-1i4hrnr,Physics,Friction,P09-O03.1,authored,Oil reduces chain wear but can weaken braking,f9369e7c6c507eabc172021441a36f1ae216ea355839f78f64f6542db1bac6ae,application
 q104wsi5-1wbernd,Physics,Friction,P09-O05.1,authored,Lower viscosity reduces drag at a given speed,112ff6440f94dcf78bb2255b1a4c6e5b7fc8e0ca05a0b6c4fca84546c70ab2ac,application
@@ -1617,7 +1617,7 @@ qcodc50-7vbd1a,Chemistry,Atomic structure and isotopes,C04-O01.1,authored,"He, O
 q11h4vn8-vdlt0g,Chemistry,Atomic structure and isotopes,C04-O03.2,calculated,"17, 20, 18",a99930e421c6de5fd3690f927b4ddd197f09ccb384dd53c2c0e07172d4c3d482,application
 q3obja3-1uv7bc7,Chemistry,Atomic structure and isotopes,C04-O05.1,authored,³⁵Cl and ³⁷Cl,c3370edb628aaf4102da87ce2002cc0c01aeacc477ab5a9b00062dc3fb88ceab,application
 q1wfq844-35tt12,Chemistry,Atomic structure and isotopes,C04-O07.2,calculated,20%,921a6aaaf3ca0e79fa617ba1de4df600928d26ea07eb7783da7a350fbf0edaa4,application
-q81r0ie-1s0i2rq,Chemistry,Atomic structure and isotopes,C04-O04.1,authored,Three,771d9f9d77a7c6220cbc9866409d1cc1bdf2c8d4e65b070ac10ac25d9a2fd0b9,application
+q81r0ie-1s0i2rq,Chemistry,Atomic structure and isotopes,C04-O04.1,calculated,Three,771d9f9d77a7c6220cbc9866409d1cc1bdf2c8d4e65b070ac10ac25d9a2fd0b9,application
 q1v9w1tj-pu748v,Chemistry,Atomic structure and isotopes,C04-O09.1,calculated,4 and 8,950899c5f21957d3a32f4fbf789b185378a461b18005961d28d2478f8f8be2d4,application
 q146qd90-15kg9hy,Chemistry,Periodic table and periodicity,C04-O12.1,desk,atomic radius,baaabe089c38a0e6bc923a93f3d74dc76d691b4040a4e5821b65f5ed749d9b6d,foundation
 q1q47hsp-1sq9539,Chemistry,Periodic table and periodicity,C04-O11.1,desk,argon,8688fcf219b8a52c01a9323cbcd22698115a28c0695ff8c949a323a03f88df59,foundation
@@ -1667,7 +1667,7 @@ q1de45cy-1ez34vq,Chemistry,Periodic table and periodicity,C04-O10.1,calculated,"
 q1ipsrzd-1pdbjl3,Chemistry,Periodic table and periodicity,C04-O10.1,calculated,"group 5, period 2",e99e8c4d74118787ffebf9e3bc3a1f38e45fd056a392507c728a829531cbca79,procedure
 q5bdecs-5bkg5u,Chemistry,Periodic table and periodicity,C04-O10.1,calculated,"group 7, period 3",22d26e18e5941a92d574756151b0c2343f4516cdd0e8d9499f86a2097fa33634,procedure
 q1vd31kj-xrrvxh,Chemistry,Periodic table and periodicity,C04-O10.1,calculated,"group 3, period 2",8eb243be9807b7e9659a6c902c31edaca4898f45beb9717dcb1605524498c1c8,procedure
-q1bx4hc9-1xjzulf,Chemistry,Periodic table and periodicity,C04-O10.1,authored,"Group 16, period 3",623845ad8d3814c3aecf67a3c8dc21c4090b9ad201e9dce5356d5daa830d5636,application
+q1bx4hc9-1xjzulf,Chemistry,Periodic table and periodicity,C04-O10.1,calculated,"Group 16, period 3",623845ad8d3814c3aecf67a3c8dc21c4090b9ad201e9dce5356d5daa830d5636,application
 q1ei3r90-ukndny,Chemistry,Periodic table and periodicity,C04-O12.1,authored,Mg²⁺,d6f91318115bbd4bba1cafb1c2b3d2c7b6eb3558c44e441573ced8be20255f98,application
 qgno8tx-1tdf4fj,Chemistry,Periodic table and periodicity,C04-O12.2,authored,Al loses a higher energy 3p electron,bc847eb26ed72d68a92aa08232ba1d4ae721a4c288f0e12768f254925a91b293,application
 q1obtdmn-1rjpmjf,Chemistry,Periodic table and periodicity,C04-O12.3,authored,"Electron affinity concerns adding an electron to an isolated gaseous atom, while electronegativity concerns shared electrons",6b18e49d2d15c2e523520a9e09e9016c8eafafcc667ad6cff82c8cafea430268,application
@@ -1877,9 +1877,9 @@ qpjv915-10jean,Physics,Scalars and vectors,P03-O04.2,calculated,5 m/s,af17067817
 q1luy2z9-13etf0j,Physics,Scalars and vectors,P03-O05.2,calculated,5 N,bf0a768b93fd10d59424b1a8e3415d1794390745da518b8efa99850c39c3fb43,procedure
 qhrofqs-1f6ox96,Physics,Scalars and vectors,P03-O03.3,calculated,53.1°,d3529d95ad3687ed556b00a657c9c857429102818a473180ee27bfc8f11ce08d,procedure
 qm116uv-1q1q5at,Physics,Scalars and vectors,P03-O01.1,authored,The direction changes,5529c58a17ee654dcb6f0a5246d2d8498cbe74fb033ae25fbaabeb07c4199692,application
-qg7gbz4-1d25t9m,Physics,Scalars and vectors,P03-O03.4,authored,10 km at 36.9° north of east,1007a38d6fa6c59c67fdd9c2afd3fd26a7766f1704981e247d6cc048f01a8f61,application
+qg7gbz4-1d25t9m,Physics,Scalars and vectors,P03-O03.4,calculated,10 km at 36.9° north of east,1007a38d6fa6c59c67fdd9c2afd3fd26a7766f1704981e247d6cc048f01a8f61,application
 q14ofxd6-1rnxaiu,Physics,Scalars and vectors,P03-O06.1,calculated,22 N,318905ab61fad4bf6bf23404430fb1100aaafb903253931e8095baa20f0611c0,application
-q1ekccug-8g1upe,Physics,Scalars and vectors,P03-O06.2,authored,"(−6, 8) m",298654990e573b16e85d0cc00f930119cdda27668e576d9bcabcd108b197317f,application
+q1ekccug-8g1upe,Physics,Scalars and vectors,P03-O06.2,calculated,"(−6, 8) m",298654990e573b16e85d0cc00f930119cdda27668e576d9bcabcd108b197317f,application
 qaumwnh-1f103pf,Physics,Scalars and vectors,P03-O04.2,calculated,4 m/s,3652a0fa69c0b2db134aedc52a52cd62ff49fb13e2954502126c878e7f1d683a,application
 q54ia8j-192rqjj,Chemistry,Chemical bonding and shapes of molecules,C04-O13.2,desk,coordinate (dative) covalent bond,b87e43bcda808624f6e1f72d63d14cc2940fc00f9653781844a1499caff9afa8,foundation
 q10o8l28-1txelx2,Chemistry,Chemical bonding and shapes of molecules,C04-O16.2,desk,pyramidal,f9957db273b34fec9dc614d4264da5d784b3ffff279949818d7988753af8d652,foundation
@@ -1918,8 +1918,8 @@ qmhg3t5-brv897,Chemistry,Chemical bonding and structure,C04-O13.1,desk,transfer 
 q11qg6fr-k3l7vx,Chemistry,Chemical bonding and structure,C04-O13.1,desk,Water,4ceb7d940bac7ef1d3f0aa2192848e68d5e7bf9e77967e18dcb6edabaea6fcd8,foundation
 q1mf36tz-2j81vv,Chemistry,Chemical bonding and structure,C04-O15.1,desk,delocalised electrons,a1bf6024566650d56b1a53eefb52d7b92ce0b3ff828b749433d8d0c9a6993195,foundation
 q1h8c6ze-1solcxq,Chemistry,Chemical bonding and shapes of molecules,C04-O14.1,authored,XY₂ ionic,c268cc0d4252441240574bc92218bf052be9e17237bac9512030157f940023db,application
-qosz4yg-107regs,Chemistry,Chemical bonding and shapes of molecules,C04-O14.2,authored,Two,eb6714b0c16b1fa49e88df72a3933a889c4b0302b6a6805c366c42db1af8cd5b,application
-q1sd64i8-h9ap5c,Chemistry,Chemical bonding and shapes of molecules,C04-O13.2,authored,Fe(II) accepts six donor pairs,307050c29e376ce31a0781ce502ec30485ac1dac391a902d2170c76b3430b211,application
+qosz4yg-107regs,Chemistry,Chemical bonding and shapes of molecules,C04-O14.2,calculated,Two,eb6714b0c16b1fa49e88df72a3933a889c4b0302b6a6805c366c42db1af8cd5b,application
+q1sd64i8-h9ap5c,Chemistry,Chemical bonding and shapes of molecules,C04-O13.2,calculated,Fe(II) accepts six donor pairs,307050c29e376ce31a0781ce502ec30485ac1dac391a902d2170c76b3430b211,application
 qeeazms-1vzzg8e,Chemistry,Chemical bonding and shapes of molecules,C04-O15.1,authored,Ions become mobile,2dd1fc7f764642edb4ebd0d2a7e40b69ef7c482cb064c79d7437ad33a9c276c0,application
 qlix7x3-10eo3xt,Chemistry,Chemical bonding and shapes of molecules,C04-O16.2,authored,Oxygen in water has two lone pairs and two bonding regions,a5644c978b801395f1611cc7e03cb6a4f6fdd2cb34c1370e4bd1fa0aed2305ca,application
 q8btrnz-ey8z0t,Chemistry,Nuclear chemistry,C04-O21.1,calculated,90 and 234,bf1e2f5e54b09252d8c99839cde95fc8547a48de9192027a2fcb26f62aa81054,procedure
@@ -1992,7 +1992,7 @@ q1yl9oaf-ygtg1,Chemistry,Nuclear chemistry,C04-O20.1,calculated,1/8,c591f284541a
 q1sy6lps-8tfrtc,Chemistry,Nuclear chemistry,C04-O21.1,desk,Alpha,5478d752a71530cf1417bf6405d75f6ab89d0ba70449a7a28542e8e7feb3f01d,foundation
 qnh01zl-u1m27b,Chemistry,Nuclear chemistry,C04-O21.1,desk,increases by one,23291c5bdef66f765fd99e04b2d52766ad8ce16d209c62d823ca36183e7eca8d,foundation
 qubkzk9-denxnh,Chemistry,Nuclear chemistry,C04-O18.1,authored,Induced radioactivity,39f850fae753d59663ae9898c98714869b34a5feb0147a07ce042e90ce0fdd15,application
-qcfywia-1kxx3xu,Chemistry,Nuclear chemistry,C04-O21.2,authored,Neutron,7021aa08f97111de0d5f414bf89a8539d11608a1d47a570d492dff95fc12bc60,application
+qcfywia-1kxx3xu,Chemistry,Nuclear chemistry,C04-O21.2,calculated,Neutron,7021aa08f97111de0d5f414bf89a8539d11608a1d47a570d492dff95fc12bc60,application
 q1ra8duz-115vyd7,Chemistry,Nuclear chemistry,C04-O19.1,authored,"α, β, γ",5537f5cba4746abafa24b4906702b6ab0b3cf193daf4de529eb0dc2aec4d4302,application
 q1jnk8uj-1honqel,Chemistry,Nuclear chemistry,C04-O22.1,authored,Paper absorbs a measurable fraction of the beam,9b0ef3d57f38ba95d9e189ab86ef94c3788fd0b13cbc7e22eee9d438ee2c2f37,application
 q1qp8t2o-qj355k,Chemistry,Nuclear chemistry,C04-O20.2,calculated,3 hours,21edd466d2dd29e7b3095f63f6557d4f3a77296b11ff6c15ff49d9e6115be260,application
@@ -3741,7 +3741,7 @@ qei0eem-10oxvec,Physics,Motion,P04-O02.1,calculated,30 m/s west,58c22bb5e78276ea
 q7mczbn-9evxv,Physics,Motion,P04-O03.1,authored,The resultant force is zero.,dda5019fbc47a491584af1d680f8439013c6423ece9f9b0c749b1017879ba7fb,application
 qamflfp-c743x7,Physics,Motion,P04-O04.1,authored,The rope pulls and the floor pushes.,762197ee6d268bfee2f62ac4317b95fc030a21d101bc1802e0b056299d05f987,application
 q1o3pm7m-oxvisk,Physics,Motion,P04-O05.1,authored,"Electric, magnetic and gravitational",c6050021c82a0494be621488fd59e5e093222853d068477142cd6aff9b2163b4,application
-qv4xlt0-auhvq4,Physics,Motion,P04-O06.1,authored,5 m/s and zero,9d3d5cb8ad70995114382b3800726a00ecad200fd2070fe2a22077158aec8456,application
+qv4xlt0-auhvq4,Physics,Motion,P04-O06.1,calculated,5 m/s and zero,9d3d5cb8ad70995114382b3800726a00ecad200fd2070fe2a22077158aec8456,application
 q19vq5ls-rzwbge,Physics,Motion,P04-O07.1,authored,ut + (v−u)t/2,3bce5fce1b8c6e43adb89601bafb47bc00fb3549e9e8753ac1f7fa9c999d8c17,application
 q16p4wkw-px5sdg,Physics,Motion,P04-O09.1,authored,It rests for 3 s.,ba004df67356bc08163ac10c6b21e4d9ccaa905e1301994522cde119575bfdbe,application
 qjgsgmm-1l46c92,Physics,Motion,P04-O10.1,calculated,4 m/s and −3 m/s²,c9614e8bb844b826e07ff186dfefef1b5dcd0a73f929bbabb030892cf2c66f9e,application
@@ -4636,7 +4636,7 @@ q1tdlehb-1dhjnrz,Physics,Equilibrium of forces,P06-O03.2,calculated,20 N,9368284
 q16ou1lt-1nogcer,Physics,Equilibrium of forces,P06-O06.1,authored,The forces cancel in translation but their moments add.,601063c0eb39f296ddad8f210e571166ac1aee0c0b60e8b1c6e54b290fa144e3,application
 q1u6wk6c-4ddjuu,Physics,Equilibrium of forces,P06-O07.2,calculated,30 N,b249e8f1ea353f5179058f846b18cdd5c6c82a125c8b59c12cf1ec456afd94e6,application
 qno29eu-1orrmcq,Physics,Equilibrium of forces,P06-O08.1,calculated,25√3 N and 25 N,dbb600de958961b402125194b2dbbdacaeba54d78946f5e99770bcee0d2df66a,application
-q1hx4fps-1ebhojy,Physics,Equilibrium of forces,P06-O09.2,authored,10 N with components 6 N west and 8 N south,930627ac67b21af42a78861c30c5360038ed6ac5557b254016f687edec5bd979,application
+q1hx4fps-1ebhojy,Physics,Equilibrium of forces,P06-O09.2,calculated,10 N with components 6 N west and 8 N south,930627ac67b21af42a78861c30c5360038ed6ac5557b254016f687edec5bd979,application
 qrk64vt-f2x487,Physics,Equilibrium of forces,P06-O07.1,calculated,190 N,0b11b04b136cbc6b054761fb1c9c22be29f411299d0e23c21546e56712ab0a1e,application
 q19ecgre-1vtfj54,Chemistry,"Acids, bases and salts",C09-O03.1,desk,3,16a5504196ab4b720ded9bcb578e606ec3e548ac354c8ce445e50c0247441b80,foundation
 qpc00tk-1g3ravk,Chemistry,"Acids, bases and salts",C09-O09.1,desk,3,855b0670c5eb2ec91d39006f3b9990eb2d206af92e21d6f7c7b6bfbbffba3499,foundation
@@ -4794,7 +4794,7 @@ q1je7f5j-puepm7,Physics,Conduction of electricity through liquids and gases,P39-
 qfyfn7q-1h5e2to,Physics,Conduction of electricity through liquids and gases,P39-O02.1,desk,anode,e4857168b977bb45131e5ffb3dabf8a12cd086cf572587c5cb1c9cba001a7816,foundation
 qxvlvmd-10mnuch,Physics,Conduction of electricity through liquids and gases,P39-O03.2,desk,2F,790282c2f91a53941acbb60d6ac4d0bc3e1364f4fd5715585d1548584b7bf6b0,foundation
 qfcb9m6-a8w41a,Physics,Conduction of electricity through liquids and gases,P39-O04.1,desk,excited atoms or ions emitting light,6dbae00dc2920a38b5c3f8e71d52a3c0827340a30e6f67ee882f8568a667d10f,foundation
-q1p0ztur-ekakhb,Physics,Conduction of electricity through liquids and gases,P39-O02.2,authored,Reads 0.10 A high,ffc462af396f27c7a9bded68ed92c96d95c7028c7168e42ab9bee3e8a44055ae,application
+q1p0ztur-ekakhb,Physics,Conduction of electricity through liquids and gases,P39-O02.2,calculated,Reads 0.10 A high,ffc462af396f27c7a9bded68ed92c96d95c7028c7168e42ab9bee3e8a44055ae,application
 q17up65u-1o3cdci,Physics,Conduction of electricity through liquids and gases,P39-O03.2,calculated,3.2 g,bff51e3b45358e27d8749817692bc9b493e3632827dc2d02cff4d4698fc87074,application
 qcr9dsw-wcqw14,Physics,Conduction of electricity through liquids and gases,P39-O04.1,authored,Accelerated electrons ionise atoms in collisions.,98d65006de47d65ab39d17a42ac628346a2b1fa8bb9ca792084ac3e9f371c8b2,application
 q4kka2m-g34stc,Physics,Conduction of electricity through liquids and gases,P39-O05.1,authored,Excited gas atoms produce characteristic spectral lines.,375e9e2f527a57d9f3df3f88058cde2c0aaf3735910a31db19163ad23b9218c9,application
@@ -5113,7 +5113,7 @@ qy8j8yd-1min9tj,Physics,Simple a.c. circuits,P38-O03.1,desk,leads the voltage by
 q13de6ej-1f3bbrf,Physics,Simple a.c. circuits,P38-O07.1,desk,Xᴸ=Xᶜ and the impedance equals R,833a3a92b2806554f99218b3a476b026fe20dfc3c76115d49b64b1dedd0839fc,foundation
 qafu1k9-1n7284p,Physics,Simple a.c. circuits,P38-O01.2,authored,A current varying repeatedly from 1 A to 3 A and back,414e3cd0c66dd1c51ac354a0e986f108469492b04e5c12ccb699ecfe79d5b686,application
 qi0m6j0-1hizqls,Physics,Simple a.c. circuits,P38-O04.2,authored,Current leads and impedance is 13 Ω.,8b031252e7c344793612a1f1386be21d9f555387cba36ac6f9ba471a1cae5ec9,application
-q125k4q0-1na5326,Physics,Simple a.c. circuits,P38-O05.1,authored,Right and down,0ded31aa6bad879e1362c776b85d9787cf3da49ad8cd3f08e684d45c03eede2e,application
+q125k4q0-1na5326,Physics,Simple a.c. circuits,P38-O05.1,calculated,Right and down,0ded31aa6bad879e1362c776b85d9787cf3da49ad8cd3f08e684d45c03eede2e,application
 qc3a7gp-egneox,Physics,Simple a.c. circuits,P38-O06.3,calculated,13 V,4862d12e7fe06601f4abd7442cf2833df04247910c7daecfd06b237aa0971e31,application
 q5ifdtg-1fg2rfi,Physics,Simple a.c. circuits,P38-O08.1,calculated,200 Hz,7f5d5de3af4c25d61500d360284f9e88217ec7763acb8ccb41e378a98b167097,application
 quopcqj-ddq6fv,Physics,Simple a.c. circuits,P38-O09.2,calculated,−120 W,b363df1cba041f680b2f4130e940f73c90dfdd1cc669d1d5f9571138ddbbc2c3,application
@@ -5190,7 +5190,7 @@ q1qxc5a7-gez4q1,Chemistry,Introduction to organic chemistry,C17-O04.1,desk,–OH
 qx3cm21-1172ch3,Chemistry,Introduction to organic chemistry,C17-O09.1,desk,C=C double bond,ce8bec0d05e342329c0003e02acec8def422fa2c2047e6e19259dcc1bca911a9,foundation
 q1okev57-1r8s185,Chemistry,Introduction to organic chemistry,C17-O01.1,desk,CH₂,08b4d71fb401420d2c23a293a5eed6367083a3f9aed480d30c2bdc25eee77c5f,foundation
 q1o5i3k8-iqwcye,Chemistry,Organic compounds: nomenclature and hydrocarbons,C17-O03.1,authored,It forms stable C–C bonds and has valency four.,bbf2d8f224b436d17c0138a2a674c20c1d81e8558bd09e5289498f6053c0ec00,application
-q1x2ev09-1xipwtj,Chemistry,Organic compounds: nomenclature and hydrocarbons,C17-O05.2,authored,C₅H₁₀,93dfbeafeab29e3acd9f1b4db1231fd0c1881051b659aa387e061226fd77c163,application
+q1x2ev09-1xipwtj,Chemistry,Organic compounds: nomenclature and hydrocarbons,C17-O05.2,calculated,C₅H₁₀,93dfbeafeab29e3acd9f1b4db1231fd0c1881051b659aa387e061226fd77c163,application
 qi7pyoj-1r598np,Chemistry,Organic compounds: nomenclature and hydrocarbons,C17-O06.1,authored,Pentane,e8e3864780db9c8129b0f170de2b960347bc4a6f0a55bdd9a18107f25c0e9bdc,application
 qio8y2-hmul1i,Chemistry,Organic compounds: nomenclature and hydrocarbons,C17-O08.1,authored,But-1-ene and but-2-ene,66709b3cfd056b6de40bb86db162e5fffe4816cf8ba47279d2dc1683834be2bc,application
 q1f4bs7y-iyjpgi,Chemistry,Organic compounds: nomenclature and hydrocarbons,C17-O10.1,authored,Methane reacting with chlorine in ultraviolet light,2aaa11ba284e99c818c458c94f9d494684ec9835bda5edfaeef4659ec7217c50,application
@@ -5825,7 +5825,7 @@ qiuh8if-6kylbv,Physics,Introductory electronics,P41-O04.3,desk,semiconductor dev
 q9xmu2n-1wisuaj,Physics,Introductory electronics,P41-O01.1,authored,A partly filled band has nearby available states,04090546d9baeedda746bd560ed236c7d2acc2532271864612c82bdb2b7010ea,application
 q196x6q1-xruih9,Physics,Introductory electronics,P41-O03.1,authored,Fixed positive donor ions balance the additional electrons,ff97e6757a7f8a5dc0e176a051260dfb5f92b0e2a1b1d87d20bd0c2da9325cc1,application
 qyfpr2o-v7r8zo,Physics,Introductory electronics,P41-O05.1,calculated,50 pulses per second,d9101f479a5d0fbdc95ae10ad098b9e71f63c523a3cc5e108100744aeaf8c936,application
-qrd1rxj-1ao1zh9,Physics,Introductory electronics,P41-O05.2,authored,Falls by 1 V,cf9b2143a842925881b6ebe84e873017112ec5cc9c1bf4de98c48819f789d198,application
+qrd1rxj-1ao1zh9,Physics,Introductory electronics,P41-O05.2,calculated,Falls by 1 V,cf9b2143a842925881b6ebe84e873017112ec5cc9c1bf4de98c48819f789d198,application
 q646myq-1myed7u,Physics,Elementary modern physics,P40-O14.1,calculated,1/8,d39b10c28b7846d911c0b8e92584494b2aab658a186a9f45f1a572fde26db15d,procedure
 q1pv5yjc-ghm4l0,Physics,Elementary modern physics,P40-O05.1,calculated,3.3 × 10⁻¹⁹ J,af8dfbe0df6cb16e03a47408aaf16bb4ee22e77c134531536904d16056b0143a,procedure
 q1f5h0wh-i0wjdv,Physics,Elementary modern physics,P40-O13.1,desk,gamma rays,44fac3bca78abe6bb1356fd1de2378b36d3fef9f08c8e650b26bd1383e56733c,foundation
@@ -6125,7 +6125,7 @@ q1w3xa7i-14gteas,Physics,Measurements and units,P01-O12.1,authored,s = ut + at²
 q11pjdyj-5juca7,Physics,Measurements and units,P01-O14.2,calculated,8.2 cm²,678ef0ebbce8869ebbf337528e7b1cf78085644c80b4a8ae0df5199b42101889,application
 q1nuth4b-a6pvfv,Physics,Measurements and units,P02-O01.1,authored,Lay non-stretch thread along the path and measure it straight,450c3d98fc16f4a382f7468133ec50064ca6d1e04ec2ebf8bea8fe5ca96dd9d0,application
 q1ldlhsu-1vpqvou,Physics,Measurements and units,P02-O04.1,calculated,305°,118905b3b9053d98d34d21a9ea9b75ed43821789cafc92758688fad750ed44a4,application
-qhq512g-sr2nrm,Physics,Measurements and units,P02-O05.1,authored,"(3, −3) m",2177d4ef3677a433a37fcbe90a06ca18fbccde7f8a7382c0cff86563c9f209ec,application
+qhq512g-sr2nrm,Physics,Measurements and units,P02-O05.1,calculated,"(3, −3) m",2177d4ef3677a433a37fcbe90a06ca18fbccde7f8a7382c0cff86563c9f209ec,application
 qi6l69a-fwb6xq,Physics,Simple machines,P10-O02.4,calculated,75%,f7dbfc2e50d578a742924d76f4b197248781bf8d38247199428bb8bd367ebec3,procedure
 qh7mqou-qk5ars,Physics,Simple machines,P10-O02.1,calculated,4,c9ca15a715625ea2e9e4d24ebc609af4f9888da29e48e0d4c160821db55827b7,procedure
 q64yfu5-13juzp3,Physics,Simple machines,P10-O02.3,calculated,5,76122d87927b6d36bed74c3141d0a7b856449b56321e5c4bda8ee42cba079d6e,procedure

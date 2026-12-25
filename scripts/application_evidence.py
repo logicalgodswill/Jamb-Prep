@@ -4,8 +4,11 @@ Inputs come from the frozen stems. No keyed option or supplied explanation
 enters a prediction. Compare all four alternatives, including units.
 """
 from fractions import Fraction
-from math import pi, log2, cos, sin, radians, sqrt, isclose
+from math import hypot, degrees, atan2, pi, log2, cos, sin, radians, sqrt, isclose
 import re
+
+def sign(x):
+    return (x>0)-(x<0)
 
 # Slot -> unit and predicted physical quantity. A blank unit means a ratio.
 SOLUTIONS = {
@@ -152,9 +155,70 @@ SOLUTIONS = {
     7063: ('cm',100/(6-2)),
     7064: ('cm',100/(9+1)),
     7065: ('far point',100/(-2.5)),
+    # Compound answers. Compare both components so correct magnitudes with
+    # incorrect directions, charges or species cannot pass.
+    6502: ('phase masses',(.30-400*170/340000,400*170/340000,0)),
+    6576: ('static',(min(12,30),min(20,30))),
+    6587: ('group',(10+(16-2-8),3)),
+    6595: ('words',min(7-4,6-(7-4))),  # Hund occupancy in the p subshell
+    6606: ('polar',(hypot(11-3,6),round(degrees(atan2(6,11-3)),1))),
+    6608: ('coordinates',(-3*2,4*2)),
+    6611: ('words',8-6),
+    6612: ('complex',(-4-6*(-1),6)),  # positive pair count denotes acceptance
+    6616: ('particle',(27+4-30,13+2-15)),
+    6770: ('lap',(400/80,0/80)),
+    6865: ('equilibrant',(hypot(6,8),-6,-8)),
+    6878: ('meter',1.10-.54/(.00108*500)),
+    6900: ('phasor',(sign(40),sign(30-60))),
+    6905: ('hydrocarbon',(70/(12+2),2*70/(12+2))),
+    6971: ('collector',-2000*.0005),
+    7029: ('coordinates',(5-2,-2-1)),
 }
 
 def magnitude(option, unit):
+    if unit=='phase masses':
+        masses=[float(x) for x in re.findall(r'([.0-9]+) kg',option)]
+        ice,water=masses if len(masses)==2 else (0,masses[0])
+        return (ice,water,int('above' in option))
+    if unit=='static':
+        forces=list(map(int,re.findall(r'\d+',option))) or [0]
+        return forces[0],forces[-1]
+    if unit=='group':
+        return tuple(map(int,re.findall(r'\d+',option)))
+    if unit=='coordinates':
+        return tuple(map(int,option[1:-3].replace('−','-').split(', ')))
+    if unit=='words':
+        return ('Zero','One','Two','Three','Four').index(option)
+    if unit=='polar':
+        angle=float(option.split(' at ')[1].split('°')[0]) if ' at ' in option else (90 if option.endswith('north') else 0)
+        return float(option.split()[0]),angle
+    if unit=='complex':
+        oxidation={'II':2,'III':3,'IV':4}[option.split(')')[0][3:]]
+        pairs=6 if 'six' in option else 4
+        return oxidation,pairs if 'accepts' in option else -pairs
+    if unit=='particle':
+        return {'Gamma photon':(0,0),'Neutron':(1,0),'Proton':(1,1),'Alpha particle':(4,2)}[option]
+    if unit=='lap':
+        parts=option.split(' and ')
+        values=[5 if '5 m/s' in part else 0 for part in parts]
+        return values[0],values[-1]
+    if unit=='equilibrant':
+        length=int(option.split()[0])
+        if 'components' in option:
+            _,west,south=map(int,re.findall(r'\d+',option))
+            return length,-west,-south
+        angle=radians({'northeast':45,'southwest':225,'south':270}[option.split()[-1]])
+        return length,length*cos(angle),length*sin(angle)
+    if unit=='meter':
+        if option=='No error': return 0
+        return float(option.split()[1])*(1 if option.endswith('high') else -1)
+    if unit=='phasor':
+        return {'Along the current':(1,0),'Right and down':(1,-1),
+                'Right and up':(1,1),'Straight up':(0,1)}[option]
+    if unit=='hydrocarbon':
+        return tuple(map(int,option[1:].translate(str.maketrans('₀₁₂₃₄₅₆₇₈₉','0123456789')).split('H')))
+    if unit=='collector':
+        return int(option.split()[2])*(-1 if option.startswith('Falls') else 1)
     if unit=='ratio':
         a,b=option.split(':')
         return int(a)/int(b)

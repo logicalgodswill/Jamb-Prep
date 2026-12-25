@@ -1,6 +1,21 @@
 # JAMB Prep development progress
 
 
+### Compound responses and independent review handoff
+
+Hosted audit 51742830892 passed for 09fc65d. Sixteen further answers checked using component-wise predictions, including nuclear conservation, vector direction, coordination chemistry and meter error. Across four numerical batches 153 formerly provisional applications passed without key changes. Reversed options accepted, 459 incorrect keys and 153 repeated distractors rejected. Restored missing review links for five grouped English library questions without promoting them. Trace now enforces links for all provisional identities. Local source, stability, integrity, 2,000 exam draws, mobile offline, saved examination and interrupted upgrade tests passed from 09fc65d.
+
+Current evidence covers 7,152 distinct identities. Calculated 4,506, desk reviewed 2,164, author only 482. Eligible reviewed pool 6,572. Skill reach 800/974. The stricter count requires an eligible reviewed question on every linked skill. It does not assess sufficiency of question variety, externally validated difficulty or learning outcomes.
+
+| Subject | Every skill | Some | None | Author only |
+| --- | ---: | ---: | ---: | ---: |
+| Physics |225|21|54|147|
+| Chemistry |156|15|45|137|
+| Mathematics |44|22|0|112|
+| English |4|8|0|86|
+
+Next independently solve unrepresented skills first, beginning with Physics motion and Chemistry bonding. Record references, distractor and explanation assessments separately before admission. Keep earlier lesson milestones intact. Remaining gates include external academic moderation, official 2027 applicability and physical itel A06 testing. No release approval.
+
 ### Physics measurements, circuits, waves and optics
 
 Hosted audit 51742654479 passed for 52cbd07. Checked 65 further Physics keys, their units, signs, rounding, reasoning and distractors. No key change required. The trace now reverses alternatives and rejects three wrong keys and a duplicated distractor on each of 137 science applications. Local regression passed including 2,000 seeded exams and the offline upgrade from 52cbd07.
