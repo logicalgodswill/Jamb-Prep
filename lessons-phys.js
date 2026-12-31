@@ -330,3 +330,18 @@ LESSONS_PHYSICS.find(c=>c.topic==="Waves").body.push(["Spring demonstrations", "
 
 // P23-O05.1
 LESSONS_PHYSICS.find(c=>c.topic==="Propagation of sound waves").body.push(["Echo benefits and limitations", "A boat detects a seabed echo after 0.40 s. At 1500 m/s the sound travels 600 m out and back, giving 300 m depth. The same reflection causes problems in a hall when delayed speech overlaps new words. Soft panels absorb sound and reduce the overlap. A weak return or an uncertain sound speed limits distance estimates."]);
+
+// P03-O04.1
+LESSONS_PHYSICS.find(c=>c.topic==="Scalars and vectors").body.push(["Subtract signed velocities", "Take east as positive. Car A travels east at 15 m/s and B west at 10 m/s. Velocity of A relative to B is vA − vB = 15 − (−10) = 25 m/s east. Reverse the observer and the answer becomes 25 m/s west. If both travel east instead, the relative speed is only 5 m/s."]);
+
+// P39-O02.2
+LESSONS_PHYSICS.find(c=>c.topic==="Conduction of electricity through liquids and gases").body.push(["Ammeter calibration by electrolysis", "A series copper voltameter deposits 0.33 g in 500 s. Given electrochemical equivalent Z = 0.00033 g/C, use m = ZIt. The charge is 1000 C, so average current is 2.0 A. If a steady ammeter reading was 2.1 A it reads 0.1 A high at this point. Subtract 0.1 A there. Repeat at other currents before assuming a uniform error."]);
+
+// P32-O02.1
+LESSONS_PHYSICS.find(c=>c.topic==="Electric cells").body.push(["Primary and secondary cell design", "Both supply current through chemical reactions. A primary dry cell is designed for one discharge. A secondary lead-acid cell permits the discharge reactions to be reversed by an external charging current. For repeated engine starts choose a rechargeable accumulator. A larger primary cell may last longer but capacity alone does not make it rechargeable. Do not attempt to recharge disposable cells."]);
+
+// P31-O05.1
+LESSONS_PHYSICS.find(c=>c.topic==="Capacitors").body.push(["Capacitors in series combinations", "For initially uncharged 3 μF and 6 μF capacitors connected in series across 12 V, the charge magnitudes are equal and voltages add. Thus 1/C = 1/3 + 1/6 in reciprocal microfarads, giving C = 2 μF and Q = 24 μC. The drops are 8 V and 4 V. The smaller capacitor takes the larger voltage, and equivalent capacitance is below either value."]);
+
+// P10-O02.4
+LESSONS_PHYSICS.find(c=>c.topic==="Simple machines").body.push(["Machine efficiency and energy losses", "An effort of 50 N moves 4 m along its line of action while lifting 150 N through 1 m. Input work is 200 J and useful output is 150 J. Efficiency is 150/200 × 100% = 75%. The remaining 50 J goes to other transfers such as heating through friction. Multiplying force does not multiply energy because the effort travels farther."]);

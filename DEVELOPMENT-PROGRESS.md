@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+### Phase 4 • short teaching candidates and lesson identity
+
+Hosted 53050660518 passed 2ca9e1d. Added 26 explanations for the remaining short retrieval candidates. Offline tests retrieve all 79 evidence headings and require 132 distinct lesson keys. This caught a foundation and syllabus lesson sharing the Physics title Work, energy and power. They now have distinct labels and completion keys. Existing academic IDs remain unchanged.
+
+82/974 teaching skills have local instructional evidence (24 Physics, 23 Chemistry, 19 Mathematics, 16 English). All mapped teaching skills checked for 28/594 objectives. 892 skill decisions remain open. The retrieval heuristic is only a prioritisation tool. Assessment remains 594/594 and 974/974 represented, 171 single items, one single-pattern skill. Next review remaining Liquids at rest teaching skills with an accessible apparatus diagram, then address the corresponding thin assessment cases. Device checks remain open.
+
 ### Phase 4 • section retrieval batch
 
 Hosted 53050308189 passed for 25b428e. Added 53 targeted sections across all four subjects for skills with no lexical match. They address missing terminology and reasoning, without assuming all 53 were previously absent. The teaching ledger now checks 56/974 skills and all mapped teaching skills for 27/594 objectives. These are local instructional checks independent of the assessment tally, not external certification. The evidence file records section fingerprints. Trace, source, identity, offline browser and CBT regressions passed. Next inspect the 26 short candidates and test retrieval of every added heading.

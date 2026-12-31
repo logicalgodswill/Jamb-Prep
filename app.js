@@ -898,7 +898,10 @@ function readPreference(key,fallback){try{return JSON.parse(localStorage.getItem
 const learnPage=document.querySelector('[data-page="learn"]');
 const panel=$('learningPanel');
 const paths=s=>[courses[s],...expandedCourses[s]];
-const lessonKey=(s,c)=>s+'::'+(c.topic||c.title)+'::'+c.title;
+// The Physics foundation and syllabus lesson share a title. Keep their progress independent.
+const lessonKey=(s,c)=>s+'::'+lessonTopic(c)+'::'+c.title+
+ (!c.topic&&s==='Physics'&&c.title==='Work, energy and power'?'::foundation':'');
+const lessonLabel=c=>c.topic?c.title:'Foundation · '+c.title;
 const completedLesson=(s,c)=>data.lessonKeys?.includes(lessonKey(s,c))?'✓ Completed · ':'';
 const lessonTopic=c=>c.topic||c.title;
 const learnRoot={view:'root'};
@@ -942,7 +945,7 @@ function searchLessons(){
   for(const {entry:e} of results.slice(offset,offset+20)){
    const b=document.createElement('button');
    b.className='studyRow';
-   b.innerHTML='<small>'+esc(e.path)+'</small>'+esc(paths(e.subject)[e.index].title)+' · '+esc(e.h);
+   b.innerHTML='<small>'+esc(e.path)+'</small>'+esc(lessonLabel(paths(e.subject)[e.index]))+' · '+esc(e.h);
    b.onclick=()=>openCourse(e.subject,e.index,e.section);
    out.append(b);
   }
@@ -992,7 +995,7 @@ function drawLearn(next,y){
   button('Learn',()=>goLearn(learnRoot),crumbs,'text-btn');
   if(c)button(subject,()=>openSubject(subject),crumbs,'text-btn');
   if(view==='lesson')button(topic,()=>goLearn(parent),crumbs,'text-btn');
-  const title=document.createElement('h2');title.textContent=view==='subject'?subject:view==='topic'?topic:c.title;panel.append(title);
+  const title=document.createElement('h2');title.textContent=view==='subject'?subject:view==='topic'?topic:lessonLabel(c);panel.append(title);
   if(view==='subject'){
    const seen=new Set();
    list.forEach((item,i)=>{
@@ -1006,7 +1009,7 @@ function drawLearn(next,y){
   }else{
    if(view==='topic'){
     list.forEach((item,i)=>{
-     if(lessonTopic(item)===topic)button(completedLesson(subject,item)+item.title+' · '+item.duration+'  ›',()=>openCourse(subject,i));
+     if(lessonTopic(item)===topic)button(completedLesson(subject,item)+lessonLabel(item)+' · '+item.duration+'  ›',()=>openCourse(subject,i));
     });
    }else{
     activeCourse=c;
@@ -1014,10 +1017,10 @@ function drawLearn(next,y){
     panel.insertAdjacentHTML('beforeend','<div class="lesson-meta">'+completedLesson(subject,c)+c.duration+'</div>'+
      c.body.map(([h,p])=>'<section tabindex="-1" class="lesson-body"><h3>'+h+'</h3><div>'+p+'</div></section>').join('')+
      '<div tabindex="-1" class="callout"><b>Worked example / key idea</b><br>'+c.example+'</div>');
-    button('Check understanding',()=>{showLessonQuestion(0);learnPage.scrollTop=0;},panel,'primary');
+    button('Check understanding',()=>{showLessonQuestion(0);learnPage.scrollTop=0;},panel,'primary').id='beginQuiz';
    }
-   if(c.topic&&practicePools.get(subject)?.some(q=>q.topic===c.topic))
-    button('Practise this topic',()=>startDrill(subject,c.topic));
+   if(practicePools.get(subject)?.some(q=>q.topic===topic))
+    button('Practise this topic',()=>startDrill(subject,topic));
    if(view==='lesson'){
     if(index>0)button('← Previous · '+list[index-1].title,()=>openCourse(subject,index-1));
     if(list[index+1])button('Next · '+list[index+1].title+' →',()=>openCourse(subject,index+1));

@@ -1,4 +1,5 @@
 """Run with Python 3, Playwright and Chromium. Uses disposable local origins only."""
+import csv
 import hashlib
 import json
 import os
@@ -363,6 +364,21 @@ def check_browser(browser, url):
     p.reload()
     assert p.evaluate("document.documentElement.dataset.theme")== 'light'
     p.select_option('#theme','system')
+    with (ROOT/'curriculum/teaching-evidence.csv').open() as evidence:
+        headings=list(csv.DictReader(evidence))
+    assert p.evaluate("""rows=>{
+      for(const {Topic,Heading} of rows){
+        $('topicSearch').value=Heading;
+        searchLessons();
+        const first=$('matches').firstElementChild;
+        if(!first?.textContent.includes(Topic)||!first.textContent.includes(Heading))
+          throw Error('Unreachable lesson section '+Heading);
+      }
+      $('topicSearch').value='';
+      searchLessons();
+      return new Set(SUBJECTS.flatMap(s=>paths(s).map(c=>lessonKey(s,c)))).size===132;
+    }""",headings)
+    print('PASS offline retrieval of',len(headings),'teaching evidence headings and 132 unique lesson keys')
     for term in ['density','specific gravity','ρ = m/V','rho=m/v']:
         p.fill('#topicSearch',term)
         assert 'Physics › Liquids at rest' in p.locator('#matches button').first.inner_text(),term
@@ -384,6 +400,14 @@ def check_browser(browser, url):
     assert p.evaluate("route.view==='lesson'")
     p.emulate_media(color_scheme='light')
     print('PASS offline theme persistence, density aliases, deep link, history, scroll and resume')
+    p.evaluate("""()=>{
+      $('beginQuiz').click();
+      for(const q of activeCourse.questions){
+        document.querySelector('[data-answer]').click();
+        $('nextLesson').click();
+      }
+      if(!completedLesson(activeSubject,activeCourse))throw Error('Lost lesson completion');
+    }""")
     assert p.evaluate('''() => {
       for(const s of SUBJECTS){
         openCourse(s,6);
@@ -507,7 +531,7 @@ def check_browser(browser, url):
     p.evaluate("data.goal=240;save()")
     with p.expect_navigation():
         p.set_input_files('#importProgress', {'name':'backup.json','mimeType':'application/json','buffer':backup})
-    assert p.evaluate('data.goal===180 && cbtRecord.runs===4 && Object.values(topicDone).includes(true)')
+    assert p.evaluate('data.lessonKeys.length===1 && data.goal===180 && cbtRecord.runs===4 && Object.values(topicDone).includes(true)')
     assert not errors, errors
     print('PASS goal, syllabus, analytics, recovery, corrupt saves, legacy picks, scoring, timeout and backup round trip')
     ctx.close()

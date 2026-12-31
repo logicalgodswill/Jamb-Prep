@@ -564,3 +564,15 @@ LESSONS_MATHS.find(c=>c.topic==="Probability").body.push(["Use complements for a
 
 // M03-O01.2
 LESSONS_MATHS.find(c=>c.topic==="Indices, logarithms and surds").body.push(["Normalise scientific notation", "Place one nonzero digit before the decimal point. For (6 × 10⁵)(4 × 10⁻³), multiply coefficients and add exponents to get 24 × 10². Rewrite 24 as 2.4 × 10, giving 2.4 × 10³. Check by expanding to 2400. Moving the decimal left without increasing the exponent would shrink the number."]);
+
+// M17-O01.6
+LESSONS_MATHS.find(c=>c.topic==="Application of differentiation").body.push(["Check boundary extrema", "Find the largest value of f(x) = x² − 4x on 0 ≤ x ≤ 5. The derivative 2x − 4 vanishes at 2. Compare f(2) = −4 with f(0) = 0 and f(5) = 5. The maximum is 5 at the right endpoint. A stationary point alone cannot decide an absolute maximum on a closed interval."]);
+
+// M07-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Inequalities").body.push(["Identify integer solutions", "Solve −3 < 2x + 1 ≤ 7 by subtracting 1 throughout and dividing by 2. This gives −2 < x ≤ 3. The integer solutions are −1, 0, 1, 2 and 3. Use an open circle at −2 and a closed circle at 3. If dividing by a negative number, reverse each comparison sign."]);
+
+// M03-O06.1
+LESSONS_MATHS.find(c=>c.topic==="Indices, logarithms and surds").body.push(["Collect like radicals", "Simplify before collecting. √12 + √27 − √8 becomes 2√3 + 3√3 − 2√2 by taking out square factors. Only the first two terms share the same remaining radical, giving 5√3 − 2√2. Check the common error √9 + √16 = √25 by evaluating each side. The left gives 7 and the right gives 5."]);
+
+// M12-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Mensuration").body.push(["Plane figures and perpendicular height", "A trapezium has parallel sides 6 cm and 10 cm and perpendicular height 4 cm. Two identical copies form a parallelogram with base 16 cm. Halve 16 × 4 to obtain 32 cm² for one trapezium. The sloping side cannot replace the perpendicular height. Perimeter instead needs every outside length, which these three measurements alone need not determine."]);

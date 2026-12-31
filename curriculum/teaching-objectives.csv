@@ -11,7 +11,7 @@ Mathematics,M03-O02,M03-O02,2,establish the relationship between indices and log
 Mathematics,M03-O03,M03-O03,2,solve equations involving indices;,0,1,pending
 Mathematics,M03-O04,M03-O04,2,solve problems in different bases in logarithms;,0,2,pending
 Mathematics,M03-O05,M03-O05,2,simplify and rationalize surds;,0,2,pending
-Mathematics,M03-O06,M03-O06,2,perform basic operations on surds.,0,2,pending
+Mathematics,M03-O06,M03-O06,2,perform basic operations on surds.,1,2,pending
 Mathematics,M04-O01,M04-O01,2,"identify types of sets, i.e. empty, universal, complements, subsets, finite, infinite and disjoint sets;",0,4,pending
 Mathematics,M04-O02,M04-O02,2,solve problems involving cardinality of sets;,0,3,pending
 Mathematics,M04-O03,M04-O03,2,solve set problems using symbols;,1,3,pending
@@ -24,7 +24,7 @@ Mathematics,M05-O05,M05-O05,3,"solve simultaneous equations – one linear, one 
 Mathematics,M05-O06,M05-O06,3,interpret graphs of polynomials including applications to maximum and minimum values.,0,2,pending
 Mathematics,M06-O01,M06-O01,3,"solve problems involving direct, inverse, joint and partial variations;",2,5,pending
 Mathematics,M06-O02,M06-O02,3,solve problems on percentage increase and decrease in variation.,0,3,pending
-Mathematics,M07-O01,M07-O01,3,solve problems on linear and quadratic inequalities;,0,3,pending
+Mathematics,M07-O01,M07-O01,3,solve problems on linear and quadratic inequalities;,1,3,pending
 Mathematics,M07-O02,M07-O02,3,interpret graphs of inequalities.,0,3,pending
 Mathematics,M08-O01,M08-O01,3,determine the nth term of a progression;,0,5,pending
 Mathematics,M08-O02,M08-O02,3,compute the sum of A. P. and G.P;,0,2,pending
@@ -38,7 +38,7 @@ Mathematics,M11-O01,M11-O01,3,identify various types of lines and angles;,0,2,pe
 Mathematics,M11-O02,M11-O02,3,solve problems involving polygons;,0,3,pending
 Mathematics,M11-O03,M11-O03,3,calculate angles using circle theorems;,0,4,pending
 Mathematics,M11-O04,M11-O04,4,"identify construction procedures of special angles, e.g. 30º, 45º, 60º, 75º, 90º etc.",0,2,pending
-Mathematics,M12-O01,M12-O01,4,"calculate the perimeters and areas of triangles, quadrilaterals, circles and composite figures;",0,2,pending
+Mathematics,M12-O01,M12-O01,4,"calculate the perimeters and areas of triangles, quadrilaterals, circles and composite figures;",1,2,pending
 Mathematics,M12-O02,M12-O02,4,"find the length of an arc, a chord, perimeters and areas of sectors and segments of circles;",0,3,pending
 Mathematics,M12-O03,M12-O03,4,"calculate total surface areas and volumes of cuboids, cylinders. cones, pyramids, prisms, spheres and composite figures;",0,4,pending
 Mathematics,M12-O04,M12-O04,4,determine the distance between two points on the earth’s surface.,0,2,pending
@@ -55,7 +55,7 @@ Mathematics,M15-O05,M15-O05,4,apply trigonometric formulae to find areas of tria
 Mathematics,M15-O06,M15-O06,4,solve problems involving sine and cosine graphs.,0,2,pending
 Mathematics,M16-O01,M16-O01,4,find the limit of a function;,0,3,pending
 Mathematics,M16-O02,M16-O02,4,differentiate explicit algebraic and simple trigonometrical functions.,0,4,pending
-Mathematics,M17-O01,M17-O01,5,"solve problems involving applications of rate of change, maxima and minima.",1,6,pending
+Mathematics,M17-O01,M17-O01,5,"solve problems involving applications of rate of change, maxima and minima.",2,6,pending
 Mathematics,M18-O01,M18-O01,5,solve problems of integration involving algebraic and simple trigonometric functions;,0,4,pending
 Mathematics,M18-O02,M18-O02,5,calculate area under the curve (simple cases only).,0,2,pending
 Mathematics,M19-O01,M19-O01,5,identify and interpret frequency distribution tables;,0,3,pending
@@ -89,7 +89,7 @@ Physics,P02-O06,P02-O06,2,plot graph and draw inference from the graph.,0,1,pend
 Physics,P03-O01,P03-O01,2,distinguish between scalar and vector quantities;,0,1,pending
 Physics,P03-O02,P03-O02,2,give examples of scalar and vector quantities;,1,1,locally checked
 Physics,P03-O03,P03-O03,2,determine the resultant of two or more vectors;,0,4,pending
-Physics,P03-O04,P03-O04,3,determine relative velocity;,0,2,pending
+Physics,P03-O04,P03-O04,3,determine relative velocity;,1,2,pending
 Physics,P03-O05,P03-O05,3,resolve vectors into two perpendicular components;,0,2,pending
 Physics,P03-O06,P03-O06,3,use graphical methods to solve vector problems.,0,2,pending
 Physics,P04-O01,P04-O01,3,identify different types of motion;,0,1,pending
@@ -156,7 +156,7 @@ Physics,P09-O04,P09-O04,6,suggest ways by which friction can be reduced;,0,1,pen
 Physics,P09-O05,P09-O05,6,analyse factors that affect viscosity and terminal velocity;,0,2,pending
 Physics,P09-O06,P09-O06,6,apply Stoke’s law.,0,1,pending
 Physics,P10-O01,P10-O01,6,identify different types of simple machines;,0,1,pending
-Physics,P10-O02,P10-O02,6,solve problems involving simple machines.,0,5,pending
+Physics,P10-O02,P10-O02,6,solve problems involving simple machines.,1,5,pending
 Physics,P11-O01,P11-O01,7,interpret force-extension curves;,0,2,pending
 Physics,P11-O02,P11-O02,7,interpret Hooke’s law and Young’s modulus of a material;,0,2,pending
 Physics,P11-O03,P11-O03,7,use spring balance to measure force;,0,1,pending
@@ -277,10 +277,10 @@ Physics,P31-O01,P31-O01,14,determine uses of capacitors;,1,1,locally checked
 Physics,P31-O02,P31-O02,14,analyse parallel plate capacitors;,0,1,pending
 Physics,P31-O03,P31-O03,14,determine the capacitance of a capacitor;,0,1,pending
 Physics,P31-O04,P31-O04,14,analyse the factors that affect the capacitance of a capacitor;,0,2,pending
-Physics,P31-O05,P31-O05,14,solve problems involving the arrangement of a capacitor;,0,2,pending
+Physics,P31-O05,P31-O05,14,solve problems involving the arrangement of a capacitor;,1,2,pending
 Physics,P31-O06,P31-O06,14,determine the energy stored in capacitors.,0,1,pending
 Physics,P32-O01,P32-O01,14,identify the defects of the simple voltaic cell and their correction;,0,2,pending
-Physics,P32-O02,P32-O02,14,compare different types of cells including solar cell;,0,3,pending
+Physics,P32-O02,P32-O02,14,compare different types of cells including solar cell;,1,3,pending
 Physics,P32-O03,P32-O03,14,compare the advantages of lead-acid and Nikel iron accumulator;,0,1,pending
 Physics,P32-O04,P32-O04,14,solve problems involving series and parallel combination of cells.,1,4,pending
 Physics,P33-O01,P33-O01,14,"differentiate between emf, p.d., current and internal resistant of a cell;",0,1,pending
@@ -339,7 +339,7 @@ Physics,P38-O07,P38-O07,17,recognize the condition by which the circuit is at re
 Physics,P38-O08,P38-O08,17,determine the resonant frequency of R-L-C arrangement;,0,1,pending
 Physics,P38-O09,P38-O09,17,"determine the instantaneous power, average power and the power factor in a. c. circuits.",0,2,pending
 Physics,P39-O01,P39-O01,17,distinguish between electrolytes and non- electrolytes;,0,1,pending
-Physics,P39-O02,P39-O02,17,analyse the processes of electrolysis;,0,2,pending
+Physics,P39-O02,P39-O02,17,analyse the processes of electrolysis;,1,2,pending
 Physics,P39-O03,P39-O03,17,apply Faraday’s laws of electrolysis to solve problems;,0,2,pending
 Physics,P39-O04,P39-O04,17,analyse discharge through gases;,0,1,pending
 Physics,P39-O05,P39-O05,17,determine some applications/uses of conduction of electricity through gases.,0,1,pending
@@ -391,9 +391,9 @@ Chemistry,C04-O06,C04-O06,2,relate isotopy to mass number;,0,1,pending
 Chemistry,C04-O07,C04-O07,2,perform simple calculations relating to isotopy;,0,2,pending
 Chemistry,C04-O08,C04-O08,2,differentiate between the shapes of the orbitals;,1,1,locally checked
 Chemistry,C04-O09,C04-O09,2,determine the number of electrons in s and p atomic orbitals;,0,1,pending
-Chemistry,C04-O10,C04-O10,2,relate atomic number to the position of an element on the periodic table;,0,2,pending
-Chemistry,C04-O11,C04-O11,2,relate properties of groups of elements on the periodic table;,0,2,pending
-Chemistry,C04-O12,C04-O12,2,identify reasons for variation in properties across the period and down the groups;,0,3,pending
+Chemistry,C04-O10,C04-O10,2,relate atomic number to the position of an element on the periodic table;,1,2,pending
+Chemistry,C04-O11,C04-O11,2,relate properties of groups of elements on the periodic table;,1,2,pending
+Chemistry,C04-O12,C04-O12,2,identify reasons for variation in properties across the period and down the groups;,2,3,pending
 Chemistry,C04-O13,C04-O13,2,differentiate between the different types of bonding;,0,3,pending
 Chemistry,C04-O14,C04-O14,2,deduce bond types based on electron configurations;,0,2,pending
 Chemistry,C04-O15,C04-O15,2,relate the nature of bonding to properties of compounds;,1,1,locally checked
@@ -406,7 +406,7 @@ Chemistry,C04-O21,C04-O21,3,balance simple nuclear equation; and,0,2,pending
 Chemistry,C04-O22,C04-O22,3,identify the various applications of radioactivity.,1,1,locally checked
 Chemistry,C05-O01,C05-O01,3,deduce reason (s) for the existence of air as a mixture;,0,2,pending
 Chemistry,C05-O02,C05-O02,3,identify the principle involved in the separation of air components;,0,2,pending
-Chemistry,C05-O03,C05-O03,3,deduce reasons for the variation in the composition of air in the environment; and,0,2,pending
+Chemistry,C05-O03,C05-O03,3,deduce reasons for the variation in the composition of air in the environment; and,1,2,pending
 Chemistry,C05-O04,C05-O04,3,specify the uses of some of the constituents of air.,0,2,pending
 Chemistry,C06-O01,C06-O01,3,identify the various uses of water;,0,2,pending
 Chemistry,C06-O02,C06-O02,3,identify the effects of dissolved atmospheric gases in water;,0,1,pending
@@ -581,15 +581,15 @@ Chemistry,C18-O02,C18-O02,12,identify raw materials for each industry;,0,2,pendi
 Chemistry,C18-O03,C18-O03,12,distinguish between fine and heavy chemicals;,0,1,pending
 Chemistry,C18-O04,C18-O04,12,enumerate the relevance of each of these industries; and,0,2,pending
 Chemistry,C18-O05,C18-O05,12,relate industrial processes to biotechnology.,0,2,pending
-English,E01-O01,E01-O01,1,identify main points/topic sentences in passages;,0,7,pending
+English,E01-O01,E01-O01,1,identify main points/topic sentences in passages;,3,7,pending
 English,E01-O02,E01-O02,1,determine implied meanings;,2,4,pending
-English,E01-O03,E01-O03,1,"identify the grammatical functions of words, phrases, clauses and figurative /idiomatic expressions; and",0,5,pending
+English,E01-O03,E01-O03,1,"identify the grammatical functions of words, phrases, clauses and figurative /idiomatic expressions; and",1,5,pending
 English,E01-O04,E01-O04,1,"deduce or infer the writers’ intentions including mood, attitude to the subject matter and opinion.",0,4,pending
 English,E02-O01,E02-O01,2,"identify words and expressions in their ordinary, figurative and idiomatic contexts;",0,3,pending
 English,E02-O02,E02-O02,2,determine similar and opposite meanings of words;,0,2,pending
 English,E02-O03,E02-O03,2,differentiate between correct and incorrect spellings;,1,2,pending
-English,E02-O04,E02-O04,2,identify various grammatical patterns in use; and,1,11,pending
-English,E02-O05,E02-O05,2,interpret information conveyed in sentences.,0,2,pending
-English,E03-O01,E03-O01,2,make distinctions among vowel types;,0,3,pending
-English,E03-O02,E03-O02,2,differentiate among consonant types; and,0,2,pending
-English,E03-O03,E03-O03,2,identify correct pronunciation of individual words and articulation of connected speech.,0,6,pending
+English,E02-O04,E02-O04,2,identify various grammatical patterns in use; and,3,11,pending
+English,E02-O05,E02-O05,2,interpret information conveyed in sentences.,2,2,locally checked
+English,E03-O01,E03-O01,2,make distinctions among vowel types;,2,3,pending
+English,E03-O02,E03-O02,2,differentiate among consonant types; and,1,2,pending
+English,E03-O03,E03-O03,2,identify correct pronunciation of individual words and articulation of connected speech.,1,6,pending
