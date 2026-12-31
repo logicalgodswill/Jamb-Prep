@@ -1,6 +1,12 @@
 # JAMB Prep development progress
 
 
+### Quantitative checks and physical-device preparation
+
+Hosted 53012949660 passed for fe67178. An additional 65 second-pass records now also have executable numerical solutions. The local trace passed, accepting all reversed orders and rejecting 195 wrong-key substitutions and 65 duplicate distractors on these records. They remain counted once under desk review. No runtime changes since fe67178. ANDROID-TEST.md describes isolated USB testing, no publication. Physical results are outstanding.
+
+Recent checkpoints in order: d6dbcab (56), d24d871 (83), 09d6720 (70), 604411c (139), fe67178 (134). Next inspect single-item P04-O19.2 and C04-O14.1 against other force and valency exercises, retaining additional mappings only where a candidate must actually demonstrate the skill. The 2027 syllabus needs a dated official source.
+
 ### Local review queue closed against supplied curriculum
 
 Hosted 53012640281 passed for 604411c. Completed separate solutions for 80 Mathematics and 54 English items. The last five grouped questions bring the reviewed reading pool to 14 complete blocks (85 items). Changed five position-dependent explanations and disambiguated the relative clause in the Efe question, retaining all answer IDs. This batch adds no new questions. Full local regression passed including 604411c recovery, interrupted updates, 2,000 seeded papers, 18 assets, storage, swipe, trace, integrity and identity checks.

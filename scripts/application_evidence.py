@@ -1,10 +1,12 @@
-"""Independent solutions for previously provisional science applications.
+"""Independent solutions for previously provisional applications.
 
 Inputs come from the frozen stems. No keyed option or supplied explanation
 enters a prediction. Compare all four alternatives, including units.
 """
 from fractions import Fraction
-from math import hypot, degrees, atan2, pi, log2, cos, sin, radians, sqrt, isclose
+from statistics import mean, pvariance, pstdev
+from itertools import permutations
+from math import comb, hypot, degrees, atan2, pi, log2, cos, sin, radians, sqrt, isclose
 import re
 
 def sign(x):
@@ -175,7 +177,85 @@ SOLUTIONS = {
     7029: ('coordinates',(5-2,-2-1)),
 }
 
+CROSS_CHECKS = {
+    # Independent cross-checks of the second-pass ledger. Keep desk evidence
+    # as the primary classification so these records are never counted twice.
+    6448: ('m',2*sqrt(5**2-4**2)),
+    6470: ('cm³',(200-10)*.21),
+    6479: ('',25-8-5),
+    6480: ('',20*4/(5*8+10*6+20*4)),
+    6481: ('%',100*(60/50-1)),
+    6482: ('°',360*60/((60+30)*360/120-30)),
+    6484: ('',40+(60*.8-36)*(60-40)/(56-36)),
+    6485: ('',26-12),
+    6486: ('kg',mean([3]*3+[6]*5)),
+    6487: ('',20-5),
+    6488: ('',mean(abs(x-3) for x in (1,3,3,5))),
+    6489: ('',pvariance([1,3,3,5])),
+    6490: ('',pstdev([1,3,3,5])),
+    6491: ('',(-3*4)**2),
+    6527: ('km',4+(2300-1100)*(9-4)/(1850-1100)),
+    6528: ('',4+6*(10-4)/(6-2)),
+    6530: ('%',100*(1-sqrt(.64))),
+    6532: ('roots',(-sqrt(54/6),sqrt(54/6))),
+    6533: ('',next(n for n in range(1,19) if sum(18+3*i for i in range(n))==315)),
+    6534: ('NGN',50000*(1-.8**3)),
+    6536: ('m',12+2*sum(12*.5**k for k in range(1,60))),
+    6568: (' and ',(2*(2*1+2)+3,2*1+(2*2+3))),
+    6572: ('',2*(-1)-4),
+    6604: ('',20+18+16-2*3*6+3*2),
+    6637: ('°C',max(t*t-6*t+14 for t in (0,3,4))),
+    6639: ('m²',max(x*(48-2*x) for x in range(25))),
+    6640: ('cm²/min',2*15*.2),
+    6655: ('',sum(x!=0 and z%2==0 for x,y,z in permutations(range(4),3))),
+    6656: ('',5*comb(4,2)),
+    6657: ('',sum(order[1]=='B' for order in permutations('BCD'))),
+    6658: ('',sum('MM' in ''.join(order) for order in set(permutations('MAMA')))),
+    6659: ('',(18+12)/(80+20)),
+    6660: ('',1-(24+18-9)/40),
+    6662: ('',sum(x!=y for x,y in permutations('RRRGG',2))/20),
+    6675: ('',1/(2*sqrt(9))),
+    6678: ('',1/2+2*2/2),
+    6679: ('',cos(0)-cos(pi)),
+    6681: ('',7-(2*2**2-2)),
+    6697: ('',(1750-500)//80),
+    6713: ('',(Fraction(2,3)-Fraction(1,4))/Fraction(5,8)),
+    6714: ('',float(format(.004056,'.2g'))),
+    6715: ('NGN',18000*(2+.2*7)/12),
+    6716: ('%',12*5/8),
+    6717: ('NGN',25200-25200/1.05),
+    6763: ('',next(t for t in range(10) if 3**t>50)),
+    6792: ('',2*sqrt(49)),
+    6793: ('units',(20+80)/2),
+    6810: ('km',hypot(6,8)*.25),
+    6811: ('',4*3/2),
+    6812: ('',sin(radians(-210))+cos(radians(-300))),
+    6816: ('m',30*(sqrt(3)-1/sqrt(3))),
+    6817: ('°',degrees(atan2(-4,-4))%360),
+    6842: ('°',180-(3*(12+16)/(5-3)+12)),
+    6843: ('°',2*(180-10+5)/5+10),
+    6844: ('cm',4*9/3),
+    6845: ('°',(76+44)/2),
+    6846: ('°',(180-2*(90-52))/2),
+    6847: ('°',60/2**2),
+    6853: ('cm',2*sqrt(13**2-5**2)),
+    6855: ('cm²',10*(3+4+hypot(3,4))+3*4),
+    6856: ('cm',20*12*5/30),
+    6857: ('cm²',8**2+4*8*hypot(4,3)/2),
+    6858: ('ratio words',2*3*(3+6)/(4*3**2)),
+    6859: ('cm³',pi*3**2*4/3+2*pi*3**3/3),
+    6860: ('km',6300*radians(360-170-160)),
+}
+
 def magnitude(option, unit):
+    if unit=='NGN':
+        assert option.startswith('₦')
+        return int(option[1:].replace(',',''))
+    if unit=='ratio words':
+        a,b=option.split(' to ')
+        return int(a)/int(b)
+    if unit=='roots':
+        return tuple(int(n) for n in option.replace('−','-').removesuffix(' only').split(' and '))
     if unit=='phase masses':
         masses=[float(x) for x in re.findall(r'([.0-9]+) kg',option)]
         ice,water=masses if len(masses)==2 else (0,masses[0])
@@ -253,7 +333,7 @@ def magnitude(option, unit):
     if number.endswith('π'): return float(number[:-1] or 1)*pi
     if '√' in number:
         coefficient,root=number.split('√')
-        return float(coefficient)*sqrt(float(root))
+        return float(coefficient or 1)*sqrt(float(root))
     if ' × 10' in number:
         coefficient,power=number.split(' × 10')
         return float(coefficient)*10**int(power.translate(str.maketrans('⁻⁰¹²³⁴⁵⁶⁷⁸⁹','-0123456789')))
@@ -270,7 +350,7 @@ def verify(slot, q):
         assert len(set(alternatives))==4
         matches=[j for j,(z,n,_) in enumerate(alternatives) if z==12 and n!=12]
     else:
-        unit,prediction=SOLUTIONS[slot]
+        unit,prediction=(CROSS_CHECKS if slot in CROSS_CHECKS else SOLUTIONS)[slot]
         values=[magnitude(o,unit) for o in q['o']]
         assert all(not equivalent(x,y) for j,x in enumerate(values) for y in values[:j]),slot
         matches=[j for j,x in enumerate(values) if equivalent(x,prediction)]

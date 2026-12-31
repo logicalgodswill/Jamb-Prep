@@ -84,7 +84,7 @@ calculators={name:method for method,names in (
 ) for name in names}
 
 def validate(data, pool, read, digest):
-    from application_evidence import SOLUTIONS, verify, check_mutations
+    from application_evidence import SOLUTIONS, CROSS_CHECKS, verify, check_mutations
     rows=read('topic-review.csv')
     reviews={r['ID']:r for r in rows}
     assert len(rows)==len(reviews)
@@ -101,6 +101,11 @@ def validate(data, pool, read, digest):
         q=slots[positions[k]]
         reviews[k]=dict(r,Subject=q['subject'],Topic=q['topic'],Method='desk',Expected=q['o'][q['a']])
     assert second.keys()<=reviews.keys()
+    assert CROSS_CHECKS.keys().isdisjoint(SOLUTIONS)
+    for pos in CROSS_CHECKS:
+        q=slots[pos]
+        assert q["id"] in second and verify(pos,q)==reviews[q["id"]]["Expected"],pos
+        check_mutations(pos,q)
     for r in read('application-links.csv'):
         pos=int(r['Slot'])
         q=slots[pos]
