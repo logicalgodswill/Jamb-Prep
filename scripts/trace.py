@@ -131,7 +131,8 @@ assert {i:digest(pool[i]) for i in force}==json.loads((base/'P36-review.json').r
 assert {s for s,_ in force.values()}=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('P36')}
 write('P36-evidence.csv','ID|Subskill|Key|Review|Explanation|Options|Difficulty estimate',frows)
 from desk import review
-desk=review(pool,digest,base)
+phase4_ids={q["id"] for q in d["examSlots"][PHASE4_START:]}
+desk=review({i:q for i,q in pool.items() if i not in phase4_ids},digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
 extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
@@ -238,7 +239,7 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
-    if key.startswith(("M01-","M13-","P36-")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
+    if key.startswith(("M01-","M13-","P36-","C05-")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key

@@ -177,3 +177,15 @@ TESTS.extend([
     lambda h: eq(.3*h/3,.4*2),
     lambda n: n==four_chain_hexanes(),
 ])
+
+# Air pretreatment, thermal data, power strokes, tube losses, tare,
+# real-image geometry and the dissolved oxygen budget.
+TESTS.extend([
+    lambda v: eq(v+10000*(.02+.0004),10000),
+    lambda energy: eq(40+energy/30,160),
+    lambda strokes: eq(2*strokes*60/15,2400),
+    lambda heat: eq(heat/.99,50000*.002*3),
+    lambda net: eq(net+2*45,(72+45)+(54+45)),
+    lambda f: eq(f*(4+1)**2,100*4),
+    lambda grams: eq(grams*1000+4*5000,6*5000),
+])

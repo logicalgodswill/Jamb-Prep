@@ -3,7 +3,7 @@ P40-O12.1,identify isotopes from proton and neutron counts,2,2,inspect applicati
 C15-O27.1,distinguish uses of coke and synthesis gas,1,1,single item
 C05-O01.1,evidence for a mixture,2,2,inspect applications
 C05-O01.2,identify dry volume proportions,7,7,inspect applications
-C05-O02.1,remove condensable impurities,1,1,single item
+C05-O02.1,remove condensable impurities,2,2,inspect applications
 C05-O02.2,separate fractions by volatility,4,4,inspect applications
 C05-O03.1,humidity and wet basis,2,2,inspect applications
 C05-O03.2,biological and pollution sources,5,5,inspect applications
@@ -134,7 +134,7 @@ P17-O03.1,energy transfers,25,7,inspect applications
 P17-O03.2,temperature changes,12,2,inspect applications
 P18-O01.1,energy versus energy per kilogram,2,2,inspect applications
 P18-O01.2,fusion and vaporisation in appliances,2,2,inspect applications
-P18-O02.1,melting and plateaus,1,1,single item
+P18-O02.1,melting and plateaus,2,2,inspect applications
 P18-O02.2,evaporation versus boiling,4,4,inspect applications
 P18-O03.1,pressure effects,3,3,inspect applications
 P18-O03.2,dissolved substances,3,3,inspect applications
@@ -143,7 +143,7 @@ P18-O04.2,vaporisation,5,2,inspect applications
 P18-O04.3,multistage changes,21,2,inspect applications
 C06-O01.1,combustion and gas volumes,2,2,inspect applications
 C06-O01.2,water as solvent and coolant,1,1,single item
-C06-O02.1,dissolved gases and aquatic life,1,1,single item
+C06-O02.1,dissolved gases and aquatic life,2,2,inspect applications
 C06-O03.1,"soap lather, scum and scale",1,1,single item
 C06-O04.1,temporary and permanent salts,7,7,inspect applications
 C06-O05.1,"boiling, precipitation and ion exchange",7,7,inspect applications
@@ -352,7 +352,7 @@ P21-O03.1,compare surface finishes,2,2,inspect applications
 P21-O04.1,compare materials,4,4,inspect applications
 P21-O05.1,relate flask design to heat paths,4,4,inspect applications
 P21-O06.1,explain coastal circulation,2,2,inspect applications
-P21-O07.1,interpret engine cycle,1,1,single item
+P21-O07.1,interpret engine cycle,2,2,inspect applications
 P21-O07.2,compare jet and rocket propulsion,1,1,single item
 C14-O01.1,distinguish dynamic balance,3,3,inspect applications
 C14-O01.2,separate catalyst and equilibrium effects,9,9,inspect applications
@@ -818,7 +818,7 @@ P40-O04.1,thermal and light emission,1,1,single item
 P40-O05.1,photon energy accounting,9,3,inspect applications
 P40-O06.1,stopping voltage,2,2,inspect applications
 P40-O07.1,emission applications,1,1,single item
-P40-O08.1,X-ray tube,1,1,single item
+P40-O08.1,X-ray tube,2,2,inspect applications
 P40-O09.1,X-ray properties and uses,1,1,single item
 P40-O10.1,decay equations,2,2,inspect applications
 P40-O11.1,stability and nuclear change,1,1,single item
@@ -893,7 +893,7 @@ P01-O02.1,select and read a scale,1,1,single item
 P01-O03.1,displacement volume,2,2,inspect applications
 P01-O03.2,geometry and grid estimates,1,1,single item
 P01-O04.1,mass conversion,7,2,inspect applications
-P01-O05.1,balance and tare,1,1,single item
+P01-O05.1,balance and tare,2,2,inspect applications
 P01-O06.1,time units,1,1,single item
 P01-O07.1,period timing,2,2,inspect applications
 P01-O08.1,base SI pairs,1,1,single item
@@ -958,7 +958,7 @@ P27-O05.1,applications of prisms and fibres,3,3,inspect applications
 P27-O06.1,index gradients and mirages,1,1,single item
 P27-O07.1,thin lens formula and rays,15,3,inspect applications
 P27-O07.2,Newton form,1,1,single item
-P27-O08.1,lens magnification,1,1,single item
+P27-O08.1,lens magnification,2,2,inspect applications
 P27-O09.1,minimum deviation,1,1,single item
 P28-O01.1,instrument image formation,6,6,inspect applications
 P28-O02.1,eye and camera,4,4,inspect applications

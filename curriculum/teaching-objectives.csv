@@ -404,10 +404,10 @@ Chemistry,C04-O19,C04-O19,3,compare the properties of the different types of nuc
 Chemistry,C04-O20,C04-O20,3,compute simple calculations on the half-life of a radioactive material;,0,2,pending
 Chemistry,C04-O21,C04-O21,3,balance simple nuclear equation; and,0,2,pending
 Chemistry,C04-O22,C04-O22,3,identify the various applications of radioactivity.,1,1,locally checked
-Chemistry,C05-O01,C05-O01,3,deduce reason (s) for the existence of air as a mixture;,0,2,pending
-Chemistry,C05-O02,C05-O02,3,identify the principle involved in the separation of air components;,0,2,pending
-Chemistry,C05-O03,C05-O03,3,deduce reasons for the variation in the composition of air in the environment; and,1,2,pending
-Chemistry,C05-O04,C05-O04,3,specify the uses of some of the constituents of air.,0,2,pending
+Chemistry,C05-O01,C05-O01,3,deduce reason (s) for the existence of air as a mixture;,2,2,locally checked
+Chemistry,C05-O02,C05-O02,3,identify the principle involved in the separation of air components;,2,2,locally checked
+Chemistry,C05-O03,C05-O03,3,deduce reasons for the variation in the composition of air in the environment; and,2,2,locally checked
+Chemistry,C05-O04,C05-O04,3,specify the uses of some of the constituents of air.,2,2,locally checked
 Chemistry,C06-O01,C06-O01,3,identify the various uses of water;,0,2,pending
 Chemistry,C06-O02,C06-O02,3,identify the effects of dissolved atmospheric gases in water;,0,1,pending
 Chemistry,C06-O03,C06-O03,3,distinguish between the properties of hard and soft water;,0,1,pending

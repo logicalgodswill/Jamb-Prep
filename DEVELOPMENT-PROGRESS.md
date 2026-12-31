@@ -1,5 +1,15 @@
 # JAMB Prep development progress
 
+### Phase 4 • Air, experimental interpretation and mock exposure
+
+Hosted 53051167850 passed db8ce41. Air now covers all eight local teaching checks. Introduced seven calculation applications across cryogenic purification, oxygen deficit, melting, engine timing, X-ray heating, taring and projected images. Independent candidate equations and fingerprints pass. Air uses the original frozen desk evidence plus the separate calculation ledger. No novel content or historical ID changes.
+
+- Teaching checked locally for 105/974 skills and all skill checks for 37/594 objectives. Of these, Mathematics has 30 skills and 3 objectives, Physics 29 and 16, Chemistry 30 and 17, English 16 and 1. The remaining 869 skills require substantive review.
+- Assessment remains 594/594 and 974/974 represented. Of 7,299 identities, 4,653 have calculation evidence and 2,646 desk evidence. No pending identity decisions. Depth includes 164 single items, one single-pattern skill and 809 needing conceptual comparison.
+- The 7,201 reviewed slots are a pool, not a promise of selection. In 1,000 same-tab papers 7,022 distinct slots appeared. No adjacent repeated identities or shared passage texts. Fresh-tab draws can repeat. Both samples omit six English skills listed in cbt-depth.json. Difficulty labels are editorial and 21,185 of 180,000 same-tab draws lack labels. No 350+ prediction.
+- Source, identity, trace, integrity, offline browser, scoring, backup, upgrade and interrupted install passed locally. The private study package passed offline search, dark diagram and direct topic practice. Physical A06 pending. No publication.
+
+Next inspect the thirteen mapped records of the six unsampled English skills against the grouped reading blueprint. Preserve five-question comprehension and ten-question cloze blocks. Do not silently count standalone questions as passage assessment.
 ### Phase 4 • Liquids at rest and Number bases
 
 Hosted 53050910256 passed ac477f9. Teaching checks now include all eight P13 and all fourteen M01 skills. Applied worked reasoning covers vessel loading, hydrometer readings, apparent weight, conversion, borrowing across zero and congruences. Totals 98/974 teaching skills and 33/594 objectives. Independent decimal substitution confirmed the four new integer examples. Neither topic has a single-item skill, though several depend on only two wording patterns. Local pipeline and interrupted upgrade passed. A standalone copy at 360 × 720 loaded offline in dark mode, opened the labelled apparatus via search without horizontal overflow and launched a topic-specific drill. Next address Air and application depth.

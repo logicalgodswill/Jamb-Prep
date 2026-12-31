@@ -196,3 +196,9 @@ LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Periodic table and periodicity").b
 
 // C04-O12.2
 LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Periodic table and periodicity").body.push(["Ionisation energy and exceptions", "First ionisation energy removes one electron from each isolated gaseous atom in a mole of atoms. It generally rises across a period, but aluminium loses a higher-energy 3p electron more easily than magnesium loses a 3s electron. Sulphur has a paired 3p electron whose repulsion assists removal compared with phosphorus. Check the subshell and pairing before applying the trend."]);
+
+// Air • predict the effect of changing one stage of the separation.
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==='Air').body.push(
+ ['Why the cold section can block','Imagine a plant whose dust filter works but whose dryer fails. Removing solids at the inlet does not remove water vapour. As air cools, water condenses and then freezes. Carbon dioxide also forms a solid at the low temperatures used to liquefy air. The plant removes both before deep cooling. <details><summary>Would a nitrogen-rich fraction come from the top or bottom?</summary>The top. At the same pressure nitrogen boils at a lower temperature than oxygen and preferentially enters the vapour. A lower boiling point means greater volatility.</details>'],
+ ['Choosing an industrial gas','Nitrogen provides relatively unreactive packaging and is a feedstock for ammonia. Oxygen supports combustion and helps remove carbon impurities from molten iron during steelmaking. Argon has a filled outer shell and shields a hot weld from air. Neon gives a characteristic red-orange glow in an electrical discharge. Do not assume all unreactive gases are noble gases. Nitrogen is molecular and its strong triple bond makes it relatively unreactive at room temperature.']
+);

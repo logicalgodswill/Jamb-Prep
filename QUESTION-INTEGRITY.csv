@@ -127,6 +127,7 @@ Chemistry,"Acids, bases, salts and indicators",local evidence,chemistry desk rev
 Chemistry,"Acids, bases, salts and indicators",local evidence,chemistry desk review,lesson,q1y8ffhy-1f7sjdu,A solution with pH 3 is ___.
 Chemistry,"Acids, bases, salts and indicators",local evidence,chemistry desk review,lesson,qsyebho-1yn01hk,Acid + base generally produces salt and ___.
 Chemistry,"Acids, bases, salts and indicators",review,short explanation,lesson,qsyebho-1yn01hk,Acid + base generally produces salt and ___.
+Chemistry,Air,local evidence,calculated,practice,qxrccy9-1j48v6r,"A plant admits 10,000 L of filtered air containing 2% water vapour and 0.04% carbon dioxide by volume on the same wet basis. Before cryogenic cooling it removes both gases completely. What volume in litres remains at the original temperature and pressure, assuming ideal behaviour?"
 Chemistry,Air,local evidence,chemistry desk review,lesson,q11qnw7n-folecb,A sample has nearly the same nitrogen to oxygen ratio as another sample. Which further observation best supports classifying air as a mixture?
 Chemistry,Air,local evidence,chemistry desk review,lesson,q15r0cxq-6upu78,Why is carbon dioxide removed before air is liquefied for industrial separation?
 Chemistry,Air,local evidence,chemistry desk review,lesson,q19w7kbg-1823dim,Air drawn from a crowded closed classroom produces cloudiness in fresh limewater sooner than equal volumes of outdoor air at the same flow rate. Which explanation is most plausible?
@@ -2051,6 +2052,7 @@ Chemistry,The mole concept and chemical calculations,local evidence,chemistry de
 Chemistry,The mole concept and chemical calculations,review,short explanation,lesson,qf6lcxl-1gqy6pd,Find the amount in moles in 20 g of a substance with molar mass 10 g mol⁻¹.
 Chemistry,Water,local evidence,calculated,lesson,qclkyz5-4k1xkn,"At equal temperature and pressure, what volume of oxygen remains after 36 cm³ of hydrogen reacts completely with 25 cm³ of oxygen and the water condenses?"
 Chemistry,Water,local evidence,calculated,practice,qclkyz5-4k1xkn,"At equal temperature and pressure, what volume of oxygen remains after 36 cm³ of hydrogen reacts completely with 25 cm³ of oxygen and the water condenses?"
+Chemistry,Water,local evidence,calculated,practice,qgd8sxe-11f07y8,"Warm pond water contains 4 mg of dissolved oxygen per litre. Fish require at least 6 mg per litre. For a well-mixed 5000 L tank, how many grams of oxygen must dissolve to reach this threshold, neglecting consumption and losses?"
 Chemistry,Water,local evidence,chemistry desk review,lesson,q13x0f55-5k3h7x,Temporary hardness of water is mainly caused by dissolved:
 Chemistry,Water,local evidence,chemistry desk review,lesson,q1bb330v-7oa01l,A shallow pond warms sharply. Which combination best explains why fish may struggle while submerged plants still use dissolved carbon dioxide in daylight?
 Chemistry,Water,local evidence,chemistry desk review,lesson,q1cqouap-1fqo27f,Why is alum added to cloudy raw water before settling in a conventional treatment works?
@@ -6870,6 +6872,7 @@ Physics,Change of state,local evidence,calculated,practice,qxd1es0-cjlquw,"Find 
 Physics,Change of state,local evidence,calculated,practice,qxx5dzn-91uh8v,6.8 × 10⁴ J of heat just melts a block of ice at 0 °C. Find its mass. (L = 3.4 × 10⁵ J/kg)
 Physics,Change of state,local evidence,calculated,practice,qy8fejk-1ozn9ni,How much heat is required to melt 0.5 kg of ice at 0°C? (Specific latent heat of fusion = 3.36×10⁵ J/kg.)
 Physics,Change of state,local evidence,calculated,practice,qy8xm2c-1fgteuw,"Find the heat needed to change 0.5 kg of water at 40 °C into steam at 100 °C. (c = 4200 J/kg K, L = 2.26 × 10⁶ J/kg)"
+Physics,Change of state,local evidence,calculated,practice,qzo86zv-1dvz9q9,"An insulated sample, initially solid below its melting point, is heated at 30 W. Its temperature rises for 40 s, remains steady from 40 s to 160 s and then rises again. What energy in joules went into melting alone?"
 Physics,Change of state,local evidence,physics desk review,lesson,q14eo6ld-1fuirj9,A wet cloth cools a flask of water below room temperature. Why is the effect weaker on a humid day?
 Physics,Change of state,local evidence,physics desk review,lesson,q1bt97wi-z4uji,"During boiling, the temperature of a pure liquid ___."
 Physics,Change of state,local evidence,physics desk review,lesson,q1jvmhkr-1x1wvcj,"During boiling at constant pressure, the temperature of a pure liquid ___."
@@ -8265,6 +8268,7 @@ Physics,Elementary modern physics,local evidence,calculated,lesson,qs8rh92-mem6n
 Physics,Elementary modern physics,local evidence,calculated,lesson,qxdu3xv-1bk1wfp,A radioactive sample has a half-life of 4 hours. What mass of parent isotope remains from 80 g after 8 hours?
 Physics,Elementary modern physics,local evidence,calculated,lesson,qyn4gdt-1ensurd,"For momentum 3.3 × 10⁻²⁴ kg m/s, find the matter wavelength using h = 6.6 × 10⁻³⁴ J s."
 Physics,Elementary modern physics,local evidence,calculated,practice,q11i86w0-svfpmm,A doubly negative ion contains 18 electrons and 16 neutrons. What is its mass number?
+Physics,Elementary modern physics,local evidence,calculated,practice,q14bmp05-1azja6v,"An X-ray tube operates at 50 kV and 2 mA for 3 s. If 1% of the electron beam energy becomes X-rays and the rest heats the target, how many joules heat the target?"
 Physics,Elementary modern physics,local evidence,calculated,practice,q14dksvo-11n2c96,A source has a decay constant of 0.231 per hour. Find its half-life using ln 2 = 0.693.
 Physics,Elementary modern physics,local evidence,calculated,practice,q1522ap8-1dhij18,A sample of mass 64 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q152engh-1gk5hh,A sample of mass 160 g has a half-life of 5 h. What mass of parent isotope remains after 10 h?
@@ -9286,6 +9290,7 @@ Physics,Heat transfer,local evidence,calculated,practice,q1fsigea-ywhj1m,"Find t
 Physics,Heat transfer,local evidence,calculated,practice,q1gipu2t-1pnrwsv,"Find the rate of heat conduction through a rod of conductivity 400 W/m K, area 0.02 m² and length 0.5 m when the temperature difference is 20 K."
 Physics,Heat transfer,local evidence,calculated,practice,q1jjkdaz-1hxpe6v,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.01 m² and length 0.1 m when the temperature difference is 20 K."
 Physics,Heat transfer,local evidence,calculated,practice,q1m7e31p-sepjpl,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.05 m² and length 1 m when the temperature difference is 10 K."
+Physics,Heat transfer,local evidence,calculated,practice,q1mq4l3x-1wdrwb,"A single-cylinder four-stroke petrol engine runs steadily at 2400 revolutions per minute. With no misfires, how many power strokes occur in 15 seconds?"
 Physics,Heat transfer,local evidence,calculated,practice,q1nfo836-4tj1ls,"Two slabs of equal area touch in series with negligible contact resistance. At steady state slab A is 2 cm thick with a 12 K drop. B is 3 cm thick with a 9 K drop. If A has conductivity 0.4 W/(m K), find B’s in the same units."
 Physics,Heat transfer,local evidence,calculated,practice,q1o8fyhi-tp4ctq,"Find the rate of heat conduction through a rod of conductivity 200 W/m K, area 0.02 m² and length 1 m when the temperature difference is 10 K."
 Physics,Heat transfer,local evidence,calculated,practice,q1ovcqe2-1y3ezle,"Find the rate of heat conduction through a rod of conductivity 50 W/m K, area 0.02 m² and length 0.2 m when the temperature difference is 10 K."
@@ -10006,6 +10011,7 @@ Physics,Measurements and units,local evidence,calculated,practice,q18k6c7s-zjmcg
 Physics,Measurements and units,local evidence,calculated,practice,q18lcrbu-tymnsg,Convert 250 km to m.
 Physics,Measurements and units,local evidence,calculated,practice,q19n4ny5-16ukucl,A stone is lowered completely into a measuring cylinder. The water level rises from 35 cm³ to 58 cm³. What is the volume of the stone?
 Physics,Measurements and units,local evidence,calculated,practice,q1bj5gjf-cngi07,How many square metres are in 250 cm²?
+Physics,Measurements and units,local evidence,calculated,practice,q1byfu9t-1kffyx,"A digital balance is tared with a dry 45 g beaker on it. After liquid is added it reads 72 g. The beaker is removed and replaced by an identical empty beaker without resetting. After adding a second liquid, the display reads 54 g. What is the combined mass of the two liquids in grams?"
 Physics,Measurements and units,local evidence,calculated,practice,q1cxmw0j-1hexk4x,A length of 20 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty.
 Physics,Measurements and units,local evidence,calculated,practice,q1czglqi-16z4nou,The dimensions of impulse are ___.
 Physics,Measurements and units,local evidence,calculated,practice,q1ek0g9h-2rnncj,On a position–time plot each horizontal square is 0.5 s and each vertical square is 2 m. A line falls three squares over four horizontal squares. What is its velocity?
@@ -11061,6 +11067,7 @@ Physics,Refraction of light,local evidence,calculated,lesson,qqtob1p-1mxkqb7,A m
 Physics,Refraction of light,local evidence,calculated,lesson,qqxstx5-xw4069,Find the critical angle for a ray going from a medium of index 2 into air.
 Physics,Refraction of light,local evidence,calculated,practice,q1061mew-1b62vvg,An object is 30 cm from a converging lens of focal length 20 cm. The image distance is ___.
 Physics,Refraction of light,local evidence,calculated,practice,q10wonp5-o73typ,An object is 8 m below the surface of a liquid of refractive index 1.25. Find its apparent depth.
+Physics,Refraction of light,local evidence,calculated,practice,q1198gcy-124384q,A thin converging lens projects a sharp image four times the object height onto a screen. The object and screen are 100 cm apart. What is the focal length in cm?
 Physics,Refraction of light,local evidence,calculated,practice,q11xkp1-1bd0zgl,An object is 40 cm from a converging lens of focal length 15 cm. Find the image distance.
 Physics,Refraction of light,local evidence,calculated,practice,q14ezr39-1lb082j,An object is 20 cm from a converging lens of focal length 10 cm. Find the image distance.
 Physics,Refraction of light,local evidence,calculated,practice,q14k2vje-zpobvu,An object is 30 cm from a converging lens of focal length 10 cm. Find the image distance.
