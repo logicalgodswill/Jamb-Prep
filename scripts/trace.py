@@ -261,6 +261,18 @@ checked={d['examSlots'][i]['id'] for i in d['checkedIndices']}
 statuses={row[0]:row[4] for row in ledger}
 assert all(statuses[i] not in ('pending','new, author checked') for i in checked)
 linked=collections.defaultdict(set)
+# Already reviewed passage questions outside the standalone skill queues.
+# The market asks for the dominant descriptive impression. The sleep text
+# tests locating its opening sentence separately from extracting its thesis.
+# The uniforms argument requires the writer’s claim, not a supporting detail.
+for identity,skill in {
+    "q1tdqtiq-1js16ae":"E01-O01.1",
+    "q1yfbrpr-1ed56qh":"E01-O01.6",
+    "qp601tk-1deeh0s":"E01-O01.3",
+    "qy6o6bc-1hsc0z6":"E01-O01.4",
+}.items():
+    assert identity in checked and pool[identity].get("p")
+    linked[skill].add(identity)
 # Stable IDs for the original library report passage, whose five grouped
 # questions precede the explicit skill tags. Mapping does not confer review.
 for identity,skill in {

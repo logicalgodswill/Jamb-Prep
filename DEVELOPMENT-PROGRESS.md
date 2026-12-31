@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Phase 4 • passage evidence reconciliation
+
+Hosted 53051423021 passed 4653673. All 13 mapped questions for the six exposure gaps are standalone. Review of the existing passage pool found four applicable questions already in the grouped draw. In the market passage the busy early scene contrasts with noon heat (5500). The sleep text separates the controlling sentence (5501) from the thesis linking restoration to adequate sleep (5522). The uniforms writer rebuts opponents before defending retention (5502). Stable ID assertions protect each link. No edits to the papers or keys.
+
+Trace and both seeded 1,000-paper samples passed. Mapped skills observed increased from 968 to 971 of 974. The remaining E01-O03.1, .2 and .5 need word function, phrase function and idiomatic meaning in passage context. Do not substitute standalone lexical tasks. Single items fell to 163. One spelling pattern and 810 application comparisons remain. Next prepare a five-item passage with these three tasks plus inference and author purpose, and obtain independent linguistic review before admission. Continue the teaching audit from E01. Device validation and 2027 confirmation remain outstanding.
 ### Phase 4 • Air, experimental interpretation and mock exposure
 
 Hosted 53051167850 passed db8ce41. Air now covers all eight local teaching checks. Introduced seven calculation applications across cryogenic purification, oxygen deficit, melting, engine timing, X-ray heating, taring and projected images. Independent candidate equations and fingerprints pass. Air uses the original frozen desk evidence plus the separate calculation ledger. No novel content or historical ID changes.

@@ -30,16 +30,13 @@
         "foundation": 39337,
         "unknown": 15590
       },
-      "distinct_skills": 45,
+      "distinct_skills": 48,
       "mean_extra_same_masked_stem": 9.01,
-      "mean_linked_skills": 24.95,
+      "mean_linked_skills": 25.34,
       "most_frequent_item_draws": 373,
       "pool_slots": 934,
       "sampled": 842,
       "unsampled_skills": [
-        "E01-O01.1",
-        "E01-O01.3",
-        "E01-O01.6",
         "E01-O03.1",
         "E01-O03.2",
         "E01-O03.5"
