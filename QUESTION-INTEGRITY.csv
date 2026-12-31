@@ -2,6 +2,7 @@ Subject,Topic,Severity,Category,Source,ID,Stem
 Chemistry,"Acids, bases and salts",local evidence,calculated,lesson,q8iicrk-1l1efzo,Titration of 25.0 cm³ of a dibasic acid requires 20.0 cm³ of 0.150 mol/dm³ NaOH for complete neutralisation. Find the acid concentration.
 Chemistry,"Acids, bases and salts",local evidence,calculated,practice,q10dtw9f-1hbae1p,20 cm³ of 0.5 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.
 Chemistry,"Acids, bases and salts",local evidence,calculated,practice,q11qnjuu-ncoz7c,50 cm³ of 0.5 mol/dm³ acid is diluted to 200 cm³. Find the new concentration.
+Chemistry,"Acids, bases and salts",local evidence,calculated,practice,q1259tys-1a2wk32,"A graph of pH against added NaOH volume has its steepest point at 24.0 cm³, pH 8.6. It crosses pH 7 at 23.4 cm³. A 20.0 cm³ sample contains a weak monoprotic acid. Estimate its concentration in mol/dm³ using 0.100 mol/dm³ NaOH."
 Chemistry,"Acids, bases and salts",local evidence,calculated,practice,q147ebxa-135vbs8,Express a 0.5 mol/dm³ solution of HCl in g/dm³. (M = 36.5 g/mol)
 Chemistry,"Acids, bases and salts",local evidence,calculated,practice,q14tg7nr-1txh997,Calculate the pH of a 10⁻² mol/dm³ solution of hydrochloric acid (a strong acid).
 Chemistry,"Acids, bases and salts",local evidence,calculated,practice,q17pqiif-1he9svp,50 cm³ of 0.5 mol/dm³ acid is diluted to 250 cm³. Find the new concentration.
@@ -170,6 +171,7 @@ Chemistry,Air,local evidence,chemistry desk review,practice,qzs7iis-1se6zx0,Whic
 Chemistry,Air,review,short explanation,practice,q9rs5c5-1b1ef7b,The components of air are separated industrially by ___.
 Chemistry,"Alkanoates, soaps and amines",local evidence,calculated,lesson,q176dyzf-5nhil3,Complete hydrolysis of 0.20 mol of a triglyceride requires how much NaOH?
 Chemistry,"Alkanoates, soaps and amines",local evidence,calculated,practice,q176dyzf-5nhil3,Complete hydrolysis of 0.20 mol of a triglyceride requires how much NaOH?
+Chemistry,"Alkanoates, soaps and amines",local evidence,calculated,practice,qv7bv16-2op25w,An oil molecule contains three C=C bonds. After partial hardening one remains per molecule. How many dm³ of hydrogen at 24 dm³/mol are consumed by 0.25 mol of the oil?
 Chemistry,"Alkanoates, soaps and amines",local evidence,chemistry desk review,lesson,q19yz5bn-upbudl,The reaction between an alkanoic acid and an alkanol that forms an alkanoate is called:
 Chemistry,"Alkanoates, soaps and amines",local evidence,chemistry desk review,lesson,q1e2sgay-shpwow,Which natural material is rich in esters of glycerol and long-chain carboxylic acids?
 Chemistry,"Alkanoates, soaps and amines",local evidence,chemistry desk review,lesson,q1ekbl66-lty5ti,Soap removes grease partly because its molecules have ___.
@@ -429,6 +431,7 @@ Chemistry,Atomic structure and the periodic table,local evidence,chemistry desk 
 Chemistry,Atomic structure and the periodic table,local evidence,chemistry desk review,lesson,qcodzmr-1voz2yz,The atomic number of an element equals its number of ___.
 Chemistry,Atomic structure and the periodic table,local evidence,chemistry desk review,lesson,qe652j8-1dkhx3w,Isotopes of an element have the same number of ___.
 Chemistry,Atomic structure and the periodic table,review,short explanation,lesson,q1myci5i-1g1accq,An atom has mass number 27 and atomic number 13. How many neutrons?
+Chemistry,"Carbohydrates, proteins and polymers",local evidence,calculated,practice,qolwmbp-dhvb2j,A straight chain of 25 amino acid residues contains no cross-links. How many water molecules are consumed when one such chain is hydrolysed completely to separate amino acids?
 Chemistry,"Carbohydrates, proteins and polymers",local evidence,chemistry desk review,lesson,q18d5pjh-1woey1j,Which element is present in proteins but not necessarily present in carbohydrates?
 Chemistry,"Carbohydrates, proteins and polymers",local evidence,chemistry desk review,lesson,q1k4dmta-12jlk8c,Poly(ethene) is formed from ethene by ___.
 Chemistry,"Carbohydrates, proteins and polymers",local evidence,chemistry desk review,lesson,q1k87jne-fui1cu,The monomers of proteins are ___.
@@ -770,9 +773,11 @@ Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,pract
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1j3de4w-1gp71r4,"Calculate the mass of Mg deposited when a current of 10 A flows for 3860 s through a molten electrolyte containing its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)"
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1o3acng-1cdoere,"Given E° (Al³⁺/Al) = −1.66 V and E° (Mg²⁺/Mg) = −2.37 V, the standard e.m.f. of the spontaneous cell is ___."
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1ooyabf-u39u0r,"Calculate the mass of Ag deposited when a current of 2 A flows for 3860 s through a solution of its ions. (Ag = 108; 1 F = 96,500 C; charge on the ion = 1+)"
+Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1rf3r2y-lavsao,"E° values for Ag⁺/Ag, Cu²⁺/Cu and Zn²⁺/Zn are +0.80, +0.34 and −0.76 V. What is the greatest standard emf in volts available by pairing two of these half-cells?"
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1syzq1b-8hmfm9,"Calculate the mass of Ag deposited when a current of 3 A flows for 3860 s through a solution of its ions. (Ag = 108; 1 F = 96,500 C; charge on the ion = 1+)"
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1tfoail-x56trp,"How long must a current of 5 A flow to deposit 0.05 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)"
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1ueacov-176vxj3,"How long must a current of 5 A flow to deposit 0.1 mol of Zn from a solution of Zn²⁺ ions? (1 F = 96,500 C)"
+Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1urw31w-17lwog0,"A membrane cell electrolyses concentrated brine. It produces 4.8 dm³ of hydrogen at a molar gas volume of 24 dm³/mol. Assuming complete current efficiency and no product mixing, how many grams of NaOH form? Use NaOH = 40 g/mol."
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1utpmvt-bdx6qj,"Given E° (Ni²⁺/Ni) = −0.25 V and E° (Al³⁺/Al) = −1.66 V, the standard e.m.f. of the spontaneous cell is ___."
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1v5xaiq-1w4r8zc,"Given E° (Pb²⁺/Pb) = −0.13 V and E° (Cu²⁺/Cu) = 0.34 V, the standard e.m.f. of the spontaneous cell is ___."
 Chemistry,Electrolysis and electrochemical cells,local evidence,calculated,practice,q1w3b27x-xbz189,"Given E° (Ni²⁺/Ni) = −0.25 V and E° (Pb²⁺/Pb) = −0.13 V, the standard e.m.f. of the spontaneous cell is ___."
@@ -1069,6 +1074,7 @@ Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practi
 Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,q8f9ce1-zpxit,"Under the same conditions, a gas of molar mass 28 g/mol diffuses ___ times as fast as oxygen (M = 32 g/mol)."
 Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,q8k6op0-1vhelv8,The vapour density relative to hydrogen of a gas is 8. Find its relative molecular mass.
 Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,q9v37u0-qw6cdq,The vapour density relative to hydrogen of a gas is 35.5. Find its relative molecular mass.
+Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,qb5naf7-o7bozr,"At fixed temperature and pressure equal volumes of an elemental gas and helium have masses 1.60 g and 0.20 g respectively. If He = 4 and the element has relative atomic mass 16, find its atomicity."
 Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,qcjocft-ke85b3,Find the density of a gas of molar mass 28 g/mol at s.t.p. (molar volume = 22.4 dm³)
 Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,qcjrwpz-mw11jl,A gas occupies 600 cm³ at 27 °C. Find its volume at 127 °C and constant pressure.
 Chemistry,Kinetic theory of matter and gas laws,local evidence,calculated,practice,qdnjdyi-1eos5dk,A gas occupies 2 dm³ at 1 atm. What is its volume at 4 atm at constant temperature?
@@ -1151,7 +1157,10 @@ Chemistry,Matter and its particle model,local evidence,chemistry desk review,les
 Chemistry,Matter and its particle model,local evidence,chemistry desk review,lesson,q2fmw4i-cxlzuc,What happens during melting?
 Chemistry,Matter and its particle model,local evidence,chemistry desk review,lesson,q5y5x7f-1ps9mmj,Which statement best defines matter?
 Chemistry,Metals and their compounds,local evidence,calculated,lesson,qli92lx-55llsp,"Pure shell material containing 50 g of CaCO₃ is completely calcined. Using Ca = 40, C = 12, O = 16, what mass of quicklime forms?"
+Chemistry,Metals and their compounds,local evidence,calculated,practice,qdasprk-hklwd4,"In the Solvay process, 168 kg of pure NaHCO₃ is heated completely. How many kg of CO₂ can be returned to the carbonation stage? Use NaHCO₃ = 84 and CO₂ = 44 in kg/kmol."
 Chemistry,Metals and their compounds,local evidence,calculated,practice,qli92lx-55llsp,"Pure shell material containing 50 g of CaCO₃ is completely calcined. Using Ca = 40, C = 12, O = 16, what mass of quicklime forms?"
+Chemistry,Metals and their compounds,local evidence,calculated,practice,qwcfsrz-gxny2f,An electrically neutral salt has formula [Co(NH₃)₅Cl]Cl₂. What is the oxidation number of cobalt?
+Chemistry,Metals and their compounds,local evidence,calculated,practice,qx1y8y4-oragxs,A lime kiln receives 250 kg of stone containing 80% CaCO₃ by mass. Complete calcination is followed by complete slaking of the quicklime. What mass in kg of pure Ca(OH)₂ results? Use CaCO₃ = 100 and Ca(OH)₂ = 74 in kg/kmol.
 Chemistry,Metals and their compounds,local evidence,chemistry desk review,lesson,q178izhz-phchhd,Why filter before concentrating a copper(II) sulfate solution made from excess copper(II) oxide and dilute sulfuric acid?
 Chemistry,Metals and their compounds,local evidence,chemistry desk review,lesson,q18mv4gz-18objmz,Which material is suitable for a complex machine housing that resists compression but need not bend?
 Chemistry,Metals and their compounds,local evidence,chemistry desk review,lesson,q19c5oav-8g9c5b,Which metal forms the sacrificial coating when iron is galvanised?
@@ -1730,6 +1739,7 @@ Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q11aph96
 Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q11e2u2x-ovphrj,The concentration of a reactant falls by 2 mol/dm³ in 20 s. Find the average rate of disappearance of this reactant.
 Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q135v4md-x3mxr3,"A reaction takes 240 s at 20 °C. If the rate doubles for every 10 °C rise, how long does it take at 50 °C?"
 Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q13jo44w-113vyk4,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 25 °C, what is the rate at 65 °C?"
+Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q13xrlul-yxi4sr,"Two plots of ln k against 1/T have gradients −7200 K without a catalyst and −4800 K with it. Using R = 8.30 J/(mol K), how much does the catalyst lower the activation energy in kJ/mol?"
 Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q15cv95z-7501zn,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 4 units at 30 °C, what is the rate at 60 °C?"
 Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q15syynl-rzp4i9,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 5 units at 25 °C, what is the rate at 45 °C?"
 Chemistry,Rates of chemical reaction,local evidence,calculated,practice,q165y99l-1esqh1r,"The rate of a reaction doubles for every 10 °C rise in temperature. If the rate is 2 units at 30 °C, what is the rate at 40 °C?"
@@ -1865,6 +1875,7 @@ Chemistry,Rates of chemical reaction,review,repeated numerical template x27,prac
 Chemistry,Separation of mixtures and purification,local evidence,calculated,lesson,q1srl4ng-1p6vmea,"A hot saturated solution contains 65 g of salt in 100 g of water. On cooling, only 25 g can remain dissolved per 100 g of water. No water escapes. What mass of anhydrous crystals forms?"
 Chemistry,Separation of mixtures and purification,local evidence,calculated,lesson,qnlzmp5-17gifxz,A hot solution contains 45 g P and 30 g Q in 100 g water. At 20 °C the solubilities in the mixture are 15 g P and 40 g Q per 100 g water. No water evaporates. Which crystals form on cooling?
 Chemistry,Separation of mixtures and purification,local evidence,calculated,lesson,qzp4nyo-178jjz2,A chromatogram starts on a pencil line 1 cm above the bottom edge. A spot and the solvent front reach 5 cm and 9 cm above that edge. What is the Rf value?
+Chemistry,Separation of mixtures and purification,local evidence,calculated,practice,q1ooxukv-vorzen,"A solution contains 48 g of X and 15 g of Y in 100 g of water. After evaporation and cooling, 60 g of water remains. At this temperature each 100 g of water in the mixture can hold 30 g X and 25 g Y. How many grams of anhydrous X crystallise?"
 Chemistry,Separation of mixtures and purification,local evidence,calculated,practice,q1srl4ng-1p6vmea,"A hot saturated solution contains 65 g of salt in 100 g of water. On cooling, only 25 g can remain dissolved per 100 g of water. No water escapes. What mass of anhydrous crystals forms?"
 Chemistry,Separation of mixtures and purification,local evidence,calculated,practice,qnlzmp5-17gifxz,A hot solution contains 45 g P and 30 g Q in 100 g water. At 20 °C the solubilities in the mixture are 15 g P and 40 g Q per 100 g water. No water evaporates. Which crystals form on cooling?
 Chemistry,Separation of mixtures and purification,local evidence,calculated,practice,qzp4nyo-178jjz2,A chromatogram starts on a pencil line 1 cm above the bottom edge. A spot and the solvent front reach 5 cm and 9 cm above that edge. What is the Rf value?
@@ -3830,6 +3841,7 @@ Mathematics,Euclidean geometry and construction,local evidence,calculated,practi
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q1tkc2tg-zz39sk,Find each interior angle of a regular polygon with 15 sides.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q1vt3q3g-u5zjj8,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 42° and B = 49°, the exterior angle at C is ___."
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q1we8wok-vx9y5y,In an isosceles triangle the two equal angles are each 35°. Find the third angle.
+Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q1yao7ou-1bfklww,Two tangents from T touch a circle at A and B. The angle between the tangents is 68°. Find the acute angle in degrees between tangent AT and chord AB.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q4afl0t-1qbyh5r,"In a triangle, the exterior angle at C is the sum of the angles at A and B. If A = 75° and B = 71°, the exterior angle at C is ___."
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q4j92j5-1cmi6ot,Find the sum of the interior angles of a polygon with 14 sides.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,q6f0aad-5qkp77,In an isosceles triangle the two equal angles are each 73°. Find the third angle.
@@ -3851,6 +3863,7 @@ Mathematics,Euclidean geometry and construction,local evidence,calculated,practi
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,qkivw6y-5r9bjw,An angle at the centre of a circle is 122°. Find the angle at the circumference subtended by the same arc.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,ql3tlmr-1k515fd,Find the sum of the interior angles of a polygon with 9 sides.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,qld4cg2-107i2q0,The exterior angle of a regular polygon is 36°. How many sides has it?
+Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,qo4hica-xx9xjg,Two parallel roads are crossed by a straight path. One co-interior angle exceeds the other by 36°. What is the smaller angle in degrees?
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,qomj1nq-1pub3ee,Two angles of a triangle are 35° and 69°. Find the third angle.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,qrj365l-61ssh5,Two angles of a triangle are 35° and 57°. Find the third angle.
 Mathematics,Euclidean geometry and construction,local evidence,calculated,practice,qrj6xtq-1s8j828,Two angles of a triangle are 68° and 43°. Find the third angle.
@@ -4311,6 +4324,7 @@ Mathematics,Inequalities,local evidence,calculated,practice,q15b5pzo-1x0o58u,Wha
 Mathematics,Inequalities,local evidence,calculated,practice,q17qmp4u-avk8iw,Solve x² − x − 2 < 0.
 Mathematics,Inequalities,local evidence,calculated,practice,q19ksuks-b34it2,How many integers satisfy −5 < x ≤ −2?
 Mathematics,Inequalities,local evidence,calculated,practice,q1a9y17u-1urzswc,What is the largest integer x satisfying 2x + 4 < 10?
+Mathematics,Inequalities,local evidence,calculated,practice,q1akm20h-7mwk7x,A region is on or above the solid line y = 2 and strictly below the dashed line y = 7−x. How many integer values of y are in the region when x = 2?
 Mathematics,Inequalities,local evidence,calculated,practice,q1bn2h9r-1uitxix,Solve 3(2x−1)≤9.
 Mathematics,Inequalities,local evidence,calculated,practice,q1ccxlof-2gb6cb,How many integers satisfy −5 < x ≤ 2?
 Mathematics,Inequalities,local evidence,calculated,practice,q1csoiv9-1rcxrbt,Find the smallest integer x for which 3x + 3 > 27.
@@ -4355,6 +4369,7 @@ Mathematics,Inequalities,local evidence,calculated,practice,qfwnwsq-qgigju,Find 
 Mathematics,Inequalities,local evidence,calculated,practice,qhr5m47-3tov27,What is the largest integer x satisfying 6x + 2 < 56?
 Mathematics,Inequalities,local evidence,calculated,practice,qi93qk-2ldt7q,Find the smallest integer x for which 4x + 3 > 39.
 Mathematics,Inequalities,local evidence,calculated,practice,qi9vja9-1kdbaa7,Solve 4x + 2 < 26.
+Mathematics,Inequalities,local evidence,calculated,practice,qko2o38-bdiyl0,A number line shades from −4 to 2 with a hollow circle at −4 and a filled one at 2. What is the sum of all shaded integers?
 Mathematics,Inequalities,local evidence,calculated,practice,ql6i2a8-1yjujae,How many integers satisfy −2 < x ≤ 3?
 Mathematics,Inequalities,local evidence,calculated,practice,qmc2fbj-pp35sl,How many integers satisfy 2 < x ≤ 10?
 Mathematics,Inequalities,local evidence,calculated,practice,qmh3rpa-nbbf1u,Solve x² + 3x < 0.
@@ -5582,6 +5597,7 @@ Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1j9sp21-na3yyf,"If x + y = 11 and xy = 24 with x > y, find x."
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1jjnosi-tvxf60,Factorise x² + 12x + 35.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1jtqst-yal673,Expand (x + 4)(x + 5). The coefficient of x is ___.
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1kthz6q-1b5hz5o,"A company’s profit graph is parabolic, with zeros at 10 and 50 units and a maximum of 800 naira. What profit in naira does the graph show at 20 units?"
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1kura81-r7lj83,Expand (x − 2)(x + 5). The coefficient of x is ___.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1mxy5yn-1lg01ap,Find the remainder when x³ + 2x − 1 is divided by (x − 2).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,q1qfz282-1ke8a0k,Evaluate 4² − 2² using a² − b² = (a − b)(a + b).
@@ -5607,6 +5623,7 @@ Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qjns7o8-7ja030,Evaluate 5x² + 5x when x = −3.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qk09pzc-19ksaba,Find the remainder when x³ − 2x² + 5x − 4 is divided by (x + 2).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qk1du0w-1fxy93o,Evaluate 6² − 3² using a² − b² = (a − b)(a + b).
+Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qkmi99x-1i0poqz,Find the positive value of k for which 9x² + kx + 16 is the square of a linear expression.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qmmhkpk-ozqfds,Find the remainder when x³ + 2x² + 5x − 4 is divided by (x + 2).
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qmwvfbo-1jvjnly,Evaluate 4x² + 3x when x = −3.
 Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",local evidence,calculated,practice,qo3mg37-1pkpdxb,Expand (x − 2)(x − 6). The coefficient of x is ___.
@@ -6193,6 +6210,7 @@ Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qcp9tdi-w8
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qcvy36i-1otd4zc,"ξ = {1,…,8}, A = {2,4,6,8}. List A′."
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qd4ww48-13varhc,"If n(A) = 24, n(B) = 19 and n(A ∩ B) = 14, find n(A ∪ B)."
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qd84lpq-1q6xawk,"In a group, 23 students play football and 9 of them also play volleyball. How many play football only?"
+Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qen96ih-1y92n45,A has 18 members and B has 11. Exactly 5 belong to both. How many belong to A ∩ (A ∪ B)?
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qh2m8gv-w6djn5,How many subsets has a set with 6 elements?
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qi26ze4-1pqm9n8,"In a group, 37 students play football and 3 of them also play volleyball. How many play football only?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qii3n7x-1n423tb,"If n(C)=25, n(A∩C)=10, n(B∩C)=9 and n(A∩B∩C)=4, how many elements belong to C only?"
@@ -6200,6 +6218,7 @@ Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qisp8sh-n0
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qjhilnv-1cxsktv,How many proper subsets has a set of 6 elements?
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qkm9hew-o6g0cs,"How many subsets has {a, b, c, d}?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qkq1h7k-1nsz1b8,"If n(A) = 30, n(B) = 19 and n(A ∩ B) = 11, find n(A ∪ B)."
+Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qksy1jt-11ba0xr,"In the universe of integers from 1 to 30 inclusive, let A be multiples of 3 and B multiples of 5. How many elements belong to the complement of A ∪ B?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qm8ahxd-ujqdax,"U = {1, 2, …, 10}, A = {2, 4, 6, 8, 10} and B = {1, 2, 3, 4, 5}. Find n(A′ ∩ B)."
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qn5enp-s0fm7f,"In a class of 50 students, 30 offer Physics, 25 offer Chemistry and 8 offer neither. How many offer both?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qn8yl2-yr3yc4,"Of 100 people, 60 like rice, 45 like beans and 20 like both. How many like neither?"
@@ -6207,11 +6226,13 @@ Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qq3jh2u-ll
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qqi1thy-1onp74a,"Of 107 people, 82 like rice, 18 like beans and 5 like both. How many like neither?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qqikfxb-xo7oj7,"In a group, 38 students play football and 10 of them also play volleyball. How many play football only?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qqn7qxo-19qu7b6,"If n(A) = 34, n(B) = 11 and n(A ∩ B) = 10, find n(A ∪ B)."
+Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qr9ei1c-ylmtea,A contains the positive multiples of 4 below 20. B contains the positive multiples of 6 below 20. How many elements must be removed from A at minimum to make the two sets disjoint?
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qs216ix-1y00odr,"If n(A) = 34, n(B) = 32 and n(A ∩ B) = 18, find n(A ∪ B)."
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qt4h1yt-qfgd5p,"A = {2, 3, 7, 9, 12} and B = {2, 3, 4, 9, 10}. Find n(A ∩ B)."
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qtn0jof-1btxi37,"If n(A∩B)=10 and n(A∩B∩C)=4, how many elements belong to A and B only?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qtu47mx-al36k9,How many proper subsets has a set of 3 elements?
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qujdeq3-f842gd,How many proper subsets has a set of 4 elements?
+Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qwtcd8w-1qnxmwe,"Of 120 applicants, 72 speak Hausa, 54 speak Yoruba and 18 speak neither. How many speak Hausa but not Yoruba?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qy3gne5-132ahgb,"In a group, 29 students play football and 11 of them also play volleyball. How many play football only?"
 Mathematics,Sets and Venn diagrams,local evidence,calculated,practice,qyau9vw-1r4j6ky,"In a group of 40, 25 study A, 18 study B and 8 study both. How many study neither?"
 Mathematics,Sets and Venn diagrams,local evidence,mathematics desk review,lesson,q1jcyuqa-141l1aw,A and B are disjoint sets. What is n(A∩B)?
@@ -7003,6 +7024,7 @@ Physics,Conduction of electricity through liquids and gases,local evidence,calcu
 Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qcaa8nh-t2yoqt,The electrochemical equivalent of a metal is 0.001 g/C. How long must a current of 5 A flow to deposit 0.5 g?
 Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qcwnoqd-152rck9,The electrochemical equivalent of a metal is 0.0003 g/C. How long must a current of 2 A flow to deposit 0.06 g?
 Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qetm140-7rh1hs,A current of 5 A flows for 100 s. Find the quantity of charge passed.
+Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qfmdvwu-jqbx7s,"A copper coulometer gains 0.635 g in 965 s while an ammeter reads 2.20 A. Use Cu²⁺, Cu = 63.5 g/mol and F = 96500 C/mol. At complete efficiency, by what percentage of the true current does the meter read high?"
 Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qh47rni-1bxod9m,The electrochemical equivalent of a metal is 0.0004 g/C. Find the mass deposited when 10 A flows for 200 s.
 Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qhaxrml-1qkno69,A metal of electrochemical equivalent 0.0003 g/C is deposited at 0.6 g in 500 s. Find the current.
 Physics,Conduction of electricity through liquids and gases,local evidence,calculated,practice,qi1e3oj-1xhxv8x,A charge of 100 C passes through an electrolyte in 10 s. Find the average current.
@@ -7121,11 +7143,13 @@ Physics,Current electricity,local evidence,calculated,practice,q145zmfp-89j4kf,A
 Physics,Current electricity,local evidence,calculated,practice,q14lwg1j-wojfcf,A current of 2 A flows through a 20 Ω resistor. Find the potential difference across it.
 Physics,Current electricity,local evidence,calculated,practice,q14x7927-n1nxr3,"Three resistors of 17 Ω, 2 Ω and 2 Ω are connected in series. The total resistance is ___."
 Physics,Current electricity,local evidence,calculated,practice,q15dcncv-13e6pyb,A wire has its length multiplied by 2 and its cross-sectional area multiplied by 4. Its resistance is multiplied by ___.
+Physics,Current electricity,local evidence,calculated,practice,q15haakt-1ivq3q9,A 2 Ω resistor is in series with a parallel pair of 3 Ω and 6 Ω across an ideal 12 V supply. How much power in watts is dissipated in the 6 Ω branch?
 Physics,Current electricity,local evidence,calculated,practice,q15wecyb-w7sxyt,A 6 Ω resistor is connected to a 36 V supply. Find the current.
 Physics,Current electricity,local evidence,calculated,practice,q16ak0th-1s2ih5b,A 4 Ω resistor is connected to a 24 V supply. Find the current.
 Physics,Current electricity,local evidence,calculated,practice,q19c7y4w-7gghvs,3 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.
 Physics,Current electricity,local evidence,calculated,practice,q19tbgxi-71rlt6,A current of 5 A flows through a 4 Ω resistor. Find the potential difference across it.
 Physics,Current electricity,local evidence,calculated,practice,q1atbevy-18hq6my,A wire has its length multiplied by 2 and its cross-sectional area multiplied by 3. Its resistance is multiplied by ___.
+Physics,Current electricity,local evidence,calculated,practice,q1ayk5vk-1g1dnmc,A potentiometer balances a 1.8 V standard at 90 cm. At the same setting the drop across a 0.020 Ω shunt balances at 6 cm. What current in amperes passes through the shunt?
 Physics,Current electricity,local evidence,calculated,practice,q1c02zk6-1rmigyc,A 6 Ω resistor is connected to a 60 V supply. Find the current.
 Physics,Current electricity,local evidence,calculated,practice,q1dkdw2m-1p30t7o,A 4 Ω resistor is connected to a 60 V supply. Find the current.
 Physics,Current electricity,local evidence,calculated,practice,q1dr3y68-1ntvego,A current of 2 A flows through a 6 Ω resistor. Find the potential difference across it.
@@ -7136,6 +7160,7 @@ Physics,Current electricity,local evidence,calculated,practice,q1i5tok5-aqu2gb,A
 Physics,Current electricity,local evidence,calculated,practice,q1ig2rx8-xul1m0,4 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.
 Physics,Current electricity,local evidence,calculated,practice,q1k3ewnu-1tdodu2,3 identical resistors of 20 Ω are connected in parallel. The total resistance is ___.
 Physics,Current electricity,local evidence,calculated,practice,q1kb5xwz-x1o2sb,4 identical resistors of 10 Ω are connected in parallel. The total resistance is ___.
+Physics,Current electricity,local evidence,calculated,practice,q1mibku2-rdblau,A junction takes in 2.4 A and 0.6 A. Two lamps draw 0.75 A each and a third branch carries the remainder away. How much charge in coulombs passes through that branch in two minutes?
 Physics,Current electricity,local evidence,calculated,practice,q1nxaxv5-1ktnnnr,A current of 1 A flows through a 12 Ω resistor. Find the potential difference across it.
 Physics,Current electricity,local evidence,calculated,practice,q1nyrtba-1mb2l66,A current of 3 A flows through a 20 Ω resistor. Find the potential difference across it.
 Physics,Current electricity,local evidence,calculated,practice,q1pvi2m0-13otkmi,"In a metre bridge, a known resistance of 15 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l))."
@@ -7151,6 +7176,7 @@ Physics,Current electricity,local evidence,calculated,practice,q2kwono-136ccl6,A
 Physics,Current electricity,local evidence,calculated,practice,q33k418-yhq3v8,A potentiometer wire has a potential gradient of 0.010 V/cm. A 0.50 Ω standard resistor balances at 35 cm. What current flows in the resistor?
 Physics,Current electricity,local evidence,calculated,practice,q396nq0-pijam2,A 10 Ω resistor is connected to a 24 V supply. Find the current.
 Physics,Current electricity,local evidence,calculated,practice,q4amy6g-3fgkti,"A plot of voltage vertically against current is a straight line through the origin and (0.25 A, 3.0 V). Which resistance does it show?"
+Physics,Current electricity,local evidence,calculated,practice,q53bqxh-1elsagp,Two wires have the same resistance. Wire B has three times the length and twice the diameter of A. What is the conductivity of B divided by that of A?
 Physics,Current electricity,local evidence,calculated,practice,q62j071-xfpjm7,"In a metre bridge, a known resistance of 10 Ω balances at 60 cm from the end. Find the unknown resistance (it is in the gap with the 60 cm side: X/R = l/(100 − l))."
 Physics,Current electricity,local evidence,calculated,practice,q6h7y47-h1kmvf,4 identical resistors of 12 Ω are connected in parallel. The total resistance is ___.
 Physics,Current electricity,local evidence,calculated,practice,q773f6k-1iwnvek,A current of 0.5 A flows through a 4 Ω resistor. Find the potential difference across it.
@@ -7172,7 +7198,9 @@ Physics,Current electricity,local evidence,calculated,practice,qnffwta-4r0jts,A 
 Physics,Current electricity,local evidence,calculated,practice,qo36flt-155dijx,"In a metre bridge, a known resistance of 10 Ω balances at 20 cm from the end. Find the unknown resistance (it is in the gap with the 20 cm side: X/R = l/(100 − l))."
 Physics,Current electricity,local evidence,calculated,practice,qp6goax-dyugjp,A 2 m wire of area 0.50 mm² has resistance 0.08 Ω. What is its conductivity?
 Physics,Current electricity,local evidence,calculated,practice,qqvxbwa-a367q6,"Three resistors of 10 Ω, 9 Ω and 10 Ω are connected in series. The total resistance is ___."
+Physics,Current electricity,local evidence,calculated,practice,qtx0skw-1xhfm5m,"A potentiometer balances a 1.50 V reference at 75 cm. Two cells connected in opposition balance at 18 cm with the stronger cell driving. If the weaker emf is 1.20 V, find the stronger emf in volts at the same gradient."
 Physics,Current electricity,local evidence,calculated,practice,qu07wnr-1a7u4ux,A 4 Ω resistor is in series with a parallel pair of 6 Ω and 3 Ω. A 12 V ideal supply feeds the network. Find the current in the 3 Ω branch.
+Physics,Current electricity,local evidence,calculated,practice,qwqpge-e7h3ee,A cell gives 1.45 V at 0.10 A and 1.15 V at 0.70 A. Treat its internal resistance as constant. What terminal voltage in volts is expected at 0.40 A?
 Physics,Current electricity,local evidence,calculated,practice,qz1lv0b-404ecj,A wire has its length multiplied by 4 and its cross-sectional area multiplied by 2. Its resistance is multiplied by ___.
 Physics,Current electricity,local evidence,calculated,practice,qz2ot0b-18w0cpv,"Three resistors of 7 Ω, 18 Ω and 8 Ω are connected in series. The total resistance is ___."
 Physics,Current electricity,local evidence,calculated,practice,qzb9idn-js3q05,"Three resistors of 4 Ω, 19 Ω and 5 Ω are connected in series. The total resistance is ___."
@@ -7386,6 +7414,7 @@ Physics,Elasticity,local evidence,calculated,practice,q1kqp7ry-yeig6s,A wire is 
 Physics,Elasticity,local evidence,calculated,practice,q1msl0k-z74yb0,A spring extends by 4 cm under a load of 12 N. Find the spring constant.
 Physics,Elasticity,local evidence,calculated,practice,q1nzv5ss-1s4qaww,"A spring extends 4 cm under a force of 8 N. Assuming Hooke's law, the force needed for 7 cm extension is ___."
 Physics,Elasticity,local evidence,calculated,practice,q1pjrnzt-144cz6r,A spring of constant 250 N/m is extended by 2 cm. Find the elastic potential energy stored.
+Physics,Elasticity,local evidence,calculated,practice,q1pwb96-w3dio6,A wire remains in its linear elastic range up to stress 80 MPa and strain 0.002. What elastic energy per original volume in kJ/m³ is stored at that point?
 Physics,Elasticity,local evidence,calculated,practice,q1rigydz-1hem4ld,A spring extends by 5 cm under a load of 4 N. Find the spring constant.
 Physics,Elasticity,local evidence,calculated,practice,q1s70qoq-thdr56,A spring of constant 100 N/m is extended by 5 cm. Find the force applied.
 Physics,Elasticity,local evidence,calculated,practice,q1tjypi0-1ee1u2e,A spring of constant 500 N/m is extended by 2 cm. Find the elastic potential energy stored.
@@ -7567,6 +7596,7 @@ Physics,Electric cells,local evidence,calculated,practice,qw9l51o-1be1wmi,"6 ide
 Physics,Electric cells,local evidence,calculated,practice,qwrdtku-b7pb6i,A cell of e.m.f. 6 V and internal resistance 1 Ω supplies a 4 Ω resistor. Find the terminal voltage.
 Physics,Electric cells,local evidence,calculated,practice,qxddk8p-1ssd9dd,A cell of e.m.f. 24 V and internal resistance 1 Ω supplies a 4 Ω resistor. Find the terminal voltage.
 Physics,Electric cells,local evidence,calculated,practice,qxijwe7-uacxh7,"5 identical cells, each of e.m.f. 3 V and internal resistance 4 Ω, are connected in parallel. The effective internal resistance is ___."
+Physics,Electric cells,local evidence,calculated,practice,qxo8jsu-ueefbg,"A cell of emf 2.0 V with internal resistance 0.5 Ω delivers current to a load. If 80% of the electrical power supplied reaches the load, what is the load resistance in ohms?"
 Physics,Electric cells,local evidence,calculated,practice,qyr4hnd-10kbiqp,"4 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___."
 Physics,Electric cells,local evidence,calculated,practice,qzu20bj-p4fom1,"Three ideal 1.5 V cells are in series, one reversed. What is the magnitude of the net emf?"
 Physics,Electric cells,local evidence,physics desk review,lesson,q10n9nbd-jt8eb9,Why might a remote installation favour nickel–iron over lead–acid when energy efficiency is less important?
@@ -7747,6 +7777,7 @@ Physics,Electrical energy and power,local evidence,calculated,practice,qvpum5t-1
 Physics,Electrical energy and power,local evidence,calculated,practice,qwg8pzn-i22z13,A device on a 110 V supply draws a current of 10 A. Find its power.
 Physics,Electrical energy and power,local evidence,calculated,practice,qx1da55-srl5c7,A 100 W lamp is rated for 220 V. Find its resistance.
 Physics,Electrical energy and power,local evidence,calculated,practice,qx34lcj-xpdf91,A 2 kW heater is used for 2 hours daily. Find the cost of using it for 10 days at ₦60 per kWh.
+Physics,Electrical energy and power,local evidence,calculated,practice,qzednm5-clrgsz,Three identical 60 W lamps run in parallel on a fixed 240 V supply. One filament breaks. What total current in amperes do the working lamps now draw?
 Physics,Electrical energy and power,local evidence,calculated,practice,qzm8sux-n61jzd,A current of 4 A flows through a 50 Ω resistor for 10 s. Find the heat produced.
 Physics,Electrical energy and power,local evidence,calculated,practice,qzugl6p-14iyu0d,A current of 4 A flows through a 10 Ω resistor for 10 s. Find the heat produced.
 Physics,Electrical energy and power,local evidence,physics desk review,lesson,q13llaou-1acos70,"A load requires 12 kW at 240 V. If the same power is transmitted at 2,400 V, what happens to the current?"
@@ -7922,8 +7953,10 @@ Physics,Electromagnetic induction,local evidence,calculated,practice,qe2piig-1bt
 Physics,Electromagnetic induction,local evidence,calculated,practice,qeppdlr-orvlqr,A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f.
 Physics,Electromagnetic induction,local evidence,calculated,practice,qfthrqh-1eol0ar,A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity.
 Physics,Electromagnetic induction,local evidence,calculated,practice,qg0tn7s-1j5i7o2,An ideal transformer has 100 primary turns and 1000 secondary turns. The primary voltage is 12 V. Find the secondary voltage.
+Physics,Electromagnetic induction,local evidence,calculated,practice,qg9d0eg-eqbcha,An uncoupled coil in parallel with a 12 mH inductor gives 3 mH. What inductance in mH would the same two give in series?
 Physics,Electromagnetic induction,local evidence,calculated,practice,qh04e1j-1obk27l,An ideal transformer has 500 primary turns and 100 secondary turns. The primary voltage is 220 V. Find the secondary voltage.
 Physics,Electromagnetic induction,local evidence,calculated,practice,qjaivm5-fx6jsj,An ideal transformer steps 220 V down to 22 V. The secondary current is 10 A. Find the primary current.
+Physics,Electromagnetic induction,local evidence,calculated,practice,qjvi7el-g10s7l,An inductor produces an average opposing emf of magnitude 9 V when its current falls from 2.0 A to 0.5 A in 30 ms. Find its inductance in mH.
 Physics,Electromagnetic induction,local evidence,calculated,practice,qkmg37o-zraglg,Uncoupled inductors of 3 H and 6 H are in parallel. This pair is in series with an uncoupled 1 H inductor. Find the total.
 Physics,Electromagnetic induction,local evidence,calculated,practice,ql19vdz-tqbfdv,A coil of 200 turns experiences a flux change per turn of 0.01 Wb in 0.1 s. Find the magnitude of the average induced e.m.f.
 Physics,Electromagnetic induction,local evidence,calculated,practice,qmdvqg3-15midev,An ideal transformer has 400 primary turns and 2000 secondary turns. The primary voltage is 12 V. Find the secondary voltage.
@@ -8204,6 +8237,7 @@ Physics,Elementary modern physics,local evidence,calculated,lesson,qmv842f-1n036
 Physics,Elementary modern physics,local evidence,calculated,lesson,qs8rh92-mem6nk,A nucleus has mass 4.002 u while its separated nucleons total 4.032 u. Use 1 u equivalent to 931 MeV. Estimate the binding energy.
 Physics,Elementary modern physics,local evidence,calculated,lesson,qxdu3xv-1bk1wfp,A radioactive sample has a half-life of 4 hours. What mass of parent isotope remains from 80 g after 8 hours?
 Physics,Elementary modern physics,local evidence,calculated,lesson,qyn4gdt-1ensurd,"For momentum 3.3 × 10⁻²⁴ kg m/s, find the matter wavelength using h = 6.6 × 10⁻³⁴ J s."
+Physics,Elementary modern physics,local evidence,calculated,practice,q11i86w0-svfpmm,A doubly negative ion contains 18 electrons and 16 neutrons. What is its mass number?
 Physics,Elementary modern physics,local evidence,calculated,practice,q14dksvo-11n2c96,A source has a decay constant of 0.231 per hour. Find its half-life using ln 2 = 0.693.
 Physics,Elementary modern physics,local evidence,calculated,practice,q1522ap8-1dhij18,A sample of mass 64 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q152engh-1gk5hh,A sample of mass 160 g has a half-life of 5 h. What mass of parent isotope remains after 10 h?
@@ -8220,8 +8254,10 @@ Physics,Elementary modern physics,local evidence,calculated,practice,q1ftkeie-6v
 Physics,Elementary modern physics,local evidence,calculated,practice,q1fueac5-1k0l03x,A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 8 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1g9z3ci-gehq9o,Light of frequency 3 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s)
 Physics,Elementary modern physics,local evidence,calculated,practice,q1gfp9d6-16synu8,A radioactive sample has a half-life of 2 days. What fraction remains after 10 days?
+Physics,Elementary modern physics,local evidence,calculated,practice,q1gno6as-bbf10e,Two frequencies above threshold give photon energies 4.0 eV and 5.5 eV. The lower one produces a stopping potential of 0.8 V. With the same clean surface what stopping potential in volts is expected for the higher frequency?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1icf2hs-7gyce2,A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1jayp1e-1qziani,Light of frequency 2 × 10¹⁵ Hz falls on a metal of work function 9.9 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s)
+Physics,Elementary modern physics,local evidence,calculated,practice,q1lahdp1-ju0us5,An electron accelerated from rest through 100 V has wavelength λ. In the nonrelativistic model which accelerating voltage in volts gives wavelength λ/3?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1m0997r-zzx7ah,A radioactive sample has a half-life of 5 days. What fraction remains after 20 days?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1moitkf-1u4rdmv,A sample of mass 32 g has a half-life of 5 h. What mass of parent isotope remains after 20 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1npbts-1opxhry,Light of frequency 3 × 10¹⁵ Hz falls on a metal of work function 6.6 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s)
@@ -8230,12 +8266,15 @@ Physics,Elementary modern physics,local evidence,calculated,practice,q1php6zc-1h
 Physics,Elementary modern physics,local evidence,calculated,practice,q1pv5yjc-ghm4l0,Light of frequency 1.0 × 10¹⁵ Hz falls on a metal of work function 3.3 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s)
 Physics,Elementary modern physics,local evidence,calculated,practice,q1rtw3k9-1drjvdr,A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1skkjwe-1cvvmny,A sample of mass 64 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?
+Physics,Elementary modern physics,local evidence,calculated,practice,q1sodqhq-rhnd5s,"A three-level atom has energies −10, −6 and −1 eV. A photon raises it from the lowest to the highest level. It then returns via the middle level. What is the energy in eV of the less energetic emitted photon?"
 Physics,Elementary modern physics,local evidence,calculated,practice,q1syd9mk-1n3ah72,"An ion has mass number 23, proton number 11 and ten electrons. What are its neutron count and charge?"
+Physics,Elementary modern physics,local evidence,calculated,practice,q1twjvb4-18lu37g,A particle of mass 2 × 10⁻²⁶ kg is localised with position uncertainty 5 × 10⁻¹⁰ m. Use h/(4π) = 5 × 10⁻³⁵ J s. Find the lower bound on its velocity uncertainty in m/s.
 Physics,Elementary modern physics,local evidence,calculated,practice,q1u4fp0m-1h4kmes,A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1u5wy78-ca8qdw,A radioactive sample has a half-life of 2 days. What fraction remains after 8 days?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1upln7i-165a1ig,A sample of mass 80 g has a half-life of 5 h. What mass of parent isotope remains after 20 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1w3h7un-148c8sh,A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q1x28bex-tcbxer,A sample of mass 32 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?
+Physics,Elementary modern physics,local evidence,calculated,practice,q1x46s5n-mw8g3x,"A source has a half-life of 2 h. Using ln 2 = 0.693, find its decay constant in units of 10⁻⁵ per second. Give two decimal places."
 Physics,Elementary modern physics,local evidence,calculated,practice,q1z01u77-zzm85j,A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,q2jfcul-zg8asl,Light of frequency 1.5 × 10¹⁵ Hz falls on a metal of work function 6.6 × 10⁻¹⁹ J. Find the maximum kinetic energy of the photoelectrons. (h = 6.6 × 10⁻³⁴ J s)
 Physics,Elementary modern physics,local evidence,calculated,practice,q481z9h-1gd84sd,A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?
@@ -8250,6 +8289,7 @@ Physics,Elementary modern physics,local evidence,calculated,practice,qb42dqz-1o4
 Physics,Elementary modern physics,local evidence,calculated,practice,qcsqo8j-19mthw1,A radioactive sample has a half-life of 5 days. What fraction remains after 25 days?
 Physics,Elementary modern physics,local evidence,calculated,practice,qd1tru4-5xipv6,A sample of mass 160 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,qd8a9el-18wzvl9,A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?
+Physics,Elementary modern physics,local evidence,calculated,practice,qdufgt6-k0nctu,"A nucleus of mass number 10 has a mass defect of 0.080 u. Using 1 u equivalent to 930 MeV, what is the binding energy per nucleon in MeV?"
 Physics,Elementary modern physics,local evidence,calculated,practice,qf1xyvl-ur1o1h,A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 40 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,qfph4xe-qn3s3e,A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,qfsu3jb-e2nf5p,A sample of mass 160 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?
@@ -8258,6 +8298,7 @@ Physics,Elementary modern physics,local evidence,calculated,practice,qhfenkc-1p8
 Physics,Elementary modern physics,local evidence,calculated,practice,qhp6li4-1lx79is,A sample of mass 32 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?
 Physics,Elementary modern physics,local evidence,calculated,practice,qi0era8-1y4lauu,A radioactive sample has a half-life of 6 days. What fraction remains after 30 days?
 Physics,Elementary modern physics,local evidence,calculated,practice,qi2j26v-1epbagd,A radioactive sample has a half-life of 4 days. What fraction remains after 16 days?
+Physics,Elementary modern physics,local evidence,calculated,practice,qiboeqh-6g2665,A nucleus with atomic number 92 and mass number 238 emits two alpha particles and then one beta-minus particle. Find the final atomic number.
 Physics,Elementary modern physics,local evidence,calculated,practice,ql48qis-do5tse,A radioactive sample has a half-life of 3 days. What fraction remains after 12 days?
 Physics,Elementary modern physics,local evidence,calculated,practice,qlfph1-1yca5nz,An atom drops from −1.5 eV to −5.5 eV. What happens?
 Physics,Elementary modern physics,local evidence,calculated,practice,qmv842f-1n036pr,"A photon has frequency 6×10¹⁴ Hz. Taking h=6.6×10⁻³⁴ J s, its energy is ___."
@@ -8427,6 +8468,7 @@ Physics,Equilibrium of forces,local evidence,calculated,practice,q1ae6vin-6q2tb7
 Physics,Equilibrium of forces,local evidence,calculated,practice,q1chyud9-1t57su9,Find the moment of a 11 N force about a point 4.5 m from its line of action.
 Physics,Equilibrium of forces,local evidence,calculated,practice,q1dq4qzz-eekprt,A uniform metre rule is pivoted at the 50 cm mark. A 20 N weight is at a distance of 20 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?
 Physics,Equilibrium of forces,local evidence,calculated,practice,q1e4vulf-1f7davd,A uniform metre rule is pivoted at the 50 cm mark. A 15 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?
+Physics,Equilibrium of forces,local evidence,calculated,practice,q1fmoo8-6fmt74,Two forces of 3 N east and 3 N north act at a point. What is the three-figure bearing in degrees of their equilibrant?
 Physics,Equilibrium of forces,local evidence,calculated,practice,q1h4cmi7-il2gyj,Find the moment of a 6 N force about a point 3.5 m from its line of action.
 Physics,Equilibrium of forces,local evidence,calculated,practice,q1hpe4il-jrvn13,"A couple consists of two forces of 10 N, 0.2 m apart. Find the moment of the couple."
 Physics,Equilibrium of forces,local evidence,calculated,practice,q1hx4fps-1ebhojy,A ring experiences pulls of 6 N east and 8 N north. Which force will balance them?
@@ -8450,6 +8492,7 @@ Physics,Equilibrium of forces,local evidence,calculated,practice,q4ao0s9-oootkl,
 Physics,Equilibrium of forces,local evidence,calculated,practice,q522455-1a2sytf,A uniform metre rule is pivoted at the 50 cm mark. A 10 N weight is at a distance of 50 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?
 Physics,Equilibrium of forces,local evidence,calculated,practice,q6fctht-14fplf7,A 40 N load is placed 40 cm from the pivot of a light lever. At what distance on the other side must a 10 N effort act to balance it?
 Physics,Equilibrium of forces,local evidence,calculated,practice,q7ikpiq-1vyzgx4,Find the moment of a 12 N force about a point 2.5 m from its line of action.
+Physics,Equilibrium of forces,local evidence,calculated,practice,qbnqfvl-16iuf6j,A pair of equal and opposite 12 N forces forms a couple of moment 3.6 N m. What is the perpendicular separation of the force lines in cm?
 Physics,Equilibrium of forces,local evidence,calculated,practice,qcp91jt-1fqpfj3,A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 30 cm from the pivot on one side. What weight placed 25 cm on the other side balances it?
 Physics,Equilibrium of forces,local evidence,calculated,practice,qdd8kni-1t8k1w8,Find the moment of a 6 N force about a point 4 m from its line of action.
 Physics,Equilibrium of forces,local evidence,calculated,practice,qdti497-faajcj,"A couple consists of two forces of 20 N, 0.5 m apart. Find the moment of the couple."
@@ -8774,9 +8817,11 @@ Physics,Friction,local evidence,calculated,practice,q14gewi8-1yoakkg,The normal 
 Physics,Friction,local evidence,calculated,practice,q14hkics-1fqtkq,A force of 44 N acts horizontally and just moves a 11 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
 Physics,Friction,local evidence,calculated,practice,q15dh96f-5xpe3,A 18 kg block rests on a rough horizontal surface with coefficient of limiting friction 0.2. Find the limiting friction. (g = 10 m/s²)
 Physics,Friction,local evidence,calculated,practice,q15rnfq0-vq7uy,A force of 16 N acts horizontally and just moves a 8 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
+Physics,Friction,local evidence,calculated,practice,q16bswam-vrvgiu,"In creeping flow the terminal speed of a sphere is 4 mm/s. A second sphere has twice its radius and the same density contrast with its liquid, but the liquid viscosity is four times as large. What is the new speed in mm/s?"
 Physics,Friction,local evidence,calculated,practice,q16sob24-16dm6d8,A force of 50 N acts horizontally and just moves a 10 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
 Physics,Friction,local evidence,calculated,practice,q16vehy7-1cby7f1,The normal reaction on a body is 42 N and μ = 0.3. The limiting friction is ___.
 Physics,Friction,local evidence,calculated,practice,q19nh7r2-1anj1os,A 9 kg block rests on a rough horizontal surface with coefficient of limiting friction 0.5. Find the limiting friction. (g = 10 m/s²)
+Physics,Friction,local evidence,calculated,practice,q1agn636-rh4nhu,A falling sphere has weight 0.30 N and buoyancy 0.06 N. Viscous drag is proportional to speed. What is the net downward force in newtons when the sphere reaches half its terminal speed?
 Physics,Friction,local evidence,calculated,practice,q1ccr28q-1q5hqsk,A force of 40 N acts horizontally and just moves a 8 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
 Physics,Friction,local evidence,calculated,practice,q1dq203b-jrtfe1,"A body on a rough inclined plane is just about to slide when the plane makes an angle θ with the horizontal. If μ = 0.25, then tan θ = ___."
 Physics,Friction,local evidence,calculated,practice,q1dxpf2p-jqdc7l,A 5 kg body rests on a rough horizontal surface. The limiting friction is 20 N. Find the coefficient of limiting friction. (g = 10 m/s²)
@@ -9658,6 +9703,7 @@ Physics,Liquids at rest,local evidence,calculated,practice,q193aq5v-d81x2x,A bod
 Physics,Liquids at rest,local evidence,calculated,practice,q196387v-pkrmmv,A body weighs 19 N in air and 16 N when completely immersed in water. Find the upthrust.
 Physics,Liquids at rest,local evidence,calculated,practice,q1bjsif5-1odvkgr,A body of mass 800 g and volume 400 cm³ has a density of ___ g/cm³.
 Physics,Liquids at rest,local evidence,calculated,practice,q1bl2tmc-wdswjo,A body weighs 9 N in air and 1 N when completely immersed in water. Find the upthrust.
+Physics,Liquids at rest,local evidence,calculated,practice,q1bt0u25-egnwr5,A hydrometer of mass 60 g floats first in water of density 1 g/cm³ and then in brine of density 1.2 g/cm³. Its uniform stem has area 2 cm² and crosses both liquid surfaces. How many cm does it rise relative to the liquid surface?
 Physics,Liquids at rest,local evidence,calculated,practice,q1bykp29-wgqihx,"A substance has a density of 2,700 kg/m³. Its relative density is ___. (water = 1,000 kg/m³)"
 Physics,Liquids at rest,local evidence,calculated,practice,q1caq7ow-aymgd8,A block of density 400 kg/m³ floats in water of density 1000 kg/m³. What fraction of its volume is submerged?
 Physics,Liquids at rest,local evidence,calculated,practice,q1eqp8x1-ax80xr,A body weighs 5 N in air and 1 N when completely immersed in water. Find the upthrust.
@@ -10461,6 +10507,7 @@ Physics,Pressure,local evidence,calculated,practice,qey4shl-18354et,The pressure
 Physics,Pressure,local evidence,calculated,practice,qfsyuax-b32j9b,Find the pressure due to a column of liquid of density 800 kg/m³ and depth 2 m. (g = 10 m/s²)
 Physics,Pressure,local evidence,calculated,practice,qhboveo-1bfmi4,"The atmospheric pressure is 1.0 × 10⁵ Pa. Find the total pressure at a depth of 2 m in water. (ρ = 1000 kg/m³, g = 10 m/s²)"
 Physics,Pressure,local evidence,calculated,practice,qhf1bgh-1uvi1f3,"Water stands 12 cm lower in the gas limb of an open U-tube than in the atmospheric limb. At 100 kPa atmospheric pressure, what is the gas pressure? Take water density as 1000 kg/m³ and g = 10 m/s²."
+Physics,Pressure,local evidence,calculated,practice,qhinxzw-49xxpm,"At a base station pressure is 990 hPa. A calibration table gives a fall of 1 hPa for each 8 m climbed down to 950 hPa, then 10 m per hPa above that height. A summit reads 930 hPa. How high in metres is it above the base?"
 Physics,Pressure,local evidence,calculated,practice,qmn1cbn-1cbov23,"In a hydraulic press, a force of 20 N acts on a piston of area 5 cm². The output piston has an area of 100 cm². Find the output force."
 Physics,Pressure,local evidence,calculated,practice,qogrtkv-18a5mll,A force of 100 N acts on an area of 0.1 m². Find the pressure.
 Physics,Pressure,local evidence,calculated,practice,qotw3nk-1m2c63e,Find the pressure due to a column of liquid of density 1000 kg/m³ and depth 50 m. (g = 10 m/s²)
@@ -11132,6 +11179,7 @@ Physics,Scalars and vectors,local evidence,calculated,practice,q1s0jadd-14otzhx,
 Physics,Scalars and vectors,local evidence,calculated,practice,q1sl72hw-89024e,Two forces of 22 N and 21 N act in opposite directions along the same line. The magnitude of the resultant is ___.
 Physics,Scalars and vectors,local evidence,calculated,practice,q1tjf48x-1lzd8wl,A force of 50 N acts at 30° to the horizontal. Find its horizontal component.
 Physics,Scalars and vectors,local evidence,calculated,practice,q1uznwle-wd05c6,Two forces of 5 N and 12 N act at right angles to each other. Find the magnitude of their resultant.
+Physics,Scalars and vectors,local evidence,calculated,practice,q1vrdo73-x7ipbf,On a force diagram 1 cm represents 15 N. Two perpendicular arrows measure 3 cm and 4 cm. How long in mm should the arrow for the equilibrant be?
 Physics,Scalars and vectors,local evidence,calculated,practice,q1xwhveq-fs7ano,A force of 10 N acts at 60° to the horizontal. Find its horizontal component.
 Physics,Scalars and vectors,local evidence,calculated,practice,q1yjy2u2-4zitlq,Two trains approach each other on parallel tracks at 45 m/s and 27 m/s. Their relative speed is ___.
 Physics,Scalars and vectors,local evidence,calculated,practice,q1yzh7rj-1vuyjsb,"A boat moves at 8 m/s relative to the water, perpendicular to the banks of a river whose current flows at 15 m/s. Find the resultant speed of the boat relative to the bank."
@@ -11152,6 +11200,7 @@ Physics,Scalars and vectors,local evidence,calculated,practice,qhrofqs-1f6ox96,A
 Physics,Scalars and vectors,local evidence,calculated,practice,qi6d20f-tdeeah,A force of 20 N acts at 60° to the horizontal. Find its horizontal component.
 Physics,Scalars and vectors,local evidence,calculated,practice,qilm7tm-1meef5w,Two trains approach each other on parallel tracks at 44 m/s and 47 m/s. Their relative speed is ___.
 Physics,Scalars and vectors,local evidence,calculated,practice,qjl92jo-yo4w7o,A force of 40 N acts at 60° to the horizontal. Find its horizontal component.
+Physics,Scalars and vectors,local evidence,calculated,practice,qklxs3m-13vzrza,"A canoe moves 12 km east, 8 km south and then 6 km west. A rescue boat takes a straight route from the starting point to meet it. How many kilometres shorter is the rescue route?"
 Physics,Scalars and vectors,local evidence,calculated,practice,qlp20b7-yqwoct,Two forces of 12 N east and 5 N west act on an object. The resultant is ___.
 Physics,Scalars and vectors,local evidence,calculated,practice,qn5u4z7-1rkmdqx,A force of 50 N acts at 60° to the horizontal. Find its horizontal component.
 Physics,Scalars and vectors,local evidence,calculated,practice,qnruvvd-3z8089,Two forces of 6 N and 8 N act at right angles to each other. Find the magnitude of their resultant.
@@ -11272,6 +11321,7 @@ Physics,Simple a.c. circuits,local evidence,calculated,practice,q1rbqgt0-yiausw,
 Physics,Simple a.c. circuits,local evidence,calculated,practice,q1s2e2d0-1tnk32a,"An a.c. circuit has V(rms) = 110 V, I(rms) = 4 A and power factor 0.6. Find the average power."
 Physics,Simple a.c. circuits,local evidence,calculated,practice,q1tf03fw-1f0edqe,"An a.c. circuit has V(rms) = 240 V, I(rms) = 4 A and power factor 1. Find the average power."
 Physics,Simple a.c. circuits,local evidence,calculated,practice,q1wvevry-1geiu94,"An a.c. circuit has V(rms) = 220 V, I(rms) = 4 A and power factor 0.5. Find the average power."
+Physics,Simple a.c. circuits,local evidence,calculated,practice,q1xw3b0j-1aodms1,"Using the passive sign convention, voltage stays at +12 V while current is +3 A for 2 ms and −1 A for the next 4 ms. What net energy in mJ is absorbed?"
 Physics,Simple a.c. circuits,local evidence,calculated,practice,q2xrqkr-11k13qj,The r.m.s. value of a sinusoidal alternating current is 20 A. Its peak value is ___.
 Physics,Simple a.c. circuits,local evidence,calculated,practice,q3q4kdg-ijuk2u,"An a.c. circuit has V(rms) = 220 V, I(rms) = 4 A and power factor 0.8. Find the average power."
 Physics,Simple a.c. circuits,local evidence,calculated,practice,q4m2apw-ybp1im,The r.m.s. value of a sinusoidal alternating current is 5 A. Its peak value is ___.
@@ -11283,6 +11333,7 @@ Physics,Simple a.c. circuits,local evidence,calculated,practice,qc3a7gp-egneox,"
 Physics,Simple a.c. circuits,local evidence,calculated,practice,qf73m65-yhfduz,An r.m.s. voltage of 100 V is applied across a 10 Ω resistor. Find the r.m.s. current.
 Physics,Simple a.c. circuits,local evidence,calculated,practice,qgtz9vs-1iw9fja,The rms supply voltage across a series RLC circuit is 50 V. The resistor and inductor drops are 30 V and 55 V respectively. The circuit is net inductive. Find the capacitor drop in V.
 Physics,Simple a.c. circuits,local evidence,calculated,practice,qhjzst1-tu6pf,"Find the inductive reactance of a 0.1 H inductor at 100 Hz, in terms of π."
+Physics,Simple a.c. circuits,local evidence,calculated,practice,qk701j8-1fx0c1c,"A series circuit has resistance 8 Ω and impedance magnitude 10 Ω. Current leads the applied voltage. If the inductive reactance is 11 Ω, find the capacitive reactance in ohms."
 Physics,Simple a.c. circuits,local evidence,calculated,practice,qkza4ki-10hm8o,An r.m.s. voltage of 240 V is applied across a 50 Ω resistor. Find the r.m.s. current.
 Physics,Simple a.c. circuits,local evidence,calculated,practice,qlizfhf-1ftpqof,The r.m.s. value of a sinusoidal alternating voltage is 240 V. Its peak value is ___.
 Physics,Simple a.c. circuits,local evidence,calculated,practice,qnt7cbm-13vl7si,A resistor of 6 Ω is in series with a net reactance of 8 Ω. Find the impedance.
@@ -11545,6 +11596,8 @@ Physics,Structure of matter and kinetic theory,local evidence,calculated,practic
 Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,q6a0ggy-hq6ea6,The absolute temperature of a gas is multiplied by 16. The r.m.s. speed of its molecules is multiplied by ___.
 Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,q7ryh23-p20jqj,"If the volume of a fixed amount of ideal gas is reduced to 1/4 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___."
 Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,qbvjv3x-1k4264t,The absolute temperature of a gas is multiplied by 4. The average kinetic energy of its molecules is multiplied by ___.
+Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,qlhn7ld-18m97zr,"A gas at constant pressure occupies 240 cm³ at 27 °C. It expands to 300 cm³. Using 0 °C = 273 K, find the final temperature in °C."
+Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,qo77ijx-fbk3h5,"A heater transfers 60 W to a solid. Its temperature stays at the melting point from 40 s to 160 s. If the mass is 0.12 kg and losses are negligible, find the specific latent heat in kJ/kg."
 Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,qpw2cnt-1xm3gel,A gas at 27°C occupies 300 cm³ beneath a freely moving piston at constant pressure. What volume is expected at 77°C?
 Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,qt460cl-cipjij,The absolute temperature of a gas is multiplied by 2. The average kinetic energy of its molecules is multiplied by ___.
 Physics,Structure of matter and kinetic theory,local evidence,calculated,practice,qtz4szj-7630ff,"If the volume of a fixed amount of ideal gas is reduced to 1/2 at constant temperature, the number of molecular collisions per second per unit area of wall at equilibrium ___."
@@ -11749,6 +11802,7 @@ Physics,Thermal expansion,local evidence,calculated,lesson,qac1ldh-rb3zar,A bras
 Physics,Thermal expansion,local evidence,calculated,lesson,qagefa3-13bgssp,The cubic expansivity of a solid is about ___ times its linear expansivity.
 Physics,Thermal expansion,local evidence,calculated,lesson,qzvz67s-vzal7c,A 1.5 m rod has linear expansivity 2.0 × 10⁻⁵ K⁻¹. Its temperature rises by 40 K. Find its increase in length.
 Physics,Thermal expansion,local evidence,calculated,practice,q107h7zg-1qruk3s,A 2 m² sheet has linear expansivity 1.5 × 10⁻⁵ K⁻¹. Find its approximate increase in area for a 40 K rise.
+Physics,Thermal expansion,local evidence,calculated,practice,q10981qf-de7m2r,"A vessel of capacity 500 cm³ is full at 20 °C. On heating by 40 K, 8 cm³ of liquid overflows while the vessel capacity increases by 2 cm³. Estimate the real volume expansivity in units of 10⁻⁴ per kelvin."
 Physics,Thermal expansion,local evidence,calculated,practice,q11nnpea-3dmma8,A metal rod of length 10 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.
 Physics,Thermal expansion,local evidence,calculated,practice,q122nm7u-1yro3vu,The area expansivity of a solid is approximately ___ times its linear expansivity.
 Physics,Thermal expansion,local evidence,calculated,practice,q12lttdd-rkk7ll,The linear expansivity of a metal is 2.5 × 10⁻⁵ K⁻¹. Its cubic (volume) expansivity is ___.
@@ -11775,6 +11829,7 @@ Physics,Thermal expansion,local evidence,calculated,practice,q1uomxe2-1gw6rv2,A 
 Physics,Thermal expansion,local evidence,calculated,practice,q1x9su1p-nbbteb,A metal rod 2 m long expands by 1.2 mm when heated through 50 °C. Find its linear expansivity.
 Physics,Thermal expansion,local evidence,calculated,practice,q1y2ysww-1efxmps,The linear expansivity of a metal is 3 × 10⁻⁵ K⁻¹. Its superficial (area) expansivity is ___.
 Physics,Thermal expansion,local evidence,calculated,practice,q1yhrgbf-15orsm9,A steel rail of length 50 m (α = 2 × 10⁻⁵ K⁻¹) is heated through 50 K. Find the expansion in mm.
+Physics,Thermal expansion,local evidence,calculated,practice,q1yiaaqb-1f3d5zd,A thin metal sheet with a circular hole is heated through 50 K. The linear expansivity is 2 × 10⁻⁵ per kelvin. What is the approximate percentage increase in the area of the hole?
 Physics,Thermal expansion,local evidence,calculated,practice,q2jtppp-1bzoqu1,A metal rod of length 5 m has linear expansivity 2.4 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 20 °C.
 Physics,Thermal expansion,local evidence,calculated,practice,q336ars-42zt82,A steel rail of length 50 m (α = 1 × 10⁻⁵ K⁻¹) is heated through 20 K. Find the expansion in mm.
 Physics,Thermal expansion,local evidence,calculated,practice,q3wbf4a-ek21ym,A metal rod of length 1 m has linear expansivity 1 × 10⁻⁵ K⁻¹. Find its increase in length when heated through 100 °C.
@@ -12281,9 +12336,11 @@ Physics,"Work, energy and power",local evidence,calculated,practice,qd9ud1o-rzlj
 Physics,"Work, energy and power",local evidence,calculated,practice,qdfc3rp-ka6s63,Find the kinetic energy of a 9 kg body moving at 2 m/s.
 Physics,"Work, energy and power",local evidence,calculated,practice,qdslsm7-o4ltqt,How long does a 100 W motor take to do 4000 J of work?
 Physics,"Work, energy and power",local evidence,calculated,practice,qe059e5-pvhgsb,A machine receives 100 J of energy and delivers 75 J of useful work. Find its efficiency.
+Physics,"Work, energy and power",local evidence,calculated,practice,qetv26c-1kxgtzo,A motor drawing 500 W raises a 40 kg load through 12 m in 15 s at steady speed. Take g = 10 m/s². What is the energy loss in joules?
 Physics,"Work, energy and power",local evidence,calculated,practice,qfzx5am-15idaj6,A machine does 800 J of work in 10 s. Find its power.
 Physics,"Work, energy and power",local evidence,calculated,practice,qiyhhm1-1qgd76f,How long does a 250 W motor take to do 3500 J of work?
 Physics,"Work, energy and power",local evidence,calculated,practice,qju4o4g-3f7pdy,Find the work done by a force of 55 N moving a body 12 m in the direction of the force.
+Physics,"Work, energy and power",local evidence,calculated,practice,qk0z58r-1qrpjob,"A small turbine receives 0.50 m³ of water per second through a head of 12 m. If 70% of the available power reaches the grid, find the electrical power in kW. Use water density 1000 kg/m³ and g = 10 m/s²."
 Physics,"Work, energy and power",local evidence,calculated,practice,qmb0w02-vod7ew,A machine does 1500 J of work in 25 s. Find its power.
 Physics,"Work, energy and power",local evidence,calculated,practice,qnlmlv9-13m3vd5,A machine does 1900 J of work in 20 s. Find its power.
 Physics,"Work, energy and power",local evidence,calculated,practice,qnt1csb-1jor081,Find the work done by a force of 31 N moving a body 4 m in the direction of the force.

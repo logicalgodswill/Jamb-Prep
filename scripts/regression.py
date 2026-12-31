@@ -142,8 +142,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,415,1855],
-        Physics:[45,633,2912], Chemistry:[30,345,1406]
+        English:[28,244,942], Mathematics:[29,415,1865],
+        Physics:[45,633,2948], Chemistry:[30,345,1417]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -151,7 +151,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1596','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1653','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -382,6 +382,14 @@ def check_browser(browser, url):
         if(!graph || graph.querySelectorAll('path').length<3 || !graph.querySelector('text'))return false;
       }
       document.querySelector('.calc-fab').click();
+      for(const id of examFigures.keys()){
+        const q=examSlots[slotIndex.get(id)];
+        if(!q || !reviewedSlots.has(slotIndex.get(id)))return false;
+        const template=document.createElement('template');
+        template.innerHTML=passageHTML(q);
+        const diagram=template.content.querySelector('svg[role="img"][aria-label]');
+        if(!diagram || !diagram.querySelector('path') || diagram.querySelectorAll('text').length<4)return false;
+      }
       for(const k of ['2','+','3','='])document.querySelector('[data-k="'+k+'"]').click();
       const answer=$('calcResult').textContent;
       document.querySelector('.calc-close').click();

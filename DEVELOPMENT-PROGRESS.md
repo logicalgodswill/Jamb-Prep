@@ -1,6 +1,10 @@
 # JAMB Prep development progress
 
 
+### Phase 4 • instrument readings and applied calculations
+
+Hosted 53016012285 passed for 6c78ed2. Added 57 items (36 Physics, 11 Chemistry and 10 Maths) with candidate tests. Four inline diagrams support circuit, motion, melting and cell measurements offline in questions and answer review. The text also carries the measurements. No image downloads. Local trace, drawing markup checks, source and identity checks, 1,000 papers per pool, offline and 6c78ed2 upgrade passed. Total 7,259 unique IDs, 7,161 reviewed slots and zero pending. Remaining depth triage 182 single, 23 single-pattern, 769 other. All 107 new slots appeared in the reviewed regression sample. Next address the 11 remaining single-item Maths skills.
+
 ### Phase 4 • reviewed examination exposure
 
 Hosted 53015769651 passed for d9b315c. The English usage quota had only three mapped families for six slots and forced one literal question into all 1,000 baseline exams. That category now samples shuffled eligible items. Newly generated exams prefer alternatives to the last successfully completed paper in this tab, preserving intact passages, quotas and topic order. Missing, corrupt or blocked session storage falls back to ordinary random selection. No saved exam, scoring or durable backup schema changed.
