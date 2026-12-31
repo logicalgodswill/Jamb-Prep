@@ -290,9 +290,12 @@ def check_bank(page):
     'Word stress':2, 'Emphatic stress':2,
     'Ordinary, figurative and idiomatic usage':6
   };
-        const checkedTopics=new Set();
+        const checkedTopics=new Set(), exposure=new Map();let lastChecked=new Set();
         for(let n=0;n<1000;n++){
-          const ids=sampleTestIds(true);
+          const ids=sampleTestIds(true,lastChecked);
+          check(ids.every(i=>!lastChecked.has(i)),'consecutive question reuse');
+          for(const i of ids)exposure.set(i,(exposure.get(i)||0)+1);
+          lastChecked=new Set(ids);
           for(const i of ids.slice(60))checkedTopics.add(examSlots[i].subject+'|'+examSlots[i].topic);
           check(![4762,6073,6077].some(i=>ids.includes(i)),'extension in CBT');
           check(ids.length===180 && ids.every(i=>reviewedSlots.has(i)&&!retiredSlots.has(i)),'unchecked item');
@@ -322,6 +325,8 @@ def check_bank(page):
         check(readings.size===readingBlocks.length,'reading variety');
         for(const [t,v] of rotations)check(v.size>1,'fixed category '+t);
         check(checkedPapers.size===1000,'checked rotation');
+        check(Math.max(...exposure.values())<1000,'fixed question');
+        check(examSlots.slice(7072).every((q,i)=>exposure.has(i+7072)),'unreachable Phase 4 question');
       } finally { Math.random=random; questionBank=original; }
       check(sets.size===1000 && gaps.size===3 && texts.size>=8,'rotation '+[sets.size,gaps.size,texts.size]);
     }""")
@@ -446,6 +451,8 @@ def check_browser(browser, url):
     }""")
     p.reload()
     assert p.evaluate('cbtRecord.last400===400')
+    p.evaluate("sessionStorage.setItem(rotationKey,'bad rotation data')")
+    assert p.evaluate('lastPaper().size===0')
     assert p.evaluate('startNewRun();run.endAt=Date.now()-1000;tick();cbtRecord.last400===0 && !savedRun()')
     assert p.evaluate('''() => {
       startNewRun();
@@ -457,6 +464,7 @@ def check_browser(browser, url):
       submitTest(false);
       return cbtRecord.last400===200 && cbtRecord.last===90 && cbtRecord.best400===400;
     }''')
+    assert p.evaluate('lastPaper().size===180 && run.ids.every(i=>lastPaper().has(i))')
     with p.expect_download() as event:
         p.evaluate('downloadBackup()')
     backup = event.value.path().read_bytes()

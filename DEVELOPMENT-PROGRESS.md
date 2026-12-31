@@ -1,6 +1,14 @@
 # JAMB Prep development progress
 
 
+### Phase 4 • reviewed examination exposure
+
+Hosted 53015769651 passed for d9b315c. The English usage quota had only three mapped families for six slots and forced one literal question into all 1,000 baseline exams. That category now samples shuffled eligible items. Newly generated exams prefer alternatives to the last successfully completed paper in this tab, preserving intact passages, quotas and topic order. Missing, corrupt or blocked session storage falls back to ordinary random selection. No saved exam, scoring or durable backup schema changed.
+
+Seed 404, 1,000 reviewed papers per mode. Reproduce via python scripts/cbt_depth.py with and without --fresh-tabs. With rotation there were zero shared IDs and zero reused passages across 999 adjacent pairs. All 974 linked skills appeared somewhere across the sample, not in each paper. Independent fresh tabs averaged 10.02 repeated English, 2.04 Maths, 1.87 Physics and 2.66 Chemistry IDs, with 428 repeated passage blocks across 999 pairs. Rotation only addresses immediate repetition. The most frequent item still appeared 377 times in the rotating run.
+
+Among 180,000 rotating draws, 38,003 were labelled application, 75,836 foundation, 44,407 procedure and 21,754 unknown. These are editorial categories, not calibrated difficulty or expected UTME marks. 350/400 requires a mean subject score of 87.5%. The mocks cannot certify this performance. English interpretation needs a larger pool, and multi-step Maths and Chemistry applications need continued expansion. Pattern counts ignore choices and may overstate repetition in cloze and vocabulary. Local browser regression, upgrades from d9b315c, source and storage tests passed. Next broaden experimental and circuit contexts among the 239 remaining single-item skills.
+
 ## Phase 4 • quantitative transfer
 
 Baseline 4b2a7ad matched GitHub. Added 50 practice and mock applications across 49 skills previously represented once (23 Physics, 15 Chemistry, 12 Mathematics). All four options are checked by substitution or independent numerical constraints in depth_checks.py, with stored fingerprints and reversed-order checks. This is mathematical evidence, not outside moderation. The first 7,072 slot identities and choices are frozen in regression.py. No new network dependency.

@@ -1163,13 +1163,33 @@ for (const id of eligibleIds) {
   }
 }
 
-function sampleEnglishIds(checked=false) {
+// Rotation is a preference for new papers only. Keep the last completed
+// paper in this tab, outside durable progress and active exam recovery.
+const rotationKey='jamb350:last-paper:'+location.pathname;
+function lastPaper(){
+  try {
+    const ids=JSON.parse(sessionStorage.getItem(rotationKey));
+    if(Array.isArray(ids)&&ids.length===180&&ids.every(id=>slotIndex.has(id))){
+      const slots=new Set(ids.map(id=>slotIndex.get(id)));
+      if(slots.size===180)return slots;
+    }
+  } catch {}
+  return new Set();
+}
+function freshQueue(topic,pool,previous){
+  if(!previous.size)return skillQueue(topic,pool);
+  const fresh=[],used=[];
+  for(const i of pool)(previous.has(i)?used:fresh).push(i);
+  return (fresh.length?skillQueue(topic,fresh):[]).concat(shuffle(used));
+}
+function sampleEnglishIds(checked=false,previous=new Set()) {
   const ids = [];
   for (const size of [5,10]) {
     const blocks = (checked?readingBlocks:[...englishGroups.values()]).filter(block =>
       block.length === size && block.every(i => (examSlots[i].topic === 'Cloze test') === (size === 10)));
     if (!blocks.length) return [];
-    ids.push(...shuffle(blocks)[0]);
+    const fresh=blocks.filter(group=>group.every(i=>!previous.has(i)));
+    ids.push(...shuffle(fresh.length?fresh:blocks)[0]);
   }
   // Main's adapted blueprint replaces the ten external novel slots with
   // six idiom/usage questions and four additional interpretation questions.
@@ -1192,22 +1212,22 @@ function sampleEnglishIds(checked=false) {
         [5544,5545,5549].includes(i) || examSlots[i].skill?.startsWith('E02-O01.'));
     }
     if (pool.length < count) return [];
-    ids.push(...skillQueue(topic,pool).slice(0,count));
+    ids.push(...freshQueue(topic,pool,previous).slice(0,count));
   }
   return ids;
 }
 
-function sampleTestIds(checked=false){const ids=sampleEnglishIds(checked);
+function sampleTestIds(checked=false,previous=new Set()){const ids=sampleEnglishIds(checked,previous);
   ['Mathematics','Physics','Chemistry'].forEach(s=>{const by=scienceTopics[s];
     const queues=shuffle(Object.keys(by)).map(t=>{
       const pool=checked?by[t].filter(i=>reviewedSlots.has(i)):by[t];
-      return pool.length?skillQueue(t,pool):[];
+      return pool.length?freshQueue(t,pool,previous):[];
     }).filter(q=>q.length),chosen=[];let guard=0;
     while(chosen.length<40&&guard++<200){for(const qu of queues){if(chosen.length>=40)break;if(qu.length)chosen.push(qu.shift());}}
     ids.push(...chosen);});
   return ids;}
 function startNewRun(){
- const ids=sampleTestIds($('cbtPool').value==='checked');
+ const ids=sampleTestIds($('cbtPool').value==='checked',lastPaper());
  const counts={};ids.forEach(i=>{const q=examSlots[i];if(q)counts[q.subject]=(counts[q.subject]||0)+1;});
  if(ids.length!==180||counts.English!==60||counts.Mathematics!==40||counts.Physics!==40||counts.Chemistry!==40||new Set(ids).size!==180||new Set(ids.map(i=>examSlots[i]?.id)).size!==180){
   alert('The question bank could not produce a complete 180-question paper. Please update the app online and try again.');return;
@@ -1251,6 +1271,7 @@ function submitTest(auto){if(finished||!run)return;clearInterval(clock);clock=nu
     $('retrySave').onclick=()=>submitTest(auto);
     return;
   }
+  try {sessionStorage.setItem(rotationKey,JSON.stringify(run.ids.map(i=>examSlots[i].id)));} catch {}
   finished=true;
   const result=SUBJECTS.map((s,i)=>`<div class="progress-subject"><span>${s==='English'?'Use of English':s}</span><b>${scores[i]}/100 <small>(${per[s].right}/${per[s].total})</small></b></div>`).join('');
   run.summary={html:`<div class="lesson-meta">${auto?'TIME EXPIRED':'TEST SUBMITTED'}</div><h3>UTME-style score: ${total}/400</h3><p class="muted">${raw}/${run.order.length} correct · ${run.picks.filter(x=>x===null).length} unanswered. Each subject is converted to 100 and added up. This is an estimate for practice: JAMB’s official scaling can differ.</p><div class="bar"><div style="width:${total/4}%"></div></div>${result}`};
@@ -1662,6 +1683,9 @@ function skillQueue(topic,indices){
       }
       return unique.concat(extras);
     }
+    // Six usage slots span only three skills. Guaranteeing all three
+    // previously forced the sole literal-context question into every paper.
+    if(topic==='Ordinary, figurative and idiomatic usage')return shuffled;
     const map=examSkillIndex.get(topic);
     if(!map)return shuffled;
     const seen=new Set(),first=[],repeat=[];
