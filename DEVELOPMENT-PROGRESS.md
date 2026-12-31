@@ -1,6 +1,12 @@
 # JAMB Prep development progress
 
 
+### Motion and bonding depth follow-up
+
+Hosted 53013221099 passed for 180d4d4. Other centripetal magnitude drills and single-ion exercises do not assess frame choice or charge-to-formula reasoning, so no additional skills were credited. Added a turntable slip threshold example and an electron-transfer model with inline accessible diagrams for P04-O19.2 and C04-O14.1. No new assessment claims. Offline mobile regression checks both graphics and label fit. Local source, trace, integrity, identity, two sets of 1,000 papers, storage, offline and 180d4d4 upgrade checks passed.
+
+QUESTION-INTEGRITY.csv now distinguishes local ledger evidence from the limited arithmetic screen. Its 8,702 occurrences include lesson and practice copies. Use verification.csv for distinct counts. The 2,573 template, 966 short explanation and 102 similar stem/key flags remain visible across 3,088 identities. Next develop and independently moderate transfer questions for static friction at incipient slip and charge neutrality with unequal valencies. Confirm the 2027 source before freezing the release scope.
+
 ### Quantitative checks and physical-device preparation
 
 Hosted 53012949660 passed for fe67178. An additional 65 second-pass records now also have executable numerical solutions. The local trace passed, accepting all reversed orders and rejecting 195 wrong-key substitutions and 65 duplicate distractors on these records. They remain counted once under desk review. No runtime changes since fe67178. ANDROID-TEST.md describes isolated USB testing, no publication. Physical results are outstanding.

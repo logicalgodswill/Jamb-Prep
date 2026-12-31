@@ -349,12 +349,24 @@ def check_browser(browser, url):
     p.goto(url)
     assert p.evaluate("async paths => (await Promise.all(paths.map(async x=>(await fetch('./'+x)).ok))).every(Boolean)",assets)
     p.wait_for_function("document.querySelector('#networkStatus').dataset.ready==='true'")
+    p.click("[data-tab=learn]")
     assert p.evaluate('''() => {
       for(const s of SUBJECTS){
         openCourse(s,6);
         showLessonQuestion(0);
         document.querySelector('[data-answer]').click();
         if(!$('lessonFeedback').textContent)return false;
+      }
+      for(const [subject,start,label] of [['Chemistry','Chemical bonding and shapes','Three metal atoms'],['Physics','Motion','Top view. A coin']]){
+        const course=expandedCourses[subject].find(c=>c.topic?.startsWith(start));
+        openCourse(subject,lessonIndex(subject,course.topic));
+        const graphic=$('learningPanel').querySelector('svg[aria-label^="'+label+'"]');
+        if(!graphic || !graphic.getBoundingClientRect().width ||
+            graphic.getBoundingClientRect().width>graphic.parentElement.clientWidth+1)return false;
+        for(const line of graphic.querySelectorAll('text')){
+          const box=line.getBBox();
+          if(box.x<0 || box.x+box.width>graphic.viewBox.baseVal.width)return false;
+        }
       }
       for(const [subject,topic] of [['Mathematics','Euclidean geometry and construction'],['Mathematics','Mensuration'],['Mathematics','Coordinate geometry'],['Mathematics','Trigonometry'],['Physics','Motion'],['Physics','Equilibrium of forces'],['Physics','Current electricity'],['Physics','Simple a.c. circuits'],
           ['Chemistry','Organic compounds: nomenclature and hydrocarbons'],['Chemistry','Acids, bases and salts'],['Chemistry','Solubility, solutions and colloids'],['Chemistry','Energy changes'],['Chemistry','Chemical combination and the mole']]){
