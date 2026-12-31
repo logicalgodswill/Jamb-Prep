@@ -94,7 +94,13 @@ def validate(data, pool, read, digest):
     applied=set()
     passes=read('second-pass.csv')
     second={r['ID']:r for r in passes}
-    assert len(second)==len(passes) and second.keys()<=reviews.keys()
+    assert len(second)==len(passes)
+    for r in read('direct-desk.csv'):
+        k=r['ID']
+        assert k in second and k not in reviews
+        q=slots[positions[k]]
+        reviews[k]=dict(r,Subject=q['subject'],Topic=q['topic'],Method='desk',Expected=q['o'][q['a']])
+    assert second.keys()<=reviews.keys()
     for r in read('application-links.csv'):
         pos=int(r['Slot'])
         q=slots[pos]
@@ -113,7 +119,7 @@ def validate(data, pool, read, digest):
             continue
         if i in second:
             entry=second[i]
-            assert pos is not None and pos>=6448 and r["Method"]=="desk",i
+            assert pos is not None and pos>=6441 and r["Method"]=="desk",i
             assert entry["Skill"]==r["Skill"] and entry["Selection"]=="ABCD"[q["a"]],i
             assert entry["Reasoning"].strip() and len(set(q["o"]))==4,i
             continue
@@ -137,5 +143,5 @@ def validate(data, pool, read, digest):
                     r=reviews[q['id']]
                     assert r['Skill']==skill and r['Method']!='authored'
     assert all(slots[pos]['id'] in reviewed for pos in applied)
-    assert second.keys()<=reviewed
+    assert second.keys()<=reviewed|{slots[i]["id"] for i in data["checkedIndices"]}
     return reviews,accepted,reviewed

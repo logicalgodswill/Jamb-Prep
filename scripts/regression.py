@@ -162,13 +162,13 @@ def check_bank(page):
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
       check([...reviewedSlots].every(i=>!retiredSlots.has(i)&&![4762,6073,6077].includes(i)),'ineligible reviewed slot');
-      check(readingBlocks.length===10 && readingBlocks.flat().length===60,'complete reviewed blocks');
+      check(readingBlocks.length===13 && readingBlocks.flat().length===80,'complete reviewed blocks');
       document.getElementById('extendedReading').click();
       const longSet=extendedRound();
       check(longSet.length===20 && new Set(longSet.map(q=>q.p)).size===3,'three reading texts');
       for(let i=0;i<20;i++){
         const q=longSet[i], words=q.p.split(' ').length;
-        check(q===practiceItems[i] && !reviewedSlots.has(slotIndex.get(q.id)),'provisional reading order');
+        check(q===practiceItems[i] && reviewedSlots.has(slotIndex.get(q.id)),'reviewed reading order');
         check(words>=180 && words<=220 && q.p===longSet[i<5?0:i<10?5:10].p,'reading length and grouping');
         if(i>=10)check(document.querySelector('#practiceArea mark')?.textContent==='['+(i-9)+']','gap focus');
         practiceIndex++;drawPractice();

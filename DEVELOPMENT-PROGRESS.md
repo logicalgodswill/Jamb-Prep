@@ -1,6 +1,11 @@
 # JAMB Prep development progress
 
 
+### Reviewed representation across the working syllabus
+
+Hosted audit 53012021888 passed for d24d871. Checked 70 more questions in a separate solution pass including the remaining priority records, all three extended English passages and the complete cloze. Fixed two position-dependent explanations. The new passage groups stay intact, bringing the reviewed selection to 13 blocks and 80 passage items. The reviewed pool has 6,781 slots. Across the three batches all 192 priority records received a second review. Every one of 974 skills has a reviewed link across 594 source rows including the two repeated gravitation rows. This measures presence only. It does not establish adequate question variety, external certification or 2027 applicability.
+Local identities, integrity, trace, 2,000 seeded selections, offline startup, saved progress and upgrades from d24d871 passed. Next review 273 remaining provisional items by subject and measure conceptual depth separately.
+
 ### Science concepts and choice preservation
 
 Hosted 51745148146 passed for d6dbcab. Added 83 desk reviews, reaching 6,711 reviewed slots, 935/974 skills and 560/594 fully represented source rows (31 partial and three absent). 343 author-only records remain. Replaced equivalent coal terms and peat with distinct coal ranks preserving choice ranks and historical question ID. Corrected the covalent C–H description and removed a shuffled option position from a pulsating DC explanation. All 83 blind keys matched. Local trace, identity, integrity, offline, 2,000 exam selections and d6dbcab upgrade passed. Next review outstanding direct mappings and grouped passages.

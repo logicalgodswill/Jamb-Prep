@@ -131,10 +131,10 @@ desk=review(pool,digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
 extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
-assert len(extended)==20 and not extended.keys() & reviewed
+assert len(extended)==20 and extended.keys()<=reviews.keys()
 assert all(q['skill'] in {r['ID'] for r in read('subskills.csv')} for q in extended.values())
 write('extended-reading.csv','ID|Skill|Source|Passage words|Key|Fingerprint|Review',
-      [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'author only'] for i,q in extended.items()])
+      [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'English desk review'] for i,q in extended.items()])
 ledger=[]
 for id,q in pool.items():
     a=q['a']
@@ -171,7 +171,7 @@ for id,q in pool.items():
         rec=reviews[id]
         detail=rec['Skill']
         status={'desk':('English' if q['subject']=='English' else q['subject'].lower())+' desk review','calculated':'calculated','authored':'new, author checked'}[rec['Method']]
-    if id in extended:status,detail='new, author checked',extended[id]['skill']
+    if id in extended:status,detail='English desk review',extended[id]['skill']
     if id in reviewed:assert status not in ('pending','new, author checked') and id in bank,id
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644
@@ -300,3 +300,8 @@ for row in read('objectives.csv'):
 write('reviewed-objectives.csv','Objective|Subject|Page|Evidence parent|Mapped skills|Skills in reviewed pool|Reviewed skill representation|Skills without reviewed pool links',depth)
 print('Reviewed pool',len(checked),'slots,',sum(bool(x[3]) for x in breakdown),'of',len(skills),'skills')
 print('Objective representation',collections.Counter(r[6] for r in depth))
+# A group may be eligible only as a whole. No credited skill may disappear
+# silently when the selection rules or mapped records change.
+assert extended.keys() <= checked
+assert len(breakdown)>=974 and all(row[3] for row in breakdown)
+assert len(depth)>=594 and all(row[4] and row[6]=='all' for row in depth)
