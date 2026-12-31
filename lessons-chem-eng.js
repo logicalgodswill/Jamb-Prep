@@ -466,3 +466,167 @@ LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.
 
 // C16-O24.1
 LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose alloys by composition and use", "Brass is Cu–Zn for fittings and traditional bronze is Cu–Sn for bearings. Steel contains Fe and C. Stainless grades include chromium for corrosion resistance. Type metal traditionally contains Pb, Sb and Sn for printing. Duralumin uses Al with Cu, Mg and Mn for light structures. Traditional soft solder uses Sn and Pb. Modern lead-free grades differ. <details><summary>Which magnetic alloy fits a transformer core and which fits a permanent magnet?</summary>Nickel–iron permalloy is magnetically soft. Alnico contains Al, Ni and Co with iron and retains magnetisation.</details>"]);
+
+// C17-O01.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Build a homologous series", "Methane CH₄, ethane C₂H₆ and propane C₃H₈ are successive alkanes. Each step adds CH₂, so relative molecular mass increases by 14. Count carbons for the root and choose the ending from the bond or functional group. <details><summary>What comes after propane in the straight-chain series?</summary>Butane, C₄H₁₀. For an open saturated chain the rule is CₙH₂ₙ₊₂.</details>"]);
+
+// C17-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Trace the parent chain", "Read CH₃–CH(CH₃)–CH₂–CH₃ as a four-carbon path with a one-carbon branch. Number from the end nearer the branch to get 2-methylbutane. <details><summary>Why not 3-methylbutane?</summary>The chain has no preferred left end. Reversing it gives the same bonds and a lower branch number. Include the principal functional group when choosing a parent.</details>"]);
+
+// C17-O03.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Tetravalency and catenation", "Carbon can bond to itself to build chains, rings and branches. A neutral carbon in the usual structures needs four bond units. In CH₃–C≡C–CH₃ each middle carbon has a triple bond and one single bond. <details><summary>Where are the hydrogens?</summary>Only on the two end carbons. Six in total. Adding a hydrogen to a middle carbon would exceed four bond units.</details>"]);
+
+// C17-O04.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Spot the functional group", "Look beyond the carbon count. CH₃CH₂OH has an alcohol group. CH₃CHO has a terminal carbonyl bonded to H. CH₃COOH combines a carbonyl and OH on the same carbon. <details><summary>Is ethanoic acid also an alcohol?</summary>No. Its OH belongs to a carboxyl group. The arrangement changes the reactions.</details>"]);
+
+// C17-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Convert mass percentages to empirical ratios", "Assume 100 g of a compound containing 40% C, 6.67% H and 53.33% O. Divide by 12, 1 and 16 to obtain about 3.33, 6.67 and 3.33 mol. Divide each by 3.33 to obtain CH₂O. <details><summary>What if a ratio ends in 1.5?</summary>Multiply all ratios by two before rounding. Do not discard a genuine half.</details>"]);
+
+// C17-O05.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["From empirical to molecular formula", "The empirical unit CH₂O has relative mass 30. If the measured relative molecular mass is 180, each molecule contains 180/30 = 6 such units, giving C₆H₁₂O₆. <details><summary>Is the compound necessarily glucose?</summary>No. Fructose has the same molecular formula. Composition alone does not specify connectivity.</details>"]);
+
+// C17-O07.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Enumerate carbon skeletons without repeats", "For C₅H₁₂ begin with a five-carbon chain. Shorten it to four and place one methyl branch at carbon 2. Shorten again to three and place two methyl branches on the middle carbon. <details><summary>Is there a fourth structure with a branch at carbon 3 of butane?</summary>No. Reversing the chain reproduces 2-methylbutane. The third distinct structure is 2,2-dimethylpropane.</details>"]);
+
+// C17-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Structural versus geometric isomers", "But-1-ene and but-2-ene differ in the position of the double bond. In but-2-ene the two methyl groups may lie on the same side or opposite sides of the rigid double bond. The latter pair has identical connections but different spatial arrangements. <details><summary>Why no cis and trans pair for but-1-ene?</summary>The end carbon has two identical hydrogen substituents.</details>"]);
+
+// C17-O09.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Classify hydrocarbons with evidence", "For simple open chains, CₙH₂ₙ₊₂ suggests an alkane, CₙH₂ₙ one double bond and CₙH₂ₙ₋₂ a triple bond or two double bonds. A ring also reduces the number of hydrogen atoms. <details><summary>Does C₃H₆ prove propene?</summary>No. Cyclopropane fits too. Ask for structural or reaction evidence.</details>"]);
+
+// C17-O10.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Addition versus substitution", "Across a double bond, addition attaches groups without displacing others. Ethene plus bromine gives 1,2-dibromoethane. In the ultraviolet substitution of methane by chlorine, a hydrogen is replaced and HCl also forms. <details><summary>Which reaction keeps all reactant atoms in one product molecule?</summary>The simple ethene addition. Count products and check the bonds.</details>"]);
+
+// C17-O10.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Balance hydrocarbon combustion by stages", "Balance carbon first, hydrogen second and oxygen last. C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Thus 2 L propane needs 10 L oxygen at the same temperature and pressure. <details><summary>How much air if oxygen is 20% by volume?</summary>10/0.20 = 50 L. Gas volume ratios do not include condensed liquid water.</details>"]);
+
+// C17-O11.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Connect production and use", "Natural gas supplies methane for heating and chemical feedstocks. Cracking produces ethene for polyethene and ethanol. Ethyne gives a high-temperature flame with oxygen for welding. <details><summary>Why is ethene useful for making long chains?</summary>Its double bond permits addition between monomers. Methane has only single bonds and cannot undergo the same process.</details>"]);
+
+// C17-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Read a crude oil assay", "Crude oil is a mixture of hydrocarbons with smaller amounts of other compounds. A sample giving 28 kg of petrol-range material from 200 kg feed has a 14% mass yield for that fraction. <details><summary>Must another field give 14%?</summary>No. Composition varies. Fractions span boiling ranges and are mixtures rather than single compounds.</details>"]);
+
+// C17-O13.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Follow the fractionating column", "A column is hotter below and cooler above. Longer chains generally condense lower. From top towards bottom expect refinery gases, petrol, kerosene, gas oil and heavy residues. <details><summary>Choose a fuel for a jet turbine and a material for road surfacing.</summary>Kerosene-range jet fuel and bitumen respectively. Their volatility requirements differ.</details>"]);
+
+// C17-O14.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Cracking, reforming and octane rating", "Cracking splits long molecules. C₁₀H₂₂ → C₈H₁₈ + C₂H₄ is balanced. Reforming can rearrange carbon skeletons to improve resistance to knocking. <details><summary>Does a higher octane number mean more energy per litre?</summary>No. It describes resistance to knocking in a spark-ignition engine, not heat of combustion.</details>"]);
+
+// C17-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Count links in polymerisation", "Joining alkene monomers by addition retains their atoms. Condensing hydroxy acid molecules into a linear polyester eliminates one water per ester link. Draw A–B–C. Three units need two links. <details><summary>How many waters for ten units in one open chain?</summary>Nine. A ring would require an extra link, so read the end conditions.</details>"]);
+
+// C17-O16.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Vulcanisation and sulphur bridges", "Rubber chains flex and can slide past one another. Sulphur cross-links tie neighbouring chains together and limit irreversible slip. A moderate network helps a tyre recover its shape. <details><summary>Would ever more cross-links always improve flexibility?</summary>No. A dense network restricts motion and can produce hard rubber.</details>"]);
+
+// C17-O17.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Recognise a terminal alkyne from observations", "In HC≡C–CH₃ a hydrogen is attached directly to a triple-bond carbon. CH₃–C≡C–CH₃ lacks that hydrogen. A recorded precipitate with ammoniacal silver nitrate supports a terminal alkyne among these candidates. <details><summary>Would loss of bromine colour distinguish them?</summary>Both can undergo addition. Interpret observations only. Metal acetylides can be explosive.</details>"]);
+
+// C17-O18.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Aromatic versus aliphatic structures", "A ring alone does not establish aromaticity. Cyclohexene has a localised double bond. Benzene has a planar ring of six carbons sharing six delocalised π electrons. <details><summary>Does an aromatic smell prove an aromatic structure?</summary>No. The classification refers to bonding. Many fruity esters are not aromatic compounds.</details>"]);
+
+// C17-O19.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Use benzene bonding to predict reaction", "All six carbon–carbon bonds in benzene are equivalent. A drawing with alternating bonds is one representation of a delocalised system. Substitution can restore the stable ring after one hydrogen is replaced. Simple addition disrupts it. <details><summary>Why is benzene unlike an ordinary triene?</summary>Three separate localised double bonds would predict alternating bond lengths, contrary to observation.</details>"]);
+
+// C17-O20.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Classify alcohols before predicting oxidation", "Count carbon neighbours of the carbon bearing OH. Primary alcohols can form aldehydes and then acids. Secondary alcohols give ketones. Tertiary alcohols resist mild oxidation. <details><summary>What forms from CH₃CH(OH)CH₃?</summary>Propanone. The OH-bearing carbon has two carbon neighbours and one hydrogen.</details>"]);
+
+// C17-O21.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Fermentation versus distillation", "Yeast enzymes convert glucose under oxygen-limited conditions. C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. At full conversion 180 g glucose gives 92 g ethanol. Distillation enriches the ethanol already formed by exploiting volatility. <details><summary>Why might the collected mass be lower?</summary>Incomplete fermentation, competing processes or recovery losses reduce yield. Distillation itself creates no additional ethanol.</details>"]);
+
+// C17-O21.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Ethene hydration and recycle", "C₂H₄ + H₂O ⇌ C₂H₅OH. Industry uses steam over a phosphoric acid catalyst at elevated temperature and pressure. When 10% reacts per pass, 90 mol remain from 100 mol. <details><summary>What does a second pass add?</summary>10% of 90 = 9 mol. Overall conversion reaches 19%, not 20%. Remove ethanol and recycle unreacted feed.</details>"]);
+
+// C17-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Judge ethanol as a fuel", "Compare equal useful energy rather than equal volumes. A lower energy content per litre requires a larger tank volume for the same work at equal efficiency. Fermentation can use renewable crops, but cultivation, heating and land use also carry costs. <details><summary>Does renewable imply zero exhaust CO₂?</summary>No. Ethanol combustion produces CO₂. Net emissions require a full production and use comparison.</details>"]);
+
+// C17-O23.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Interpret Lucas test timing", "The Lucas test compares cloudiness as a relatively insoluble chloroalkane forms. At room temperature simple tertiary alcohols usually cloud rapidly, secondary ones more slowly and primary ones show little immediate reaction. <details><summary>Why compare clear solutions under the same conditions?</summary>An insoluble starting alcohol or different temperature can make timing misleading. Special structures can be exceptions.</details>"]);
+
+// C17-O24.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Locate the carbonyl carbon", "An alkanal has a terminal –CHO group. An alkanone has a carbonyl carbon between two carbon groups. CH₃CH₂CHO and CH₃COCH₃ both have formula C₃H₆O. <details><summary>Which is propanal?</summary>The first. The carbonyl carbon bears hydrogen. The second is propanone, a functional group isomer.</details>"]);
+
+// C17-O24.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Compare oxidation tests of carbonyl compounds", "In a reported silver mirror test, propanal reduces silver ions to metallic silver while being oxidised. Propanone ordinarily gives no mirror. A simple aliphatic aldehyde can also give brick-red Cu₂O with alkaline copper(II) reagent. <details><summary>Does a negative mirror test alone prove a ketone?</summary>No. Many substances are negative. Establish that a carbonyl group is present first.</details>"]);
+
+// C17-O25.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Compare carboxylic acids", "Ethanoic acid CH₃COOH has one carboxyl group. Ethanedioic acid HOOC–COOH has two. Compare the amount of alkali used in complete neutralisation. <details><summary>How many moles of NaOH neutralise 0.10 mol ethanedioic acid?</summary>0.20 mol. Each molecule supplies two acidic protons. The number of protons is different from acid strength.</details>"]);
+
+// C17-O25.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Neutralisation versus esterification", "Ethanoic acid with sodium hydroxide gives sodium ethanoate and water. With ethanol and an acid catalyst it can form ethyl ethanoate and water reversibly. <details><summary>How do you distinguish the organic products?</summary>The sodium salt is ionic. The ester contains the covalent –COO– bridge to an ethyl group.</details>"]);
+
+// C17-O26.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Name an ester from its two parts", "Split CH₃COOCH₂CH₃ at the bond after the single-bonded oxygen. The group on that oxygen is ethyl, from ethanol. The acid portion counts the carbonyl carbon and gives ethanoate. <details><summary>Name HCOOCH₃.</summary>Methyl methanoate. The acid part has just one carbon. Give the alcohol-derived name first.</details>"]);
+
+// C17-O27.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Hydrolyse a triglyceride", "A fat contains three ester links joining fatty acid residues to glycerol. Alkaline hydrolysis with NaOH breaks those links to give glycerol and three sodium carboxylates, the soaps. <details><summary>What is needed for 0.20 mol of triglyceride?</summary>0.60 mol of NaOH for complete saponification, one per ester link.</details>"]);
+
+// C17-O27.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Build a synthetic detergent", "Start with a long hydrocarbon tail attached to a benzene ring. Sulphonation introduces –SO₃H. Neutralisation with sodium hydroxide gives –SO₃⁻ Na⁺. The charged head interacts with water and the tail associates with grease. <details><summary>What differs from ordinary soap?</summary>The head here is sulphonate rather than carboxylate. This changes behaviour with calcium ions.</details>"]);
+
+// C17-O27.3
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Harden vegetable oils", "Hydrogenation adds H₂ across double bonds in unsaturated fatty chains, often using nickel as a catalyst. Straighter saturated chains can pack closely, increasing the melting range. <details><summary>How much hydrogen removes three C=C bonds per molecule?</summary>Three moles H₂ per mole of oil molecules. Partial hydrogenation can produce trans fats, so not all spreads are made this way.</details>"]);
+
+// C17-O28.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Cleaning action in hard water", "Picture a grease droplet surrounded by tails pointing into the grease and ionic heads facing water. Agitation disperses the droplets. Calcium ions can remove soap as insoluble calcium salts, seen as scum. <details><summary>How could two waters be compared fairly?</summary>Use equal volumes, the same soap concentration and equal shaking. Compare how much soap produces persistent lather. Synthetic sulphonates usually perform better in hard water.</details>"]);
+
+// C17-O29.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Classify amines at nitrogen", "Count carbon groups attached directly to N. CH₃NH₂ is primary, (CH₃)₂NH secondary and (CH₃)₃N tertiary. Do not count every carbon in the molecule. <details><summary>What is CH₃CH₂CH₂NH₂?</summary>Primary. Only one propyl group bonds directly to N, despite the three carbons in that chain.</details>"]);
+
+// C17-O30.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Plant sources of carbohydrates", "Plants make sugars by photosynthesis. They can transport sucrose, store starch and build cell walls from cellulose. Sugar cane supplies sucrose, cassava stores starch and cotton fibres are rich in cellulose. <details><summary>Does a plant fibre have to taste sweet?</summary>No. A long carbohydrate chain has very different properties from its individual sugar units.</details>"]);
+
+// C17-O32.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Predict hydrolysis products", "Hydrolysis uses water to split links. Sucrose gives glucose and fructose, maltose gives two glucose molecules and lactose gives glucose and galactose. Complete hydrolysis of starch gives glucose. <details><summary>Why can the product mass exceed the dry starting mass?</summary>Water contributes atoms. For sucrose, 342 g plus 18 g water yields 360 g of monosaccharides.</details>"]);
+
+// C17-O32.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Distinguish dehydration from hydrolysis", "In an idealised complete dehydration model, glucose loses the elements of water. C₆H₁₂O₆ → 6C + 6H₂O. This represents carbonisation rather than splitting a carbohydrate into simple sugars. <details><summary>What carbon mass is predicted from 18 g glucose?</summary>18/180 = 0.10 mol glucose, giving 0.60 mol C or 7.2 g. Real char need not be pure carbon.</details>"]);
+
+// C17-O33.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Match carbohydrate uses to properties", "Glucose provides readily available energy. Starch thickens food when heated with water. Starch paste can bind a tablet or coat warp yarn to reduce abrasion. Cellulose forms strong fibres in paper and fabrics. <details><summary>Which use depends on forming a film rather than sweetness?</summary>Textile sizing. The temporary coating helps protect threads during weaving.</details>"]);
+
+// C17-O34.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Read sugar and starch tests", "A blue-black iodine result indicates starch. On warming with Benedict’s reagent a reducing sugar can give a coloured precipitate of copper(I) oxide. Sucrose normally tests negative until hydrolysed and the test solution appropriately neutralised. <details><summary>Does a positive Benedict’s result identify glucose uniquely?</summary>No. Other reducing sugars, including maltose, also give positive results.</details>"]);
+
+// C17-O35.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["From amino acids to a peptide", "A simple α-amino acid has an amino group and a carboxyl group on the same central carbon. A peptide bond –CO–NH– joins residues with the loss of water in the condensation model. Primary structure is the order of residues. <details><summary>How many peptide bonds in a linear chain of six residues?</summary>Five. Reversing the sequence can change the peptide even when composition stays the same.</details>"]);
+
+// C17-O36.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Protein hydrolysis and denaturation", "Acid hydrolysis or suitable digestive enzymes can cleave peptide bonds. Partial hydrolysis produces shorter peptides. Complete hydrolysis yields amino acids. Denaturation changes folding without necessarily cutting the backbone. <details><summary>Does coagulation of egg white establish complete hydrolysis?</summary>No. A change in appearance does not show that every peptide link broke.</details>"]);
+
+// C17-O37.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Interpret protein and amino acid tests", "A violet Biuret result indicates multiple peptide bonds. Ninhydrin gives a purple colour with many free α-amino acids. Proline is an exception. Millon’s test indicates a phenolic group such as that of tyrosine. The xanthoproteic test gives yellow with susceptible aromatic residues. <details><summary>Could a free amino acid give ninhydrin positive but Biuret negative?</summary>Yes. A free amino group is present without a chain of peptide bonds.</details>"]);
+
+// C17-O37.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Interpret enzyme activity", "An enzyme binds suitable substrates and lowers the activation energy. Faster particle motion initially increases rate as temperature rises, but excessive heat can alter the active site. <details><summary>How would a fair graph of rate against temperature be interpreted?</summary>Hold pH and concentrations constant. Compare initial rates. The peak estimates the optimum under those conditions, not a universal temperature for every enzyme.</details>"]);
+
+// C17-O38.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Natural and synthetic polymers by origin", "A polymer is a large molecule built from repeating units. Natural examples include starch, proteins and rubber from latex. Synthetic examples include nylon, polyethene and styrene–butadiene rubber. <details><summary>Does elasticity prove natural origin?</summary>No. Both natural and synthetic rubber can stretch. Classify by source as well as structure.</details>"]);
+
+// C17-O39.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Reconstruct a polymer repeat unit", "In polyethene the repeat is –CH₂–CH₂–. Restore the double bond to identify ethene. A polyester instead shows repeated –COO– links, often arising from a diol and a dicarboxylic acid with loss of water. <details><summary>How does nylon differ?</summary>A typical nylon chain contains amide links –CO–NH– rather than ester links.</details>"]);
+
+// C17-O40.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Choose a polymer for a job", "Low-density polyethylene is flexible for bags. Rigid PVC suits pipes, nylon resists abrasion in ropes and cured phenolic resin resists softening in insulated handles. <details><summary>Why not choose a material by cost alone?</summary>Temperature, flexibility and load matter. A flexible lid and a hot handle demand different responses to heat and repeated stress.</details>"]);
+
+// C17-O41.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Predict the heat response from cross-links", "Thermoplastic chains can move past one another on sufficient heating, allowing remoulding. A cured thermoset has a network of covalent links. Strong heating eventually decomposes it rather than yielding a useful melt. <details><summary>Will cooling a softened thermoplastic normally restore a solid?</summary>Yes, if it has not degraded. Softening is different from breaking the polymer backbone.</details>"]);
+
+// Compare the same four groups around each rigid double bond.
+{
+ const lesson=LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==='Organic compounds: nomenclature and hydrocarbons');
+ const geometry=lesson.body.findIndex(([h])=>h==='Structural versus geometric isomers');
+ const pair=(trans,y)=>`<g transform="translate(0 ${y})">
+  <g stroke="#344765" stroke-width="2.5" fill="none">
+   <path d="M129 50H171M129 57H171M111 45L76 22M111 63L76 86M189 45L224 22M189 63L224 86"/>
+  </g>
+  <g text-anchor="middle" font-size="17" fill="#132641">
+   <text x="118" y="60">C</text><text x="182" y="60">C</text>
+   <text x="50" y="22" fill="#1152a5">CH₃</text><text x="50" y="94">H</text>
+   <text x="250" y="22" fill="${trans?'#132641':'#1152a5'}">${trans?'H':'CH₃'}</text>
+   <text x="250" y="94" fill="${trans?'#1152a5':'#132641'}">${trans?'CH₃':'H'}</text>
+   <text x="150" y="117" font-weight="bold">${trans?'trans':'cis'}-but-2-ene</text>
+  </g></g>`;
+ lesson.body.splice(geometry+1,0,['Read a cis–trans structural diagram',
+  `<svg viewBox="0 0 300 265" role="img" aria-label="In cis-but-2-ene both methyl groups lie above the double bond. In trans-but-2-ene one lies above and one below." style="background:white;width:100%;max-width:360px;display:block">${pair(false,0)}${pair(true,136)}</svg>
+  Trace the two parallel lines between the middle carbons. Compare the two CH₃ groups above and below this axis. In the upper drawing both are on one side. In the lower drawing they are on opposite sides. <details><summary>Can you turn the page to change one into the other?</summary>No. Rotate the whole drawing and the two groups keep the same relative positions. Interconversion requires overcoming the restriction on rotation at C=C.</details>`]);
+}

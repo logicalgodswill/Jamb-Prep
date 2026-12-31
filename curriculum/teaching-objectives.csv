@@ -535,47 +535,47 @@ Chemistry,C16-O22,C16-O22,10,relate the properties of copper and its compound to
 Chemistry,C16-O23,C16-O23,10,specify the method for the preparation of CuSO4;,1,1,locally checked
 Chemistry,C16-O24,C16-O24,10,specify the constituents and uses of the various alloys mentioned; and,1,1,locally checked
 Chemistry,C16-O25,C16-O25,10,compare the properties and uses of alloys to pure metals.,1,1,locally checked
-Chemistry,C17-O01,C17-O01,10,derive the name of organic compounds from their general formulae;,0,1,pending
-Chemistry,C17-O02,C17-O02,10,relate the name of a compound to its structure;,0,1,pending
-Chemistry,C17-O03,C17-O03,10,relate the tetravalency of carbon to its ability to form chains of compound (catenation);,0,1,pending
-Chemistry,C17-O04,C17-O04,10,classify compounds according to their functional groups;,0,1,pending
-Chemistry,C17-O05,C17-O05,10,"derive empirical formula and molecular formula, from given data;",0,2,pending
+Chemistry,C17-O01,C17-O01,10,derive the name of organic compounds from their general formulae;,1,1,locally checked
+Chemistry,C17-O02,C17-O02,10,relate the name of a compound to its structure;,1,1,locally checked
+Chemistry,C17-O03,C17-O03,10,relate the tetravalency of carbon to its ability to form chains of compound (catenation);,1,1,locally checked
+Chemistry,C17-O04,C17-O04,10,classify compounds according to their functional groups;,1,1,locally checked
+Chemistry,C17-O05,C17-O05,10,"derive empirical formula and molecular formula, from given data;",2,2,locally checked
 Chemistry,C17-O06,C17-O06,10,relate structure/functional groups to specific properties;,1,1,locally checked
-Chemistry,C17-O07,C17-O07,10,derive various isomeric forms from a given formula;,0,1,pending
-Chemistry,C17-O08,C17-O08,11,distinguish between the different types of isomerism;,0,1,pending
-Chemistry,C17-O09,C17-O09,11,classify the various types of hydrocarbons;,0,1,pending
-Chemistry,C17-O10,C17-O10,11,distinguish each class of hydrocarbons by their properties;,0,2,pending
-Chemistry,C17-O11,C17-O11,11,specify the uses of various hydrocarbons;,0,1,pending
-Chemistry,C17-O12,C17-O12,11,identify crude oil as a complex mixture of hydrocarbons;,0,1,pending
-Chemistry,C17-O13,C17-O13,11,relate the fractions of hydrocarbons to their properties and uses;,0,1,pending
-Chemistry,C17-O14,C17-O14,11,relate transformation processes to quality improvement of the fractions;,0,1,pending
-Chemistry,C17-O15,C17-O15,11,distinguish between various polymerization processes;,0,1,pending
-Chemistry,C17-O16,C17-O16,11,specify the process involved in vulcanization;,0,1,pending
-Chemistry,C17-O17,C17-O17,11,specify chemical test for terminal alkynes;,0,1,pending
-Chemistry,C17-O18,C17-O18,11,distinguish between aliphatic and aromatic hydrocarbons;,0,1,pending
-Chemistry,C17-O19,C17-O19,11,relate the properties of benzene to its structure;,0,1,pending
-Chemistry,C17-O20,C17-O20,11,compare the various classes of alkanols;,0,1,pending
-Chemistry,C17-O21,C17-O21,11,determine the processes involved in ethanol production;,0,2,pending
-Chemistry,C17-O22,C17-O22,11,examine the importance of ethanol as an alternative energy provider;,0,1,pending
-Chemistry,C17-O23,C17-O23,11,distinguish the various classes of alkanols;,0,1,pending
-Chemistry,C17-O24,C17-O24,11,differentiate between alkanals and alkanones;,0,2,pending
-Chemistry,C17-O25,C17-O25,11,compare the various types of alkanoic acids;,0,2,pending
-Chemistry,C17-O26,C17-O26,12,identify natural sources of alkanoates;,1,2,pending
-Chemistry,C17-O27,C17-O27,12,"specify the methods for the production of soap, detergent and margarine;",0,3,pending
-Chemistry,C17-O28,C17-O28,12,distinguish between detergent and soap;,0,1,pending
-Chemistry,C17-O29,C17-O29,12,compare the various classes of alkanamine;,1,2,pending
-Chemistry,C17-O30,C17-O30,12,identify the natural sources of carbohydrates;,0,1,pending
+Chemistry,C17-O07,C17-O07,10,derive various isomeric forms from a given formula;,1,1,locally checked
+Chemistry,C17-O08,C17-O08,11,distinguish between the different types of isomerism;,1,1,locally checked
+Chemistry,C17-O09,C17-O09,11,classify the various types of hydrocarbons;,1,1,locally checked
+Chemistry,C17-O10,C17-O10,11,distinguish each class of hydrocarbons by their properties;,2,2,locally checked
+Chemistry,C17-O11,C17-O11,11,specify the uses of various hydrocarbons;,1,1,locally checked
+Chemistry,C17-O12,C17-O12,11,identify crude oil as a complex mixture of hydrocarbons;,1,1,locally checked
+Chemistry,C17-O13,C17-O13,11,relate the fractions of hydrocarbons to their properties and uses;,1,1,locally checked
+Chemistry,C17-O14,C17-O14,11,relate transformation processes to quality improvement of the fractions;,1,1,locally checked
+Chemistry,C17-O15,C17-O15,11,distinguish between various polymerization processes;,1,1,locally checked
+Chemistry,C17-O16,C17-O16,11,specify the process involved in vulcanization;,1,1,locally checked
+Chemistry,C17-O17,C17-O17,11,specify chemical test for terminal alkynes;,1,1,locally checked
+Chemistry,C17-O18,C17-O18,11,distinguish between aliphatic and aromatic hydrocarbons;,1,1,locally checked
+Chemistry,C17-O19,C17-O19,11,relate the properties of benzene to its structure;,1,1,locally checked
+Chemistry,C17-O20,C17-O20,11,compare the various classes of alkanols;,1,1,locally checked
+Chemistry,C17-O21,C17-O21,11,determine the processes involved in ethanol production;,2,2,locally checked
+Chemistry,C17-O22,C17-O22,11,examine the importance of ethanol as an alternative energy provider;,1,1,locally checked
+Chemistry,C17-O23,C17-O23,11,distinguish the various classes of alkanols;,1,1,locally checked
+Chemistry,C17-O24,C17-O24,11,differentiate between alkanals and alkanones;,2,2,locally checked
+Chemistry,C17-O25,C17-O25,11,compare the various types of alkanoic acids;,2,2,locally checked
+Chemistry,C17-O26,C17-O26,12,identify natural sources of alkanoates;,2,2,locally checked
+Chemistry,C17-O27,C17-O27,12,"specify the methods for the production of soap, detergent and margarine;",3,3,locally checked
+Chemistry,C17-O28,C17-O28,12,distinguish between detergent and soap;,1,1,locally checked
+Chemistry,C17-O29,C17-O29,12,compare the various classes of alkanamine;,2,2,locally checked
+Chemistry,C17-O30,C17-O30,12,identify the natural sources of carbohydrates;,1,1,locally checked
 Chemistry,C17-O31,C17-O31,12,compare the various classes of carbohydrates;,1,1,locally checked
-Chemistry,C17-O32,C17-O32,12,infer the products of hydrolysis and dehydration of carbohydrates;,0,2,pending
-Chemistry,C17-O33,C17-O33,12,determine the uses of carbohydrates;,0,1,pending
-Chemistry,C17-O34,C17-O34,12,specify the tests for simple sugars;,0,1,pending
-Chemistry,C17-O35,C17-O35,12,identify the basic structure of proteins;,0,1,pending
-Chemistry,C17-O36,C17-O36,12,specify the methods and products of hydrolysis;,0,1,pending
-Chemistry,C17-O37,C17-O37,12,specify the various tests for proteins;,0,2,pending
-Chemistry,C17-O38,C17-O38,12,distinguish between natural and synthetic polymers;,0,1,pending
-Chemistry,C17-O39,C17-O39,12,differentiate between addition and condensation polymerization processes;,0,1,pending
-Chemistry,C17-O40,C17-O40,12,classify natural and commercial polymers and their uses; and,0,1,pending
-Chemistry,C17-O41,C17-O41,12,distinguish between thermoplastics and thermosetting plastics.,0,1,pending
+Chemistry,C17-O32,C17-O32,12,infer the products of hydrolysis and dehydration of carbohydrates;,2,2,locally checked
+Chemistry,C17-O33,C17-O33,12,determine the uses of carbohydrates;,1,1,locally checked
+Chemistry,C17-O34,C17-O34,12,specify the tests for simple sugars;,1,1,locally checked
+Chemistry,C17-O35,C17-O35,12,identify the basic structure of proteins;,1,1,locally checked
+Chemistry,C17-O36,C17-O36,12,specify the methods and products of hydrolysis;,1,1,locally checked
+Chemistry,C17-O37,C17-O37,12,specify the various tests for proteins;,2,2,locally checked
+Chemistry,C17-O38,C17-O38,12,distinguish between natural and synthetic polymers;,1,1,locally checked
+Chemistry,C17-O39,C17-O39,12,differentiate between addition and condensation polymerization processes;,1,1,locally checked
+Chemistry,C17-O40,C17-O40,12,classify natural and commercial polymers and their uses; and,1,1,locally checked
+Chemistry,C17-O41,C17-O41,12,distinguish between thermoplastics and thermosetting plastics.,1,1,locally checked
 Chemistry,C18-O01,C18-O01,12,classify chemical industries interms of products;,0,1,pending
 Chemistry,C18-O02,C18-O02,12,identify raw materials for each industry;,0,2,pending
 Chemistry,C18-O03,C18-O03,12,distinguish between fine and heavy chemicals;,0,1,pending

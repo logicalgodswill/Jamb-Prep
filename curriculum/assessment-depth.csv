@@ -327,7 +327,7 @@ P20-O04.5,interpret a heating curve,2,2,inspect applications
 C17-O26.1,recognise natural sources,2,2,inspect applications
 C17-O26.2,name esters and identify reactants,16,16,inspect applications
 C17-O27.1,hydrolyse triglycerides,4,4,inspect applications
-C17-O27.2,produce synthetic detergent,1,1,single item
+C17-O27.2,produce synthetic detergent,2,2,inspect applications
 C17-O27.3,harden vegetable oils,2,2,inspect applications
 C17-O28.1,interpret cleaning and hard water observations,6,6,inspect applications
 C17-O29.1,classify amines by nitrogen substitution,3,3,inspect applications
@@ -698,39 +698,39 @@ P38-O09.1,power factor and average power,21,3,inspect applications
 P38-O09.2,instantaneous power,2,2,inspect applications
 C17-O01.1,homologues and formulae,25,25,inspect applications
 C17-O02.1,locate parent chain and number branches,13,12,inspect applications
-C17-O03.1,carbon valence and catenation,1,1,single item
+C17-O03.1,carbon valence and catenation,2,2,inspect applications
 C17-O04.1,identify functional groups,3,3,inspect applications
 C17-O05.1,empirical ratios,5,2,inspect applications
 C17-O05.2,derive molecular formula,2,2,inspect applications
-C17-O06.1,physical trends,1,1,single item
+C17-O06.1,physical trends,2,2,inspect applications
 C17-O07.1,enumerate carbon skeletons,4,2,inspect applications
 C17-O08.1,structural versus geometric isomerism,2,2,inspect applications
-C17-O09.1,classify hydrocarbons,1,1,single item
+C17-O09.1,classify hydrocarbons,2,2,inspect applications
 C17-O10.1,substitution versus addition,4,4,inspect applications
 C17-O10.2,combustion ratios,8,2,inspect applications
 C17-O11.1,uses and production,2,2,inspect applications
-C17-O12.1,crude oil composition,1,1,single item
+C17-O12.1,crude oil composition,2,2,inspect applications
 C17-O13.1,fractions and uses,5,5,inspect applications
 C17-O14.1,cracking reforming and octane,3,3,inspect applications
-C17-O15.1,addition and condensation,1,1,single item
-C17-O16.1,sulphur cross-links,1,1,single item
-C17-O17.1,terminal alkyne observation,1,1,single item
-C17-O18.1,aromatic versus aliphatic,1,1,single item
+C17-O15.1,addition and condensation,2,2,inspect applications
+C17-O16.1,sulphur cross-links,2,2,inspect applications
+C17-O17.1,terminal alkyne observation,2,2,inspect applications
+C17-O18.1,aromatic versus aliphatic,2,2,inspect applications
 C17-O19.1,benzene bonding and reactivity,2,2,inspect applications
 C17-O20.1,compare alcohol structures and oxidation,18,17,inspect applications
 C17-O21.1,fermentation and distillation,3,3,inspect applications
-C17-O21.2,ethene hydration,1,1,single item
-C17-O22.1,ethanol fuel tradeoffs,1,1,single item
+C17-O21.2,ethene hydration,2,2,inspect applications
+C17-O22.1,ethanol fuel tradeoffs,2,2,inspect applications
 C17-O23.1,Lucas observations,2,2,inspect applications
 C17-O24.1,identify carbonyl position,9,9,inspect applications
 C17-O24.2,compare oxidation tests,2,2,inspect applications
 C17-O25.1,compare carboxylic acids,8,8,inspect applications
 C17-O25.2,neutralisation and esterification,2,2,inspect applications
-C17-O30.1,plant sources,1,1,single item
+C17-O30.1,plant sources,2,2,inspect applications
 C17-O31.1,classify saccharides,2,2,inspect applications
 C17-O32.1,hydrolysis products,6,6,inspect applications
-C17-O32.2,dehydration,1,1,single item
-C17-O33.1,food pharmaceutical and textile uses,1,1,single item
+C17-O32.2,dehydration,2,2,inspect applications
+C17-O33.1,food pharmaceutical and textile uses,2,2,inspect applications
 C17-O34.1,reducing sugars and starch,6,6,inspect applications
 C17-O35.1,amino acids and peptide links,5,4,inspect applications
 C17-O36.1,protein hydrolysis methods and products,2,2,inspect applications
@@ -738,7 +738,7 @@ C17-O37.1,protein and amino acid tests,4,4,inspect applications
 C17-O37.2,enzymes and activity,2,2,inspect applications
 C17-O38.1,natural and synthetic polymers,2,2,inspect applications
 C17-O39.1,addition versus condensation,8,8,inspect applications
-C17-O40.1,materials and uses,1,1,single item
+C17-O40.1,materials and uses,2,2,inspect applications
 C17-O41.1,heat response and cross-links,2,2,inspect applications
 P25-O01.1,distinguish natural and artificial emitters,2,2,inspect applications
 P25-O02.1,distinguish reflection from emission,2,2,inspect applications

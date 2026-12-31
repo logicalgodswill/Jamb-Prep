@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Phase 4 • C17 organic chemistry
+
+Hosted 53058444199 passed f0f69bb. Completed 48 outstanding local teaching checks across the four organic lessons. Added a labelled cis/trans comparison, questions with reveal steps and 15 independently solved transfer problems. The reviewer confirmed all keys. Numerical cross-checks include 49 links, 36 mol ethanol after recycle, 50% more fuel by volume and 14.4 g carbon. Fixed new answer positions derive from the stem, avoiding consecutive slot cycles. No existing positions changed.
+
+Global 241/974 teaching checks and 134/594 objectives. 7,350 identities and 7,252 reviewed slots. 121 single items, zero one-pattern flags, 853 candidates for further diversity checks. All local regression and update checks passed. Next complete C01–C04 teaching and the remaining Chemistry singletons.
 ### Phase 4 • Chemistry C16
 
 Hosted 53058180100 passed 4c7c0aa. Corrected the prior count to 74 objectives because C15-O03 already had credit. Added 24 worked sections and 13 blind-solved assessment items. The reviewer confirmed unique keys, including the 95.2 kg yield and the fixed-current wire comparison. Clarified separate reagent portions and removed a cue in the soap question. These are mostly easy to moderate. Fixed answer positions cycle in source order. Sessions randomise item selection but the stable option order remains a potential memorisation risk.

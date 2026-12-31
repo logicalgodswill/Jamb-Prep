@@ -166,3 +166,51 @@ C16-O21.1,Metals and their compounds,Copper from oxide and sulphide ores,c907d5e
 C16-O22.1,Metals and their compounds,Conductivity and copper compounds,fc6ce7900ed8c9d654fa71e5210743b95683a431f03475637dcd963b7522ddaf
 C16-O23.1,Metals and their compounds,Crystallise hydrated copper sulphate,3afa561e1449b2b65b464e979aa2778516427a0e0fcb2334112866acc01fd7b0
 C16-O24.1,Metals and their compounds,Choose alloys by composition and use,a1ef815a392b873970beec09c072f450a98dcd91ed55274d3fb6173d8eeea744
+C17-O01.1,Organic compounds: nomenclature and hydrocarbons,Build a homologous series,76e17cdcbc5f050f278213bb387626d3faf50128f08ec52399eaafc266f8f8ab
+C17-O02.1,Organic compounds: nomenclature and hydrocarbons,Trace the parent chain,9d3a3653b107200b8864d1f2a7c93ff7a5a56d446b081b557944df292db1a578
+C17-O03.1,Organic compounds: nomenclature and hydrocarbons,Tetravalency and catenation,bf2089465c05de43f876083ff4ed17c135ab6e05c2ae0a76a4f687d4acee68a4
+C17-O04.1,Organic compounds: nomenclature and hydrocarbons,Spot the functional group,6272a305dd2df2d2b5cd12688bbe1c7b7131f11d9ce5965850ff4a638146dc6d
+C17-O05.1,Organic compounds: nomenclature and hydrocarbons,Convert mass percentages to empirical ratios,f291825632c0e6c35050bd914cf21bda11279a4813f95cc1de962fa3d104909a
+C17-O05.2,Organic compounds: nomenclature and hydrocarbons,From empirical to molecular formula,b252d01e0228d4e576cabfc9bc4d8d6cd65b72ca2df9717e913d221cf3c86370
+C17-O07.1,Organic compounds: nomenclature and hydrocarbons,Enumerate carbon skeletons without repeats,72c8c7ceaaa206165346f3b2f25365853b7789be378716c70efc17a9682cfce6
+C17-O08.1,Organic compounds: nomenclature and hydrocarbons,Structural versus geometric isomers,7eaaa3b032aa53e51b8378c8444146173027ff37b0ffbc123f325b64d6c7f94f
+C17-O09.1,Organic compounds: nomenclature and hydrocarbons,Classify hydrocarbons with evidence,8706d11ae65ffe1f8fb59b3014cd84a555b087e707448e99077bdeec050dbafe
+C17-O10.1,Organic compounds: nomenclature and hydrocarbons,Addition versus substitution,a1e17eb7ef385bfd57c89acc68816013f5f987b0a17a1a48d60d27ac1ab41e21
+C17-O10.2,Organic compounds: nomenclature and hydrocarbons,Balance hydrocarbon combustion by stages,ddfc36405b33aeaeab715ef587353373d32901c2b9a783e85e2a7e2492f29c7a
+C17-O11.1,Organic compounds: nomenclature and hydrocarbons,Connect production and use,dd6be8e32ce91a92a711acb7369c1baa20606e9b998299eefc9bd9e4bb63ab89
+C17-O12.1,Organic compounds: nomenclature and hydrocarbons,Read a crude oil assay,70ef1ece5fa35e6048e3cd3c02016942dcb4b560129a5ebbc56fe3d447bcffbb
+C17-O13.1,Organic compounds: nomenclature and hydrocarbons,Follow the fractionating column,003787d9a848a8e89ccd3313aa9dfb0b751629fea1e822cd005a2172b46496f6
+C17-O14.1,Organic compounds: nomenclature and hydrocarbons,"Cracking, reforming and octane rating",ae981fd4c7de22220ad72f0214546fdcb05aa94158f83f0a2d6d0c26fa3eba28
+C17-O15.1,Organic compounds: nomenclature and hydrocarbons,Count links in polymerisation,ef9af24076dc840a4cffe6d16e1fa623f7f30fc8864a380b0ec1750531ab5f80
+C17-O16.1,Organic compounds: nomenclature and hydrocarbons,Vulcanisation and sulphur bridges,17a7db01b010d070b97c5ff8bf8c9854d482598eb9d2ff6fd1f7eb1320c19c73
+C17-O17.1,Organic compounds: nomenclature and hydrocarbons,Recognise a terminal alkyne from observations,68f2dcccdd3525878286b9d41e6c7dca3ba975450cf76bea3282d22a5d35b73a
+C17-O18.1,Organic compounds: nomenclature and hydrocarbons,Aromatic versus aliphatic structures,3dba63efd6bac8efc6c51df7766f0836ee480f6c4fe8e01e175acfebeba612b8
+C17-O19.1,Organic compounds: nomenclature and hydrocarbons,Use benzene bonding to predict reaction,1ac874c22b9f6d728982a73b2ff71b1c387dc1b5ae1e2a8fa286810d47e8f2a8
+C17-O20.1,"Alkanols, alkanals, alkanones and alkanoic acids",Classify alcohols before predicting oxidation,1e286362b47c067cc033e1feb2cadedf477264f0b0f371b605d7b3d2f549a5ee
+C17-O21.1,"Alkanols, alkanals, alkanones and alkanoic acids",Fermentation versus distillation,17ee82d4f0922e3918f3031bde4c3949a050fe300d356c6424f663533fb0af24
+C17-O21.2,"Alkanols, alkanals, alkanones and alkanoic acids",Ethene hydration and recycle,b34fb31cda91922b8840c264db43b0cea2dd833c670d7e8d935d14a07f243d17
+C17-O22.1,"Alkanols, alkanals, alkanones and alkanoic acids",Judge ethanol as a fuel,00bdf95a322e25b2b4d00bf599f1b610e143f9fcfc5fe969565866499c3caedb
+C17-O23.1,"Alkanols, alkanals, alkanones and alkanoic acids",Interpret Lucas test timing,5b17083f7898203c602f34ead60df4f32177d668af766d1775a3b879609f0276
+C17-O24.1,"Alkanols, alkanals, alkanones and alkanoic acids",Locate the carbonyl carbon,7e39bdcdb442a3e56911834cf3f182ea1ba0656d50b6ff3e92ec2c66dbe68693
+C17-O24.2,"Alkanols, alkanals, alkanones and alkanoic acids",Compare oxidation tests of carbonyl compounds,21a67c67ffad4c8f30a83602722f005a1b5050d92939c42ff4aa5b9e41570fdc
+C17-O25.1,"Alkanols, alkanals, alkanones and alkanoic acids",Compare carboxylic acids,7abe50c81c410a6404c88e220d76fefabc2b36263ba197d1a98af76e2fc2c640
+C17-O25.2,"Alkanols, alkanals, alkanones and alkanoic acids",Neutralisation versus esterification,f4c528619a65983433f6dc94c087116d8ad72287d3a26ed4a21e4a52c76f2b8b
+C17-O26.2,"Alkanoates, soaps and amines",Name an ester from its two parts,faf6010b1cf34cebc276d318c5e7753fce332fb72e4dfdcf63c9c39efc8ca50c
+C17-O27.1,"Alkanoates, soaps and amines",Hydrolyse a triglyceride,d41d44571232cbda991699cc9a8aeecafee2efab8ed3a59bc92e3c8ed0340eb3
+C17-O27.2,"Alkanoates, soaps and amines",Build a synthetic detergent,9c9e73c892941d72e7435d2b1246c5bdcf0218fb7ffe1e807113fc896131b815
+C17-O27.3,"Alkanoates, soaps and amines",Harden vegetable oils,d849d7e9a0c8756098d510369418079b22cdb28554d414657d6125bb05dc6244
+C17-O28.1,"Alkanoates, soaps and amines",Cleaning action in hard water,8c1eb5f0c384a2355688b3bc68a61eb9e0f8d2b8af4e68e8412dcabbdf15188f
+C17-O29.1,"Alkanoates, soaps and amines",Classify amines at nitrogen,265cd130d27fe3c1d83489a279dc3fd7c2a6af2acc7e22075f4599dfbe2e008a
+C17-O30.1,"Carbohydrates, proteins and polymers",Plant sources of carbohydrates,31af882b999e0b7ed65c4064a6feaeadb74a126d82219c9786717d7971387e9f
+C17-O32.1,"Carbohydrates, proteins and polymers",Predict hydrolysis products,3f7a7db950ec540a0d67dcc159dfccb883dfcff8c6b84b35c0797c8140a5460c
+C17-O32.2,"Carbohydrates, proteins and polymers",Distinguish dehydration from hydrolysis,436628b7acca70aca2e2ca117c06eb7c7e3b8add61c04881ef585dac795ad509
+C17-O33.1,"Carbohydrates, proteins and polymers",Match carbohydrate uses to properties,7bd5277d6edc2a7718a7414affecc878a43b907cf0b6343ea3f50fd27d1b025d
+C17-O34.1,"Carbohydrates, proteins and polymers",Read sugar and starch tests,09261898ff23cbb8734eafc9d268ef3da0886cfed1f925c4d315ff84ee8b7949
+C17-O35.1,"Carbohydrates, proteins and polymers",From amino acids to a peptide,db542e6fa2ae77880061827084040ef0ac1398c4883317175a569154eacfbf7e
+C17-O36.1,"Carbohydrates, proteins and polymers",Protein hydrolysis and denaturation,dcb49d7a8280e8a7fecfb893f1c9291d3530e390e11877c9fe24dd8b61e139a3
+C17-O37.1,"Carbohydrates, proteins and polymers",Interpret protein and amino acid tests,2dfc5c4d0426c9af389d37b400786ab81fdd6a7bd566a0b9724582cd42956a3f
+C17-O37.2,"Carbohydrates, proteins and polymers",Interpret enzyme activity,ad1fac86d69af453761309652a5e66b700f797d72e3a772eaf1f10453f36e888
+C17-O38.1,"Carbohydrates, proteins and polymers",Natural and synthetic polymers by origin,d3f9599e935ac3b2f698f0cd13c253d11f97479ec35428c1270094a0e790e717
+C17-O39.1,"Carbohydrates, proteins and polymers",Reconstruct a polymer repeat unit,f17fde3e22e111f05db1b00bdc2a3476138f05a5050ef3c00c7bcba2f30c7c1b
+C17-O40.1,"Carbohydrates, proteins and polymers",Choose a polymer for a job,0469b9fc001c2334c495269c7c59c86e6f31027b628c735821953fa33fa34cdb
+C17-O41.1,"Carbohydrates, proteins and polymers",Predict the heat response from cross-links,104343990366eb82b21d0cef2f9e65237acb849421b6b84dc5e689f4794d9832
