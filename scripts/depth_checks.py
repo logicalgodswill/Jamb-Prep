@@ -134,3 +134,46 @@ TESTS.extend([
     lambda x: eq(x+36,180-x),
     lambda x: eq(x*2,180-68),
 ])
+
+# For a six-carbon tree of diameter three bonds, every vertex outside
+# the central edge is a terminal neighbour. Count unordered branch splits.
+def four_chain_hexanes():
+    return sum(1 for left in range(1,4) for right in range(left,4)
+               if left+right+2==6)
+
+TESTS.extend([
+    lambda d: 0<d<=12 and eq(sqrt(6**2-(d/2)**2)+sqrt(8**2-(d/2)**2),10),
+    lambda length: eq(hypot(length/2,5),13),
+    lambda y: eq(abs(12+4*y-5),abs(12+4*y-35)),
+    lambda n: int(str(int(n)),5)==int('231',4)+int('12',4),
+    lambda n: eq(sum(5/9**k for k in range(1,16))*n,5),
+    lambda t: t==next(i for i in range(6,60,18) if i%12==0),
+    lambda r: eq(r,len(range(10,35))),
+    lambda n: eq(n,sum(i*i<=50 for i in range(-50,51))),
+    lambda n: eq(n,sum(isinstance(x,frozenset) and x.issubset({1,2,frozenset({1,2})})
+                      for x in (1,2,frozenset({1,2})))),
+    lambda k: eq(3*2+k,2**2+5),
+    lambda x: eq(25-x*x,49-(8-x)**2),
+    lambda d: eq(d/(2*14*(22/7)),270/360),
+    lambda area: eq(area*4/3+7**2*22/7,14**2*22/7),
+    lambda n: eq(n,format(45,'06b').count('0')),
+    lambda n: eq(n+17+24,70),
+    lambda m: eq(m-2*(14-8),(8+14)/2),
+    lambda s: eq((s*s+4**2)*5,100),
+    lambda term: eq(12*(term/12)**3,-96),
+    lambda a: eq((a+1)**2-(a-1)**2,28),
+    lambda k: k==next(i for i in range(1,181) if sqrt(180*i).is_integer()),
+    lambda cost: eq(cost,(960+1140)/5),
+    lambda c: eq(c*3+180,780),
+    lambda t: eq(120*(70-t),80*(t-20)),
+    lambda gauge: eq(gauge+85,180+100),
+    lambda t: eq(12*2**((t-20)/10),96),
+    lambda rate: eq(.9-30*.5*rate,.3),
+    lambda t: eq(t*1.5,24),
+    lambda x: eq(.6*(1+x/100)/270,1/300),
+    lambda m: eq((.1+m)*8.30*300/2,249),
+    lambda f: eq((90*0+60*2+f*4)/(90+60+f),1),
+    lambda i: eq(i*i*60,(240*sqrt(2))**2/(2*60)),
+    lambda h: eq(.3*h/3,.4*2),
+    lambda n: n==four_chain_hexanes(),
+])

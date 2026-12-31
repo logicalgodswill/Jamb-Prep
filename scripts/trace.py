@@ -81,11 +81,13 @@ assert not foundation.keys() & bank.keys()
 assert {i:digest(pool[i]) for i in foundation}==foundation
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
+from depth_checks import FIRST as PHASE4_START
 from bases import assess
 snapshot=json.loads((base/'M01-review.json').read_text())
 topic={}
 reviews=[]
 for pos,q in enumerate(d['examSlots']):
+    if pos>=PHASE4_START:continue
     if q['topic']!='Number bases and modular arithmetic':continue
     id=q['id']
     assert digest(q)==snapshot[id]
@@ -101,6 +103,7 @@ from loci import assess_locus
 loci={}
 lrows=[]
 for pos,q in enumerate(d['examSlots']):
+    if pos>=PHASE4_START:continue
     if q['topic']!='Loci':continue
     skill,key=assess_locus(pos,q)
     id=q['id']
@@ -116,7 +119,6 @@ assert {i:digest(pool[i]) for i in loci}==json.loads((base/'M13-review.json').re
 assert set(loci.values())=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('M13')}
 write('M13-evidence.csv','ID|Subskill|Expected choice|Key|Explanation|Options|Difficulty estimate',lrows)
 from force import force_review
-from depth_checks import FIRST as PHASE4_START
 force={}
 frows=[]
 for pos,q in enumerate(d['examSlots']):
@@ -236,6 +238,7 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
+    if key.startswith(("M01-","M13-","P36-")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key

@@ -1,5 +1,11 @@
 # JAMB Prep development progress
 
+### Phase 4 • recovered calculation batch
+
+Hosted run 53016644911 passed for 81ab14b. Recovered 33 applications (21 Mathematics, six Physics, six Chemistry) and checked all candidate values, including the chord domain. Historical base and locus evidence stays scoped to the frozen bank. New entries use independent calculation constraints and enter the reviewed selectors. Local trace, identity, cache, integrity, browser and scoring tests passed. Both 1,000-paper sampling reports refreshed.
+
+7,292 identities with 4,646 calculation checks and 2,646 desk reviews. Reviewed mock pool 7,194 slots. Assessment representation remains 594/594 and 974/974. Depth triage now 171 single items, one spelling pattern and 802 requiring application diversity inspection. No claim of calibrated difficulty or teaching completeness. Next deliver separate Learn screens, search and themes before continuing depth work.
+
 
 ### Phase 4 • instrument readings and applied calculations
 

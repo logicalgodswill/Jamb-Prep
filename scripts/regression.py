@@ -142,8 +142,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,415,1865],
-        Physics:[45,633,2948], Chemistry:[30,345,1417]
+        English:[28,244,942], Mathematics:[29,415,1886],
+        Physics:[45,633,2954], Chemistry:[30,345,1423]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -151,7 +151,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1653','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1686','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -159,7 +159,7 @@ def check_bank(page):
       }
       check(practiceBank.every(q=>new Set(q.o.map(o=>o.trim())).size===4 && q.o[q.a] && q.e),'options');
       check(examSlots[1412].o[3]==='y = 2x²','legacy key');
-      check(baseSkills.length===14 && new Set(baseSkills.flat()).size===85,'skill coverage');
+      check(baseSkills.length===14 && new Set(baseSkills.flat()).size===89,'skill coverage');
       check(baseSkills.flat().every(id=>slotIndex.has(id)),'review pool identity');
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
