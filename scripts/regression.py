@@ -357,6 +357,33 @@ def check_browser(browser, url):
     assert p.evaluate("async paths => (await Promise.all(paths.map(async x=>(await fetch('./'+x)).ok))).every(Boolean)",assets)
     p.wait_for_function("document.querySelector('#networkStatus').dataset.ready==='true'")
     p.click("[data-tab=learn]")
+    p.emulate_media(color_scheme='dark')
+    p.wait_for_function("document.documentElement.dataset.theme==='dark'")
+    p.select_option('#theme','light')
+    p.reload()
+    assert p.evaluate("document.documentElement.dataset.theme")== 'light'
+    p.select_option('#theme','system')
+    for term in ['density','specific gravity','ρ = m/V','rho=m/v']:
+        p.fill('#topicSearch',term)
+        assert 'Physics › Liquids at rest' in p.locator('#matches button').first.inner_text(),term
+    p.locator('#matches button').first.click()
+    assert p.evaluate("document.activeElement.matches('.lesson-body') && activeCourse.topic==='Liquids at rest'")
+    p.go_back()
+    p.wait_for_selector('#topicSearch')
+    p.fill('#topicSearch','')
+    p.click('[data-subject="Physics"]')
+    p.locator('.studyRow').filter(has_text='Liquids at rest').first.click()
+    p.locator('#learningPanel .studyRow').first.click()
+    assert p.evaluate("route.view==='lesson' && !$('roadmap').offsetHeight")
+    y=p.evaluate("learnPage.scrollTop=150")
+    p.evaluate("document.querySelector('#learningPanel .studyRow:last-child').click()")
+    p.go_back()
+    p.wait_for_function("activeCourse.topic==='Liquids at rest' && learnPage.scrollTop===150")
+    p.locator('.crumbs button').nth(1).click()
+    p.click('#resumeLesson')
+    assert p.evaluate("route.view==='lesson'")
+    p.emulate_media(color_scheme='light')
+    print('PASS offline theme persistence, density aliases, deep link, history, scroll and resume')
     assert p.evaluate('''() => {
       for(const s of SUBJECTS){
         openCourse(s,6);

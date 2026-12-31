@@ -60,7 +60,8 @@ function validateStats(stats,topics){
 }
 function validateProgress(key,value){
   if(key==='jamb350v2'){
-    requireFields(value,['date','minutes','goal','completed','attempts']);
+    requireFields(value,['date','minutes','goal','completed','attempts'],['lessonKeys']);
+    if('lessonKeys' in value)ensure(Array.isArray(value.lessonKeys)&&value.lessonKeys.every(k=>typeof k==='string'&&k.length<=500));
     ensure(typeof value.date==='string' && /^\d{4}-\d\d-\d\d$/.test(value.date) &&
       new Date(value.date).toISOString().startsWith(value.date) && count(value.minutes) &&
       count(value.goal,1440)&&value.goal>0 && Array.isArray(value.completed) &&

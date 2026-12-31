@@ -1,5 +1,9 @@
 # JAMB Prep development progress
 
+### Phase 4 • Learn, theme and teaching baseline
+
+Hosted 53049934622 passed cba99ad. See PHASE4.md for the expanded plan and test ledger. The old filter searched only syllabus names. Learn now searches sections, titles, examples and formulas offline. Physics → Liquids at rest introduces mass per unit volume, conversions, relative density and a bottle experiment. P13-O01 has three locally checked teaching skills including displacement and liquid measurement. This establishes 1/594 teaching objectives and 3/974 teaching skills checked. All other teaching decisions remain open. Assessment totals unchanged. Next inspect no-match cases against actual lessons.
+
 ### Phase 4 • recovered calculation batch
 
 Hosted run 53016644911 passed for 81ab14b. Recovered 33 applications (21 Mathematics, six Physics, six Chemistry) and checked all candidate values, including the chord domain. Historical base and locus evidence stays scoped to the frozen bank. New entries use independent calculation constraints and enter the reviewed selectors. Local trace, identity, cache, integrity, browser and scoring tests passed. Both 1,000-paper sampling reports refreshed.

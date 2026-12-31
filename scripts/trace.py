@@ -324,3 +324,6 @@ for row in breakdown:
     variety.append([row[0],row[2],len(ids),len(families),priority])
 write('assessment-depth.csv','Skill|Description|Reviewed IDs|Number-masked stems|Review priority',variety)
 print('Depth triage',collections.Counter(r[-1] for r in variety))
+
+from teaching import audit as audit_teaching
+audit_teaching(lessons,read,write,words)

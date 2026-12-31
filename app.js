@@ -894,9 +894,155 @@ if(typeof LESSONS_CHEM_ENG!=='undefined'){expandedCourses.English.push(...LESSON
 }
 function lessonIndex(subject,topic){const list=[courses[subject],...(expandedCourses[subject]||[])];return list.findIndex(c=>c&&c.topic===topic);}
 function openTopicLesson(subject,topic){const i=lessonIndex(subject,topic);if(i<0)return;document.querySelector('.nav-tab[data-tab="learn"]')?.click();openCourse(subject,i);}
-function openSubject(name){activeSubject=name;const list=[courses[name],...(expandedCourses[name]||[])];const panel=$('learningPanel');panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · LEARNING PATH</div><h3>Choose a lesson</h3><p class="muted">Start with the foundation, then continue through the additional topic lessons. Your progress stays on this device.</p><div class="lesson-actions" style="display:grid;grid-template-columns:1fr;">${list.map((c,i)=>`<button class="secondary" data-lesson="${i}" style="text-align:left">${i+1}. ${c.title}<br><small>${c.duration}</small></button>`).join('')}</div><button class="text-btn" id="closeLesson">Close</button>`;panel.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>openCourse(name,Number(b.dataset.lesson)));$('closeLesson').onclick=()=>{panel.hidden=true;};panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function openCourse(name,index){activeSubject=name;activeCourse=[courses[name],...(expandedCourses[name]||[])][index];const c=activeCourse,panel=$('learningPanel');panel.hidden=false;panel.innerHTML=`<div class="lesson-meta">${name.toUpperCase()} · LESSON ${index+1} · ${c.duration}</div><h3>${c.title}</h3>${c.body.map(([h,p])=>`<div class="lesson-body"><p><b>${h}</b><br>${p}</p></div>`).join('')}<div class="callout"><b>Worked example / key idea:</b> ${c.example}</div><div class="lesson-actions"><button class="primary" id="beginQuiz">I understand — practise</button><button class="secondary" id="backCourses">All lessons</button></div>`;$('beginQuiz').onclick=()=>showLessonQuestion(0);$('backCourses').onclick=()=>openSubject(name);panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function showLessonQuestion(i){const c=activeCourse,q=c.questions[i],panel=$('learningPanel');panel.dataset.answered='no';panel.innerHTML=`<div class="lesson-meta">${activeSubject.toUpperCase()} · CHECK YOUR UNDERSTANDING · QUESTION ${i+1} OF ${c.questions.length}</div>${passageHTML(q)}<h3>${q.q}</h3><div id="lessonOptions">${q.o.map((o,j)=>`<button class="quiz-option" data-answer="${j}">${String.fromCharCode(65+j)}. ${o}</button>`).join('')}</div><div id="lessonFeedback"></div><div class="lesson-actions"><button class="secondary" id="backLesson">Back to lesson</button><button class="primary" id="nextLesson" hidden>${i===c.questions.length-1?'Finish practice':'Next question'}</button></div>`;panel.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{if(panel.dataset.answered==='yes')return;panel.dataset.answered='yes';const chosen=Number(b.dataset.answer);panel.querySelectorAll('[data-answer]').forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('correct');if(j===chosen&&chosen!==q.a)x.classList.add('wrong');});$('lessonFeedback').className='feedback';$('lessonFeedback').textContent=(chosen===q.a?'Correct. ':'Not quite. ')+q.e;$('nextLesson').hidden=false;});$('backLesson').onclick=()=>openCourse(activeSubject,[courses[activeSubject],...(expandedCourses[activeSubject]||[])].indexOf(c));$('nextLesson').onclick=()=>{if(i<c.questions.length-1)showLessonQuestion(i+1);else{data.attempts[activeSubject]=(data.attempts[activeSubject]||0)+1;if(!data.completed.includes(activeSubject))data.completed.push(activeSubject);save();panel.innerHTML=`<h3>Lesson practice complete</h3><p class="muted">You completed the ${c.title} knowledge check.</p><button class="primary" id="againLesson">Return to lessons</button>`;$('againLesson').onclick=()=>openSubject(activeSubject);}};}
+function readPreference(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}}
+const learnPage=document.querySelector('[data-page="learn"]');
+const panel=$('learningPanel');
+const paths=s=>[courses[s],...expandedCourses[s]];
+const lessonKey=(s,c)=>s+'::'+(c.topic||c.title)+'::'+c.title;
+const completedLesson=(s,c)=>data.lessonKeys?.includes(lessonKey(s,c))?'✓ Completed · ':'';
+const lessonTopic=c=>c.topic||c.title;
+const learnRoot={view:'root'};
+let route=learnRoot, searchIndex;
+function normalizeLesson(text){
+ return String(text).normalize('NFKC').toLowerCase().replace(/<[^>]+>/g,' ')
+ .replace(/specific gravity/g,'relative density').replace(/mass density/g,'density')
+ .replace(/ρ/g,'rho').replace(/÷/g,'/').replace(/×/g,'*').replace(/\s*([=/*+^-])\s*/g,'$1')
+ .replace(/\s+/g,' ').trim();
+}
+function searchLessons(){
+ const query=normalizeLesson($('topicSearch').value);
+ const out=$('matches');
+ out.replaceChildren();
+ $('subjectList').hidden=!!query;
+ $('resumeLesson').hidden=!!query||!resumeTarget();
+ if(!query)return;
+ if(!searchIndex){
+  searchIndex=[];
+  for(const subject of Object.keys(courses))paths(subject).forEach((c,index)=>{
+   const path=subject+' › '+lessonTopic(c);
+   const title=normalizeLesson(path+' '+c.title);
+   [...c.body,['Worked example',c.example]].forEach(([h,p],section)=>{
+    searchIndex.push({subject,index,path,section,h,title,heading:normalizeLesson(h),body:normalizeLesson(p)});
+   });
+  });
+ }
+ const terms=query.split(' ');
+ const results=[];
+ for(const entry of searchIndex){
+  const {heading,body,title,section}=entry;
+  const rank=heading===query?5:heading.includes(query)?4:!section&&title.includes(query)?3:
+   body.includes(query)?2:terms.every(t=>heading.includes(t)||body.includes(t)||title.includes(t))&&
+   (!section||terms.some(t=>!title.includes(t)))?1:0;
+  if(rank)results.push({entry,rank});
+ }
+ results.sort((a,b)=>b.rank-a.rank);
+ $('resultCount').textContent=results.length?results.length+' matching sections':'No lesson matches. Try another term.';
+ let offset=0;
+ function more(){
+  for(const {entry:e} of results.slice(offset,offset+20)){
+   const b=document.createElement('button');
+   b.className='studyRow';
+   b.innerHTML='<small>'+esc(e.path)+'</small>'+esc(paths(e.subject)[e.index].title)+' · '+esc(e.h);
+   b.onclick=()=>openCourse(e.subject,e.index,e.section);
+   out.append(b);
+  }
+  offset+=20;
+  if(offset<results.length){
+   const b=document.createElement('button');b.className='secondary';b.textContent='More matches';
+   b.onclick=()=>{b.remove();more();};out.append(b);
+  }
+ }
+ more();
+}
+function resumeTarget(){
+ const key=readPreference('lastLesson',null);
+ for(const subject of Object.keys(courses)){
+  const index=paths(subject).findIndex(c=>lessonKey(subject,c)===key);
+  if(index>=0)return {subject,index,view:'lesson'};
+ }
+}
+function goLearn(next){
+ history.replaceState({...history.state,learn:route,y:learnPage.scrollTop},'');
+ history.pushState({learn:next,y:0},'','#learn');
+ drawLearn(next);
+}
+function openSubject(subject){goLearn({view:'subject',subject});}
+function openCourse(subject,index,section){goLearn({view:'lesson',subject,index,section});}
+function drawLearn(next,y){
+ const {view,subject,index,section}=next;
+ route=next;
+ const root=view==='root';
+ $('learnHome').hidden=!root;
+ $('roadmap').hidden=!root;
+ panel.hidden=root;
+ panel.replaceChildren();
+ if(root){
+  $('resultCount').textContent='';
+  searchLessons();
+ }else{
+  activeSubject=subject;
+  const list=paths(subject), c=list[index], topic=c&&lessonTopic(c);
+  const parent=view==='lesson'?{view:'topic',subject,index}:view==='topic'?{view:'subject',subject}:learnRoot;
+  panel.innerHTML='<nav class="crumbs" aria-label="Learning path"></nav>';
+  function button(label,action,container=panel,cls='studyRow'){
+   const b=document.createElement('button');b.className=cls;b.textContent=label;b.onclick=action;container.append(b);return b;
+  }
+  const crumbs=panel.firstChild;
+  button('← Back',()=>history.state?.learn?history.back():goLearn(parent),crumbs,'text-btn');
+  button('Learn',()=>goLearn(learnRoot),crumbs,'text-btn');
+  if(c)button(subject,()=>openSubject(subject),crumbs,'text-btn');
+  if(view==='lesson')button(topic,()=>goLearn(parent),crumbs,'text-btn');
+  const title=document.createElement('h2');title.textContent=view==='subject'?subject:view==='topic'?topic:c.title;panel.append(title);
+  if(view==='subject'){
+   const seen=new Set();
+   list.forEach((item,i)=>{
+    const t=lessonTopic(item);
+    if(seen.has(t))return;
+    seen.add(t);
+    const group=list.filter(x=>lessonTopic(x)===t);
+    button(t+'   ·   '+group.filter(x=>completedLesson(subject,x)).length+'/'+group.length+' completed  ›',
+      ()=>goLearn({view:'topic',subject,index:i}));
+   });
+  }else{
+   if(view==='topic'){
+    list.forEach((item,i)=>{
+     if(lessonTopic(item)===topic)button(completedLesson(subject,item)+item.title+' · '+item.duration+'  ›',()=>openCourse(subject,i));
+    });
+   }else{
+    activeCourse=c;
+    try{localStorage.setItem('lastLesson',JSON.stringify(lessonKey(subject,c)));}catch{}
+    panel.insertAdjacentHTML('beforeend','<div class="lesson-meta">'+completedLesson(subject,c)+c.duration+'</div>'+
+     c.body.map(([h,p])=>'<section tabindex="-1" class="lesson-body"><h3>'+h+'</h3><div>'+p+'</div></section>').join('')+
+     '<div tabindex="-1" class="callout"><b>Worked example / key idea</b><br>'+c.example+'</div>');
+    button('Check understanding',()=>{showLessonQuestion(0);learnPage.scrollTop=0;},panel,'primary');
+   }
+   if(c.topic&&practicePools.get(subject)?.some(q=>q.topic===c.topic))
+    button('Practise this topic',()=>startDrill(subject,c.topic));
+   if(view==='lesson'){
+    if(index>0)button('← Previous · '+list[index-1].title,()=>openCourse(subject,index-1));
+    if(list[index+1])button('Next · '+list[index+1].title+' →',()=>openCourse(subject,index+1));
+   }
+  }
+ }
+ const target=!root&&section!=null?panel.querySelectorAll(':scope > .lesson-body,:scope > .callout')[section]:null;
+ const focus=target||learnPage.querySelector(root?'#topicSearch':'#learningPanel h2');
+ if(y===undefined&&focus){focus.tabIndex=target||!root?-1:0;focus.focus({preventScroll:true});}
+ learnPage.scrollTop=y??0;
+ if(target&&y===undefined)learnPage.scrollTop=target.getBoundingClientRect().top-learnPage.getBoundingClientRect().top-12;
+}
+$('resumeLesson').onclick=()=>{const r=resumeTarget();if(r)goLearn(r);};
+const themeMedia=matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(){
+ const value=$('theme').value;
+ document.documentElement.dataset.theme=value==='system'?(themeMedia.matches?'dark':'light'):value;
+}
+const preferred=readPreference('studyTheme','system');
+$('theme').value=['light','dark','system'].includes(preferred)?preferred:'system';
+$('theme').onchange=()=>{applyTheme();try{localStorage.setItem('studyTheme',JSON.stringify($('theme').value));}catch{}};
+themeMedia.addEventListener('change',applyTheme);
+applyTheme();
+function showLessonQuestion(i){const c=activeCourse,q=c.questions[i],panel=$('learningPanel');panel.dataset.answered='no';panel.innerHTML=`<div class="lesson-meta">${activeSubject.toUpperCase()} · CHECK YOUR UNDERSTANDING · QUESTION ${i+1} OF ${c.questions.length}</div>${passageHTML(q)}<h3>${q.q}</h3><div id="lessonOptions">${q.o.map((o,j)=>`<button class="quiz-option" data-answer="${j}">${String.fromCharCode(65+j)}. ${o}</button>`).join('')}</div><div id="lessonFeedback"></div><div class="lesson-actions"><button class="secondary" id="backLesson">Back to lesson</button><button class="primary" id="nextLesson" hidden>${i===c.questions.length-1?'Finish practice':'Next question'}</button></div>`;panel.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{if(panel.dataset.answered==='yes')return;panel.dataset.answered='yes';const chosen=Number(b.dataset.answer);panel.querySelectorAll('[data-answer]').forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('correct');if(j===chosen&&chosen!==q.a)x.classList.add('wrong');});$('lessonFeedback').className='feedback';$('lessonFeedback').textContent=(chosen===q.a?'Correct. ':'Not quite. ')+q.e;$('nextLesson').hidden=false;});$('backLesson').onclick=()=>openCourse(activeSubject,[courses[activeSubject],...(expandedCourses[activeSubject]||[])].indexOf(c));$('nextLesson').onclick=()=>{if(i<c.questions.length-1)showLessonQuestion(i+1);else{data.attempts[activeSubject]=(data.attempts[activeSubject]||0)+1;if(!data.completed.includes(activeSubject))data.completed.push(activeSubject);
+data.lessonKeys=[...new Set([...(data.lessonKeys||[]),lessonKey(activeSubject,c)])];save();panel.innerHTML=`<h3>Lesson practice complete</h3><p class="muted">You completed the ${c.title} knowledge check.</p><button class="primary" id="againLesson">Return to lessons</button>`;$('againLesson').onclick=()=>openSubject(activeSubject);}};}
 $('subjectList').addEventListener('click',e=>{const b=e.target.closest('[data-subject]');if(b)openSubject(b.dataset.subject);});
 
 const syllabus=OFFICIAL_SYLLABUS;
@@ -918,7 +1064,7 @@ function renderSyllabus(filter=''){
   return `<details class="syllabus-subject" ${query?'open':''}><summary><span>${subject}</span><small>${done}/${all.length} topics checked</small></summary>${visible.map(([group,topics])=>`<div class="syllabus-section"><h3>${group}</h3>${topics.map(topic=>{const key=`${subject}::${group}::${topic}`;const n=topicQuestionCount(subject,topic);return `<div class="topic-row"><label class="topic-check"><input type="checkbox" data-topic="${encodeURIComponent(key)}" ${topicDone[key]?'checked':''}><span>${topic}</span></label>${lessonIndex(subjectKey(subject),topic)>=0?`<button type="button" class="mini" data-learn="${encodeURIComponent(subjectKey(subject)+'::'+topic)}">Learn</button>`:''}${n?`<button type="button" class="mini" data-drill="${encodeURIComponent(subjectKey(subject)+'::'+topic)}">Practise · ${n}</button>`:''}</div>`;}).join('')}</div>`).join('')}</details>`;
  }).join('')||'<p class="muted">No matching topics.</p>';
 }
-$('topicSearch').addEventListener('input',e=>renderSyllabus(e.target.value));
+$('topicSearch').addEventListener('input',e=>{$('resultCount').textContent='';searchLessons();renderSyllabus(e.target.value)});
 $('syllabusGroups').addEventListener('change',e=>{const input=e.target.closest('[data-topic]');if(!input)return;const key=decodeURIComponent(input.dataset.topic);if(input.checked)topicDone[key]=true;else delete topicDone[key];saveChanges({[SYL_KEY]:topicDone});renderSyllabus($('topicSearch').value);renderProgress();});
 
 
@@ -1978,7 +2124,10 @@ renderProgress();
 
 
 // Navigation: explicit tab clicks and swipe gestures use the same page activation path.
-(()=>{const keys=['home','learn','practice','progress'],viewport=$('tabViewport'),track=$('tabTrack');let current=0,touchX=0,touchY=0,tracking=false;function paint(){track.style.transform=`translate3d(${-current*25}%,0,0)`;document.querySelectorAll('.nav-tab').forEach((b,i)=>{const active=i===current;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false');});}function activate(index,hash=true){current=Math.max(0,Math.min(3,index));paint();if(hash)history.replaceState(null,'','#'+keys[current]);}document.querySelectorAll('.nav-tab').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.tab))));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.go))));viewport.addEventListener('touchstart',e=>{tracking=false;if(e.touches.length!==1)return;touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;tracking=true;},{passive:true});viewport.addEventListener('touchcancel',()=>{tracking=false;},{passive:true});viewport.addEventListener('touchend',e=>{if(!tracking||!e.changedTouches.length)return;tracking=false;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));},{passive:true});document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);});addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));if(i>=0)activate(i,false);});const initial=keys.indexOf(location.hash.slice(1));activate(initial<0?0:initial,false);})();
+(()=>{const keys=['home','learn','practice','progress'],viewport=$('tabViewport'),track=$('tabTrack');let current=0,touchX=0,touchY=0,tracking=false;function paint(){track.style.transform=`translate3d(${-current*25}%,0,0)`;document.querySelectorAll('.nav-tab').forEach((b,i)=>{const active=i===current;document.querySelectorAll('.tab-page')[i].inert=!active;b.classList.toggle('active',active);b.setAttribute('aria-current',active?'page':'false');});}function activate(index,hash=true){current=Math.max(0,Math.min(3,index));paint();if(hash&&location.hash!=='#'+keys[current]){
+ if(location.hash==='#learn')history.replaceState({learn:route,y:learnPage.scrollTop},'');
+ history.pushState(current===1?{learn:route,y:learnPage.scrollTop}:null,'','#'+keys[current]);
+}}document.querySelectorAll('.nav-tab').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.tab))));document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>activate(keys.indexOf(b.dataset.go))));viewport.addEventListener('touchstart',e=>{tracking=false;if(e.touches.length!==1)return;touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;tracking=true;},{passive:true});viewport.addEventListener('touchcancel',()=>{tracking=false;},{passive:true});viewport.addEventListener('touchend',e=>{if(!tracking||!e.changedTouches.length)return;tracking=false;const dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.25)activate(current+(dx<0?1:-1));},{passive:true});document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.key==='ArrowRight')activate(current+1);if(e.key==='ArrowLeft')activate(current-1);});addEventListener('popstate',()=>{const i=keys.indexOf(location.hash.slice(1));activate(i<0?0:i,false);if(i===1)drawLearn(history.state?.learn||learnRoot,history.state?.y||0);});const initial=keys.indexOf(location.hash.slice(1));activate(initial<0?0:initial,false);drawLearn(initial===1&&history.state?.learn||learnRoot,history.state?.y||0);})();
 
 // Export/import keeps progress portable when changing browser or device.
 function downloadBackup(){

@@ -1,0 +1,48 @@
+"""Conservative teaching inventory. Retrieval evidence cannot confer teaching credit."""
+from collections import Counter
+import re
+
+def audit(lessons,read,write,words):
+    parents={r['Objective']:r['Evidence parent'] for r in read('reviewed-objectives.csv')}
+    coverage={r['ID']:r for r in read('coverage.csv') if r['ID'] in parents}
+    reviewed={
+        'P13-O01.1':('Density and relative density','Relative density (specific gravity)','Units and conversion','Try a measurement'),
+        'P13-O01.2':('Measure with a balance and cylinder','Density and relative density','Units and conversion'),
+        'P13-O01.3':('Measure with a balance and cylinder','Try a measurement'),
+    }
+    rows=[]
+    totals=Counter()
+    passed=Counter()
+    for skill in read('subskills.csv'):
+        key,parent=skill['ID'],skill['Parent']
+        obj=coverage[parent]
+        subject=obj['Subject']
+        terms=words(skill['Skill'])
+        hits=[]
+        for topic in obj['Lesson scope'].split(' | '):
+            lesson=lessons[subject,topic]
+            for heading,body in lesson['body']:
+                plain=re.sub('<[^>]*>',' ',body)
+                overlap=terms & words(plain+' '+heading)
+                if overlap:
+                    hits.append((len(overlap),len(plain.split()),topic,heading))
+        hits.sort(reverse=True)
+        status='no lexical match'
+        if hits:
+            status='inspect short candidate' if hits[0][1]<25 else 'inspect explanation'
+        evidence=''
+        if key in reviewed:
+            sections=dict(lessons[subject,'Liquids at rest']['body'])
+            assert all(h in sections for h in reviewed[key])
+            evidence=' | '.join(reviewed[key])
+            status='locally checked'
+            passed[parent]+=1
+        totals[parent]+=1
+        rows.append([subject,parent,skill['Objective page'],key,skill['Skill'],status,evidence,
+                     ' | '.join(f'{t} / {h} ({n} words)' for _,n,t,h in hits[:3])])
+    assert len(rows)==974 and len(coverage)==594 and set(totals)==set(parents.values())
+    write('teaching-skills.csv','Subject|Objective|Page|Skill|Description|Teaching status|Checked sections|Candidate sections',rows)
+    write('teaching-objectives.csv','Subject|Objective|Evidence parent|Page|Description|Checked skills|Skills|Status',
+          [[r['Subject'],k,parents[k],r['From'],r['Objective'],passed[parents[k]],totals[parents[k]],
+            'locally checked' if passed[parents[k]]==totals[parents[k]] else 'pending'] for k,r in coverage.items()])
+    print('Teaching triage',Counter(r[5] for r in rows))
