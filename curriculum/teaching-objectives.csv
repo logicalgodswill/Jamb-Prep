@@ -1,7 +1,7 @@
 Subject,Objective,Evidence parent,Page,Description,Checked skills,Skills,Status
-Mathematics,M01-O01,M01-O01,2,"perform four basic operations (x,+,-,÷);",1,4,pending
-Mathematics,M01-O02,M01-O02,2,convert one base to another;,0,5,pending
-Mathematics,M01-O03,M01-O03,2,perform operations in modulo arithmetic.,2,5,pending
+Mathematics,M01-O01,M01-O01,2,"perform four basic operations (x,+,-,÷);",4,4,locally checked
+Mathematics,M01-O02,M01-O02,2,convert one base to another;,5,5,locally checked
+Mathematics,M01-O03,M01-O03,2,perform operations in modulo arithmetic.,5,5,locally checked
 Mathematics,M02-O01,M02-O01,2,"perform basic operations (x,+,-,÷)on fractions and decimals;",0,2,pending
 Mathematics,M02-O02,M02-O02,2,express to specified number of significant figures and decimal places;,0,2,pending
 Mathematics,M02-O03,M02-O03,2,"calculate simple interest, profit and loss per cent; ratio proportion, rate and percentage error;",0,4,pending
@@ -169,8 +169,8 @@ Physics,P12-O05,P12-O05,7,determine the relationship between pressure depth and 
 Physics,P12-O06,P12-O06,7,apply the principle of transmission of pressure in liquids to solve problems;,0,1,pending
 Physics,P12-O07,P12-O07,7,determine and apply the principle of pressure in liquid.,0,2,pending
 Physics,P13-O01,P13-O01,7,distinguish between density and relative density of substances;,3,3,locally checked
-Physics,P13-O02,P13-O02,7,determine the upthrust on a body immersed in a liquid;,0,2,pending
-Physics,P13-O03,P13-O03,7,apply Archimedes’ principle and law of floatation to solve problems.,0,3,pending
+Physics,P13-O02,P13-O02,7,determine the upthrust on a body immersed in a liquid;,2,2,locally checked
+Physics,P13-O03,P13-O03,7,apply Archimedes’ principle and law of floatation to solve problems.,3,3,locally checked
 Physics,P14-O01,P14-O01,7,identify thermometric properties of materials that are used for different thermometers;,0,1,pending
 Physics,P14-O02,P14-O02,7,calibrate thermometers;,0,1,pending
 Physics,P14-O03,P14-O03,7,"differentiate between temperature scales e.g. Celsius, Faranheight and Kelvin;",0,1,pending

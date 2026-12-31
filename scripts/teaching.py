@@ -6,6 +6,22 @@ def audit(lessons,read,write,words):
     parents={r['Objective']:r['Evidence parent'] for r in read('reviewed-objectives.csv')}
     coverage={r['ID']:r for r in read('coverage.csv') if r['ID'] in parents}
     reviewed={
+        'P13-O02.1':('Spring balance experiment and apparent loss of weight','Compare forces before calculating'),
+        'P13-O02.2':('Weight of displaced liquid','Archimedes’ principle'),
+        'P13-O03.1':('Floating','Fraction submerged and ship displacement'),
+        'P13-O03.2':('Fraction submerged and ship displacement',),
+        'P13-O03.3':('Read a hydrometer',),
+        'M01-O01.2':('Subtract across a zero',),
+        'M01-O01.3':('Multiply with carries',),
+        'M01-O01.4':('Divide and check the quotient',),
+        'M01-O02.1':('Place value in base b',),
+        'M01-O02.2':('Base ten to base b',),
+        'M01-O02.3':('Convert across two nondecimal bases',),
+        'M01-O02.4':('Fractional base conversion',),
+        'M01-O02.5':('Recognise a recurring fraction',),
+        'M01-O03.1':('Sum residues and reduce a negative difference',),
+        'M01-O03.2':('Sum residues and reduce a negative difference',),
+        'M01-O03.3':('Multiply residues','Modular arithmetic'),
         'P13-O01.1':('Density and relative density','Relative density (specific gravity)','Units and conversion','Try a measurement'),
         'P13-O01.2':('Measure with a balance and cylinder','Density and relative density','Units and conversion'),
         'P13-O01.3':('Measure with a balance and cylinder','Try a measurement'),
@@ -34,7 +50,8 @@ def audit(lessons,read,write,words):
             status='inspect short candidate' if hits[0][1]<25 else 'inspect explanation'
         evidence=''
         if key in reviewed:
-            sections=dict(lessons[subject,'Liquids at rest']['body'])
+            lesson=obj['Lesson scope']
+            sections=dict(lessons[subject,lesson]['body'])
             assert all(h in sections for h in reviewed[key])
             evidence=' | '.join(reviewed[key])
             status='locally checked'

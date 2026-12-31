@@ -1,5 +1,9 @@
 # JAMB Prep development progress
 
+### Phase 4 • Liquids at rest and Number bases
+
+Hosted 53050910256 passed ac477f9. Teaching checks now include all eight P13 and all fourteen M01 skills. Applied worked reasoning covers vessel loading, hydrometer readings, apparent weight, conversion, borrowing across zero and congruences. Totals 98/974 teaching skills and 33/594 objectives. Independent decimal substitution confirmed the four new integer examples. Neither topic has a single-item skill, though several depend on only two wording patterns. Local pipeline and interrupted upgrade passed. A standalone copy at 360 × 720 loaded offline in dark mode, opened the labelled apparatus via search without horizontal overflow and launched a topic-specific drill. Next address Air and application depth.
+
 ### Phase 4 • short teaching candidates and lesson identity
 
 Hosted 53050660518 passed 2ca9e1d. Added 26 explanations for the remaining short retrieval candidates. Offline tests retrieve all 79 evidence headings and require 132 distinct lesson keys. This caught a foundation and syllabus lesson sharing the Physics title Work, energy and power. They now have distinct labels and completion keys. Existing academic IDs remain unchanged.
