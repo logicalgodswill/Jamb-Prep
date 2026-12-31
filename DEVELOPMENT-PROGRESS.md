@@ -1,6 +1,10 @@
 # JAMB Prep development progress
 
 
+### Science concepts and choice preservation
+
+Hosted 51745148146 passed for d6dbcab. Added 83 desk reviews, reaching 6,711 reviewed slots, 935/974 skills and 560/594 fully represented source rows (31 partial and three absent). 343 author-only records remain. Replaced equivalent coal terms and peat with distinct coal ranks preserving choice ranks and historical question ID. Corrected the covalent C–H description and removed a shuffled option position from a pulsating DC explanation. All 83 blind keys matched. Local trace, identity, integrity, offline, 2,000 exam selections and d6dbcab upgrade passed. Next review outstanding direct mappings and grouped passages.
+
 ### Motion, bonding and foundational science
 
 Resumed from clean 0a06fcd. Answered from stems and options before checking the stored key and explanation. The 56 second-pass desk selections all matched, including every remaining P04 and C04 gap. No new items. Each rationale in second-pass.csv is joined to a fingerprinted topic review. These are separate reasoning checks, not external moderation or empirical difficulty calibration. Reviewed reach 855/974, objective rows all/some/none 484/51/59, author only 426. Local audit, identity, trace, 2,000 simulated papers, offline and upgrade checks passed. Next apply the same process to electrochemistry, organic chemistry and metals.
