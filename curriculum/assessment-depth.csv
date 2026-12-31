@@ -831,34 +831,34 @@ P40-O15.2,fusion and fission,1,1,single item
 P40-O16.1,photon and electron evidence,2,2,inspect applications
 P40-O17.1,matter wavelength,2,2,inspect applications
 P40-O17.2,uncertainty bound,2,2,inspect applications
-C16-O01.1,metallic bonding and properties,1,1,single item
+C16-O01.1,metallic bonding and properties,2,2,inspect applications
 C16-O02.1,ore to route,7,7,inspect applications
 C16-O03.1,reactivity and electrolysis,6,6,inspect applications
-C16-O04.1,displacement,1,1,single item
-C16-O05.1,property and application,1,1,single item
+C16-O04.1,displacement,2,2,inspect applications
+C16-O05.1,property and application,2,2,inspect applications
 C16-O06.1,hydroxides and complexes,7,7,inspect applications
 C16-O06.2,flame tests,4,4,inspect applications
 C16-O07.1,brine and salt recovery,2,2,inspect applications
 C16-O07.2,Solvay cycle,2,2,inspect applications
 C16-O07.3,lime cycle,2,2,inspect applications
-C16-O08.1,amphoterism and thermal behaviour,1,1,single item
-C16-O09.1,industrial applications,1,1,single item
+C16-O08.1,amphoterism and thermal behaviour,2,2,inspect applications
+C16-O09.1,industrial applications,2,2,inspect applications
 C16-O10.1,cement and setting,2,2,inspect applications
 C16-O11.1,alumina purification,3,3,inspect applications
 C16-O12.1,tin minerals,2,2,inspect applications
-C16-O13.1,tin reduction,1,1,single item
-C16-O14.1,tin applications,1,1,single item
-C16-O15.1,transition properties,1,1,single item
-C16-O16.1,electrons and catalysis,1,1,single item
+C16-O13.1,tin reduction,2,2,inspect applications
+C16-O14.1,tin applications,2,2,inspect applications
+C16-O15.1,transition properties,2,2,inspect applications
+C16-O16.1,electrons and catalysis,2,2,inspect applications
 C16-O17.1,complex names and charges,2,2,inspect applications
 C16-O18.1,iron extraction and flux,6,6,inspect applications
 C16-O19.1,corrosion and protection,2,2,inspect applications
-C16-O20.1,forms of iron and steel,1,1,single item
+C16-O20.1,forms of iron and steel,2,2,inspect applications
 C16-O21.1,copper ores and extraction,3,3,inspect applications
-C16-O22.1,conductivity and copper salts,1,1,single item
-C16-O23.1,crystallising copper sulfate,1,1,single item
+C16-O22.1,conductivity and copper salts,2,2,inspect applications
+C16-O23.1,crystallising copper sulfate,2,2,inspect applications
 C16-O24.1,alloy constituents and applications,9,9,inspect applications
-C16-O25.1,advantage and tradeoff,1,1,single item
+C16-O25.1,advantage and tradeoff,2,2,inspect applications
 C15-O01.1,source and reagents,3,3,inspect applications
 C15-O01.2,nitrogen sources,2,2,inspect applications
 C15-O02.1,physical properties,2,2,inspect applications

@@ -1,10 +1,15 @@
 # JAMB Prep development progress
 
+### Phase 4 • Chemistry C16
+
+Hosted 53058180100 passed 4c7c0aa. Corrected the prior count to 74 objectives because C15-O03 already had credit. Added 24 worked sections and 13 blind-solved assessment items. The reviewer confirmed unique keys, including the 95.2 kg yield and the fixed-current wire comparison. Clarified separate reagent portions and removed a cue in the soap question. These are mostly easy to moderate. Fixed answer positions cycle in source order. Sessions randomise item selection but the stable option order remains a potential memorisation risk.
+
+Teaching 193/974 skills and 95/594 objectives. All 28 metals skills have local checks. Reviewed 7,335 identities, 136 single-item skills. Local trace, identity, retrieval, CBT, offline, upgrade and backup passed. Next C17 organic chemistry.
 ### Phase 4 • Chemistry C15
 
 Hosted 53057820066 passed a382abb. Added 29 searchable sections and guided checks to the existing gas comparison, covering 30 C15 skills. A section picker with focus and history supports long lessons. A blind reviewer solved all 14 transfer items and checked revised options, including the movable-piston condition, spectral bands, sulphur lattice, plateau and feedstock misconceptions. Keys before shuffling were BDACBDACBADCBA. Low to moderate challenge, with field calibration outstanding.
 
-Local source, identity, trace, integrity, retrieval, picker Back, offline resume and update tests passed. Both draw series expose all 974 skills. 7,322 identities, 149 single items, 825 comparison candidates. Teaching 169 skills and 75 objectives checked. Next C16 metals.
+Local source, identity, trace, integrity, retrieval, picker Back, offline resume and update tests passed. Both draw series expose all 974 skills. 7,322 identities, 149 single items, 825 comparison candidates. Teaching 169 skills and 74 objectives checked. Next C16 metals.
 ### Phase 4 • English teaching and spelling
 
 Hosted 53057581624 passed 5c474a6. Added 21 worked language sections with knowledge checks. All 51 English teaching skills and 12 mapped objectives now have local section evidence. Oral models use reference pronunciations and still need listening trials. The four blind spelling selections were C B D A before shuffling. Revised the noun-form stem to avoid treating permit as exclusively a verb. Added paired suffix discrimination and in-sentence error counting. The original 62 one-prompt records remain available. No skill now has multiple questions under a single number-masked prompt, which does not by itself demonstrate conceptual diversity.

@@ -510,30 +510,30 @@ Chemistry,C15-O24,C15-O24,9,identify the different forms of coal;,1,1,locally ch
 Chemistry,C15-O25,C15-O25,9,determine their uses;,1,1,locally checked
 Chemistry,C15-O26,C15-O26,9,specify the products of the destructive distillation of wood and coal; and,1,1,locally checked
 Chemistry,C15-O27,C15-O27,9,specify the uses of coke and synthesis gas.,1,1,locally checked
-Chemistry,C16-O01,C16-O01,9,specify the general properties of metals;,0,1,pending
+Chemistry,C16-O01,C16-O01,9,specify the general properties of metals;,1,1,locally checked
 Chemistry,C16-O02,C16-O02,9,determine the method of extraction suitable for each metal;,1,1,locally checked
-Chemistry,C16-O03,C16-O03,9,relate the methods of extraction to the properties for the metals;,0,1,pending
-Chemistry,C16-O04,C16-O04,9,compare the chemical reactivities of the metals;,0,1,pending
+Chemistry,C16-O03,C16-O03,9,relate the methods of extraction to the properties for the metals;,1,1,locally checked
+Chemistry,C16-O04,C16-O04,9,compare the chemical reactivities of the metals;,1,1,locally checked
 Chemistry,C16-O05,C16-O05,9,specify the uses of the metals;,1,1,locally checked
-Chemistry,C16-O06,C16-O06,9,determine specific test for metallic ions;,0,2,pending
-Chemistry,C16-O07,C16-O07,9,determine the process for the production of the compounds of these metals;,0,3,pending
-Chemistry,C16-O08,C16-O08,9,compare the chemical reactivities of the compounds;,0,1,pending
+Chemistry,C16-O06,C16-O06,9,determine specific test for metallic ions;,2,2,locally checked
+Chemistry,C16-O07,C16-O07,9,determine the process for the production of the compounds of these metals;,3,3,locally checked
+Chemistry,C16-O08,C16-O08,9,compare the chemical reactivities of the compounds;,1,1,locally checked
 Chemistry,C16-O09,C16-O09,9,specify the uses of these compounds;,1,1,locally checked
-Chemistry,C16-O10,C16-O10,9,specify the chemical composition of cement.,0,1,pending
-Chemistry,C16-O11,C16-O11,10,describe the method of purification of bauxite;,0,1,pending
-Chemistry,C16-O12,C16-O12,10,specify the ores of tin;,0,1,pending
-Chemistry,C16-O13,C16-O13,10,relate the method of extraction to its properties;,0,1,pending
-Chemistry,C16-O14,C16-O14,10,specify the uses of tin;,0,1,pending
-Chemistry,C16-O15,C16-O15,10,identify the general properties of the first transition metals;,0,1,pending
-Chemistry,C16-O16,C16-O16,10,deduce reasons for the specific properties of the transition metals;,0,1,pending
-Chemistry,C16-O17,C16-O17,10,determine the IUPAC names of simple transition metal complexes;,0,1,pending
-Chemistry,C16-O18,C16-O18,10,determine the suitable method of extraction of iron;,0,1,pending
-Chemistry,C16-O19,C16-O19,10,specify the properties and uses of iron;,0,1,pending
-Chemistry,C16-O20,C16-O20,10,"identify the different forms of iron, their compositions, properties and uses;",0,1,pending
-Chemistry,C16-O21,C16-O21,10,identify the appropriate method of extraction of copper from its compounds;,0,1,pending
-Chemistry,C16-O22,C16-O22,10,relate the properties of copper and its compound to their uses;,0,1,pending
-Chemistry,C16-O23,C16-O23,10,specify the method for the preparation of CuSO4;,0,1,pending
-Chemistry,C16-O24,C16-O24,10,specify the constituents and uses of the various alloys mentioned; and,0,1,pending
+Chemistry,C16-O10,C16-O10,9,specify the chemical composition of cement.,1,1,locally checked
+Chemistry,C16-O11,C16-O11,10,describe the method of purification of bauxite;,1,1,locally checked
+Chemistry,C16-O12,C16-O12,10,specify the ores of tin;,1,1,locally checked
+Chemistry,C16-O13,C16-O13,10,relate the method of extraction to its properties;,1,1,locally checked
+Chemistry,C16-O14,C16-O14,10,specify the uses of tin;,1,1,locally checked
+Chemistry,C16-O15,C16-O15,10,identify the general properties of the first transition metals;,1,1,locally checked
+Chemistry,C16-O16,C16-O16,10,deduce reasons for the specific properties of the transition metals;,1,1,locally checked
+Chemistry,C16-O17,C16-O17,10,determine the IUPAC names of simple transition metal complexes;,1,1,locally checked
+Chemistry,C16-O18,C16-O18,10,determine the suitable method of extraction of iron;,1,1,locally checked
+Chemistry,C16-O19,C16-O19,10,specify the properties and uses of iron;,1,1,locally checked
+Chemistry,C16-O20,C16-O20,10,"identify the different forms of iron, their compositions, properties and uses;",1,1,locally checked
+Chemistry,C16-O21,C16-O21,10,identify the appropriate method of extraction of copper from its compounds;,1,1,locally checked
+Chemistry,C16-O22,C16-O22,10,relate the properties of copper and its compound to their uses;,1,1,locally checked
+Chemistry,C16-O23,C16-O23,10,specify the method for the preparation of CuSO4;,1,1,locally checked
+Chemistry,C16-O24,C16-O24,10,specify the constituents and uses of the various alloys mentioned; and,1,1,locally checked
 Chemistry,C16-O25,C16-O25,10,compare the properties and uses of alloys to pure metals.,1,1,locally checked
 Chemistry,C17-O01,C17-O01,10,derive the name of organic compounds from their general formulae;,0,1,pending
 Chemistry,C17-O02,C17-O02,10,relate the name of a compound to its structure;,0,1,pending

@@ -394,3 +394,75 @@ LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").b
 
 // C15-O27.1
 LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coke and synthesis gas in methanol production", "Coke provides heat and helps generate reducing CO in a blast furnace. Gasification with steam is represented by C + H₂O → CO + H₂. A synthesis gas mixture with adjusted proportions can supply methanol manufacture. CO + 2H₂ → CH₃OH. <details><summary>Is the first equation sufficient to give the exact methanol feed ratio?</summary>No. It produces one H₂ per CO while the methanol equation needs two. Count atoms before comparing feeds.</details>"]);
+
+// C16-O01.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Why metals bend and conduct", "Imagine layers of positive metal ions held by attraction to electrons shared throughout the solid. These mobile electrons carry charge. When layers shift, the attraction persists. This explains malleability, the ability to form sheets. Ductility allows wire drawing. <details><summary>What moves through a solid copper wire carrying current?</summary>Delocalised electrons. Ions vibrate about their positions instead of travelling along the wire.</details>"]);
+
+// C16-O03.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Reactivity and electrolysis decisions", "A very reactive metal holds oxygen strongly, so carbon reduction can fail. In molten sodium chloride the cathode reaction is Na⁺ + e⁻ → Na. In aqueous brine water is reduced instead, producing hydrogen and hydroxide. <details><summary>Why is aluminium oxide dissolved in molten cryolite?</summary>The mixture operates below the melting point of pure alumina and carries current. Extraction still needs electrical energy.</details>"]);
+
+// C16-O04.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Read a displacement experiment", "A clean zinc strip placed in copper(II) sulphate becomes coated with copper as the blue colour fades. Zn → Zn²⁺ + 2e⁻ supplies electrons for Cu²⁺ + 2e⁻ → Cu. Sulphate is a spectator. <details><summary>Can the reaction be reversed by dipping copper into zinc sulphate?</summary>No spontaneous displacement is expected. Copper is less reactive than zinc.</details>"]);
+
+// C16-O06.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Use precipitates and excess reagent", "A pale blue precipitate with hydroxide suggests Cu²⁺. Excess ammonia produces a deep blue complex. Fe²⁺ gives a green hydroxide that browns in air. Fe³⁺ gives a reddish-brown hydroxide. White precipitates require follow-up observations. <details><summary>What separates zinc from aluminium when both hydroxides dissolve in excess NaOH?</summary>In a fresh portion, zinc hydroxide dissolves in excess aqueous ammonia but aluminium hydroxide remains.</details>"]);
+
+// C16-O06.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Read flame test colours", "A flame excites electrons. As they return to lower energy levels they emit light at characteristic wavelengths. Sodium gives intense yellow, potassium lilac, calcium brick red and many copper salts blue-green. <details><summary>Why might a potassium sample look yellow?</summary>Traces of sodium can mask the lilac colour. A clean blank helps detect contamination.</details>"]);
+
+// C16-O07.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["From seawater to brine products", "Evaporation concentrates seawater until salts crystallise. Collecting sodium chloride is a physical separation. Electrolysing purified concentrated brine instead gives 2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂ in a divided cell. <details><summary>Which gas corresponds to oxidation?</summary>Chlorine. At the anode two chloride ions lose two electrons to form Cl₂. Hydrogen forms at the cathode.</details>"]);
+
+// C16-O07.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Trace the Solvay cycle", "In ammoniated brine, carbon dioxide and water allow sparingly soluble NaHCO₃ to crystallise. On heating, 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O. Carbon dioxide can return to the process. Lime releases ammonia from ammonium chloride for reuse. <details><summary>What does the overall equation show?</summary>2NaCl + CaCO₃ → Na₂CO₃ + CaCl₂. Ammonia is recycled, so it cancels from the ideal net equation.</details>"]);
+
+// C16-O07.3
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Follow the lime cycle", "Limestone or shells rich in CaCO₃ give CaO + CO₂ on strong heating. Quicklime becomes slaked lime by CaO + H₂O → Ca(OH)₂. Carbonation returns calcium carbonate. <details><summary>Why does a lime coating harden in air?</summary>Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. The solid carbonate binds the surface. Water loss alone cannot explain the change in composition.</details>"]);
+
+// C16-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Compare amphoterism and thermal stability", "An amphoteric hydroxide reacts with acid and strong alkali. Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ explains why excess hydroxide clears the precipitate. Zinc and lead(II) hydroxides can behave similarly. Thermal stability is a separate property. <details><summary>Which changes more readily on strong school-laboratory heating, calcium carbonate or sodium carbonate?</summary>Calcium carbonate decomposes to CaO and CO₂. Sodium carbonate is much more thermally stable.</details>"]);
+
+// C16-O10.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["How cement sets underwater", "Heating limestone and clay forms clinker rich in calcium silicates. Grinding with a little gypsum helps control setting. Water reacts with cement minerals to form binding hydrates. Concrete contains cement paste and aggregate such as sand and gravel. <details><summary>Why keep fresh concrete damp?</summary>Hydration needs water. Drying too soon can weaken the material, so setting cannot be explained as simple evaporation.</details>"]);
+
+// C16-O11.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Purify bauxite before electrolysis", "Hot concentrated alkali dissolves the aluminium compounds in bauxite as aluminate. Much iron oxide stays insoluble and is separated. Aluminium hydroxide is recovered and heated. 2Al(OH)₃ → Al₂O₃ + 3H₂O. <details><summary>Has aluminium metal formed at this stage?</summary>No. Aluminium is still +3. Electrolysis supplies electrons for Al³⁺ + 3e⁻ → Al.</details>"]);
+
+// C16-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Recognise tin minerals", "Cassiterite, SnO₂, is the principal tin ore. Its density can help separate it from lighter gangue. Stannite, Cu₂FeSnS₄, is a sulphide mineral containing tin as well as copper and iron. <details><summary>Why does concentrating cassiterite not yield metallic tin?</summary>Concentration removes unwanted material. Tin remains chemically combined with oxygen until reduction.</details>"]);
+
+// C16-O13.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Calculate a tin furnace yield", "Carbon or carbon monoxide can reduce tin(IV) oxide. From SnO₂ + 2CO → Sn + 2CO₂, 151 g oxide yields at most 119 g tin using Sn = 119. A 302 g ore containing 50% SnO₂ therefore gives at most 119 g. <details><summary>What if recovery is 90%?</summary>119 × 0.90 = 107.1 g. Apply purity to the ore and yield to the theoretical product.</details>"]);
+
+// C16-O14.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose tin for coating or joining", "A continuous tin layer separates steel from water and oxygen in food cans. Tin is less reactive than iron, so exposed steel at a scratch can corrode. A tin-rich solder melts at a lower temperature than the copper parts it joins. <details><summary>Would tin protect a scratch like zinc?</summary>No. Zinc can oxidise preferentially, whereas tin mainly protects as a barrier.</details>"]);
+
+// C16-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Recognise transition properties", "Many first-row transition elements form coloured ions, complexes and compounds in several oxidation states. A transition element has an incomplete d subshell in its atom or at least one cation. <details><summary>Why is zinc usually excluded under this definition?</summary>Both Zn and Zn²⁺ have filled 3d subshells. Formation of a complex alone does not establish transition character.</details>"]);
+
+// C16-O16.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Relate electrons to colour and catalysis", "Iron has configuration [Ar]3d⁶4s². Remove the 4s electrons first to obtain Fe²⁺, then one 3d electron to obtain Fe³⁺. Accessible oxidation states permit electron transfer and regeneration during catalysis. Ligands can split d levels so that selected light is absorbed. <details><summary>Does every complex have to be coloured?</summary>No. Many d⁰ and d¹⁰ complexes lack d–d absorption. Other mechanisms can also produce colour.</details>"]);
+
+// C16-O17.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Name a complex from its charge", "In [Cu(NH₃)₄]²⁺, neutral ammonia ligands leave copper at +2. The name is tetraamminecopper(II) ion. In [Fe(CN)₆]⁴⁻, solve x − 6 = −4, giving +2. The anionic complex is hexacyanidoferrate(II). <details><summary>What does the Roman numeral describe?</summary>The oxidation state of the central atom, not the charge on the whole complex or the number of ligands.</details>"]);
+
+// C16-O18.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Trace iron and slag in a blast furnace", "Haematite supplies Fe₂O₃. A sulphide ore can first be roasted to an oxide. Hot carbon helps generate CO. Fe₂O₃ + 3CO → 2Fe + 3CO₂. Limestone supplies CaO, which removes silica as slag. <details><summary>Which reaction removes gangue?</summary>CaO + SiO₂ → CaSiO₃. The flux removes an acidic impurity. It does not reduce iron ions.</details>"]);
+
+// C16-O19.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Corrosion and protection of iron", "Iron alloys support large loads in beams and bridges, but rusting requires oxygen and moisture. Compare iron in dry air, in oxygen-depleted water protected from air and in ordinary damp air. The last favours rust. <details><summary>How does galvanising differ from painting?</summary>Both are barriers. Zinc also acts as a sacrificial metal when a small scratch exposes iron.</details>"]);
+
+// C16-O20.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Match iron forms to manufacturing methods", "Pig iron is carbon-rich furnace product. Cast iron flows into moulds and withstands compression but is brittle. Low-carbon mild steel can be pressed into panels. Higher-carbon steel can be hardened for cutting tools. Wrought iron is low in carbon and contains slag fibres. <details><summary>Why avoid grey cast iron for a bent sheet?</summary>Brittleness makes cracking likely during deformation.</details>"]);
+
+// C16-O21.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Copper from oxide and sulphide ores", "An oxide can be reduced directly, as in CuO + CO → Cu + CO₂. A sulphide route involves partial oxidation and smelting. In a simplified conversion, 2Cu₂O + Cu₂S → 6Cu + SO₂. Electrorefining improves purity. <details><summary>Which electrode gains pure copper?</summary>At the cathode Cu²⁺ accepts two electrons. Impure copper dissolves at the anode.</details>"]);
+
+// C16-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Conductivity and copper compounds", "High conductivity limits heating in wiring. For a 2 A current, reducing resistance from 0.5 Ω to 0.1 Ω lowers I²R from 2 W to 0.4 W. Copper(II) sulphate supplies Cu²⁺ for electroplating and is used in certain fungicidal formulations. <details><summary>Do electrons carry the current through copper sulphate solution?</summary>Mobile ions carry charge in solution. Electrons carry it through the wire.</details>"]);
+
+// C16-O23.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Crystallise hydrated copper sulphate", "CuO + H₂SO₄ → CuSO₄ + H₂O. Excess insoluble oxide consumes the acid and can be removed by filtration. Concentrating the blue filtrate and cooling allows hydrated crystals to form. Separate them and blot away surface liquid. <details><summary>Why avoid strong heating to dryness?</summary>Blue CuSO₄·5H₂O can lose water of crystallisation and become white anhydrous CuSO₄.</details>"]);
+
+// C16-O24.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose alloys by composition and use", "Brass is Cu–Zn for fittings and traditional bronze is Cu–Sn for bearings. Steel contains Fe and C. Stainless grades include chromium for corrosion resistance. Type metal traditionally contains Pb, Sb and Sn for printing. Duralumin uses Al with Cu, Mg and Mn for light structures. Traditional soft solder uses Sn and Pb. Modern lead-free grades differ. <details><summary>Which magnetic alloy fits a transformer core and which fits a permanent magnet?</summary>Nickel–iron permalloy is magnetically soft. Alnico contains Al, Ni and Co with iron and retains magnetisation.</details>"]);

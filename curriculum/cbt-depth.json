@@ -8,17 +8,17 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 12438,
-        "foundation": 20266,
-        "procedure": 5665,
+        "application": 12293,
+        "foundation": 20446,
+        "procedure": 5630,
         "unknown": 1631
       },
       "distinct_skills": 298,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.96,
-      "most_frequent_item_draws": 198,
-      "pool_slots": 1438,
-      "sampled": 1433,
+      "most_frequent_item_draws": 208,
+      "pool_slots": 1451,
+      "sampled": 1445,
       "unsampled_skills": []
     },
     "English": {
@@ -26,14 +26,14 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 5222,
-        "foundation": 39648,
-        "unknown": 15130
+        "application": 5270,
+        "foundation": 39540,
+        "unknown": 15190
       },
       "distinct_skills": 51,
       "mean_extra_same_masked_stem": 9.0,
-      "mean_linked_skills": 25.64,
-      "most_frequent_item_draws": 371,
+      "mean_linked_skills": 25.62,
+      "most_frequent_item_draws": 384,
       "pool_slots": 943,
       "sampled": 851,
       "unsampled_skills": []
@@ -43,15 +43,15 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 8456,
-        "foundation": 4729,
-        "procedure": 23849,
-        "unknown": 2966
+        "application": 8428,
+        "foundation": 4728,
+        "procedure": 23858,
+        "unknown": 2986
       },
       "distinct_skills": 209,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.94,
-      "most_frequent_item_draws": 186,
+      "most_frequent_item_draws": 177,
       "pool_slots": 1886,
       "sampled": 1886,
       "unsampled_skills": []
@@ -61,17 +61,17 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 13492,
-        "foundation": 10375,
-        "procedure": 15121,
-        "unknown": 1012
+        "application": 13859,
+        "foundation": 10193,
+        "procedure": 14951,
+        "unknown": 997
       },
       "distinct_skills": 416,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.98,
       "most_frequent_item_draws": 152,
       "pool_slots": 2957,
-      "sampled": 2875,
+      "sampled": 2854,
       "unsampled_skills": []
     }
   }
