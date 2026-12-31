@@ -239,7 +239,7 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
-    if key.startswith(("M01-","M13-","P36-","C05-")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
+    if key.startswith(("M01-","M13-","P36-","C05-","C15-O27")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key

@@ -483,33 +483,33 @@ Chemistry,C13-O11,C13-O11,7,deduce the value of activation energy (Ea) from reac
 Chemistry,C14-O01,C14-O01,7,identify the factors that affect the position of equilibrium of a chemical reaction;,0,2,pending
 Chemistry,C14-O02,C14-O02,7,predict the effects of each factor on the position of equilibrium; and,0,3,pending
 Chemistry,C14-O03,C14-O03,7,determine the effects of these factors on equilibrium constant.,0,3,pending
-Chemistry,C15-O01,C15-O01,7,predict reagents for the laboratory and industrial preparation of these gases and their compounds;,0,2,pending
-Chemistry,C15-O02,C15-O02,7,identify the properties of the gases and their compounds;,0,1,pending
+Chemistry,C15-O01,C15-O01,7,predict reagents for the laboratory and industrial preparation of these gases and their compounds;,2,2,locally checked
+Chemistry,C15-O02,C15-O02,7,identify the properties of the gases and their compounds;,1,1,locally checked
 Chemistry,C15-O03,C15-O03,7,compare the properties of these gases and their compounds;,1,1,locally checked
-Chemistry,C15-O04,C15-O04,7,specify the uses of each gas and its compounds;,0,1,pending
-Chemistry,C15-O05,C15-O05,7,determine the specific test for each gas and its compounds;,0,1,pending
-Chemistry,C15-O06,C15-O06,7,"determine specific tests for Cl-, SO42-, SO32-, S2-,NH4+, NO3-, CO32-, HCO− 3",0,3,pending
-Chemistry,C15-O07,C15-O07,8,"predict the reagents for preparation, properties and uses of HCl(g) and HCl(aq);",0,1,pending
-Chemistry,C15-O08,C15-O08,8,identify the allotropes of oxygen;,0,1,pending
-Chemistry,C15-O09,C15-O09,8,determine the significance of ozone to our environment;,0,1,pending
-Chemistry,C15-O10,C15-O10,8,classify the oxides of oxygen and their properties;,0,1,pending
-Chemistry,C15-O11,C15-O11,8,identify the allotropes of sulphur and their uses;,0,1,pending
-Chemistry,C15-O12,C15-O12,8,"predict the reagents for preparation, properties and uses of SO2and H2S;",0,1,pending
-Chemistry,C15-O13,C15-O13,8,"specify the preparations of H2SO4 and H2SO3, their properties and uses;",0,1,pending
-Chemistry,C15-O14,C15-O14,8,specify the laboratory and industrial preparation of NH3;,0,1,pending
-Chemistry,C15-O15,C15-O15,8,identify the properties and uses of NH3;,0,1,pending
-Chemistry,C15-O16,C15-O16,8,"identify reagents for the laboratory preparation of HNO3, its properties and uses;",0,1,pending
-Chemistry,C15-O17,C15-O17,8,"specify the properties of N2O, NO, NO2 gases.",0,1,pending
-Chemistry,C15-O18,C15-O18,9,examine the relevance of nitrogen cycle to the environment;,0,1,pending
-Chemistry,C15-O19,C15-O19,9,identify allotropes of carbon;,0,1,pending
-Chemistry,C15-O20,C15-O20,9,predict reagents for the laboratory preparation of CO2;,0,1,pending
-Chemistry,C15-O21,C15-O21,9,specify the properties of CO2 and its uses;,0,1,pending
-Chemistry,C15-O22,C15-O22,9,determine the reagents for the laboratory preparation of CO;,0,1,pending
-Chemistry,C15-O23,C15-O23,9,predict the effects of CO on human;,0,1,pending
-Chemistry,C15-O24,C15-O24,9,identify the different forms of coal;,0,1,pending
-Chemistry,C15-O25,C15-O25,9,determine their uses;,0,1,pending
-Chemistry,C15-O26,C15-O26,9,specify the products of the destructive distillation of wood and coal; and,0,1,pending
-Chemistry,C15-O27,C15-O27,9,specify the uses of coke and synthesis gas.,0,1,pending
+Chemistry,C15-O04,C15-O04,7,specify the uses of each gas and its compounds;,1,1,locally checked
+Chemistry,C15-O05,C15-O05,7,determine the specific test for each gas and its compounds;,1,1,locally checked
+Chemistry,C15-O06,C15-O06,7,"determine specific tests for Cl-, SO42-, SO32-, S2-,NH4+, NO3-, CO32-, HCO− 3",3,3,locally checked
+Chemistry,C15-O07,C15-O07,8,"predict the reagents for preparation, properties and uses of HCl(g) and HCl(aq);",1,1,locally checked
+Chemistry,C15-O08,C15-O08,8,identify the allotropes of oxygen;,1,1,locally checked
+Chemistry,C15-O09,C15-O09,8,determine the significance of ozone to our environment;,1,1,locally checked
+Chemistry,C15-O10,C15-O10,8,classify the oxides of oxygen and their properties;,1,1,locally checked
+Chemistry,C15-O11,C15-O11,8,identify the allotropes of sulphur and their uses;,1,1,locally checked
+Chemistry,C15-O12,C15-O12,8,"predict the reagents for preparation, properties and uses of SO2and H2S;",1,1,locally checked
+Chemistry,C15-O13,C15-O13,8,"specify the preparations of H2SO4 and H2SO3, their properties and uses;",1,1,locally checked
+Chemistry,C15-O14,C15-O14,8,specify the laboratory and industrial preparation of NH3;,1,1,locally checked
+Chemistry,C15-O15,C15-O15,8,identify the properties and uses of NH3;,1,1,locally checked
+Chemistry,C15-O16,C15-O16,8,"identify reagents for the laboratory preparation of HNO3, its properties and uses;",1,1,locally checked
+Chemistry,C15-O17,C15-O17,8,"specify the properties of N2O, NO, NO2 gases.",1,1,locally checked
+Chemistry,C15-O18,C15-O18,9,examine the relevance of nitrogen cycle to the environment;,1,1,locally checked
+Chemistry,C15-O19,C15-O19,9,identify allotropes of carbon;,1,1,locally checked
+Chemistry,C15-O20,C15-O20,9,predict reagents for the laboratory preparation of CO2;,1,1,locally checked
+Chemistry,C15-O21,C15-O21,9,specify the properties of CO2 and its uses;,1,1,locally checked
+Chemistry,C15-O22,C15-O22,9,determine the reagents for the laboratory preparation of CO;,1,1,locally checked
+Chemistry,C15-O23,C15-O23,9,predict the effects of CO on human;,1,1,locally checked
+Chemistry,C15-O24,C15-O24,9,identify the different forms of coal;,1,1,locally checked
+Chemistry,C15-O25,C15-O25,9,determine their uses;,1,1,locally checked
+Chemistry,C15-O26,C15-O26,9,specify the products of the destructive distillation of wood and coal; and,1,1,locally checked
+Chemistry,C15-O27,C15-O27,9,specify the uses of coke and synthesis gas.,1,1,locally checked
 Chemistry,C16-O01,C16-O01,9,specify the general properties of metals;,0,1,pending
 Chemistry,C16-O02,C16-O02,9,determine the method of extraction suitable for each metal;,1,1,locally checked
 Chemistry,C16-O03,C16-O03,9,relate the methods of extraction to the properties for the metals;,0,1,pending

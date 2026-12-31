@@ -144,7 +144,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,951], Mathematics:[29,415,1886],
-        Physics:[45,633,2959], Chemistry:[30,345,1425]
+        Physics:[45,633,2959], Chemistry:[30,345,1439]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -152,7 +152,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1702','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1716','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -391,6 +391,10 @@ def check_browser(browser, url):
     p.locator('.studyRow').filter(has_text='Liquids at rest').first.click()
     p.locator('#learningPanel .studyRow').first.click()
     assert p.evaluate("route.view==='lesson' && !$('roadmap').offsetHeight")
+    p.select_option("#sectionJump","2")
+    assert p.evaluate("document.activeElement.matches('.lesson-body') && document.activeElement.textContent.includes('specific gravity')")
+    p.go_back()
+    p.wait_for_function("route.section==null")
     y=p.evaluate("learnPage.scrollTop=150")
     p.evaluate("document.querySelector('#learningPanel .studyRow:last-child').click()")
     p.go_back()

@@ -307,3 +307,90 @@ LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word stress").body.push(["Locate pri
 
 // E03-O03.6
 LESSONS_CHEM_ENG.English.find(c=>c.topic==="Emphatic stress").body.push(["Connected speech and weak forms", "In “I can swim”, an unstressed can often sounds /kən/. In “Yes, I CAN”, the emphatic form is /kæn/. Try tapping the beat on swim and then on can. <details><summary>Does the weak vowel make the first sentence negative?</summary>No. The reduction reflects stress. The modal still expresses ability. Compare the actual words before inferring a change of meaning.</details>"]);
+
+// C15-O01.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Match gas sources and reagents", "Start by tracing atoms. Zinc displaces hydrogen from dilute hydrochloric acid. Zn + 2HCl → ZnCl₂ + H₂. Hydrogen can also come from hydrocarbons or water gas. Oxygen may come from decomposition of hydrogen peroxide, 2H₂O₂ → 2H₂O + O₂, or industrial air separation. Chlorine is produced industrially by electrolysis of brine. In textbook redox equations MnO₂ oxidises chloride in hydrochloric acid to chlorine. <details><summary>Is fractional distillation a reaction?</summary>No. It separates molecules already present.</details>"]);
+
+// C15-O01.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitrogen sources", "Air already contains N₂, so industrial separation exploits differences in volatility. In the laboratory equation NH₄NO₂ → N₂ + 2H₂O, two chemically different nitrogen atoms instead form one N₂ molecule. <details><summary>Where do all four hydrogen atoms go?</summary>Into two molecules of water. Nitrite and nitrate have different oxygen counts and cannot be interchanged in the equation.</details>"]);
+
+// C15-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Gas properties and relative density", "At equal temperature and pressure, equal volumes of ideal gases contain equal numbers of molecules. Density therefore follows molar mass. H₂ is much lighter than air, O₂ slightly denser and yellow-green Cl₂ much denser. Ammonia is highly soluble in water. <details><summary>Would collecting ammonia over water give a reliable volume?</summary>No. Much of it would dissolve. Never identify an unknown gas by smelling it.</details>"]);
+
+// C15-O04.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Link properties to industrial uses", "Hydrogen supplies hydrogen atoms for ammonia and hydrogenation. Oxygen supports rapid oxidation in steelmaking. Chlorine is used in disinfecting water and making PVC. Nitrogen provides a relatively unreactive atmosphere in packaging. <details><summary>Why not use oxygen in a packet of oily snacks?</summary>Oxygen can promote oxidation and rancidity. Nitrogen displaces much of it.</details>"]);
+
+// C15-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Interpret gas observations", "Use reported tests rather than trying them on an unknown gas. Hydrogen gives a squeaky pop in its standard test. Oxygen relights a glowing splint. Carbon dioxide clouds limewater. Ammonia turns damp red litmus blue. Chlorine can first redden then bleach damp blue litmus. <details><summary>Is an extinguished flame enough to identify CO₂?</summary>No. Nitrogen also fails to support ordinary combustion. Seek another observation.</details>"]);
+
+// C15-O06.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Distinguish chloride, sulphate, sulphite and sulphide", "Read results from separate samples. Chloride gives white AgCl with silver nitrate after nitric acid acidification. Sulphate gives white BaSO₄ with acidified barium chloride. Unlike sulphate, sulphite releases SO₂ on acidification. Sulphide can give black PbS with lead(II) ions. <details><summary>Why avoid hydrochloric acid before the silver test?</summary>It introduces chloride and can create a false positive. Interpret supplied laboratory records only.</details>"]);
+
+// C15-O06.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Separate ammonium and nitrate evidence", "NH₄⁺ + OH⁻ → NH₃ + H₂O explains the alkaline gas in an ammonium test. Nitrate needs a separate observation, such as the characteristic brown ring in the standard iron(II) test. <details><summary>Why can ammonia alone mislead in a nitrate reduction test?</summary>Existing ammonium can also supply ammonia. Evidence for a cation alone cannot identify its accompanying anion.</details>"]);
+
+// C15-O06.3
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbonate versus hydrogencarbonate", "Both ions release CO₂ with sufficient acid. For sodium salts, thermal behaviour distinguishes them. 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. Sodium carbonate remains stable under this gentle heating. <details><summary>Why does the cooled residue still fizz with acid?</summary>It contains carbonate. One mole of carbonate reacts with two moles of H⁺ to release one mole of CO₂.</details>"]);
+
+// C15-O07.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Hydrogen chloride and hydrochloric acid", "The textbook displacement equation NaCl + H₂SO₄ → NaHSO₄ + HCl shows a less volatile acid releasing hydrogen chloride. Molecular HCl gas dissolves readily in water. HCl + H₂O → H₃O⁺ + Cl⁻ explains the conducting acidic solution used for removing oxide scale from steel. <details><summary>Why specify damp litmus?</summary>Water allows ions to form. Dry hydrogen chloride does not give the ordinary aqueous indicator response on dry paper.</details>"]);
+
+// C15-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Allotropes of oxygen", "Allotropes are different structural forms of the same element in the same physical state. Ordinary oxygen is O₂ and ozone is O₃. For 2O₃ → 3O₂ six oxygen atoms remain six, but there are more molecules. <details><summary>What happens to 20 cm³ of ozone at matched temperature and pressure?</summary>Complete conversion gives 30 cm³ of ideal oxygen. Mass is unchanged.</details>"]);
+
+// C15-O09.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Ozone and ultraviolet radiation", "Stratospheric ozone absorbs much incoming ultraviolet radiation, particularly UV-B. Reduced ozone can increase exposure and skin damage. Near ground level ozone is a respiratory irritant. <details><summary>Does a thin ozone layer mean less visible light?</summary>The protective effect concerns ultraviolet radiation. Compare ultraviolet intensity while keeping incoming sunlight and cloud cover similar.</details>"]);
+
+// C15-O10.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Classify oxides by acid–base reactions", "Basic oxides such as CaO neutralise acids. Acidic oxides such as CO₂ react with alkalis. Amphoteric Al₂O₃ reacts with both acids and strong bases. Neutral CO shows neither ordinary behaviour. <details><summary>Must a basic oxide dissolve in water?</summary>No. Insoluble CuO neutralises acid. CuO + 2HCl → CuCl₂ + H₂O. Use reaction evidence rather than solubility alone.</details>"]);
+
+// C15-O11.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Sulphur allotropes and uses", "At atmospheric pressure rhombic sulphur is stable at room temperature. Above about 96 °C and below melting, monoclinic sulphur is stable. Both have S₈ rings arranged differently. Plastic sulphur contains long chains and slowly changes on standing. Sulphur is used in acid manufacture and vulcanisation. <details><summary>Is a different crystal shape proof of a new element?</summary>No. The atomic number remains 16.</details>"]);
+
+// C15-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Sulphur dioxide and hydrogen sulphide", "In reaction schemes an acid acting on a sulphite releases SO₂, whereas an acid acting on a metal sulphide such as FeS can release H₂S. SO₂ is an acidic oxide used in sulphuric acid manufacture and as a preservative. H₂S can precipitate metal sulphides in analytical chemistry. Both are toxic. <details><summary>Which gas contains sulphur at −2?</summary>H₂S. In SO₂ the two oxygen atoms give sulphur oxidation number +4.</details>"]);
+
+// C15-O13.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Contact process and acid behaviour", "Sulphur burns to SO₂. The reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ uses a vanadium(V) oxide catalyst near 450 °C. Absorption in concentrated sulphuric acid produces oleum for controlled industrial dilution. Direct hydration creates acid mist. Dilute sulphuric acid neutralises bases. Concentrated acid is also dehydrating. Aqueous SO₂ is conventionally represented as weak sulphurous acid H₂SO₃. <details><summary>Does the catalyst raise equilibrium yield?</summary>No. It speeds approach to equilibrium in both directions.</details>"]);
+
+// C15-O14.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Ammonia and the Haber process", "Laboratory equations use an ammonium salt and a strong base. Industry combines nitrogen and hydrogen. N₂ + 3H₂ ⇌ 2NH₃ is exothermic. High pressure favours two gas molecules over four. An iron catalyst and a temperature around 450 °C provide practical rates. Ammonia is condensed and unreacted gases recycled. <details><summary>Why not work at the lowest temperature?</summary>Yield would be favoured but reaction could be too slow.</details>"]);
+
+// C15-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Ammonia reactions and uses", "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ explains a weakly alkaline solution. Ammonia accepts a proton from acids. 2NH₃ + H₂SO₄ → (NH₄)₂SO₄ produces a nitrogen fertiliser. It also supplies nitrogen for nitric acid manufacture. <details><summary>Why two ammonia molecules?</summary>Each accepts one proton and the resulting two ammonium ions balance one sulphate ion.</details>"]);
+
+// C15-O16.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitric acid and thermal decomposition of nitrates", "In the Ostwald process ammonia is oxidised over a platinum-based catalyst to NO, then NO becomes NO₂. Absorption in water with oxygen gives nitric acid. The acid is an oxidising agent and is used in fertiliser manufacture. Most Group 1 nitrates give nitrite and oxygen on heating. Many other metal nitrates give oxide, NO₂ and oxygen. <details><summary>Which Group 1 exception forms an oxide?</summary>Lithium nitrate. Do not extend the sodium nitrate rule to every nitrate.</details>"]);
+
+// C15-O17.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitrogen oxides", "Colourless nitrogen monoxide reacts with oxygen. 2NO + O₂ → 2NO₂ produces brown nitrogen dioxide. NO₂ contributes to acidic rainfall, whereas NO is classified as a neutral oxide. N₂O is a different neutral oxide. <details><summary>Why can a gas turn brown only after exposure to air?</summary>Oxygen in air converts NO to NO₂. A colour change can identify a reaction rather than the original gas.</details>"]);
+
+// C15-O18.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitrogen cycle in a waterlogged field", "Follow nitrogen through a field. Atmospheric N₂ → fixation → ammonia or ammonium → nitrification → nitrite then nitrate → plant proteins → animal proteins. Decomposition returns organic nitrogen to ammonium. Denitrifying microbes can convert nitrate back to nitrogen gas under oxygen-poor conditions. <details><summary>Why can waterlogging lower available nitrate?</summary>Water fills air spaces and encourages denitrification. Fixation takes nitrogen in the opposite direction.</details>"]);
+
+// C15-O19.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbon structures and electrical contacts", "Each carbon in diamond bonds to four neighbours in a rigid network. Graphite has three bonds per carbon in sheets, mobile delocalised electrons and weak attractions between sheets. Fullerenes include cage molecules such as C₆₀. <details><summary>Why choose graphite for a conducting sliding contact?</summary>It conducts along the layers and they slide against one another. Diamond is hard but ordinarily an electrical insulator.</details>"]);
+
+// C15-O20.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbonate reaction and gas yield", "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. In excess dilute acid, 5 g of pure limestone with molar mass 100 g/mol gives 0.05 mol of CO₂. At 24 dm³/mol that is 1.2 dm³. <details><summary>How does crushing change the graph?</summary>A steeper initial rise reflects greater surface area. The final volume stays the same for equal pure masses and complete reaction.</details>"]);
+
+// C15-O21.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbon dioxide observations and uses", "CO₂ + Ca(OH)₂ → CaCO₃ + H₂O gives the white precipitate in limewater. Excess CO₂ can clear it as soluble calcium hydrogencarbonate forms. Solid CO₂ sublimes and cools packaged goods. CO₂ extinguishers displace oxygen around some fires. <details><summary>Why might a clear final solution mislead?</summary>The precipitate can form and then dissolve. Check the sequence of observations.</details>"]);
+
+// C15-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbon monoxide sources", "Insufficient air during combustion can give 2C + O₂ → 2CO. Vehicle exhaust and smouldering charcoal are possible sources. In written laboratory equations dehydration of methanoic acid by a dehydrating agent such as concentrated sulphuric acid corresponds to HCOOH → CO + H₂O. <details><summary>Why is this dehydration rather than oxidation?</summary>The carbon remains at +2 and the atoms removed form water. Never attempt to prepare this poisonous gas.</details>"]);
+
+// C15-O23.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Haemoglobin and incomplete combustion", "Carbon monoxide binds strongly to haemoglobin, reducing oxygen transport and hindering release of oxygen to tissues. It is colourless and odourless. A charcoal stove or generator indoors can cause poisoning even without visible smoke. <details><summary>Does an open window make indoor generator use safe?</summary>No. Keep generators outdoors away from openings. Leave suspected exposure immediately for fresh air and seek emergency assistance.</details>"]);
+
+// C15-O24.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coal rank", "Coalification generally raises fixed carbon and reduces moisture and volatile matter. Lignite → bituminous coal → anthracite gives increasing rank. Peat is a precursor. <details><summary>Can two samples be ranked by total mass?</summary>No. Compare composition on the same basis. Water and ash can distort a comparison between fuels.</details>"]);
+
+// C15-O25.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coal uses", "Lignite is often burned near mines because transporting its water content is costly. Suitable bituminous grades give metallurgical coke. Anthracite is a high-carbon, relatively low-smoke fuel. <details><summary>Does little smoke imply no climate impact?</summary>No. Complete combustion still releases CO₂. Distinguish visible soot from invisible gaseous products.</details>"]);
+
+// C15-O26.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Wood and coal products", "Destructive distillation decomposes material with air excluded. Wood gives charcoal, gases, tar and an aqueous condensate containing organic compounds including methanol and ethanoic acid. Coal gives coke, coal gas, coal tar and ammoniacal liquor. <details><summary>How is this different from fractional distillation?</summary>New substances are formed. Fractional distillation separates existing components by volatility.</details>"]);
+
+// C15-O27.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coke and synthesis gas in methanol production", "Coke provides heat and helps generate reducing CO in a blast furnace. Gasification with steam is represented by C + H₂O → CO + H₂. A synthesis gas mixture with adjusted proportions can supply methanol manufacture. CO + 2H₂ → CH₃OH. <details><summary>Is the first equation sufficient to give the exact methanol feed ratio?</summary>No. It produces one H₂ per CO while the methanol equation needs two. Count atoms before comparing feeds.</details>"]);

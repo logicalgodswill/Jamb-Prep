@@ -1,6 +1,6 @@
 Skill,Description,Reviewed IDs,Number-masked stems,Review priority
 P40-O12.1,identify isotopes from proton and neutron counts,2,2,inspect applications
-C15-O27.1,distinguish uses of coke and synthesis gas,1,1,single item
+C15-O27.1,distinguish uses of coke and synthesis gas,2,2,inspect applications
 C05-O01.1,evidence for a mixture,2,2,inspect applications
 C05-O01.2,identify dry volume proportions,7,7,inspect applications
 C05-O02.1,remove condensable impurities,2,2,inspect applications
@@ -860,34 +860,34 @@ C16-O23.1,crystallising copper sulfate,1,1,single item
 C16-O24.1,alloy constituents and applications,9,9,inspect applications
 C16-O25.1,advantage and tradeoff,1,1,single item
 C15-O01.1,source and reagents,3,3,inspect applications
-C15-O01.2,nitrogen sources,1,1,single item
-C15-O02.1,physical properties,1,1,single item
+C15-O01.2,nitrogen sources,2,2,inspect applications
+C15-O02.1,physical properties,2,2,inspect applications
 C15-O03.1,compare gas behaviour,2,2,inspect applications
 C15-O04.1,industrial uses,2,2,inspect applications
 C15-O05.1,gas observations,5,5,inspect applications
 C15-O06.1,chloride sulfate sulfite and sulfide,2,2,inspect applications
-C15-O06.2,ammonium and nitrate,1,1,single item
-C15-O06.3,carbonate and hydrogencarbonate,1,1,single item
+C15-O06.2,ammonium and nitrate,2,2,inspect applications
+C15-O06.3,carbonate and hydrogencarbonate,2,2,inspect applications
 C15-O07.1,hydrogen chloride and acid,2,2,inspect applications
-C15-O08.1,oxygen allotropes,1,1,single item
-C15-O09.1,ozone and ultraviolet,1,1,single item
+C15-O08.1,oxygen allotropes,2,2,inspect applications
+C15-O09.1,ozone and ultraviolet,2,2,inspect applications
 C15-O10.1,classify oxides,2,2,inspect applications
-C15-O11.1,sulfur forms and uses,1,1,single item
+C15-O11.1,sulfur forms and uses,2,2,inspect applications
 C15-O12.1,sulfur dioxide and hydrogen sulfide,5,5,inspect applications
 C15-O13.1,contact process and acid behaviour,8,5,inspect applications
 C15-O14.1,Haber and ammonium salts,8,4,inspect applications
 C15-O15.1,ammonia reactions and uses,4,4,inspect applications
 C15-O16.1,nitric acid and nitrates,2,2,inspect applications
 C15-O17.1,nitrogen oxides,3,3,inspect applications
-C15-O18.1,nitrogen cycle,1,1,single item
+C15-O18.1,nitrogen cycle,2,2,inspect applications
 C15-O19.1,carbon structures,2,2,inspect applications
-C15-O20.1,carbonate reaction,1,1,single item
-C15-O21.1,carbon dioxide observations and uses,1,1,single item
-C15-O22.1,carbon monoxide sources,1,1,single item
+C15-O20.1,carbonate reaction,2,2,inspect applications
+C15-O21.1,carbon dioxide observations and uses,2,2,inspect applications
+C15-O22.1,carbon monoxide sources,2,2,inspect applications
 C15-O23.1,haemoglobin and incomplete combustion,2,2,inspect applications
-C15-O24.1,coal rank,1,1,single item
+C15-O24.1,coal rank,2,2,inspect applications
 C15-O25.1,coal uses,2,2,inspect applications
-C15-O26.1,wood and coal products,1,1,single item
+C15-O26.1,wood and coal products,2,2,inspect applications
 P01-O01.1,linear and powered units,12,4,inspect applications
 P01-O02.1,select and read a scale,1,1,single item
 P01-O03.1,displacement volume,2,2,inspect applications
