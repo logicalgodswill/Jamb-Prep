@@ -1,6 +1,10 @@
 # JAMB Prep development progress
 
 
+### Remaining Physics and Chemistry records
+
+Hosted 53012308533 passed for 09d6720. Second-pass solutions matched the keys of all 139 remaining science records (68 Physics and 71 Chemistry). Reviewed slots 6,920. The 134 provisional identities are 80 Mathematics and 54 English. Local 2,000-paper regression, offline resume, 09d6720 upgrade and source checks passed. Next check quantitative methods and English usage independently. The absence of science items from this queue does not certify external academic accuracy.
+
 ### Reviewed representation across the working syllabus
 
 Hosted audit 53012021888 passed for d24d871. Checked 70 more questions in a separate solution pass including the remaining priority records, all three extended English passages and the complete cloze. Fixed two position-dependent explanations. The new passage groups stay intact, bringing the reviewed selection to 13 blocks and 80 passage items. The reviewed pool has 6,781 slots. Across the three batches all 192 priority records received a second review. Every one of 974 skills has a reviewed link across 594 source rows including the two repeated gravitation rows. This measures presence only. It does not establish adequate question variety, external certification or 2027 applicability.
