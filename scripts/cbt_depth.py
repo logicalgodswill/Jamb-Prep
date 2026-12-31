@@ -50,7 +50,7 @@ for subject,quota in [('English',60),('Mathematics',40),('Physics',40),('Chemist
         assert len(selected)==quota
         if previous:
             overlaps.append(len(previous&selected))
-            passages.append(len({slots[i]['p'] for i in previous&selected if slots[i].get('p')}))
+            passages.append(len({slots[i]['p'] for i in previous if slots[i].get('p')} & {slots[i]['p'] for i in selected if slots[i].get('p')}))
         previous=selected
         counts.update(selected)
         breadth.append(len(set().union(*(skills[slots[i]['id']] for i in selected))))
@@ -59,7 +59,8 @@ for subject,quota in [('English',60),('Mathematics',40),('Physics',40),('Chemist
     draws=Counter()
     for i in eligible:draws[levels.get(slots[i]['id'],'unknown')]+=counts[i]
     represented=set().union(*(skills[slots[i]['id']] for i in eligible if counts[i]))
-    result[subject]=dict(eligible=len(eligible),sampled=sum(counts[i]>0 for i in eligible),
+    mapped=set().union(*(skills[slots[i]['id']] for i in eligible))
+    result[subject]=dict(pool_slots=len(eligible),unsampled_skills=sorted(mapped-represented),sampled=sum(counts[i]>0 for i in eligible),
         distinct_skills=len(represented),adjacent_passage_reuses=sum(passages),mean_linked_skills=round(statistics.mean(breadth),2),
         consecutive_mean_repeat=round(statistics.mean(overlaps),2),consecutive_max_repeat=max(overlaps),
         mean_extra_same_masked_stem=round(statistics.mean(patterns),2),

@@ -1,0 +1,595 @@
+Subject,Objective,Evidence parent,Page,Description,Checked skills,Skills,Status
+Mathematics,M01-O01,M01-O01,2,"perform four basic operations (x,+,-,÷);",4,4,locally checked
+Mathematics,M01-O02,M01-O02,2,convert one base to another;,5,5,locally checked
+Mathematics,M01-O03,M01-O03,2,perform operations in modulo arithmetic.,5,5,locally checked
+Mathematics,M02-O01,M02-O01,2,"perform basic operations (x,+,-,÷)on fractions and decimals;",0,2,pending
+Mathematics,M02-O02,M02-O02,2,express to specified number of significant figures and decimal places;,0,2,pending
+Mathematics,M02-O03,M02-O03,2,"calculate simple interest, profit and loss per cent; ratio proportion, rate and percentage error;",0,4,pending
+Mathematics,M02-O04,M02-O04,2,solve problems involving share and VAT.,0,2,pending
+Mathematics,M03-O01,M03-O01,2,apply the laws of indices in calculation;,1,2,pending
+Mathematics,M03-O02,M03-O02,2,establish the relationship between indices and logarithms in solving problems;,0,1,pending
+Mathematics,M03-O03,M03-O03,2,solve equations involving indices;,0,1,pending
+Mathematics,M03-O04,M03-O04,2,solve problems in different bases in logarithms;,0,2,pending
+Mathematics,M03-O05,M03-O05,2,simplify and rationalize surds;,0,2,pending
+Mathematics,M03-O06,M03-O06,2,perform basic operations on surds.,1,2,pending
+Mathematics,M04-O01,M04-O01,2,"identify types of sets, i.e. empty, universal, complements, subsets, finite, infinite and disjoint sets;",0,4,pending
+Mathematics,M04-O02,M04-O02,2,solve problems involving cardinality of sets;,0,3,pending
+Mathematics,M04-O03,M04-O03,2,solve set problems using symbols;,1,3,pending
+Mathematics,M04-O04,M04-O04,2,use Venn diagrams to solve problems involving not more than 3 sets.,0,4,pending
+Mathematics,M05-O01,M05-O01,2,find the subject of the formula of a given equation;,0,1,pending
+Mathematics,M05-O02,M05-O02,2,apply factor and remainder theorem to factorize a given expression;,0,2,pending
+Mathematics,M05-O03,M05-O03,2,"multiply, divide polynomials of degree not more than 3 and determine values of defined and undefined expression;",0,3,pending
+Mathematics,M05-O04,M05-O04,3,"factorize by regrouping difference of two squares, perfect squares and cubic expressions; etc.",0,2,pending
+Mathematics,M05-O05,M05-O05,3,"solve simultaneous equations – one linear, one quadratic;",0,2,pending
+Mathematics,M05-O06,M05-O06,3,interpret graphs of polynomials including applications to maximum and minimum values.,0,2,pending
+Mathematics,M06-O01,M06-O01,3,"solve problems involving direct, inverse, joint and partial variations;",2,5,pending
+Mathematics,M06-O02,M06-O02,3,solve problems on percentage increase and decrease in variation.,0,3,pending
+Mathematics,M07-O01,M07-O01,3,solve problems on linear and quadratic inequalities;,1,3,pending
+Mathematics,M07-O02,M07-O02,3,interpret graphs of inequalities.,0,3,pending
+Mathematics,M08-O01,M08-O01,3,determine the nth term of a progression;,0,5,pending
+Mathematics,M08-O02,M08-O02,3,compute the sum of A. P. and G.P;,0,2,pending
+Mathematics,M08-O03,M08-O03,3,sum to infinity of a given G.P.,0,2,pending
+Mathematics,M09-O01,M09-O01,3,"solve problems involving closure, commutativity, associativity and distributivity;",0,5,pending
+Mathematics,M09-O02,M09-O02,3,solve problems involving identity and inverse elements.,0,2,pending
+Mathematics,M10-O01,M10-O01,3,"perform basic operations(x,+,-,÷) on matrices;",0,4,pending
+Mathematics,M10-O02,M10-O02,3,calculate determinants;,0,3,pending
+Mathematics,M10-O03,M10-O03,3,compute inverses of 2 x 2 matrices.,0,1,pending
+Mathematics,M11-O01,M11-O01,3,identify various types of lines and angles;,0,2,pending
+Mathematics,M11-O02,M11-O02,3,solve problems involving polygons;,0,3,pending
+Mathematics,M11-O03,M11-O03,3,calculate angles using circle theorems;,0,4,pending
+Mathematics,M11-O04,M11-O04,4,"identify construction procedures of special angles, e.g. 30º, 45º, 60º, 75º, 90º etc.",0,2,pending
+Mathematics,M12-O01,M12-O01,4,"calculate the perimeters and areas of triangles, quadrilaterals, circles and composite figures;",1,2,pending
+Mathematics,M12-O02,M12-O02,4,"find the length of an arc, a chord, perimeters and areas of sectors and segments of circles;",0,3,pending
+Mathematics,M12-O03,M12-O03,4,"calculate total surface areas and volumes of cuboids, cylinders. cones, pyramids, prisms, spheres and composite figures;",0,4,pending
+Mathematics,M12-O04,M12-O04,4,determine the distance between two points on the earth’s surface.,0,2,pending
+Mathematics,M13-O01,M13-O01,4,"identify and interpret loci relating to parallel lines, perpendicular bisectors, angle bisectors and circles.",2,10,pending
+Mathematics,M14-O01,M14-O01,4,determine the midpoint and gradient of a line segment;,0,4,pending
+Mathematics,M14-O02,M14-O02,4,find the distance between two points;,0,1,pending
+Mathematics,M14-O03,M14-O03,4,identify conditions for parallelism and perpendicularity;,0,2,pending
+Mathematics,M14-O04,M14-O04,4,"find the equation of a line in the two-point form, point-slope form, slope intercept form and the general form.",0,4,pending
+Mathematics,M15-O01,M15-O01,4,"calculate the sine, cosine and tangent of angles between - 360º ≤ Ɵ ≤ 360º;",0,2,pending
+Mathematics,M15-O02,M15-O02,4,"apply these special angles, e.g. 30º, 45º, 60º, 75º, 90º, 1050, 135º to solve simple problems in trigonometry;",0,2,pending
+Mathematics,M15-O03,M15-O03,4,solve problems involving angles of elevation and depression;,0,2,pending
+Mathematics,M15-O04,M15-O04,4,solve problems involving bearings;,0,1,pending
+Mathematics,M15-O05,M15-O05,4,apply trigonometric formulae to find areas of triangles;,0,3,pending
+Mathematics,M15-O06,M15-O06,4,solve problems involving sine and cosine graphs.,0,2,pending
+Mathematics,M16-O01,M16-O01,4,find the limit of a function;,0,3,pending
+Mathematics,M16-O02,M16-O02,4,differentiate explicit algebraic and simple trigonometrical functions.,0,4,pending
+Mathematics,M17-O01,M17-O01,5,"solve problems involving applications of rate of change, maxima and minima.",2,6,pending
+Mathematics,M18-O01,M18-O01,5,solve problems of integration involving algebraic and simple trigonometric functions;,0,4,pending
+Mathematics,M18-O02,M18-O02,5,calculate area under the curve (simple cases only).,0,2,pending
+Mathematics,M19-O01,M19-O01,5,identify and interpret frequency distribution tables;,0,3,pending
+Mathematics,M19-O02,M19-O02,5,"interpret information on histogram, bar chat and pie chart.",0,4,pending
+Mathematics,M20-O01,M20-O01,5,"calculate the mean, mode and median of ungrouped and grouped data (simple cases only);",1,7,pending
+Mathematics,M20-O02,M20-O02,5,"use Ogive to find the median, quartiles and percentiles.",0,3,pending
+Mathematics,M21-O01,M21-O01,5,"calculate the range, mean deviation, variance and standard deviation of ungrouped and grouped data.",1,9,pending
+Mathematics,M22-O01,M22-O01,5,solve simple problems involving permutation and combination.,1,5,pending
+Mathematics,M23-O01,M23-O01,5,solve simple problems in probability (including addition and multiplication).,2,6,pending
+Physics,P01-O01,P01-O01,1,"identify the units of length, area and volume;",0,1,pending
+Physics,P01-O02,P01-O02,1,use different measuring instruments;,0,1,pending
+Physics,P01-O03,P01-O03,1,"determine the lengths, surface areas and volume of regular and irregular bodies;",0,2,pending
+Physics,P01-O04,P01-O04,1,identify the unit of mass;,0,1,pending
+Physics,P01-O05,P01-O05,1,"use simple beam balance, e.g Buchart’s balance and chemical balance;",0,1,pending
+Physics,P01-O06,P01-O06,1,identify the unit of time;,0,1,pending
+Physics,P01-O07,P01-O07,1,use different time-measuring devices;,1,1,locally checked
+Physics,P01-O08,P01-O08,1,relate the fundamental physical quantities to their units;,0,1,pending
+Physics,P01-O09,P01-O09,2,deduce the units of derived physical quantities;,0,1,pending
+Physics,P01-O10,P01-O10,2,determine the dimensions of physical quantities;,0,1,pending
+Physics,P01-O11,P01-O11,2,use the dimensions to determine the units of physical quantities;,0,1,pending
+Physics,P01-O12,P01-O12,2,test the homogeneity of an equation;,0,1,pending
+Physics,P01-O13,P01-O13,2,determine the accuracy of measuring instruments;,0,1,pending
+Physics,P01-O14,P01-O14,2,estimate simple errors;,0,2,pending
+Physics,P01-O15,P01-O15,2,express measurements in standard form.,1,1,locally checked
+Physics,P02-O01,P02-O01,2,"use strings, meter ruler and engineering calipers, vernier calipers and micrometer, screw guage;",0,1,pending
+Physics,P02-O02,P02-O02,2,note the degree of accuracy;,0,1,pending
+Physics,P02-O03,P02-O03,2,identify distance travel in a specified direction;,0,1,pending
+Physics,P02-O04,P02-O04,2,use compass and protractor to locate points/directions;,0,1,pending
+Physics,P02-O05,P02-O05,2,use Cartesians systems to locate positions in x-y plane;,0,1,pending
+Physics,P02-O06,P02-O06,2,plot graph and draw inference from the graph.,0,1,pending
+Physics,P03-O01,P03-O01,2,distinguish between scalar and vector quantities;,0,1,pending
+Physics,P03-O02,P03-O02,2,give examples of scalar and vector quantities;,1,1,locally checked
+Physics,P03-O03,P03-O03,2,determine the resultant of two or more vectors;,0,4,pending
+Physics,P03-O04,P03-O04,3,determine relative velocity;,1,2,pending
+Physics,P03-O05,P03-O05,3,resolve vectors into two perpendicular components;,0,2,pending
+Physics,P03-O06,P03-O06,3,use graphical methods to solve vector problems.,0,2,pending
+Physics,P04-O01,P04-O01,3,identify different types of motion;,0,1,pending
+Physics,P04-O02,P04-O02,3,solve numerical problem on collinear motion;,0,1,pending
+Physics,P04-O03,P04-O03,3,identify force as cause of motion;,0,1,pending
+Physics,P04-O04,P04-O04,3,identify push and pull as forms of force;,0,1,pending
+Physics,P04-O05,P04-O05,3,"identify electric and magnetic attractions, gravitational pull as forms of field forces;",0,1,pending
+Physics,P04-O06,P04-O06,3,"differentiate between speed, velocity and acceleration;",0,1,pending
+Physics,P04-O07,P04-O07,3,deduce equations of uniformly accelerated motion;,0,1,pending
+Physics,P04-O08,P04-O08,3,solve problems of motion under gravity;,0,1,pending
+Physics,P04-O09,P04-O09,3,interpret distance-time graph and velocity-time graph;,0,2,pending
+Physics,P04-O10,P04-O10,3,compute instantaneous velocity and acceleration;,0,1,pending
+Physics,P04-O11,P04-O11,3,"establish expressions for the range, maximum height and time of flight of projectiles, rockets, missiles",0,1,pending
+Physics,P04-O12,P04-O12,3,solve problems involving projectile motion;,0,2,pending
+Physics,P04-O13,P04-O13,3,solve numerical problems involving impulse and momentum;,0,1,pending
+Physics,P04-O14,P04-O14,3,interpretation of area under force – time graph;,0,1,pending
+Physics,P04-O15,P04-O15,3,interpret Newton’s laws of motion;,0,1,pending
+Physics,P04-O16,P04-O16,3,"compare inertia, mass and force;",0,1,pending
+Physics,P04-O17,P04-O17,3,deduce the relationship between mass and acceleration;,0,1,pending
+Physics,P04-O18,P04-O18,4,interpret the law of conservation of linear momentum and application;,0,1,pending
+Physics,P04-O19,P04-O19,4,"establish expression for angular velocity, angular acceleration and centripetal force;",0,2,pending
+Physics,P04-O20,P04-O20,4,solve numerical problems involving motion in a circle;,0,1,pending
+Physics,P04-O21,P04-O21,4,establish the relationship between period and frequency;,0,2,pending
+Physics,P04-O22,P04-O22,4,analyse the energy changes occurring during S.H.M;,0,1,pending
+Physics,P04-O23,P04-O23,4,identify different types of forced vibration;,0,1,pending
+Physics,P04-O24,P04-O24,4,enumerate applications of resonance.,0,1,pending
+Physics,P05-O01,P05-O01,4,identify the expression for gravitational force between two bodies;,1,1,locally checked
+Physics,P05-O02,P05-O02,4,apply Newton’s law of universal gravitation;,0,2,pending
+Physics,P05-O03,P05-O03,4,give examples of conservative and non- conservative fields;,0,1,pending
+Physics,P05-O04,P05-O04,4,deduce the expression for gravitational field potentials;,0,1,pending
+Physics,P05-O05,P05-O05,4,identify the causes of variation of g on the earth’s surface;,0,1,pending
+Physics,P05-O06,P05-O06,4,differentiate between mass and weight;,0,1,pending
+Physics,P05-O07,P05-O07,4,determine escape velocity.,0,1,pending
+Physics,P06-O01,P06-O01,5,apply the conditions for the equilibrium of coplanar forces to solve problems;,0,1,pending
+Physics,P06-O02,P06-O02,5,use triangle and polygon laws of forces to solve equilibrium problems;,0,1,pending
+Physics,P06-O03,P06-O03,5,use Lami’s theorem to solve problems;,0,2,pending
+Physics,P06-O04,P06-O04,5,analyse the principle of moment of a force;,0,1,pending
+Physics,P06-O05,P06-O05,5,determine moment of a force and couple;,0,2,pending
+Physics,P06-O06,P06-O06,5,describe some applications of moment of a force and couple;,0,1,pending
+Physics,P06-O07,P06-O07,5,apply the conditions for the equilibrium of rigid bodies to solve problems;,0,2,pending
+Physics,P06-O08,P06-O08,5,resolve forces into two perpendicular directions;,0,1,pending
+Physics,P06-O09,P06-O09,5,determine the resultant and equilibrant of forces;,0,2,pending
+Physics,P06-O10,P06-O10,5,"differentiate between stable, unstable and neutral equilibra.",0,1,pending
+Physics,P07-O01,P07-O01,5,"differentiate between work, energy and power;",0,1,pending
+Physics,P07-O02,P07-O02,5,"compare different forms of energy, giving examples;",0,1,pending
+Physics,P07-O03,P07-O03,5,apply the principle of conservation of energy;,0,1,pending
+Physics,P07-O04,P07-O04,5,examine the transformation between different forms of energy;,0,1,pending
+Physics,P07-O05,P07-O05,5,interpret the area under the force –distance curve.,0,1,pending
+Physics,P07-O06,P07-O06,5,"solve numerical problems in work, energy and power.",0,4,pending
+Physics,P08-O01,P08-O01,5,itemize the sources of energy;,0,1,pending
+Physics,P08-O02,P08-O02,5,"distinguish between renewable and non- renewable energy, examples should be given;",0,1,pending
+Physics,P08-O03,P08-O03,5,identify methods of energy transition;,0,1,pending
+Physics,P08-O04,P08-O04,6,explain the importance of energy in the development of the society;,0,1,pending
+Physics,P08-O05,P08-O05,6,analyze the effect of energy use to the environment;,0,1,pending
+Physics,P08-O06,P08-O06,6,identify the impact of energy on the environment;,0,1,pending
+Physics,P08-O07,P08-O07,6,identify energy sources that are friendly or hazardous to the environment;,1,1,locally checked
+Physics,P08-O08,P08-O08,6,identify energy uses in their immediate environment;,1,1,locally checked
+Physics,P08-O09,P08-O09,6,suggests ways of safe energy use,0,1,pending
+Physics,P08-O10,P08-O10,6,state different forms of energy conversion.,0,2,pending
+Physics,P09-O01,P09-O01,6,differentiate between static and dynamic friction;,0,1,pending
+Physics,P09-O02,P09-O02,6,determine the coefficient of limiting friction;,1,2,pending
+Physics,P09-O03,P09-O03,6,compare the advantages and disadvantages of friction;,0,1,pending
+Physics,P09-O04,P09-O04,6,suggest ways by which friction can be reduced;,0,1,pending
+Physics,P09-O05,P09-O05,6,analyse factors that affect viscosity and terminal velocity;,0,2,pending
+Physics,P09-O06,P09-O06,6,apply Stoke’s law.,0,1,pending
+Physics,P10-O01,P10-O01,6,identify different types of simple machines;,0,1,pending
+Physics,P10-O02,P10-O02,6,solve problems involving simple machines.,1,5,pending
+Physics,P11-O01,P11-O01,7,interpret force-extension curves;,0,2,pending
+Physics,P11-O02,P11-O02,7,interpret Hooke’s law and Young’s modulus of a material;,0,2,pending
+Physics,P11-O03,P11-O03,7,use spring balance to measure force;,0,1,pending
+Physics,P11-O04,P11-O04,7,determine the work done in spring and elastic strings.,0,2,pending
+Physics,P12-O01,P12-O01,7,recognize the S.I units of pressure (Pa);,0,2,pending
+Physics,P12-O02,P12-O02,7,identify pressure measuring instruments;,0,2,pending
+Physics,P12-O03,P12-O03,7,relate the variation of pressure to height;,0,1,pending
+Physics,P12-O04,P12-O04,7,use a barometer as an altimeter;,0,1,pending
+Physics,P12-O05,P12-O05,7,determine the relationship between pressure depth and density;,0,1,pending
+Physics,P12-O06,P12-O06,7,apply the principle of transmission of pressure in liquids to solve problems;,0,1,pending
+Physics,P12-O07,P12-O07,7,determine and apply the principle of pressure in liquid.,0,2,pending
+Physics,P13-O01,P13-O01,7,distinguish between density and relative density of substances;,3,3,locally checked
+Physics,P13-O02,P13-O02,7,determine the upthrust on a body immersed in a liquid;,2,2,locally checked
+Physics,P13-O03,P13-O03,7,apply Archimedes’ principle and law of floatation to solve problems.,3,3,locally checked
+Physics,P14-O01,P14-O01,7,identify thermometric properties of materials that are used for different thermometers;,0,1,pending
+Physics,P14-O02,P14-O02,7,calibrate thermometers;,0,1,pending
+Physics,P14-O03,P14-O03,7,"differentiate between temperature scales e.g. Celsius, Faranheight and Kelvin;",0,1,pending
+Physics,P14-O04,P14-O04,7,compare the types of thermometers;,0,1,pending
+Physics,P14-O05,P14-O05,7,convert from one scale of temperature to another.,0,2,pending
+Physics,P15-O01,P15-O01,8,determine linear and volume expansivities;,0,2,pending
+Physics,P15-O02,P15-O02,8,assess the effects and applications of thermal expansivities;,0,1,pending
+Physics,P15-O03,P15-O03,8,determine the relationship between different expansivities;,0,1,pending
+Physics,P15-O04,P15-O04,8,"determine volume, apparent, and real expansivities of liquids;",0,2,pending
+Physics,P15-O05,P15-O05,8,analyse the anomalous expansion of water.,0,1,pending
+Physics,P16-O01,P16-O01,8,interpret the gas laws;,0,1,pending
+Physics,P16-O02,P16-O02,8,use expression of these laws to solve numerical problems;,0,5,pending
+Physics,P16-O03,P16-O03,8,interpret Van der waal equation for one mole of a real gas.,0,1,pending
+Physics,P17-O01,P17-O01,8,differentiate between heat capacity and specific heat capacity;,0,2,pending
+Physics,P17-O02,P17-O02,8,determine heat capacity and specific heat capacity using simple methods;,0,3,pending
+Physics,P17-O03,P17-O03,8,solve numerical problems.,0,2,pending
+Physics,P18-O01,P18-O01,9,differentiate between latent heat and specific latent heats of fusion and vaporization;,0,2,pending
+Physics,P18-O02,P18-O02,9,"differentiate between melting, evaporation and boiling;",0,2,pending
+Physics,P18-O03,P18-O03,9,examine the effects of pressure and of dissolved substance on boiling and melting points.,0,2,pending
+Physics,P18-O04,P18-O04,9,solve numerical problems.,0,3,pending
+Physics,P19-O01,P19-O01,9,distinguish between saturated and unsaturated vapours;,0,1,pending
+Physics,P19-O02,P19-O02,9,relate saturated vapour pressure to boiling point;,0,1,pending
+Physics,P19-O03,P19-O03,9,determine S.V.P by barometer tube method;,0,1,pending
+Physics,P19-O04,P19-O04,9,"differentiate between dew point, humidity and relative humidity;",0,2,pending
+Physics,P19-O05,P19-O05,9,estimate the humidity of the atmosphere using wet and dry bulb hygrometers;,0,2,pending
+Physics,P19-O06,P19-O06,9,solve numerical problems.,0,2,pending
+Physics,P20-O01,P20-O01,9,differentiate between atoms and molecules;,0,2,pending
+Physics,P20-O02,P20-O02,9,"use molecular theory to explain Brownian motion, diffusion, surface, tension, capillarity, adhesion, cohesion and angle of contact;",0,4,pending
+Physics,P20-O03,P20-O03,9,examine the assumptions of kinetic theory;,0,1,pending
+Physics,P20-O04,P20-O04,9,"interpret kinetic theory, the pressure exerted by gases, Boyle’s law, Charles’s law, melting, boiling, vaporization, change in temperature, evaporation, etc.",0,5,pending
+Physics,P21-O01,P21-O01,10,"differentiate between conduction, convection and radiation as modes of heat transfer;",1,1,locally checked
+Physics,P21-O02,P21-O02,10,"solve problems on temperature gradient, thermal conductivity and heat flux;",0,4,pending
+Physics,P21-O03,P21-O03,10,assess the effect of the nature of the surface on the energy radiated and absorbed by it;,0,1,pending
+Physics,P21-O04,P21-O04,10,compare the conductivities of common materials;,0,1,pending
+Physics,P21-O05,P21-O05,10,relate the component part of the working of the thermos flask;,0,1,pending
+Physics,P21-O06,P21-O06,10,differentiate between land and sea breeze;,0,1,pending
+Physics,P21-O07,P21-O07,10,"analyse the principles of operating internal combustion jet engines, rockets.",0,2,pending
+Physics,P22-O01,P22-O01,10,interpret wave motion;,0,1,pending
+Physics,P22-O02,P22-O02,10,identify vibrating systems as sources of waves;,0,1,pending
+Physics,P22-O03,P22-O03,10,use waves as a mode of energy transfer;,0,1,pending
+Physics,P22-O04,P22-O04,10,distinguish between particle motion and wave motion;,0,1,pending
+Physics,P22-O05,P22-O05,10,relate frequency and wave length to wave velocity;,0,1,pending
+Physics,P22-O06,P22-O06,10,"determine phase difference, wave number and wave vector;",0,1,pending
+Physics,P22-O07,P22-O07,10,use the progressive wave equation to compute basic wave parameters;,0,1,pending
+Physics,P22-O08,P22-O08,10,differentiate between mechanical and electromagnetic waves;,0,1,pending
+Physics,P22-O09,P22-O09,10,differentiate between longitudinal and transverse waves;,1,1,locally checked
+Physics,P22-O10,P22-O10,10,distinguish between stationary and progressive waves;,0,1,pending
+Physics,P22-O11,P22-O11,10,"indicate the example of waves generated from springs, ropes, stretched strings and the ripple tank;",1,1,locally checked
+Physics,P22-O12,P22-O12,10,"differentiate between reflection, refraction, diffraction and plane polarization of waves;",0,1,pending
+Physics,P22-O13,P22-O13,11,analyse the principle of superposition of waves;,0,1,pending
+Physics,P22-O14,P22-O14,11,"solve numerical problems on waves explain the phenomenon of beat, beat frequency and uses;",0,1,pending
+Physics,P22-O15,P22-O15,11,explain Doppler effect of sound and application,0,1,pending
+Physics,P23-O01,P23-O01,11,determine the need for a material medium in the propagation of sound waves;,0,1,pending
+Physics,P23-O02,P23-O02,11,"compare the speed of sound in solids, liquids and air;",0,1,pending
+Physics,P23-O03,P23-O03,11,relate the effects of temperature and pressure to the speed of sound in air;,0,1,pending
+Physics,P23-O04,P23-O04,11,"solve problem on echoes, reverberation and speed;",0,1,pending
+Physics,P23-O05,P23-O05,11,compare the disadvantages and advantages of echoes.,1,1,locally checked
+Physics,P23-O06,P23-O06,11,"solve problems on echo, reverberation and speed of sound.",0,1,pending
+Physics,P24-O01,P24-O01,11,differentiate between noise and musical notes;,0,1,pending
+Physics,P24-O02,P24-O02,11,"analyse quality, pitch, intensity and loudness of sound notes;",0,1,pending
+Physics,P24-O03,P24-O03,11,evaluate the application of (ii) above in the construction of musical instruments;,0,1,pending
+Physics,P24-O04,P24-O04,11,identify overtones by vibrating stings and air columns;,0,1,pending
+Physics,P24-O05,P24-O05,11,itemize acoustical examples of resonance;,0,1,pending
+Physics,P24-O06,P24-O06,11,determine the frequencies of notes emitted by air columns in open and closed pipes in relation to their lengths.,0,1,pending
+Physics,P25-O01,P25-O01,11,compare the natural and artificial sources of light;,0,1,pending
+Physics,P25-O02,P25-O02,12,differentiate between luminous and non luminous objects;,0,1,pending
+Physics,P25-O03,P25-O03,12,"relate the speed, frequency and wavelength of light;",0,1,pending
+Physics,P25-O04,P25-O04,12,interpret the formation of shadows and eclipses;,0,2,pending
+Physics,P25-O05,P25-O05,12,solve problems using the principle of operation of a pin-hole camera.,0,2,pending
+Physics,P26-O01,P26-O01,12,interpret the laws of reflection;,0,1,pending
+Physics,P26-O02,P26-O02,12,"illustrate the formation of images by plane, concave and convex mirrors;",0,1,pending
+Physics,P26-O03,P26-O03,12,apply the mirror formula to solve optical problems;,0,1,pending
+Physics,P26-O04,P26-O04,12,determine the linear magnification;,0,2,pending
+Physics,P26-O05,P26-O05,12,"apply the laws of reflection of light to the working of periscope, kaleidoscope and the sextant.",0,1,pending
+Physics,P27-O01,P27-O01,12,interpret the laws of reflection;,0,1,pending
+Physics,P27-O02,P27-O02,12,determine the refractive index of glass and liquid using Snell’s law;,0,1,pending
+Physics,P27-O03,P27-O03,12,determine the refractive index using the principle of real and apparent depth;,0,1,pending
+Physics,P27-O04,P27-O04,12,determine the conditions necessary for total internal reflection;,0,1,pending
+Physics,P27-O05,P27-O05,12,"examine the use of periscope, prism, binoculars, optical fibre;",0,1,pending
+Physics,P27-O06,P27-O06,12,apply the principles of total internal reflection to the formation of mirage;,0,1,pending
+Physics,P27-O07,P27-O07,12,use of lens formula and ray diagrams to solve optical numerical problems;,0,2,pending
+Physics,P27-O08,P27-O08,12,determine the magnification of an image;,0,1,pending
+Physics,P27-O09,P27-O09,12,calculate the refractive index of a glass prism using minimum deviation formula.,0,1,pending
+Physics,P28-O01,P28-O01,13,apply the principles of operation of optical instruments to solve problems;,0,1,pending
+Physics,P28-O02,P28-O02,13,distinguish between the human eye and the cameras;,0,1,pending
+Physics,P28-O03,P28-O03,13,calculate the power of a lens;,0,1,pending
+Physics,P28-O04,P28-O04,13,evaluate the angular magnification of optical instruments;,0,1,pending
+Physics,P28-O05,P28-O05,13,determine the near and far points;,0,1,pending
+Physics,P28-O06,P28-O06,13,detect sight defects and their corrections.,0,1,pending
+Physics,P29-O01,P29-O01,13,identify primary colours and obtain secondary colours by mixing;,0,1,pending
+Physics,P29-O02,P29-O02,13,understand the formation of rainbow;,0,2,pending
+Physics,P29-O03,P29-O03,13,deduce why objects have colours;,0,1,pending
+Physics,P29-O04,P05-O01,13,relate the expression for gravitational force between two bodies;,1,1,locally checked
+Physics,P29-O05,P05-O02,13,apply Newton’s law of universal gravitation;,0,2,pending
+Physics,P29-O06,P29-O06,13,analyse colours using colour filters;,0,1,pending
+Physics,P29-O07,P29-O07,13,"analyse the electromagnetic spectrum in relation to their wavelengths, sources, detection and uses.",0,2,pending
+Physics,P30-O01,P30-O01,13,identify charges;,0,2,pending
+Physics,P30-O02,P30-O02,13,examine uses of an electroscope;,0,1,pending
+Physics,P30-O03,P30-O03,13,apply Coulomb’s square law of electrostatics to solve problems;,0,1,pending
+Physics,P30-O04,P30-O04,13,deduce expressions for electric field intensity and potential difference;,0,2,pending
+Physics,P30-O05,P30-O05,13,identify electric field flux patterns of isolated and interacting charges;,0,1,pending
+Physics,P30-O06,P30-O06,14,analyse the distribution of charges on a conductor and how it is used in lightening conductors.,0,1,pending
+Physics,P31-O01,P31-O01,14,determine uses of capacitors;,1,1,locally checked
+Physics,P31-O02,P31-O02,14,analyse parallel plate capacitors;,0,1,pending
+Physics,P31-O03,P31-O03,14,determine the capacitance of a capacitor;,0,1,pending
+Physics,P31-O04,P31-O04,14,analyse the factors that affect the capacitance of a capacitor;,0,2,pending
+Physics,P31-O05,P31-O05,14,solve problems involving the arrangement of a capacitor;,1,2,pending
+Physics,P31-O06,P31-O06,14,determine the energy stored in capacitors.,0,1,pending
+Physics,P32-O01,P32-O01,14,identify the defects of the simple voltaic cell and their correction;,0,2,pending
+Physics,P32-O02,P32-O02,14,compare different types of cells including solar cell;,1,3,pending
+Physics,P32-O03,P32-O03,14,compare the advantages of lead-acid and Nikel iron accumulator;,0,1,pending
+Physics,P32-O04,P32-O04,14,solve problems involving series and parallel combination of cells.,1,4,pending
+Physics,P33-O01,P33-O01,14,"differentiate between emf, p.d., current and internal resistant of a cell;",0,1,pending
+Physics,P33-O02,P33-O02,14,apply Ohm’s law to solve problems;,0,1,pending
+Physics,P33-O03,P33-O03,14,use metre bridge to calculate resistance;,0,1,pending
+Physics,P33-O04,P33-O04,14,compute effective total resistance of both parallel and series arrangement of resistors;,0,3,pending
+Physics,P33-O05,P33-O05,14,determine the resistivity and the conductivity of a conductor;,0,2,pending
+Physics,P33-O06,P33-O06,14,measure emf. current and internal resistance of a cell using the potentiometer;,1,3,pending
+Physics,P33-O07,P33-O07,15,identify the advantages of the potentiometer;,0,1,pending
+Physics,P33-O08,P33-O08,15,apply Kirchoff’s law in electrical networks.,0,2,pending
+Physics,P34-O01,P34-O01,15,apply the expressions of electrical energy and power to solve problems;,0,2,pending
+Physics,P34-O02,P34-O02,15,analyse how power is transmitted from the power station to the consumer;,0,1,pending
+Physics,P34-O03,P34-O03,15,identify the heating effects of current and its uses;,0,1,pending
+Physics,P34-O04,P34-O04,15,identify the advantages of parallel arrangement over series;,0,1,pending
+Physics,P34-O05,P34-O05,15,determine the fuse rating.,0,1,pending
+Physics,P35-O01,P35-O01,15,give examples of natural and artificial magnets;,0,1,pending
+Physics,P35-O02,P35-O02,15,differentiate between the magnetic properties of soft iron and steel;,0,1,pending
+Physics,P35-O03,P35-O03,15,identify the various methods of making magnets and demagnetizing magnets;,0,2,pending
+Physics,P35-O04,P35-O04,15,describe how to keep a magnet from losing its magnetism;,0,1,pending
+Physics,P35-O05,P35-O05,15,determine the flux pattern exhibited when two magnets are placed together pole to pole;,0,2,pending
+Physics,P35-O06,P35-O06,15,"determine the flux of a current carrying conductor, circular wire and solenoid including the polarity of the solenoid;",0,3,pending
+Physics,P35-O07,P35-O07,15,determine the flux pattern of a magnet placed in the earth’s magnetic fields;,0,1,pending
+Physics,P35-O08,P35-O08,15,identify the magnetic elements of the earth’s flux;,0,1,pending
+Physics,P35-O09,P35-O09,15,determine the variation of earth’s magnetic field on the earth’s surface;,1,1,locally checked
+Physics,P35-O10,P35-O10,15,examine the applications of the earth’s magnetic field.,0,2,pending
+Physics,P36-O01,P36-O01,16,determine the direction of force on a current carrying conductor using Fleming’s left-hand rule;,1,4,pending
+Physics,P36-O02,P36-O02,16,interpret the attractive and repulsive forces between two parallel current-carrying conductors using diagrams;,0,2,pending
+Physics,P36-O03,P36-O03,16,"determine the relationship between the force, magnetic field strength, velocity and the angle through which the charge enters the field;",0,2,pending
+Physics,P36-O04,P36-O04,16,interpret the working of the d. c. motor;,0,1,pending
+Physics,P36-O05,P36-O05,16,analyse the principle of electromagnets and give examples of its application;,0,2,pending
+Physics,P36-O06,P36-O06,16,compare moving iron and moving coil instruments;,0,1,pending
+Physics,P36-O07,P36-O07,16,convert a galvanometer into an ammeter or a voltmeter;,0,2,pending
+Physics,P36-O08,P36-O08,16,identify the factors affecting the sensitivity of a galvanometer.,0,1,pending
+Physics,P37-O01,P37-O01,16,interpret the laws of electromagnetic induction;,0,1,pending
+Physics,P37-O02,P37-O02,16,identify factors affecting induced emf;,0,1,pending
+Physics,P37-O03,P37-O03,16,recognize how Lenz’s law illustrates the principle of conservation of energy;,0,1,pending
+Physics,P37-O04,P37-O04,16,interpret the diagrammatic set up of A. C. generators;,0,1,pending
+Physics,P37-O05,P37-O05,16,identify the types of transformer;,0,1,pending
+Physics,P37-O06,P37-O06,16,examine principles of operation of transformers;,0,1,pending
+Physics,P37-O07,P37-O07,16,assess the functions of an induction coil;,0,1,pending
+Physics,P37-O08,P37-O08,16,draw some conclusions from the principles of operation of an induction coil;,0,1,pending
+Physics,P37-O09,P37-O09,16,interpret the inductance of an inductor;,0,1,pending
+Physics,P37-O10,P37-O10,16,recognize units of inductance;,0,1,pending
+Physics,P37-O11,P37-O11,16,calculate the effective total inductance in series and parallel arrangement;,0,1,pending
+Physics,P37-O12,P37-O12,16,deduce the expression for the energy stored in an inductor;,0,1,pending
+Physics,P37-O13,P37-O13,16,examine the applications of inductors;,0,1,pending
+Physics,P37-O14,P37-O14,17,describe the method by which eddy current losses can be reduced;,0,1,pending
+Physics,P37-O15,P37-O15,17,determine ways by which eddy currents can be used.,0,1,pending
+Physics,P38-O01,P38-O01,17,identify a.c. current and d.c. voltage;,0,2,pending
+Physics,P38-O02,P38-O02,17,differentiate between the peak and r.m.s. values of a.c.;,0,1,pending
+Physics,P38-O03,P38-O03,17,determine the phase difference between current and voltage;,0,1,pending
+Physics,P38-O04,P38-O04,17,interpret R-L-C circuits;,0,2,pending
+Physics,P38-O05,P38-O05,17,analyse vector diagrams;,0,1,pending
+Physics,P38-O06,P38-O06,17,"calculate the effective voltage, reactance and impedance;",0,3,pending
+Physics,P38-O07,P38-O07,17,recognize the condition by which the circuit is at resonance;,0,1,pending
+Physics,P38-O08,P38-O08,17,determine the resonant frequency of R-L-C arrangement;,0,1,pending
+Physics,P38-O09,P38-O09,17,"determine the instantaneous power, average power and the power factor in a. c. circuits.",0,2,pending
+Physics,P39-O01,P39-O01,17,distinguish between electrolytes and non- electrolytes;,0,1,pending
+Physics,P39-O02,P39-O02,17,analyse the processes of electrolysis;,1,2,pending
+Physics,P39-O03,P39-O03,17,apply Faraday’s laws of electrolysis to solve problems;,0,2,pending
+Physics,P39-O04,P39-O04,17,analyse discharge through gases;,0,1,pending
+Physics,P39-O05,P39-O05,17,determine some applications/uses of conduction of electricity through gases.,0,1,pending
+Physics,P40-O01,P40-O01,17,identify the models of the atom and write their limitations;,0,1,pending
+Physics,P40-O02,P40-O02,17,describe elementary structure of the atom;,0,1,pending
+Physics,P40-O03,P40-O03,17,differentiate between the energy levels and spectra of atoms;,0,1,pending
+Physics,P40-O04,P40-O04,18,compare thermionic emission and photoelectric emission;,0,1,pending
+Physics,P40-O05,P40-O05,18,apply Einstein’s equation to solve problems of photoelectric effect;,0,1,pending
+Physics,P40-O06,P40-O06,18,calculate the stopping potential;,0,1,pending
+Physics,P40-O07,P40-O07,18,relate some application of thermionic emission and photoelectric effects;,0,1,pending
+Physics,P40-O08,P40-O08,18,interpret the process involved in the production of x-rays;,0,1,pending
+Physics,P40-O09,P40-O09,18,dentify some properties and applications of x-rays;,0,1,pending
+Physics,P40-O10,P40-O10,18,analyse elementary radioactivity;,0,1,pending
+Physics,P40-O11,P40-O11,18,distinguish between stable and unstable nuclei;,0,1,pending
+Physics,P40-O12,P40-O12,18,identify isotopes of an element;,0,1,pending
+Physics,P40-O13,P40-O13,18,"compare the properties of alpha, beta and gamma rays;",0,2,pending
+Physics,P40-O14,P40-O14,18,relate half-life and decay constant of a radioactive element;,0,2,pending
+Physics,P40-O15,P40-O15,18,"determine the binding energy, mass defect and Einstein’s energy equation;",0,2,pending
+Physics,P40-O16,P40-O16,18,analyse wave particle duality;,0,1,pending
+Physics,P40-O17,P40-O17,18,solve some numerical problems based on the uncertainty principle and wave – particle duality.,0,2,pending
+Physics,P41-O01,P41-O01,18,"differentiate between conductors, semi- conductors and insulators;",0,1,pending
+Physics,P41-O02,P41-O02,18,distinguish between intrinsic and extrinsic semiconductors (n-type and p-type semiconductors);,0,1,pending
+Physics,P41-O03,P41-O03,18,distinguish between electron and hole carriers;,0,1,pending
+Physics,P41-O04,P41-O04,18,analyse diodes and transistor,0,3,pending
+Physics,P41-O05,P41-O05,18,relate diodes to rectification and transistor to amplification.,0,2,pending
+Chemistry,C01-O01,C01-O01,1,distinguish between pure and impure substances;,0,1,pending
+Chemistry,C01-O02,C01-O02,1,use boiling and melting points as criteria for purity of chemical substances;,0,2,pending
+Chemistry,C01-O03,C01-O03,1,"distinguish between elements, compounds and mixture;",0,1,pending
+Chemistry,C01-O04,C01-O04,1,differentiate between chemical and physical changes;,0,1,pending
+Chemistry,C01-O05,C01-O05,1,identify the properties of the components of a mixture;,0,1,pending
+Chemistry,C01-O06,C01-O06,1,specify the principle involved in each separation method; and,0,6,pending
+Chemistry,C01-O07,C01-O07,1,apply the basic principle of separation processes in everyday life.,0,1,pending
+Chemistry,C02-O01,C02-O01,1,"perform simple calculations involving formulae, equations/chemical composition and the mole concept;",0,4,pending
+Chemistry,C02-O02,C02-O02,1,deduce the chemical laws from given expressions/statements/data;,0,5,pending
+Chemistry,C02-O03,C02-O03,1,interpret graphical representations related to these laws; and,0,1,pending
+Chemistry,C02-O04,C02-O04,1,deduce the stoichiometry of chemical reactions.,0,3,pending
+Chemistry,C03-O01,C03-O01,1,"apply the theory to distinguish between solids, liquids and gases;",0,1,pending
+Chemistry,C03-O02,C03-O02,1,deduce reasons for change of state;,1,1,locally checked
+Chemistry,C03-O03,C03-O03,2,draw inferences based on molecular motion;,0,1,pending
+Chemistry,C03-O04,C03-O04,2,deduce gas laws from given expressions/statements;,0,3,pending
+Chemistry,C03-O05,C03-O05,2,interpret graphical representations related to these laws; and,1,1,locally checked
+Chemistry,C03-O06,C03-O06,2,"perform simple calculations based on these laws, equations and relationships.",0,5,pending
+Chemistry,C04-O01,C04-O01,2,"distinguish between atoms, molecules and ions;",0,1,pending
+Chemistry,C04-O02,C04-O02,2,identify the contributions of these scientists to the development of the atomic structure;,1,2,pending
+Chemistry,C04-O03,C04-O03,2,"deduce the number of protons, neutrons and electrons from atomic and mass numbers of an atom;",0,2,pending
+Chemistry,C04-O04,C04-O04,2,apply the rules guiding the arrangement of electrons in an atom;,0,2,pending
+Chemistry,C04-O05,C04-O05,2,identify common elements exhibiting isotopy;,0,1,pending
+Chemistry,C04-O06,C04-O06,2,relate isotopy to mass number;,0,1,pending
+Chemistry,C04-O07,C04-O07,2,perform simple calculations relating to isotopy;,0,2,pending
+Chemistry,C04-O08,C04-O08,2,differentiate between the shapes of the orbitals;,1,1,locally checked
+Chemistry,C04-O09,C04-O09,2,determine the number of electrons in s and p atomic orbitals;,0,1,pending
+Chemistry,C04-O10,C04-O10,2,relate atomic number to the position of an element on the periodic table;,1,2,pending
+Chemistry,C04-O11,C04-O11,2,relate properties of groups of elements on the periodic table;,1,2,pending
+Chemistry,C04-O12,C04-O12,2,identify reasons for variation in properties across the period and down the groups;,2,3,pending
+Chemistry,C04-O13,C04-O13,2,differentiate between the different types of bonding;,0,3,pending
+Chemistry,C04-O14,C04-O14,2,deduce bond types based on electron configurations;,0,2,pending
+Chemistry,C04-O15,C04-O15,2,relate the nature of bonding to properties of compounds;,1,1,locally checked
+Chemistry,C04-O16,C04-O16,2,differentiate between the various shapes of molecules;,0,2,pending
+Chemistry,C04-O17,C04-O17,3,distinguish between ordinary chemical reaction and nuclear reaction;,0,1,pending
+Chemistry,C04-O18,C04-O18,3,differentiate between natural and artificial radioactivity;,0,1,pending
+Chemistry,C04-O19,C04-O19,3,compare the properties of the different types of nuclear radiations;,0,1,pending
+Chemistry,C04-O20,C04-O20,3,compute simple calculations on the half-life of a radioactive material;,0,2,pending
+Chemistry,C04-O21,C04-O21,3,balance simple nuclear equation; and,0,2,pending
+Chemistry,C04-O22,C04-O22,3,identify the various applications of radioactivity.,1,1,locally checked
+Chemistry,C05-O01,C05-O01,3,deduce reason (s) for the existence of air as a mixture;,2,2,locally checked
+Chemistry,C05-O02,C05-O02,3,identify the principle involved in the separation of air components;,2,2,locally checked
+Chemistry,C05-O03,C05-O03,3,deduce reasons for the variation in the composition of air in the environment; and,2,2,locally checked
+Chemistry,C05-O04,C05-O04,3,specify the uses of some of the constituents of air.,2,2,locally checked
+Chemistry,C06-O01,C06-O01,3,identify the various uses of water;,0,2,pending
+Chemistry,C06-O02,C06-O02,3,identify the effects of dissolved atmospheric gases in water;,0,1,pending
+Chemistry,C06-O03,C06-O03,3,distinguish between the properties of hard and soft water;,0,1,pending
+Chemistry,C06-O04,C06-O04,3,determine the causes of hardness;,0,1,pending
+Chemistry,C06-O05,C06-O05,3,identify methods of removal of hardness;,0,1,pending
+Chemistry,C06-O06,C06-O06,3,describe the processes involved in the treatment of water for town supply;,0,1,pending
+Chemistry,C06-O07,C06-O07,3,distinguish between these phenomena; and,0,1,pending
+Chemistry,C06-O08,C06-O08,3,identify the various compounds that exhibit these phenomena.,1,1,locally checked
+Chemistry,C07-O01,C07-O01,3,distinguish between the different types of solutions;,0,1,pending
+Chemistry,C07-O02,C07-O02,3,interpret solubility curves;,0,1,pending
+Chemistry,C07-O03,C07-O03,3,calculate the amount of solute that can dissolve in a given amount of solvent at a given temperature;,0,2,pending
+Chemistry,C07-O04,C07-O04,3,deduce that solubility is temperature-dependent;,0,1,pending
+Chemistry,C07-O05,C07-O05,4,relate nature of solvents to their uses;,0,1,pending
+Chemistry,C07-O06,C07-O06,4,"differentiate among true solutions, suspensions and colloids;",0,1,pending
+Chemistry,C07-O07,C07-O07,4,compare the properties of a ‘true’ solution and a ‘false’ solution; and,0,1,pending
+Chemistry,C07-O08,C07-O08,4,provide typical examples of suspensions and colloids.,0,1,pending
+Chemistry,C08-O01,C08-O01,4,identify the different types of pollution and pollutants;,0,2,pending
+Chemistry,C08-O02,C08-O02,4,specify different sources of pollutants;,0,1,pending
+Chemistry,C08-O03,C08-O03,4,classify pollutants as biodegradable and non-biodegradable;,0,1,pending
+Chemistry,C08-O04,C08-O04,4,specify the effects of pollution on the environment; and,0,2,pending
+Chemistry,C08-O05,C08-O05,4,identify measures for control of environmental pollution.,0,2,pending
+Chemistry,C09-O01,C09-O01,4,distinguish between the properties of acids and bases;,0,1,pending
+Chemistry,C09-O02,C09-O02,4,identify the different types of acids and bases;,1,2,pending
+Chemistry,C09-O03,C09-O03,4,determine the basicity of acids;,0,1,pending
+Chemistry,C09-O04,C09-O04,4,differentiate between acidity and alkalinity using acid/base indicators;,0,1,pending
+Chemistry,C09-O05,C09-O05,4,identify the various methods of preparation of salts;,0,2,pending
+Chemistry,C09-O06,C09-O06,4,classify different types of salts;,0,1,pending
+Chemistry,C09-O07,C09-O07,4,relate degree of dissociation to strength of acids and bases;,0,1,pending
+Chemistry,C09-O08,C09-O08,4,relate degree of dissociation to conductance;,0,1,pending
+Chemistry,C09-O09,C09-O09,5,perform simple calculations on pH and pOH;,0,2,pending
+Chemistry,C09-O10,C09-O10,5,identify the appropriate acid-base indicator;,0,1,pending
+Chemistry,C09-O11,C09-O11,5,interpret graphical representation of titration curves;,0,1,pending
+Chemistry,C09-O12,C09-O12,5,perform simple calculations based on the mole concept;,0,2,pending
+Chemistry,C09-O13,C09-O13,5,balance equations for the hydrolysis of salts; and,0,1,pending
+Chemistry,C09-O14,C09-O14,5,"deduce the properties (acidic, basic, neutral) of the resultant solution.",0,1,pending
+Chemistry,C10-O01,C10-O01,5,identify the various forms of expressing oxidation and reduction;,0,2,pending
+Chemistry,C10-O02,C10-O02,5,classify chemical reactions in terms of oxidation or reduction;,0,1,pending
+Chemistry,C10-O03,C10-O03,5,balance redox reaction equations;,0,1,pending
+Chemistry,C10-O04,C10-O04,5,deduce the oxidation number of chemical species;,0,1,pending
+Chemistry,C10-O05,C10-O05,5,compute the number of electron transfer in redox reactions;,0,1,pending
+Chemistry,C10-O06,C10-O06,5,identify the name of redox species in a reaction,0,1,pending
+Chemistry,C10-O07,C10-O07,5,distinguish between oxidizing and reducing agents in redox reactions;,0,1,pending
+Chemistry,C10-O08,C10-O08,5,apply oxidation number in naming inorganic compounds; and,0,1,pending
+Chemistry,C10-O09,C10-O09,5,relate reagents to their oxidizing and reducing abilities.,0,1,pending
+Chemistry,C11-O01,C11-O01,5,distinguish between electrolytes and non- electrolytes;,0,1,pending
+Chemistry,C11-O02,C11-O02,5,perform calculations based on faraday as mole of electrons;,0,1,pending
+Chemistry,C11-O03,C11-O03,5,identify suitable electrodes for different electrolytes;,0,1,pending
+Chemistry,C11-O04,C11-O04,5,specify the chemical reactions at the electrodes;,0,1,pending
+Chemistry,C11-O05,C11-O05,5,determine the products at the electrodes;,0,1,pending
+Chemistry,C11-O06,C11-O06,5,identify the factors that affect the products of electrolysis;,0,1,pending
+Chemistry,C11-O07,C11-O07,6,specify the different areas of application of electrolysis;,0,1,pending
+Chemistry,C11-O08,C11-O08,6,identify the various electrochemical cells;,0,2,pending
+Chemistry,C11-O09,C11-O09,6,calculate electrode potentials using half- cell reaction equations;,0,1,pending
+Chemistry,C11-O10,C11-O10,6,determine the different areas of application of electrolytic processes; and,0,2,pending
+Chemistry,C11-O11,C11-O11,6,identify methods used in protecting metals.,0,2,pending
+Chemistry,C12-O01,C12-O01,6,determine the types of heat changes (∆H) in physical and chemical processes;,0,2,pending
+Chemistry,C12-O02,C12-O02,6,interpret graphical representations of heat changes;,0,1,pending
+Chemistry,C12-O03,C12-O03,6,relate the physical state of a substance to the degree of orderliness;,0,2,pending
+Chemistry,C12-O04,C12-O04,6,determine the conditions for spontaneity of a reaction;,0,1,pending
+Chemistry,C12-O05,C12-O05,6,"relate ∆H0, ∆S0 and ∆G0 as the driving forces for chemical reactions; and",0,1,pending
+Chemistry,C12-O06,C12-O06,6,solve simple problems based on the relationships ∆Gѳ = ∆H0 - T∆S0,0,1,pending
+Chemistry,C13-O01,C13-O01,6,identify the factors that affect the rates of a chemical reaction;,0,1,pending
+Chemistry,C13-O02,C13-O02,6,determine the effects of temperature on the rate of reactions;,1,2,pending
+Chemistry,C13-O03,C13-O03,7,examine the effect of concentration/pressure on the rate of a chemical reaction;,0,1,pending
+Chemistry,C13-O04,C13-O04,7,describe how the rate of a chemical reaction is affected by surface area;,0,1,pending
+Chemistry,C13-O05,C13-O05,7,determine the types of catalysts suitable for different reactions and their effects;,0,1,pending
+Chemistry,C13-O06,C13-O06,7,determine ways of moderating these effects in chemical reactions;,0,1,pending
+Chemistry,C13-O07,C13-O07,7,interpret reaction rate curves;,0,1,pending
+Chemistry,C13-O08,C13-O08,7,solve simple problems on the rate of reactions;,0,2,pending
+Chemistry,C13-O09,C13-O09,7,relate the rate of reaction to the kinetic theory of matter.,0,1,pending
+Chemistry,C13-O10,C13-O10,7,examine the significance of activation energy to chemical reactions; and,0,1,pending
+Chemistry,C13-O11,C13-O11,7,deduce the value of activation energy (Ea) from reaction rate curves.,0,2,pending
+Chemistry,C14-O01,C14-O01,7,identify the factors that affect the position of equilibrium of a chemical reaction;,0,2,pending
+Chemistry,C14-O02,C14-O02,7,predict the effects of each factor on the position of equilibrium; and,0,3,pending
+Chemistry,C14-O03,C14-O03,7,determine the effects of these factors on equilibrium constant.,0,3,pending
+Chemistry,C15-O01,C15-O01,7,predict reagents for the laboratory and industrial preparation of these gases and their compounds;,0,2,pending
+Chemistry,C15-O02,C15-O02,7,identify the properties of the gases and their compounds;,0,1,pending
+Chemistry,C15-O03,C15-O03,7,compare the properties of these gases and their compounds;,1,1,locally checked
+Chemistry,C15-O04,C15-O04,7,specify the uses of each gas and its compounds;,0,1,pending
+Chemistry,C15-O05,C15-O05,7,determine the specific test for each gas and its compounds;,0,1,pending
+Chemistry,C15-O06,C15-O06,7,"determine specific tests for Cl-, SO42-, SO32-, S2-,NH4+, NO3-, CO32-, HCO− 3",0,3,pending
+Chemistry,C15-O07,C15-O07,8,"predict the reagents for preparation, properties and uses of HCl(g) and HCl(aq);",0,1,pending
+Chemistry,C15-O08,C15-O08,8,identify the allotropes of oxygen;,0,1,pending
+Chemistry,C15-O09,C15-O09,8,determine the significance of ozone to our environment;,0,1,pending
+Chemistry,C15-O10,C15-O10,8,classify the oxides of oxygen and their properties;,0,1,pending
+Chemistry,C15-O11,C15-O11,8,identify the allotropes of sulphur and their uses;,0,1,pending
+Chemistry,C15-O12,C15-O12,8,"predict the reagents for preparation, properties and uses of SO2and H2S;",0,1,pending
+Chemistry,C15-O13,C15-O13,8,"specify the preparations of H2SO4 and H2SO3, their properties and uses;",0,1,pending
+Chemistry,C15-O14,C15-O14,8,specify the laboratory and industrial preparation of NH3;,0,1,pending
+Chemistry,C15-O15,C15-O15,8,identify the properties and uses of NH3;,0,1,pending
+Chemistry,C15-O16,C15-O16,8,"identify reagents for the laboratory preparation of HNO3, its properties and uses;",0,1,pending
+Chemistry,C15-O17,C15-O17,8,"specify the properties of N2O, NO, NO2 gases.",0,1,pending
+Chemistry,C15-O18,C15-O18,9,examine the relevance of nitrogen cycle to the environment;,0,1,pending
+Chemistry,C15-O19,C15-O19,9,identify allotropes of carbon;,0,1,pending
+Chemistry,C15-O20,C15-O20,9,predict reagents for the laboratory preparation of CO2;,0,1,pending
+Chemistry,C15-O21,C15-O21,9,specify the properties of CO2 and its uses;,0,1,pending
+Chemistry,C15-O22,C15-O22,9,determine the reagents for the laboratory preparation of CO;,0,1,pending
+Chemistry,C15-O23,C15-O23,9,predict the effects of CO on human;,0,1,pending
+Chemistry,C15-O24,C15-O24,9,identify the different forms of coal;,0,1,pending
+Chemistry,C15-O25,C15-O25,9,determine their uses;,0,1,pending
+Chemistry,C15-O26,C15-O26,9,specify the products of the destructive distillation of wood and coal; and,0,1,pending
+Chemistry,C15-O27,C15-O27,9,specify the uses of coke and synthesis gas.,0,1,pending
+Chemistry,C16-O01,C16-O01,9,specify the general properties of metals;,0,1,pending
+Chemistry,C16-O02,C16-O02,9,determine the method of extraction suitable for each metal;,1,1,locally checked
+Chemistry,C16-O03,C16-O03,9,relate the methods of extraction to the properties for the metals;,0,1,pending
+Chemistry,C16-O04,C16-O04,9,compare the chemical reactivities of the metals;,0,1,pending
+Chemistry,C16-O05,C16-O05,9,specify the uses of the metals;,1,1,locally checked
+Chemistry,C16-O06,C16-O06,9,determine specific test for metallic ions;,0,2,pending
+Chemistry,C16-O07,C16-O07,9,determine the process for the production of the compounds of these metals;,0,3,pending
+Chemistry,C16-O08,C16-O08,9,compare the chemical reactivities of the compounds;,0,1,pending
+Chemistry,C16-O09,C16-O09,9,specify the uses of these compounds;,1,1,locally checked
+Chemistry,C16-O10,C16-O10,9,specify the chemical composition of cement.,0,1,pending
+Chemistry,C16-O11,C16-O11,10,describe the method of purification of bauxite;,0,1,pending
+Chemistry,C16-O12,C16-O12,10,specify the ores of tin;,0,1,pending
+Chemistry,C16-O13,C16-O13,10,relate the method of extraction to its properties;,0,1,pending
+Chemistry,C16-O14,C16-O14,10,specify the uses of tin;,0,1,pending
+Chemistry,C16-O15,C16-O15,10,identify the general properties of the first transition metals;,0,1,pending
+Chemistry,C16-O16,C16-O16,10,deduce reasons for the specific properties of the transition metals;,0,1,pending
+Chemistry,C16-O17,C16-O17,10,determine the IUPAC names of simple transition metal complexes;,0,1,pending
+Chemistry,C16-O18,C16-O18,10,determine the suitable method of extraction of iron;,0,1,pending
+Chemistry,C16-O19,C16-O19,10,specify the properties and uses of iron;,0,1,pending
+Chemistry,C16-O20,C16-O20,10,"identify the different forms of iron, their compositions, properties and uses;",0,1,pending
+Chemistry,C16-O21,C16-O21,10,identify the appropriate method of extraction of copper from its compounds;,0,1,pending
+Chemistry,C16-O22,C16-O22,10,relate the properties of copper and its compound to their uses;,0,1,pending
+Chemistry,C16-O23,C16-O23,10,specify the method for the preparation of CuSO4;,0,1,pending
+Chemistry,C16-O24,C16-O24,10,specify the constituents and uses of the various alloys mentioned; and,0,1,pending
+Chemistry,C16-O25,C16-O25,10,compare the properties and uses of alloys to pure metals.,1,1,locally checked
+Chemistry,C17-O01,C17-O01,10,derive the name of organic compounds from their general formulae;,0,1,pending
+Chemistry,C17-O02,C17-O02,10,relate the name of a compound to its structure;,0,1,pending
+Chemistry,C17-O03,C17-O03,10,relate the tetravalency of carbon to its ability to form chains of compound (catenation);,0,1,pending
+Chemistry,C17-O04,C17-O04,10,classify compounds according to their functional groups;,0,1,pending
+Chemistry,C17-O05,C17-O05,10,"derive empirical formula and molecular formula, from given data;",0,2,pending
+Chemistry,C17-O06,C17-O06,10,relate structure/functional groups to specific properties;,1,1,locally checked
+Chemistry,C17-O07,C17-O07,10,derive various isomeric forms from a given formula;,0,1,pending
+Chemistry,C17-O08,C17-O08,11,distinguish between the different types of isomerism;,0,1,pending
+Chemistry,C17-O09,C17-O09,11,classify the various types of hydrocarbons;,0,1,pending
+Chemistry,C17-O10,C17-O10,11,distinguish each class of hydrocarbons by their properties;,0,2,pending
+Chemistry,C17-O11,C17-O11,11,specify the uses of various hydrocarbons;,0,1,pending
+Chemistry,C17-O12,C17-O12,11,identify crude oil as a complex mixture of hydrocarbons;,0,1,pending
+Chemistry,C17-O13,C17-O13,11,relate the fractions of hydrocarbons to their properties and uses;,0,1,pending
+Chemistry,C17-O14,C17-O14,11,relate transformation processes to quality improvement of the fractions;,0,1,pending
+Chemistry,C17-O15,C17-O15,11,distinguish between various polymerization processes;,0,1,pending
+Chemistry,C17-O16,C17-O16,11,specify the process involved in vulcanization;,0,1,pending
+Chemistry,C17-O17,C17-O17,11,specify chemical test for terminal alkynes;,0,1,pending
+Chemistry,C17-O18,C17-O18,11,distinguish between aliphatic and aromatic hydrocarbons;,0,1,pending
+Chemistry,C17-O19,C17-O19,11,relate the properties of benzene to its structure;,0,1,pending
+Chemistry,C17-O20,C17-O20,11,compare the various classes of alkanols;,0,1,pending
+Chemistry,C17-O21,C17-O21,11,determine the processes involved in ethanol production;,0,2,pending
+Chemistry,C17-O22,C17-O22,11,examine the importance of ethanol as an alternative energy provider;,0,1,pending
+Chemistry,C17-O23,C17-O23,11,distinguish the various classes of alkanols;,0,1,pending
+Chemistry,C17-O24,C17-O24,11,differentiate between alkanals and alkanones;,0,2,pending
+Chemistry,C17-O25,C17-O25,11,compare the various types of alkanoic acids;,0,2,pending
+Chemistry,C17-O26,C17-O26,12,identify natural sources of alkanoates;,1,2,pending
+Chemistry,C17-O27,C17-O27,12,"specify the methods for the production of soap, detergent and margarine;",0,3,pending
+Chemistry,C17-O28,C17-O28,12,distinguish between detergent and soap;,0,1,pending
+Chemistry,C17-O29,C17-O29,12,compare the various classes of alkanamine;,1,2,pending
+Chemistry,C17-O30,C17-O30,12,identify the natural sources of carbohydrates;,0,1,pending
+Chemistry,C17-O31,C17-O31,12,compare the various classes of carbohydrates;,1,1,locally checked
+Chemistry,C17-O32,C17-O32,12,infer the products of hydrolysis and dehydration of carbohydrates;,0,2,pending
+Chemistry,C17-O33,C17-O33,12,determine the uses of carbohydrates;,0,1,pending
+Chemistry,C17-O34,C17-O34,12,specify the tests for simple sugars;,0,1,pending
+Chemistry,C17-O35,C17-O35,12,identify the basic structure of proteins;,0,1,pending
+Chemistry,C17-O36,C17-O36,12,specify the methods and products of hydrolysis;,0,1,pending
+Chemistry,C17-O37,C17-O37,12,specify the various tests for proteins;,0,2,pending
+Chemistry,C17-O38,C17-O38,12,distinguish between natural and synthetic polymers;,0,1,pending
+Chemistry,C17-O39,C17-O39,12,differentiate between addition and condensation polymerization processes;,0,1,pending
+Chemistry,C17-O40,C17-O40,12,classify natural and commercial polymers and their uses; and,0,1,pending
+Chemistry,C17-O41,C17-O41,12,distinguish between thermoplastics and thermosetting plastics.,0,1,pending
+Chemistry,C18-O01,C18-O01,12,classify chemical industries interms of products;,0,1,pending
+Chemistry,C18-O02,C18-O02,12,identify raw materials for each industry;,0,2,pending
+Chemistry,C18-O03,C18-O03,12,distinguish between fine and heavy chemicals;,0,1,pending
+Chemistry,C18-O04,C18-O04,12,enumerate the relevance of each of these industries; and,0,2,pending
+Chemistry,C18-O05,C18-O05,12,relate industrial processes to biotechnology.,0,2,pending
+English,E01-O01,E01-O01,1,identify main points/topic sentences in passages;,3,7,pending
+English,E01-O02,E01-O02,1,determine implied meanings;,2,4,pending
+English,E01-O03,E01-O03,1,"identify the grammatical functions of words, phrases, clauses and figurative /idiomatic expressions; and",1,5,pending
+English,E01-O04,E01-O04,1,"deduce or infer the writers’ intentions including mood, attitude to the subject matter and opinion.",0,4,pending
+English,E02-O01,E02-O01,2,"identify words and expressions in their ordinary, figurative and idiomatic contexts;",0,3,pending
+English,E02-O02,E02-O02,2,determine similar and opposite meanings of words;,0,2,pending
+English,E02-O03,E02-O03,2,differentiate between correct and incorrect spellings;,1,2,pending
+English,E02-O04,E02-O04,2,identify various grammatical patterns in use; and,3,11,pending
+English,E02-O05,E02-O05,2,interpret information conveyed in sentences.,2,2,locally checked
+English,E03-O01,E03-O01,2,make distinctions among vowel types;,2,3,pending
+English,E03-O02,E03-O02,2,differentiate among consonant types; and,1,2,pending
+English,E03-O03,E03-O03,2,identify correct pronunciation of individual words and articulation of connected speech.,1,6,pending

@@ -81,11 +81,13 @@ assert not foundation.keys() & bank.keys()
 assert {i:digest(pool[i]) for i in foundation}==foundation
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
+from depth_checks import FIRST as PHASE4_START
 from bases import assess
 snapshot=json.loads((base/'M01-review.json').read_text())
 topic={}
 reviews=[]
 for pos,q in enumerate(d['examSlots']):
+    if pos>=PHASE4_START:continue
     if q['topic']!='Number bases and modular arithmetic':continue
     id=q['id']
     assert digest(q)==snapshot[id]
@@ -101,6 +103,7 @@ from loci import assess_locus
 loci={}
 lrows=[]
 for pos,q in enumerate(d['examSlots']):
+    if pos>=PHASE4_START:continue
     if q['topic']!='Loci':continue
     skill,key=assess_locus(pos,q)
     id=q['id']
@@ -116,7 +119,6 @@ assert {i:digest(pool[i]) for i in loci}==json.loads((base/'M13-review.json').re
 assert set(loci.values())=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('M13')}
 write('M13-evidence.csv','ID|Subskill|Expected choice|Key|Explanation|Options|Difficulty estimate',lrows)
 from force import force_review
-from depth_checks import FIRST as PHASE4_START
 force={}
 frows=[]
 for pos,q in enumerate(d['examSlots']):
@@ -129,7 +131,8 @@ assert {i:digest(pool[i]) for i in force}==json.loads((base/'P36-review.json').r
 assert {s for s,_ in force.values()}=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('P36')}
 write('P36-evidence.csv','ID|Subskill|Key|Review|Explanation|Options|Difficulty estimate',frows)
 from desk import review
-desk=review(pool,digest,base)
+phase4_ids={q["id"] for q in d["examSlots"][PHASE4_START:]}
+desk=review({i:q for i,q in pool.items() if i not in phase4_ids},digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
 extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
@@ -236,6 +239,7 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
+    if key.startswith(("M01-","M13-","P36-","C05-")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key
@@ -257,6 +261,18 @@ checked={d['examSlots'][i]['id'] for i in d['checkedIndices']}
 statuses={row[0]:row[4] for row in ledger}
 assert all(statuses[i] not in ('pending','new, author checked') for i in checked)
 linked=collections.defaultdict(set)
+# Already reviewed passage questions outside the standalone skill queues.
+# The market asks for the dominant descriptive impression. The sleep text
+# tests locating its opening sentence separately from extracting its thesis.
+# The uniforms argument requires the writer’s claim, not a supporting detail.
+for identity,skill in {
+    "q1tdqtiq-1js16ae":"E01-O01.1",
+    "q1yfbrpr-1ed56qh":"E01-O01.6",
+    "qp601tk-1deeh0s":"E01-O01.3",
+    "qy6o6bc-1hsc0z6":"E01-O01.4",
+}.items():
+    assert identity in checked and pool[identity].get("p")
+    linked[skill].add(identity)
 # Stable IDs for the original library report passage, whose five grouped
 # questions precede the explicit skill tags. Mapping does not confer review.
 for identity,skill in {
@@ -321,3 +337,6 @@ for row in breakdown:
     variety.append([row[0],row[2],len(ids),len(families),priority])
 write('assessment-depth.csv','Skill|Description|Reviewed IDs|Number-masked stems|Review priority',variety)
 print('Depth triage',collections.Counter(r[-1] for r in variety))
+
+from teaching import audit as audit_teaching
+audit_teaching(lessons,read,write,words)

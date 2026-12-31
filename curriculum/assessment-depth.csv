@@ -3,7 +3,7 @@ P40-O12.1,identify isotopes from proton and neutron counts,2,2,inspect applicati
 C15-O27.1,distinguish uses of coke and synthesis gas,1,1,single item
 C05-O01.1,evidence for a mixture,2,2,inspect applications
 C05-O01.2,identify dry volume proportions,7,7,inspect applications
-C05-O02.1,remove condensable impurities,1,1,single item
+C05-O02.1,remove condensable impurities,2,2,inspect applications
 C05-O02.2,separate fractions by volatility,4,4,inspect applications
 C05-O03.1,humidity and wet basis,2,2,inspect applications
 C05-O03.2,biological and pollution sources,5,5,inspect applications
@@ -28,32 +28,32 @@ M13-O01.1,fixed distance from a line,13,3,inspect applications
 M13-O01.2,equal distance from two points,17,4,inspect applications
 M13-O01.3,bisect intersecting lines,6,5,inspect applications
 M13-O01.4,circle from fixed distance,13,2,inspect applications
-M13-O01.5,path length,6,1,one wording pattern
-M13-O01.6,accessible area,6,1,one wording pattern
+M13-O01.5,path length,7,2,inspect applications
+M13-O01.6,accessible area,7,2,inspect applications
 M13-O01.7,boundary inequalities,10,3,inspect applications
-M13-O01.8,intersect two loci,1,1,single item
-M13-O01.9,construct a bisector,1,1,single item
-M13-O01.10,midway parallel,1,1,single item
+M13-O01.8,intersect two loci,2,2,inspect applications
+M13-O01.9,construct a bisector,2,2,inspect applications
+M13-O01.10,midway parallel,2,2,inspect applications
 M01-O01.1,add with carries,11,7,inspect applications
 M01-O01.2,subtract across a zero,12,8,inspect applications
 M01-O01.3,multiply with carries,2,2,inspect applications
 M01-O01.4,divide and check the quotient,3,3,inspect applications
 M01-O02.1,expand place values,14,7,inspect applications
-M01-O02.2,convert decimal integers,11,1,one wording pattern
-M01-O02.3,convert across two nondecimal bases,1,1,single item
+M01-O02.2,convert decimal integers,12,2,inspect applications
+M01-O02.3,convert across two nondecimal bases,2,2,inspect applications
 M01-O02.4,convert terminating fractions,2,2,inspect applications
-M01-O02.5,recognise a recurring fraction,1,1,single item
+M01-O02.5,recognise a recurring fraction,2,2,inspect applications
 M01-O03.1,sum residues,2,2,inspect applications
 M01-O03.2,reduce a negative difference,10,2,inspect applications
 M01-O03.3,multiply residues,12,2,inspect applications
 M01-O03.4,solve linear congruences,3,3,inspect applications
-M01-O03.5,interpret a periodic event,1,1,single item
-E01-O01.1,locate descriptive focus,1,1,single item
+M01-O03.5,interpret a periodic event,2,2,inspect applications
+E01-O01.1,locate descriptive focus,2,2,inspect applications
 E01-O01.2,sequence narrative events,4,4,inspect applications
-E01-O01.3,extract an expository thesis,3,3,inspect applications
-E01-O01.4,identify a persuasive claim,3,3,inspect applications
+E01-O01.3,extract an expository thesis,4,4,inspect applications
+E01-O01.4,identify a persuasive claim,4,4,inspect applications
 E01-O01.5,separate main point from supporting detail,7,7,inspect applications
-E01-O01.6,locate a topic sentence,3,3,inspect applications
+E01-O01.6,locate a topic sentence,4,4,inspect applications
 E01-O01.7,synthesise ideas into a summary,9,9,inspect applications
 E01-O02.1,infer word meaning from context,5,5,inspect applications
 E01-O02.2,deduce an unstated conclusion,9,9,inspect applications
@@ -100,8 +100,8 @@ E03-O03.4,locate primary stress,69,35,inspect applications
 E03-O03.5,contrastive stress,22,22,inspect applications
 E03-O03.6,recognise connected speech changes,4,4,inspect applications
 M19-O01.1,interpret frequencies and missing totals,2,2,inspect applications
-M19-O01.2,accumulate counts,12,1,one wording pattern
-M19-O01.3,find class midpoint,7,1,one wording pattern
+M19-O01.2,accumulate counts,13,2,inspect applications
+M19-O01.3,find class midpoint,8,2,inspect applications
 M19-O02.1,interpret bar charts,14,5,inspect applications
 M19-O02.2,convert between pie sectors and counts,26,8,inspect applications
 M19-O02.3,calculate density,13,5,inspect applications
@@ -119,22 +119,22 @@ M20-O02.3,interpolate percentiles,2,2,inspect applications
 M21-O01.1,calculate raw range,14,5,inspect applications
 M21-O01.2,calculate mean absolute deviation,12,2,inspect applications
 M21-O01.3,calculate population variance,14,4,inspect applications
-M21-O01.4,calculate standard deviation,9,1,one wording pattern
+M21-O01.4,calculate standard deviation,10,2,inspect applications
 M21-O01.5,interpret shifts and scaling,21,4,inspect applications
-M21-O01.6,estimate grouped range,1,1,single item
+M21-O01.6,estimate grouped range,2,2,inspect applications
 M21-O01.7,grouped mean deviation,2,2,inspect applications
 M21-O01.8,grouped variance,3,3,inspect applications
 M21-O01.9,grouped standard deviation,3,3,inspect applications
-P17-O01.1,whole sample heat capacity,10,1,one wording pattern
+P17-O01.1,whole sample heat capacity,11,2,inspect applications
 P17-O01.2,mass specific heat capacity and units,2,2,inspect applications
 P17-O02.1,calorimetry and mixtures,14,5,inspect applications
 P17-O02.2,electrical heating,13,4,inspect applications
 P17-O02.3,Newton cooling and loss corrections,2,2,inspect applications
 P17-O03.1,energy transfers,25,7,inspect applications
-P17-O03.2,temperature changes,11,1,one wording pattern
+P17-O03.2,temperature changes,12,2,inspect applications
 P18-O01.1,energy versus energy per kilogram,2,2,inspect applications
 P18-O01.2,fusion and vaporisation in appliances,2,2,inspect applications
-P18-O02.1,melting and plateaus,1,1,single item
+P18-O02.1,melting and plateaus,2,2,inspect applications
 P18-O02.2,evaporation versus boiling,4,4,inspect applications
 P18-O03.1,pressure effects,3,3,inspect applications
 P18-O03.2,dissolved substances,3,3,inspect applications
@@ -143,7 +143,7 @@ P18-O04.2,vaporisation,5,2,inspect applications
 P18-O04.3,multistage changes,21,2,inspect applications
 C06-O01.1,combustion and gas volumes,2,2,inspect applications
 C06-O01.2,water as solvent and coolant,1,1,single item
-C06-O02.1,dissolved gases and aquatic life,1,1,single item
+C06-O02.1,dissolved gases and aquatic life,2,2,inspect applications
 C06-O03.1,"soap lather, scum and scale",1,1,single item
 C06-O04.1,temporary and permanent salts,7,7,inspect applications
 C06-O05.1,"boiling, precipitation and ion exchange",7,7,inspect applications
@@ -168,7 +168,7 @@ M06-O02.2,percentage decrease,2,2,inspect applications
 M06-O02.3,combine percentage factors,2,2,inspect applications
 M08-O01.1,arithmetic term,11,3,inspect applications
 M08-O01.2,recover common difference,8,2,inspect applications
-M08-O01.3,geometric term,8,1,one wording pattern
+M08-O01.3,geometric term,9,2,inspect applications
 M08-O01.4,recover geometric ratio or first term,11,7,inspect applications
 M08-O01.5,extract a term from partial sums,2,2,inspect applications
 M08-O02.1,finite arithmetic sum,14,3,inspect applications
@@ -183,7 +183,7 @@ P12-O03.1,air column and altitude,2,2,inspect applications
 P12-O04.1,infer altitude from a calibration,2,2,inspect applications
 P12-O05.1,liquid head and density,14,3,inspect applications
 P12-O06.1,equal pressure changes and hydraulic advantage,16,2,inspect applications
-P12-O07.1,absolute versus gauge pressure,3,1,one wording pattern
+P12-O07.1,absolute versus gauge pressure,4,2,inspect applications
 P12-O07.2,compare pressure at equal depths,1,1,single item
 P13-O01.1,distinguish relative density from density,8,2,inspect applications
 P13-O01.2,determine solid density,16,2,inspect applications
@@ -264,8 +264,8 @@ C04-O11.2,compare chemical properties,6,6,inspect applications
 C04-O12.1,explain atomic and ionic radii,6,6,inspect applications
 C04-O12.2,explain ionisation energy and exceptions,3,3,inspect applications
 C04-O12.3,compare electronegativity and electron affinity,3,3,inspect applications
-M04-O01.1,classify finite and infinite sets,1,1,single item
-M04-O01.2,distinguish membership and inclusion,1,1,single item
+M04-O01.1,classify finite and infinite sets,2,2,inspect applications
+M04-O01.2,distinguish membership and inclusion,2,2,inspect applications
 M04-O01.3,identify disjoint sets and the empty intersection,2,2,inspect applications
 M04-O01.4,take a complement relative to a universe,2,2,inspect applications
 M04-O02.1,count a union,10,2,inspect applications
@@ -352,7 +352,7 @@ P21-O03.1,compare surface finishes,2,2,inspect applications
 P21-O04.1,compare materials,4,4,inspect applications
 P21-O05.1,relate flask design to heat paths,4,4,inspect applications
 P21-O06.1,explain coastal circulation,2,2,inspect applications
-P21-O07.1,interpret engine cycle,1,1,single item
+P21-O07.1,interpret engine cycle,2,2,inspect applications
 P21-O07.2,compare jet and rocket propulsion,1,1,single item
 C14-O01.1,distinguish dynamic balance,3,3,inspect applications
 C14-O01.2,separate catalyst and equilibrium effects,9,9,inspect applications
@@ -362,9 +362,9 @@ C14-O02.3,concentration changes,2,2,inspect applications
 C14-O03.1,distinguish K from position,2,2,inspect applications
 C14-O03.2,write K expressions,4,4,inspect applications
 C14-O03.3,predict temperature effect on K,1,1,single item
-M16-O01.1,factor and cancel near a limit,4,1,one wording pattern
+M16-O01.1,factor and cancel near a limit,5,2,inspect applications
 M16-O01.2,rationalise a radical,2,2,inspect applications
-M16-O01.3,compare one-sided limits,1,1,single item
+M16-O01.3,compare one-sided limits,2,2,inspect applications
 M16-O02.1,power and chain rules,24,11,inspect applications
 M16-O02.2,gradient at a point,23,4,inspect applications
 M16-O02.3,tangent equation,10,2,inspect applications
@@ -386,14 +386,14 @@ P19-O06.1,calculate relative humidity,26,3,inspect applications
 P19-O06.2,recover partial pressure,16,2,inspect applications
 C13-O01.1,identify factors and controls,2,2,inspect applications
 C13-O02.1,explain temperature effects,3,3,inspect applications
-C13-O02.2,apply an empirical doubling rule,27,1,one wording pattern
+C13-O02.2,apply an empirical doubling rule,28,2,inspect applications
 C13-O03.1,concentration and gas compression,3,3,inspect applications
 C13-O04.1,surface area at equal mass,4,4,inspect applications
 C13-O05.1,select and explain catalysts,7,7,inspect applications
 C13-O06.1,moderate rate,1,1,single item
 C13-O07.1,interpret slopes and plateaux,2,2,inspect applications
-C13-O08.1,mean disappearance rate,11,1,one wording pattern
-C13-O08.2,time to a fixed endpoint,12,1,one wording pattern
+C13-O08.1,mean disappearance rate,12,2,inspect applications
+C13-O08.2,time to a fixed endpoint,13,2,inspect applications
 C13-O09.1,collision frequency orientation and energy,2,2,inspect applications
 C13-O10.1,energy barriers and initiation by light,2,2,inspect applications
 C13-O11.1,read activation energy from an energy profile,2,2,inspect applications
@@ -441,7 +441,7 @@ P16-O01.1,identify constant conditions and absolute zero,3,3,inspect application
 P16-O02.1,Boyle law,19,4,inspect applications
 P16-O02.2,Charles law,15,4,inspect applications
 P16-O02.3,pressure law,17,4,inspect applications
-P16-O02.4,combined gas equation,12,1,one wording pattern
+P16-O02.4,combined gas equation,13,2,inspect applications
 P16-O02.5,molar volume and ideal gas equation,6,2,inspect applications
 P16-O03.1,interpret one-mole van der Waals corrections,2,2,inspect applications
 C03-O01.1,compare particle arrangements,1,1,single item
@@ -455,14 +455,14 @@ C03-O06.1,combine state variables,23,7,inspect applications
 C03-O06.2,diffusion ratios,15,3,inspect applications
 C03-O06.3,molar volume and vapour density,13,3,inspect applications
 C03-O06.4,partial pressures,9,2,inspect applications
-C03-O06.5,ideal gas calculation,4,1,one wording pattern
+C03-O06.5,ideal gas calculation,5,2,inspect applications
 M03-O01.1,combine integer and fractional indices,19,5,inspect applications
 M03-O01.2,normalise scientific notation,3,3,inspect applications
 M03-O02.1,convert between logarithms and powers,15,7,inspect applications
 M03-O03.1,equate powers,12,5,inspect applications
 M03-O04.1,apply logarithmic laws with domain restrictions,16,9,inspect applications
 M03-O04.2,change base in applications,2,2,inspect applications
-M03-O05.1,extract square factors,6,1,one wording pattern
+M03-O05.1,extract square factors,7,2,inspect applications
 M03-O05.2,rationalise denominators,12,5,inspect applications
 M03-O06.1,collect like radicals,3,3,inspect applications
 M03-O06.2,multiply surds and conjugates,8,4,inspect applications
@@ -516,7 +516,7 @@ M05-O03.3,evaluate and retain domain exclusions,9,3,inspect applications
 M05-O04.1,factor quadratics and cubics by grouping,18,6,inspect applications
 M05-O04.2,recognise a perfect square,2,2,inspect applications
 M05-O05.1,linear and quadratic intersections,8,3,inspect applications
-M05-O05.2,eliminate a variable in linear pairs,7,1,one wording pattern
+M05-O05.2,eliminate a variable in linear pairs,8,2,inspect applications
 M05-O06.1,classify turning points,4,4,inspect applications
 M05-O06.2,interpret a graph in context,2,2,inspect applications
 P05-O01.1,identify universal attraction,1,1,single item
@@ -596,7 +596,7 @@ M11-O03.1,central and inscribed angles,8,2,inspect applications
 M11-O03.2,cyclic quadrilaterals,9,3,inspect applications
 M11-O03.3,intersecting chords,2,2,inspect applications
 M11-O03.4,tangent angles,2,2,inspect applications
-M11-O04.1,construct a perpendicular bisector,1,1,single item
+M11-O04.1,construct a perpendicular bisector,2,2,inspect applications
 M11-O04.2,construct and bisect standard angles,3,3,inspect applications
 M12-O01.1,plane figures,22,4,inspect applications
 M12-O01.2,composite area and perimeter,2,2,inspect applications
@@ -613,7 +613,7 @@ P06-O01.1,coplanar force balance,3,3,inspect applications
 P06-O02.1,closed triangle and polygon,3,3,inspect applications
 P06-O03.1,Lami theorem conditions,2,2,inspect applications
 P06-O03.2,calculate tension ratios,1,1,single item
-P06-O04.1,moment balance,13,1,one wording pattern
+P06-O04.1,moment balance,14,2,inspect applications
 P06-O05.1,perpendicular arm,16,2,inspect applications
 P06-O05.2,couple magnitude,13,3,inspect applications
 P06-O06.1,turning applications,2,2,inspect applications
@@ -686,7 +686,7 @@ P38-O01.1,period frequency and angular rate,7,3,inspect applications
 P38-O01.2,direct and alternating waveforms,1,1,single item
 P38-O02.1,sinusoidal peak and rms,13,7,inspect applications
 P38-O03.1,phase lead and lag,3,3,inspect applications
-P38-O04.1,resistive current,9,1,one wording pattern
+P38-O04.1,resistive current,10,2,inspect applications
 P38-O04.2,net circuit character,2,2,inspect applications
 P38-O05.1,phasor components,1,1,single item
 P38-O06.1,reactance,12,5,inspect applications
@@ -700,10 +700,10 @@ C17-O01.1,homologues and formulae,25,25,inspect applications
 C17-O02.1,locate parent chain and number branches,13,12,inspect applications
 C17-O03.1,carbon valence and catenation,1,1,single item
 C17-O04.1,identify functional groups,3,3,inspect applications
-C17-O05.1,empirical ratios,4,1,one wording pattern
+C17-O05.1,empirical ratios,5,2,inspect applications
 C17-O05.2,derive molecular formula,2,2,inspect applications
 C17-O06.1,physical trends,1,1,single item
-C17-O07.1,enumerate carbon skeletons,3,1,one wording pattern
+C17-O07.1,enumerate carbon skeletons,4,2,inspect applications
 C17-O08.1,structural versus geometric isomerism,2,2,inspect applications
 C17-O09.1,classify hydrocarbons,1,1,single item
 C17-O10.1,substitution versus addition,4,4,inspect applications
@@ -818,7 +818,7 @@ P40-O04.1,thermal and light emission,1,1,single item
 P40-O05.1,photon energy accounting,9,3,inspect applications
 P40-O06.1,stopping voltage,2,2,inspect applications
 P40-O07.1,emission applications,1,1,single item
-P40-O08.1,X-ray tube,1,1,single item
+P40-O08.1,X-ray tube,2,2,inspect applications
 P40-O09.1,X-ray properties and uses,1,1,single item
 P40-O10.1,decay equations,2,2,inspect applications
 P40-O11.1,stability and nuclear change,1,1,single item
@@ -893,7 +893,7 @@ P01-O02.1,select and read a scale,1,1,single item
 P01-O03.1,displacement volume,2,2,inspect applications
 P01-O03.2,geometry and grid estimates,1,1,single item
 P01-O04.1,mass conversion,7,2,inspect applications
-P01-O05.1,balance and tare,1,1,single item
+P01-O05.1,balance and tare,2,2,inspect applications
 P01-O06.1,time units,1,1,single item
 P01-O07.1,period timing,2,2,inspect applications
 P01-O08.1,base SI pairs,1,1,single item
@@ -958,7 +958,7 @@ P27-O05.1,applications of prisms and fibres,3,3,inspect applications
 P27-O06.1,index gradients and mirages,1,1,single item
 P27-O07.1,thin lens formula and rays,15,3,inspect applications
 P27-O07.2,Newton form,1,1,single item
-P27-O08.1,lens magnification,1,1,single item
+P27-O08.1,lens magnification,2,2,inspect applications
 P27-O09.1,minimum deviation,1,1,single item
 P28-O01.1,instrument image formation,6,6,inspect applications
 P28-O02.1,eye and camera,4,4,inspect applications

@@ -26,3 +26,36 @@
 .calc-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(150px + env(safe-area-inset-bottom,0px));z-index:70;background:#111827;color:#fff;border-radius:10px;padding:10px 14px;font-size:13px;max-width:86%;text-align:center}
 
 .calc-grid.basic{grid-template-columns:repeat(4,1fr)}.calc-grid.basic .ck{min-height:52px;font-size:20px}
+
+/* Learning screens and accessible reading preferences */
+[hidden]{display:none!important}
+:root{--muted:#526079}
+#theme{background:#233659;color:white;border:1px solid #91a5c8;border-radius:9px;width:auto;min-height:44px;padding:5px;font:inherit;font-size:14px}
+.topbar{gap:6px;flex-wrap:wrap}
+@media(max-width:500px){.topbar{padding:9px 10px}.topbar .eyebrow{display:none}.topbar h1{font-size:19px}.offline{padding:4px}}
+#learningPanel{padding:0;background:none;margin:0;overflow-wrap:anywhere}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.crumbs button{min-height:44px;margin:0;padding:6px;color:var(--blue)}
+.crumbs button+button:before{content:"› ";color:var(--muted)}
+.studyRow{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);color:var(--ink);padding:15px;border-radius:13px;margin:10px 0;font:inherit;font-weight:600}
+.studyRow small{display:block;color:var(--muted);margin-bottom:4px}
+#resultCount:not(:empty),#resumeLesson{margin:12px 0}
+#learningPanel .lesson-body{line-height:1.7;margin:20px 0}
+#learningPanel h3{margin:0 0 5px}
+#learningPanel summary{color:var(--blue);cursor:pointer;padding:10px 0}
+:focus-visible,#learningPanel section:focus{outline:3px solid var(--blue);outline-offset:2px}
+#theme:focus-visible{outline-color:#ffcf65}
+:root[data-theme=dark]{color-scheme:dark;--ink:#f2f6ff;--bg:#101928;--muted:#bfcee4;--line:#435471;--blue:#94c4ff}
+[data-theme=dark] :is(.card,.bottom-nav,.subject,.quick,.quiz-option,.secondary,input,select,textarea,.cbt-tab,.search,.structure,.feedback,.callout,.passage,.lesson-body,.learning-panel,.topic-row,.syllabus-progress,.stat,.stats>div,.syllabus-groups details){background:#1c2a40;color:var(--ink);border-color:var(--line)}
+[data-theme=dark] :is(.primary,.cbt-tab.active,.nav-tab.active){background:#174ea8;color:white}
+[data-theme=dark] .quiz-option.correct{background:#125138;color:#fff}
+[data-theme=dark] .quiz-option.wrong{background:#812f3e;color:#fff}
+[data-theme=dark] svg{background:#fff;color:#14213d;border-radius:8px}
+[data-theme=dark] :is(input,textarea)::placeholder{color:#becde4}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+[data-theme=dark] :is(.mini,.subject-icon,.calc-mode,.calc-sheet,.cbt-number){background:#263854;color:var(--ink)}
+[data-theme=dark] .cbt-number.answered{background:#125138}
+[data-theme=dark] .ck{color:#132039}
+[data-theme=dark] .ck-eq{background:#94c4ff}
+[data-theme=dark] .passage mark{color:#14213d}
+[data-theme=dark] .lesson-meta{color:#a7ccff}

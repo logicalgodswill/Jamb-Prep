@@ -79,3 +79,126 @@ const reconciledChecks = [
 for (const [subject, topic, check] of reconciledChecks) {
   LESSONS_CHEM_ENG[subject].find(lesson => lesson.topic === topic).questions.push(check);
 }
+
+// E01-O02.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Resolve a reference before inferring", "“The pupils carried the seedlings indoors because they feared frost.” Replace they with each possible plural noun. Both fit in number, but only the pupils can fear frost here. The reference tells us who made the decision. Now change the ending to “because they were wilting”. The seedlings become the natural referent. Use meaning as well as distance."]);
+
+// E01-O02.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Cloze test").body.push(["Restore logical cloze connections", "“The road was flooded. ___, the driver turned back.” Predict the link before looking at options. Turning back is a consequence, so therefore fits. However would signal a contrast, as in “The road was flooded. However, the driver continued.” Read across both sentences. A connector can fit the punctuation yet reverse the intended logic."]);
+
+// E02-O03.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mechanics: spelling and punctuation").body.push(["Correct misspellings in context", "Proofread “The commitee arranged accomodation.” Break the first noun into com + mit + tee to see the double m, double t and final ee. Accommodation needs both cc and mm. Write “The committee arranged accommodation.” Now check “They recieved the letter.” The conventional spelling is received, with ei after c here. Do not extend that cue to every word, as science shows."]);
+
+// E02-O04.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Mood and the speaker’s intention", "“She is quiet” states a fact in the indicative. “Be quiet” gives an instruction in the imperative, with you understood. “I insist that she be quiet” uses the subjunctive for a demand. Compare “I know that she is quiet.” The change from be to is reflects the difference between requiring something and reporting it. In formal hypothetical advice, use “If I were you”."]);
+
+// C06-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Water").body.push(["Identify compounds by moisture behaviour and uses", "Washing soda crystals Na₂CO₃·10H₂O can lose water of crystallisation to dry air and become powdery. This is efflorescence. Silica gel is hygroscopic and keeps packages dry by taking up moisture. Calcium chloride can absorb enough water to dissolve in it, called deliquescence. Use it in moisture traps. The key observation is whether the solid loses water, gains water or forms a solution."]);
+
+// C04-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Atomic structure and isotopes").body.push(["Identify experimental contributions", "Dalton used combining ratios to propose atoms. Thomson found negatively charged particles in cathode rays. Millikan measured their charge with oil drops. Rutherford inferred a small dense nucleus because most alpha particles crossed foil but a few scattered sharply. Bohr used discrete energy levels to explain hydrogen lines. Moseley linked X-ray frequencies to atomic number. If a question mentions charge measurement, distinguish Millikan from the discovery of the electron."]);
+
+// C04-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Atomic structure and isotopes").body.push(["Distinguish s and p orbital shapes", "An orbital describes where an electron is likely to be found. An s orbital has spherical symmetry. A p orbital has two main lobes separated by a nodal plane through the nucleus. The three p orientations lie along perpendicular axes. Each orbital takes at most two electrons of opposite spin. Two lobes are parts of one orbital, not two separate electron containers."]);
+
+// C04-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Chemical bonding and shapes of molecules").body.push(["Relate structure to bulk properties", "Solid sodium chloride has charged ions fixed in a lattice. Melting releases mobile ions so the melt conducts. Copper conducts even when solid because electrons move through its structure. Simple molecular iodine melts more easily than giant covalent diamond because only attractions between molecules need overcoming. Graphite is a useful exception to the idea that all covalent solids insulate. Its delocalised electrons move along layers."]);
+
+// C04-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Nuclear chemistry").body.push(["Match isotope uses to properties", "A medical tracer should emit detectable radiation and decay quickly after measurement. Technetium-99m emits gamma rays and has a half-life near six hours. After 18 hours only one eighth of its initial activity remains from decay alone. Carbon-14 persists for millennia, making it suitable for dating once-living material. Cobalt-60 gives penetrating gamma radiation useful for sterilising sealed medical supplies."]);
+
+// C17-O26.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Recognise natural sources of alkanoates", "Alkanoates are esters derived from alkanoic acids. Some contribute to fruit aromas, such as 3-methylbutyl ethanoate in bananas. Fats and oils contain triesters of glycerol and fatty acids. Look for a carbonyl carbon bonded to an oxygen that leads to another carbon group. An alcohol group alone does not make an ester. Not every fruit scent comes from just one compound."]);
+
+// C17-O29.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Explain the basicity of amines", "Nitrogen in methylamine has a lone pair that can accept H⁺. In water CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻. The hydroxide ions make the solution alkaline. An alkyl group can donate electron density towards nitrogen. Do not rank all amines simply by counting alkyl groups because crowding and hydration also influence aqueous basicity."]);
+
+// C13-O02.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Rates of chemical reaction").body.push(["Apply an empirical doubling rule", "Use a temperature multiplier only when the question or data supports it. If rate doubles per 10 °C rise, heating from 20 to 50 °C gives three steps, so rate becomes 2³ = 8 times as great. For the same small fixed change, an 80 s endpoint then takes about 10 s. The time decreases. The doubling rule is approximate and is not universal."]);
+
+// C03-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Kinetic theory of matter and gas laws").body.push(["Explain physical changes with particles", "During melting at fixed pressure a pure solid absorbs heat while its temperature stays steady. Energy increases particle separation or freedom by overcoming attractive forces, rather than increasing average kinetic energy. On a heating curve look for a level region. Ice and water still contain H₂O molecules. Breaking the molecules into hydrogen and oxygen would be chemical change."]);
+
+// C03-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Kinetic theory of matter and gas laws").body.push(["Interpret gas plots", "For a fixed amount of ideal gas at constant temperature, pV is constant. Plot p against V for a falling curve, but p against 1/V for a straight line through the origin. If V doubles, p halves. At constant pressure plot V against absolute temperature for direct proportionality. The Celsius plot instead extrapolates to zero volume near −273 °C. Real gases may liquefy before that point."]);
+
+// C09-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Acids, bases and salts").body.push(["Natural and mineral acids", "Citric acid occurs in citrus fruits and ethanoic acid in vinegar. They are organic acids. Hydrochloric and sulphuric acids are mineral acids. This classification differs from strength. Nitric acid is a strong mineral acid but carbonic acid is a weak inorganic acid. Diluting a strong acid reduces concentration without changing its classification. Never identify an acid by tasting it."]);
+
+// C17-O06.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Physical trends in alkanes", "Longer straight chains generally boil at higher temperatures because larger electron clouds give stronger dispersion forces. Within C₅H₁₂, compact highly branched molecules have less effective contact and boil lower than the straight chain. These molecules are largely nonpolar and mix poorly with water. Boiling separates molecules without breaking the carbon backbone. Do not assume melting points follow the same smooth trend because packing matters."]);
+
+// C17-O31.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Classify saccharides by hydrolysis", "Glucose and fructose are monosaccharides that cannot hydrolyse into smaller sugars. Sucrose is a disaccharide yielding glucose and fructose. Starch and cellulose are polysaccharides containing many glucose units with different linkages. Humans digest starch but lack the enzyme to hydrolyse cellulose. A sweet taste does not tell you the number of sugar units. Count the products of complete hydrolysis."]);
+
+// C16-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose an extraction route from an ore", "First identify the metal and compare its reactivity with carbon. Iron oxide can be reduced with carbon monoxide in a furnace. Fe₂O₃ + 3CO → 2Fe + 3CO₂. Aluminium oxide is too stable for ordinary carbon reduction, so use electrolysis of alumina dissolved in molten cryolite. Sodium requires a molten salt because water in aqueous solution would be reduced instead."]);
+
+// C16-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Match metal property and application", "Copper conducts electricity well and draws into thin wires, making it useful for house wiring. Aluminium combines good conductivity and low density for overhead lines. Zinc protects iron by corroding preferentially, even at a scratch. A tin layer blocks air and water while intact but lacks that sacrificial advantage on scratched iron. Match the operating conditions before choosing a metal."]);
+
+// C16-O09.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Industrial applications of sodium and calcium compounds", "Brine supplies sodium chloride for electrolysis to produce chlorine and sodium hydroxide. The hydroxide turns fats into soap and precipitates many metal hydroxides. Sodium carbonate helps glass manufacture and removes calcium ions from hard water. Sodium hydrogen carbonate releases carbon dioxide in baking. Limestone supplies calcium carbonate for cement. Heating it gives quicklime, CaO. Adding water produces slaked lime, Ca(OH)₂, used to neutralise acidic soil."]);
+
+// C16-O25.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Alloy advantage and tradeoff", "Pure copper is ductile because layers of atoms can slide. Adding zinc makes brass. Different atom sizes hinder slip, so brass is harder and useful for fittings. Scattering of conduction electrons reduces conductivity compared with pure copper, making brass less attractive for wiring. Carbon can harden iron in steel, but excessive hardness can come at the expense of toughness."]);
+
+// C15-O03.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Compare gas behaviour from observations", "Hydrogen is a fuel and gives water on combustion. Oxygen supports combustion and relights a glowing splint but is not itself the fuel. Chlorine is a coloured oxidising gas that bleaches damp indicator paper. Hydrogen chloride turns moist blue litmus red without bleaching it. Moisture matters because ions form in water. Compare recorded observations, never identify gases by inhalation."]);
+
+// C05-O03.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Air").body.push(["Biological and pollution sources in air", "Compare a crowded closed room with outdoor air. Respiration consumes oxygen and releases carbon dioxide and water vapour. In light, photosynthesis removes carbon dioxide and releases oxygen, while plants still respire. Near traffic, incomplete combustion adds carbon monoxide and soot. Differences in ventilation and wind affect measured concentrations. Do not confuse carbon monoxide from incomplete combustion with carbon dioxide from normal respiration."]);
+
+// E01-O01.5
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Separate the main point from supporting details", "“The library has become easier to use. It now opens at weekends. Students can also renew books by phone.” Ask what both changes demonstrate. Better access covers both facts. Weekend opening alone misses the telephone service. A useful test is to remove one example and see whether the broader claim still holds."]);
+
+// E01-O01.6
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Main points and topic sentences").body.push(["Locate a topic sentence", "“Buses arrive late. Some routes have no evening service. Clearly, the transport system needs improvement.” The last sentence unites the two complaints, so it is the topic sentence. The first is evidence. Do not select a sentence by position alone. Where no sentence expresses the whole idea, infer it rather than inventing a quotation."]);
+
+// E01-O01.7
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Synthesis of ideas (summary)").body.push(["Synthesise ideas into a summary", "“Long queues delayed registration. A single clerk checked every form. More clerks were assigned and waiting times fell.” For a summary of the remedy, discard the opening symptoms. Write “Additional staff shortened registration delays.” Keep cause and outcome, preserve the direction of change and add no opinion. If asked only for the problem, the same answer would miss the task."]);
+
+// E01-O03.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Interpret a figure of speech", "“The rumour grew wings and reached every market before noon.” No creature is described. Wings suggest rapid movement, and before noon confirms speed. A suitable paraphrase is “The rumour spread quickly.” Saying it was true adds an unsupported claim. Identifying a metaphor is only the first step when a question asks what it achieves."]);
+
+// E02-O04.6
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Aspect and the viewpoint on time", "“She was reading when I arrived” presents an activity in progress at a past point. “She had read the report when I arrived” presents completion before that point. Both locate events in the past. What changes is aspect. Progressive uses be with the -ing form, perfect uses have with the past participle, and “had been reading” combines both."]);
+
+// E02-O04.11
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mechanics: spelling and punctuation").body.push(["Punctuation and clause boundaries", "Compare “The students who arrived early entered” with “The students, who arrived early, entered.” Without commas the clause identifies which students entered. With commas it adds a comment about the whole group already identified. Remove the enclosed words to test the second reading. A pause in speech alone is not a dependable rule for placing commas."]);
+
+// E02-O05.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Sentence interpretation").body.push(["Preserve meaning in paraphrase", "“Only Tola borrowed the atlas” excludes other borrowers. “Tola borrowed only the atlas” excludes other borrowed objects. For a paraphrase of the first sentence choose “Nobody except Tola borrowed the atlas.” Test alternatives by asking whether they keep the same people, action, time, degree of certainty and restriction. Reusing every word can still change meaning."]);
+
+// E02-O05.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Sentence interpretation").body.push(["Interpret implied sentence meaning", "After an hour of waiting, Ada said, “How wonderfully punctual our driver is!” The long delay conflicts with the literal praise. She is probably criticising the driver through irony. Without that timing clue, praise could be sincere. Prefer the least speculative interpretation supported by context. Nothing here establishes why the driver was late."]);
+
+// E03-O01.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Vowels (monophthongs, diphthongs, triphthongs)").body.push(["Compare steady vowel qualities", "Say seat /siːt/ and sit /sɪt/ in the reference British pronunciation. Keep the consonants unchanged. The tongue is higher and further forward for /iː/ than for /ɪ/. Both vowels have relatively steady quality within the syllable. Length alone can mislead because surrounding consonants affect duration. Match the vowel in sit with ship rather than sheep."]);
+
+// E03-O01.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Vowels (monophthongs, diphthongs, triphthongs)").body.push(["Analyse three-quality glides", "In a traditional non-rhotic British transcription, fire can be represented by /faɪə/. Follow the movement from /a/ towards /ɪ/ and then towards central /ə/. Compare far /fɑː/, which lacks that movement. In everyday speech speakers may smooth the glide or divide it across syllables. Use the transcription supplied in the question rather than counting written vowel letters."]);
+
+// E03-O02.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Consonants and consonant clusters").body.push(["Recognise consonant clusters", "Listen for consecutive consonant sounds with no intervening vowel. Street begins /str/, three consonants, while ship begins /ʃ/, a single sound written with two letters. In asked /ɑːskt/ the ending has /skt/. Count sounds in the intended pronunciation. Inserting a vowel between the consonants changes the syllable structure and conceals the cluster."]);
+
+// E03-O03.5
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Emphatic stress").body.push(["Contrastive stress and correction", "“I sent the BLUE file” corrects a suggestion about colour, such as “Did you send the red file?” Keep the subject, action and object unchanged when testing the question. With “I SENT the blue file”, the contrast might instead be with receiving it. The stressed word identifies what the speaker is correcting."]);
+
+// C04-O10.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Periodic table and periodicity").body.push(["Order elements by atomic number", "The modern periodic table follows proton number. Argon has 18 protons and potassium has 19, so argon comes first despite its slightly larger relative atomic mass. Isotopes share one position because neutrons do not set the atomic number. Losing an electron changes charge, not the identity or position of the element."]);
+
+// C04-O11.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Periodic table and periodicity").body.push(["Compare chemical properties in a group", "Sodium and potassium each have one outer electron. Both form +1 ions and react with water to give an alkaline hydroxide solution and hydrogen. Potassium reacts more vigorously because its outer electron is more shielded and farther from the nucleus. Compare the halogens, which tend to gain an electron and become less reactive down their group. A trend for metals cannot simply be transferred to non-metals."]);
+
+// C04-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Periodic table and periodicity").body.push(["Atomic and ionic radii", "Across a period nuclear charge increases while electrons enter the same main shell. Stronger attraction generally shrinks the atom. Down a group extra shells increase size. Na⁺ is smaller than Na after losing its outer shell. For O²⁻, F⁻ and Na⁺, each has ten electrons. The strongest nuclear attraction belongs to Na⁺, so the size order is O²⁻ > F⁻ > Na⁺."]);
+
+// C04-O12.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Periodic table and periodicity").body.push(["Ionisation energy and exceptions", "First ionisation energy removes one electron from each isolated gaseous atom in a mole of atoms. It generally rises across a period, but aluminium loses a higher-energy 3p electron more easily than magnesium loses a 3s electron. Sulphur has a paired 3p electron whose repulsion assists removal compared with phosphorus. Check the subshell and pairing before applying the trend."]);
+
+// Air • predict the effect of changing one stage of the separation.
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==='Air').body.push(
+ ['Why the cold section can block','Imagine a plant whose dust filter works but whose dryer fails. Removing solids at the inlet does not remove water vapour. As air cools, water condenses and then freezes. Carbon dioxide also forms a solid at the low temperatures used to liquefy air. The plant removes both before deep cooling. <details><summary>Would a nitrogen-rich fraction come from the top or bottom?</summary>The top. At the same pressure nitrogen boils at a lower temperature than oxygen and preferentially enters the vapour. A lower boiling point means greater volatility.</details>'],
+ ['Choosing an industrial gas','Nitrogen provides relatively unreactive packaging and is a feedstock for ammonia. Oxygen supports combustion and helps remove carbon impurities from molten iron during steelmaking. Argon has a filled outer shell and shields a hot weld from air. Neon gives a characteristic red-orange glow in an electrical discharge. Do not assume all unreactive gases are noble gases. Nitrogen is molecular and its strong triple bond makes it relatively unreactive at room temperature.']
+);

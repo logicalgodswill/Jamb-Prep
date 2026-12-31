@@ -10,7 +10,14 @@ L('Number bases and modular arithmetic','Number bases and modular arithmetic',[
  ['Operations in a base','Add and multiply as usual, but carry when you reach b. In base 5, 4 + 3 = 7 = 1×5 + 2, so write 2 and carry 1. Easiest method: convert to base ten, calculate, convert back, then check.'],
  ['Modular arithmetic','a ≡ b (mod m) means a and b leave the same remainder when divided by m. Addition, subtraction and multiplication can be performed first and the result reduced modulo m. For a negative result, add a multiple of m to obtain the least non-negative residue. Modular division is not ordinary division: ax ≡ b (mod m) has a unique solution modulo m only when a has a multiplicative inverse modulo m, which occurs when gcd(a,m)=1. If the gcd is greater than 1, there may be no solution or several residue-class solutions. Example: 7×5=35 and 35=4×8+3, so 7×5≡3 (mod 8). Think of a clock with m hours.'],
  ['Four operations in non-decimal bases','Addition and subtraction require carrying or borrowing at the base. In base 5: 24₅ + 13₅ = 42₅. For subtraction, 324₅ − 143₅ = 131₅. Multiplication: 23₄ × 12₄ = 1002₄. Division: 132₅ ÷ 3₅ = 24₅. Convert to base ten to verify, but practise written base arithmetic as well.'],
- ['Fractional base conversion','For a base-ten fraction, repeatedly multiply the fractional part by b and record each integer part. Example: 0.625×2=1.25 (record 1); 0.25×2=0.5 (record 0); 0.5×2=1.0 (record 1). Hence 0.625₁₀=0.101₂. To convert back, 0.101₂=1/2+1/8=0.625.']
+ ['Fractional base conversion','For a base-ten fraction, repeatedly multiply the fractional part by b and record each integer part. Example: 0.625×2=1.25 (record 1); 0.25×2=0.5 (record 0); 0.5×2=1.0 (record 1). Hence 0.625₁₀=0.101₂. To convert back, 0.101₂=1/2+1/8=0.625.'],
+ ['Subtract across a zero','Find 203₅ − 24₅. Three units cannot give four. Exchange one twenty-five for five fives. Pass one of those fives into the units, leaving one twenty-five, four fives and eight units. Now subtract the four units and two fives. The answer is 124₅. Check in decimal with 53 − 14 = 39.'],
+ ['Multiply with carries','Work out 23₄ × 12₄. Multiply by 2 first. Twice 3 is 6 so write 2 and carry 1. Twice 2 plus the carry is 5, giving 112₄ as the first row. The next digit represents four, so shift 23₄ one place to get 230₄. Add the two rows in base four to get 1002₄. Check 11 × 6 = 66 in decimal.'],
+ ['Divide and check the quotient','For 132₅ ÷ 3₅ start with 13₅ because 1 is too small. Eight units divided by three give 2 remainder 2. Bring down the last digit. The new partial dividend 22₅ is twelve, so write 4 with no remainder. Check 24₅ × 3₅ = 132₅. When division is not exact, add the remainder back after multiplying.'],
+ ['Convert across two nondecimal bases','Convert 132₄ to base five. Expand using the old place values first. 1 × 16 + 3 × 4 + 2 = 30. Divide 30 by 5 to get 6 remainder 0, then 6 by 5 to get 1 remainder 1. The last quotient 1 fits in a digit. Read back to get 110₅. Check 25 + 5 = 30. Never read the original digits as decimal 132.'],
+ ['Recognise a recurring fraction','Try converting 1/3 to binary. Doubling gives 2/3, so write 0 after the point. Doubling again gives 4/3, so write 1 and keep 1/3. The original remainder has returned. The same two steps repeat forever, giving 0.010101…₂. Contrast 1/4, where two doublings leave zero remainder and the result terminates at 0.01₂.'],
+ ['Sum residues and reduce a negative difference','On a 7-day cycle, 31 days and 19 days leave remainders 3 and 5. Adding gives 8, which reduces to 1. For 19 − 31, use 5 − 3 = 2. The unreduced result −12 also gives 2 after adding 14. The least nonnegative residue must be between 0 and 6.'],
+ ['Multiply residues','Find the last digit of 47 × 38 without finding the full product. Reduce each factor modulo 10 and multiply 7 × 8 = 56. Reduce once more to get 6. This works because the discarded tens still produce multiples of ten in every other term of the expansion.']
 ],'321₅ + 43₅: 321₅ = 86 and 43₅ = 23, total 109. 109 ÷ 5 = 21 r 4; 21 ÷ 5 = 4 r 1; 4 ÷ 5 = 0 r 4. So the answer is 414₅.',[
  ['Convert 1101₂ to base ten.',['11','13','15','9'],1,'8 + 4 + 0 + 1 = 13.'],
  ['Express 25 in base 2.',['10011₂','11001₂','11010₂','10101₂'],1,'25 = 16 + 8 + 1, which is 11001₂.'],
@@ -519,3 +526,60 @@ L('Probability','Probability',[
  ['A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.',['2/3','1/2','1/3','5/6'],0,'Even outcomes are {2,4,6}; outcomes greater than 4 are {5,6}. Their union is {2,4,5,6}, so P=4/6=2/3.']
 ])
 ];
+
+// M01-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Number bases and modular arithmetic").body.push(["Add with carries in base five", "Five units make one bundle. Add 34₅ and 23₅ from the right. Four plus three makes seven units, so write 2 and carry one bundle. Three bundles plus two plus the carry makes six bundles. Exchange five for a higher bundle. The result is 112₅. Check in decimal using 19 + 13 = 32. A digit 5 can never remain in a base-five answer."]);
+
+// M01-O03.4
+LESSONS_MATHS.find(c=>c.topic==="Number bases and modular arithmetic").body.push(["Solve linear congruences", "The symbol ≡ means equal remainders under the stated modulus. Solve 3x ≡ 5 (mod 7). Since 3 × 5 leaves remainder 1, multiplying both sides by 5 gives x ≡ 25 ≡ 4. Check 3 × 4 = 12. Ordinary cancellation can lose answers. For 2x ≡ 4 (mod 6), both 2 and 5 work among residues 0 to 5. Divide the modulus too, giving x ≡ 2 (mod 3)."]);
+
+// M01-O03.5
+LESSONS_MATHS.find(c=>c.topic==="Number bases and modular arithmetic").body.push(["Interpret a periodic event", "Think of weekdays as a wheel. If a clinic opens every ten days starting Monday, which day is its fourth opening? Count three gaps, giving 30 days. Four complete weeks leave two days, so move two spaces to Wednesday. Starting at zero prevents counting the first opening as an elapsed interval."]);
+
+// M13-O01.5
+LESSONS_MATHS.find(c=>c.topic==="Loci").body.push(["Path length on a circular locus", "A point always 6 m from a peg traces a circle. It turns through 120°. The path length is the fraction of a full turn times the circumference, (120/360) × 2π × 6 = 4π m. Do not measure the straight chord between endpoints. A return along the same arc doubles distance but leaves zero displacement."]);
+
+// M13-O01.6
+LESSONS_MATHS.find(c=>c.topic==="Loci").body.push(["Accessible area and boundaries", "A goat is tied with a 4 m rope at the outside corner of a rectangular shed. Both adjacent walls extend beyond the rope. The walls block a right angle, leaving 270° accessible. The swept area is (270/360) × π × 4² = 12π m². The boundary arc alone describes the taut rope. The animal can also reach points inside it."]);
+
+// M20-O01.3
+LESSONS_MATHS.find(c=>c.topic==="Measures of location").body.push(["Modes and ties", "A mode is a value with the greatest frequency. For 2, 2, 3, 6, 6, 9 the counts are two, one, two and one. Both 2 and 6 are modes. Their average 4 never occurred. If one more 6 arrives, only 6 remains modal. In school questions, distinct observations each occurring once are normally described as having no mode."]);
+
+// M21-O01.5
+LESSONS_MATHS.find(c=>c.topic==="Measures of dispersion").body.push(["Shifts and scaling of spread", "Add 5 to every score. Each score and the mean rise together, so deviations stay unchanged. Multiply all scores by −2 instead. Distances from the mean double and squared distances quadruple. For Y = 5 − 2X and variance of X equal to 9, the variance of Y is 36 and its standard deviation is 6. The negative sign reverses order, not the sign of spread."]);
+
+// M06-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Variation").body.push(["Direct variation and linear proportionality", "If three identical tickets cost ₦900, the constant cost per ticket is 900/3 = ₦300. Write cost C = 300n. Five tickets cost ₦1500. Double the tickets and cost doubles. A flat booking fee of ₦100 would make C = 300n + 100. That graph is straight but misses the origin, so proportionality fails."]);
+
+// M06-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Variation").body.push(["Power and root laws of variation", "If y varies as the square root of x, write y = k√x. Given y = 6 when x = 4, k = 3. At x = 36, y = 18. Check the factor. Multiplying x by nine triples y. Under a square law y = kx² the same change would multiply y by 81. Read the exponent before substituting."]);
+
+// M04-O03.2
+LESSONS_MATHS.find(c=>c.topic==="Sets and Venn diagrams").body.push(["Apply absorption with sets", "Let A be science pupils and B be boarders. Everyone in A ∩ B already belongs to A, so A ∪ (A ∩ B) = A. Conversely A ∪ B contains all of A, so A ∩ (A ∪ B) = A. Check by shading the inner bracket first. Pupils belonging only to B never survive the second intersection."]);
+
+// M17-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Application of differentiation").body.push(["Geometric and related rates", "A circular stain expands at 2 cm/s. When its radius is 3 cm, how quickly is its area growing? From A = πr², dA/dt = 2πr × dr/dt. Substitute only after differentiating to obtain 12π cm²/s. The circumference 6π cm needs the radial speed as a factor. Setting r to 3 too early would wrongly give a constant area."]);
+
+// M22-O01.5
+LESSONS_MATHS.find(c=>c.topic==="Permutation and combination").body.push(["Seating constraints", "Five different friends sit in a row. For Ada and Bola together, treat them as one block. Arrange four objects in 4! ways and the block internally in two ways. There are 48 acceptable orders. For seats apart subtract these from 5! to get 72. A numbered row has distinct ends, so do not divide by the number of seats as for a circular table."]);
+
+// M23-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Probability").body.push(["Estimate probability from observed frequencies", "A bus arrived late on 12 of 80 comparable mornings. Its relative frequency of lateness is 12/80 = 0.15. For 40 similar mornings expect about 6 late arrivals, not necessarily exactly six. A change of timetable can make the old observations a poor guide. Always count trials as well as successes."]);
+
+// M23-O01.6
+LESSONS_MATHS.find(c=>c.topic==="Probability").body.push(["Use complements for at least one", "The opposite of at least one success is no successes. For three independent fair coin tosses the chance of no heads is (1/2)³ = 1/8. Subtract from 1 to get 7/8. Exactly one head is different, with only three favourable sequences out of eight. The complement rule works without independence, but multiplying unchanged probabilities needs it."]);
+
+// M03-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Indices, logarithms and surds").body.push(["Normalise scientific notation", "Place one nonzero digit before the decimal point. For (6 × 10⁵)(4 × 10⁻³), multiply coefficients and add exponents to get 24 × 10². Rewrite 24 as 2.4 × 10, giving 2.4 × 10³. Check by expanding to 2400. Moving the decimal left without increasing the exponent would shrink the number."]);
+
+// M17-O01.6
+LESSONS_MATHS.find(c=>c.topic==="Application of differentiation").body.push(["Check boundary extrema", "Find the largest value of f(x) = x² − 4x on 0 ≤ x ≤ 5. The derivative 2x − 4 vanishes at 2. Compare f(2) = −4 with f(0) = 0 and f(5) = 5. The maximum is 5 at the right endpoint. A stationary point alone cannot decide an absolute maximum on a closed interval."]);
+
+// M07-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Inequalities").body.push(["Identify integer solutions", "Solve −3 < 2x + 1 ≤ 7 by subtracting 1 throughout and dividing by 2. This gives −2 < x ≤ 3. The integer solutions are −1, 0, 1, 2 and 3. Use an open circle at −2 and a closed circle at 3. If dividing by a negative number, reverse each comparison sign."]);
+
+// M03-O06.1
+LESSONS_MATHS.find(c=>c.topic==="Indices, logarithms and surds").body.push(["Collect like radicals", "Simplify before collecting. √12 + √27 − √8 becomes 2√3 + 3√3 − 2√2 by taking out square factors. Only the first two terms share the same remaining radical, giving 5√3 − 2√2. Check the common error √9 + √16 = √25 by evaluating each side. The left gives 7 and the right gives 5."]);
+
+// M12-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Mensuration").body.push(["Plane figures and perpendicular height", "A trapezium has parallel sides 6 cm and 10 cm and perpendicular height 4 cm. Two identical copies form a parallelogram with base 16 cm. Halve 16 × 4 to obtain 32 cm² for one trapezium. The sloping side cannot replace the perpendicular height. Perimeter instead needs every outside length, which these three measurements alone need not determine."]);

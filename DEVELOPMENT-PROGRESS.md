@@ -1,5 +1,44 @@
 # JAMB Prep development progress
 
+### Phase 4 • passage evidence reconciliation
+
+Hosted 53051423021 passed 4653673. All 13 mapped questions for the six exposure gaps are standalone. Review of the existing passage pool found four applicable questions already in the grouped draw. In the market passage the busy early scene contrasts with noon heat (5500). The sleep text separates the controlling sentence (5501) from the thesis linking restoration to adequate sleep (5522). The uniforms writer rebuts opponents before defending retention (5502). Stable ID assertions protect each link. No edits to the papers or keys.
+
+Trace and both seeded 1,000-paper samples passed. Mapped skills observed increased from 968 to 971 of 974. The remaining E01-O03.1, .2 and .5 need word function, phrase function and idiomatic meaning in passage context. Do not substitute standalone lexical tasks. Single items fell to 163. One spelling pattern and 810 application comparisons remain. Next prepare a five-item passage with these three tasks plus inference and author purpose, and obtain independent linguistic review before admission. Continue the teaching audit from E01. Device validation and 2027 confirmation remain outstanding.
+### Phase 4 • Air, experimental interpretation and mock exposure
+
+Hosted 53051167850 passed db8ce41. Air now covers all eight local teaching checks. Introduced seven calculation applications across cryogenic purification, oxygen deficit, melting, engine timing, X-ray heating, taring and projected images. Independent candidate equations and fingerprints pass. Air uses the original frozen desk evidence plus the separate calculation ledger. No novel content or historical ID changes.
+
+- Teaching checked locally for 105/974 skills and all skill checks for 37/594 objectives. Of these, Mathematics has 30 skills and 3 objectives, Physics 29 and 16, Chemistry 30 and 17, English 16 and 1. The remaining 869 skills require substantive review.
+- Assessment remains 594/594 and 974/974 represented. Of 7,299 identities, 4,653 have calculation evidence and 2,646 desk evidence. No pending identity decisions. Depth includes 164 single items, one single-pattern skill and 809 needing conceptual comparison.
+- The 7,201 reviewed slots are a pool, not a promise of selection. In 1,000 same-tab papers 7,022 distinct slots appeared. No adjacent repeated identities or shared passage texts. Fresh-tab draws can repeat. Both samples omit six English skills listed in cbt-depth.json. Difficulty labels are editorial and 21,185 of 180,000 same-tab draws lack labels. No 350+ prediction.
+- Source, identity, trace, integrity, offline browser, scoring, backup, upgrade and interrupted install passed locally. The private study package passed offline search, dark diagram and direct topic practice. Physical A06 pending. No publication.
+
+Next inspect the thirteen mapped records of the six unsampled English skills against the grouped reading blueprint. Preserve five-question comprehension and ten-question cloze blocks. Do not silently count standalone questions as passage assessment.
+### Phase 4 • Liquids at rest and Number bases
+
+Hosted 53050910256 passed ac477f9. Teaching checks now include all eight P13 and all fourteen M01 skills. Applied worked reasoning covers vessel loading, hydrometer readings, apparent weight, conversion, borrowing across zero and congruences. Totals 98/974 teaching skills and 33/594 objectives. Independent decimal substitution confirmed the four new integer examples. Neither topic has a single-item skill, though several depend on only two wording patterns. Local pipeline and interrupted upgrade passed. A standalone copy at 360 × 720 loaded offline in dark mode, opened the labelled apparatus via search without horizontal overflow and launched a topic-specific drill. Next address Air and application depth.
+
+### Phase 4 • short teaching candidates and lesson identity
+
+Hosted 53050660518 passed 2ca9e1d. Added 26 explanations for the remaining short retrieval candidates. Offline tests retrieve all 79 evidence headings and require 132 distinct lesson keys. This caught a foundation and syllabus lesson sharing the Physics title Work, energy and power. They now have distinct labels and completion keys. Existing academic IDs remain unchanged.
+
+82/974 teaching skills have local instructional evidence (24 Physics, 23 Chemistry, 19 Mathematics, 16 English). All mapped teaching skills checked for 28/594 objectives. 892 skill decisions remain open. The retrieval heuristic is only a prioritisation tool. Assessment remains 594/594 and 974/974 represented, 171 single items, one single-pattern skill. Next review remaining Liquids at rest teaching skills with an accessible apparatus diagram, then address the corresponding thin assessment cases. Device checks remain open.
+
+### Phase 4 • section retrieval batch
+
+Hosted 53050308189 passed for 25b428e. Added 53 targeted sections across all four subjects for skills with no lexical match. They address missing terminology and reasoning, without assuming all 53 were previously absent. The teaching ledger now checks 56/974 skills and all mapped teaching skills for 27/594 objectives. These are local instructional checks independent of the assessment tally, not external certification. The evidence file records section fingerprints. Trace, source, identity, offline browser and CBT regressions passed. Next inspect the 26 short candidates and test retrieval of every added heading.
+
+### Phase 4 • Learn, theme and teaching baseline
+
+Hosted 53049934622 passed cba99ad. See PHASE4.md for the expanded plan and test ledger. The old filter searched only syllabus names. Learn now searches sections, titles, examples and formulas offline. Physics → Liquids at rest introduces mass per unit volume, conversions, relative density and a bottle experiment. P13-O01 has three locally checked teaching skills including displacement and liquid measurement. This establishes 1/594 teaching objectives and 3/974 teaching skills checked. All other teaching decisions remain open. Assessment totals unchanged. Next inspect no-match cases against actual lessons.
+
+### Phase 4 • recovered calculation batch
+
+Hosted run 53016644911 passed for 81ab14b. Recovered 33 applications (21 Mathematics, six Physics, six Chemistry) and checked all candidate values, including the chord domain. Historical base and locus evidence stays scoped to the frozen bank. New entries use independent calculation constraints and enter the reviewed selectors. Local trace, identity, cache, integrity, browser and scoring tests passed. Both 1,000-paper sampling reports refreshed.
+
+7,292 identities with 4,646 calculation checks and 2,646 desk reviews. Reviewed mock pool 7,194 slots. Assessment representation remains 594/594 and 974/974. Depth triage now 171 single items, one spelling pattern and 802 requiring application diversity inspection. No claim of calibrated difficulty or teaching completeness. Next deliver separate Learn screens, search and themes before continuing depth work.
+
 
 ### Phase 4 • instrument readings and applied calculations
 

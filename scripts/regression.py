@@ -1,4 +1,5 @@
 """Run with Python 3, Playwright and Chromium. Uses disposable local origins only."""
+import csv
 import hashlib
 import json
 import os
@@ -142,8 +143,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,415,1865],
-        Physics:[45,633,2948], Chemistry:[30,345,1417]
+        English:[28,244,942], Mathematics:[29,415,1886],
+        Physics:[45,633,2959], Chemistry:[30,345,1425]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -151,7 +152,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1653','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1693','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -159,7 +160,7 @@ def check_bank(page):
       }
       check(practiceBank.every(q=>new Set(q.o.map(o=>o.trim())).size===4 && q.o[q.a] && q.e),'options');
       check(examSlots[1412].o[3]==='y = 2x²','legacy key');
-      check(baseSkills.length===14 && new Set(baseSkills.flat()).size===85,'skill coverage');
+      check(baseSkills.length===14 && new Set(baseSkills.flat()).size===89,'skill coverage');
       check(baseSkills.flat().every(id=>slotIndex.has(id)),'review pool identity');
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
@@ -357,6 +358,56 @@ def check_browser(browser, url):
     assert p.evaluate("async paths => (await Promise.all(paths.map(async x=>(await fetch('./'+x)).ok))).every(Boolean)",assets)
     p.wait_for_function("document.querySelector('#networkStatus').dataset.ready==='true'")
     p.click("[data-tab=learn]")
+    p.emulate_media(color_scheme='dark')
+    p.wait_for_function("document.documentElement.dataset.theme==='dark'")
+    p.select_option('#theme','light')
+    p.reload()
+    assert p.evaluate("document.documentElement.dataset.theme")== 'light'
+    p.select_option('#theme','system')
+    with (ROOT/'curriculum/teaching-evidence.csv').open() as evidence:
+        headings=list(csv.DictReader(evidence))
+    assert p.evaluate("""rows=>{
+      for(const {Topic,Heading} of rows){
+        $('topicSearch').value=Heading;
+        searchLessons();
+        const first=$('matches').firstElementChild;
+        if(!first?.textContent.includes(Topic)||!first.textContent.includes(Heading))
+          throw Error('Unreachable lesson section '+Heading);
+      }
+      $('topicSearch').value='';
+      searchLessons();
+      return new Set(SUBJECTS.flatMap(s=>paths(s).map(c=>lessonKey(s,c)))).size===132;
+    }""",headings)
+    print('PASS offline retrieval of',len(headings),'teaching evidence headings and 132 unique lesson keys')
+    for term in ['density','specific gravity','ρ = m/V','rho=m/v']:
+        p.fill('#topicSearch',term)
+        assert 'Physics › Liquids at rest' in p.locator('#matches button').first.inner_text(),term
+    p.locator('#matches button').first.click()
+    assert p.evaluate("document.activeElement.matches('.lesson-body') && activeCourse.topic==='Liquids at rest'")
+    p.go_back()
+    p.wait_for_selector('#topicSearch')
+    p.fill('#topicSearch','')
+    p.click('[data-subject="Physics"]')
+    p.locator('.studyRow').filter(has_text='Liquids at rest').first.click()
+    p.locator('#learningPanel .studyRow').first.click()
+    assert p.evaluate("route.view==='lesson' && !$('roadmap').offsetHeight")
+    y=p.evaluate("learnPage.scrollTop=150")
+    p.evaluate("document.querySelector('#learningPanel .studyRow:last-child').click()")
+    p.go_back()
+    p.wait_for_function("activeCourse.topic==='Liquids at rest' && learnPage.scrollTop===150")
+    p.locator('.crumbs button').nth(1).click()
+    p.click('#resumeLesson')
+    assert p.evaluate("route.view==='lesson'")
+    p.emulate_media(color_scheme='light')
+    print('PASS offline theme persistence, density aliases, deep link, history, scroll and resume')
+    p.evaluate("""()=>{
+      $('beginQuiz').click();
+      for(const q of activeCourse.questions){
+        document.querySelector('[data-answer]').click();
+        $('nextLesson').click();
+      }
+      if(!completedLesson(activeSubject,activeCourse))throw Error('Lost lesson completion');
+    }""")
     assert p.evaluate('''() => {
       for(const s of SUBJECTS){
         openCourse(s,6);
@@ -480,7 +531,7 @@ def check_browser(browser, url):
     p.evaluate("data.goal=240;save()")
     with p.expect_navigation():
         p.set_input_files('#importProgress', {'name':'backup.json','mimeType':'application/json','buffer':backup})
-    assert p.evaluate('data.goal===180 && cbtRecord.runs===4 && Object.values(topicDone).includes(true)')
+    assert p.evaluate('data.lessonKeys.length===1 && data.goal===180 && cbtRecord.runs===4 && Object.values(topicDone).includes(true)')
     assert not errors, errors
     print('PASS goal, syllabus, analytics, recovery, corrupt saves, legacy picks, scoring, timeout and backup round trip')
     ctx.close()
