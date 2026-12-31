@@ -1,5 +1,9 @@
 # JAMB Prep development progress
 
+### Phase 4 • section retrieval batch
+
+Hosted 53050308189 passed for 25b428e. Added 53 targeted sections across all four subjects for skills with no lexical match. They address missing terminology and reasoning, without assuming all 53 were previously absent. The teaching ledger now checks 56/974 skills and all mapped teaching skills for 27/594 objectives. These are local instructional checks independent of the assessment tally, not external certification. The evidence file records section fingerprints. Trace, source, identity, offline browser and CBT regressions passed. Next inspect the 26 short candidates and test retrieval of every added heading.
+
 ### Phase 4 • Learn, theme and teaching baseline
 
 Hosted 53049934622 passed cba99ad. See PHASE4.md for the expanded plan and test ledger. The old filter searched only syllabus names. Learn now searches sections, titles, examples and formulas offline. Physics → Liquids at rest introduces mass per unit volume, conversions, relative density and a bottle experiment. P13-O01 has three locally checked teaching skills including displacement and liquid measurement. This establishes 1/594 teaching objectives and 3/974 teaching skills checked. All other teaching decisions remain open. Assessment totals unchanged. Next inspect no-match cases against actual lessons.

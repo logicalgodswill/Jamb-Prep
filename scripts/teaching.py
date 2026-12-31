@@ -1,6 +1,6 @@
 """Conservative teaching inventory. Retrieval evidence cannot confer teaching credit."""
 from collections import Counter
-import re
+import re,hashlib
 
 def audit(lessons,read,write,words):
     parents={r['Objective']:r['Evidence parent'] for r in read('reviewed-objectives.csv')}
@@ -10,6 +10,8 @@ def audit(lessons,read,write,words):
         'P13-O01.2':('Measure with a balance and cylinder','Density and relative density','Units and conversion'),
         'P13-O01.3':('Measure with a balance and cylinder','Try a measurement'),
     }
+    checks={r["Skill"]:r for r in read("teaching-evidence.csv")}
+    assert set(checks)<=set(r["ID"] for r in read("subskills.csv")) and not set(checks).intersection(reviewed)
     rows=[]
     totals=Counter()
     passed=Counter()
@@ -36,6 +38,14 @@ def audit(lessons,read,write,words):
             assert all(h in sections for h in reviewed[key])
             evidence=' | '.join(reviewed[key])
             status='locally checked'
+            passed[parent]+=1
+        if key in checks:
+            record=checks[key]
+            topic,heading=record["Topic"],record["Heading"]
+            body,=[p for h,p in lessons[subject,topic]["body"] if h==heading]
+            assert hashlib.sha256(body.encode()).hexdigest()==record["SHA256"],key
+            evidence=topic+" / "+heading
+            status="locally checked"
             passed[parent]+=1
         totals[parent]+=1
         rows.append([subject,parent,skill['Objective page'],key,skill['Skill'],status,evidence,

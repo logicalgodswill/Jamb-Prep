@@ -519,3 +519,48 @@ L('Probability','Probability',[
  ['A fair die is thrown once. Find the probability of obtaining an even number or a number greater than 4.',['2/3','1/2','1/3','5/6'],0,'Even outcomes are {2,4,6}; outcomes greater than 4 are {5,6}. Their union is {2,4,5,6}, so P=4/6=2/3.']
 ])
 ];
+
+// M01-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Number bases and modular arithmetic").body.push(["Add with carries in base five", "Five units make one bundle. Add 34₅ and 23₅ from the right. Four plus three makes seven units, so write 2 and carry one bundle. Three bundles plus two plus the carry makes six bundles. Exchange five for a higher bundle. The result is 112₅. Check in decimal using 19 + 13 = 32. A digit 5 can never remain in a base-five answer."]);
+
+// M01-O03.4
+LESSONS_MATHS.find(c=>c.topic==="Number bases and modular arithmetic").body.push(["Solve linear congruences", "The symbol ≡ means equal remainders under the stated modulus. Solve 3x ≡ 5 (mod 7). Since 3 × 5 leaves remainder 1, multiplying both sides by 5 gives x ≡ 25 ≡ 4. Check 3 × 4 = 12. Ordinary cancellation can lose answers. For 2x ≡ 4 (mod 6), both 2 and 5 work among residues 0 to 5. Divide the modulus too, giving x ≡ 2 (mod 3)."]);
+
+// M01-O03.5
+LESSONS_MATHS.find(c=>c.topic==="Number bases and modular arithmetic").body.push(["Interpret a periodic event", "Think of weekdays as a wheel. If a clinic opens every ten days starting Monday, which day is its fourth opening? Count three gaps, giving 30 days. Four complete weeks leave two days, so move two spaces to Wednesday. Starting at zero prevents counting the first opening as an elapsed interval."]);
+
+// M13-O01.5
+LESSONS_MATHS.find(c=>c.topic==="Loci").body.push(["Path length on a circular locus", "A point always 6 m from a peg traces a circle. It turns through 120°. The path length is the fraction of a full turn times the circumference, (120/360) × 2π × 6 = 4π m. Do not measure the straight chord between endpoints. A return along the same arc doubles distance but leaves zero displacement."]);
+
+// M13-O01.6
+LESSONS_MATHS.find(c=>c.topic==="Loci").body.push(["Accessible area and boundaries", "A goat is tied with a 4 m rope at the outside corner of a rectangular shed. Both adjacent walls extend beyond the rope. The walls block a right angle, leaving 270° accessible. The swept area is (270/360) × π × 4² = 12π m². The boundary arc alone describes the taut rope. The animal can also reach points inside it."]);
+
+// M20-O01.3
+LESSONS_MATHS.find(c=>c.topic==="Measures of location").body.push(["Modes and ties", "A mode is a value with the greatest frequency. For 2, 2, 3, 6, 6, 9 the counts are two, one, two and one. Both 2 and 6 are modes. Their average 4 never occurred. If one more 6 arrives, only 6 remains modal. In school questions, distinct observations each occurring once are normally described as having no mode."]);
+
+// M21-O01.5
+LESSONS_MATHS.find(c=>c.topic==="Measures of dispersion").body.push(["Shifts and scaling of spread", "Add 5 to every score. Each score and the mean rise together, so deviations stay unchanged. Multiply all scores by −2 instead. Distances from the mean double and squared distances quadruple. For Y = 5 − 2X and variance of X equal to 9, the variance of Y is 36 and its standard deviation is 6. The negative sign reverses order, not the sign of spread."]);
+
+// M06-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Variation").body.push(["Direct variation and linear proportionality", "If three identical tickets cost ₦900, the constant cost per ticket is 900/3 = ₦300. Write cost C = 300n. Five tickets cost ₦1500. Double the tickets and cost doubles. A flat booking fee of ₦100 would make C = 300n + 100. That graph is straight but misses the origin, so proportionality fails."]);
+
+// M06-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Variation").body.push(["Power and root laws of variation", "If y varies as the square root of x, write y = k√x. Given y = 6 when x = 4, k = 3. At x = 36, y = 18. Check the factor. Multiplying x by nine triples y. Under a square law y = kx² the same change would multiply y by 81. Read the exponent before substituting."]);
+
+// M04-O03.2
+LESSONS_MATHS.find(c=>c.topic==="Sets and Venn diagrams").body.push(["Apply absorption with sets", "Let A be science pupils and B be boarders. Everyone in A ∩ B already belongs to A, so A ∪ (A ∩ B) = A. Conversely A ∪ B contains all of A, so A ∩ (A ∪ B) = A. Check by shading the inner bracket first. Pupils belonging only to B never survive the second intersection."]);
+
+// M17-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Application of differentiation").body.push(["Geometric and related rates", "A circular stain expands at 2 cm/s. When its radius is 3 cm, how quickly is its area growing? From A = πr², dA/dt = 2πr × dr/dt. Substitute only after differentiating to obtain 12π cm²/s. The circumference 6π cm needs the radial speed as a factor. Setting r to 3 too early would wrongly give a constant area."]);
+
+// M22-O01.5
+LESSONS_MATHS.find(c=>c.topic==="Permutation and combination").body.push(["Seating constraints", "Five different friends sit in a row. For Ada and Bola together, treat them as one block. Arrange four objects in 4! ways and the block internally in two ways. There are 48 acceptable orders. For seats apart subtract these from 5! to get 72. A numbered row has distinct ends, so do not divide by the number of seats as for a circular table."]);
+
+// M23-O01.1
+LESSONS_MATHS.find(c=>c.topic==="Probability").body.push(["Estimate probability from observed frequencies", "A bus arrived late on 12 of 80 comparable mornings. Its relative frequency of lateness is 12/80 = 0.15. For 40 similar mornings expect about 6 late arrivals, not necessarily exactly six. A change of timetable can make the old observations a poor guide. Always count trials as well as successes."]);
+
+// M23-O01.6
+LESSONS_MATHS.find(c=>c.topic==="Probability").body.push(["Use complements for at least one", "The opposite of at least one success is no successes. For three independent fair coin tosses the chance of no heads is (1/2)³ = 1/8. Subtract from 1 to get 7/8. Exactly one head is different, with only three favourable sequences out of eight. The complement rule works without independence, but multiplying unchanged probabilities needs it."]);
+
+// M03-O01.2
+LESSONS_MATHS.find(c=>c.topic==="Indices, logarithms and surds").body.push(["Normalise scientific notation", "Place one nonzero digit before the decimal point. For (6 × 10⁵)(4 × 10⁻³), multiply coefficients and add exponents to get 24 × 10². Rewrite 24 as 2.4 × 10, giving 2.4 × 10³. Check by expanding to 2400. Moving the decimal left without increasing the exponent would shrink the number."]);

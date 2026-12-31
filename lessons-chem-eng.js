@@ -79,3 +79,69 @@ const reconciledChecks = [
 for (const [subject, topic, check] of reconciledChecks) {
   LESSONS_CHEM_ENG[subject].find(lesson => lesson.topic === topic).questions.push(check);
 }
+
+// E01-O02.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Resolve a reference before inferring", "“The pupils carried the seedlings indoors because they feared frost.” Replace they with each possible plural noun. Both fit in number, but only the pupils can fear frost here. The reference tells us who made the decision. Now change the ending to “because they were wilting”. The seedlings become the natural referent. Use meaning as well as distance."]);
+
+// E01-O02.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Cloze test").body.push(["Restore logical cloze connections", "“The road was flooded. ___, the driver turned back.” Predict the link before looking at options. Turning back is a consequence, so therefore fits. However would signal a contrast, as in “The road was flooded. However, the driver continued.” Read across both sentences. A connector can fit the punctuation yet reverse the intended logic."]);
+
+// E02-O03.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mechanics: spelling and punctuation").body.push(["Correct misspellings in context", "Proofread “The commitee arranged accomodation.” Break the first noun into com + mit + tee to see the double m, double t and final ee. Accommodation needs both cc and mm. Write “The committee arranged accommodation.” Now check “They recieved the letter.” The conventional spelling is received, with ei after c here. Do not extend that cue to every word, as science shows."]);
+
+// E02-O04.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Mood and the speaker’s intention", "“She is quiet” states a fact in the indicative. “Be quiet” gives an instruction in the imperative, with you understood. “I insist that she be quiet” uses the subjunctive for a demand. Compare “I know that she is quiet.” The change from be to is reflects the difference between requiring something and reporting it. In formal hypothetical advice, use “If I were you”."]);
+
+// C06-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Water").body.push(["Identify compounds by moisture behaviour and uses", "Washing soda crystals Na₂CO₃·10H₂O can lose water of crystallisation to dry air and become powdery. This is efflorescence. Silica gel is hygroscopic and keeps packages dry by taking up moisture. Calcium chloride can absorb enough water to dissolve in it, called deliquescence. Use it in moisture traps. The key observation is whether the solid loses water, gains water or forms a solution."]);
+
+// C04-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Atomic structure and isotopes").body.push(["Identify experimental contributions", "Dalton used combining ratios to propose atoms. Thomson found negatively charged particles in cathode rays. Millikan measured their charge with oil drops. Rutherford inferred a small dense nucleus because most alpha particles crossed foil but a few scattered sharply. Bohr used discrete energy levels to explain hydrogen lines. Moseley linked X-ray frequencies to atomic number. If a question mentions charge measurement, distinguish Millikan from the discovery of the electron."]);
+
+// C04-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Atomic structure and isotopes").body.push(["Distinguish s and p orbital shapes", "An orbital describes where an electron is likely to be found. An s orbital has spherical symmetry. A p orbital has two main lobes separated by a nodal plane through the nucleus. The three p orientations lie along perpendicular axes. Each orbital takes at most two electrons of opposite spin. Two lobes are parts of one orbital, not two separate electron containers."]);
+
+// C04-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Chemical bonding and shapes of molecules").body.push(["Relate structure to bulk properties", "Solid sodium chloride has charged ions fixed in a lattice. Melting releases mobile ions so the melt conducts. Copper conducts even when solid because electrons move through its structure. Simple molecular iodine melts more easily than giant covalent diamond because only attractions between molecules need overcoming. Graphite is a useful exception to the idea that all covalent solids insulate. Its delocalised electrons move along layers."]);
+
+// C04-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Nuclear chemistry").body.push(["Match isotope uses to properties", "A medical tracer should emit detectable radiation and decay quickly after measurement. Technetium-99m emits gamma rays and has a half-life near six hours. After 18 hours only one eighth of its initial activity remains from decay alone. Carbon-14 persists for millennia, making it suitable for dating once-living material. Cobalt-60 gives penetrating gamma radiation useful for sterilising sealed medical supplies."]);
+
+// C17-O26.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Recognise natural sources of alkanoates", "Alkanoates are esters derived from alkanoic acids. Some contribute to fruit aromas, such as 3-methylbutyl ethanoate in bananas. Fats and oils contain triesters of glycerol and fatty acids. Look for a carbonyl carbon bonded to an oxygen that leads to another carbon group. An alcohol group alone does not make an ester. Not every fruit scent comes from just one compound."]);
+
+// C17-O29.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Explain the basicity of amines", "Nitrogen in methylamine has a lone pair that can accept H⁺. In water CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻. The hydroxide ions make the solution alkaline. An alkyl group can donate electron density towards nitrogen. Do not rank all amines simply by counting alkyl groups because crowding and hydration also influence aqueous basicity."]);
+
+// C13-O02.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Rates of chemical reaction").body.push(["Apply an empirical doubling rule", "Use a temperature multiplier only when the question or data supports it. If rate doubles per 10 °C rise, heating from 20 to 50 °C gives three steps, so rate becomes 2³ = 8 times as great. For the same small fixed change, an 80 s endpoint then takes about 10 s. The time decreases. The doubling rule is approximate and is not universal."]);
+
+// C03-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Kinetic theory of matter and gas laws").body.push(["Explain physical changes with particles", "During melting at fixed pressure a pure solid absorbs heat while its temperature stays steady. Energy increases particle separation or freedom by overcoming attractive forces, rather than increasing average kinetic energy. On a heating curve look for a level region. Ice and water still contain H₂O molecules. Breaking the molecules into hydrogen and oxygen would be chemical change."]);
+
+// C03-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Kinetic theory of matter and gas laws").body.push(["Interpret gas plots", "For a fixed amount of ideal gas at constant temperature, pV is constant. Plot p against V for a falling curve, but p against 1/V for a straight line through the origin. If V doubles, p halves. At constant pressure plot V against absolute temperature for direct proportionality. The Celsius plot instead extrapolates to zero volume near −273 °C. Real gases may liquefy before that point."]);
+
+// C09-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Acids, bases and salts").body.push(["Natural and mineral acids", "Citric acid occurs in citrus fruits and ethanoic acid in vinegar. They are organic acids. Hydrochloric and sulphuric acids are mineral acids. This classification differs from strength. Nitric acid is a strong mineral acid but carbonic acid is a weak inorganic acid. Diluting a strong acid reduces concentration without changing its classification. Never identify an acid by tasting it."]);
+
+// C17-O06.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Physical trends in alkanes", "Longer straight chains generally boil at higher temperatures because larger electron clouds give stronger dispersion forces. Within C₅H₁₂, compact highly branched molecules have less effective contact and boil lower than the straight chain. These molecules are largely nonpolar and mix poorly with water. Boiling separates molecules without breaking the carbon backbone. Do not assume melting points follow the same smooth trend because packing matters."]);
+
+// C17-O31.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Classify saccharides by hydrolysis", "Glucose and fructose are monosaccharides that cannot hydrolyse into smaller sugars. Sucrose is a disaccharide yielding glucose and fructose. Starch and cellulose are polysaccharides containing many glucose units with different linkages. Humans digest starch but lack the enzyme to hydrolyse cellulose. A sweet taste does not tell you the number of sugar units. Count the products of complete hydrolysis."]);
+
+// C16-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose an extraction route from an ore", "First identify the metal and compare its reactivity with carbon. Iron oxide can be reduced with carbon monoxide in a furnace. Fe₂O₃ + 3CO → 2Fe + 3CO₂. Aluminium oxide is too stable for ordinary carbon reduction, so use electrolysis of alumina dissolved in molten cryolite. Sodium requires a molten salt because water in aqueous solution would be reduced instead."]);
+
+// C16-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Match metal property and application", "Copper conducts electricity well and draws into thin wires, making it useful for house wiring. Aluminium combines good conductivity and low density for overhead lines. Zinc protects iron by corroding preferentially, even at a scratch. A tin layer blocks air and water while intact but lacks that sacrificial advantage on scratched iron. Match the operating conditions before choosing a metal."]);
+
+// C16-O09.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Industrial applications of sodium and calcium compounds", "Brine supplies sodium chloride for electrolysis to produce chlorine and sodium hydroxide. The hydroxide turns fats into soap and precipitates many metal hydroxides. Sodium carbonate helps glass manufacture and removes calcium ions from hard water. Sodium hydrogen carbonate releases carbon dioxide in baking. Limestone supplies calcium carbonate for cement. Heating it gives quicklime, CaO. Adding water produces slaked lime, Ca(OH)₂, used to neutralise acidic soil."]);
+
+// C16-O25.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Alloy advantage and tradeoff", "Pure copper is ductile because layers of atoms can slide. Adding zinc makes brass. Different atom sizes hinder slip, so brass is harder and useful for fittings. Scattering of conduction electrons reduces conductivity compared with pure copper, making brass less attractive for wiring. Carbon can harden iron in steel, but excessive hardness can come at the expense of toughness."]);
+
+// C15-O03.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Compare gas behaviour from observations", "Hydrogen is a fuel and gives water on combustion. Oxygen supports combustion and relights a glowing splint but is not itself the fuel. Chlorine is a coloured oxidising gas that bleaches damp indicator paper. Hydrogen chloride turns moist blue litmus red without bleaching it. Moisture matters because ions form in water. Compare recorded observations, never identify gases by inhalation."]);

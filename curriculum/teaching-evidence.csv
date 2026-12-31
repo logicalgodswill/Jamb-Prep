@@ -1,0 +1,54 @@
+Skill,Topic,Heading,SHA256
+M01-O01.1,Number bases and modular arithmetic,Add with carries in base five,50ccac7b51e73aeee6c8dae7c34b27717233c5823c81e75f4f4d9f7cdc91bb22
+M01-O03.4,Number bases and modular arithmetic,Solve linear congruences,67ba09648b846fb56b561fe0700c9a791ccb91b5e42f3bda5c7921bf62323bcb
+M01-O03.5,Number bases and modular arithmetic,Interpret a periodic event,d67a4fc4cab0fe795f438c7a978cf8a7e59c0d171eea8318efec487231961cf2
+M13-O01.5,Loci,Path length on a circular locus,635d3db1f695230fd9ac56eae6cdbfe8f76fe912a6b5ddf94cca1a1b72b7532f
+M13-O01.6,Loci,Accessible area and boundaries,10473000562c6a527dd20b2567b9f19786147dc45243438dda66664f0d377d74
+M20-O01.3,Measures of location,Modes and ties,78d0c1d8a8323cf4a9e3e81e76f38c27b2ac2998908415e3fd16c61eb2d5492d
+M21-O01.5,Measures of dispersion,Shifts and scaling of spread,81e8035044cc666648fd89238c262f4f25bcf453e18df4ecea3407640cdce385
+M06-O01.1,Variation,Direct variation and linear proportionality,4416b29c53352541f94ebcf3df418fe7167b64fe86af76af2230db4dad9cd6fc
+M06-O01.2,Variation,Power and root laws of variation,37352e19fffd3e896a5ed9140f7fd814f42a88a1499d086286a7bac0fa81f944
+M04-O03.2,Sets and Venn diagrams,Apply absorption with sets,9888ecfbe1f0f37749dfe622c468e0a581d580b2f27f439f869a23a2f5edd654
+M17-O01.2,Application of differentiation,Geometric and related rates,a43b95d9f5af4c5ab704ae60dc64f00371390cb54535536d128e47cf5f77c447
+M22-O01.5,Permutation and combination,Seating constraints,989b7baadad8eb6e870de9ba6743f728780d33d980ee57daf99d5b5ee37bb293
+M23-O01.1,Probability,Estimate probability from observed frequencies,8d4926913f831d7d4cc10f79bbb5a02ff330a1c8b2e72f24e97e3d7884aaa7c7
+M23-O01.6,Probability,Use complements for at least one,fdb0282317a99cfbb13c47930bed99c12e46066567090f3988704b67daf30c11
+E01-O02.3,"Comprehension passages (description, narration, exposition, argumentation)",Resolve a reference before inferring,63f2f64f1918587735b1dcb2984a166a827b86286385940c8ad8f6cdb1f1cd7d
+E01-O02.4,Cloze test,Restore logical cloze connections,4b28ff9d25acb33128fd6f65d287a584300ae87a15f1720c670ba986e681c62e
+E02-O03.2,Mechanics: spelling and punctuation,Correct misspellings in context,1128bd80d0a029d801628e7c98f00f8f89fee66f83c3f9d2490d6d246a64cf78
+E02-O04.4,"Mood, tense, aspect and number",Mood and the speaker’s intention,4f234aec2728201c20377ddd80a3248084ac3cb6ab94e6bd3d1e456d866a4052
+P36-O01.4,Force on a current-carrying conductor,Infer magnetic flux density from slope,4487e64cd064d3ec62b5013f314e0ae96da0ff20da712ae868a72a9a583aff41
+P09-O02.2,Friction,Angle of repose,2186b5757226475ffeb27bbaae64c2bcd5e239d292c8adc747832614c473ed59
+P03-O02.1,Scalars and vectors,Classify physical examples,5bc85b5a520d5b768527d38e49587abbb563731413d647de92e85ca72accb1e5
+P21-O01.1,Heat transfer,Distinguish modes of heat transfer,3285b01e817f1e087bd58da9b3661bc69c40d225cc3988f2a6e2fcdb21b6d252
+P05-O01.1,Gravitational field,Universal attraction,ef22d306a7fbde9516fccd001c897ac618eeb0675f92dcda901ee5404ff82613
+P08-O07.1,"Work, energy and power",Compare sites and hazards,61cd6ff0577ba60184d99403140e24f2a9dadcff35a265cc1c3d12438b4eb741
+P08-O08.1,"Work, energy and power",Local uses of energy,73b848e5a542aa1c6314fc87fea7d137c90fa11ca07e7ce41634542cf0b32841
+P33-O06.1,Current electricity,Compare emf by a null method,232f53ef57f5f7432ada069bc9a7eeee141c497f08ac4eecdefdf5f0a574b925
+P35-O09.1,Magnets and magnetic fields,Magnetic dip and variation with latitude,28ab732c4d50aae2b58737273e0a392ce2bc2cb9d4e771853116fca8837673ee
+P32-O04.4,Electric cells,Useful power fraction,d017571e7a1aa04b5ffff6726b2e68f9b446a0cbef061d3f9b5fdf47e4209998
+P31-O01.1,Capacitors,Capacitor types and applications,918ad2a5841a19f089176fb3d3eb0d0d7abece57e172e8b921bf1be28145dcb1
+P01-O07.1,Measurements and units,Pendulum period timing,d68c1f0b4424ae53ac3a7a0103b5b0cf7035d1e1419d79fb9fc556b17cd4699b
+P01-O15.1,Measurements and units,Scientific notation for measurements,8d1f4afda12cc6ec800d5a25109615bdc410ac9e44df6ad4841ff93f15916117
+P22-O09.1,Waves,Orientation of wave motion,55c5043491ff9b212e874a6d2f8a52c91a8350689ff34e848bd61025ed702506
+P22-O11.1,Waves,Spring demonstrations,59d17513e0f75ef569df36b1a1effa29e79bcc868ad761f0e29b97b9c8601235
+P23-O05.1,Propagation of sound waves,Echo benefits and limitations,dae5f069ed8389d6012b2a4580fb5f921974ad5d653621cb818e8acdcfbdec05
+M03-O01.2,"Indices, logarithms and surds",Normalise scientific notation,00434bf3d905d661def07591afd0a70824cf5c26f32d94503c8ec40802f6b34f
+C06-O08.1,Water,Identify compounds by moisture behaviour and uses,aa6517887c2e7ee9fef00d1e0c78ae4af7b013ac0a115958ef3721a6550f972e
+C04-O02.1,Atomic structure and isotopes,Identify experimental contributions,f9866b7b8e7f17a469f23aed24e295feda43efd0bb17ff29e4d9d32eebfe4d0f
+C04-O08.1,Atomic structure and isotopes,Distinguish s and p orbital shapes,c7e1d590691199e7d01ea20175bcee42d23f906632c531e2009120b643278b5f
+C04-O15.1,Chemical bonding and shapes of molecules,Relate structure to bulk properties,775ed03b43156f5d42b14cac3d3a98feb12364e5bb7c888700e330c81d62c7dd
+C04-O22.1,Nuclear chemistry,Match isotope uses to properties,2461cc39c29902ca8becd2affc96abe6d14666e9a345cf422c21e59bddcbd6d2
+C17-O26.1,"Alkanoates, soaps and amines",Recognise natural sources of alkanoates,ab67bc7dd9692dcbcdf505d877d9bf3f93efb1e180a643b258475acf274659c2
+C17-O29.2,"Alkanoates, soaps and amines",Explain the basicity of amines,dce18de82c9660e9a789dd716e7d452dd45a4713a99f274d2a2a85812c9ff9cf
+C13-O02.2,Rates of chemical reaction,Apply an empirical doubling rule,8060cf6222439725fe7276173da05760cb14b210b874e99c65a068f55233b8ec
+C03-O02.1,Kinetic theory of matter and gas laws,Explain physical changes with particles,267558c60777cdd31db69bbf44b81fafe16d808e6432d47a0397869b98070bf6
+C03-O05.1,Kinetic theory of matter and gas laws,Interpret gas plots,5ef0f8d324cb582ed1b52b614e4e820325e607728845d4340a74c52be6023ca8
+C09-O02.1,"Acids, bases and salts",Natural and mineral acids,c01d00c66df2577856ff7b46168e8ec907ba7b75db2c00d5b7781c4b27fe588c
+C17-O06.1,Organic compounds: nomenclature and hydrocarbons,Physical trends in alkanes,09c29cf7b5a1867ed167f96259fb206feacd4a5961d19dcb35e5e78ea65d4d4e
+C17-O31.1,"Carbohydrates, proteins and polymers",Classify saccharides by hydrolysis,7bcda6294a002de0c6386c67a4cabfef078de6f00add73139bd0f9750bd844dc
+C16-O02.1,Metals and their compounds,Choose an extraction route from an ore,4574e48c8a52792a9b38f88fd698294f586d7cfc2f6cd67ce116210132499975
+C16-O05.1,Metals and their compounds,Match metal property and application,c3fd66e5922a7614ab41800f00794ef5e9eef6d18b91251325cee7b427d6a465
+C16-O09.1,Metals and their compounds,Industrial applications of sodium and calcium compounds,6aed50fc7b0c5a33481f41e435dd8dc7e130a45d49f39d3895f34acb2c13a340
+C16-O25.1,Metals and their compounds,Alloy advantage and tradeoff,8057038f4f28a28f7696c83887dc8a07f7eb9f6e45874960f726a5f0187dcb27
+C15-O03.1,Non-metals and their compounds,Compare gas behaviour from observations,d82ad1a1c5859b643ed7d5131d46572920951912a6c5897ff2da6c4250ec5f47
