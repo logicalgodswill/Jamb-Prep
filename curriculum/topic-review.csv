@@ -69,11 +69,11 @@ qkaajas-6hdwr2,English,Consonants and consonant clusters,E03-O02.2,desk,consonan
 q1gf40iw-1dszxc2,English,Consonants and consonant clusters,E03-O02.1,desk,/m/,a3f11e25ea54c2472d0bfd604101ad2daf6d3c37297ea37c903687ba98ea6696,foundation
 q1tb2h25-1wqhlst,English,Consonants and consonant clusters,E03-O02.2,desk,street,471a124ee9152d5920afbaeba4539a82819110b91fe10f204bf3f6064544052c,foundation
 qpemx5l-fgg4k7,English,Consonants and consonant clusters,E03-O02.1,desk,judge / giant,2d78ae06d99d89a2b85cf3922bf3763cf035c4a539835f666216850c4916baec,foundation
-q1pefdvj-175mkyx,English,Consonants and consonant clusters,E03-O02.1,authored,rise,7021a084b11d1942a176752fd631f5e63bf1e43c494dacdc9e0683c714f71309,application
-q8e4gh5-iwwg3j,English,Consonants and consonant clusters,E03-O02.1,authored,Voiced labiodental fricative,a9ca318238079ec4874d02f99ada3ee91a65acdfc51433cc704b8df669c9cd99,application
-qo0jxmq-1cdb304,English,Consonants and consonant clusters,E03-O02.2,authored,splash,adf4b88edf54b52dde1f44c43a38f2e839be171f2af74d41197ddf1128800b46,application
-qvrh9aq-sbu3ig,English,Consonants and consonant clusters,E03-O02.2,authored,jumped,0ee55038ca33869dda483690fedcd27a27fa70788c5dd2cc798e1c6e8e6b94c2,application
-qzwp889-15mxz3l,English,Consonants and consonant clusters,E03-O02.2,authored,Four,1fb0c22a684cd52e780fb04b349bae8e0c912b55fcb0da6400778ba7570761df,application
+q1pefdvj-175mkyx,English,Consonants and consonant clusters,E03-O02.1,desk,rise,7021a084b11d1942a176752fd631f5e63bf1e43c494dacdc9e0683c714f71309,application
+q8e4gh5-iwwg3j,English,Consonants and consonant clusters,E03-O02.1,desk,Voiced labiodental fricative,a9ca318238079ec4874d02f99ada3ee91a65acdfc51433cc704b8df669c9cd99,application
+qo0jxmq-1cdb304,English,Consonants and consonant clusters,E03-O02.2,desk,splash,adf4b88edf54b52dde1f44c43a38f2e839be171f2af74d41197ddf1128800b46,application
+qvrh9aq-sbu3ig,English,Consonants and consonant clusters,E03-O02.2,desk,jumped,0ee55038ca33869dda483690fedcd27a27fa70788c5dd2cc798e1c6e8e6b94c2,application
+qzwp889-15mxz3l,English,Consonants and consonant clusters,E03-O02.2,desk,Four,1fb0c22a684cd52e780fb04b349bae8e0c912b55fcb0da6400778ba7570761df,application
 q1r1b72s-11hwb1m,Mathematics,Representation of data,M19-O02.2,calculated,20%,2ce49eaec012f284f2adb4b0041b1de4b9e1117df99192f1dbb8d67100611691,procedure
 q1dd1h8i-ab1cva,Mathematics,Representation of data,M19-O02.1,calculated,3/8,192fdafde663a7cb785a34aceb74e7b5191113f06e3a64f3db139d6d12ef4548,procedure
 qsnjcl7-f2j4h,Mathematics,Representation of data,M19-O02.2,calculated,135°,4531d0643e4d17aff6a908d01f3da324f4cfff2d7e8c4f91c8f56f41e16e1805,procedure
@@ -146,9 +146,9 @@ q1nb75ao-10r3f7u,Mathematics,Representation of data,M19-O02.3,calculated,3,f9743
 q1mwdu4k-nroyog,Mathematics,Representation of data,M19-O02.4,desk,20–40,e85d77bc2a0eea3ded4c142e2343d904ebb89535f818d862befe0cc276b62cca,foundation
 q8fohxy-1aunqg2,Mathematics,Representation of data,M20-O01.1,calculated,12,d717fbe4eb2cde9df65f1fad5f08066f9e81e65761d390161d9a4c719d8dc70d,procedure
 qu0kecf-12zqc17,Mathematics,Representation of data,M19-O01.1,desk,12,657afc81e29e2dcf9fb16d4345ee078f348ea5af4fa6d7270b87f2073054ae75,application
-qfj7zuq-wj6scc,Mathematics,Representation of data,M19-O02.4,authored,4/9,46b6d215e6311792c5530ed242c14ed8c111afc9a72cbb6c4dffad56dde7fde9,application
-q1t6frwr-kfo3lr,Mathematics,Representation of data,M19-O02.1,authored,20%,677e8b9edc8b251f36e57877f30a962256a5013b039d036554a6eba0e636efef,application
-q1n426ez-rdwadb,Mathematics,Representation of data,M19-O02.2,authored,90°,603266ec3a0b1fac82fb18b9f6b0a70a7d79f5cb3f5af633dd3f9070fa8dcaf7,application
+qfj7zuq-wj6scc,Mathematics,Representation of data,M19-O02.4,desk,4/9,46b6d215e6311792c5530ed242c14ed8c111afc9a72cbb6c4dffad56dde7fde9,application
+q1t6frwr-kfo3lr,Mathematics,Representation of data,M19-O02.1,desk,20%,677e8b9edc8b251f36e57877f30a962256a5013b039d036554a6eba0e636efef,application
+q1n426ez-rdwadb,Mathematics,Representation of data,M19-O02.2,desk,90°,603266ec3a0b1fac82fb18b9f6b0a70a7d79f5cb3f5af633dd3f9070fa8dcaf7,application
 q1uykbfr-2eyiqn,Mathematics,Measures of location,M20-O01.2,calculated,6.5,0f4a1c160c6096ef3088426b21bb9f57972dcbafbc6bf481a6f9ec771cfbec97,procedure
 q1xhpomz-1fz2f4x,Mathematics,Measures of location,M20-O01.4,calculated,2.4,427294745aacdabc500e4cd3f06c00a7f2e103d0ce28248a1f14d3a724e21b4e,procedure
 qfbiiee-wlmdz0,Mathematics,Measures of location,M20-O01.3,calculated,3,e890e67ba9860ac9b361ef24fc3cdfe7475451d09534918b7db1f824d42b3b3d,procedure
@@ -223,10 +223,10 @@ q1b6yqwv-znmtqd,Mathematics,Measures of location,M20-O02.2,calculated,60,920d05b
 qtugbx9-mgwz35,Mathematics,Measures of location,M20-O02.2,calculated,15,534f4bae81112406d81a3d507e77ad25833b7d2f335b673668377de71be4a76a,procedure
 q1dtudeg-caf7yu,Mathematics,Measures of location,M20-O01.7,calculated,16,5c5b94d314c6a412f57c263ca10b7f08b28e09c7356adc6e211fc7df5a03b4e9,procedure
 q1asrmq3-pgm0dh,Mathematics,Measures of location,M20-O02.1,calculated,15.56,77c10a01942055cded03762b8007283e471db6a54cbdc3d56ad93e4c12a36342,procedure
-qxmnpfz-1yfxwhh,Mathematics,Measures of location,M20-O01.3,authored,Both 2 and 5 are modes,a450992dd486d1036550b693e62260aa98474c3dc46ce46ff5cb6715689bda6c,application
+qxmnpfz-1yfxwhh,Mathematics,Measures of location,M20-O01.3,desk,Both 2 and 5 are modes,a450992dd486d1036550b693e62260aa98474c3dc46ce46ff5cb6715689bda6c,application
 q1u1rbfc-12guiyo,Mathematics,Measures of location,M20-O02.3,desk,52,ce443213e4f7165884348963244851cf53aae092106df79fb40cb1c35228f9e1,application
-q13e514t-rkm9mf,Mathematics,Measures of location,M20-O02.2,authored,14,91541d56eebb2f165b33dc726617a3bbc5cd7d326ea1ace6ebb9eaab42f8e183,application
-qvc0kcz-k84zd1,Mathematics,Measures of location,M20-O01.5,authored,4.875 kg,bf3b6f846b4649ff3a789d7dbc81f93806249d4cd0c90b20ee1b5649c017bbd9,application
+q13e514t-rkm9mf,Mathematics,Measures of location,M20-O02.2,desk,14,91541d56eebb2f165b33dc726617a3bbc5cd7d326ea1ace6ebb9eaab42f8e183,application
+qvc0kcz-k84zd1,Mathematics,Measures of location,M20-O01.5,desk,4.875 kg,bf3b6f846b4649ff3a789d7dbc81f93806249d4cd0c90b20ee1b5649c017bbd9,application
 q1oa0yqr-wbzsf3,Mathematics,Measures of dispersion,M21-O01.3,calculated,5,de0469acf108b1ae49a29c3b3ea4ab3de5006d242e47e6064ebb77d3962a3803,procedure
 q5m5cal-rdev1p,Mathematics,Measures of dispersion,M21-O01.1,calculated,15,82a0027c5aa6d233ce3d71ec0617f2ab4da24c0c434112734af0010c1325b029,procedure
 q1iehtui-14xi8q0,Mathematics,Measures of dispersion,M21-O01.2,calculated,2,bf15a4025a5aad8be328eb9f4b174c6fba6431614bdbe672d8e8b794d0715914,procedure
@@ -302,10 +302,10 @@ qluo53u-a85hoe,Mathematics,Measures of dispersion,M21-O01.8,calculated,2,bd77cb1
 q1wwg40-o50yoo,Mathematics,Measures of dispersion,M21-O01.7,calculated,1,fceee0ca66228dff09fbb991c7a64dfa462279bfb6ce9a6b98cab4f1fc175a44,procedure
 qz5sbrm-1hpt80c,Mathematics,Measures of dispersion,M21-O01.9,calculated,√2,1cd7884218bde09b171b3ed5a2bbb82cf2cdb571aff8bf9f1ef73d885a6028e2,procedure
 qjtnu1w-fvs036,Mathematics,Measures of dispersion,M21-O01.6,desk,15,6741a0e2771052a2e08787119d91fe079145bb91411d5c0d124b3550c39ebe19,application
-q128rlh3-19hd0p3,Mathematics,Measures of dispersion,M21-O01.7,authored,1,0b4daf20f578dbb8c9aa5d81b53bcca2369e59ca05544b418944545ec4cb346c,application
-q1pxz8j7-zak0w9,Mathematics,Measures of dispersion,M21-O01.8,authored,2,b9b8906ef9c3ed19051b7cfe21d42f973d7d3906a6a473365eed3e254aa3fb22,application
-qkvny1y-efgqk4,Mathematics,Measures of dispersion,M21-O01.9,authored,√2,3ed3228a6d695f516e61b15216d8aeb2e86fdf6e15119cdfc73195cfa6aa59d3,application
-qw3ggls-190sejo,Mathematics,Measures of dispersion,M21-O01.5,authored,144,5d7cd6f8da2f29f8c10d51fc4146a9b661d2ba6ae1f7913db6e2425aea85de51,application
+q128rlh3-19hd0p3,Mathematics,Measures of dispersion,M21-O01.7,desk,1,0b4daf20f578dbb8c9aa5d81b53bcca2369e59ca05544b418944545ec4cb346c,application
+q1pxz8j7-zak0w9,Mathematics,Measures of dispersion,M21-O01.8,desk,2,b9b8906ef9c3ed19051b7cfe21d42f973d7d3906a6a473365eed3e254aa3fb22,application
+qkvny1y-efgqk4,Mathematics,Measures of dispersion,M21-O01.9,desk,√2,3ed3228a6d695f516e61b15216d8aeb2e86fdf6e15119cdfc73195cfa6aa59d3,application
+qw3ggls-190sejo,Mathematics,Measures of dispersion,M21-O01.5,desk,144,5d7cd6f8da2f29f8c10d51fc4146a9b661d2ba6ae1f7913db6e2425aea85de51,application
 qse5bgn-wo9b79,Physics,Quantity of heat,P17-O03.1,calculated,8.4 × 10⁴ J,4326de28bc028797da4c56fba855d085af8275ea3cddf7dca820b923b15b9adf,procedure
 q1phj629-4ergwz,Physics,Quantity of heat,P17-O01.1,calculated,800 J/K,2ce879aa074b762dabc21ed15038b91cdbade166cffc4f376fbf056eff3c6572,procedure
 qcvmarr-1nt1a2z,Physics,Quantity of heat,P17-O02.1,calculated,50 °C,b424029733c334945c2496570285fa49e23ca6a7e49335a1280ac4fbd1a8dd85,procedure
@@ -472,7 +472,7 @@ q1qm4c89-n4kard,Chemistry,Water,C06-O03.1,desk,Q has more ions that precipitate 
 qqpw8a-jylpck,Chemistry,Water,C06-O05.1,desk,Both types of hardness,af3bd696b591cf127faa1b7286844d5e7cc96b5eb4368f31ca37d4dd6eafd085,application
 q1cqouap-1fqo27f,Chemistry,Water,C06-O06.1,desk,To form flocs that trap fine particles,e886703236e85ce37248eb53aa3ef25ccb407c9362f33b88ba8ac06bf8e571ef,application
 qna4rtx-16fbs71,Chemistry,Water,C06-O07.1,desk,Hydration,a370c10d3a8448c0c35ff901ae1e4942dede2b2592d6d887eeec4948f99d0d90,application
-q7p6820-osd08a,Chemistry,Water,C06-O08.1,desk,Anhydrous calcium chloride and washing soda,65c144577774ed9cdbedc2592be2d6470a5256f41c1ac73a9f97a3d6615109cb,application
+q7p6820-osd08a,Chemistry,Water,C06-O08.1,desk,Anhydrous calcium chloride and washing soda,75dcabe420cb993408d4c35ae92b2d23fe797b7afe662733fb90b368b927f34d,application
 q1x8f3qi-1xa5dbw,Chemistry,Environmental pollution,C08-O04.1,desk,sulphur(IV) oxide,a3683885ceaa6c024e4f9250cf3bda0a7ef5ab9fa134a720b255b238ac1600c1,foundation
 q1oeqyqs-7ecc64,Chemistry,Environmental pollution,C08-O03.1,desk,plastic,c88cf9d15f7ea26067d2af6262bf1f679e0a286d5a89c1433029a772ea418446,foundation
 qd80o7s-5srow,Chemistry,Environmental pollution,C08-O04.1,desk,chlorofluorocarbons,80f5b6db1f47f3b9b4c68f4bd697861f906480af5175e21ef9f67c176b95bb71,foundation
@@ -574,8 +574,8 @@ qtqnq0w-162ywxu,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01
 q33ok5m-o9o7u6,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.2,desk,A glide between two vowel qualities in one syllable,ae530e115938f08a09ca6b1e121f9507b2d5325d3ecece1a986a4e0125bbb465,foundation
 q1rt8t6e-1ehzltg,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.2,desk,site,54610625e48defdceee6ce0fd8411dd429c5d8d1965d44ea1dadb65bfdcff5ea,foundation
 qq2988t-1thcavp,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.1,desk,the vowel quality remains relatively steady,1c15f9a2239066cf0686d6a2cb54f2f7741577588c777284268ecbfdae38f2bf,foundation
-q128kgtw-rxaoxo,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.1,authored,fill – feel,230b959f06909c7d4e31e7c87aee820320def6b0b01c1734fe07e30aaddf3c67,application
-q11ns73r-1x7rdxd,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.2,authored,A glide changes quality within one syllable,e850904af957c7165fd6c109b2a854ccf00c612f113c970909c1ecac7336e27e,application
+q128kgtw-rxaoxo,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.1,desk,fill – feel,eed14a9ecba2c1ae2bf52e7f9f8bd4a2266f57e786591c852a47e399f3fc9774,application
+q11ns73r-1x7rdxd,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.2,desk,A glide changes quality within one syllable,e850904af957c7165fd6c109b2a854ccf00c612f113c970909c1ecac7336e27e,application
 q1xqlv0l-4kx00h,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.3,desk,A triphthong,e3ea6fae44e8b9ddff980b0f11fe2e39cb3e785e61367e9fed9cc9253b0db8a1,application
 q8hc2rz-mznl4b,English,"Vowels (monophthongs, diphthongs, triphthongs)",E03-O01.3,desk,/aʊə/,8997430bf0e86325f6cc3dc74b2385dccfb3a202bb69ed1ee71d5ec7771f3184,application
 qxt59xy-rko8jw,English,Word stress,E03-O03.4,desk,volunteer,318773a48c088a8f46c1d7be91de4f196a131dc112b9fcf173645815c5f5b909,foundation
@@ -652,8 +652,8 @@ q1it2c5v-x9i5fl,English,Word stress,E03-O03.6,desk,elision,12ba92cb3f18d8584e8f3
 qdamnno-1u2aoes,English,Word stress,E03-O03.6,desk,second syllable (de-CIDE),6522474842f9c61c28cb728d62b32c850e7dd294ecbd117d9bc6e0e09b6f94af,foundation
 q2a9six-1aclzhh,English,Word stress,E03-O03.3,desk,One,999fa196a4142d37e2d93bfffb724395bcbafb439c9dddc2d606d1d8667b18f5,application
 q18dhhok-1m1fmg8,English,Word stress,E03-O03.3,desk,The speaker contrasts affirmation with negation,6de34f8d20fffd7db9f16f21248153bedde90a2bfa13079606a489fd61b49f55,application
-q1dk6xyn-12uv7k7,English,Word stress,E03-O03.4,authored,"First, second, third",ff17a912f4cbe03ec8aa3847eef9483ece383a781f6ecb9d22faa7a4fa021e03,application
-q13yzky7-14xkmsx,English,Word stress,E03-O03.6,authored,Assimilation,13e31a33de48ad3ea94db8df7c22bdbb22b5bf63c211e6f19e1e1402f1399829,application
+q1dk6xyn-12uv7k7,English,Word stress,E03-O03.4,desk,"First, second, third",ff17a912f4cbe03ec8aa3847eef9483ece383a781f6ecb9d22faa7a4fa021e03,application
+q13yzky7-14xkmsx,English,Word stress,E03-O03.6,desk,Assimilation,13e31a33de48ad3ea94db8df7c22bdbb22b5bf63c211e6f19e1e1402f1399829,application
 qu5xg1y-1tmj8cw,English,Rhymes and homophones,E03-O03.1,desk,obey,14e42a41edd24e62f61fa251197014d34fbcf7b8a4ee263d5a6c1fa957a5ecfb,foundation
 q64vh8n-i5wdgf,English,Rhymes and homophones,E03-O03.2,desk,right / write,edf10a90abdd3740e98c5acfab295ea59738debb531a809dabae6837bb677102,foundation
 q1ivmvj7-105p7rv,English,Rhymes and homophones,E03-O03.1,desk,height,c4f25ba7246e900480938bddb7c40a990dfe6eceee78fcd6d55ba5f066708138,foundation
@@ -723,8 +723,8 @@ q1w5bmhw-1802uxe,English,Rhymes and homophones,E03-O03.1,desk,cat / hat,871c566b
 q1sq104j-13ucmb5,English,Rhymes and homophones,E03-O03.2,desk,right / write,7a17715e455e066975784979167bca704cae8f6fbb1ce0db9bd5baf4c8a1a9b1,foundation
 q1dwtmnf-ld918f,English,Rhymes and homophones,E03-O03.1,desk,off,45677bb44b50618d158ea3580d87c3f8eb470918bd76b4f79fb2b0e034c2c83e,foundation
 q1d9pn5u-1034grm,English,Rhymes and homophones,E03-O03.2,desk,brake / break,1fc1bf0df523bb11544c5c4f4795a372d0bcadbac79cb3643cbb0beaa547e93c,foundation
-q17b1z0k-19rol9k,English,Rhymes and homophones,E03-O03.1,authored,nation,dd68703a46e5b39901e5376952d881be33624c321d6359bb206ab6fd732c70d7,application
-q1x8v1z0-nqrkks,English,Rhymes and homophones,E03-O03.2,authored,wait … weight,aaeaa402172b146fb5e903d89ae474513ac08e8054a171e85a331fb61da2606a,application
+q17b1z0k-19rol9k,English,Rhymes and homophones,E03-O03.1,desk,nation,dd68703a46e5b39901e5376952d881be33624c321d6359bb206ab6fd732c70d7,application
+q1x8v1z0-nqrkks,English,Rhymes and homophones,E03-O03.2,desk,wait … weight,aaeaa402172b146fb5e903d89ae474513ac08e8054a171e85a331fb61da2606a,application
 q1hucqz-1wak04x,English,Emphatic stress,E03-O03.5,desk,took something other than the money,b3cf6be9451dc28c0787ac98a67ea841fe2a1caa5cb7b7303d21a8743041ef9c,foundation
 qey2bs9-10mnsfl,English,Emphatic stress,E03-O03.5,desk,contrast in colour,0448ae31c8245cbccb51939a8ab56a7c4ad28a8163c63ba58b4f14412d86e659,foundation
 q1e7wflf-1oc845h,English,Emphatic stress,E03-O03.5,desk,it was Tunde and no one else,639d466c3844414c06b3550b34d144cce9fb521f571c338ec826f38187dee875,foundation
@@ -744,8 +744,8 @@ qf4qwa6-1r2yije,English,Emphatic stress,E03-O03.5,desk,the time,0d4f1f880b4d1bb4
 q11nsscz-1e706k7,English,Emphatic stress,E03-O03.5,desk,"Musa, rather than another person, borrowed it",dfd82800ce14ae7d318c85ce9f890ab2f05a81454973ef25f435e779cdc234fd,foundation
 qwcuytm-1fgmrjs,English,Emphatic stress,E03-O03.5,desk,a different colour was not intended,f65d9a734d2333783e5997901870434350b5fc7e6f1f509636aed301d084d95a,foundation
 q193p413-178kfcl,English,Emphatic stress,E03-O03.5,desk,"she, not someone else, completed it",9cd0491415e5106ee072c9f47a3934360ee5fe629cfbb2d15d759dab851711eb,foundation
-q99pg63-kvdd8b,English,Emphatic stress,E03-O03.5,authored,Did Nora send it to Kaduna?,8816bdcee5f14652ed11409ec07de1ac62ceaa431a10794b01544403a0b2b9da,application
-q1l0pjt8-ivx9iu,English,Emphatic stress,E03-O03.5,authored,You lent him your sister’s calculator.,1a43297f168e7a73cad3ea757979df3d7ef39fc74912f7c934f1d92dada073d5,application
+q99pg63-kvdd8b,English,Emphatic stress,E03-O03.5,desk,Did Nora send it to Kaduna?,8816bdcee5f14652ed11409ec07de1ac62ceaa431a10794b01544403a0b2b9da,application
+q1l0pjt8-ivx9iu,English,Emphatic stress,E03-O03.5,desk,You lent him your sister’s calculator.,1a43297f168e7a73cad3ea757979df3d7ef39fc74912f7c934f1d92dada073d5,application
 qtokur2-1t792r6,Mathematics,Variation,M06-O01.4,calculated,13.5,9720e4511e7a7656ec1800c6758771e2ed5963ce10093437ecdfb7c24d6ba94d,procedure
 q1hn8e22-19bw2a2,Mathematics,Variation,M06-O01.3,calculated,3,8872082b652203beabf1e3b35523a3933bba80ebe6fc6f12fef63517c72825e2,procedure
 q1bd4yp6-2zjaw4,Mathematics,Variation,M06-O01.1,calculated,"₦5,000",91fa86bc4042d23342251bc6d11b594844ef71d0dd10abe7ae7a8379273295ea,procedure
@@ -817,11 +817,11 @@ q1cm02w9-q64i0p,Mathematics,Variation,M06-O01.2,calculated,54,3ef3aec419d9702d4f
 qdh6muk-1e11ahm,Mathematics,Variation,M06-O01.4,calculated,18,0c5c8ceb3fd763eb9cf091a0dcbc9edac5a3fdc20aec24634d8015d1d95a95d7,procedure
 q1a7qrpq-1j7dehm,Mathematics,Variation,M06-O01.5,calculated,31,cea127c4a041cfaa7a1f2fc590fd32e6ab1cb8ad45025641ec6984e22f83598a,procedure
 q1kheuq-n3rcbu,Mathematics,Variation,M06-O02.2,calculated,19% decrease,5c85bdff69b54d858354e97e65b775e4229dc1d0d62f42dcc82771ef9fde1691,procedure
-q1fwxv0z-13k1k5h,Mathematics,Variation,M06-O01.5,authored,12 km,bb46358a08799db8cdda9530e364e445161708146e8ebfc33fac67fd9546d2b7,application
-q1a1v0j-wqfc5p,Mathematics,Variation,M06-O01.3,authored,13,0ae37b7ac788e9cc3b171faff2d07538992ffd158d1de135a42d6c8428dc13c6,application
+q1fwxv0z-13k1k5h,Mathematics,Variation,M06-O01.5,desk,12 km,bb46358a08799db8cdda9530e364e445161708146e8ebfc33fac67fd9546d2b7,application
+q1a1v0j-wqfc5p,Mathematics,Variation,M06-O01.3,desk,13,0ae37b7ac788e9cc3b171faff2d07538992ffd158d1de135a42d6c8428dc13c6,application
 q15ayvrz-79b50v,Mathematics,Variation,M06-O02.3,desk,It rises by 60%,4ca8a4e21bf40860bfbd6af2f395c51ab0ca1f9332f119bb1457ba53d0dfc336,application
-q1efsdvm-5hdalc,Mathematics,Variation,M06-O02.2,authored,20%,706ec20b470a25c1197cc9f5dbf6ce65850fda07891f3525213d6d2cb8b3803e,application
-q12s6f5j-1ji7vsp,Mathematics,Variation,M06-O01.1,authored,y = 3x + 1,1cb052d9a01cada473e414818014b07e9b530f07f880bfb7a9371df56c1dcc2c,application
+q1efsdvm-5hdalc,Mathematics,Variation,M06-O02.2,desk,20%,706ec20b470a25c1197cc9f5dbf6ce65850fda07891f3525213d6d2cb8b3803e,application
+q12s6f5j-1ji7vsp,Mathematics,Variation,M06-O01.1,desk,y = 3x + 1,1cb052d9a01cada473e414818014b07e9b530f07f880bfb7a9371df56c1dcc2c,application
 qi76hob-a3bxvx,Mathematics,Progression (A.P. and G.P.),M08-O01.4,calculated,3,825264db9a4e70a3a30706ef22ef91c2667e601f6fe22038f0de7926348cc960,procedure
 qj5feds-9puwv0,Mathematics,Progression (A.P. and G.P.),M08-O03.1,calculated,16,510afab7d0deca834ba87995450cd1b1b74f16aad5b538793f70feddc6f2d3ff,procedure
 qlx773s-vh23li,Mathematics,Progression (A.P. and G.P.),M08-O02.1,calculated,210,632c2cbd8f4112eadb95a82e3131ca734833432b3762c15c338bf5925cdfa00d,procedure
@@ -893,11 +893,11 @@ qsg5qkn-rk7edp,Mathematics,Progression (A.P. and G.P.),M08-O02.2,calculated,93,7
 q15bp00d-1pivdpf,Mathematics,Progression (A.P. and G.P.),M08-O02.2,calculated,20,0debe2df96aa072c256fde3fa4dc5d71da54a47324950263430f340ce2ad4abc,procedure
 q1u0xuxq-1b7plx4,Mathematics,Progression (A.P. and G.P.),M08-O02.1,calculated,246,869184d6ee97aa224020313628af0475b8811b5346ec35ec1422ef7cf9ba8176,procedure
 q1gaiik3-n5avcj,Mathematics,Progression (A.P. and G.P.),M08-O02.1,calculated,18,3e731ff5b20702591776389d21b4082275e4b50b46746e065a5c055fc8bf2adf,procedure
-q854t5j-1ncmcyl,Mathematics,Progression (A.P. and G.P.),M08-O01.4,authored,−3 and 3,85011de5a3b8247c3e363fb329e0f926438d4abb9c2e33ef97f16f97483520b2,application
-q18erdca-w2i9sg,Mathematics,Progression (A.P. and G.P.),M08-O02.1,authored,10,a58e4b7165649fe61c2caee3c6ebc898d192dfed02c2d80911264554ccc0c4ee,application
-q18lgut5-1l2pmcj,Mathematics,Progression (A.P. and G.P.),M08-O02.2,authored,"₦24,400",d69a70e74a0b0a4d351841352be16a12ac8ea572352f18529ad516af548a94e3,application
+q854t5j-1ncmcyl,Mathematics,Progression (A.P. and G.P.),M08-O01.4,desk,−3 and 3,85011de5a3b8247c3e363fb329e0f926438d4abb9c2e33ef97f16f97483520b2,application
+q18erdca-w2i9sg,Mathematics,Progression (A.P. and G.P.),M08-O02.1,desk,10,a58e4b7165649fe61c2caee3c6ebc898d192dfed02c2d80911264554ccc0c4ee,application
+q18lgut5-1l2pmcj,Mathematics,Progression (A.P. and G.P.),M08-O02.2,desk,"₦24,400",d69a70e74a0b0a4d351841352be16a12ac8ea572352f18529ad516af548a94e3,application
 q2b10af-b7azxh,Mathematics,Progression (A.P. and G.P.),M08-O03.2,desk,12 − 6 + 3 − 1.5 + …,c5ea176ff549858526974e5a0e4945d21ea62b375cacc9aa6abf40469d435606,application
-qedw298-1k26arq,Mathematics,Progression (A.P. and G.P.),M08-O03.1,authored,36 m,0186072108028d6d5a28addf9dd0fc687e3c65c489b44e1a060550749a4191dd,application
+qedw298-1k26arq,Mathematics,Progression (A.P. and G.P.),M08-O03.1,desk,36 m,0186072108028d6d5a28addf9dd0fc687e3c65c489b44e1a060550749a4191dd,application
 q1jzvp38-lr2q1i,Physics,Pressure,P12-O05.1,calculated,5 × 10⁴ Pa,bf74f61320d7a2b5ae04a57d3cb7710729da717d3474d9876efe8bf23cffb502,procedure
 q1lqjaln-uwll9v,Physics,Pressure,P12-O01.1,calculated,1.0 × 10⁵ Pa,7b3704239f9df41a8ddbf5ce8ef690267c65fbfe790007c3f8f0d4c8f4386a62,procedure
 qoycwzh-1pvwj4l,Physics,Pressure,P12-O01.2,calculated,"2,000 Pa",a1f6c3f3f4cab9dd0cd0746c2b55377d17131881e39ce2e4cacc457c46ad3082,procedure
@@ -1178,9 +1178,9 @@ q16zaklf-p0kkx7,English,Synonyms,E02-O02.1,desk,begin,51db4619ae904984b550439836
 q86svs3-19wyk1d,English,Synonyms,E02-O02.1,desk,Very careful and precise,5b5481648646a980e4d0c6a001f0f1ef64e398b909925fc48582fad55c831586,foundation
 q12zia7h-1xl9n0l,English,Synonyms,E02-O02.1,desk,Stubborn,22f5b64a23962c281e8e6712561ee8f2d46c201293036794c7783e07466dd490,foundation
 q1ij2uh9-5j1mgr,English,Synonyms,E02-O02.1,desk,Brief and clear,f65b12b4b9ac15416cecbb6d265a65749a82460b5137bd71faf88f92df153060,foundation
-q1bjyu0l-1br9eid,English,Synonyms,E02-O02.1,authored,postponed,bc5cb6b6e5ef7a4679dc63dadc8d0d7f22e9694c97e74ce55f6eec8180256ba7,application
-qqu06bv-uk2r1f,English,Synonyms,E02-O02.1,authored,believable,67e308f9e66bad5293a16f7690b76f0c2f0d74629d454b67859904ebac5691f4,application
-qciqis8-18s61t8,English,Synonyms,E02-O02.1,authored,made less absolute,4741e64449ffcb6c77f9da7de1dfa7668f4fd5d3387b29aeb02edf38057f14f4,application
+q1bjyu0l-1br9eid,English,Synonyms,E02-O02.1,desk,postponed,bc5cb6b6e5ef7a4679dc63dadc8d0d7f22e9694c97e74ce55f6eec8180256ba7,application
+qqu06bv-uk2r1f,English,Synonyms,E02-O02.1,desk,believable,67e308f9e66bad5293a16f7690b76f0c2f0d74629d454b67859904ebac5691f4,application
+qciqis8-18s61t8,English,Synonyms,E02-O02.1,desk,made less absolute,4741e64449ffcb6c77f9da7de1dfa7668f4fd5d3387b29aeb02edf38057f14f4,application
 qok95sk-shsb26,English,Antonyms,E02-O02.2,desk,malevolent,e21f12fa226a52ccd7b1bd793623f02c87d7d6e116a38a53ce037974f0aecdc9,foundation
 qx8rot3-oapehj,English,Antonyms,E02-O02.2,desk,opaque,831764c78c2b1b759454e79df4abd2eeafe4c7aa8265fe356a4a0503ff4b94e6,foundation
 q1q9e0qt-dnu5wn,English,Antonyms,E02-O02.2,desk,augment,d3847dbd6de08860a373b206a312a3398a7d4ebfedbf0e1378afa80166c26d1c,foundation
@@ -1239,9 +1239,9 @@ q1etmhl9-jh6u3,English,Antonyms,E02-O02.2,desk,opaque,242d7d97a1ce7f83c580d217a5
 q4nn7gp-pyl2xn,English,Antonyms,E02-O02.2,desk,Friendly,b96e28751b0ff4c6ef7abead0ea45fa3af5e9998853ad9cb583b80828317888d,foundation
 q1lptfst-158r575,English,Antonyms,E02-O02.2,desk,Abundant,48832328792ea2ce4c2127ae986d8de3afad7e3afe2180eeebaedcb957c8dec0,foundation
 q1rumvdw-1xb76se,English,Antonyms,E02-O02.2,desk,Contract,558a13c004923f0cc983329762bd1676b91c79e98d035c73ddd3174101dbf53c,foundation
-q1sgm87d-v0nu17,English,Antonyms,E02-O02.2,authored,severe,94476d1fc00c36196fac047391e0f9d170de132ca67cdc503ded7a314f09a1f6,application
-q1xpynxg-1eaudrc,English,Antonyms,E02-O02.2,authored,permanently,3b32a5c9184c6f4438d359ff88b23b071e84c34c0372198fd25b0388e6557292,application
-qkdacy6-3s7v6s,English,Antonyms,E02-O02.2,authored,deeply interested,0ef8a4d8e19bc4438c8f30878f4e7a0ed11c4f26a460d56e0e8f3961cf8d0e90,application
+q1sgm87d-v0nu17,English,Antonyms,E02-O02.2,desk,severe,94476d1fc00c36196fac047391e0f9d170de132ca67cdc503ded7a314f09a1f6,application
+q1xpynxg-1eaudrc,English,Antonyms,E02-O02.2,desk,permanently,3b32a5c9184c6f4438d359ff88b23b071e84c34c0372198fd25b0388e6557292,application
+qkdacy6-3s7v6s,English,Antonyms,E02-O02.2,desk,deeply interested,0ef8a4d8e19bc4438c8f30878f4e7a0ed11c4f26a460d56e0e8f3961cf8d0e90,application
 q1iejpvm-7k65u4,Mathematics,Binary operations,M09-O02.1,calculated,0,9f626235f35054d46fdfad3eb3e75328fc275365d885ee7f89a2829d60142b75,procedure
 q11jsoid-5m58r1,Mathematics,Binary operations,M09-O01.1,calculated,11,d2a52c8343c37c58ea2d0f731f6076edee08cdf2bd58a9f79634cb59c6b8db16,procedure
 qfrfy1a-12anfmi,Mathematics,Binary operations,M09-O02.2,calculated,−5,1f9bb91e1252459d17fd769708ae03448c702adae45dbc6097f4e9083f77bacc,procedure
@@ -1314,11 +1314,11 @@ qmc7axn-laogif,Mathematics,Binary operations,M09-O02.1,calculated,−1,194e82ff1
 qciap9u-1f1za2i,Mathematics,Binary operations,M09-O01.2,desk,No,9aaeb6b7ba1fae4b0d4bc17bb1ff913c2001302679829af7439fe29bc0e50b74,foundation
 qk71dwd-r13sdv,Mathematics,Binary operations,M09-O01.4,desk,a+b,0de7633742d1922136f541cb07a4779a7480a7fb3b274ff01305760cf2d30840,foundation
 q17k79t4-xgs59m,Mathematics,Binary operations,M09-O01.5,desk,3(4+2)=3×4+3×2,bcaa8e6f0c7f049f8c20f014a764f4b281306c1d6c85c33311540323936fc9b1,foundation
-q6kfodx-g9o53x,Mathematics,Binary operations,M09-O01.2,authored,ab − 2,256e0c11071099517d3ff6d3da5c2b1bf861044db956e605b9dda245abcc5ec4,application
-q1nr1zeq-1m1gvyk,Mathematics,Binary operations,M09-O01.4,authored,11 and 9,64db221e1da5be588e623b95b478473243b044eeab440c52d3f6beb3b6c40508,application
-q9r8p37-5ln8dv,Mathematics,Binary operations,M09-O01.5,authored,1,df6f7c46b65bcdb67282d7e3347f78b9543417abb01a662e945378174fbeb9f5,application
-qx2w7o2-1xxfqk,Mathematics,Binary operations,M09-O02.1,authored,It is a right identity only,922f97f77d110b50d369e311d75a1be1401ab54d97303623a683a41db697f2ec,application
-q15g7vit-q4nib5,Mathematics,Binary operations,M09-O02.2,authored,−1,fa39306707c09e18f2d68b6fe57b2e0639e8f528edaa2c89b5776d2f63fc7edb,application
+q6kfodx-g9o53x,Mathematics,Binary operations,M09-O01.2,desk,ab − 2,256e0c11071099517d3ff6d3da5c2b1bf861044db956e605b9dda245abcc5ec4,application
+q1nr1zeq-1m1gvyk,Mathematics,Binary operations,M09-O01.4,desk,11 and 9,64db221e1da5be588e623b95b478473243b044eeab440c52d3f6beb3b6c40508,application
+q9r8p37-5ln8dv,Mathematics,Binary operations,M09-O01.5,desk,1,df6f7c46b65bcdb67282d7e3347f78b9543417abb01a662e945378174fbeb9f5,application
+qx2w7o2-1xxfqk,Mathematics,Binary operations,M09-O02.1,desk,It is a right identity only,922f97f77d110b50d369e311d75a1be1401ab54d97303623a683a41db697f2ec,application
+q15g7vit-q4nib5,Mathematics,Binary operations,M09-O02.2,desk,−1,fa39306707c09e18f2d68b6fe57b2e0639e8f528edaa2c89b5776d2f63fc7edb,application
 q1bbyt23-92hxt9,Mathematics,Matrices and determinants,M10-O03.1,calculated,"[[2, −1], [−5, 3]]",a88c4cc4654703fefe786282592c0a0c73e1f665626e0515ec4e561d81cf6408,procedure
 qptjtp-3a5hqr,Mathematics,Matrices and determinants,M10-O01.3,calculated,"[[2, 1], [4, 3]]",3c46a1b44961d011872da50b541814126871202f908d74a71b2638fec2122f45,procedure
 q1kph5rf-45y9zl,Mathematics,Matrices and determinants,M10-O02.1,calculated,2,600c92e701c6bc57b922b6d97cb7521beb5117d048f79cdd1dbcdb53c06cc091,procedure
@@ -1392,10 +1392,10 @@ q16a61r1-1lqdibx,Mathematics,Matrices and determinants,M10-O02.2,calculated,1,b0
 q179zguy-1p3zety,Mathematics,Matrices and determinants,M10-O01.2,calculated,"[[3,2,1],[1,3,3],[2,1,3]]",18d31ed28ec449d6aea0d9301179546ab7126220e05c5ec49d6f080452d32a42,procedure
 q3konct-5ofjer,Mathematics,Matrices and determinants,M10-O02.3,desk,It is singular and has no inverse.,395d79c190c9e7cba22a09ac2d465036189f4a5283468062e957a3858af48bd0,foundation
 q1qzf9oe-1e8o6g,Mathematics,Matrices and determinants,M10-O01.1,calculated,2×2,527adf334d21b8743680c8db7c1a82b24564ce4b386627c219b0cca5695f7882,procedure
-qctz2en-hjj01p,Mathematics,Matrices and determinants,M10-O01.2,authored,−6,b94010a747243c958eb25509514bbd1b1be3b992b475dcbada5919f14d2c2410,application
-qe4f9y-1v3l274,Mathematics,Matrices and determinants,M10-O01.3,authored,"(220, 140)ᵀ",7d19b153c34849628da4f70c54166ea724ab1a4583d7af776ce5b73957af6d08,application
+qctz2en-hjj01p,Mathematics,Matrices and determinants,M10-O01.2,desk,−6,b94010a747243c958eb25509514bbd1b1be3b992b475dcbada5919f14d2c2410,application
+qe4f9y-1v3l274,Mathematics,Matrices and determinants,M10-O01.3,desk,"(220, 140)ᵀ",7d19b153c34849628da4f70c54166ea724ab1a4583d7af776ce5b73957af6d08,application
 q1ujc91z-sxiq1d,Mathematics,Matrices and determinants,M10-O01.4,desk,A⁻¹B,c756f19708883b880834243e557f739f4c5ccf49d4ab8dc2611a14b5e0150049,application
-q5jpql2-1mkj98c,Mathematics,Matrices and determinants,M10-O03.1,authored,"(1/6)[[3,−1],[0,2]]",706fb6956b8c823a58ea3a46b3f577d3592b6816acc52a1e9396cb4ef9fa9051,application
+q5jpql2-1mkj98c,Mathematics,Matrices and determinants,M10-O03.1,desk,"(1/6)[[3,−1],[0,2]]",706fb6956b8c823a58ea3a46b3f577d3592b6816acc52a1e9396cb4ef9fa9051,application
 q1dxpf2p-jqdc7l,Physics,Friction,P09-O02.1,calculated,0.4,94e3040c567a0280891094a2952f49c41fdf690166f2f03db2a2d0b790105f8d,procedure
 q16drut4-1r9trg8,Physics,Friction,P09-O04.1,desk,lubrication,54f75f3be449ebbc6cb6a1a69e844ecbf9f16ad6547b7009af927b54e65eae67,foundation
 qi05t8c-ni5uv0,Physics,Friction,P09-O02.1,calculated,0.5,c3484e39194f427848b49037a3bb4298ccb165a7a99aad527ce5c8ad16fa4bda,procedure
@@ -1615,7 +1615,7 @@ qnbrfdv-xeub7n,Chemistry,Atomic structure and isotopes,C04-O07.1,calculated,64,7
 q1q0dlsk-16cnue2,Chemistry,Atomic structure and isotopes,C04-O04.2,calculated,5,60993a1a822c069d27c4cf38a363e2beff0f2b168670be7d774af3aea5c5436f,procedure
 qcodc50-7vbd1a,Chemistry,Atomic structure and isotopes,C04-O01.1,desk,"He, O₂, NH₄⁺",5e589a8bbde9d0356a5dafba1888ab37c5ee5f8491859305fce2fefd136fa6b6,application
 q11h4vn8-vdlt0g,Chemistry,Atomic structure and isotopes,C04-O03.2,calculated,"17, 20, 18",a99930e421c6de5fd3690f927b4ddd197f09ccb384dd53c2c0e07172d4c3d482,application
-q3obja3-1uv7bc7,Chemistry,Atomic structure and isotopes,C04-O05.1,desk,³⁵Cl and ³⁷Cl,c3370edb628aaf4102da87ce2002cc0c01aeacc477ab5a9b00062dc3fb88ceab,application
+q3obja3-1uv7bc7,Chemistry,Atomic structure and isotopes,C04-O05.1,desk,³⁵Cl and ³⁷Cl,c853ad485b2061985f6fb1085269a9cafad69ba9a481085cd14d48ddf72e6792,application
 q1wfq844-35tt12,Chemistry,Atomic structure and isotopes,C04-O07.2,calculated,20%,921a6aaaf3ca0e79fa617ba1de4df600928d26ea07eb7783da7a350fbf0edaa4,application
 q81r0ie-1s0i2rq,Chemistry,Atomic structure and isotopes,C04-O04.1,calculated,Three,771d9f9d77a7c6220cbc9866409d1cc1bdf2c8d4e65b070ac10ac25d9a2fd0b9,application
 q1v9w1tj-pu748v,Chemistry,Atomic structure and isotopes,C04-O09.1,calculated,4 and 8,950899c5f21957d3a32f4fbf789b185378a461b18005961d28d2478f8f8be2d4,application
@@ -1755,7 +1755,7 @@ qii3n7x-1n423tb,Mathematics,Sets and Venn diagrams,M04-O04.4,calculated,10,4897e
 q1rw3o5i-umehwo,Mathematics,Sets and Venn diagrams,M04-O01.1,desk,Positive multiples of 24,8bece3402e012751d4699e86ef99039887ac11823d0bd1e14b27d1c34922b282,application
 qjm6vua-1qu4ri0,Mathematics,Sets and Venn diagrams,M04-O01.2,desk,{2} ⊆ S,d3a062ea4dd461220f3f2ba5b8a0fe8627e78f70aa719d497486893bfee16f36,application
 q1s7aun8-fp7ka0,Mathematics,Sets and Venn diagrams,M04-O03.3,desk,S ∩ R′,50da476b754b6cc40f6a9382e50cd17e2a56c2c7543cd41c2bc567eef7bcbb23,application
-qf6k4c6-dy0q3w,Mathematics,Sets and Venn diagrams,M04-O04.3,authored,24,2a96bc3341fd817794eb800db16511a8ebdc4daea6af754b7e680254af338df9,application
+qf6k4c6-dy0q3w,Mathematics,Sets and Venn diagrams,M04-O04.3,desk,24,2a96bc3341fd817794eb800db16511a8ebdc4daea6af754b7e680254af338df9,application
 qx5kgxp-lpk12j,English,Concord (agreement),E02-O04.8,desk,were,28c17f081468fc710b1e6cd0317ccea716800088f70f9847c714c391d099bcb0,foundation
 q1klp3o6-r1evxk,English,Concord (agreement),E02-O04.8,desk,were,f3dd57fbb2cc6eed600bc2c2d7674ae20eb475145ff4d0ffc96d910e521ef266,foundation
 q54304e-4kjsdu,English,Concord (agreement),E02-O04.8,desk,is,00e196c099e1af9c781297aa50c01ea78d5b08ebcd91023499e605d3a90e47c3,foundation
@@ -1800,10 +1800,10 @@ qyo59e2-1b6r37k,English,Concord (agreement),E02-O04.8,desk,has,3f8c2f0a828c703f6
 q1hbvn00-4alfwq,English,Concord: subject–verb agreement,E02-O04.8,desk,Each of the players has a kit.,5b3566373ddd7383b4b7c8a7e452554b2a0f37a48d699c9fad6544691a0083fb,foundation
 q1y0a9bx-1yh2z1p,English,Concord: subject–verb agreement,E02-O04.8,desk,is,6b41b7a66b9f443885490bab641a5505c8605ca89fa259d62caca188a26208bb,foundation
 q1to2b2c-166uvga,English,Concord: subject–verb agreement,E02-O04.8,desk,were,a4c0ff4b5b020b464541795ac2805c04a10fb92bbf4ecf696a8f8afaed2e86f7,foundation
-q445zu5-198omgt,English,Concord (agreement),E02-O04.8,authored,has,94549cc0c8be1d79521fb341bbc87eb80406b8dbf2b28d9ca8bcc1ce7c84934e,application
-q1oragz-l4th4b,English,Concord (agreement),E02-O04.8,authored,has,ab59565c3f0dbd4650f6936a612a35554d894fbbcac5438aaf86272cb607acbc,application
-q1nnhqyu-bgzbvy,English,Concord (agreement),E02-O04.8,authored,are,bc7cc473ee7fff8525ab1b12491ca3c02608320439ad80516902dd76c3cbd133,application
-q16iolox-4xxxxz,English,Concord (agreement),E02-O04.8,authored,Ada and Tunde are ready.,66c8599251e203bba504e8a50a155778bad2a17c54355f9c2d1911c83e94e1f9,application
+q445zu5-198omgt,English,Concord (agreement),E02-O04.8,desk,has,d3780cdee744b4455cb15cafa1c5992329e0a203aaeaf8c30eb404d2f114bc9e,application
+q1oragz-l4th4b,English,Concord (agreement),E02-O04.8,desk,has,ab59565c3f0dbd4650f6936a612a35554d894fbbcac5438aaf86272cb607acbc,application
+q1nnhqyu-bgzbvy,English,Concord (agreement),E02-O04.8,desk,are,bc7cc473ee7fff8525ab1b12491ca3c02608320439ad80516902dd76c3cbd133,application
+q16iolox-4xxxxz,English,Concord (agreement),E02-O04.8,desk,Ada and Tunde are ready.,66c8599251e203bba504e8a50a155778bad2a17c54355f9c2d1911c83e94e1f9,application
 qnruvvd-3z8089,Physics,Scalars and vectors,P03-O03.2,calculated,10 N,73ef9057810d83ff31fee3fa010ac2367abdc9847e982f3528457b2a36d68f3d,procedure
 qyq4byw-3cerpq,Physics,Scalars and vectors,P03-O02.1,desk,velocity,d868db38b0f269e0bd430983193983aa6b54994e4890a87cca5eae5c6cec5567,foundation
 q1g11s8s-1dhr9ce,Physics,Scalars and vectors,P03-O05.1,calculated,17.3 N,af85e1172c6c12de0b09ab05ff50e9305e841b75f390e141e756ae3b44a29297,procedure
@@ -2020,10 +2020,10 @@ q1f4xhrc-egs1oi,English,Sentence interpretation,E02-O05.1,desk,He is so proud th
 qxtvbiw-15b7lby,English,Sentence interpretation,E02-O05.2,desk,did not know about the delay,9b28b9c9ba3b6aab706295979fd87e2f8b8a3f7fba25ad1916b7b79e2cff1ab0,foundation
 quwkqce-18huyt8,English,Sentence interpretation,E02-O05.1,desk,the pupils left immediately after the bell rang,8c5a4e5a2d8a94998c0a981aea76eb5e61c549408a051db0ee9517b5f70f32f4,foundation
 qq0y5ry-1026xaa,English,Sentence interpretation,E02-O05.1,desk,is so proud that he will not apologise,bdf086796271d2bff83be09d0dcd5336310edaaa40a6a720450abe6734e5bd2c,foundation
-qvx0df7-1kuhwat,English,Sentence interpretation,E02-O05.1,authored,At least one witness did not agree.,68aa01cadea8a7239bf2ab9f003210b73c810291a968d5f0e569755563a2fe6e,application
-q1c1iuye-1iln6cc,English,Sentence interpretation,E02-O05.1,authored,The check came before approval.,898825e92fc5ca352d2e0038e35d6f30eae23e0d43a4bd3bb3807478e9b7b1e6,application
-q6abxtq-1dxxsb0,English,Sentence interpretation,E02-O05.2,authored,Regret about failing to keep it,9ae10962124c233e61114bb3354da29b06ee450954a6dd63850b60c682226be6,application
-q1lzmced-b8rn7h,English,Sentence interpretation,E02-O05.2,authored,Another interview remains possible.,f804f8aead03aa2a8723e8ff663b7563292c473a412b30f9efccc081225908f0,application
+qvx0df7-1kuhwat,English,Sentence interpretation,E02-O05.1,desk,At least one witness did not agree.,68aa01cadea8a7239bf2ab9f003210b73c810291a968d5f0e569755563a2fe6e,application
+q1c1iuye-1iln6cc,English,Sentence interpretation,E02-O05.1,desk,The check came before approval.,898825e92fc5ca352d2e0038e35d6f30eae23e0d43a4bd3bb3807478e9b7b1e6,application
+q6abxtq-1dxxsb0,English,Sentence interpretation,E02-O05.2,desk,Regret about failing to keep it,9ae10962124c233e61114bb3354da29b06ee450954a6dd63850b60c682226be6,application
+q1lzmced-b8rn7h,English,Sentence interpretation,E02-O05.2,desk,Another interview remains possible.,f804f8aead03aa2a8723e8ff663b7563292c473a412b30f9efccc081225908f0,application
 q1e7ky7h-6uzn5h,English,"Mood, tense, aspect and number",E02-O04.6,desk,had escaped,c362f97e20d89fc277ace56c72844f99c60e2eb349fcdd3bdf2540e39f47eb06,foundation
 qvbw4np-7xwh5,English,"Mood, tense, aspect and number",E02-O04.6,desk,have known,eebd87948c3a2469bc3debea1cb26fe6b7553651b95b68c09e8831204526e687,foundation
 q18t0hct-1x4htvd,English,"Mood, tense, aspect and number",E02-O04.6,desk,will have worked,a462df27890035a2da655e997734bf09246e43a86c8c25fd56c08cc444ac25a6,foundation
@@ -2057,8 +2057,8 @@ q1c7289v-1efg6rn,English,"Mood, tense, aspect and number",E02-O04.6,desk,will ha
 qsv24w4-1h2scr0,English,"Mood, tense, aspect and number",E02-O04.4,desk,studied,1bbde5591c9a597a6955eeb836521e1440f0dd30d159574196648276e364e6f1,foundation
 qghmmbq-12zatb0,English,"Mood, tense, aspect and number",E02-O04.7,desk,analyses,2d3d4fda90abdb1f3acb5372b585826cb05d10c94e462b957999e9b830ad3072,application
 q1blprjw-wzx2ey,English,"Mood, tense, aspect and number",E02-O04.7,desk,two pieces of advice,fa508711384ae2703dd4c6e6ae370274355e9a165a08302bf1ff09955a6b480d,application
-q1h2jv5t-lveslz,English,"Mood, tense, aspect and number",E02-O04.4,authored,Close the gate.,d71d0b73be061992bab78da7bfc619d988a7d79f40b838b5c2c607a83d48da48,application
-q1f9vhvg-1b0ogx2,English,"Mood, tense, aspect and number",E02-O04.6,authored,Preparation was in progress at six.,d7d5c1aa001f24143b4ae70b31d0b5e0c7ee711f8360708a281656fd2a6ddb2a,application
+q1h2jv5t-lveslz,English,"Mood, tense, aspect and number",E02-O04.4,desk,Close the gate.,d71d0b73be061992bab78da7bfc619d988a7d79f40b838b5c2c607a83d48da48,application
+q1f9vhvg-1b0ogx2,English,"Mood, tense, aspect and number",E02-O04.6,desk,Preparation was in progress at six.,d7d5c1aa001f24143b4ae70b31d0b5e0c7ee711f8360708a281656fd2a6ddb2a,application
 q1atf5kw-jm5v8m,English,Degree and question tags,E02-O04.10,desk,shall we,6ec0edd748cc09deabba142d512b86b3bd566cc6b887a13b2b2bb14613e5929a,foundation
 q1oredzx-1ai8zn3,English,Degree and question tags,E02-O04.10,desk,does she,539f172227a5dc8076bfd31fcf5c0c2d92fac1ff9c78a08d67f8c4bf97c321f5,foundation
 q1qfb0dp-13fwf15,English,Degree and question tags,E02-O04.9,desk,taller,adfd3763e16baeb7db1811fd392c6abc4c46bc3c9c840e7c4d59c5aa6d3a7287,foundation
@@ -2104,8 +2104,8 @@ q1y4xobi-u77g9c,English,Degree and question tags,E02-O04.9,desk,"Of the three, A
 qtug1ab-10rfnb5,English,Degree and question tags,E02-O04.10,desk,do you,c9c4afcc9784ac18bc1e274f720d30adab57cc28f3ab8f94f1e56dba010a7398,foundation
 qe6gx89-qebpjj,English,Degree and question tags,E02-O04.10,desk,isn't he,82a20f2bad743c99df5a54229a63535385876f00449f9bee03d01d8a65ee7f4e,foundation
 q1srjjcw-tudc,English,Degree and question tags,E02-O04.10,desk,shall we,18ada3a0443dffc94725ff2ec8ebb527b295cae0919eae3907afc7e840d9bdd6,foundation
-qk93gh6-8trrs4,English,Degree and question tags,E02-O04.10,authored,were they,86c6c1dc06a86e71e0d27e6d101f8bb6d3602c592562dea60227190d77c2ac8a,application
-q116xgbn-fykcnf,English,Degree and question tags,E02-O04.9,authored,Our rent is lower than that of our neighbours.,2e0f2124f426bad2896716ff36c9b2a509f1fe2410ca2f3860b0f99e225ab52a,application
+qk93gh6-8trrs4,English,Degree and question tags,E02-O04.10,desk,were they,86c6c1dc06a86e71e0d27e6d101f8bb6d3602c592562dea60227190d77c2ac8a,application
+q116xgbn-fykcnf,English,Degree and question tags,E02-O04.9,desk,Our rent is lower than that of our neighbours.,fd07aa77b212abcc7479c13b25de237f3b06348f7e32534048da8ad3e2e8e7d7,application
 q1tylu20-1x2ci5a,English,Word classes and their functions,E02-O04.3,desk,preposition,6a590e9cff3f4361a1a63b78d868bdac5b9f2968366a6290347e4d1f5519aeba,foundation
 qbc74zl-1e9am65,English,Word classes and their functions,E02-O04.3,desk,adverb,fc8537856166c1c44748a8c38c38d626864b8ab5782971ac539cfb652b750cb4,foundation
 q1tjkoc4-mkyn0g,English,Word classes and their functions,E02-O04.3,desk,because,5c492a79de86ea030ba985188b1136a9499624cdc5dc514b85e2dd1de98fe428,foundation
@@ -2133,7 +2133,7 @@ q763ita-lx36qw,English,Word classes and their functions,E02-O04.3,desk,have,0179
 qrwlf5f-p10v9j,English,Word classes and their functions,E02-O04.3,desk,bright,d95e3fb216de6a2c26a66e47f384c94997292384f776ae669df8203a7b956c8e,foundation
 q11uor6y-1tumbfi,English,Word classes and their functions,E02-O04.3,desk,preposition,fde8ebdc08834606ddb0e7087b4b1b6e7eab3eea276612b9133077d944673647,foundation
 q1bklr56-gy6p3y,English,Word classes and their functions,E02-O04.3,desk,adverb,0d87168bea5c9e63f0c7aae63bdf063702fb49fa8b2850fe74ea7e4638571c44,foundation
-q1uxk1z7-6qw7z3,English,Word classes and their functions,E02-O04.3,authored,Subordinating conjunction,c58e2e4d1c709065cdc89a1c7730347f80b6783b4f12e8e263e5154f6666493d,application
+q1uxk1z7-6qw7z3,English,Word classes and their functions,E02-O04.3,desk,Subordinating conjunction,c58e2e4d1c709065cdc89a1c7730347f80b6783b4f12e8e263e5154f6666493d,application
 q1qihn3x-1am676t,English,Clause and sentence patterns,E02-O04.1,desk,subordinate (adverbial) clause,c65b3d4944fa6d6bac0146af46a6d26c58e9e0a7c29b2ca1d39f10adb8e78f29,foundation
 qjal930-17u0y3q,English,Clause and sentence patterns,E02-O04.2,desk,"When the bell rang, the pupils left.",36dc549770414d3230e0e804121b70fbc3a4e62dbb0d4e964fe54543125d2c78,foundation
 q4k9owq-1pg9k4i,English,Clause and sentence patterns,E02-O04.1,desk,relative (adjectival) clause,2aadf635725079441310d2f395a1940d5778ec4ee92f581b09e6c281587d3599,foundation
@@ -2158,8 +2158,8 @@ q1ijo75f-yid2of,English,Clause and sentence patterns,E02-O04.1,desk,finite verb,
 q92mo56-1cmt9lm,English,Clause and sentence patterns,E02-O04.1,desk,The boy who won the race is my cousin.,bb47115982422031fd277d71faf0303ef992d154aade0f4dc0b24daf30c47d3d,foundation
 qdne175-mih1kn,English,Clause and sentence patterns,E02-O04.1,desk,Although it was raining,6504e0177c6d52a6759f41a0b8aac5367124f4d3b743cae00af638f3c9001bd4,foundation
 qnnaxhb-vn4pkv,English,Clause and sentence patterns,E02-O04.2,desk,"The sun set, and the workers went home.",15ec2d105ceaeb2a43bf14e037805d8579603a81786c13f2ace4a7bbb5a1382a,foundation
-q1w8wm8s-108ltso,English,Clause and sentence patterns,E02-O04.2,authored,Object complement,f1b2b31247b79a78a3dc64ad040c1b72fa14c99ed5f110852d17d1fc4508292e,application
-q4f8xyy-13jyeui,English,Clause and sentence patterns,E02-O04.1,authored,She returned to collect her card.,403c6a2f97d665827cb11c61ddbfc93035edf59b163bc50454400b1bf577ae8a,application
+q1w8wm8s-108ltso,English,Clause and sentence patterns,E02-O04.2,desk,Object complement,f1b2b31247b79a78a3dc64ad040c1b72fa14c99ed5f110852d17d1fc4508292e,application
+q4f8xyy-13jyeui,English,Clause and sentence patterns,E02-O04.1,desk,She returned to collect her card.,403c6a2f97d665827cb11c61ddbfc93035edf59b163bc50454400b1bf577ae8a,application
 qglhnu4-1r2p8f6,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,attempted more than she could manage,7e577ac3ff5f1c6ca135a99ce8fba18755c0806ebac0caa1014db11533fefbb2,foundation
 q17rd1ir-17r15dv,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,worked late into the night,dd4b4b081f87d285c370b67100942c8d9b91515706942a7fa4654ecd23f65728,foundation
 q1ojenmq-1r8vbiw,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,reveal a secret by accident,2d6e389529360a76eb96312d69ff986a992568abcb7202d25508f992f84dc87e,foundation
@@ -2223,10 +2223,10 @@ qmk036v-1gx5i8p,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,des
 q14z71hw-12j0tx6,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,make people feel more comfortable,09073d52f0c8b57e4d9e395c8b15add0feb18fd772290df50fa315b5936bff73,foundation
 q1qmrl96-1ekb7dc,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,unexpected,d08eeb279530e942bd62d9380c85124ff7995217cd9d45b440c9cc636d3fcc02,foundation
 q8dfxlb-17zx68r,English,"Ordinary, figurative and idiomatic usage",E02-O01.2,desk,metaphor,542ac2bdcd3b2b23ea769f4db7845d8468d95ffbd6e3af1d5253860ace568393,foundation
-qp8ez4c-dujnxi,English,"Ordinary, figurative and idiomatic usage",E02-O01.1,authored,A branch snapped in the wind.,a4de855521b945688a093f7890ceafdee0e871d04493f83add0a082b8cb8b986,application
-q1lx94a4-di5lqu,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,authored,because,d602b753b1c84160efab0a7953eaf1b6181d6c0beda76c9d4f627c634e848c8e,application
-q19x527k-19dniii,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,authored,Availability depends on approval.,b49fc57c377cdd4a1fda64d9acbbe33976992e12b0de49bff6f69b95b822639f,application
-qnk6yg6-mm6jry,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,authored,as the regulations required,e77013d5c452425a53334afcbef99be045cc9e486d0d15e67c90e6b7825cf275,application
+qp8ez4c-dujnxi,English,"Ordinary, figurative and idiomatic usage",E02-O01.1,desk,A branch snapped in the wind.,a4de855521b945688a093f7890ceafdee0e871d04493f83add0a082b8cb8b986,application
+q1lx94a4-di5lqu,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,because,d602b753b1c84160efab0a7953eaf1b6181d6c0beda76c9d4f627c634e848c8e,application
+q19x527k-19dniii,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,Availability depends on approval.,b49fc57c377cdd4a1fda64d9acbbe33976992e12b0de49bff6f69b95b822639f,application
+qnk6yg6-mm6jry,English,"Ordinary, figurative and idiomatic usage",E02-O01.3,desk,as the regulations required,e77013d5c452425a53334afcbef99be045cc9e486d0d15e67c90e6b7825cf275,application
 qeqhyrl-19xo31,Mathematics,Application of differentiation,M17-O01.4,calculated,2,6da9245528eee731af1ed37ae73a9a885c10f02077ea62c759ebb0b0c7c39d65,procedure
 q172waie-l4rsm,Mathematics,Application of differentiation,M17-O01.1,calculated,−3,1ce42d07c3f0fb1c79f1b8d87a911c600e754e6fabf7eb1b503728c0fafd3e9d,procedure
 q11p7jtf-nohehr,Mathematics,Application of differentiation,M17-O01.4,calculated,16,f622c96514bc0ff0fffae190e3a65265b96bc99d72a1d839d401d5861657ddbf,procedure
@@ -2297,10 +2297,10 @@ q1m0bjvp-j6ja83,Mathematics,Application of differentiation,M17-O01.4,calculated,
 q1ii8rns-1a1aih2,Mathematics,Application of differentiation,M17-O01.5,calculated,10 cm by 10 cm,abde320dcdfb0a8ea691beba8c0c831ca81e0af90f472e804d4d0a5319ab7bc1,procedure
 q1go9ejh-1hx67c5,Mathematics,Application of differentiation,M17-O01.2,calculated,20π cm²/s,88076e98cf5c90c3ee5ebe95343e9c26a8bcb629dd1a7d4a7b56a03ce79afb3e,procedure
 q7zb8w5-vxz07v,Mathematics,Application of differentiation,M17-O01.6,desk,14°C,ac0f6fe73478dd004f3b77de2fe5327a83cd5385c0783f8de7579db21e9e35bb,application
-qebw8kj-c3wcz9,Mathematics,Application of differentiation,M17-O01.4,authored,A stationary point without a local extremum,349010d8a9f27a66627d55d9392e02d99744dbeb3a9718fea5990a3b6b4dc16f,application
-qq3cflp-senvnl,Mathematics,Application of differentiation,M17-O01.5,authored,288 m²,1a14a9fe1462335648755bab11cc0ada70b745e993c03658d0a71d9f1f3f28d3,application
-qn7r008-1q1yoby,Mathematics,Application of differentiation,M17-O01.2,authored,6 cm²/min,5795a0d2cf0f5d5f4820a5933bd2506817311a8e908b475d4df61d78883c3135,application
-q12s173q-1k2hy2y,Mathematics,Application of differentiation,M17-O01.1,authored,−2 and 2 m/s,096a6ffb237e69e17da16413676ec61ac19a1b9555d995373ef6030a4d2c4aee,application
+qebw8kj-c3wcz9,Mathematics,Application of differentiation,M17-O01.4,desk,A stationary point without a local extremum,349010d8a9f27a66627d55d9392e02d99744dbeb3a9718fea5990a3b6b4dc16f,application
+qq3cflp-senvnl,Mathematics,Application of differentiation,M17-O01.5,desk,288 m²,1a14a9fe1462335648755bab11cc0ada70b745e993c03658d0a71d9f1f3f28d3,application
+qn7r008-1q1yoby,Mathematics,Application of differentiation,M17-O01.2,desk,6 cm²/min,5795a0d2cf0f5d5f4820a5933bd2506817311a8e908b475d4df61d78883c3135,application
+q12s173q-1k2hy2y,Mathematics,Application of differentiation,M17-O01.1,desk,−2 and 2 m/s,096a6ffb237e69e17da16413676ec61ac19a1b9555d995373ef6030a4d2c4aee,application
 q10hf1rn-1imfkth,Physics,Structure of matter and kinetic theory,P20-O04.2,desk,collisions of its molecules with the walls of the container,41395a498f7f7fe6ce32b4d764cb7e8361f59db752708d206ca60f982282010c,foundation
 qv220j0-mbermo,Physics,Structure of matter and kinetic theory,P20-O02.1,desk,the random motion of molecules,b914c791c671cf412fa7d372c2ffefaeef5cbd63d81c7036ad4a840a847815c8,foundation
 qvb81p5-161gsjb,Physics,Structure of matter and kinetic theory,P20-O04.1,desk,average kinetic energy,bf0d1ea5d7a4df634d9e3282b91a6a830af1852a9b57687f7caa1e34753c5842,foundation
@@ -2446,10 +2446,10 @@ q1ow2jrb-z7da5n,Mathematics,Permutation and combination,M22-O01.3,calculated,120
 q1t6xs4v-417mql,Mathematics,Permutation and combination,M22-O01.3,calculated,24,4f5f17fe12fd19a667a5999c3186004ea4cc4d4dfd4cce5ad1b630c254e35557,procedure
 q1dv7pqs-t0hp8i,Mathematics,Permutation and combination,M22-O01.5,calculated,48,7800dc332d5f61b0c360712efe55ab3b797e22e81fd3fde874e26507cb5a7848,procedure
 q9k3h7e-iqxmuc,Mathematics,Permutation and combination,M22-O01.5,calculated,480,8f6367199060a9690a0a420672e35761dc89938485cf9bfabdce6e53ed00b4a2,procedure
-q73kt3u-29otd0,Mathematics,Permutation and combination,M22-O01.1,authored,10,6b870e716e620ca53cc9596ce832fda6a68d344e4dfad4cff69439123c459650,application
-q17xmtmb-raqbp5,Mathematics,Permutation and combination,M22-O01.2,authored,30,7c3a2700c0a25958a06b5e7cdb1ee04b00f171e8f022313decf7af577faf8759,application
-qiuc8y8-13a0mum,Mathematics,Permutation and combination,M22-O01.5,authored,2,fa5432796baac6adfac1a35d8a65d73c5c00e70f7123a5a16e2c83bf80ce9e0a,application
-qy5fzkk-17cmoh6,Mathematics,Permutation and combination,M22-O01.4,authored,3,c749bc71204768658dd920f645dea31f7826bc3f9203bf7b974b385339cae232,application
+q73kt3u-29otd0,Mathematics,Permutation and combination,M22-O01.1,desk,10,6b870e716e620ca53cc9596ce832fda6a68d344e4dfad4cff69439123c459650,application
+q17xmtmb-raqbp5,Mathematics,Permutation and combination,M22-O01.2,desk,30,7c3a2700c0a25958a06b5e7cdb1ee04b00f171e8f022313decf7af577faf8759,application
+qiuc8y8-13a0mum,Mathematics,Permutation and combination,M22-O01.5,desk,2,fa5432796baac6adfac1a35d8a65d73c5c00e70f7123a5a16e2c83bf80ce9e0a,application
+qy5fzkk-17cmoh6,Mathematics,Permutation and combination,M22-O01.4,desk,3,c749bc71204768658dd920f645dea31f7826bc3f9203bf7b974b385339cae232,application
 q19f2ihx-1fgekip,Mathematics,Probability,M23-O01.5,calculated,2/15,a6ffc6be38c5bda0245a6012516968cc0688320b3885022705f2a864555c6ac4,procedure
 qapgdzx-9nfpzh,Mathematics,Probability,M23-O01.4,calculated,7/15,975f29bd2dc1aba3d76644d5cb09ae990224fe95514e0981719a0ceda70291c1,procedure
 q13k3nt8-16ehovk,Mathematics,Probability,M23-O01.2,calculated,1/6,543c22efa68da8fc74d59d2d5e0856a8733318557b185e348e6af9d531b03319,procedure
@@ -2521,10 +2521,10 @@ qij40te-1f23rao,Mathematics,Probability,M23-O01.3,calculated,0.60,8ee51ed55a4262
 q3r1xwk-1gwxgyc,Mathematics,Probability,M23-O01.3,calculated,0.9,5973900207aeffa0624486edcb168cae063311860894336a61a4f8e8bb92f40f,procedure
 q3a2isc-r0ji7m,Mathematics,Probability,M23-O01.6,calculated,0.73,5221a81e2d43dbe437b3eb16458ebfc5458a17192642105c7bf3bf229c658ae4,procedure
 q9hv9nh-29bye3,Mathematics,Probability,M23-O01.3,calculated,2/3,709b04d92ce3e64c8a2d69a4a82f8caeebd58679ceee89d1fc6acf7d02a29fe8,procedure
-qtfi2s5-4g8di1,Mathematics,Probability,M23-O01.1,authored,0.30,2c52e6ab2cb61d7b76e1bc9ffc1b2f6063bf743e2f6f22f30f19177a006bdac7,application
-qxan6km-e366lg,Mathematics,Probability,M23-O01.3,authored,7/40,6bfca6e93ac507d2b030f159d77c415fa3f604fecac0fcde4bd94a677fff2e55,application
-q86ili5-qvwcn5,Mathematics,Probability,M23-O01.4,authored,Their intersection is zero but the product of their probabilities is positive.,29c1fed55b3848e133d4d5f062393bf5e144f185ae5b68edfc5b57058bc7d6c9,application
-q1syf4wk-dv8yd2,Mathematics,Probability,M23-O01.5,authored,3/5,939cc48e85c70374bafd46a7a6d84f19e68b9cbeeb09fc035b8b57a892498d0a,application
+qtfi2s5-4g8di1,Mathematics,Probability,M23-O01.1,desk,0.30,2c52e6ab2cb61d7b76e1bc9ffc1b2f6063bf743e2f6f22f30f19177a006bdac7,application
+qxan6km-e366lg,Mathematics,Probability,M23-O01.3,desk,7/40,6bfca6e93ac507d2b030f159d77c415fa3f604fecac0fcde4bd94a677fff2e55,application
+q86ili5-qvwcn5,Mathematics,Probability,M23-O01.4,desk,Their intersection is zero but the product of their probabilities is positive.,29c1fed55b3848e133d4d5f062393bf5e144f185ae5b68edfc5b57058bc7d6c9,application
+q1syf4wk-dv8yd2,Mathematics,Probability,M23-O01.5,desk,3/5,939cc48e85c70374bafd46a7a6d84f19e68b9cbeeb09fc035b8b57a892498d0a,application
 qcbe064-1fg1iky,Physics,Heat transfer,P21-O05.1,desk,the silvered walls,fdfd7321d4e116f59952b8e2a7306ce8f183341a7261c5dda848f023db0f17e5,foundation
 qdeoq53-1d3drkj,Physics,Heat transfer,P21-O06.1,desk,from land to sea at night,06c6a06d2c67c828e05662b9a81917e7f3b2d4b98174444d9669822b04048399,foundation
 qv95zdt-1xq85w9,Physics,Heat transfer,P21-O04.1,desk,copper,384cf189713df918efce055a1b4bc7ca7b420f9aa22e8041b0e756fd708decbf,foundation
@@ -2726,9 +2726,9 @@ q17trt1l-18vct3h,Mathematics,Differentiation,M16-O02.4,desk,3cos(3x)−2sin x,b8
 q1omfaqz-1d4bp7v,Mathematics,Differentiation,M16-O02.4,desk,2sec²(2x),d3f25434d4a9272ae51be8497c4cbaf7d1f4c00edec5239e6ac6277913f30161,foundation
 q1i6123p-eb81vn,Mathematics,Differentiation,M16-O01.2,desk,1/2,511e4723eb1182a955d43ddc6a2426bbd73a9ab889313f168b7edeeda6517e08,foundation
 q1mql7yr-enqzb9,Mathematics,Differentiation,M16-O01.3,desk,It does not exist,0cdb41865c3184762c7884c81969294db10dba13417051318d67855ee564b332,application
-q1b8ri86-ep3282,Mathematics,Differentiation,M16-O01.2,authored,1/6,35465fea93f7a77c29b45707bbb91a4bf4c0b48d4f28531064f070e8efd0487c,application
-qdc0egw-1wo6uu4,Mathematics,Differentiation,M16-O02.4,authored,4 + √2/2,978e4991d39cbd896a71aa9d5391ff909e8fcb290c4e6f5e80485d11cee2bb4a,application
-qy07mql-cw6ker,Mathematics,Differentiation,M16-O02.3,authored,y = 2x − 9,d82f52f44ef271da82a9fa19ce0f57e13c1a0b7364af002894f3fd1b36795a2f,application
+q1b8ri86-ep3282,Mathematics,Differentiation,M16-O01.2,desk,1/6,35465fea93f7a77c29b45707bbb91a4bf4c0b48d4f28531064f070e8efd0487c,application
+qdc0egw-1wo6uu4,Mathematics,Differentiation,M16-O02.4,desk,4 + √2/2,978e4991d39cbd896a71aa9d5391ff909e8fcb290c4e6f5e80485d11cee2bb4a,application
+qy07mql-cw6ker,Mathematics,Differentiation,M16-O02.3,desk,y = 2x − 9,d82f52f44ef271da82a9fa19ce0f57e13c1a0b7364af002894f3fd1b36795a2f,application
 q1bvyer6-el5clq,Mathematics,Integration,M18-O01.3,calculated,10,4d6d52543e755342a64341d22c99c7f3f7cea578bf957b448ce199e62aab9a10,procedure
 q1a1gn13-1lm5iat,Mathematics,Integration,M18-O01.1,calculated,x⁴ − x² + c,bf7e8a63d51ce9ce6750a7a7c28df027aa4cd3567f348d6986cccbf1c6b903ad,procedure
 q1o4vphf-1bo3y89,Mathematics,Integration,M18-O02.1,calculated,9,7aa9c93bdf0a439c53c88e4467a304d3337859d06d393dd0fde111eb873a53a6,procedure
@@ -2803,9 +2803,9 @@ q183o396-1hz3qm2,Mathematics,Integration,M18-O01.3,desk,1,3fe6e9fdc9a811d6125414
 qtvvnyl-1rjj2ld,Mathematics,Integration,M18-O01.2,desk,−cot x+C,203b1b415854f18af59cb670679528f07c6b589836aa7f39db377dbc0c40c066,foundation
 qquszfg-1yaitvu,Mathematics,Integration,M18-O01.2,desk,sec x−2cot x+C,67d8bdc61e57757f1239dfae59d54e1a79663f89ece5cc6c25b38b7e9095ac3d,foundation
 q19bddnl-qpvb5l,Mathematics,Integration,M18-O02.2,desk,5/2,d2fd15717c46ca876d5db5f5af5f804c7b9d2dcab50e847e04be91976f67c024,application
-q1d0dfqs-lohgxc,Mathematics,Integration,M18-O02.1,authored,2,21a14530fe9b721608c9a4118965536fb91c3f6ca51eb26e51670a969d125f22,application
-q1gdd2v3-1jdcv4p,Mathematics,Integration,M18-O01.2,authored,2sin(3x),3102a0c452a2d5742874c5ccb5c4b25a70bfea05e43fcd7978abac9b2f033dad,application
-q1etycnu-5oua4q,Mathematics,Integration,M18-O01.4,authored,1,99d196f727a43f9aaf8f053552344153833d5969260e808d1815f9004bb601ac,application
+q1d0dfqs-lohgxc,Mathematics,Integration,M18-O02.1,desk,2,21a14530fe9b721608c9a4118965536fb91c3f6ca51eb26e51670a969d125f22,application
+q1gdd2v3-1jdcv4p,Mathematics,Integration,M18-O01.2,desk,2sin(3x),3102a0c452a2d5742874c5ccb5c4b25a70bfea05e43fcd7978abac9b2f033dad,application
+q1etycnu-5oua4q,Mathematics,Integration,M18-O01.4,desk,1,99d196f727a43f9aaf8f053552344153833d5969260e808d1815f9004bb601ac,application
 qoab9it-r9vip7,Physics,Vapours,P19-O04.1,desk,the actual vapour pressure to the saturated vapour pressure at the same temperature,e5936e69e9cb7638a17eeb63f12013521030eabe3358acf9706318300011ead7,foundation
 qbm778n-1sq5jal,Physics,Vapours,P19-O04.1,desk,saturated with water vapour,de15db3c77ee6fb9e47bd5830c63068e40a098c387632b064e76ba19d54bea14,foundation
 q156257n-j3i79n,Physics,Vapours,P19-O05.1,desk,hygrometer,95c19b131257933b9f77572a93648e76fee1fce502eede60fde4087be50b0cdc,foundation
@@ -3016,9 +3016,9 @@ q1398dac-riw7sa,Mathematics,Inequalities,M07-O02.2,calculated,"(2,3)",bf31a024cd
 q1x98c7o-5rdvq,Mathematics,Inequalities,M07-O02.2,calculated,"(0,0)",030e6b143829347f04e23e3fa1eb65116eff593081bc3257e471693d598b8f79,procedure
 qn0txr0-1omzwqq,Mathematics,Inequalities,M07-O02.2,calculated,"(0,5)",613ab5eec217a39d1acf09b15175578f3211d8430e458591bb25996fa71181cd,procedure
 q1nhk2xd-15e4ltz,Mathematics,Inequalities,M07-O02.3,desk,−2 < x ≤ 4,b258eb27a5c840bc89e223f21fcf8503b40f7fa1cd34051491f9b466c0128360,application
-qp6o4rd-7yzeg9,Mathematics,Inequalities,M07-O01.3,authored,x = 3,5552fdf1a47f3edd797a720ec9c59fa3b2c2fd252429a44d42ba7276f436387d,application
-qgev0v0-1nlnwd8,Mathematics,Inequalities,M07-O02.2,authored,"(2, 2)",18524de47d3cbcd05701df53aaa971aea4b46af56a96c6b7c482834ef8a036b4,application
-q10l3fe2-1c0ckyo,Mathematics,Inequalities,M07-O01.2,authored,15,47a6f875af9cef6a9a132d2a0979176fc3283c46580b95cc14c2c59f73c60b7e,application
+qp6o4rd-7yzeg9,Mathematics,Inequalities,M07-O01.3,desk,x = 3,5552fdf1a47f3edd797a720ec9c59fa3b2c2fd252429a44d42ba7276f436387d,application
+qgev0v0-1nlnwd8,Mathematics,Inequalities,M07-O02.2,desk,"(2, 2)",18524de47d3cbcd05701df53aaa971aea4b46af56a96c6b7c482834ef8a036b4,application
+q10l3fe2-1c0ckyo,Mathematics,Inequalities,M07-O01.2,desk,15,47a6f875af9cef6a9a132d2a0979176fc3283c46580b95cc14c2c59f73c60b7e,application
 q19bqcd-8ezkjr,Physics,Temperature and its measurement,P14-O02.1,calculated,30 °C,21bc285cf67a3d66ad6f81bdba83be7ddde98f555b571b9379d9bdbfe19d6ae9,procedure
 qzpjkz8-1ppbbna,Physics,Temperature and its measurement,P14-O05.1,calculated,273 K,a0ab02c653754f75294bd24e3c16cb46c0702ff2cc91554cec455b8aa31d1d1c,procedure
 q12jhr21-10ar249,Physics,Temperature and its measurement,P14-O04.1,desk,optical pyrometer,c4fc797c930ce6fd5d2a41461c750a38f1807c2a7378bf902704b42285682b51,foundation
@@ -3314,11 +3314,11 @@ q1doeedt-i7sx9r,Mathematics,"Fractions, decimals, approximations and percentages
 qdsbavj-crqvmr,Mathematics,"Fractions, decimals, approximations and percentages",M02-O03.3,desk,16⅔ m/s,e8e9305b9d027a26fe65d495cd1128bd41082115b94356cf47b0a83ecf326565,foundation
 q1qkb1zl-1svay7p,Mathematics,"Fractions, decimals, approximations and percentages",M02-O03.1,calculated,5%,437a14f684e526ca6d5b2b66868636b0239701a48f7e59f3c568c2c585b748b0,procedure
 q1n7mhe7-wsz38z,Mathematics,"Fractions, decimals, approximations and percentages",M02-O03.2,calculated,"₦12,000",102ad142562b29af63b6240adb02d9627f261b172a23a410df47b37e52a71881,procedure
-q1c9px57-14689vp,Mathematics,"Fractions, decimals, approximations and percentages",M02-O01.1,authored,2/3,71328afc6e5e380fb41422d64774c7a33af3973da0b36104cc6bbcb502f93545,application
-q1p5nq17-1vdugxr,Mathematics,"Fractions, decimals, approximations and percentages",M02-O02.1,authored,4.1 × 10⁻³,db5658af5afb0a3341c6af60a264d18f4fa85262c4dc14dfdec1452425105e0a,application
-qkpzt5w-1265she,Mathematics,"Fractions, decimals, approximations and percentages",M02-O03.3,authored,"₦5,100",895a9946c6f62091f25103b8d4193936bbe99c8ffdb72218167f164144aa55a5,application
-qmikklq-1ik6atg,Mathematics,"Fractions, decimals, approximations and percentages",M02-O04.2,authored,7.5%,1bbfbc96182572fefd1a0843d98da36cc0e2c18cb5c82bacbacb9ab3c6a82fbf,application
-qyida4p-1mxuvx5,Mathematics,"Fractions, decimals, approximations and percentages",M02-O04.1,authored,"₦1,200",66267ec0c6bb9781557d1de5decfbbc8972b742f5e5dcd13604b59da465737c3,application
+q1c9px57-14689vp,Mathematics,"Fractions, decimals, approximations and percentages",M02-O01.1,desk,2/3,71328afc6e5e380fb41422d64774c7a33af3973da0b36104cc6bbcb502f93545,application
+q1p5nq17-1vdugxr,Mathematics,"Fractions, decimals, approximations and percentages",M02-O02.1,desk,4.1 × 10⁻³,db5658af5afb0a3341c6af60a264d18f4fa85262c4dc14dfdec1452425105e0a,application
+qkpzt5w-1265she,Mathematics,"Fractions, decimals, approximations and percentages",M02-O03.3,desk,"₦5,100",895a9946c6f62091f25103b8d4193936bbe99c8ffdb72218167f164144aa55a5,application
+qmikklq-1ik6atg,Mathematics,"Fractions, decimals, approximations and percentages",M02-O04.2,desk,7.5%,1bbfbc96182572fefd1a0843d98da36cc0e2c18cb5c82bacbacb9ab3c6a82fbf,application
+qyida4p-1mxuvx5,Mathematics,"Fractions, decimals, approximations and percentages",M02-O04.1,desk,"₦1,200",66267ec0c6bb9781557d1de5decfbbc8972b742f5e5dcd13604b59da465737c3,application
 qyity5f-n9mlbv,Physics,Gas laws,P16-O02.2,calculated,800 cm³,3b051c06ff6f441383d5e36610874d94cfded5883c4ea2bb7e7ecc20914a8357,procedure
 q11vy873-1hpcf71,Physics,Gas laws,P16-O02.3,calculated,4 atm,e98eb91d0054649c5f3f91f537cff23c6cbd5deef9474bfa957c190ef510c44d,procedure
 q10q4yow-1n7g3p0,Physics,Gas laws,P16-O01.1,desk,−273 °C,82de999cad5c91ef7d14ff8037d679d1d55f134ea14bf9347db3c4f7eadada1a,foundation
@@ -3515,17 +3515,17 @@ qhey90p-j0m9i7,English,"Comprehension passages (description, narration, expositi
 q1gqvzc4-1it1i9a,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.3,desk,expository,04352a07aebfc4a0893b3467cf9574ef57720fa776939f7c65f64e0bdee59024,foundation
 q6fhd8p-807s1j,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.2,desk,narrative,492414850343ded0d98c80a51630526c47bac29a2d9948edf99310320554722f,foundation
 q7johtm-in0hi0,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.1,desk,The sensory experience of a fishing port,eb8297aed803ae6adc7715c21fb7ff8b2e95879dc14d7ec8101ff6e085d7d271,application
-q1kymkea-qnr8y0,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.2,authored,"Sealing, bell, handover",f3447339a2ec8462bfa4c89a64cd73fc43ee3343fef732b001151fe36a2c80de,application
-qd1mrog-tqvrcm,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.3,authored,How two methods limit water loss,a9414e24dd8adc491334083fa336ec0f7791d0252b742f6c9ca9af39b8844741,application
-q13wddus-1ma7z1e,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.6,authored,2,1993e80f9aaafbc2a0487fabb4a0967d5438a5dba5e4aabdfb7d2879fa11b951,application
-qdfr65r-zyxhrn,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.7,authored,Evening services coincided with shorter commutes and better attendance.,a1438d67b3a5e002ef40bf4dec981190c680f3491b36634ff29d3fe72de4e96c,application
+q1kymkea-qnr8y0,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.2,desk,"Sealing, bell, handover",f3447339a2ec8462bfa4c89a64cd73fc43ee3343fef732b001151fe36a2c80de,application
+qd1mrog-tqvrcm,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.3,desk,How two methods limit water loss,a9414e24dd8adc491334083fa336ec0f7791d0252b742f6c9ca9af39b8844741,application
+q13wddus-1ma7z1e,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.6,desk,2,1993e80f9aaafbc2a0487fabb4a0967d5438a5dba5e4aabdfb7d2879fa11b951,application
+qdfr65r-zyxhrn,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O01.7,desk,Evening services coincided with shorter commutes and better attendance.,a1438d67b3a5e002ef40bf4dec981190c680f3491b36634ff29d3fe72de4e96c,application
 q1ppyle1-1o0f4el,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O02.3,desk,The supports,39f6b38502f8a18e8035ca0737e690ce8b5a1672b043735ddfb8250b3f4b9934,application
-qbj6hsm-1klvfm8,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O02.4,authored,Nevertheless,fa226d8aaf3980f73bc83a7d7e8472ab37e477135edcceea0b9b7dacf514b9d0,application
-qlosng5-yoynvr,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.1,authored,low,2bb15e6e7b5934a66d048b2fa644729d4803c7d1092f20719bbaa4f3f8a0dfde,application
-qc2yhiu-q54gcc,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.2,authored,Identifies the nurse,1c221b82383ba80b83e982b0e012659608a202001b0e973ae4fe287b3fe8c22b,application
-qzp7pjt-avvwhn,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.3,authored,Subject of surprised,ea7de0ea6c8da0fd0abfa1402fef4b7bd148412c892caf25513e765b8a1c511a,application
+qbj6hsm-1klvfm8,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O02.4,desk,Nevertheless,fa226d8aaf3980f73bc83a7d7e8472ab37e477135edcceea0b9b7dacf514b9d0,application
+qlosng5-yoynvr,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.1,desk,low,2bb15e6e7b5934a66d048b2fa644729d4803c7d1092f20719bbaa4f3f8a0dfde,application
+qc2yhiu-q54gcc,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.2,desk,Identifies the nurse,1c221b82383ba80b83e982b0e012659608a202001b0e973ae4fe287b3fe8c22b,application
+qzp7pjt-avvwhn,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.3,desk,Subject of surprised,ea7de0ea6c8da0fd0abfa1402fef4b7bd148412c892caf25513e765b8a1c511a,application
 q1jf43v4-nqvvi4,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.4,desk,The room felt intensely hot.,aa915c953b52a082dc0a9d14d11cc323ea963c622c937316b6e726d5cdf035d7,application
-q117lssi-n86kwy,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.5,authored,Maintained her position,593a0555ea32494a631851e8ace67640ab0b6f7d1c16f3881a7a5cb54fa8082f,application
+q117lssi-n86kwy,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O03.5,desk,Maintained her position,593a0555ea32494a631851e8ace67640ab0b6f7d1c16f3881a7a5cb54fa8082f,application
 qvhqup0-1ogh54y,English,"Comprehension passages (description, narration, exposition, argumentation)",E01-O04.4,desk,splendid success,f2cf6f523df797f99878bc4e8070f213c17ee6f0d75a68162b38fd8662f859c4,application
 q6vnl6c-1ujihw6,English,Synthesis of ideas (summary),E01-O01.7,desk,"Homework has benefits, so schools should keep it but limit it to short, purposeful tasks.",200ce1d75d5a8da264378649ae67bae2c41ceb321d5ceb645953a3f3a50dc9b1,foundation
 q14rn6qu-cm42jc,English,Synthesis of ideas (summary),E01-O01.4,desk,excessive homework,5e1ab4f7c017517be913680f5faff63c92db4d08732335650e8efc47ad9a0c59,foundation
@@ -3650,10 +3650,10 @@ q1o68zvi-kljy0m,Mathematics,"Indices, logarithms and surds",M03-O01.2,desk,2×10
 q1x2jxe4-o21r5s,Mathematics,"Indices, logarithms and surds",M03-O01.1,desk,27,6646c901e96b90cacbc8d9134e692b8ba4d13c24fa50f45e6b328b1e3a40303d,foundation
 q15blcvi-vqtnbw,Mathematics,"Indices, logarithms and surds",M03-O04.2,desk,2.81,ed08e6fdfb6e7cd43badea83dd65857bed78d1403e8281a29117930a5f489e35,foundation
 qsofwzi-qzdhzu,Mathematics,"Indices, logarithms and surds",M03-O02.1,desk,3/2,fa58402403a6dac6d518162ce153e368334a5ff36c450de448d71f8458dca0cb,foundation
-qxq7wl9-1arw9d,Mathematics,"Indices, logarithms and surds",M03-O01.1,authored,1/(8a⁶),43cc67257cc64fd57f244811bc691c196415270ec3671cb1456af5dc0fe672ed,application
-qylwguo-tls29a,Mathematics,"Indices, logarithms and surds",M03-O04.1,authored,3 only,d357f7297f37076267af6382b51058d9545d1428c3180fc81fd4290fd8153617,application
-q1yxcms1-a757c3,Mathematics,"Indices, logarithms and surds",M03-O04.2,authored,4,198f60281de55825c1882307b900b8d69faff3ec4f4144a08330fe785ee286ac,application
-qhmaefm-10hmvdo,Mathematics,"Indices, logarithms and surds",M03-O05.2,authored,(3+√2) cm,a5bc3a3c0298a7bcf1b50af701aab525aabc4833e65157bf7e510d2673f1d6c6,application
+qxq7wl9-1arw9d,Mathematics,"Indices, logarithms and surds",M03-O01.1,desk,1/(8a⁶),43cc67257cc64fd57f244811bc691c196415270ec3671cb1456af5dc0fe672ed,application
+qylwguo-tls29a,Mathematics,"Indices, logarithms and surds",M03-O04.1,desk,3 only,d357f7297f37076267af6382b51058d9545d1428c3180fc81fd4290fd8153617,application
+q1yxcms1-a757c3,Mathematics,"Indices, logarithms and surds",M03-O04.2,desk,4,198f60281de55825c1882307b900b8d69faff3ec4f4144a08330fe785ee286ac,application
+qhmaefm-10hmvdo,Mathematics,"Indices, logarithms and surds",M03-O05.2,desk,(3+√2) cm,a5bc3a3c0298a7bcf1b50af701aab525aabc4833e65157bf7e510d2673f1d6c6,application
 q4ezmba-nq4gtg,Physics,Motion,P04-O08.1,desk,20 m,b69789405c6f86bdb25534146a3c91f651b2d29d343884eb2d3de15b11a256f9,foundation
 qokqm3f-1hceosf,Physics,Motion,P04-O12.1,desk,4 s,797b009431cb0ce9fe0b38882201e934e9a688cff52863a5a887d18b0fb5f492,foundation
 qzw0bpn-1btbzhh,Physics,Motion,P04-O07.1,desk,2 m/s²,472e6b7fb304ab804305c890d024614d65b1b691b8d8063f8a2aa876d9616484,foundation
@@ -3917,8 +3917,8 @@ q84ektr-1ah5ixj,Mathematics,"Polynomials, factor/remainder theorems and simultan
 q1yrf8rn-bujj3d,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O06.1,desk,−2,7697c614ff4aa93db5c89be702f0d1279d76cf5efb8a275c902b03bf76d77f46,foundation
 qcsr0ue-zit6j6,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O04.2,desk,14,e18bf0815e3f5f0d62990f9080734d58f0259426826fdcbd211ec081be885ee2,application
 q1m0c23m-9ykz9s,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O06.2,desk,50 units,e509a561260b6ffb201804b9030c1cee3701921d5562efc39c3efd3c652cb816,application
-q1m72h6t-9yx1m5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O03.1,authored,x²+4x−5,51649de3ec87a1b3f4a3f7640d0de6049bbcf8a6e8a71caf3318632b98f60af3,application
-q1m169wt-1kt233z,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O01.1,authored,y ≠ 2,0f565d851e0e54910cf97a5c1b23e7ebe8f04de7dd187b90073fc82280c7a9b2,application
+q1m72h6t-9yx1m5,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O03.1,desk,x²+4x−5,51649de3ec87a1b3f4a3f7640d0de6049bbcf8a6e8a71caf3318632b98f60af3,application
+q1m169wt-1kt233z,Mathematics,"Polynomials, factor/remainder theorems and simultaneous equations",M05-O01.1,desk,y ≠ 2,0f565d851e0e54910cf97a5c1b23e7ebe8f04de7dd187b90073fc82280c7a9b2,application
 qjdfs4p-3xkpdn,Physics,Gravitational field,P05-O02.1,desk,g,e24dfdfe6a9190a748c52068ebd7b4c914dd015949ec09ac8931f5451cb0e64d,foundation
 q13fzz68-mv4mpc,Physics,Gravitational field,P05-O06.1,desk,600 N,9d5e6f9f6600df80c7f1f8c96775001e0ddcd9b28f4ba7da05daabf50bce4baa,foundation
 qe6uyfe-1rmelh2,Physics,Gravitational field,P05-O07.1,desk,the mass and radius of the planet,7c03fe0df6cc0537f3b4b3dd92f9520f1092b8b4a415e7c514ad0424e1f23ecd,foundation
@@ -4142,11 +4142,11 @@ q1mf8sxb-lfg23t,Mathematics,Coordinate geometry,M14-O01.3,desk,"(3,4)",048c621b7
 qql1a5q-1kw5bde,Mathematics,Coordinate geometry,M14-O01.4,desk,6 square units,b32df9202e78752c8ac7e68852e7d72e98cb3f68d68e02955351717eb826771c,foundation
 q1ck611g-1wheqxe,Mathematics,Coordinate geometry,M14-O01.4,desk,The area of the triangle they form is zero,3b2a99d0b3b98152d437437b44d875fd1cbc4767ace406168191205ebec4eea2,foundation
 quhb710-1x2j1o2,Mathematics,Coordinate geometry,M14-O01.3,desk,"(4,3)",09d0fd76be06a3f59c095f94999da51db91d3661d229ac62f3c47c1912c65ed3,foundation
-q6lhv3a-139osbg,Mathematics,Coordinate geometry,M14-O01.2,authored,It is vertical with undefined slope.,7f3891123cc68cd2e0911f94a198fefc2fbfbab056ac1fc92a2696742d1eeb65,application
-q1aocwaa-9qpaug,Mathematics,Coordinate geometry,M14-O03.2,authored,y=−2,12d039fa63db9892a45752752850fa1239eeeb61da2b53a82b6e86b467a5a486,application
-qcxegvt-1oazbab,Mathematics,Coordinate geometry,M14-O04.4,authored,x−2y+4=0,ae1d92d137a1d01ae66835a448dac00e3b7f7a46e13cf582809d1d818df97391,application
-qcqmjmp-o93c5n,Mathematics,Coordinate geometry,M14-O02.1,authored,2.5 km,e90a2867d6d531723df17040f333a35b13d48a74bd060f2722832bce60baf4f5,application
-q18hru8b-gcsynp,Mathematics,Coordinate geometry,M14-O03.1,authored,6,5fd28588f321fda9fe6882f255f4a61f92a52609058f0020093c42ec0ba07721,application
+q6lhv3a-139osbg,Mathematics,Coordinate geometry,M14-O01.2,desk,It is vertical with undefined slope.,7f3891123cc68cd2e0911f94a198fefc2fbfbab056ac1fc92a2696742d1eeb65,application
+q1aocwaa-9qpaug,Mathematics,Coordinate geometry,M14-O03.2,desk,y=−2,12d039fa63db9892a45752752850fa1239eeeb61da2b53a82b6e86b467a5a486,application
+qcxegvt-1oazbab,Mathematics,Coordinate geometry,M14-O04.4,desk,x−2y+4=0,ae1d92d137a1d01ae66835a448dac00e3b7f7a46e13cf582809d1d818df97391,application
+qcqmjmp-o93c5n,Mathematics,Coordinate geometry,M14-O02.1,desk,2.5 km,e90a2867d6d531723df17040f333a35b13d48a74bd060f2722832bce60baf4f5,application
+q18hru8b-gcsynp,Mathematics,Coordinate geometry,M14-O03.1,desk,6,5fd28588f321fda9fe6882f255f4a61f92a52609058f0020093c42ec0ba07721,application
 q1yfmnf1-2ebphx,Mathematics,Trigonometry,M15-O03.1,desk,20√3 m,5373fe213858c116f5159a358b32f17a2d0b77f97c939e07015b53446b57bb1e,foundation
 qizs200-1ps1jbo,Mathematics,Trigonometry,M15-O04.1,desk,037°,300d4ff8b193859175cdb54bcf1678c099f43c910bf7d8f52b5422d31816629c,foundation
 q14tde8l-wq5no1,Mathematics,Trigonometry,M15-O02.1,desk,1/2,db20a08e34f36431bbd846d82e9ade30d946ac12039fbac003b99db1e45facf6,foundation
@@ -4225,12 +4225,12 @@ qsg7jq9-cwasvx,Mathematics,Trigonometry,M15-O01.1,desk,4/5,ffd908837eb48a569f15c
 q12ir7d2-haokfe,Mathematics,Trigonometry,M15-O01.2,desk,30° and 150°,a9b2513017bc5e577d057421015f580284545e890bdeb073b08b2ce216d75b02,foundation
 qxsldwo-obsh72,Mathematics,Trigonometry,M15-O01.1,desk,3/5,0e248bc883db8df0f9e0b73e262b272dcd212572889c7c698cff4ba739737b21,foundation
 qgz8uk3-raeczb,Mathematics,Trigonometry,M15-O01.1,desk,sin²θ+cos²θ=1,6e1d2e47d21f7694784252e5b64c490f102ee42e495d46cc8ee24fa878733a09,foundation
-qp4ti7p-sqrycv,Mathematics,Trigonometry,M15-O01.2,authored,1,59a89c1a7763c6e493a27305f6918fc27a50ba125cba103a746663f831cedaca,application
-qs5qk1v-1ugkwrz,Mathematics,Trigonometry,M15-O01.2,authored,−270°,52e34d3513c29a8a6d666dda8305b3735f4f3dd74d2f8c8b96f86123bc1577c9,application
+qp4ti7p-sqrycv,Mathematics,Trigonometry,M15-O01.2,desk,1,59a89c1a7763c6e493a27305f6918fc27a50ba125cba103a746663f831cedaca,application
+qs5qk1v-1ugkwrz,Mathematics,Trigonometry,M15-O01.2,desk,−270°,52e34d3513c29a8a6d666dda8305b3735f4f3dd74d2f8c8b96f86123bc1577c9,application
 qj18dyd-misp4f,Mathematics,Trigonometry,M15-O02.2,desk,(√2−√6)/4,515ef07c73dc908bab4978dc3d634eb8619371b73a3c3cf7bd856dee9b96d852,application
 q1bf2qhh-1djqfrj,Mathematics,Trigonometry,M15-O02.2,desk,2(√6+√2) m,c70259e0f8007166370a04cfb00f4d56bb5857ecd1c30975689b4427288cd849,application
 qafu8w-h4gjeg,Mathematics,Trigonometry,M15-O03.2,desk,20√3 m,8110cb6eca79316cee4f93c611877af0cfe30c634686fbb026cb6f555b14eefa,application
-q1o0jds0-oxbnds,Mathematics,Trigonometry,M15-O04.1,authored,225°,e2cf2dbbd9f4e307ca7daac1a04d8ef631f6e3694d59b5bd2baaace442e4fdc2,application
+q1o0jds0-oxbnds,Mathematics,Trigonometry,M15-O04.1,desk,225°,e2cf2dbbd9f4e307ca7daac1a04d8ef631f6e3694d59b5bd2baaace442e4fdc2,application
 q1gzh11c-1k2504u,Mathematics,Trigonometry,M15-O06.2,desk,y=3cos(2x),e856983e8db78bda6091f24c3b8ce90892c581346a09a96df039a503fb19e519,application
 q1iexghi-1dw8vb2,Mathematics,Trigonometry,M15-O06.2,desk,90° < x < 270°,c40467cd536080d488d5b12374401ebb4fe8d898b41864d7d818d3538f15da03,application
 q1hc7qlk-15lwqg6,Physics,"Work, energy and power",P07-O06.3,desk,1500 W,83a304d3d385a2400375842f00b859c2445ad47ad48d064fda21ac34c762b5d9,foundation
@@ -4467,13 +4467,13 @@ q1sc37b8-y95jvg,Mathematics,Euclidean geometry and construction,M11-O04.1,desk,G
 qb48z5f-1dxrzyj,Mathematics,Euclidean geometry and construction,M11-O04.2,desk,75°,b73918735bad7de7dcf4ffc52c08d33afa2b2a40ba3520aace7adde3c5d2c914,foundation
 q1tdqxjc-19kwjdy,Mathematics,Euclidean geometry and construction,M11-O02.2,desk,The non-parallel sides and the diagonals,114aed18d6a192426608d3686c0bc4698a43ac62d9882b653790c2bc01950564,foundation
 q15p7ftz-1glo4cr,Mathematics,Euclidean geometry and construction,M11-O02.3,desk,15,a0e9b0e0dbda4895495f417ebfd1a6e4addef0660730ac9805fe1b7f987cbcd6,foundation
-q5lxb5k-1jy1z36,Mathematics,Euclidean geometry and construction,M11-O01.1,authored,126°,efe6d7dc9e385995b88b15afc2eb5f759428173e75b17141219bb46053f52314,application
+q5lxb5k-1jy1z36,Mathematics,Euclidean geometry and construction,M11-O01.1,desk,126°,efe6d7dc9e385995b88b15afc2eb5f759428173e75b17141219bb46053f52314,application
 q1nuvtty-knfcoi,Mathematics,Euclidean geometry and construction,M11-O01.2,desk,80°,550ea3a9ae8be12dc4db2935bd6f246258c1b9833fe6eb3ca3bcbfe8accb2264,application
 qfm1qap-rvg7q1,Mathematics,Euclidean geometry and construction,M11-O03.3,desk,12 cm,883a3617598f5c3bda4f9362ab645236901ba361e9e7d7cf328ff0b8123fab65,application
 qqy5xm6-2v8oaw,Mathematics,Euclidean geometry and construction,M11-O03.3,desk,60°,7f88c1442097c7a5f4c4d508b84790a4c8036bc62115bd18e0e8517ddad259f9,application
 qd185no-10azwxs,Mathematics,Euclidean geometry and construction,M11-O03.4,desk,52°,3a7f0f6195dd01f718197189133e2440aa54d71d9961cca8f8c0821d4c11573f,application
-q12yxidk-3t7vje,Mathematics,Euclidean geometry and construction,M11-O04.2,authored,15°,cdd76d01e2af21f2c2ddf90af530d8840d4db44cc57d4fa24f256faf2bc93755,application
-q1rewm4f-1mwkgpt,Mathematics,Euclidean geometry and construction,M11-O04.2,authored,Construct a perpendicular at A and bisect the right angle.,8f9cf57dba22f37de44b8633ea9e8415c83a01c0ffdc32acf9c890147e06b84b,application
+q12yxidk-3t7vje,Mathematics,Euclidean geometry and construction,M11-O04.2,desk,15°,cdd76d01e2af21f2c2ddf90af530d8840d4db44cc57d4fa24f256faf2bc93755,application
+q1rewm4f-1mwkgpt,Mathematics,Euclidean geometry and construction,M11-O04.2,desk,Construct a perpendicular at A and bisect the right angle.,84834e57e65ef9db423e630cdde744bebb3ef082e13f00f321bbd7c5617f452e,application
 q708dmy-l5l386,Mathematics,Mensuration,M12-O02.1,desk,88/7 cm,0ff1c7dc3d1c98cc1ea46fda84ece1ca1605637703d50de369711d8dd499c10b,foundation
 q49qg1w-149c876,Mathematics,Mensuration,M12-O03.2,desk,550 cm²,cef6d7939fe8380e479ba7c7b884106920a77a4863f5f81e22e9fc5e2a66b559,foundation
 qfblngf-17hzuxp,Mathematics,Mensuration,M12-O03.2,desk,"1,540 cm³",15faea69577d8bc3ff16485f16f64ce54536c24640fe6da5f5a24e57b7116d2c,foundation
@@ -4548,16 +4548,16 @@ qqtmqke-96yck,Mathematics,Mensuration,M12-O04.2,desk,(1600π/3) km,571d457dea08f
 qg74g8-1ffgvv0,Mathematics,Mensuration,M12-O04.1,desk,The equator,37518c6a95a8ba2b055c38b70d5da92e05ab8b6d15bffdc0340cc4130ae3be2d,foundation
 q14hrnhf-mj0fjt,Mathematics,Mensuration,M12-O01.2,desk,26+3π m,da007dfe2ad6c1a3a80029dd030ad485409c68651b3cf66d96b1052122f752a6,application
 qoh9cf4-we4vju,Mathematics,Mensuration,M12-O01.2,desk,(64−4π) m²,a7a33a0c94cc181b74e3f35bf63c31c762971eb98e6a916512e3a867aaec97f2,application
-qykwesb-b25njz,Mathematics,Mensuration,M12-O02.2,authored,(12+4π) cm,8b121ab13140d75ed543a223d756320e13af2b047ab31dbce94eac633364dda9,application
+qykwesb-b25njz,Mathematics,Mensuration,M12-O02.2,desk,(12+4π) cm,8b121ab13140d75ed543a223d756320e13af2b047ab31dbce94eac633364dda9,application
 q1yvkegw-1ehyllm,Mathematics,Mensuration,M12-O02.3,desk,(9π−18) cm²,e5e42049f3cf8498e38e7c8a3e5dae1ac1fc96f41f60229171c1bd915b066589,application
 q1hp4id7-1qj6wz,Mathematics,Mensuration,M12-O02.3,desk,24 cm,9c1d8fcd808762e7b8eb254406c2ba172d2f99b2c00f98793c54c862acf013d4,application
 q1gtcoyk-ooqek8,Mathematics,Mensuration,M12-O02.3,desk,(9+3π) cm,9d60475eee702637856479b586b0cd217d512c926431954a38902d151145e967,application
-qtvhdwx-1phq009,Mathematics,Mensuration,M12-O03.1,authored,132 cm²,48d8e1200764533989edb50126a988a588afe5ed8d8388847ca1d5de4d31bb74,application
-q1al7ut-1ce8uu5,Mathematics,Mensuration,M12-O03.1,authored,40 cm,50c7123e7db5dca5ca83c1b230bfde49b80ddd99bd868105b866e21d61afb89d,application
-q136szqz-18gviql,Mathematics,Mensuration,M12-O03.3,authored,144 cm²,998483b6c61c10f0b5aba3b24bf91ea78477ca42bb15c887d296230e8a4b880c,application
-qurayw7-13nfwdv,Mathematics,Mensuration,M12-O03.2,authored,3 to 2,e9d0a1b72050387a077d7b60c8c549853e40cb224e7247f5f7309833bf34b64c,application
-q1ckimz9-cd0ulp,Mathematics,Mensuration,M12-O03.4,authored,30π cm³,085048b6686d61b367bb16d546499a48e4c9ea6b87215d4d40ee37fe20f6a21d,application
-qkbdwff-z0mi61,Mathematics,Mensuration,M12-O04.2,authored,1050π km,7ff4198c9e0693fd7478ae25ac87b842d25fbe9fcbe2ac6194884e385ac64231,application
+qtvhdwx-1phq009,Mathematics,Mensuration,M12-O03.1,desk,132 cm²,48d8e1200764533989edb50126a988a588afe5ed8d8388847ca1d5de4d31bb74,application
+q1al7ut-1ce8uu5,Mathematics,Mensuration,M12-O03.1,desk,40 cm,50c7123e7db5dca5ca83c1b230bfde49b80ddd99bd868105b866e21d61afb89d,application
+q136szqz-18gviql,Mathematics,Mensuration,M12-O03.3,desk,144 cm²,998483b6c61c10f0b5aba3b24bf91ea78477ca42bb15c887d296230e8a4b880c,application
+qurayw7-13nfwdv,Mathematics,Mensuration,M12-O03.2,desk,3 to 2,e9d0a1b72050387a077d7b60c8c549853e40cb224e7247f5f7309833bf34b64c,application
+q1ckimz9-cd0ulp,Mathematics,Mensuration,M12-O03.4,desk,30π cm³,085048b6686d61b367bb16d546499a48e4c9ea6b87215d4d40ee37fe20f6a21d,application
+qkbdwff-z0mi61,Mathematics,Mensuration,M12-O04.2,desk,1050π km,7ff4198c9e0693fd7478ae25ac87b842d25fbe9fcbe2ac6194884e385ac64231,application
 qcj8a7a-1a41mdi,Physics,Equilibrium of forces,P06-O07.1,desk,95 cm,c883564708c71bca7508312588963211118d7284818e341e22e527f37046cc51,foundation
 q1i49vvm-wt71cw,Physics,Equilibrium of forces,P06-O03.1,desk,three,4f8816a0c99a1f78896c7ec7b330cd87248587ebbf5a0d94b7993b019f99f2ad,foundation
 q1h5p5ph-vc1mk1,Physics,Equilibrium of forces,P06-O05.2,desk,5 N m,3c40179ad7342478ba7bb9f5b6a685325b40fbe8134e889fb0604d20c4027283,foundation

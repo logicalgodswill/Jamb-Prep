@@ -347,3 +347,137 @@ qd0uy6z-1kgyvt,P29-O06.1,B,Cyan reflects green and blue but absorbs the only inc
 qfqiwnp-1qlgktp,P29-O02.2,A,A narrower entrance image reduces overlap between adjacent dispersed wavelengths.
 qnmvcdw-8ucaw2,P29-O02.1,D,One internal reflection gives the primary order. Two give the reversed secondary sequence.
 q1s1spww-75vjfs,P29-O07.2,C,Time-varying antenna current radiates and a receiving conductor develops an alternating signal.
+q15qu7pc-13ef05w,M13-O01.1,D,Origin lies below y=2. The lower parallel is y=2−3.
+q1fny8zu-1arxo1a,M13-O01.3,B,"Require x<0, y>0 and |x|=|y|, fixing the signed pair."
+q1iocwj4-1pvt4xq,M13-O01.7,A,Strict inner and inclusive outer radii describe an annulus containing only its outer edge.
+qfj7zuq-wj6scc,M19-O02.4,B,"Areas are 40,60,80 and 80/180=4/9."
+q1t6frwr-kfo3lr,M19-O02.1,A,"The gain 10 is one fifth of 50, regardless of truncated axis."
+q1n426ez-rdwadb,M19-O02.2,D,Initially 90 were one third of 270. Now 60 of 240 span a right angle.
+qxmnpfz-1yfxwhh,M20-O01.3,C,Both repeated values have frequency two and no other ties.
+q13e514t-rkm9mf,M20-O02.2,A,Quartile ranks 30 and 90 locate scores 12 and 26. Their difference is 14.
+qvc0kcz-k84zd1,M20-O01.5,D,Midpoint mass estimate totals 3×3+5×6=39 across eight bags.
+q128rlh3-19hd0p3,M21-O01.7,B,"Values 1,3,3,5 average 3 and absolute deviations total four across four observations."
+q1pxz8j7-zak0w9,M21-O01.8,A,"Squared deviations 4,0,0,4 total eight. Divide by population size four."
+qkvny1y-efgqk4,M21-O01.9,D,The root mean squared displacement is √(8/4).
+qw3ggls-190sejo,M21-O01.5,C,"Shift does not affect variance and the scale factor is squared, giving 9×16."
+q1fwxv0z-13k1k5h,M06-O01.5,C,Each kilometre adds 750/5=150. An extra 450 after nine kilometres buys three more.
+q1a1v0j-wqfc5p,M06-O01.3,B,From 60 pump-hours remove 24. Four pumps require nine more hours after the first four.
+q1efsdvm-5hdalc,M06-O02.2,D,The length multiplier is √0.64=0.8. Loss is one fifth.
+q12s6f5j-1ji7vsp,M06-O01.1,C,Both successive gradients equal 3 and intercept is 7−6=1.
+q854t5j-1ncmcyl,M08-O01.4,B,Two term intervals imply r²=54/6. Either sign works with the corresponding first term.
+q18erdca-w2i9sg,M08-O02.1,A,"Ten rows average (18+45)/2=31.5, giving 315. Positive row sizes ensure uniqueness."
+q18lgut5-1l2pmcj,M08-O02.2,D,Losses form 10000+8000+6400=24400 as the balance shrinks.
+qedw298-1k26arq,M08-O03.1,B,After the first descent add twice the geometric sum 6/(1−0.5).
+q6kfodx-g9o53x,M09-O01.2,C,The product is even and subtracting two preserves parity. Inputs 2 and 4 defeat both halving rules.
+q1nr1zeq-1m1gvyk,M09-O01.4,B,Left nesting gives 2×4+3. Right nesting gives 2+7.
+q9r8p37-5ln8dv,M09-O01.5,A,"Expanding cancels ab+ac on both sides, leaving a=1."
+qx2w7o2-1xxfqk,M09-O02.1,D,Subtracting zero preserves a while zero minus a usually negates it.
+q15g7vit-q4nib5,M09-O02.2,C,Only ±1 are units among integers and only −1 is offered.
+qctz2en-hjj01p,M10-O01.2,B,Twice negative one minus four is negative six.
+qe4f9y-1v3l274,M10-O01.3,A,Row dot products give 40+30+150 and 20+120 in order.
+q5jpql2-1mkj98c,M10-O03.1,C,The adjugate swaps the diagonal and negates the upper off-diagonal. Divide by determinant six.
+qf6k4c6-dy0q3w,M04-O04.3,B,Four per pair belong only to that pair. Remove 24 double memberships and six triple memberships from 54.
+qebw8kj-c3wcz9,M17-O01.4,D,The slope 3x² vanishes without changing sign. The curve crosses its horizontal tangent.
+qq3cflp-senvnl,M17-O01.5,C,Area x(48−2x) peaks at x=12 giving a 12 by 24 rectangle.
+qn7r008-1q1yoby,M17-O01.2,B,Differentiate the square to get 2×15×0.2=6 square centimetres per minute.
+q12s173q-1k2hy2y,M17-O01.1,A,Derivative 2t−8 gives −2 and magnitude gives 2.
+q73kt3u-29otd0,M22-O01.1,C,Ending zero allows 3×2 arrangements. Ending two allows 2×2 since zero cannot lead.
+q17xmtmb-raqbp5,M22-O01.2,B,Five captains each allow six unordered pairs of teammates.
+qiuc8y8-13a0mum,M22-O01.5,A,Fix Ada to remove rotations and Bisi opposite. Swap the remaining pair in two ways.
+qy5fzkk-17cmoh6,M22-O01.4,D,"Arrange MM,A,A in 3!/2! orders."
+qtfi2s5-4g8di1,M23-O01.1,C,Pool successes and trials as 30/100 rather than averaging unequal sample proportions.
+qxan6km-e366lg,M23-O01.3,B,Union size is 24+18−9=33. Seven of forty remain.
+q86ili5-qvwcn5,M23-O01.4,A,"Independence requires product equal to intersection, impossible for disjoint events of positive probability."
+q1syf4wk-dv8yd2,M23-O01.5,D,Six mixed pairs out of ten unordered pairs gives three fifths.
+q1b8ri86-ep3282,M16-O01.2,C,"Conjugate multiplication leaves reciprocal of √(9+h)+3, approaching one sixth."
+qdc0egw-1wo6uu4,M16-O02.4,B,Derivative 2sec²x+sin x becomes 4+√2/2.
+qy07mql-cw6ker,M16-O02.3,A,"Equate 2x−4 to two, giving contact at (3,−3) and intercept −9."
+q1d0dfqs-lohgxc,M18-O02.1,C,"Evaluate −cos x from zero to π, obtaining 1−(−1)."
+q1gdd2v3-1jdcv4p,M18-O01.2,B,"Chain rule multiplies the sine coefficient by three, requiring two."
+q1etycnu-5oua4q,M18-O01.4,A,Integrating gives 2x²−x+C and 7=8−2+C.
+qp6o4rd-7yzeg9,M07-O01.3,C,A real square cannot be negative. Only its zero satisfies the bound.
+qgev0v0-1nlnwd8,M07-O02.2,B,"Only (2,2) satisfies x≤y<4. The dashed edge excludes (4,4)."
+q10l3fe2-1c0ckyo,M07-O01.2,A,Remaining fare budget 1250 buys fifteen whole fares with 50 left.
+q1c9px57-14689vp,M02-O01.1,A,Difference 5/12 multiplied by 8/5 reduces to two thirds.
+q1p5nq17-1vdugxr,M02-O02.1,D,4.056 rounds up to 4.1 at two significant figures and the exponent stays −3.
+qkpzt5w-1265she,M02-O03.3,C,One unit is 1500. Add one fifth of 10500 to the initial 3000.
+qmikklq-1ik6atg,M02-O04.2,B,Cash dividend is 0.60 divided by cost 8 for a 7.5 percent return.
+qyida4p-1mxuvx5,M02-O04.1,A,"The tax is 5/105 of the inclusive price, giving 1200."
+qxq7wl9-1arw9d,M03-O01.1,A,"Fourth root gives 2a², then reciprocal cube gives 1/(8a⁶)."
+qylwguo-tls29a,M03-O04.1,D,The product equation factors as (x−3)(x+2)=0. Both arguments require x>2.
+q1yxcms1-a757c3,M03-O04.2,C,The threshold lies between 3³=27 and 3⁴=81.
+qhmaefm-10hmvdo,M03-O05.2,B,Multiply by the conjugate. The denominator 9−2 cancels seven.
+q1m72h6t-9yx1m5,M05-O03.1,D,"Subtract coefficients in descending order giving 1,4,−5."
+q1m169wt-1kt233z,M05-O01.1,C,"Rearrangement gives (y−2)x=y+3, inconsistent at y=2."
+q6lhv3a-139osbg,M14-O01.2,C,"The abscissa is constant and vertical change nonzero, so slope requires division by zero."
+q1aocwaa-9qpaug,M14-O03.2,B,Perpendicular to a vertical line means horizontal through the given ordinate.
+qcxegvt-1oazbab,M14-O04.4,A,"Rise three over run six gives slope one half, intercept two."
+qcqmjmp-o93c5n,M14-O02.1,D,"The grid displacement is a 6,8,10 triangle. Ten intervals give 2500 metres."
+q18hru8b-gcsynp,M14-O03.1,C,Doubling the normal vector requires k=6. Nine differs from twice six so lines remain distinct.
+qp4ti7p-sqrycv,M15-O01.2,B,Coterminal angles 150° and 60° each contribute one half.
+qs5qk1v-1ugkwrz,M15-O01.2,A,The angle is coterminal with 90° where cosine vanishes.
+q1o0jds0-oxbnds,M15-O04.1,A,Southwest is 45° clockwise beyond due south.
+q5lxb5k-1jy1z36,M11-O01.1,D,Equality gives 2x=28. The 54° angle has supplement 126°.
+q12yxidk-3t7vje,M11-O04.2,C,Two successive halvings take 60° through 30° to 15°.
+q1rewm4f-1mwkgpt,M11-O04.2,B,A perpendicular provides 90° which bisects to 45°. The gap construction gives 75° from AB.
+qykwesb-b25njz,M12-O02.2,C,Two radii plus one third of circumference give 12+4π.
+qtvhdwx-1phq009,M12-O03.1,C,Triangle perimeter 12 gives lateral area 120. End faces add 12.
+q1al7ut-1ce8uu5,M12-O03.1,B,Conserved volume 1200 over cross section 30 gives length 40.
+q136szqz-18gviql,M12-O03.3,A,Slant height √(3²+4²)=5. Four triangles total 80 plus 64 base.
+qurayw7-13nfwdv,M12-O03.2,D,"Total cylinder area is 54π and sphere area 36π, reducing to 3:2."
+q1ckimz9-cd0ulp,M12-O03.4,C,Cone contributes 12π and half sphere contributes 18π.
+qkbdwff-z0mi61,M12-O04.2,B,"The date-line route spans 30°, one twelfth of 12600π."
+q69tgns-1wdmumu,E01-O01.7,A,The final distinction between demand and borrowing explains why timetable evidence changes the initial interpretation.
+q1quwejb-1hl2517,E01-O04.1,D,Matching weekdays controls recurring schedules rather than ensuring attendance or random assignment.
+q8uhv8w-1hff4m,E01-O03.3,C,The before clause locates examination of the register relative to ordering books.
+qqniz7u-bxivke,E01-O04.3,B,The librarian welcomes better figures but recognises an alternative explanation and seeks replication.
+qjvstk6-7gewfu,E01-O02.2,A,Revision guides and imminent exams suggest temporary demand unrelated to opening hours.
+q1rkowr8-it0x8g,E02-O04.11,C,"A comma plus coordinating so links two independent clauses, unlike the bare comma."
+q1tvsm3l-1ui63ff,E02-O04.11,B,Regular plural pupils takes an apostrophe after the final s to mark possession.
+q1pefdvj-175mkyx,E03-O02.1,D,"The voiced counterpart of alveolar /s/ is /z/, heard finally in rise."
+q8e4gh5-iwwg3j,E03-O02.1,C,Lower lip contacts upper teeth with continuous turbulent airflow and voicing for /v/.
+qo0jxmq-1cdb304,E03-O02.2,B,Splash begins /spl/. The digraphs in chair and ship each represent one consonant.
+qvrh9aq-sbu3ig,E03-O02.2,A,Jump ends /mp/ and the past ending after voiceless /p/ adds /t/.
+qzwp889-15mxz3l,E03-O02.2,D,In /teksts/ the consonants after the vowel are /k s t s/.
+q128kgtw-rxaoxo,E03-O01.1,C,Fill uses KIT and feel uses FLEECE. Seat and sit reverse the order.
+q11ns73r-1x7rdxd,E03-O01.2,B,The GOAT diphthong moves between two qualities within one nucleus.
+q1dk6xyn-12uv7k7,E03-O03.4,A,"Standard stresses are PHOtograph, phoTOGraphy and photoGRAPHic."
+q13yzky7-14xkmsx,E03-O03.6,D,Nasal place shifts towards the bilabial onset of boys without losing the segment.
+q17b1z0k-19rol9k,E03-O03.1,C,Nation shares /eɪʃən/ from the stressed vowel. Motion has a different glide.
+q1x8v1z0-nqrkks,E03-O03.2,B,Wait is the verb for remaining until the check and weight is the noun after by.
+q99pg63-kvdd8b,E03-O03.5,A,Destination is the focus. Kaduna supplies the competing location while leaving the action fixed.
+q1l0pjt8-ivx9iu,E03-O03.5,D,"The possessive contrasts ownership rather than item, time or kind of transfer."
+q1bjyu0l-1br9eid,E02-O02.1,A,The Friday deadline selects deferral rather than booking a resource.
+qqu06bv-uk2r1f,E02-O02.1,D,Credibility is believability rather than amount of detail or popularity.
+qciqis8-18s61t8,E02-O02.1,C,The warning restricts the scope of the conclusion without refuting it.
+q1sgm87d-v0nu17,E02-O02.2,B,The relevant scale is severity. Minor would preserve the original meaning.
+q1xpynxg-1eaudrc,E02-O02.2,A,Conditional temporary acceptance contrasts most closely here with lasting acceptance.
+qkdacy6-3s7v6s,E02-O02.2,D,Interest reverses lack of concern whereas silence is compatible with either attitude.
+q445zu5-198omgt,E02-O04.8,A,The only one selects a single person. A singular perfect auxiliary agrees with this head.
+q1oragz-l4th4b,E02-O04.8,D,The construction more than one plus singular count noun conventionally takes singular agreement.
+q1nnhqyu-bgzbvy,E02-O04.8,C,Results is the plural head. The parenthetical addition does not control agreement.
+q16iolox-4xxxxz,E02-O04.8,B,Coordination with and gives a plural subject rather than an accompaniment phrase.
+qvx0df7-1kuhwat,E02-O05.1,B,Negating the universal entails a counterexample but no definite count.
+q1c1iuye-1iln6cc,E02-O05.1,A,Only after orders the check strictly before approval.
+q6abxtq-1dxxsb0,E02-O05.2,D,A counterfactual past perfect after if only expresses regret over an unrealised past action.
+q1lzmced-b8rn7h,E02-O05.2,C,Not excluding the possibility does not assert that the event is certain.
+q1w8wm8s-108ltso,E02-O04.2,B,Chair predicates a role of the direct object Kemi rather than of the committee.
+q4f8xyy-13jyeui,E02-O04.1,A,The infinitive supplies the reason for returning. To the office instead expresses destination.
+q1h2jv5t-lveslz,E02-O04.4,B,The bare imperative addresses an implicit second person and directs action.
+q1f9vhvg-1b0ogx2,E02-O04.6,A,The progressive describes an ongoing event without specifying either boundary.
+qp8ez4c-dujnxi,E02-O01.1,D,A limb breaking in wind supplies a physical tree context rather than organisational division.
+q1lx94a4-di5lqu,E02-O01.3,C,The expression introduces the cause of dismissal rather than a concession or precaution.
+q19x527k-19dniii,E02-O01.3,B,Approval is a necessary condition and remains unresolved.
+qnk6yg6-mm6jry,E02-O01.3,A,The phrase expresses compliance with a governing rule.
+q1uxk1z7-6qw7z3,E02-O04.3,D,"A finite subject and predicate follow before, introducing a subordinate time clause."
+qk93gh6-8trrs4,E02-O04.10,C,Few has negative orientation so the tag is positive and retains plural past be.
+q116xgbn-fykcnf,E02-O04.9,B,That substitutes for rent so the two sides compare the same kind of quantity.
+q1kymkea-qnr8y0,E01-O01.2,A,Past perfect places sealing before the bell and only after places transfer later.
+qd1mrog-tqvrcm,E01-O01.3,D,Both interventions are linked explicitly to moisture retention.
+q13wddus-1ma7z1e,E01-O01.6,C,Sentence two states the overall change. The old queue and later examples illustrate it.
+qdfr65r-zyxhrn,E01-O01.7,B,The synthesis preserves both outcomes without assigning sole causation or universal effects.
+qbj6hsm-1klvfm8,E01-O02.4,D,A full reservoir raises the expectation of supply. The failure requires a concessive transition.
+qlosng5-yoynvr,E01-O03.1,C,Remarkably grades how low the flight was. Low itself modifies the verb.
+qc2yhiu-q54gcc,E01-O03.2,B,The postmodifier restricts the noun nurse rather than timing the action.
+qzp7pjt-avvwhn,E01-O03.3,A,The entire opening constituent can be replaced by something before the main verb.
+q117lssi-n86kwy,E01-O03.5,C,Refusal to withdraw disambiguates the idiom as persistence rather than literal weapons.

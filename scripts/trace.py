@@ -305,3 +305,17 @@ print('Objective representation',collections.Counter(r[6] for r in depth))
 assert extended.keys() <= checked
 assert len(breakdown)>=974 and all(row[3] for row in breakdown)
 assert len(depth)>=594 and all(row[4] and row[6]=='all' for row in depth)
+
+# Triage counts distinct wording after masking numbers. It cannot establish
+# conceptual independence, reading difficulty or real candidate performance.
+def stem_family(i):
+    return re.sub(r'\d+(?:[.,]\d+)*', '#', pool[i]['q'].casefold()).strip()
+
+variety=[]
+for row in breakdown:
+    ids=row[5].split()
+    families={stem_family(i) for i in ids}
+    priority='single item' if len(ids)==1 else 'one wording pattern' if len(families)==1 else 'inspect applications'
+    variety.append([row[0],row[2],len(ids),len(families),priority])
+write('assessment-depth.csv','Skill|Description|Reviewed IDs|Number-masked stems|Review priority',variety)
+print('Depth triage',collections.Counter(r[-1] for r in variety))

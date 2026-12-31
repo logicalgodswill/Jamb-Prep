@@ -1,6 +1,14 @@
 # JAMB Prep development progress
 
 
+### Local review queue closed against supplied curriculum
+
+Hosted 53012640281 passed for 604411c. Completed separate solutions for 80 Mathematics and 54 English items. The last five grouped questions bring the reviewed reading pool to 14 complete blocks (85 items). Changed five position-dependent explanations and disambiguated the relative clause in the Efe question, retaining all answer IDs. This batch adds no new questions. Full local regression passed including 604411c recovery, interrupted updates, 2,000 seeded papers, 18 assets, storage, swipe, trace, integrity and identity checks.
+
+The current verification.csv supersedes authoring-stage ledgers for review status. Of 7,152 identities, 4,506 have calculation evidence and 2,646 have desk evidence. Zero provisional identities remain in this local process. All 482 second-pass selections were derived from stems and choices before comparing stored answers in this pass. Earlier work may have exposed some records. This is internal review, not independent human certification. The Selection letters in second-pass.csv refer to examSlots order and the joined fingerprints guard against edits. The reviewed pool has 7,054 slots across 974 skills and 594 objective rows.
+
+Assessment-depth.csv flags 288 single-item skills (156 Physics, 98 Chemistry, 33 Maths, one English) and 23 further skills with one number-masked stem pattern. The other 663 require conceptual inspection too. Identical stems can have distinct choices. Counts do not prove cognitive variety. Next prioritise existing alternate applications for single-item Physics and Chemistry skills before targeted additions. Retain external moderation, official UTME 2027 confirmation and physical itel A06 checks as release gates. The official JAMB and IBASS sites returned proxy HTTP 403 on both access attempts. No year endorsement inferred.
+
 ### Remaining Physics and Chemistry records
 
 Hosted 53012308533 passed for 09d6720. Second-pass solutions matched the keys of all 139 remaining science records (68 Physics and 71 Chemistry). Reviewed slots 6,920. The 134 provisional identities are 80 Mathematics and 54 English. Local 2,000-paper regression, offline resume, 09d6720 upgrade and source checks passed. Next check quantitative methods and English usage independently. The absence of science items from this queue does not certify external academic accuracy.

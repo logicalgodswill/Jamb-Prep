@@ -119,7 +119,7 @@ def validate(data, pool, read, digest):
             continue
         if i in second:
             entry=second[i]
-            assert pos is not None and pos>=6436 and r["Method"]=="desk",i
+            assert pos is not None and pos>=6425 and r["Method"]=="desk",i
             assert entry["Skill"]==r["Skill"] and entry["Selection"]=="ABCD"[q["a"]],i
             assert entry["Reasoning"].strip() and len(set(q["o"]))==4,i
             continue

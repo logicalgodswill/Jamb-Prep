@@ -162,7 +162,7 @@ def check_bank(page):
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
       check([...reviewedSlots].every(i=>!retiredSlots.has(i)&&![4762,6073,6077].includes(i)),'ineligible reviewed slot');
-      check(readingBlocks.length===13 && readingBlocks.flat().length===80,'complete reviewed blocks');
+      check(readingBlocks.length===14 && readingBlocks.flat().length===85,'complete reviewed blocks');
       document.getElementById('extendedReading').click();
       const longSet=extendedRound();
       check(longSet.length===20 && new Set(longSet.map(q=>q.p)).size===3,'three reading texts');
