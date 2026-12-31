@@ -85,6 +85,7 @@ calculators={name:method for method,names in (
 
 def validate(data, pool, read, digest):
     from application_evidence import SOLUTIONS, CROSS_CHECKS, verify, check_mutations
+    from depth_checks import FIRST, TESTS, verify_depth
     rows=read('topic-review.csv')
     reviews={r['ID']:r for r in rows}
     assert len(rows)==len(reviews)
@@ -117,6 +118,11 @@ def validate(data, pool, read, digest):
         assert q['topic']==r['Topic'] and q['subject']==r['Subject']
         assert r['Skill'] in skills and q['o'][q['a']]==r['Expected'],i
         pos=positions.get(i)
+        if pos is not None and FIRST<=pos<FIRST+len(TESTS):
+            assert r['Skill']==q['skill'] and r['Method']=='calculated'
+            assert r['Expected']==verify_depth(pos,q)
+            assert verify_depth(pos,dict(q,o=q['o'][::-1],a=3-q['a']))==r['Expected']
+            continue
         if pos in SOLUTIONS or pos==6435:
             assert r['Method']=='calculated' and r['Expected']==verify(pos,q)
             check_mutations(pos,q)
@@ -147,6 +153,8 @@ def validate(data, pool, read, digest):
                 if q['id'] in reviews:
                     r=reviews[q['id']]
                     assert r['Skill']==skill and r['Method']!='authored'
+    assert len(slots)>=FIRST+len(TESTS)
+    assert all(q["id"] in reviewed and q["id"] in reviews for q in slots[FIRST:FIRST+len(TESTS)])
     assert all(slots[pos]['id'] in reviewed for pos in applied)
     assert second.keys()<=reviewed|{slots[i]["id"] for i in data["checkedIndices"]}
     return reviews,accepted,reviewed

@@ -1,6 +1,12 @@
 # JAMB Prep development progress
 
 
+## Phase 4 • quantitative transfer
+
+Baseline 4b2a7ad matched GitHub. Added 50 practice and mock applications across 49 skills previously represented once (23 Physics, 15 Chemistry, 12 Mathematics). All four options are checked by substitution or independent numerical constraints in depth_checks.py, with stored fingerprints and reversed-order checks. This is mathematical evidence, not outside moderation. The first 7,072 slot identities and choices are frozen in regression.py. No new network dependency.
+
+Local browser regression, 2,000 seeded papers, 18 cached assets, identities, integrity, trace and upgrade from 4b2a7ad passed. 7,202 distinct identities, 7,104 reviewed slots, 974 skills, 594 objective rows, zero provisional items. Depth triage now 239 single, 23 single-pattern and 712 multiple-pattern skills. The separately seeded reviewed sample in scripts/cbt_depth.py found the literal tree-branch question in every paper due to mandatory selection of the only eligible member of its family. Next fix that exposure and measure passage-level repetition separately. Difficulty tags describe expected task type, not observed candidate performance.
+
 ### Motion and bonding depth follow-up
 
 Hosted 53013221099 passed for 180d4d4. Other centripetal magnitude drills and single-ion exercises do not assess frame choice or charge-to-formula reasoning, so no additional skills were credited. Added a turntable slip threshold example and an electron-transfer model with inline accessible diagrams for P04-O19.2 and C04-O14.1. No new assessment claims. Offline mobile regression checks both graphics and label fit. Local source, trace, integrity, identity, two sets of 1,000 papers, storage, offline and 180d4d4 upgrade checks passed.

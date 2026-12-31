@@ -116,9 +116,11 @@ assert {i:digest(pool[i]) for i in loci}==json.loads((base/'M13-review.json').re
 assert set(loci.values())=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('M13')}
 write('M13-evidence.csv','ID|Subskill|Expected choice|Key|Explanation|Options|Difficulty estimate',lrows)
 from force import force_review
+from depth_checks import FIRST as PHASE4_START
 force={}
 frows=[]
 for pos,q in enumerate(d['examSlots']):
+    if pos>=PHASE4_START:continue  # Phase 4 has independent candidate constraints.
     if q['topic']!='Force on a current-carrying conductor':continue
     skill,status=force_review(pos,q)
     force[q['id']]=skill,status
