@@ -1,0 +1,483 @@
+ID,Skill,Selection,Reasoning
+qcodc50-7vbd1a,C04-O01.1,C,He is monatomic and neutral. O₂ is a bonded pair. NH₄⁺ contains five atoms and net charge +1.
+q3obja3-1uv7bc7,C04-O05.1,A,Equal nuclear charge with different neutron counts distinguishes the two stable chlorine nuclides. Ionisation alone cannot change mass number.
+q1h8c6ze-1solcxq,C04-O14.1,D,Loss of two outer electrons requires two one-electron acceptors. Charge neutrality gives a 1:2 ionic solid.
+qubkzk9-denxnh,C04-O18.1,C,Neutron absorption creates unstable nuclei. Persistent emission after removing the source rules out scattering.
+q1sel55a-m984am,P04-O01.1,A,The axle advances while a marked radius changes orientation. Neither spinning in place nor oscillation fits.
+q7mczbn-9evxv,P04-O03.1,C,Constant velocity implies zero acceleration in an inertial laboratory. Opposing nonzero forces may balance.
+qamflfp-c743x7,P04-O04.1,B,A flexible line transmits tension only. The supporting surface exerts a compressive normal force.
+q16p4wkw-px5sdg,P04-O09.1,B,The final segment has slope (8−8)/(5−2) = 0 for three seconds.
+qujf91i-10z6un0,P04-O11.1,D,The nonzero root of y=t(q−gt/2) gives 2q/g. At half this time y=q²/(2g). Horizontal speed p times flight time gives range.
+q1oya5y0-1rcfh0e,P04-O15.1,B,The water receives the backward impulse. The simultaneous equal forward impulse belongs on the swimmer diagram.
+q1briujy-181sev8,P04-O16.1,A,"For fixed force, acceleration decreases with inertial mass. Weight acts vertically."
+qrsyxgn-xeb63r,P04-O19.2,B,Removing tension removes horizontal acceleration without an impulse. The instantaneous velocity is tangent.
+qk3rn7m-lf1w3a,P04-O23.1,D,Each system has a continuing periodic drive. A single initial disturbance gives free motion.
+q1bb330v-7oa01l,C06-O02.1,B,Gas solubility generally falls with warming. Photosynthesis consumes dissolved carbon dioxide even while plants respire.
+q1qm4c89-n4kard,C06-O03.1,A,Hardness cations form insoluble fatty acid salts so more soap is consumed before foam persists.
+q104wsi5-1wbernd,P09-O05.1,C,At fixed buoyancy terminal drag must match effective weight. Lower viscosity requires greater settling speed.
+qm116uv-1q1q5at,P03-O01.1,A,Speed fixes only magnitude. Turning rotates the velocity vector.
+q1hbnml9-gjnxfr,C03-O01.1,D,Small gaps limit compression while molecular rearrangement permits shear flow.
+q1ib49kh-7jbs6n,C03-O05.1,A,Boyle gives P=nRT(1/V). PV against volume is horizontal at nonzero nRT.
+q1m9p4uf-1qb4fxn,C03-O05.1,D,Rise in volume per kelvin equals V/T because the intercept is zero.
+q1pe0vzw-11d7tqc,C02-O02.1,A,"Both metal to oxygen mass ratios equal four for a single compound, showing constant composition."
+q2dny30-jqd9jk,C02-O02.3,D,Compare the masses combining separately with unit hydrogen to the direct carbon to oxygen ratio 3/8.
+q1hj5vba-qzudma,P05-O01.1,B,The shell theorem reduces each sphere to its central mass. Force is symmetric in the masses and inverse square.
+q1vcd1p8-1lznn6a,P05-O02.2,A,Common gravitational acceleration eliminates the need for a normal reaction. Gravity supplies the centripetal acceleration.
+qcygggb-kvgwsj,P05-O05.1,B,Greater equatorial radius weakens attraction and part of gravity provides centripetal acceleration.
+qvd0wum-1p38fk6,P07-O01.1,B,Equal mgh divided by half the interval doubles the power.
+qc1cf8w-qo2mae,P07-O02.1,A,Motion supplies mv²/2 and deformation supplies kx²/2.
+qbbl2h8-1gp11lc,P07-O04.1,C,Electrochemical reactions drive current through the motor which accelerates air.
+q1984anj-1j72ijj,P08-O01.1,D,Solar radiation and nuclear fuel are natural inputs. The alternatives require prior conversion or charging.
+q1nv7qfi-ceelig,P08-O03.1,C,Solar replaces part of diesel generation and storage shifts daytime supply. More diesel equipment retains fuel dependence.
+qr5615v-183n2ob,P08-O04.1,B,Maintaining vaccine temperature demonstrates an actual health service outcome rather than installed capacity.
+q14shrqg-d2njni,P08-O05.1,A,Infrared active modes allow outgoing thermal radiation to be absorbed and energy radiated in multiple directions.
+q1f17stl-14rxbqb,P08-O06.1,D,Attenuation by the surface film reduces available photosynthetic radiation.
+qyqldkf-icpa8n,P08-O07.1,C,Hydraulic power scales with flow times head. Reservoir inundation and migration barriers need separate assessment.
+qqsrxv-k54b0l,P08-O08.1,B,Elevation provides potential energy and a pressure head even without pump power.
+q1mc6zf8-wlrllu,P08-O09.1,A,Exhaust can enter through openings. A fan or open garage cannot guarantee safe dilution.
+qjo4p8r-bpqlv9,C09-O10.1,A,Only the full 8.2–10 interval lies within the sharp rise.
+q160ag9i-zq4m7a,C09-O11.1,D,Rising pH indicates base addition. A basic equivalence solution is consistent with hydrolysis of a weak acid’s conjugate base.
+q7r3d5h-w8wv6r,C09-O13.1,B,"Carbonate accepts one proton leaving hydroxide and bicarbonate, conserving charge of minus two."
+q1gqnrku-1da5see,P01-O08.1,B,Thermodynamic temperature is fundamental. Energy and charge are derived and weight is force.
+q1w3xa7i-14gteas,P01-O12.1,A,Both ut and at² have dimension L. Velocity and squared velocity cannot be added to a length.
+q1nuth4b-a6pvfv,P02-O01.1,C,Flexible inextensible thread follows the arc without stretching. The chord underestimates the path.
+qnn71rg-kbrvxs,P12-O07.2,D,At shared atmospheric pressure equal density and depth fix pressure. Force still depends on area.
+ql2813n-1up6djz,P13-O03.3,C,For the same displacement change a smaller stem area gives a larger vertical movement.
+q1dxnuki-1adspqe,C18-O04.1,D,Fixed nitrogen in ammonia supplies fertiliser manufacture. Clinker belongs to cement production.
+q1kd0dhg-151xzhy,P11-O01.2,C,Rapid plastic extension at near constant load distinguishes yield from elastic strain and final rupture.
+qfi1ab9-8bs6qj,C17-O27.2,D,Neutralisation converts the sulfonic acid to sodium sulfonate. Hydrogenation supplies no sodium.
+q1phbr90-kf0rzw,C14-O03.3,D,The van ’t Hoff derivative of ln K with respect to T is negative when reaction enthalpy is negative.
+qorzpeh-1wc0aex,C13-O06.1,C,Matching concentration and temperature removes dilution and solar heating as competing causes.
+q18fty9f-1eloinb,C13-O07.1,B,Initial gas production rate is tangent slope. Equal plateaus show equal final yields.
+q8ku01y-1ceeqla,P08-O10.1,D,"The water loses head, drives a shaft and the alternator converts mechanical work to electrical output."
+q16ou1lt-1nogcer,P06-O06.1,D,Equal opposite forces give zero net force but each has the same sense of torque about the hub.
+q1bn7vrb-1jpcmzz,C09-O01.1,C,Water loses one hydrogen ion to ammonia and becomes hydroxide.
+q1iklw55-1u4atr7,C09-O02.2,B,Copper oxide neutralises acid but is insoluble in water. Alkalis are soluble bases.
+q1mfbhdl-1ahum03,P08-O10.2,C,A collector transfers absorbed heat to water. A photovoltaic junction converts light directly into electrical energy.
+q1o1cquf-1lgjorp,C09-O05.2,D,Both basic solids yield zinc chloride and water. Acidified carbonate additionally decomposes to carbon dioxide.
+qcvnsc0-sk3wne,C10-O01.2,C,Cu goes from +2 to zero and gains electrons. Oxygen passes to hydrogen.
+q1jcns90-nhu96a,P16-O03.1,D,Cohesion reduces outward momentum transfer at the walls. Adding the pressure deficit restores ideal pressure.
+qa0qd1c-11j1vag,P16-O03.1,C,The fractional correction b/V decreases at fixed b as the gas expands.
+qed735p-laxr3x,C12-O03.2,B,"Each distinguishable component expands into the combined volume, increasing its multiplicity at constant temperature."
+qdtmqki-5kr832,C12-O05.1,A,ΔH°−TΔS° crosses zero at the positive ratio and decreases as temperature rises.
+qc7gfkk-dcki0w,C11-O01.1,D,Lattice ions carry charge even in solid salt. Melting permits their drift.
+q8r1a7x-wbf53r,C11-O06.1,B,With low chloride activity oxidation of water becomes favoured under the stated electrode assumptions.
+qp4ncel-3lub2t,C11-O08.2,A,The first reaction supplies electrical work. The second consumes it to drive deposition.
+qjlp1vl-1t5uisj,C11-O10.2,D,Water reduction yields hydrogen and hydroxide. Sodium ions crossing the membrane balance the latter.
+q1arlecr-1vulgnn,C11-O11.2,C,Zinc is anodic relative to iron whereas tin favours oxidation of exposed iron.
+q1o5i3k8-iqwcye,C17-O03.1,B,Catenation plus tetravalency permits mixed bond orders and remaining bonds to hydrogen.
+qi7pyoj-1r598np,C17-O06.1,D,The straight chain has more intermolecular contact than branched isomers and stronger dispersion overall.
+q1d24zgj-kradzn,C17-O12.1,D,A mixture contains substances of different vapour pressures. Separation requires no bond cleavage.
+qciop17-13mvzw7,C17-O15.1,B,The alkene π bond is consumed as new backbone bonds form without a condensate.
+qbyl17w-1h1ul2,C17-O16.1,A,Covalent bridges preserve the network as stretched chains recoil instead of slipping irreversibly.
+qs3nf83-15ju505,C17-O17.1,D,Only the first-position alkyne has hydrogen on a triply bonded carbon.
+q1utq323-4t5kxz,C17-O18.1,C,Benzene has a conjugated aromatic sextet. Cyclohexane is a saturated ring.
+q13hdu53-1512ex5,C17-O21.2,A,Water adds across the double bond while preserving both carbons. Dehydration reverses the transformation.
+qyqzvda-1mt9mks,C17-O22.1,D,Compare service per volume and net life-cycle emissions. Renewable feedstock still produces exhaust carbon dioxide.
+q1lc8d2e-ip8hhy,C17-O32.2,D,"Dehydration removes H and O in a two to one ratio, leaving a carbon-rich solid in the simplified model."
+q1rzi71-can4td,C17-O33.1,C,Starch acts as an adhesive and forms a protective film on yarn. Cellulose is itself a polymer.
+q3jd7ve-1ns0osy,C17-O36.1,B,Adding water across each amide linkage releases amino acids. Disrupting hydrogen bonds only alters folding.
+qyc3ysd-69xacn,C17-O40.1,D,Nylon chains contain amide links and can align into strong fibres. Melamine thermosets cannot be repeatedly melted.
+q1b594iw-lt3nz8,C16-O05.1,C,Lower mass per length allows a larger section for the required conductance without excessive support loads.
+qilhdwn-22p8fb,C16-O08.1,D,"Zinc forms a soluble ammine complex. Both hydroxides respond to excess hydroxide, so that test alone cannot discriminate."
+qftpec9-t0y8lz,C16-O09.1,C,"Sodium carbonate functions as a flux in the silica batch, lowering processing temperature."
+qaznw8x-gxh9vr,C16-O13.1,D,Alumina is exceptionally stable. Carbon can remove oxygen from tin dioxide under smelting conditions.
+q1ojpu59-qpvfdj,C16-O14.1,C,The exposed iron becomes the anodic site of the wet galvanic couple with tin.
+q1clpv5m-1potrpu,C16-O16.1,B,Removal of two 4s electrons and then a 3d electron is energetically accessible without nuclear change.
+qkkyk1l-157rfaf,C16-O17.1,A,Four neutral ammines leave copper at +2. The cation retains the metal name.
+q18mv4gz-18objmz,C16-O20.1,D,Cast iron fills complex moulds and tolerates compressive loading despite poor ductility.
+q2ur88t-1d4x03l,C16-O22.1,C,Copper conducts electronically in wires and dissolved copper ions transport charge and supply cathode metal.
+q178izhz-phchhd,C16-O23.1,B,Residual insoluble oxide stays on the filter. Dissolved copper salt passes with the liquid.
+q1gz6kz6-1x1m3n4,C15-O01.2,D,At the same pressure nitrogen has the lower boiling temperature and enriches the vapour.
+qn4xyz2-1xzpd6q,C15-O06.1,C,White AgCl dissolves through diamminesilver formation. AgI resists dilute ammonia.
+q165zacf-1diownd,C15-O06.1,B,Acid decomposes carbonate and sulfite precipitates but leaves barium sulfate.
+q1e5nkpq-aatvdu,C15-O08.1,B,Different molecular structures of one element are allotropes. Changing neutron count gives isotopes.
+q1tv253f-l8o5al,C15-O11.1,D,Orthorhombic sulfur is stable below the transition near 96 °C. Sulfur forms rubber crosslinks.
+qvu8ety-1427eci,C15-O22.1,D,Subtract H₂O from CH₂O₂ to leave one carbon and one oxygen.
+q1kaaxqj-1fuy8sb,C15-O24.1,C,Increasing coalification generally raises fixed carbon from brown coal through bituminous to anthracite.
+qtqke16-59jklw,C15-O26.1,A,Oxygen-limited heating removes volatiles leaving wood charcoal and coal coke. Tars are condensates.
+q12tg9aw-1d2inhw,P10-O01.1,D,"The wheel axle supports one end, the handles receive effort and the payload lies between."
+q1bhgb7q-37qru,P10-O01.1,C,Unrolling one turn gives a ramp rising one pitch over a circumference.
+qtej689-197w8cz,C15-O06.2,A,The alkaline gas identifies ammonium and the brown ring indicates nitrate among these salts.
+qtintlt-1uuffi3,C15-O06.3,D,Carbonate gives insoluble magnesium carbonate immediately. Heating hydrogencarbonate generates carbonate and carbon dioxide.
+q1an7tpa-1t7mg00,C15-O25.1,B,Anthracite has the highest rank among the four coals and the lowest typical volatile fraction. Brown coal is another name for lignite so the old distractor pair was redundant.
+q1j2qiwp-13d50ln,P20-O01.1,D,Oxygen has two atoms of the same element per molecule. Helium is monatomic and sodium chloride forms an ionic lattice.
+q1s7czn0-4yyptk,P20-O02.4,B,The cosine of the obtuse contact angle is negative so capillary height is below the reservoir and the surface bulges upward.
+q17jqm6f-1bsmsyb,P20-O04.5,D,At fixed melting temperature energy changes the arrangement and separation of particles rather than raising thermal speed.
+q1r2k807-1em7xj1,P21-O07.1,D,Expansion after ignition drives the piston outwards. The induction and exhaust strokes exchange gas.
+qslye3z-l63ggt,P21-O07.2,C,Stored oxidiser supports combustion and rearward exhaust carries momentum. A turbojet needs atmospheric intake.
+q1l2fdul-1bu3ab9,P33-O07.1,A,A null detector draws no current from the test cell and thus avoids its internal voltage drop. The driving circuit remains active.
+qafu1k9-1n7284p,P38-O01.2,D,A positive varying current never reverses direction. A fixed positive value has no pulsation.
+qi0m6j0-1hizqls,P38-O04.2,C,The reactive part is −12 Ω. The magnitude of 5−12j is 13 Ω and capacitive current leads.
+q1x8ouv9-18dwlsx,P25-O05.2,C,"A larger aperture admits a wider bundle per object point, increasing illumination and the width of its blur spot."
+q5uar6p-1uekr1j,P35-O01.1,D,Lodestone is naturally magnetised magnetite. The steel needle acquires magnetisation artificially.
+q14qy0li-16gsbua,P35-O03.1,C,Repeated strokes with the same pole reinforce one orientation. Lifting prevents reverse stroking.
+qg9jr08-1u1lag6,P35-O04.1,B,A permeable bridge provides a closed flux path and reduces the demagnetising field.
+q1cosktr-1r8s2n,P35-O05.2,A,Symmetry gives equal magnitudes along opposite axial directions at the middle of like poles.
+qg7fgni-1ljqz92,P35-O07.1,D,The equatorial field opposes the magnetic moment whereas the axial field reinforces Earth’s horizontal component.
+qfetyu2-1g1czq,P35-O10.2,D,A local disturbance suggests a magnetic source. Neither composition nor commercial quantity follows uniquely.
+q1uo6nq1-sdvvqf,P32-O02.2,D,A charged secondary cell provides energy without incident light. Conductors and switches merely connect it.
+qhhgobr-yt7pdx,P32-O02.3,C,Swelling signals possible internal failure. Further charging or breaching the casing increases risk.
+q10n9nbd-jt8eb9,P32-O03.1,B,Nickel–iron chemistry tolerates deep cycling but has appreciable self-discharge and lower nominal cell voltage.
+qlii7me-1mcs69g,P37-O04.1,B,Flux varies sinusoidally and slip rings preserve the winding connections when polarity reverses.
+qh11d3m-x2whaq,P37-O07.1,A,Rapid primary flux change induces a large transient secondary voltage for spark breakdown.
+qjd785l-1wr8zgn,P37-O08.1,D,Constant primary current produces steady flux so the secondary induced voltage vanishes after the transient.
+q6sca07-5qvr8p,P37-O13.1,A,Inductive reactance grows with frequency while steady current incurs only the small ohmic drop.
+q5kn4ws-bs7kao,P37-O15.1,D,Slots break eddy current loops and weaken the opposing magnetic torque predicted by Lenz’s law.
+q1s6vxvg-8hd6eu,P40-O01.1,B,A diffuse positive charge could not account for rare large deflections in a thin foil. A compact nucleus can.
+q18tflbx-1ginirh,P40-O04.1,C,Thermal energy drives emission from the hot surface. Photons supply energy in the second case.
+q134ypcj-d554l7,P40-O07.1,A,Reducing photon flux above threshold reduces the emission rate without changing the material work function.
+q14twqb1-1k77jur,P40-O09.1,D,Stronger attenuation means less exposure behind bone and a lighter region on the conventional image.
+q1cwlomd-1f52h1v,P40-O11.1,C,Nuclear instability permits spontaneous decay with statistical timing. Electron loss instead describes ionisation.
+qm3ye2n-vk5tvl,P40-O13.2,B,Partial transmission makes the detector signal sensitive to thickness. Total absorption and negligible absorption both lose sensitivity.
+qb07hc0-ugbbvq,P40-O15.2,C,Products closer to the binding energy peak have lower rest energy for a conserved nucleon count.
+qlwc2ow-1htjdgy,P22-O02.1,C,Each source cycle launches a disturbance so doubling the drive rate doubles the frequency without requiring mass transport.
+qc8562d-1evo6rj,P22-O03.1,B,Raising the flag requires work from the pulse while the rope itself need not move along the propagation direction.
+q61me9w-b7l69s,P22-O04.1,A,The marked point moves transversely then regains its original position. The disturbance advances east.
+q15irkax-8eyksf,P22-O11.1,B,Axial motion creates a compression with particle displacement parallel to travel.
+q66mg0x-hk6nwj,P22-O15.1,A,Recession increases spacing between emitted fronts and hence reception period without changing sound speed.
+qhjfw8t-616c6p,P24-O01.1,A,Stable periodic repetition identifies a definite fundamental frequency. Irregular peaks lack this evidence.
+qib1n0w-oh0d9u,P24-O05.1,D,Matching natural frequencies permit coherent energy transfer through the surrounding air.
+qm4dip0-1gq6csk,C15-O25.1,A,Brown coal is lignite. Only suitable coking bituminous grades soften and resolidify into strong furnace coke.
+qv2ij0a-1euxpok,C15-O27.1,D,Coke supports the charge and supplies carbon. Methanol synthesis requires carbon oxides and hydrogen together.
+q1wutxxe-bl3wao,M13-O01.8,B,The perpendicular bisector splits the baseline into fours. Each marker is √(25−16)=3 m from the midpoint on opposite sides.
+qvvvly7-1edz1gz,M13-O01.9,A,Two distinct crossings require 2r>12. Equality produces tangency and smaller settings leave gaps.
+q7tginq-it1fpc,M13-O01.10,C,Solve |x+2|=|x−8|. The midpoint abscissa is 3 for every ordinate.
+qp655uq-lubbc8,P36-O03.2,A,The magnetic cross product vanishes at zero angle regardless of speed.
+q1i320vh-1oz4w0v,P36-O05.1,B,Low residual magnetisation allows the return spring to release the contact once current ceases.
+qbo1kuj-4k1okx,P36-O05.2,A,"Greater contact between conducting grains reduces resistance at fixed applied voltage, raising current."
+qrgoof5-1mkmpwl,P36-O06.1,D,Iron magnetisation reverses with coil current so torque keeps its sense. Permanent magnet moving coil torque reverses.
+qj5etol-qe1snx,E02-O03.2,A,"Committee doubles m, t and e. Receive uses ei after c and tomorrow doubles r."
+q1sc88mp-ci050p,E02-O03.2,D,The school head is the principal and an ethical rule is a principle.
+qu0kecf-12zqc17,M19-O01.1,C,"Excluding scores 2 and 3 leaves 25−8−5=12, including the three zeros."
+q1u1rbfc-12guiyo,M20-O02.3,B,Target cumulative count is 48. Unit gradient takes 12 more score units from 40 to 52.
+qjtnu1w-fvs036,M21-O01.6,C,Subtract the lowest lower boundary from the last upper boundary to obtain 20−5=15.
+q1xqlv0l-4kx00h,E03-O01.3,A,The stipulated convention counts three successive vowel qualities in a single glide.
+q8hc2rz-mznl4b,E03-O01.3,D,MOUTH has the vowel /aʊ/. Appending /ə/ gives /aʊə/ rather than the PRICE glide.
+q2a9six-1aclzhh,E03-O03.3,C,The transcription contains one nucleus /e/. The consonants on either side add no syllables.
+q18dhhok-1m1fmg8,E03-O03.3,B,Contrastive focus accents the affirmative auxiliary against its negative counterpart without adding syllables.
+q15ayvrz-79b50v,M06-O02.3,A,"The multiplier is 1.20/0.75=1.60, so the increase is sixty percent."
+q2b10af-b7azxh,M08-O03.2,C,"Only the third geometric ratio, −1/2, lies strictly inside the unit circle."
+q1ujc91z-sxiq1d,M10-O01.4,D,Premultiplication cancels A on its own side. Reversing the factors assumes commutation.
+q1rw3o5i-umehwo,M04-O01.1,A,The map n to 24n is unbounded on positive integers. Every other choice is bounded and discrete.
+qjm6vua-1qu4ri0,M04-O01.2,D,The only member of the singleton belongs to S. The singleton itself is not an element of S.
+q1s7aun8-fp7ka0,M04-O03.3,C,Membership requires both swimming and membership of the complement of the runners.
+qghmmbq-12zatb0,E02-O04.7,D,The Greek ending changes from singular -is to plural -es. A possessive cannot mark the count.
+q1blprjw-wzx2ey,E02-O04.7,C,Advice is a mass noun in this sense so number is carried by the countable unit pieces.
+q7zb8w5-vxz07v,M17-O01.6,A,T=(t−3)²+5. The endpoint farthest from 3 is zero and gives 14.
+q1mql7yr-enqzb9,M16-O01.3,D,"The left quotient is −1 and the right quotient is +1, ruling out a common limit."
+q19bddnl-qpvb5l,M18-O02.2,D,"Geometric area is the sum of the two triangles, 1/2 plus 2. Signed integration alone subtracts the first."
+q1nhk2xd-15e4ltz,M07-O02.3,D,The open lower endpoint excludes −2 and the filled upper endpoint includes 4.
+q15nfnal-e7k60b,E01-O01.2,B,The narrator explicitly remembers the instruction and draws the sand before the noon conversation.
+q1e3968d-1iiaazx,E01-O03.4,A,The sand extends from the bank like a slender projection. It is still connected to the shore.
+qza9ai8-5vlo7g,E01-O02.2,D,"The canoe crosses former footprints, direct evidence of greater depth over the obstruction."
+qqt5dpq-1p7stec,E01-O04.3,C,"A ruler turns the sketch into comparable measurements, consistent with Grandmother prioritising observations."
+q1373z9n-qgpdox,E01-O01.7,B,The accusation is reconsidered after the changing water level and the explanation of grounding risk.
+q3mfqew-tauc0e,E01-O01.4,A,"The council recommendation asks for cost per usable tonne and quality measurements, beyond initial weight."
+q12qnvjl-1ys9wix,E01-O02.3,D,The object being sorted and rejected is the first delivery. Plastic is the contaminant removed from it.
+q8qpa0u-1iet3pq,E01-O03.3,C,The whether clause specifies the question asked and does not introduce a condition.
+q1sdan4-1uggk6o,E01-O04.4,B,Neither market recorded sorting expenses so no comparison of unit costs follows from delivery weights.
+q13omxdb-o2vk8f,E01-O04.1,A,The weighbridge measures deliveries while the town needs evidence of net value.
+q11frcjn-h34arr,E01-O02.4,D,The singular subject requires the finite past form matching the producers’ expectations in the narrative.
+qoaopir-btsi7p,E01-O02.4,C,Without takes the gerund and makes hearing alone sufficient. Although looking would defeat the intended contrast.
+qcm4mgo-kp6xty,E01-O02.4,B,"Two independent clauses contrast recordings from different locations, with no causal link."
+qyb4gh2-1pm166q,E01-O02.4,A,At which corresponds to recorded at that time of day.
+q1kky20a-c1o27s,E01-O02.4,D,The comparative more difficult takes than before the comparison clause.
+quzar78-18lm9xq,E01-O02.4,C,Avoid selects a gerund complement even though avoid itself follows infinitival to.
+q1bt2tnf-19owmip,E01-O02.4,B,Information is uncountable. Singular that refers back to the requested recording time.
+q1gody93-qta27l,E01-O02.4,A,Surprised requires an object pronoun referring to the listeners.
+q1lzig1t-1od0rxt,E01-O02.4,D,Sounds is an inanimate antecedent and the missing relative is the object of ignored.
+q6ld63b-trm18b,E01-O02.4,C,The fixed complement of pay attention is to followed by the object of attention.
+q7johtm-in0hi0,E01-O01.1,B,"Sight, smell and sound build a sensory portrait of the quay with no sequence of actions."
+q1ppyle1-1o0f4el,E01-O02.3,A,Securing the supports to the floor stabilises the boards resting on them.
+q1jf43v4-nqvvi4,E01-O03.4,D,Fanning supplies contextual evidence for oppressive heat. Furnace is a metaphor rather than a literal fire.
+qvhqup0-1ogh54y,E01-O04.4,B,Splendid adds a judgement. Dates and survival counts can be checked without choosing a success threshold.
+qcsr0ue-zit6j6,M05-O04.2,B,The repeated root is 7 because the coefficient is negative. Expanding (x−7)² gives k=14.
+q1m0c23m-9ykz9s,M05-O06.2,A,The axis is halfway between roots at (20+80)/2=50. Downward curvature makes it a maximum.
+qj18dyd-misp4f,M15-O02.2,D,Expand cos(60°+45°) as the cosine product minus the sine product. The negative sign agrees with quadrant two.
+q1bf2qhh-1djqfrj,M15-O02.2,C,The rise is 8 sin(45°+30°)=8(√6+√2)/4.
+qafu8w-h4gjeg,M15-O03.2,B,Horizontal distances are 30 cot 30° and 30 cot 60°. Subtract on the same side to obtain 20√3.
+q1gzh11c-1k2504u,M15-O06.2,D,The peak fixes amplitude and initial phase. Period 180° doubles the angular multiplier.
+q1iexghi-1dw8vb2,M15-O06.2,C,The unit circle has negative horizontal coordinate in quadrants two and three. The boundary zeros are excluded.
+q1nuvtty-knfcoi,M11-O01.2,C,Supplementary angles give 5x+5=180 and x=35. Compare 80° with 100°.
+qfm1qap-rvg7q1,M11-O03.3,B,The common chord product is 36 so the missing factor is 36/3=12.
+qqy5xm6-2v8oaw,M11-O03.3,A,"Interior intersections give half the sum of opposite intercepted arcs, (76+44)/2=60°."
+qd185no-10azwxs,M11-O03.4,D,The inscribed angle intercepts the minor arc. By the alternate segment theorem it equals the acute tangent angle.
+q14hrnhf-mj0fjt,M12-O01.2,A,Drop the shared diameter from 32 m and add half the circumference of radius 3 m.
+qoh9cf4-we4vju,M12-O01.2,D,"Remove π times the squared radius from 8², leaving 64−4π."
+q1yvkegw-1ehyllm,M12-O02.3,B,Subtract the right triangle of area 18 from the quarter disc of area 9π.
+q1hp4id7-1qj6wz,M12-O02.3,A,"Half the chord is √(169−25)=12 cm, hence the full length is 24 cm."
+q1gtcoyk-ooqek8,M12-O02.3,D,The chord forms an equilateral triangle with two radii. Add 9 to one sixth of 18π.
+q1ams4gi-7njqge,P40-O12.1,B,Subtract neutrons to obtain 19 protons for both. Different A at fixed Z defines isotopes.
+q1g9ce4r-vvmdj1,P36-O01.1,D,"With x right and z out of page, (−x) cross (−z) points down."
+qfs1a8o-1dpn9m2,P36-O02.1,C,Opposite currents repel. Force scales as inverse separation so doubling it halves the magnitude.
+q1j9ncf2-106ekok,P36-O04.1,C,Continuous rings lack the half-turn switching required to preserve torque direction.
+q11qnw7n-folecb,C05-O01.1,A,Physical separation with recovery of constituent properties distinguishes a mixture from a compound.
+quqt6pe-1nyimsc,C05-O03.1,D,"Water occupies 10 of 200 volume units, leaving 190×0.21=39.9 oxygen units."
+q19w7kbg-1823dim,C05-O03.2,C,Exhaled carbon dioxide forms insoluble calcium carbonate sooner under controlled flow.
+qtoo0ou-1jjr168,C05-O02.2,B,At equal pressure nitrogen boils below both oxygen and argon and preferentially enters the vapour.
+q8946rh-u47s39,C05-O04.1,A,Ammonia synthesis consumes nitrogen while excited neon emits characteristic orange-red light.
+q1bo6uaj-1e7v71b,P17-O01.2,B,Heat capacity is proportional to mass through C=mc while c is intensive at fixed temperature.
+qdtt5ic-y0yzuo,P18-O01.1,A,Tripling mass triples mL but does not affect the energy per kilogram at fixed pressure.
+qwx56h0-187t7ti,P18-O01.2,D,Vaporisation absorbs latent heat from the inside compartment. External condensation rejects it.
+q14eo6ld-1fuirj9,P18-O02.2,C,Higher ambient vapour pressure reduces net outward molecular flux and latent heat removal.
+qz0tud4-k5mx8c,P18-O03.1,B,Pressure favours denser liquid over ice and requires hotter water to reach the new boiling pressure.
+q1rlfj38-1hv5wxk,P18-O03.2,A,"A nonvolatile solute lowers water activity, depressing freezing and elevating boiling."
+qqpw8a-jylpck,C06-O05.1,D,Boiling removes nine drops of demand while five above the distilled control remain.
+q1cqouap-1fqo27f,C06-O06.1,C,Coagulation gathers colloids into settleable aggregates. Disinfection is a separate operation.
+qna4rtx-16fbs71,C06-O07.1,B,Water enters the copper sulfate crystal environment producing blue hydrated salt.
+q7p6820-osd08a,C06-O08.1,A,Calcium chloride deliquesces. Sodium carbonate decahydrate can effloresce.
+qvservb-1d5d8hn,C08-O01.1,D,Dry particulate matter remains on a filter whereas the named gases generally pass through.
+q1088btm-1yf3y46,C08-O03.1,C,Microbial oxidation raises biological oxygen demand and depletes dissolved oxygen.
+q1k9afzb-1ef6rvx,C08-O04.2,B,After dark oxygen production falls while organisms continue consuming it.
+q3hcs9l-1rnb0cb,C08-O05.2,A,Source isolation and containment interrupt transport. Washing merely transfers contamination.
+qitk7ia-xsqdiy,C08-O05.1,D,A basic sorbent neutralises acidic sulfur dioxide while a separate collector captures solids.
+q9nda04-1gc4lcs,P12-O01.1,A,One pascal equals one newton of normal loading per square metre.
+q1jpg0f4-3m7d48,P12-O02.1,D,Aneroid sensing uses capsule deflection rather than liquid column height.
+q1ffp2g5-6v0byn,P13-O02.2,A,Extra buoyancy inflates inferred volume at unchanged mass so the quotient is too small.
+q1pxcgbc-7ux8zi,C01-O01.1,B,Co-migration can hide components in X. Resolution into two spots sets a lower bound in Y.
+q1hw4bdp-1fiiz3p,C01-O03.1,A,"Oxygen contains one element, water has fixed stoichiometry and air has variable composition."
+q19yz3ha-kphgzs,C01-O05.1,D,Immiscibility preserves layers and density orders them. Volatility is not the separation principle.
+qgqwqzo-1irp9ny,C01-O07.1,D,Magnetic separation removes iron. Dissolution and filtration isolate sand before recovering salt from filtrate.
+q1u1svf4-1wbbv60,C18-O01.1,C,Calcined limestone and clay yield clinker. Gypsum controls cement setting.
+q1qakbep-1ycm1zp,C18-O03.1,A,Speciality manufacture emphasises low volume and exact purity rather than physical appearance.
+q17ye66s-1wdoe2g,C18-O05.1,C,An isolated biological catalyst still performs the useful substrate transformation.
+q1d6natn-1i4hrnr,P09-O03.1,D,Lower friction limits wear at links but reduces the available braking torque.
+quhcd1f-865xkx,P11-O01.1,D,Variable slope violates proportionality but complete recovery rules out permanent strain.
+q1ei3r90-ukndny,C04-O12.1,B,All have ten electrons. Twelve protons give magnesium the strongest contraction.
+qgno8tx-1tdf4fj,C04-O12.2,A,"Aluminium begins filling the less penetrating 3p subshell, easier to ionise than filled 3s."
+q1obtdmn-1rjpmjf,C04-O12.3,D,Gas-phase electron addition differs from attraction for bonding electron density.
+qeeazms-1vzzg8e,C04-O15.1,A,"Ionic conduction requires charge transport, enabled when the fixed lattice melts."
+qlix7x3-10eo3xt,C04-O16.2,D,Four oxygen domains include two lone pairs. Carbon dioxide has two central domains and no central lone pairs.
+q1ra8duz-115vyd7,C04-O19.1,A,"Alpha has short range, beta intermediate penetration, gamma needs substantial shielding."
+q1jnk8uj-1honqel,C04-O22.1,D,"A useful gauge requires transmission sensitive to small changes, excluding both limiting extremes."
+qtrmohi-sysidy,P20-O02.1,C,Shared directional transport indicates bulk flow rather than independent thermal fluctuations.
+qvxdt8d-wr1j95,P20-O03.1,B,Near condensation attractive potential energy competes appreciably with thermal energy.
+q1e2sgay-shpwow,C17-O26.1,A,Palm oil contains triacylglycerols. Cotton and albumin instead supply polysaccharide and protein.
+q1mn3i9w-epeq5g,C17-O29.1,B,Three methyl groups attach directly to nitrogen. The carbonyl-containing alternative is an amide.
+q1p0saq3-j2swld,C17-O29.2,A,Protonation at the nitrogen lone pair adds H and one positive charge.
+qxazrie-166ypzq,C17-O28.1,D,Insoluble calcium carboxylates precipitate from soap more readily than common sulfonate cleaners.
+q13v7spp-1boo6bd,P21-O06.1,B,Rising warm air over land draws in cooler marine air near ground level.
+qbpk5jx-pad5sd,P21-O03.1,A,Matched surroundings and lids isolate surface finish from evaporation and incident solar power.
+q16ls0w7-1fvimil,C14-O03.1,C,Hydrogen activity enters the denominator cubed. K depends on temperature which is unchanged.
+qnayq78-1bxlcbu,C14-O02.2,B,"Each reacting partial pressure remains nRT/V, so Q is unaffected by total pressure increase."
+q1yca37k-h823ey,C14-O02.1,A,"Higher temperature favours the brown dissociation product, indicating heat absorption in that direction."
+q1r7yda6-2dlun4,P19-O01.1,D,At constant temperature two phases coexist at saturation pressure. Reducing volume transfers vapour to liquid.
+q1c3yu3i-1srnv26,P19-O02.1,C,External pressure is lower so equality with vapour pressure occurs at a lower temperature.
+q1tcvws5-1u3tfr,P19-O04.2,D,The grass cools adjacent moist air to saturation and water condenses locally.
+q13pnvd5-3t39pf,C13-O05.1,B,Catalysis changes the kinetic path but not moles of oxygen per mole fully decomposed.
+q5ew2hy-17225v2,C13-O09.1,A,Sufficient collision energy cannot compensate for a geometry that fails to bring reactive sites together.
+qie7z2k-40aj70,P14-O01.1,D,A temperature difference across dissimilar conductors produces a Seebeck voltage.
+q1qtnke9-xa2gkd,P14-O04.1,B,Low thermal inertia allows the fine junction to follow fast fluctuations.
+q11oi0wy-he63v4,P15-O05.1,A,"Near four degrees water approaches maximum density, minimising volume for the same mass."
+q19xnwbn-17ggt77,P15-O02.1,D,The more expansive metal occupies the larger radius to accommodate greater length.
+qozw9ew-c9zk5k,C10-O09.1,D,Iodide loses electrons to the reagent. Litmus records acidity and cannot demonstrate electron transfer.
+qzu3oq2-4p1tmc,C10-O02.1,C,Neutralisation transfers protons without changing formal oxidation states.
+qlarnb5-hv72mj,C10-O06.1,B,Iodide goes from minus one to zero as ferric ions accept electrons.
+qae2me9-1rj7uzx,C03-O02.1,C,Close association lowers potential energy and releases heat even at constant temperature.
+q1o3pm7m-oxvisk,P04-O05.1,A,Field interactions can span empty space. Tension and the fluid forces need matter.
+q19vq5ls-rzwbge,P04-O07.1,C,Trapezium area equals the initial rectangle plus half the velocity increment times duration.
+q1x4yyjx-6ogj23,P04-O24.1,C,Matching a tube mode to the driver produces resonant amplitude enhancement.
+q1joytbd-te4q5f,P05-O03.1,D,Friction loss equals force times path length. Conservative work depends only on endpoints.
+q7y7w1j-gfuuub,P05-O04.1,C,"The potential change per mass is −GM/(2R)+GM/R, positive for outward displacement."
+q12vk80w-1m9eze4,C12-O01.1,D,Cooling means solute uptake of heat. Warming means heat released to surroundings.
+q1vl5itj-1iltf13,C12-O04.1,D,At Q=K the RT ln Q term cancels standard reaction Gibbs energy. Rates may be equal and nonzero.
+q1b5ggs4-1x2jy6m,C07-O02.1,A,"Intersection equates mass solubilities at one temperature, independent of molecular weights."
+q1f3mreq-19pxcu8,C07-O05.1,B,Water disperses compatible binders more readily than hydrophobic oil formulations.
+q1ndm9jb-4supz3,C07-O07.1,A,"Settling and retention identify coarse particles, persistent scattering a colloid, optical clarity a solution."
+q1u7raw4-rvqfge,C09-O03.1,A,Only the O–H proton is appreciably acidic in water. Methyl protons do not count towards basicity here.
+q8yujop-w41efh,C09-O06.1,C,Two hydroxides and one carbonate balance two Cu²⁺ centres. Crystal water is not hydroxide.
+q1l0earo-xcaq7a,C09-O08.1,B,Strong dissociation supplies many more mobile ions than partial proton transfer from water to ammonia.
+qkf70wa-182hntg,C09-O14.1,A,"Hydrated aluminium acidifies water, sodium chloride has negligible hydrolysis and acetate accepts protons."
+qcr9dsw-wcqw14,P39-O04.1,B,Impact ionisation produces more charge carriers and can multiply the current.
+q4kka2m-g34stc,P39-O05.1,A,Discrete electronic transitions in excited atoms give line emission unlike thermal filament radiation.
+q16qb124-2ewz40,C11-O04.1,C,Two chlorides release two electrons. Both chlorine atom count and total charge minus two balance.
+q71u7m3-1r7iqhb,P34-O03.1,B,At constant potential heat V²t/R scales inversely with resistance.
+qio8y2-hmul1i,C17-O08.1,C,Moving the double bond changes the pattern of attachment of hydrogens. Cis/trans changes only spatial arrangement.
+q1f4bs7y-iyjpgi,C17-O10.1,B,Methane undergoes hydrogen substitution under illumination. The alkene alternatives are additions.
+qk5ugz6-88imac,C17-O11.1,A,Oxygen-supported combustion provides concentrated thermal energy sufficient to melt metal locally.
+qhj8ho0-647b7o,C17-O14.1,C,Reforming rearranges carbon skeletons to higher octane components. Separation alone cannot alter a molecule.
+q155spcp-10hh7ff,C17-O19.1,B,Substitution allows aromaticity to return while addition would disrupt ring conjugation.
+qhrxam1-ljbxk9,C17-O23.1,C,In ordinary simple alcohols tertiary substitution is fastest and primary conversion slowest under these conditions.
+q1dp917v-1dcvh9v,C17-O20.1,A,Controlled oxidation of the primary alcohol yields a reducing aldehyde. The secondary alcohol gives a ketone.
+qpub30m-8w0h4c,C17-O37.1,A,The colour response reflects phenolic residues rather than the peptide backbone.
+qjq1z6d-1efkul,C17-O41.1,C,A crosslinked network cannot flow like softened thermoplastic chains.
+qsadhag-10bf0ck,C17-O34.1,B,Both anomeric centres are tied up in sucrose until cleavage liberates reducing sugars.
+qtpfy26-1vfbkv0,P25-O01.1,A,Lightning emits naturally and electrical excitation produces LED emission. Mirrors reflect.
+qwxnopi-1w68nw6,P25-O04.2,D,"Partial obstruction leaves illumination from one source only, defining penumbra."
+q16tscw7-1caay6p,P25-O03.1,A,"Frequency remains continuous at the boundary, so wavelength scales with speed to 600/1.5 nm."
+q104d1yd-12b6ph5,P35-O09.1,B,A nearly vertical field supplies little aligning torque to a horizontal compass.
+qshxxcm-glqmnm,P35-O06.2,C,Curl the right fingers clockwise. The thumb points into the plane.
+q1v74wy9-1fyx6kj,P32-O02.1,B,Immobilising the ionic medium greatly reduces spillage without eliminating the electrolyte.
+q1pf9yzl-19dzd5r,P32-O02.1,A,Cu²⁺ is reduced at the cathode. The bridge transports ions rather than external electrons.
+q1014lvy-goa5uq,P31-O01.1,B,Overlap controls capacitance and thus the LC resonant frequency.
+q1lipk29-18k4z45,P31-O02.1,A,Halving spacing doubles C at fixed V so battery charge transfer doubles Q.
+q1sijc6q-1sjawvs,P31-O06.1,D,Isolation fixes Q. Halving C doubles Q²/(2C).
+qc3o1hp-pkp0dh,P30-O01.2,C,Net charge remains zero as each electron gained leaves equal positive charge behind.
+q1prdb9z-17owowr,P30-O02.1,B,"A positive rod attracts electrons up to the cap, increasing the positive deficit on both leaves."
+qufvb61-bi7nhn,P30-O05.1,D,Opposite scalar potentials cancel while both vectors point from plus to minus.
+qah9vau-selyf4,P30-O06.1,C,"A continuous low impedance route limits dangerous diversion of surge current, without precluding lightning."
+q2ao3r6-18ddcgm,P37-O02.1,C,Faraday gives N times flux change divided by time. Both changes supply a factor two.
+q9xmu2n-1wisuaj,P41-O01.1,B,Partly occupied bands permit carriers to reach nearby unoccupied states without crossing a large gap.
+q196x6q1-xruih9,P41-O03.1,A,Donors that release mobile electrons remain positively charged within the lattice.
+q1p2a8w9-1viw0lb,P40-O16.1,B,"An ordered lattice produces coherent diffraction maxima, unlike simple particle deflection."
+qtoy6ba-1cn7t64,C16-O07.1,B,Preferential solvent evaporation concentrates dissolved ions until crystals can separate.
+qezsz8u-1kj3g6q,C16-O10.1,B,Alite and belite are silicates with calcium aluminate also present in clinker.
+q22h92c-s1f6ky,C16-O11.1,A,Amphoteric alumina forms soluble hydroxoaluminate under strongly basic conditions.
+qva4sio-1u6obmi,C16-O24.1,A,High permeability diverts flux while high coercivity favours permanent magnetisation.
+q1qryjin-1ljav4x,C15-O07.1,C,"Proton transfer to water forms H₃O⁺, allowing the indicator response."
+q16zt8q4-1lthi4i,C15-O10.1,A,Amphoteric aluminium oxide reacts with acid and forms aluminate in excess base.
+qyjyzdo-117dqpe,C15-O12.1,C,A single hydroxide equivalent per sulfur dioxide gives hydrogensulfite rather than complete neutralisation.
+q1pb00ib-8ycmrr,C15-O13.1,B,The absorption route avoids a difficult-to-condense aerosol from highly exothermic direct hydration.
+qa2ariv-1pcbb57,C15-O16.1,A,Copper nitrate yields CuO and nitrogen dioxide. Sodium and potassium yield nitrites while silver yields metal.
+qwiu6tg-h8a09q,C15-O04.1,D,Hypochlorous acid oxidises susceptible cellular components. Chloride at comparable dilution lacks this activity.
+q1i3ptdc-1blwxbs,P22-O12.1,A,Boundary frequency is conserved. Reduced speed shortens wavelength and decreases the angle to the normal.
+q1xt3dow-1rjc1go,P22-O12.1,D,Strong diffraction occurs when aperture and wavelength are comparable rather than many wavelengths apart.
+qow62h0-1lrczi2,P23-O01.1,D,Mechanical transmission declines with gas removal despite continued vibration and optical visibility.
+q1nncapg-1rj79ea,P23-O03.1,C,"For fixed composition and temperature γP/ρ stays constant, preserving sound speed."
+qhdwwg5-pv8s5v,P23-O05.1,B,Absorbers increase loss per reflection so sound falls to the decay threshold sooner.
+qyd0wqs-1u2j3ae,P26-O05.1,B,Two reflections in parallel planes compose a translation preserving orientation.
+q1eevxsp-mfmiph,P26-O05.1,D,A smaller sector angle fits more copies within 360 degrees.
+q6tr7kf-17r98yl,P27-O05.1,D,Above critical incidence there is no outgoing refracted ray. Deflection is 180°−2×45°.
+q1uzn2ii-k97v68,P28-O01.1,A,"Reducing u at fixed f reduces 1/v in the thin lens relation, increasing real image distance."
+q15p88v3-rp5v0h,P28-O02.1,D,The iris sets pupil size and aperture blades set the camera opening. Sensors record light.
+q128kpaw-14v2s6u,P28-O06.1,D,Astigmatism requires different optical powers along principal meridians.
+q7zydvl-111d1vl,P29-O01.1,C,Additive red and green stimulate the combination perceived as yellow.
+qd0uy6z-1kgyvt,P29-O06.1,B,Cyan reflects green and blue but absorbs the only incident component here.
+qfqiwnp-1qlgktp,P29-O02.2,A,A narrower entrance image reduces overlap between adjacent dispersed wavelengths.
+qnmvcdw-8ucaw2,P29-O02.1,D,One internal reflection gives the primary order. Two give the reversed secondary sequence.
+q1s1spww-75vjfs,P29-O07.2,C,Time-varying antenna current radiates and a receiving conductor develops an alternating signal.
+q15qu7pc-13ef05w,M13-O01.1,D,Origin lies below y=2. The lower parallel is y=2−3.
+q1fny8zu-1arxo1a,M13-O01.3,B,"Require x<0, y>0 and |x|=|y|, fixing the signed pair."
+q1iocwj4-1pvt4xq,M13-O01.7,A,Strict inner and inclusive outer radii describe an annulus containing only its outer edge.
+qfj7zuq-wj6scc,M19-O02.4,B,"Areas are 40,60,80 and 80/180=4/9."
+q1t6frwr-kfo3lr,M19-O02.1,A,"The gain 10 is one fifth of 50, regardless of truncated axis."
+q1n426ez-rdwadb,M19-O02.2,D,Initially 90 were one third of 270. Now 60 of 240 span a right angle.
+qxmnpfz-1yfxwhh,M20-O01.3,C,Both repeated values have frequency two and no other ties.
+q13e514t-rkm9mf,M20-O02.2,A,Quartile ranks 30 and 90 locate scores 12 and 26. Their difference is 14.
+qvc0kcz-k84zd1,M20-O01.5,D,Midpoint mass estimate totals 3×3+5×6=39 across eight bags.
+q128rlh3-19hd0p3,M21-O01.7,B,"Values 1,3,3,5 average 3 and absolute deviations total four across four observations."
+q1pxz8j7-zak0w9,M21-O01.8,A,"Squared deviations 4,0,0,4 total eight. Divide by population size four."
+qkvny1y-efgqk4,M21-O01.9,D,The root mean squared displacement is √(8/4).
+qw3ggls-190sejo,M21-O01.5,C,"Shift does not affect variance and the scale factor is squared, giving 9×16."
+q1fwxv0z-13k1k5h,M06-O01.5,C,Each kilometre adds 750/5=150. An extra 450 after nine kilometres buys three more.
+q1a1v0j-wqfc5p,M06-O01.3,B,From 60 pump-hours remove 24. Four pumps require nine more hours after the first four.
+q1efsdvm-5hdalc,M06-O02.2,D,The length multiplier is √0.64=0.8. Loss is one fifth.
+q12s6f5j-1ji7vsp,M06-O01.1,C,Both successive gradients equal 3 and intercept is 7−6=1.
+q854t5j-1ncmcyl,M08-O01.4,B,Two term intervals imply r²=54/6. Either sign works with the corresponding first term.
+q18erdca-w2i9sg,M08-O02.1,A,"Ten rows average (18+45)/2=31.5, giving 315. Positive row sizes ensure uniqueness."
+q18lgut5-1l2pmcj,M08-O02.2,D,Losses form 10000+8000+6400=24400 as the balance shrinks.
+qedw298-1k26arq,M08-O03.1,B,After the first descent add twice the geometric sum 6/(1−0.5).
+q6kfodx-g9o53x,M09-O01.2,C,The product is even and subtracting two preserves parity. Inputs 2 and 4 defeat both halving rules.
+q1nr1zeq-1m1gvyk,M09-O01.4,B,Left nesting gives 2×4+3. Right nesting gives 2+7.
+q9r8p37-5ln8dv,M09-O01.5,A,"Expanding cancels ab+ac on both sides, leaving a=1."
+qx2w7o2-1xxfqk,M09-O02.1,D,Subtracting zero preserves a while zero minus a usually negates it.
+q15g7vit-q4nib5,M09-O02.2,C,Only ±1 are units among integers and only −1 is offered.
+qctz2en-hjj01p,M10-O01.2,B,Twice negative one minus four is negative six.
+qe4f9y-1v3l274,M10-O01.3,A,Row dot products give 40+30+150 and 20+120 in order.
+q5jpql2-1mkj98c,M10-O03.1,C,The adjugate swaps the diagonal and negates the upper off-diagonal. Divide by determinant six.
+qf6k4c6-dy0q3w,M04-O04.3,B,Four per pair belong only to that pair. Remove 24 double memberships and six triple memberships from 54.
+qebw8kj-c3wcz9,M17-O01.4,D,The slope 3x² vanishes without changing sign. The curve crosses its horizontal tangent.
+qq3cflp-senvnl,M17-O01.5,C,Area x(48−2x) peaks at x=12 giving a 12 by 24 rectangle.
+qn7r008-1q1yoby,M17-O01.2,B,Differentiate the square to get 2×15×0.2=6 square centimetres per minute.
+q12s173q-1k2hy2y,M17-O01.1,A,Derivative 2t−8 gives −2 and magnitude gives 2.
+q73kt3u-29otd0,M22-O01.1,C,Ending zero allows 3×2 arrangements. Ending two allows 2×2 since zero cannot lead.
+q17xmtmb-raqbp5,M22-O01.2,B,Five captains each allow six unordered pairs of teammates.
+qiuc8y8-13a0mum,M22-O01.5,A,Fix Ada to remove rotations and Bisi opposite. Swap the remaining pair in two ways.
+qy5fzkk-17cmoh6,M22-O01.4,D,"Arrange MM,A,A in 3!/2! orders."
+qtfi2s5-4g8di1,M23-O01.1,C,Pool successes and trials as 30/100 rather than averaging unequal sample proportions.
+qxan6km-e366lg,M23-O01.3,B,Union size is 24+18−9=33. Seven of forty remain.
+q86ili5-qvwcn5,M23-O01.4,A,"Independence requires product equal to intersection, impossible for disjoint events of positive probability."
+q1syf4wk-dv8yd2,M23-O01.5,D,Six mixed pairs out of ten unordered pairs gives three fifths.
+q1b8ri86-ep3282,M16-O01.2,C,"Conjugate multiplication leaves reciprocal of √(9+h)+3, approaching one sixth."
+qdc0egw-1wo6uu4,M16-O02.4,B,Derivative 2sec²x+sin x becomes 4+√2/2.
+qy07mql-cw6ker,M16-O02.3,A,"Equate 2x−4 to two, giving contact at (3,−3) and intercept −9."
+q1d0dfqs-lohgxc,M18-O02.1,C,"Evaluate −cos x from zero to π, obtaining 1−(−1)."
+q1gdd2v3-1jdcv4p,M18-O01.2,B,"Chain rule multiplies the sine coefficient by three, requiring two."
+q1etycnu-5oua4q,M18-O01.4,A,Integrating gives 2x²−x+C and 7=8−2+C.
+qp6o4rd-7yzeg9,M07-O01.3,C,A real square cannot be negative. Only its zero satisfies the bound.
+qgev0v0-1nlnwd8,M07-O02.2,B,"Only (2,2) satisfies x≤y<4. The dashed edge excludes (4,4)."
+q10l3fe2-1c0ckyo,M07-O01.2,A,Remaining fare budget 1250 buys fifteen whole fares with 50 left.
+q1c9px57-14689vp,M02-O01.1,A,Difference 5/12 multiplied by 8/5 reduces to two thirds.
+q1p5nq17-1vdugxr,M02-O02.1,D,4.056 rounds up to 4.1 at two significant figures and the exponent stays −3.
+qkpzt5w-1265she,M02-O03.3,C,One unit is 1500. Add one fifth of 10500 to the initial 3000.
+qmikklq-1ik6atg,M02-O04.2,B,Cash dividend is 0.60 divided by cost 8 for a 7.5 percent return.
+qyida4p-1mxuvx5,M02-O04.1,A,"The tax is 5/105 of the inclusive price, giving 1200."
+qxq7wl9-1arw9d,M03-O01.1,A,"Fourth root gives 2a², then reciprocal cube gives 1/(8a⁶)."
+qylwguo-tls29a,M03-O04.1,D,The product equation factors as (x−3)(x+2)=0. Both arguments require x>2.
+q1yxcms1-a757c3,M03-O04.2,C,The threshold lies between 3³=27 and 3⁴=81.
+qhmaefm-10hmvdo,M03-O05.2,B,Multiply by the conjugate. The denominator 9−2 cancels seven.
+q1m72h6t-9yx1m5,M05-O03.1,D,"Subtract coefficients in descending order giving 1,4,−5."
+q1m169wt-1kt233z,M05-O01.1,C,"Rearrangement gives (y−2)x=y+3, inconsistent at y=2."
+q6lhv3a-139osbg,M14-O01.2,C,"The abscissa is constant and vertical change nonzero, so slope requires division by zero."
+q1aocwaa-9qpaug,M14-O03.2,B,Perpendicular to a vertical line means horizontal through the given ordinate.
+qcxegvt-1oazbab,M14-O04.4,A,"Rise three over run six gives slope one half, intercept two."
+qcqmjmp-o93c5n,M14-O02.1,D,"The grid displacement is a 6,8,10 triangle. Ten intervals give 2500 metres."
+q18hru8b-gcsynp,M14-O03.1,C,Doubling the normal vector requires k=6. Nine differs from twice six so lines remain distinct.
+qp4ti7p-sqrycv,M15-O01.2,B,Coterminal angles 150° and 60° each contribute one half.
+qs5qk1v-1ugkwrz,M15-O01.2,A,The angle is coterminal with 90° where cosine vanishes.
+q1o0jds0-oxbnds,M15-O04.1,A,Southwest is 45° clockwise beyond due south.
+q5lxb5k-1jy1z36,M11-O01.1,D,Equality gives 2x=28. The 54° angle has supplement 126°.
+q12yxidk-3t7vje,M11-O04.2,C,Two successive halvings take 60° through 30° to 15°.
+q1rewm4f-1mwkgpt,M11-O04.2,B,A perpendicular provides 90° which bisects to 45°. The gap construction gives 75° from AB.
+qykwesb-b25njz,M12-O02.2,C,Two radii plus one third of circumference give 12+4π.
+qtvhdwx-1phq009,M12-O03.1,C,Triangle perimeter 12 gives lateral area 120. End faces add 12.
+q1al7ut-1ce8uu5,M12-O03.1,B,Conserved volume 1200 over cross section 30 gives length 40.
+q136szqz-18gviql,M12-O03.3,A,Slant height √(3²+4²)=5. Four triangles total 80 plus 64 base.
+qurayw7-13nfwdv,M12-O03.2,D,"Total cylinder area is 54π and sphere area 36π, reducing to 3:2."
+q1ckimz9-cd0ulp,M12-O03.4,C,Cone contributes 12π and half sphere contributes 18π.
+qkbdwff-z0mi61,M12-O04.2,B,"The date-line route spans 30°, one twelfth of 12600π."
+q69tgns-1wdmumu,E01-O01.7,A,The final distinction between demand and borrowing explains why timetable evidence changes the initial interpretation.
+q1quwejb-1hl2517,E01-O04.1,D,Matching weekdays controls recurring schedules rather than ensuring attendance or random assignment.
+q8uhv8w-1hff4m,E01-O03.3,C,The before clause locates examination of the register relative to ordering books.
+qqniz7u-bxivke,E01-O04.3,B,The librarian welcomes better figures but recognises an alternative explanation and seeks replication.
+qjvstk6-7gewfu,E01-O02.2,A,Revision guides and imminent exams suggest temporary demand unrelated to opening hours.
+q1rkowr8-it0x8g,E02-O04.11,C,"A comma plus coordinating so links two independent clauses, unlike the bare comma."
+q1tvsm3l-1ui63ff,E02-O04.11,B,Regular plural pupils takes an apostrophe after the final s to mark possession.
+q1pefdvj-175mkyx,E03-O02.1,D,"The voiced counterpart of alveolar /s/ is /z/, heard finally in rise."
+q8e4gh5-iwwg3j,E03-O02.1,C,Lower lip contacts upper teeth with continuous turbulent airflow and voicing for /v/.
+qo0jxmq-1cdb304,E03-O02.2,B,Splash begins /spl/. The digraphs in chair and ship each represent one consonant.
+qvrh9aq-sbu3ig,E03-O02.2,A,Jump ends /mp/ and the past ending after voiceless /p/ adds /t/.
+qzwp889-15mxz3l,E03-O02.2,D,In /teksts/ the consonants after the vowel are /k s t s/.
+q128kgtw-rxaoxo,E03-O01.1,C,Fill uses KIT and feel uses FLEECE. Seat and sit reverse the order.
+q11ns73r-1x7rdxd,E03-O01.2,B,The GOAT diphthong moves between two qualities within one nucleus.
+q1dk6xyn-12uv7k7,E03-O03.4,A,"Standard stresses are PHOtograph, phoTOGraphy and photoGRAPHic."
+q13yzky7-14xkmsx,E03-O03.6,D,Nasal place shifts towards the bilabial onset of boys without losing the segment.
+q17b1z0k-19rol9k,E03-O03.1,C,Nation shares /eɪʃən/ from the stressed vowel. Motion has a different glide.
+q1x8v1z0-nqrkks,E03-O03.2,B,Wait is the verb for remaining until the check and weight is the noun after by.
+q99pg63-kvdd8b,E03-O03.5,A,Destination is the focus. Kaduna supplies the competing location while leaving the action fixed.
+q1l0pjt8-ivx9iu,E03-O03.5,D,"The possessive contrasts ownership rather than item, time or kind of transfer."
+q1bjyu0l-1br9eid,E02-O02.1,A,The Friday deadline selects deferral rather than booking a resource.
+qqu06bv-uk2r1f,E02-O02.1,D,Credibility is believability rather than amount of detail or popularity.
+qciqis8-18s61t8,E02-O02.1,C,The warning restricts the scope of the conclusion without refuting it.
+q1sgm87d-v0nu17,E02-O02.2,B,The relevant scale is severity. Minor would preserve the original meaning.
+q1xpynxg-1eaudrc,E02-O02.2,A,Conditional temporary acceptance contrasts most closely here with lasting acceptance.
+qkdacy6-3s7v6s,E02-O02.2,D,Interest reverses lack of concern whereas silence is compatible with either attitude.
+q445zu5-198omgt,E02-O04.8,A,The only one selects a single person. A singular perfect auxiliary agrees with this head.
+q1oragz-l4th4b,E02-O04.8,D,The construction more than one plus singular count noun conventionally takes singular agreement.
+q1nnhqyu-bgzbvy,E02-O04.8,C,Results is the plural head. The parenthetical addition does not control agreement.
+q16iolox-4xxxxz,E02-O04.8,B,Coordination with and gives a plural subject rather than an accompaniment phrase.
+qvx0df7-1kuhwat,E02-O05.1,B,Negating the universal entails a counterexample but no definite count.
+q1c1iuye-1iln6cc,E02-O05.1,A,Only after orders the check strictly before approval.
+q6abxtq-1dxxsb0,E02-O05.2,D,A counterfactual past perfect after if only expresses regret over an unrealised past action.
+q1lzmced-b8rn7h,E02-O05.2,C,Not excluding the possibility does not assert that the event is certain.
+q1w8wm8s-108ltso,E02-O04.2,B,Chair predicates a role of the direct object Kemi rather than of the committee.
+q4f8xyy-13jyeui,E02-O04.1,A,The infinitive supplies the reason for returning. To the office instead expresses destination.
+q1h2jv5t-lveslz,E02-O04.4,B,The bare imperative addresses an implicit second person and directs action.
+q1f9vhvg-1b0ogx2,E02-O04.6,A,The progressive describes an ongoing event without specifying either boundary.
+qp8ez4c-dujnxi,E02-O01.1,D,A limb breaking in wind supplies a physical tree context rather than organisational division.
+q1lx94a4-di5lqu,E02-O01.3,C,The expression introduces the cause of dismissal rather than a concession or precaution.
+q19x527k-19dniii,E02-O01.3,B,Approval is a necessary condition and remains unresolved.
+qnk6yg6-mm6jry,E02-O01.3,A,The phrase expresses compliance with a governing rule.
+q1uxk1z7-6qw7z3,E02-O04.3,D,"A finite subject and predicate follow before, introducing a subordinate time clause."
+qk93gh6-8trrs4,E02-O04.10,C,Few has negative orientation so the tag is positive and retains plural past be.
+q116xgbn-fykcnf,E02-O04.9,B,That substitutes for rent so the two sides compare the same kind of quantity.
+q1kymkea-qnr8y0,E01-O01.2,A,Past perfect places sealing before the bell and only after places transfer later.
+qd1mrog-tqvrcm,E01-O01.3,D,Both interventions are linked explicitly to moisture retention.
+q13wddus-1ma7z1e,E01-O01.6,C,Sentence two states the overall change. The old queue and later examples illustrate it.
+qdfr65r-zyxhrn,E01-O01.7,B,The synthesis preserves both outcomes without assigning sole causation or universal effects.
+qbj6hsm-1klvfm8,E01-O02.4,D,A full reservoir raises the expectation of supply. The failure requires a concessive transition.
+qlosng5-yoynvr,E01-O03.1,C,Remarkably grades how low the flight was. Low itself modifies the verb.
+qc2yhiu-q54gcc,E01-O03.2,B,The postmodifier restricts the noun nurse rather than timing the action.
+qzp7pjt-avvwhn,E01-O03.3,A,The entire opening constituent can be replaced by something before the main verb.
+q117lssi-n86kwy,E01-O03.5,C,Refusal to withdraw disambiguates the idiom as persistence rather than literal weapons.

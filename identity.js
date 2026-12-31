@@ -12,6 +12,366 @@ function itemID(item) {
 }
 // Corrections that leave canonical choice ranks unchanged keep the historical ID.
 const revisedIDs = new Map([
+  ['q107v0lo-1ggnsd6','q445zu5-198omgt'],
+  ['qpssxaa-1xdyqvc','q1an7tpa-1t7mg00'],
+  ['q1ph1zl5-10qspep','q1c1nmbn-o9slr9'],
+  ['q1u2icmz-donry5','qf3oucy-1l445y4'],
+  ['q1ovvbo1-7vperr','q1a02k8m-1gspyiw'],
+  ['qwh5i17-17dyhez','q1uwfpgm-10k3tl2'],
+  ['qogis5p-1bqvpl5','qi2509v-1j0w3f1'],
+  ['qch71xa-17q0a5u','qs0kopk-1j01d9y'],
+  ['q192ygdo-14x34ii','qsjhyce-13lok9q'],
+  ['q1mn2r2x-10xto2j','q1xcuy9j-1ij6x0f'],
+  ['q179c49s-1kmht72','q1b52s42-16hpq8a'],
+  ['q6tseg9-1y0dmot','qzxy36o-zzyv28'],
+  ['q1jshazz-1uxqc8x','q1sr9s7p-1rzx81x'],
+  ['qsvmyuf-1wy131z','q1jnsl6e-gr0erm'],
+  ['qdtdzn2-14a9w2','q1y71r26-1h7600w'],
+  ['q1mujk5e-y2hhc8','qk2znqb-rx03yb'],
+  ['q1fekjbn-12o5jw1','qx1zubj-146ys6h'],
+  ['qu3kecq-nar0wc','qlkwnaq-y9mybo'],
+  ['q1f712sa-f2wmfg','qpdyhkq-127axpu'],
+  ['q1gmephk-1syfnfc','q13zy5fo-fr74r8'],
+  ['q1ezxswp-1sjhxpx','q12z3nwl-mr7con'],
+  ['qsx0hqz-1ci72kt','qy5conr-iul07l'],
+  ['quwgpp1-i9cka7','q1yeg34l-o3926b'],
+  ['q1b3mjoq-13be264','q5yx54u-1phjf24'],
+  ['q140rwff-a79lj7','qfoxcyt-qf9ym1'],
+  ['qjpf5ty-pudgma','qxbnneq-y2dl32'],
+  ['q15hwu4g-6tmtk2','q14p493s-1r89luy'],
+  ['qxkfxei-15yclbi','q14lx5l6-10s6mtc'],
+  ['q1fvodw2-56snne','q1x6t8qd-1cbjnnd'],
+  ['q1ypf4nn-1ijcmt1','q1to90ij-1xeierh'],
+  ['q3v5vm0-1d2kdy0','qhhqf9w-jiishi'],
+  ['qbt650v-104b7sr','q37zsdn-18l6m8l'],
+  ['q37ny5k-vzd8bq','qdqwfxs-1uua8by'],
+  ['q1nu598j-x9t98b','qlspygr-1bx7vzn'],
+  ['qx709bv-rl5061','q4sa3kz-1fguvqv'],
+  ['q18lm44y-b0e2bs','q15ejzui-w8s9hc'],
+  ['q1puf9qv-1xp9ijh','q1imllxn-14i65v'],
+  ['q8oirkd-1lmefht','q1kp252t-fj570n'],
+  ['q1sd3t0t-181hwt','qeflbbc-hgh0gu'],
+  ['qm751m8-sb8nf6','q1n6dhh1-4vykcv'],
+  ['qfyomv4-3vllgq','qqxstx5-xw4069'],
+  ['qhafz62-1w4ozoc','q14rj4wa-m337j4'],
+  ['q1fzkjxl-xmhwml','qrokgq9-1620crd'],
+  ['q1g7l4e5-1mherv5','q1atxbou-s9jac2'],
+  ['q166x4b6-1dffob8','q16ge7s2-1v7lyl0'],
+  ['q1360o61-1rk8vyl','q1vbi6ag-76aghc'],
+  ['q16880x7-1hbpfer','qtdrar9-4koabv'],
+  ['q1g1i01d-1dmmhnf','qeyh2f0-1rw7pik'],
+  ['q3qzky-1nnrhi6','qoi0t03-y695vp'],
+  ['qo54gm6-1ds93by','qw5xbyl-73lond'],
+  ['q1bevycv-1va4no9','q1ng8lq9-1vgerex'],
+  ['q1gxbqhr-1rzerrx','q1n1zssq-1l10m72'],
+  ['q1um6hlo-16dedty','q109h4dj-1qio16n'],
+  ['q16esfo-1e5vb7a','q1rpuxe6-ypgty8'],
+  ['q8mmwt3-wfv5g3','q1j4t4q0-ggdmr8'],
+  ['q1sz1qu-w1sdy8','qm3r0xb-112omix'],
+  ['qt0566h-7cycnz','qagvw20-1ah411a'],
+  ['qgwwi12-ifgvxk','q1f30asm-9351j0'],
+  ['qtdo4cn-rrso1v','qkf1ip3-1uokvpz'],
+  ['qsjln7p-4pikr7','qagouxx-nukgxz'],
+  ['q1ih8b9k-1b0rx6a','q7nh0mg-dopxpi'],
+  ['q15yfgg5-66qsw5','qqq20o5-1kaqb2p'],
+  ['q158o8o-1tskeao','qlhnz4o-ehkuus'],
+  ['qv1b0au-edhf1e','q3vtkiu-12w4f92'],
+  ['qcjhxvr-11wprnz','qir10kw-1jfl4jw'],
+  ['q1884say-7jbopc','q98kn1o-1fhd92w'],
+  ['q903qj4-lynzgs','q1mbfebm-75h6hw'],
+  ['qtw3dfu-13lhl2y','qind7ds-cp0aky'],
+  ['qqc7kps-chznro','q1wcjc1q-15emc58'],
+  ['q1ejclqq-927u1o','q1w1g1m8-svg9f8'],
+  ['q3zxokq-2ssw3i','qkle7oc-nmt5li'],
+  ['qt4jmfu-1x0lmb0','qaff8zw-iiqf7o'],
+  ['qwa2u0b-u0u6vz','q1igq8eh-1d7i0hj'],
+  ['qbx24j1-1ecl8ol','q4i20pr-1jfhucd'],
+  ['qdyjn7z-1ai52fl','qhspwl5-1xkiqex'],
+  ['q1rxv76l-xx1qfr','q1voyvaz-1bm76bj'],
+  ['q8qsugh-15793t','q1cxmw0j-1hexk4x'],
+  ['q19h514y-1mz2cdo','q1mj0vqo-1bayk78'],
+  ['qw9v9td-1j9hmo3','qr0by3v-1qnpju3'],
+  ['qse2sen-113qjux','q1xhcyur-1pk24s7'],
+  ['qdv385t-1ocsl75','q9wnx0w-14okzi0'],
+  ['q2zhwin-fjzo13','q8fhupi-1b4zqka'],
+  ['qw8ywl9-1258ro9','qoreggs-1izkcla'],
+  ['q1g4gb6n-1stqm6d','qkhq5or-ppcbh'],
+  ['q1t3ljx2-gwvf20','q1pjzq0n-1pznor'],
+  ['q1evyhaq-eeccno','qmkuizs-1khojjs'],
+  ['q3ue80n-q02kbh','qxfahlq-1mrrgr4'],
+  ['q1eflo1s-x6vvrk','q17sl6vl-caykf1'],
+  ['qkyqxzy-1nxylb6','q64s4hh-10vixhr'],
+  ['qj3a9ij-17p14qz','q1y1k5to-dg8jhi'],
+  ['q4ek4z6-hnve96','q178s0wl-y5zdon'],
+  ['qag33kc-1g5u09i','qhkmcv0-1qu2duw'],
+  ['q1sbe77f-oxu9rt','q11rl263-w6qlh9'],
+  ['q7a461a-nslv3q','q14j6sln-z6zp5d'],
+  ['qq5dnc5-1gq0boz','q1iot4jr-1vhb6bf'],
+  ['q1xczt1k-ubvruk','q8k2fjg-zp2yos'],
+  ['q188b560-1runbjw','q1dey3gg-1d4dcr0'],
+  ['q1bv7oe3-1q55vl7','q18i6njq-1se68fo'],
+  ['q17cnzx2-lehwri','q1u6lmbs-ya0bm0'],
+  ['qlo4z9l-e1vd01','qc85t19-56g8bp'],
+  ['q1fx32nb-3ledvp','q1owfui2-16nuw62'],
+  ['qasiu35-snazlh','q882epm-m6woam'],
+  ['qcbmqdw-16xmc3c','qj1892c-15h1rpo'],
+  ['q1av8igh-o6itrt','q1sors2w-cnb16a'],
+  ['q12oq4g8-11hdpwi','qt1azjg-1u6ceeq'],
+  ['qykdrl3-ofvjuj','q1jdjyn4-1e6t256'],
+  ['q1rleu7f-qxbgjp','q5141cm-1d0zhda'],
+  ['q1dy2ma8-1v32ohu','quimj6p-t56kcj'],
+  ['q10vsi37-s6rslf','qlaiqde-dpns1u'],
+  ['qxmlbp-18abo4z','qo3lak8-1mcmd4i'],
+  ['q13t16x-1hkq75','q1hlq3fe-1kd4074'],
+  ['qp7ettg-1xyh7hg','qrlford-1223pph'],
+  ['qt8hx6o-1t1yvnq','qpfc3lb-1ymzpud'],
+  ['q1ih71b6-t4xzpa','q8hw8t8-jza3hs'],
+  ['q1iu5gmg-7m0b1q','qopfhz3-8oz68h'],
+  ['q1bkuj6c-xu4egq','q1gl95dy-1yoe0fi'],
+  ['q3u7kbh-1pldu19','qqptdkc-1q8hx76'],
+  ['qs04e4q-1xtqj3e','q19c5oav-8g9c5b'],
+  ['qgeitfc-tp3n8i','q1yjet2x-aplw3x'],
+  ['qy3hj06-cxjqyu','q1upln7i-165a1ig'],
+  ['q1qbgpoy-9kawk6','qrmci6j-zi18jx'],
+  ['q1pzd3cb-vyz4ed','q1hg6ep6-jij3nc'],
+  ['q1oosri9-1auz90x','q1mwp6uv-1slzv5h'],
+  ['qm17ztg-1rpqug','q8ghksr-1hfhkol'],
+  ['q1gj22vi-1nlwlga','q1u4fp0m-1h4kmes'],
+  ['q12p7oii-9li9o2','q1ftkeie-6ve1jw'],
+  ['q1lnsyov-fn7twp','q1z01u77-zzm85j'],
+  ['qv0m5ft-1ol80i5','q1x28bex-tcbxer'],
+  ['q5fpgyj-onxw7d','qh1pntb-x2wt5z'],
+  ['q1l8s2ra-1jxamrq','q15cipnm-1nrk9uw'],
+  ['q1459zj5-5p2usb','qf1xyvl-ur1o1h'],
+  ['qqtyfup-1x1en2z','qqbmt7d-13hxoad'],
+  ['q17qgqy-129wkp0','qnx7fhe-1f3azai'],
+  ['qpy25z6-wjisba','q1da7dxa-q9mhq0'],
+  ['q1ie7pn2-1a4nyzg','q4zog2u-m41sky'],
+  ['q7715as-3e00d0','q1icf2hs-7gyce2'],
+  ['q1paca6w-6zqrhu','q1522ap8-1dhij18'],
+  ['q1d4hjrp-leydv','q481z9h-1gd84sd'],
+  ['qqu3wz3-1adznjj','q1w3h7un-148c8sh'],
+  ['q1rd62b4-gt7bdo','qd1tru4-5xipv6'],
+  ['qkn1o1u-e4chlc','q1skkjwe-1cvvmny'],
+  ['q1jkv6et-f15ti7','qtmoxtd-118jy0h'],
+  ['q1nt6px9-1tt8o67','q9u6e0d-48u4fl'],
+  ['qxvqwl1-4z8ai3','qwapu91-5ljzd1'],
+  ['q18gcqpr-1uwirhx','qnmdgmr-10cqqxn'],
+  ['q1f47yvr-pin0a1','q1moitkf-1u4rdmv'],
+  ['q1b37bm7-1u5hhg3','qfsu3jb-e2nf5p'],
+  ['q1th9u4l-1qboqzp','qsizk9h-1vx364r'],
+  ['qfphck5-1rs77kz','q1fueac5-1k0l03x'],
+  ['qj7t9ls-tp7ugw','qs2h7b8-1ax14oe'],
+  ['qcumso6-fov5n8','qfph4xe-qn3s3e'],
+  ['q1kjs8ek-18vgqdi','q1nyj2p0-1lbj6js'],
+  ['q8b1qjg-ryqwey','qhp6li4-1lx79is'],
+  ['q18234ps-zarhgi','q19qq080-147e7kc'],
+  ['q1qctahm-hng2bw','qqnm9cu-1sq4u5e'],
+  ['q1424vsl-bwfo03','qd8a9el-18wzvl9'],
+  ['qv862ph-zxmz6z','q152engh-1gk5hh'],
+  ['q15gfjip-nwdj47','q1dptymp-1jraeqx'],
+  ['q1uqn0ml-1q23trv','q1deca1d-17sexp1'],
+  ['qqrdh01-n9v75x','qaer953-o311of'],
+  ['qhz7psf-s6iwkb','qxdu3xv-1bk1wfp'],
+  ['q13nyejg-3dnv1s','q1yappin-11y9nzp'],
+  ['qy0uu7l-1lklxdf','q1sr9qsa-h7smas'],
+  ['q26666w-1yc5tig','qhvwi0r-1700m8p'],
+  ['q1x81poy-b38370','q1gaepuu-1nwfhpi'],
+  ['q2guulw-gp0dqc','q16m6m0t-cgg8un'],
+  ['q19ou6yt-owncel','q1o5rgbw-1bee1yi'],
+  ['q1wbiyjn-q89djb','qawqtb6-1ej70wo'],
+  ['q1vrv2fw-1scg3dy','qy3lodk-prom0i'],
+  ['q19ky4oy-v2tl5g','q1qo1udj-1av890x'],
+  ['qafa422-wp52b6','qwlcpb6-1nv6n56'],
+  ['q11ezdgx-1ryfl7l','q1faew96-84iroc'],
+  ['qwlgr2n-tgyunv','qhmy764-439j4e'],
+  ['qi5a706-1xbcfdg','qscac9p-1s9fpr9'],
+  ['q13k67ah-13r08lt','qzivcuy-1uhlono'],
+  ['q1twqje5-1h1m8d7','qfthrqh-1eol0ar'],
+  ['q1fnmrac-ggojhi','ql19vdz-tqbfdv'],
+  ['q13276r5-1e6k6kt','q1upzgs8-yc5tyg'],
+  ['q1t3o7xs-ejbs1q','qcc5ysi-yx02x2'],
+  ['q1wujs9x-bcd9yd','q18ny7ri-1xj9eo'],
+  ['qex9xs1-z6276t','qzayem0-7i1gxs'],
+  ['q1g3tyqz-1eujvrj','q3hl24n-r3gbkn'],
+  ['q1rnwn37-1aykwvl','q1cm4i70-6rfn78'],
+  ['q1e89r3t-pwcq7f','q1m2dsqx-q5ynw3'],
+  ['q1bgacmy-1e00xni','qqpqa0c-1bxs546'],
+  ['q1tpbg46-1fst68k','q1t6sg1v-1eosfg1'],
+  ['q1l97jh1-1n0i2qn','q1l00eed-1h3w2vb'],
+  ['qooan1w-1x294ie','qeppdlr-orvlqr'],
+  ['qbz7jmt-35hmvl','q1hw7hku-o6ygr8'],
+  ['q11f9s15-tnyxl9','q15ekf2f-x9hgxh'],
+  ['q1faecxs-13y8ncw','qrjtjkz-yvenr9'],
+  ['qx607w7-1991qdz','q10q3r0f-8372tr'],
+  ['q1c5mi6u-10h01ui','q1l6ykwb-htt4lb'],
+  ['q17p8hhy-1oyos4u','q1z0hssk-18aa0wm'],
+  ['q1jrx8iu-wyse1m','qwjo6f5-3wjstb'],
+  ['q1ejk76g-1h9kt08','q1f1e9jo-1sqhfsw'],
+  ['qbqbbmv-1i9mod9','qxm9tfo-ci5yim'],
+  ['q1r22c6d-1ljqo3v','qp7d7f7-hxzo0b'],
+  ['qhunvqc-j5nm0s','q1u17imj-14twhiv'],
+  ['qscw4h7-1ssgubv','q8nsfxv-1mhla6r'],
+  ['qgefx6e-gq69x0','q1a5iklr-1wjablb'],
+  ['q14sfrp1-1mgvaex','q5pcici-o4gnes'],
+  ['q35dhcc-mntxjc','qkhmws-1pp44q8'],
+  ['q1nfm3qf-10783fn','q13y57ug-1r83848'],
+  ['q52de5r-rm5vp1','q120xdz1-kz1fff'],
+  ['qdc4zoh-1iibi09','q2fpt81-ejlh9n'],
+  ['q73hs2t-1f55g6h','qsbtv43-lw2y1j'],
+  ['q5k2g1j-1ly6hk9','q1tict4z-gsoyf3'],
+  ['qoyh3s5-s136kj','q1owntq3-12qxn1d'],
+  ['qie9oft-1h6joj3','qc8vw67-1lca4iz'],
+  ['q15l6jbd-i02bv5','q1ai04id-edh0wn'],
+  ['q1xa1pjc-thxvgo','qoviiyq-15ck5pw'],
+  ['q56fyfr-16hs4jf','qs0m5jt-14q7rmn'],
+  ['q8dieee-1fnms1q','qsallz7-1fkfutx'],
+  ['qhowzyn-gsm7bf','q64qwil-1e2ah65'],
+  ['q1ngweuv-1pflmud','qqsi18j-1lpf2rt'],
+  ['q1s2b1ur-bn4fzj','q4t7dte-1hwyvqe'],
+  ['q1hwj15a-1de59qc','q6v2ep4-at01k0'],
+  ['q1q7id90-1r7jpd0','q9ravqx-3oxl49'],
+  ['q1t63suc-gzmslw','q857pvs-1trq9a0'],
+  ['qucpx1j-nclsp','qb6paht-1frfnpx'],
+  ['q1i5szvh-dbei77','q147b2zz-1j7nelr'],
+  ['q14hgw0v-wyocsp','q1828iuj-psd4kl'],
+  ['q1jndvyt-t9bdpz','qct9ovx-15wt00r'],
+  ['q2aojqx-ebj03v','qan8kyv-14mx9tz'],
+  ['qqprns6-yfatkm','q1j776hs-1u78aka'],
+  ['q1lg2kvf-1hgywtp','qyr4hnd-10kbiqp'],
+  ['q80tiz8-1tztm8k','q17l2v3q-164vac8'],
+  ['q1kru88i-1kf1aqu','qw9l51o-1be1wmi'],
+  ['qt6kl2u-1oivv9k','quf6flq-148r92c'],
+  ['q1cyszlm-10q7ro6','q1fnt0bi-xg26fo'],
+  ['qvocmgd-1w5qmmn','q197wo5j-155nzpn'],
+  ['q1q0403f-1fpu3bx','q7zje13-154ny1d'],
+  ['qbttj3w-refyn8','q1pja0hd-o8xg8p'],
+  ['qdnjat7-fsq6jr','q12nfgqt-wmh9h1'],
+  ['q1ns66u4-dj8nba','q1jb8jkw-6wtzpg'],
+  ['q1dfws12-klocb2','q2zui1w-x4hs8c'],
+  ['q1nk7ic8-odlpyi','q1dmuhd0-hjv5m0'],
+  ['q1kmt76y-1xt21xy','q1dqef3i-yifiqc'],
+  ['q1ow6pz4-n50z2k','q5ny3jq-exnooe'],
+  ['qjxrqwv-uzggtt','q16uc5h9-8ix18z'],
+  ['q1bm6r3n-156fzjt','qisoa07-1i31jwb'],
+  ['qbkfcr1-1q41zav','qybqowv-18vv5ud'],
+  ['q1njgzlu-12m7vs2','q134fzz8-15n2m0w'],
+  ['q1ef1nrq-coyptq','q1nxesp0-w8ogkc'],
+  ['q1mng8ns-1mwwhmk','q1hk5fsy-e66r4u'],
+  ['qketlsb-1obhhc7','q1p2e2if-1m8m5tx'],
+  ['q3rnoze-1fdfpxq','q114aeug-wfadpo'],
+  ['qmzls3r-1mciur','qubnupl-1y1613l'],
+  ['qnh80e0-14zbr7g','q1rcb7qu-11w3bku'],
+  ['q17ds61b-1m1b6g5','q1estp4y-1911bbk'],
+  ['q44qmau-hwhtgi','q66061z-1p39hm5'],
+  ['q3lody8-1qeynpi','q19okwlf-c14zzh'],
+  ['q12uznsu-1a9cpni','q15nmijn-1q6jwtl'],
+  ['qk1ynpk-101q4j4','qdemqn0-1oz8boe'],
+  ['qdgp4tu-1qbjwdy','q1q7dclf-4jjt7p'],
+  ['q1uj34jp-6d2hdx','q9h9g1c-axm1mw'],
+  ['qbak103-197ivor','qte9e8a-1uzc1r2'],
+  ['qtc6hgr-10gbk1h','qmyrwtz-113ufnv'],
+  ['q7vshfk-195jxbq','q1h2uyke-xd8ow2'],
+  ['qij90km-1jd8k6o','q9zxl4v-1vv2o8j'],
+  ['q1pymbh2-394i7c','q1688rdw-1mso0no'],
+  ['q1phciiq-yo0xd8','ql74k09-1oki3y3'],
+  ['qgylohm-1pd4ptk','q1gnaxqr-1ibwu6x'],
+  ['qpoenwk-fkd61o','q1ppl2ga-upmu20'],
+  ['q1sjhst-1pouf6t','qwgf8ez-13wq6kf'],
+  ['q1ejfw5u-tn7ty4','q1r66rro-1nz04vc'],
+  ['q1sra8n0-6wbz7k','qn9bzns-glwksa'],
+  ['q1ysauuy-1x5avem','q15inl6e-ety284'],
+  ['qbsdekf-1wuk5yz','q16xico8-17fwjk8'],
+  ['qu0ykeu-gt0c3q','q1p9g41h-19rachh'],
+  ['q1sakwtz-cxqn1','q4m2apw-ybp1im'],
+  ['qomsula-x7p0rg','qlizfhf-1ftpqof'],
+  ['q1y72ecy-18375ow','qnxaxen-1v6seyr'],
+  ['q11aqwmq-1pmala','q14j45s5-19mzdv1'],
+  ['qgtl36w-1s0m34o','q2xrqkr-11k13qj'],
+  ['qbagh24-1xb1d0o','q1l3pact-q6r03f'],
+  ['q1n4scle-13hiwpc','q8ydy2r-vzed37'],
+  ['qxiw48h-xhjr0d','qsh16nc-5i3wm8'],
+  ['q16u8s8h-1rm807j','qgmf30y-bc8anw'],
+  ['q1ln1eau-9cklym','quezwtv-wufx31'],
+  ['q1cohcww-1m8v3dq','qob7xry-1kta83s'],
+  ['q1vrjgcv-1jibsgr','q1o3acng-1cdoere'],
+  ['q17ugu4u-1esdtg8','q1c4tae9-1taubwr'],
+  ['q19bbmkk-19ds69k','q1w3b27x-xbz189'],
+  ['q17z6ou4-1fwqs58','q6i3ptl-hztcjh'],
+  ['qffip4k-785vh6','q1utpmvt-bdx6qj'],
+  ['q6y7f0j-1v31y2p','q6yopre-1g4ut1u'],
+  ['qarv5l4-1plr1um','qwkh8s5-147s4f3'],
+  ['qo1xid6-ryqbyi','q1ipk7bz-ws5g49'],
+  ['qqhsgy7-1gt8s8l','q7nwm2m-1ca5ecm'],
+  ['q18m8ey3-1mzlbph','q1wiwmcu-1lbuzva'],
+  ['qp7blxg-f2jvkq','q19olyp-9wu7dn'],
+  ['qxhzdcw-141mgqk','qlxzlg1-1ubi6nx'],
+  ['q6jqxwh-122va4b','q9jq3le-1as0716'],
+  ['q1otj1m8-19fwb4y','qga38bl-1j4fvch'],
+  ['q14rku7l-1goa74p','q1v5xaiq-1w4r8zc'],
+  ['qfyayy2-mc5a20','qctellx-z1t7x7'],
+  ['qg4j5hi-bwpbne','q1i0eeuv-re0nuj'],
+  ['qje54mt-1c86jjn','q1j3de4w-1gp71r4'],
+  ['q1zvhzx-18a94nb','q10q9tho-1jqhxhw'],
+  ['qfhrsvx-1nd6amd','q1y4druu-178z3ee'],
+  ['qxoy5bq-1ovdsf8','q1ba0rhj-12iy22f'],
+  ['q1d57369-m3e0vz','qbqx1ey-bw678e'],
+  ['qp0fi7v-h9avfp','q1sdarj8-5dmrw2'],
+  ['q15bw37c-1iqwhti','q13xjavx-13xhyvz'],
+  ['q1tdfdb0-13acoty','qejcetf-8rdlpd'],
+  ['qbdfz7q-17ywj4a','q1kox5bf-jt6eqr'],
+  ['qyhhgti-1jw5gis','q1d5iab9-1kaw7hv'],
+  ['q1flaug4-1uezgy','qx1gqxj-6atvtn'],
+  ['q1th151r-jc13nd','q1wciimn-e6d62x'],
+  ['q129cvtr-rvgokf','q2fi8g9-14nyybv'],
+  ['q1gzc1ja-87a26k','q11qnjuu-ncoz7c'],
+  ['q19if08x-1t5avsv','q2b4h8x-zoi39n'],
+  ['qal4ous-1ka05kw','q1wqueo0-1e0wos4'],
+  ['q1egjzn9-13jwkzv','qf8r3ig-1cxc1b0'],
+  ['qudk512-wvtfre','qrorg93-srmz7t'],
+  ['qo5q9xf-16i0zjb','q1biqjx-1dwho8n'],
+  ['q13azmdo-1k43ga0','q168ffp3-15z9pup'],
+  ['qhh5esw-15xccbi','q8l0ep-afeed7'],
+  ['q1llmmhh-1lnard5','q1drz01w-1czd9z0'],
+  ['qmjo09l-e9bdl3','qgz90cq-1n017ve'],
+  ['q3a7xfo-jxi374','q1ngulqk-xfp4q'],
+  ['q1wfe8gv-1qw109p','q1vpi9c3-qzuos5'],
+  ['qtjwk3s-hmx7fu','q1j1u2jb-8g2kwl'],
+  ['q1j06vmy-a8on78','qwci5t9-e04lsb'],
+  ['q1fwxjmf-18kmbel','qgqu2b8-16lyq4e'],
+  ['qh9a8ur-1cee7gr','q13dwe8i-t1hdy0'],
+  ['qj2us72-q6ttpc','qyq80nr-3hq4p1'],
+  ['qg2lr1u-1ski74','q19pwhgb-1ehewc9'],
+  ['q114vpv2-1n647ro','qokqm3f-1hceosf'],
+  ['q16yea7l-s3w015','qd42sow-6y4h1y'],
+  ['q1s60x2s-n1eu3i','q10vfnmn-1281igx'],
+  ['qppn9op-1lq44qb','qtaf6cy-g2y59o'],
+  ['q1fkik2k-hk197a','qsxk2ab-8aa361'],
+  ['qb75s9c-1uhjf36','qfeuicp-bgerkt'],
+  ['q308r4h-t50i87','qt658o0-1kd6whk'],
+  ['q1t4fwpu-ytaa4q','q1hu2wzv-6ftbn9'],
+  ['qkp8p5t-k6z089','q1vfgeqo-1c6ist2'],
+  ['qgekg9q-18n7dw4','q18suamp-1ynt0qz'],
+  ['q4dl6ja-ahxfcu','q47mjwd-mmucwx'],
+  ['q9pq049-18o1fa9','qq3muxq-1f0cylm'],
+  ['qgppmrc-zfqcrq','qgrvtkj-isx7l9'],
+  ['q19njyt1-1t13z4p','q1fja9yo-1dw9xde'],
+  ['qe34h0r-15hsh3h','q56sv0c-g7d686'],
+  ['q15my8ei-41kmbc','qnrdly8-imvm4a'],
+  ['q13mbk7c-6dcfy','q1lxray4-1kalohe'],
+  ['q1ttr83r-1vtfmpb','q1oaa7d-z2koa5'],
+  ['q6i9663-id4rfh','qj1o2j3-jolg41'],
+  ['qrk5wte-y1av9i','qjibc33-rnxwbt'],
+  ['q2qtpwv-18j120r','q4wtz7n-zw933r'],
+  ['q195x7j1-4fw71v','q1a0xu63-1b255pt'],
+  ['qy8u5tv-6j3vb3','q1afg6s7-1u1reib'],
+  ['q1jtlt64-4pj61s','q180c52o-91q770'],
+  ['q1s0z17-4sfxeh','q1xpvcoh-1pnocd7'],
+  ['q12rwe97-tuxrub','qcvz0rj-iapj27'],
+  ['qo52swj-1ir7iqd','qykuntb-oiwpax'],
+  ['q1n9jbo4-174nv90','q6tysit-1pk8dr3'],
+  ['q1nzc5vf-1hxyrn','q179guyo-59gx9i'],
+  ['q75pofg-1w8ppfq','q1k3rsza-c1jthg'],
   ['q1wi3xis-1hitm2w','q1smh6gd-i3l5mh'],
   ['q15kz5p8-1kafzwq','q1wgqalj-h0i1fj'],
   ['qp898ny-tpg8a0','q18vulqk-uuamdq'],
@@ -748,6 +1108,28 @@ const revisedIDs = new Map([
 ]);
 // Preserve saved choice IDs when revised distractors change lexical rank.
 const priorRanks=new Map([
+  ['qeyh2f0-1rw7pik','2301'],
+  ['qw5xbyl-73lond','2013'],
+  ['q1ng8lq9-1vgerex','2013'],
+  ['q1n1zssq-1l10m72','3012'],
+  ['q1xhcyur-1pk24s7','1023'],
+  ['qpfc3lb-1ymzpud','1023'],
+  ['qopfhz3-8oz68h','1023'],
+  ['qdemqn0-1oz8boe','1023'],
+  ['qmyrwtz-113ufnv','1032'],
+  ['q1ppl2ga-upmu20','2103'],
+  ['q1r66rro-1nz04vc','0132'],
+  ['qn9bzns-glwksa','0132'],
+  ['q15inl6e-ety284','0132'],
+  ['q1biqjx-1dwho8n','1023'],
+  ['q168ffp3-15z9pup','1230'],
+  ['q8l0ep-afeed7','1023'],
+  ['q1drz01w-1czd9z0','1230'],
+  ['q1ngulqk-xfp4q','1203'],
+  ['q1vpi9c3-qzuos5','1230'],
+  ['qgqu2b8-16lyq4e','1230'],
+  ['q13dwe8i-t1hdy0','1230'],
+  ['qyq80nr-3hq4p1','1023'],
   ['q18vulqk-uuamdq','2301'],
   ['q172z7ya-18u8wy8','3102'],
   ['q1f15c8o-17ledmg','1302'],
@@ -1062,7 +1444,7 @@ function identify(item) {
 // choice IDs in displayed order, just like the original picks and flags.
 function encodeRun(r, slots) {
   return {
-    format:3, revision:13, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
+    format:3, revision:21, ids:r.ids.map(i=>slots[i].id), order:r.order, flags:r.flags,
     picks:r.picks.map((p,i)=>p===null?null:slots[r.ids[r.order[i]]].choices[p]),
     pos:r.pos, endAt:r.endAt
   };
@@ -1262,6 +1644,66 @@ const batchElevenCredit = {
     "c3"
   ]
 };
+const batchTwelveCredit = {
+  "qyq80nr-3hq4p1": [
+    "c3",
+    "c0"
+  ],
+  "q19pwhgb-1ehewc9": [
+    "c0"
+  ]
+};
+const batchThirteenCredit = {
+  "qn9bzns-glwksa": [
+    "c1"
+  ]
+};
+const batchFourteenCredit = {
+  "qmyrwtz-113ufnv": [
+    "c1"
+  ],
+  "q1h2uyke-xd8ow2": [
+    "c2"
+  ],
+  "q9zxl4v-1vv2o8j": [
+    "c3",
+    "c0"
+  ],
+  "q1688rdw-1mso0no": [
+    "c1"
+  ],
+  "ql74k09-1oki3y3": [
+    "c2"
+  ]
+};
+const batchFifteenCredit = {
+  "qdemqn0-1oz8boe": [
+    "c1"
+  ]
+};
+const batchSixteenCredit = {
+  "qscac9p-1s9fpr9": [
+    "c1"
+  ]
+};
+const batchSeventeenCredit = {
+  "q1hg6ep6-jij3nc": [
+    "c2"
+  ]
+};
+const batchEighteenCredit = {
+  "qpfc3lb-1ymzpud": [
+    "c1"
+  ],
+  "qopfhz3-8oz68h": [
+    "c1"
+  ]
+};
+const batchNineteenCredit = {
+  "qhhqf9w-jiishi": [
+    "c1"
+  ]
+};
 const previousKeys = {
   "q4mh5vz-7avbzf": [
     "c1",
@@ -1364,6 +1806,38 @@ function decodeRun(record, slots, index) {
     }
     if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12].includes(record.revision)) &&
        batchElevenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13].includes(record.revision)) &&
+       batchTwelveCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14].includes(record.revision)) &&
+       batchThirteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].includes(record.revision)) &&
+       batchFourteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16].includes(record.revision)) &&
+       batchFifteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17].includes(record.revision)) &&
+       batchSixteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18].includes(record.revision)) &&
+       batchSeventeenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19].includes(record.revision)) &&
+       batchEighteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
+      answers.push(item.a);continue;
+    }
+    if((legacy || record.revision===undefined || [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20].includes(record.revision)) &&
+       batchNineteenCredit[item.id]?.includes(legacy?'c'+codes[j][1][p]:p)){
       answers.push(item.a);continue;
     }
     // Preserve historical credit for valid modes and ambiguous science prompts.

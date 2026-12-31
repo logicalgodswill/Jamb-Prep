@@ -1,4 +1,6 @@
 ID,Parent,Objective page,Requirement IDs,Content pages,Skill,State
+P40-O12.1,P40-O12,18,P40-C03,17,identify isotopes from proton and neutron counts,local rubric met
+C15-O27.1,C15-O27,9,C15-C21,9,distinguish uses of coke and synthesis gas,local rubric met
 C05-O01.1,C05-O01,3,C05-C03,3,evidence for a mixture,local rubric met
 C05-O01.2,C05-O01,3,C05-C02,3,identify dry volume proportions,local rubric met
 C05-O02.1,C05-O02,3,C05-C02,3,remove condensable impurities,local rubric met
@@ -454,3 +456,520 @@ C03-O06.2,C03-O06,2,C03-C09,2,diffusion ratios,local rubric met
 C03-O06.3,C03-O06,2,C03-C09 C03-C12,2,molar volume and vapour density,local rubric met
 C03-O06.4,C03-O06,2,C03-C09,2,partial pressures,local rubric met
 C03-O06.5,C03-O06,2,C03-C11,2,ideal gas calculation,local rubric met
+M03-O01.1,M03-O01,2,M03-C02,2,combine integer and fractional indices,local rubric met
+M03-O01.2,M03-O01,2,M03-C04,2,normalise scientific notation,local rubric met
+M03-O02.1,M03-O02,2,M03-C08,2,convert between logarithms and powers,local rubric met
+M03-O03.1,M03-O03,2,M03-C03,2,equate powers,local rubric met
+M03-O04.1,M03-O04,2,M03-C05 M03-C06,2,apply logarithmic laws with domain restrictions,local rubric met
+M03-O04.2,M03-O04,2,M03-C07,2,change base in applications,local rubric met
+M03-O05.1,M03-O05,2,M03-C09,2,extract square factors,local rubric met
+M03-O05.2,M03-O05,2,M03-C09,2,rationalise denominators,local rubric met
+M03-O06.1,M03-O06,2,M03-C09,2,collect like radicals,local rubric met
+M03-O06.2,M03-O06,2,M03-C09,2,multiply surds and conjugates,local rubric met
+P04-O01.1,P04-O01,3,P04-C02,3,classify motion,local rubric met
+P04-O02.1,P04-O02,3,P04-C03,3,relative velocity on a line,local rubric met
+P04-O03.1,P04-O03,3,P04-C04,3,net force and acceleration,local rubric met
+P04-O04.1,P04-O04,3,P04-C05 P04-C06,3,contact pushes and pulls,local rubric met
+P04-O05.1,P04-O05,3,P04-C07,3,field interactions,local rubric met
+P04-O06.1,P04-O06,3,P04-C08 P04-C09,3,speed velocity and acceleration,local rubric met
+P04-O07.1,P04-O07,3,P04-C10,3,derive and use constant acceleration relations,local rubric met
+P04-O08.1,P04-O08,3,P04-C11,3,vertical motion,local rubric met
+P04-O09.1,P04-O09,3,P04-C12,3,distance gradient,local rubric met
+P04-O09.2,P04-O09,3,P04-C12,3,velocity graph area,local rubric met
+P04-O10.1,P04-O10,3,P04-C13 P04-C14,3,tangent rates,local rubric met
+P04-O11.1,P04-O11,3,P04-C15 P04-C16,3,derive level trajectory relations,local rubric met
+P04-O12.1,P04-O12,3,P04-C16 P04-C17,3,level flight,local rubric met
+P04-O12.2,P04-O12,3,P04-C16 P04-C17,3,launch from height,local rubric met
+P04-O13.1,P04-O13,3,P04-C21,4,impulse and momentum vectors,local rubric met
+P04-O14.1,P04-O14,3,P04-C22,4,force graph area,local rubric met
+P04-O15.1,P04-O15,3,P04-C18,3,Newton laws and interacting bodies,local rubric met
+P04-O16.1,P04-O16,3,P04-C19,3,inertia versus applied force,local rubric met
+P04-O17.1,P04-O17,3,P04-C20,3,fixed force mass dependence,local rubric met
+P04-O18.1,P04-O18,4,P04-C23,4,isolated collisions,local rubric met
+P04-O19.1,P04-O19,4,P04-C24 P04-C25,4,angular speed and acceleration,local rubric met
+P04-O19.2,P04-O19,4,P04-C26,4,inward force and rotating frames,local rubric met
+P04-O20.1,P04-O20,4,P04-C27,4,circular dynamics,local rubric met
+P04-O21.1,P04-O21,4,P04-C28 P04-C29 P04-C30 P04-C31,4,period and frequency,local rubric met
+P04-O21.2,P04-O21,4,P04-C32,4,SHM velocity and acceleration,local rubric met
+P04-O22.1,P04-O22,4,P04-C33,4,SHM energy transfer,local rubric met
+P04-O23.1,P04-O23,4,P04-C34,4,forced vibration mechanisms,local rubric met
+P04-O24.1,P04-O24,4,P04-C34,4,resonance and applications,local rubric met
+C02-O01.1,C02-O01,1,C02-C01,1,carbon scale and formula mass,local rubric met
+C02-O01.2,C02-O01,1,C02-C01,1,convert mass and amount,local rubric met
+C02-O01.3,C02-O01,1,C02-C01,1,count specified entities,local rubric met
+C02-O01.4,C02-O01,1,C02-C01,1,composition and empirical formula,local rubric met
+C02-O02.1,C02-O02,1,C02-C01,1,constant composition,local rubric met
+C02-O02.2,C02-O02,1,C02-C01,1,multiple proportions,local rubric met
+C02-O02.3,C02-O02,1,C02-C01,1,reciprocal proportions,local rubric met
+C02-O02.4,C02-O02,1,C02-C01,1,closed mass balance,local rubric met
+C02-O02.5,C02-O02,1,C02-C01,1,combining volumes and equal gas amounts,local rubric met
+C02-O03.1,C02-O03,1,C02-C01,1,interpret mass and volume slopes,local rubric met
+C02-O04.1,C02-O04,1,C02-C01 C02-C02,1,derive reacting amounts,local rubric met
+C02-O04.2,C02-O04,1,C02-C01 C02-C02,1,gas stoichiometry,local rubric met
+C02-O04.3,C02-O04,1,C02-C01 C02-C02,1,limiting reagent,local rubric met
+M05-O01.1,M05-O01,2,M05-C02,2,isolate a variable and check divisors,local rubric met
+M05-O02.1,M05-O02,2,M05-C06,2,evaluate a remainder,local rubric met
+M05-O02.2,M05-O02,2,M05-C05 M05-C06,2,test roots and factors,local rubric met
+M05-O03.1,M05-O03,2,M05-C03,2,combine and multiply polynomials,local rubric met
+M05-O03.2,M05-O03,2,M05-C03,2,divide by a linear factor,local rubric met
+M05-O03.3,M05-O03,2,M05-C03,2,evaluate and retain domain exclusions,local rubric met
+M05-O04.1,M05-O04,3,M05-C04,2,factor quadratics and cubics by grouping,local rubric met
+M05-O04.2,M05-O04,3,M05-C04,2,recognise a perfect square,local rubric met
+M05-O05.1,M05-O05,3,M05-C07,3,linear and quadratic intersections,local rubric met
+M05-O05.2,M05-O05,3,M05-C07,3,eliminate a variable in linear pairs,local rubric met
+M05-O06.1,M05-O06,3,M05-C08,3,classify turning points,local rubric met
+M05-O06.2,M05-O06,3,M05-C08,3,interpret a graph in context,local rubric met
+P05-O01.1,P05-O01,4,P05-C02,4,identify universal attraction,local rubric met
+P05-O02.1,P05-O02,4,P05-C02 P05-C05,4,scale forces and field strength,local rubric met
+P05-O02.2,P05-O02,4,P05-C08,4,orbit and apparent weight,local rubric met
+P05-O03.1,P05-O03,4,P05-C04,4,distinguish path dependence,local rubric met
+P05-O04.1,P05-O04,4,P05-C03,4,potential from work per unit mass,local rubric met
+P05-O05.1,P05-O05,4,P05-C06,4,latitude and effective gravity,local rubric met
+P05-O06.1,P05-O06,4,P05-C07,4,mass versus weight,local rubric met
+P05-O07.1,P05-O07,4,P05-C07,4,escape speed and energy,local rubric met
+C12-O01.1,C12-O01,6,C12-C02,6,heat flow in physical and chemical changes,local rubric met
+C12-O01.2,C12-O01,6,C12-C02,6,calorimetry Hess and bond sums,local rubric met
+C12-O02.1,C12-O02,6,C12-C02,6,energy profiles and catalysts,local rubric met
+C12-O03.1,C12-O03,6,C12-C03,6,state changes and entropy,local rubric met
+C12-O03.2,C12-O03,6,C12-C03,6,mixing and hydration,local rubric met
+C12-O04.1,C12-O04,6,C12-C04,6,spontaneity and equilibrium,local rubric met
+C12-O05.1,C12-O05,6,C12-C04,6,balance enthalpy and entropy signs,local rubric met
+C12-O06.1,C12-O06,6,C12-C04,6,compute free energy with consistent units,local rubric met
+M14-O01.1,M14-O01,4,M14-C02,4,midpoint,local rubric met
+M14-O01.2,M14-O01,4,M14-C02,4,gradient and vertical lines,local rubric met
+M14-O01.3,M14-O01,4,M14-C02,4,extension to section ratios,local rubric met
+M14-O01.4,M14-O01,4,M14-C02,4,extension to collinearity and area,local rubric met
+M14-O02.1,M14-O02,4,M14-C03,4,straight-line distance,local rubric met
+M14-O03.1,M14-O03,4,M14-C04,4,distinct parallel lines,local rubric met
+M14-O03.2,M14-O03,4,M14-C04,4,perpendicular lines,local rubric met
+M14-O04.1,M14-O04,4,M14-C05,4,two points,local rubric met
+M14-O04.2,M14-O04,4,M14-C05,4,point and slope,local rubric met
+M14-O04.3,M14-O04,4,M14-C05,4,intercepts,local rubric met
+M14-O04.4,M14-O04,4,M14-C05,4,general equation,local rubric met
+M15-O01.1,M15-O01,4,M15-C02,4,right triangles and identities,local rubric met
+M15-O01.2,M15-O01,4,M15-C02,4,quadrants and negative angles,local rubric met
+M15-O02.1,M15-O02,4,M15-C02,4,exact standard ratios,local rubric met
+M15-O02.2,M15-O02,4,M15-C02,4,compound angles,local rubric met
+M15-O03.1,M15-O03,4,M15-C03,4,elevation,local rubric met
+M15-O03.2,M15-O03,4,M15-C03,4,depression,local rubric met
+M15-O04.1,M15-O04,4,M15-C04,4,bearings and reverse directions,local rubric met
+M15-O05.1,M15-O05,4,M15-C05,4,area from included angle,local rubric met
+M15-O05.2,M15-O05,4,M15-C05 M15-C07,4,sine rule,local rubric met
+M15-O05.3,M15-O05,4,M15-C05 M15-C07,4,cosine rule,local rubric met
+M15-O06.1,M15-O06,4,M15-C06,4,sine period and amplitude,local rubric met
+M15-O06.2,M15-O06,4,M15-C06,4,cosine graph readings,local rubric met
+P07-O01.1,P07-O01,5,P07-C02,5,distinguish transfer store and rate,local rubric met
+P07-O02.1,P07-O02,5,P07-C03,5,compare energy forms,local rubric met
+P07-O03.1,P07-O03,5,P07-C04,5,conserve mechanical and total energy,local rubric met
+P07-O04.1,P07-O04,5,P07-C05,5,analyse transfers,local rubric met
+P07-O05.1,P07-O05,5,P07-C06,5,force component versus position area,local rubric met
+P07-O06.1,P07-O06,5,P07-C02,5,work by a force,local rubric met
+P07-O06.2,P07-O06,5,P07-C03,5,kinetic and potential energy,local rubric met
+P07-O06.3,P07-O06,5,P07-C02,5,power and elapsed time,local rubric met
+P07-O06.4,P07-O06,5,P07-C04,5,efficiency,local rubric met
+P08-O01.1,P08-O01,5,P08-C02 P08-C14,5 6,energy sources,local rubric met
+P08-O02.1,P08-O02,5,P08-C03,5,renewability,local rubric met
+P08-O03.1,P08-O03,5,P08-C06 P08-C08,6,transition and diversification,local rubric met
+P08-O04.1,P08-O04,6,P08-C05,5,development impacts,local rubric met
+P08-O05.1,P08-O05,6,P08-C07,6,greenhouse mechanism,local rubric met
+P08-O06.1,P08-O06,6,P08-C07,6,spillage impacts,local rubric met
+P08-O07.1,P08-O07,6,P08-C07 P08-C11 P08-C12,6,compare sites and hazards,local rubric met
+P08-O08.1,P08-O08,6,P08-C04,5,local uses,local rubric met
+P08-O09.1,P08-O09,6,P08-C04 P08-C08,5 6,safe supply,local rubric met
+P08-O10.1,P08-O10,6,P08-C09 P08-C10 P08-C11 P08-C13,6,hydropower conversion,local rubric met
+P08-O10.2,P08-O10,6,P08-C15 P08-C16 P08-C17,6,solar devices,local rubric met
+C07-O01.1,C07-O01,3,C07-C02,3,saturation and supersaturation,local rubric met
+C07-O02.1,C07-O02,3,C07-C02,3,interpret cooling and curve intersections,local rubric met
+C07-O03.1,C07-O03,3,C07-C02 C07-C03,3,scale by solvent mass,local rubric met
+C07-O03.2,C07-O03,3,C07-C02 C07-C03,3,convert solution volume and amount,local rubric met
+C07-O04.1,C07-O04,3,C07-C02,3,temperature trends and exceptions,local rubric met
+C07-O05.1,C07-O05,4,C07-C04,4,select a compatible stain solvent,local rubric met
+C07-O06.1,C07-O06,4,C07-C05,4,distinguish molecular and dispersed phases,local rubric met
+C07-O07.1,C07-O07,4,C07-C05,4,light scattering settling and filtration,local rubric met
+C07-O08.1,C07-O08,4,C07-C05,4,classify everyday dispersions,local rubric met
+M11-O01.1,M11-O01,3,M11-C02,3,adjacent and opposite angles,local rubric met
+M11-O01.2,M11-O01,3,M11-C02,3,parallel lines and transversal,local rubric met
+M11-O02.1,M11-O02,3,M11-C03,3,triangle angle sums,local rubric met
+M11-O02.2,M11-O02,3,M11-C03,3,quadrilateral properties,local rubric met
+M11-O02.3,M11-O02,3,M11-C03,3,polygon sums exterior turns and diagonals,local rubric met
+M11-O03.1,M11-O03,3,M11-C04,3,central and inscribed angles,local rubric met
+M11-O03.2,M11-O03,3,M11-C04,3,cyclic quadrilaterals,local rubric met
+M11-O03.3,M11-O03,3,M11-C04,3,intersecting chords,local rubric met
+M11-O03.4,M11-O03,3,M11-C04,3,tangent angles,local rubric met
+M11-O04.1,M11-O04,4,M11-C05,4,construct a perpendicular bisector,local rubric met
+M11-O04.2,M11-O04,4,M11-C05,4,construct and bisect standard angles,local rubric met
+M12-O01.1,M12-O01,4,M12-C02,4,plane figures,local rubric met
+M12-O01.2,M12-O01,4,M12-C02,4,composite area and perimeter,local rubric met
+M12-O02.1,M12-O02,4,M12-C03,4,arc length,local rubric met
+M12-O02.2,M12-O02,4,M12-C04,4,sector area and boundary,local rubric met
+M12-O02.3,M12-O02,4,M12-C03 M12-C04,4,chords and segments,local rubric met
+M12-O03.1,M12-O03,4,M12-C05,4,cuboid faces and prism volume,local rubric met
+M12-O03.2,M12-O03,4,M12-C05,4,round solids,local rubric met
+M12-O03.3,M12-O03,4,M12-C05,4,pyramid volume and surface,local rubric met
+M12-O03.4,M12-O03,4,M12-C05,4,composite solids,local rubric met
+M12-O04.1,M12-O04,4,M12-C06 M12-C07,4,great circle and meridian,local rubric met
+M12-O04.2,M12-O04,4,M12-C06 M12-C07,4,distance along a parallel,local rubric met
+P06-O01.1,P06-O01,5,P06-C02 P06-C03,5,coplanar force balance,local rubric met
+P06-O02.1,P06-O02,5,P06-C04,5,closed triangle and polygon,local rubric met
+P06-O03.1,P06-O03,5,P06-C05,5,Lami theorem conditions,local rubric met
+P06-O03.2,P06-O03,5,P06-C05,5,calculate tension ratios,local rubric met
+P06-O04.1,P06-O04,5,P06-C06 P06-C07,5,moment balance,local rubric met
+P06-O05.1,P06-O05,5,P06-C07,5,perpendicular arm,local rubric met
+P06-O05.2,P06-O05,5,P06-C08,5,couple magnitude,local rubric met
+P06-O06.1,P06-O06,5,P06-C09,5,turning applications,local rubric met
+P06-O07.1,P06-O07,5,P06-C10,5,balance a rigid beam,local rubric met
+P06-O07.2,P06-O07,5,P06-C10,5,nonparallel support forces,local rubric met
+P06-O08.1,P06-O08,5,P06-C11,5,orthogonal resolution,local rubric met
+P06-O09.1,P06-O09,5,P06-C12,5,resultant magnitude,local rubric met
+P06-O09.2,P06-O09,5,P06-C12,5,equilibrant direction,local rubric met
+P06-O10.1,P06-O10,5,P06-C13 P06-C14,5,stability and centre of gravity,local rubric met
+C09-O01.1,C09-O01,4,C09-C02,4,proton transfer and properties,local rubric met
+C09-O02.1,C09-O02,4,C09-C02,4,natural and mineral acids,local rubric met
+C09-O02.2,C09-O02,4,C09-C02,4,soluble and insoluble bases,local rubric met
+C09-O03.1,C09-O03,4,C09-C02,4,count ionisable hydrogens,local rubric met
+C09-O04.1,C09-O04,4,C09-C02,4,indicator colours,local rubric met
+C09-O05.1,C09-O05,4,C09-C02,4,precipitation and neutralisation,local rubric met
+C09-O05.2,C09-O05,4,C09-C02,4,metal oxide carbonate and metal routes,local rubric met
+C09-O06.1,C09-O06,4,C09-C02,4,normal acid basic and double salts,local rubric met
+C09-O07.1,C09-O07,4,C09-C03,4,strength and dissociation,local rubric met
+C09-O08.1,C09-O08,4,C09-C03,4,conductance at controlled concentration,local rubric met
+C09-O09.1,C09-O09,5,C09-C04,5,acid pH,local rubric met
+C09-O09.2,C09-O09,5,C09-C04,5,alkali pOH,local rubric met
+C09-O10.1,C09-O10,5,C09-C05,5,choose endpoint indicator,local rubric met
+C09-O11.1,C09-O11,5,C09-C05,5,read equivalence and steep interval,local rubric met
+C09-O12.1,C09-O12,5,C09-C05,5,titration stoichiometry,local rubric met
+C09-O12.2,C09-O12,5,C09-C04 C09-C05,5,dilution and mass concentration,local rubric met
+C09-O13.1,C09-O13,5,C09-C06,5,balance ionic hydrolysis,local rubric met
+C09-O14.1,C09-O14,5,C09-C06,5,predict salt solution pH,local rubric met
+P39-O01.1,P39-O01,17,P39-C02 P39-C03,17,mobile ions and non-electrolytes,local rubric met
+P39-O02.1,P39-O02,17,P39-C04 P39-C06,17,electrode processes and plating,local rubric met
+P39-O02.2,P39-O02,17,P39-C06,17,ammeter calibration,local rubric met
+P39-O03.1,P39-O03,17,P39-C05,17,mass and charge,local rubric met
+P39-O03.2,P39-O03,17,P39-C05,17,equal charge and chemical equivalents,local rubric met
+P39-O04.1,P39-O04,17,P39-C07 P39-C08,17,gas ionisation excitation and light,local rubric met
+P39-O05.1,P39-O05,17,P39-C09,17,discharge applications,local rubric met
+C11-O01.1,C11-O01,5,C11-C02,5,identify charge carriers,local rubric met
+C11-O02.1,C11-O02,5,C11-C02,5,Faraday amount and charge,local rubric met
+C11-O03.1,C11-O03,5,C11-C03,5,inert versus active electrodes,local rubric met
+C11-O04.1,C11-O04,5,C11-C03,5,balance electrode equations,local rubric met
+C11-O05.1,C11-O05,5,C11-C03,5,predict products,local rubric met
+C11-O06.1,C11-O06,5,C11-C04,5,concentration and competing discharge,local rubric met
+C11-O07.1,C11-O07,6,C11-C05,6,refining and plating,local rubric met
+C11-O08.1,C11-O08,6,C11-C06,6,series and spontaneity,local rubric met
+C11-O08.2,C11-O08,6,C11-C06,6,classify cells,local rubric met
+C11-O09.1,C11-O09,6,C11-C06,6,standard cell voltage,local rubric met
+C11-O10.1,C11-O10,6,C11-C05,6,industrial extraction,local rubric met
+C11-O10.2,C11-O10,6,C11-C05,6,brine products,local rubric met
+C11-O11.1,C11-O11,6,C11-C07,6,corrosion and sacrificial protection,local rubric met
+C11-O11.2,C11-O11,6,C11-C07,6,barriers and plating,local rubric met
+P33-O01.1,P33-O01,14,P33-C02,14,emf terminal voltage and lost volts,local rubric met
+P33-O02.1,P33-O02,14,P33-C03 P33-C04,14,Ohm law and measurements,local rubric met
+P33-O03.1,P33-O03,14,P33-C05,14,balance a metre bridge,local rubric met
+P33-O04.1,P33-O04,14,P33-C06,14,series,local rubric met
+P33-O04.2,P33-O04,14,P33-C06,14,parallel,local rubric met
+P33-O04.3,P33-O04,14,P33-C06,14,combined networks,local rubric met
+P33-O05.1,P33-O05,14,P33-C03,14,resistivity and dimensions,local rubric met
+P33-O05.2,P33-O05,14,P33-C03,14,conductivity,local rubric met
+P33-O06.1,P33-O06,14,P33-C07,14,compare emf,local rubric met
+P33-O06.2,P33-O06,14,P33-C07,14,measure current,local rubric met
+P33-O06.3,P33-O06,14,P33-C07,14,measure internal resistance,local rubric met
+P33-O07.1,P33-O07,15,P33-C07,14,null method advantage,local rubric met
+P33-O08.1,P33-O08,15,P33-C08,14,junction rule,local rubric met
+P33-O08.2,P33-O08,15,P33-C08,14,loop rule,local rubric met
+P34-O01.1,P34-O01,15,P34-C02,15,power current and resistance,local rubric met
+P34-O01.2,P34-O01,15,P34-C03,15,energy and billing,local rubric met
+P34-O02.1,P34-O02,15,P34-C04,15,transmission loss and voltage,local rubric met
+P34-O03.1,P34-O03,15,P34-C05,15,Joule heating,local rubric met
+P34-O04.1,P34-O04,15,P34-C06,15,parallel wiring,local rubric met
+P34-O05.1,P34-O05,15,P34-C07,15,fuse placement and rating,local rubric met
+P38-O01.1,P38-O01,17,P38-C02,17,period frequency and angular rate,local rubric met
+P38-O01.2,P38-O01,17,P38-C02,17,direct and alternating waveforms,local rubric met
+P38-O02.1,P38-O02,17,P38-C03,17,sinusoidal peak and rms,local rubric met
+P38-O03.1,P38-O03,17,P38-C04 P38-C05 P38-C06,17,phase lead and lag,local rubric met
+P38-O04.1,P38-O04,17,P38-C04 P38-C07,17,resistive current,local rubric met
+P38-O04.2,P38-O04,17,P38-C07,17,net circuit character,local rubric met
+P38-O05.1,P38-O05,17,P38-C08,17,phasor components,local rubric met
+P38-O06.1,P38-O06,17,P38-C05 P38-C06,17,reactance,local rubric met
+P38-O06.2,P38-O06,17,P38-C09,17,impedance,local rubric met
+P38-O06.3,P38-O06,17,P38-C10,17,effective supply voltage,local rubric met
+P38-O07.1,P38-O07,17,P38-C11,17,series resonance,local rubric met
+P38-O08.1,P38-O08,17,P38-C11,17,resonant frequency,local rubric met
+P38-O09.1,P38-O09,17,P38-C08,17,power factor and average power,local rubric met
+P38-O09.2,P38-O09,17,P38-C08,17,instantaneous power,local rubric met
+C17-O01.1,C17-O01,10,C17-C01 C17-C03,10,homologues and formulae,local rubric met
+C17-O02.1,C17-O02,10,C17-C01,10,locate parent chain and number branches,local rubric met
+C17-O03.1,C17-O03,10,C17-C01,10,carbon valence and catenation,local rubric met
+C17-O04.1,C17-O04,10,C17-C01,10,identify functional groups,local rubric met
+C17-O05.1,C17-O05,10,C17-C01,10,empirical ratios,local rubric met
+C17-O05.2,C17-O05,10,C17-C01,10,derive molecular formula,local rubric met
+C17-O06.1,C17-O06,10,C17-C03,10,physical trends,local rubric met
+C17-O07.1,C17-O07,10,C17-C04,11,enumerate carbon skeletons,local rubric met
+C17-O08.1,C17-O08,11,C17-C04 C17-C05,11,structural versus geometric isomerism,local rubric met
+C17-O09.1,C17-O09,11,C17-C02 C17-C05 C17-C06,10 11,classify hydrocarbons,local rubric met
+C17-O10.1,C17-O10,11,C17-C03 C17-C05 C17-C06,10 11,substitution versus addition,local rubric met
+C17-O10.2,C17-O10,11,C17-C03,10,combustion ratios,local rubric met
+C17-O11.1,C17-O11,11,C17-C03 C17-C06 C17-C07,10 11,uses and production,local rubric met
+C17-O12.1,C17-O12,11,C17-C04,11,crude oil composition,local rubric met
+C17-O13.1,C17-O13,11,C17-C04,11,fractions and uses,local rubric met
+C17-O14.1,C17-O14,11,C17-C04,11,cracking reforming and octane,local rubric met
+C17-O15.1,C17-O15,11,C17-C05,11,addition and condensation,local rubric met
+C17-O16.1,C17-O16,11,C17-C05,11,sulphur cross-links,local rubric met
+C17-O17.1,C17-O17,11,C17-C06,11,terminal alkyne observation,local rubric met
+C17-O18.1,C17-O18,11,C17-C02 C17-C07,10 11,aromatic versus aliphatic,local rubric met
+C17-O19.1,C17-O19,11,C17-C07,11,benzene bonding and reactivity,local rubric met
+C17-O20.1,C17-O20,11,C17-C08 C17-C09,11,compare alcohol structures and oxidation,local rubric met
+C17-O21.1,C17-O21,11,C17-C08 C17-C09,11,fermentation and distillation,local rubric met
+C17-O21.2,C17-O21,11,C17-C08,11,ethene hydration,local rubric met
+C17-O22.1,C17-O22,11,C17-C08,11,ethanol fuel tradeoffs,local rubric met
+C17-O23.1,C17-O23,11,C17-C09,11,Lucas observations,local rubric met
+C17-O24.1,C17-O24,11,C17-C10,11,identify carbonyl position,local rubric met
+C17-O24.2,C17-O24,11,C17-C10,11,compare oxidation tests,local rubric met
+C17-O25.1,C17-O25,11,C17-C11,11,compare carboxylic acids,local rubric met
+C17-O25.2,C17-O25,11,C17-C11,11,neutralisation and esterification,local rubric met
+C17-O30.1,C17-O30,12,C17-C14,12,plant sources,local rubric met
+C17-O31.1,C17-O31,12,C17-C14,12,classify saccharides,local rubric met
+C17-O32.1,C17-O32,12,C17-C14,12,hydrolysis products,local rubric met
+C17-O32.2,C17-O32,12,C17-C14,12,dehydration,local rubric met
+C17-O33.1,C17-O33,12,C17-C14,12,food pharmaceutical and textile uses,local rubric met
+C17-O34.1,C17-O34,12,C17-C14,12,reducing sugars and starch,local rubric met
+C17-O35.1,C17-O35,12,C17-C15,12,amino acids and peptide links,local rubric met
+C17-O36.1,C17-O36,12,C17-C15,12,protein hydrolysis methods and products,local rubric met
+C17-O37.1,C17-O37,12,C17-C15 C17-C16,12,protein and amino acid tests,local rubric met
+C17-O37.2,C17-O37,12,C17-C16,12,enzymes and activity,local rubric met
+C17-O38.1,C17-O38,12,C17-C17,12,natural and synthetic polymers,local rubric met
+C17-O39.1,C17-O39,12,C17-C17,12,addition versus condensation,local rubric met
+C17-O40.1,C17-O40,12,C17-C17,12,materials and uses,local rubric met
+C17-O41.1,C17-O41,12,C17-C17,12,heat response and cross-links,local rubric met
+P25-O01.1,P25-O01,11,P25-C02 P25-C03,11 12,distinguish natural and artificial emitters,local rubric met
+P25-O02.1,P25-O02,12,P25-C04,12,distinguish reflection from emission,local rubric met
+P25-O03.1,P25-O03,12,P25-C05 P25-C06,12,calculate wave properties in different media,local rubric met
+P25-O04.1,P25-O04,12,P25-C07,12,explain eclipse alignments,local rubric met
+P25-O04.2,P25-O04,12,P25-C07,12,predict shadow zones,local rubric met
+P25-O05.1,P25-O05,12,P25-C08,12,calculate image dimensions,local rubric met
+P25-O05.2,P25-O05,12,P25-C08,12,explain image formation and aperture effects,local rubric met
+P35-O01.1,P35-O01,15,P35-C02,15,natural and manufactured magnets,local rubric met
+P35-O02.1,P35-O02,15,P35-C03,15,magnetic materials and retention,local rubric met
+P35-O03.1,P35-O03,15,P35-C04,15,magnetisation,local rubric met
+P35-O03.2,P35-O03,15,P35-C04,15,randomising domains,local rubric met
+P35-O04.1,P35-O04,15,P35-C04,15,keeper and storage,local rubric met
+P35-O05.1,P35-O05,15,P35-C05 P35-C06,15,map poles and field lines,local rubric met
+P35-O05.2,P35-O05,15,P35-C06,15,superpose facing pole fields,local rubric met
+P35-O06.1,P35-O06,15,P35-C07,15,straight current and parallel wires,local rubric met
+P35-O06.2,P35-O06,15,P35-C07,15,loop and solenoid polarity,local rubric met
+P35-O06.3,P35-O06,15,P35-C09,15,compute flux and linkage,local rubric met
+P35-O07.1,P35-O07,15,P35-C06 P35-C08,15,locate horizontal neutral points,local rubric met
+P35-O08.1,P35-O08,15,P35-C08,15,declination dip and horizontal component,local rubric met
+P35-O09.1,P35-O09,15,P35-C10,15,variation with latitude,local rubric met
+P35-O10.1,P35-O10,15,P35-C11,15,navigation corrections,local rubric met
+P35-O10.2,P35-O10,15,P35-C11,15,magnetic surveys,local rubric met
+P32-O01.1,P32-O01,14,P32-C02,14,diagnose local action,local rubric met
+P32-O01.2,P32-O01,14,P32-C02,14,identify polarisation,local rubric met
+P32-O02.1,P32-O02,14,P32-C03 P32-C04,14,distinguish primary and secondary designs,local rubric met
+P32-O02.2,P32-O02,14,P32-C03,14,compare photovoltaic and chemical sources,local rubric met
+P32-O02.3,P32-O02,14,P32-C05,14,choose safe battery care,local rubric met
+P32-O03.1,P32-O03,14,P32-C04,14,compare lead acid with nickel iron,local rubric met
+P32-O04.1,P32-O04,14,P32-C06,14,series aiding and opposing,local rubric met
+P32-O04.2,P32-O04,14,P32-C06,14,matched parallel sources,local rubric met
+P32-O04.3,P32-O04,14,P32-C06,14,internal loss and load,local rubric met
+P32-O04.4,P32-O04,14,P32-C07,14,useful power fraction,local rubric met
+P31-O01.1,P31-O01,14,P31-C02,14,types and applications,local rubric met
+P31-O02.1,P31-O02,14,P31-C03,14,isolated and connected plates,local rubric met
+P31-O03.1,P31-O03,14,P31-C04,14,relate charge voltage and capacitance,local rubric met
+P31-O04.1,P31-O04,14,P31-C05,14,plate geometry,local rubric met
+P31-O04.2,P31-O04,14,P31-C05,14,permittivity,local rubric met
+P31-O05.1,P31-O05,14,P31-C06,14,series combinations,local rubric met
+P31-O05.2,P31-O05,14,P31-C06,14,parallel and mixed arrangements,local rubric met
+P31-O06.1,P31-O06,14,P31-C07,14,energy and energy changes,local rubric met
+P30-O01.1,P30-O01,13,P30-C02,13,charge signs and quantisation,local rubric met
+P30-O01.2,P30-O01,13,P30-C03,13,friction contact and induction,local rubric met
+P30-O02.1,P30-O02,13,P30-C04,13,detect and test charge,local rubric met
+P30-O03.1,P30-O03,13,P30-C05,13,force direction and inverse square,local rubric met
+P30-O04.1,P30-O04,13,P30-C05 P30-C06,13,force per charge and field gradient,local rubric met
+P30-O04.2,P30-O04,13,P30-C06,13,potential and energy,local rubric met
+P30-O05.1,P30-O05,13,P30-C05,13,superpose charge fields,local rubric met
+P30-O06.1,P30-O06,14,P30-C07,14,surface distribution and lightning protection,local rubric met
+P37-O01.1,P37-O01,16,P37-C02,16,changing linkage and induced emf,local rubric met
+P37-O02.1,P37-O02,16,P37-C03,16,flux rate and motional geometry,local rubric met
+P37-O03.1,P37-O03,16,P37-C04,16,mechanical work and opposition,local rubric met
+P37-O04.1,P37-O04,16,P37-C05,16,generator rings and output,local rubric met
+P37-O05.1,P37-O05,16,P37-C06,16,turns and type,local rubric met
+P37-O06.1,P37-O06,16,P37-C06,16,transformer voltage current and power,local rubric met
+P37-O07.1,P37-O07,16,P37-C07,16,induction coil function,local rubric met
+P37-O08.1,P37-O08,16,P37-C07,16,interrupted current and voltage pulses,local rubric met
+P37-O09.1,P37-O09,16,P37-C08 P37-C09,16,self and mutual induction,local rubric met
+P37-O10.1,P37-O10,16,P37-C10,16,henry definition,local rubric met
+P37-O11.1,P37-O11,16,P37-C09,16,uncoupled series and parallel inductors,local rubric met
+P37-O12.1,P37-O12,16,P37-C11,16,stored magnetic energy,local rubric met
+P37-O13.1,P37-O13,16,P37-C12,16,inductor applications,local rubric met
+P37-O14.1,P37-O14,17,P37-C14,16,limit eddy current losses,local rubric met
+P37-O15.1,P37-O15,17,P37-C15,16,use eddy currents,local rubric met
+P41-O01.1,P41-O01,18,P41-C02,18,compare band occupancy and gaps,local rubric met
+P41-O02.1,P41-O02,18,P41-C03,18,distinguish intrinsic and doped material,local rubric met
+P41-O03.1,P41-O03,18,P41-C03,18,identify mobile charge carriers,local rubric met
+P41-O04.1,P41-O04,18,P41-C05 P41-C06,18,junction bias and depletion,local rubric met
+P41-O04.2,P41-O04,18,P41-C05 P41-C06,18,transistor junctions and current balance,local rubric met
+P41-O04.3,P41-O04,18,P41-C04,18,solar junction applications,local rubric met
+P41-O05.1,P41-O05,18,P41-C04,18,analyse rectification,local rubric met
+P41-O05.2,P41-O05,18,P41-C04,18,transistor gain and load,local rubric met
+P40-O01.1,P40-O01,17,P40-C02,17,models and observations,local rubric met
+P40-O02.1,P40-O02,17,P40-C03,17,atomic charge and constituents,local rubric met
+P40-O03.1,P40-O03,17,P40-C04,17,level transitions and spectra,local rubric met
+P40-O04.1,P40-O04,18,P40-C05,17,thermal and light emission,local rubric met
+P40-O05.1,P40-O05,18,P40-C06,18,photon energy accounting,local rubric met
+P40-O06.1,P40-O06,18,P40-C06,18,stopping voltage,local rubric met
+P40-O07.1,P40-O07,18,P40-C07,18,emission applications,local rubric met
+P40-O08.1,P40-O08,18,P40-C08,18,X-ray tube,local rubric met
+P40-O09.1,P40-O09,18,P40-C08,18,X-ray properties and uses,local rubric met
+P40-O10.1,P40-O10,18,P40-C09,18,decay equations,local rubric met
+P40-O11.1,P40-O11,18,P40-C11,18,stability and nuclear change,local rubric met
+P40-O13.1,P40-O13,18,P40-C09,18,radiation properties,local rubric met
+P40-O13.2,P40-O13,18,P40-C09,18,radiation applications,local rubric met
+P40-O14.1,P40-O14,18,P40-C10,18,half-life and survival,local rubric met
+P40-O14.2,P40-O14,18,P40-C10,18,decay constant,local rubric met
+P40-O15.1,P40-O15,18,P40-C11 P40-C12,18,binding energy and mass defect,local rubric met
+P40-O15.2,P40-O15,18,P40-C11,18,fusion and fission,local rubric met
+P40-O16.1,P40-O16,18,P40-C13 P40-C14,18,photon and electron evidence,local rubric met
+P40-O17.1,P40-O17,18,P40-C13 P40-C15,18,matter wavelength,local rubric met
+P40-O17.2,P40-O17,18,P40-C15,18,uncertainty bound,local rubric met
+C16-O01.1,C16-O01,9,C16-C02,9,metallic bonding and properties,local rubric met
+C16-O02.1,C16-O02,9,C16-C03 C16-C10 C16-C11 C16-C18 C16-C19,10 9,ore to route,local rubric met
+C16-O03.1,C16-O03,9,C16-C03 C16-C10,10 9,reactivity and electrolysis,local rubric met
+C16-O04.1,C16-O04,9,C16-C02 C16-C03,9,displacement,local rubric met
+C16-O05.1,C16-O05,9,C16-C10,10,property and application,local rubric met
+C16-O06.1,C16-O06,9,C16-C04 C16-C05 C16-C09 C16-C10 C16-C18 C16-C19,10 9,hydroxides and complexes,local rubric met
+C16-O06.2,C16-O06,9,C16-C03 C16-C09,9,flame tests,local rubric met
+C16-O07.1,C16-O07,9,C16-C04 C16-C08,9,brine and salt recovery,local rubric met
+C16-O07.2,C16-O07,9,C16-C06 C16-C07,9,Solvay cycle,local rubric met
+C16-O07.3,C16-O07,9,C16-C09,9,lime cycle,local rubric met
+C16-O08.1,C16-O08,9,C16-C04 C16-C09,9,amphoterism and thermal behaviour,local rubric met
+C16-O09.1,C16-O09,9,C16-C04 C16-C06 C16-C07 C16-C08 C16-C09,9,industrial applications,local rubric met
+C16-O10.1,C16-O10,9,C16-C09,9,cement and setting,local rubric met
+C16-O11.1,C16-O11,10,C16-C10,10,alumina purification,local rubric met
+C16-O12.1,C16-O12,10,C16-C11,10,tin minerals,local rubric met
+C16-O13.1,C16-O13,10,C16-C11,10,tin reduction,local rubric met
+C16-O14.1,C16-O14,10,C16-C11,10,tin applications,local rubric met
+C16-O15.1,C16-O15,10,C16-C12 C16-C13 C16-C14 C16-C15 C16-C16 C16-C17,10,transition properties,local rubric met
+C16-O16.1,C16-O16,10,C16-C13 C16-C14 C16-C16 C16-C17,10,electrons and catalysis,local rubric met
+C16-O17.1,C16-O17,10,C16-C15,10,complex names and charges,local rubric met
+C16-O18.1,C16-O18,10,C16-C18,10,iron extraction and flux,local rubric met
+C16-O19.1,C16-O19,10,C16-C18,10,corrosion and protection,local rubric met
+C16-O20.1,C16-O20,10,C16-C18,10,forms of iron and steel,local rubric met
+C16-O21.1,C16-O21,10,C16-C19,10,copper ores and extraction,local rubric met
+C16-O22.1,C16-O22,10,C16-C19,10,conductivity and copper salts,local rubric met
+C16-O23.1,C16-O23,10,C16-C19,10,crystallising copper sulfate,local rubric met
+C16-O24.1,C16-O24,10,C16-C20,10,alloy constituents and applications,local rubric met
+C16-O25.1,C16-O25,10,C16-C20,10,advantage and tradeoff,local rubric met
+C15-O01.1,C15-O01,7,C15-C02 C15-C03 C15-C06,7 8,source and reagents,local rubric met
+C15-O01.2,C15-O01,7,C15-C09 C15-C10 C15-C11,8,nitrogen sources,local rubric met
+C15-O02.1,C15-O02,7,C15-C02 C15-C03,7,physical properties,local rubric met
+C15-O03.1,C15-O03,7,C15-C02 C15-C03 C15-C06,7 8,compare gas behaviour,local rubric met
+C15-O04.1,C15-O04,7,C15-C02 C15-C03 C15-C06,7 8,industrial uses,local rubric met
+C15-O05.1,C15-O05,7,C15-C02 C15-C03 C15-C06,7 8,gas observations,local rubric met
+C15-O06.1,C15-O06,7,C15-C04 C15-C07 C15-C08,7 8,chloride sulfate sulfite and sulfide,local rubric met
+C15-O06.2,C15-O06,7,C15-C12 C15-C13,8,ammonium and nitrate,local rubric met
+C15-O06.3,C15-O06,7,C15-C17,9,carbonate and hydrogencarbonate,local rubric met
+C15-O07.1,C15-O07,8,C15-C04,7,hydrogen chloride and acid,local rubric met
+C15-O08.1,C15-O08,8,C15-C06,8,oxygen allotropes,local rubric met
+C15-O09.1,C15-O09,8,C15-C06,8,ozone and ultraviolet,local rubric met
+C15-O10.1,C15-O10,8,C15-C06,8,classify oxides,local rubric met
+C15-O11.1,C15-O11,8,C15-C07,8,sulfur forms and uses,local rubric met
+C15-O12.1,C15-O12,8,C15-C07 C15-C08,8,sulfur dioxide and hydrogen sulfide,local rubric met
+C15-O13.1,C15-O13,8,C15-C07,8,contact process and acid behaviour,local rubric met
+C15-O14.1,C15-O14,8,C15-C12,8,Haber and ammonium salts,local rubric met
+C15-O15.1,C15-O15,8,C15-C12,8,ammonia reactions and uses,local rubric met
+C15-O16.1,C15-O16,8,C15-C13,8,nitric acid and nitrates,local rubric met
+C15-O17.1,C15-O17,8,C15-C14,8,nitrogen oxides,local rubric met
+C15-O18.1,C15-O18,9,C15-C14,8,nitrogen cycle,local rubric met
+C15-O19.1,C15-O19,9,C15-C16,9,carbon structures,local rubric met
+C15-O20.1,C15-O20,9,C15-C17,9,carbonate reaction,local rubric met
+C15-O21.1,C15-O21,9,C15-C17,9,carbon dioxide observations and uses,local rubric met
+C15-O22.1,C15-O22,9,C15-C18,9,carbon monoxide sources,local rubric met
+C15-O23.1,C15-O23,9,C15-C18 C15-C19,9,haemoglobin and incomplete combustion,local rubric met
+C15-O24.1,C15-O24,9,C15-C20,9,coal rank,local rubric met
+C15-O25.1,C15-O25,9,C15-C20,9,coal uses,local rubric met
+C15-O26.1,C15-O26,9,C15-C20,9,wood and coal products,local rubric met
+P01-O01.1,P01-O01,1,P01-C02,1,linear and powered units,local rubric met
+P01-O02.1,P01-O02,1,P01-C02,1,select and read a scale,local rubric met
+P01-O03.1,P01-O03,1,P01-C02,1,displacement volume,local rubric met
+P01-O03.2,P01-O03,1,P01-C02,1,geometry and grid estimates,local rubric met
+P01-O04.1,P01-O04,1,P01-C03 P01-C04,1,mass conversion,local rubric met
+P01-O05.1,P01-O05,1,P01-C05 P01-C06,1,balance and tare,local rubric met
+P01-O06.1,P01-O06,1,P01-C07 P01-C08,1,time units,local rubric met
+P01-O07.1,P01-O07,1,P01-C09,1,period timing,local rubric met
+P01-O08.1,P01-O08,1,P01-C10,1,base SI pairs,local rubric met
+P01-O09.1,P01-O09,2,P01-C11 P01-C12,2,derived units,local rubric met
+P01-O10.1,P01-O10,2,P01-C13 P01-C14 P01-C15,2,dimensional exponents,local rubric met
+P01-O11.1,P01-O11,2,P01-C15,2,dimension to unit,local rubric met
+P01-O12.1,P01-O12,2,P01-C15,2,homogeneity,local rubric met
+P01-O13.1,P01-O13,2,P01-C16 P01-C17,2,zero error and resolution,local rubric met
+P01-O14.1,P01-O14,2,P01-C18,2,percentage uncertainty,local rubric met
+P01-O14.2,P01-O14,2,P01-C19,2,significant figures,local rubric met
+P01-O15.1,P01-O15,2,P01-C20,2,scientific notation,local rubric met
+P02-O01.1,P02-O01,2,P02-C01,2,curves and calipers,local rubric met
+P02-O02.1,P02-O02,2,P02-C01,2,micrometer correction,local rubric met
+P02-O03.1,P02-O03,2,P02-C02 P02-C03,2,distance versus displacement,local rubric met
+P02-O04.1,P02-O04,2,P02-C04 P02-C05,2,bearing and direction,local rubric met
+P02-O05.1,P02-O05,2,P02-C04 P02-C05,2,coordinates and frame,local rubric met
+P02-O06.1,P02-O06,2,P02-C04,2,graph gradients,local rubric met
+P10-O01.1,P10-O01,6,P10-C02 P10-C03,6,identify simple machines and lever classes,local rubric met
+P10-O02.1,P10-O02,6,P10-C04,6,mechanical advantage,local rubric met
+P10-O02.2,P10-O02,6,P10-C04,6,pulley travel,local rubric met
+P10-O02.3,P10-O02,6,P10-C04,6,geometry and velocity ratio,local rubric met
+P10-O02.4,P10-O02,6,P10-C04,6,efficiency and energy losses,local rubric met
+P10-O02.5,P10-O02,6,P10-C03 P10-C04,6,rotating machines,local rubric met
+P22-O01.1,P22-O01,10,P22-C03,10,frequency and period,local rubric met
+P22-O02.1,P22-O02,10,P22-C04,10,vibrating sources,local rubric met
+P22-O03.1,P22-O03,10,P22-C05,10,energy transport,local rubric met
+P22-O04.1,P22-O04,10,P22-C06,10,particle versus wave motion,local rubric met
+P22-O05.1,P22-O05,10,P22-C07,10,wave speed,local rubric met
+P22-O06.1,P22-O06,10,P22-C08,10,phase and wave vector,local rubric met
+P22-O07.1,P22-O07,10,P22-C09,10,progressive equation,local rubric met
+P22-O08.1,P22-O08,10,P22-C11,10,medium requirement,local rubric met
+P22-O09.1,P22-O09,10,P22-C12,10,orientation,local rubric met
+P22-O10.1,P22-O10,10,P22-C13,10,nodes and antinodes,local rubric met
+P22-O11.1,P22-O11,10,P22-C14,10,demonstrations,local rubric met
+P22-O12.1,P22-O12,10,P22-C16,11,wave effects,local rubric met
+P22-O13.1,P22-O13,11,P22-C17,11,superposition,local rubric met
+P22-O14.1,P22-O14,11,P22-C18,11,beats,local rubric met
+P22-O15.1,P22-O15,11,P22-C19,11,qualitative Doppler,local rubric met
+P23-O01.1,P23-O01,11,P23-C02,11,medium,local rubric met
+P23-O02.1,P23-O02,11,P23-C03,11,material speeds,local rubric met
+P23-O03.1,P23-O03,11,P23-C03,11,temperature and pressure,local rubric met
+P23-O04.1,P23-O04,11,P23-C04,11,reflection and persistence,local rubric met
+P23-O05.1,P23-O05,11,P23-C05,11,benefits and limitations,local rubric met
+P23-O06.1,P23-O06,11,P23-C04 P23-C05,11,travel times,local rubric met
+P24-O01.1,P24-O01,11,P24-C02,11,periodicity and noise,local rubric met
+P24-O02.1,P24-O02,11,P24-C03,11,frequency quality intensity and perception,local rubric met
+P24-O03.1,P24-O03,11,P24-C03,11,instrument design,local rubric met
+P24-O04.1,P24-O04,11,P24-C04,11,harmonics and overtones,local rubric met
+P24-O05.1,P24-O05,11,P24-C05,11,resonance examples,local rubric met
+P24-O06.1,P24-O06,11,P24-C06 P24-C07,11,pipe frequencies,local rubric met
+P26-O01.1,P26-O01,12,P26-C02,12,angles and mirror rotation,local rubric met
+P26-O02.1,P26-O02,12,P26-C04,12,plane and curved images,local rubric met
+P26-O03.1,P26-O03,12,P26-C05,12,mirror formula,local rubric met
+P26-O04.1,P26-O04,12,P26-C06,12,linear magnification,local rubric met
+P26-O04.2,P26-O04,12,P26-C06,12,angular magnification,local rubric met
+P26-O05.1,P26-O05,12,P26-C03,12,periscope kaleidoscope and sextant,local rubric met
+P27-O01.1,P27-O01,12,P27-C02 P27-C03 P27-C04,12,speed and direction at boundaries,local rubric met
+P27-O02.1,P27-O02,12,P27-C05,12,Snell index,local rubric met
+P27-O03.1,P27-O03,12,P27-C06,12,apparent depth and lateral shift,local rubric met
+P27-O04.1,P27-O04,12,P27-C07,12,critical angle and total reflection,local rubric met
+P27-O05.1,P27-O05,12,P27-C07,12,applications of prisms and fibres,local rubric met
+P27-O06.1,P27-O06,12,P27-C07,12,index gradients and mirages,local rubric met
+P27-O07.1,P27-O07,12,P27-C10 P27-C11,12 13,thin lens formula and rays,local rubric met
+P27-O07.2,P27-O07,12,P27-C11,13,Newton form,local rubric met
+P27-O08.1,P27-O08,12,P27-C12,13,lens magnification,local rubric met
+P27-O09.1,P27-O09,12,P27-C08 P27-C09,12,minimum deviation,local rubric met
+P28-O01.1,P28-O01,13,P28-C02,13,instrument image formation,local rubric met
+P28-O02.1,P28-O02,13,P28-C02,13,eye and camera,local rubric met
+P28-O03.1,P28-O03,13,P28-C03,13,lens power,local rubric met
+P28-O04.1,P28-O04,13,P28-C04,13,angular magnification,local rubric met
+P28-O05.1,P28-O05,13,P28-C05,13,near and far point calculations,local rubric met
+P28-O06.1,P28-O06,13,P28-C06,13,vision defects and correction,local rubric met
+P29-O01.1,P29-O01,13,P29-C04,13,additive and subtractive mixing,local rubric met
+P29-O02.1,P29-O02,13,P29-C02 P29-C06,13,dispersion and rainbow,local rubric met
+P29-O02.2,P29-O02,13,P29-C03,13,pure spectrum,local rubric met
+P29-O03.1,P29-O03,13,P29-C05,13,selective reflection,local rubric met
+P29-O06.1,P29-O06,13,P29-C04 P29-C05,13,colour filters,local rubric met
+P29-O07.1,P29-O07,13,P29-C07,13,spectrum order and calculations,local rubric met
+P29-O07.2,P29-O07,13,P29-C07,13,sources detectors and uses,local rubric met

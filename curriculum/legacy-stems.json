@@ -3,9 +3,29 @@
     "By the time the rescue team arrived, the villagers ___ the flood.",
     "Choose the form showing completed escape before rescue. By the time the rescue team arrived, the villagers ___ the flood."
   ],
+  "103": [
+    "A projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)"
+  ],
+  "136": [
+    "The peak value of an alternating voltage is 311 V. Its r.m.s. value is approximately ___.",
+    "The peak value of a sinusoidal alternating voltage is 311 V. Its r.m.s. value is approximately ___."
+  ],
   "198": [
     "The teacher suggested that the student ___ the form.",
     "Use the mandative subjunctive. The teacher suggested that the student ___ the form."
+  ],
+  "281": [
+    "The image formed by a convex mirror is always ___.",
+    "For a real object in front of a convex mirror, the image is always ___."
+  ],
+  "283": [
+    "A coin lies 6 m below the surface of water of refractive index 1.5. Find its apparent depth.",
+    "A coin lies 6 m below the surface of a transparent liquid of refractive index 1.5. Viewed almost normally from air, find its apparent depth."
+  ],
+  "288": [
+    "In charging by induction, the charge acquired by the body is ___ that of the inducing charge.",
+    "An initially neutral conductor is earthed near a charged rod. Earth is removed before the rod. Its final charge has a sign ___ that of the rod."
   ],
   "331": [
     "Increasing the concentration of a reactant in an equilibrium mixture will ___.",
@@ -34,6 +54,46 @@
   "462": [
     "Share ₦3,900 in the ratio 5 : 2 : 6. Find the largest share.",
     "Share ₦3,900 in the ratio 5 : 2 : 6. How much is the largest share?"
+  ],
+  "467": [
+    "Simplify (x^7 × x^8) ÷ x^6.",
+    "For x ≠ 0, simplify (x^7 × x^8) ÷ x^6."
+  ],
+  "475": [
+    "Simplify (x^8 × x^5) ÷ x^1.",
+    "For x ≠ 0, simplify (x^8 × x^5) ÷ x^1."
+  ],
+  "482": [
+    "Simplify (x^4 × x^2) ÷ x^6.",
+    "For x ≠ 0, simplify (x^4 × x^2) ÷ x^6."
+  ],
+  "489": [
+    "Simplify (x^5 × x^8) ÷ x^3.",
+    "For x ≠ 0, simplify (x^5 × x^8) ÷ x^3."
+  ],
+  "496": [
+    "Simplify (x^6 × x^7) ÷ x^6.",
+    "For x ≠ 0, simplify (x^6 × x^7) ÷ x^6."
+  ],
+  "503": [
+    "Simplify (x^7 × x^5) ÷ x^4.",
+    "For x ≠ 0, simplify (x^7 × x^5) ÷ x^4."
+  ],
+  "507": [
+    "Simplify (x^4 × x^2) ÷ x^1.",
+    "For x ≠ 0, simplify (x^4 × x^2) ÷ x^1."
+  ],
+  "513": [
+    "Simplify (x^6 × x^6) ÷ x^5.",
+    "For x ≠ 0, simplify (x^6 × x^6) ÷ x^5."
+  ],
+  "518": [
+    "Simplify (x^9 × x^5) ÷ x^1.",
+    "For x ≠ 0, simplify (x^9 × x^5) ÷ x^1."
+  ],
+  "523": [
+    "Simplify (x^9 × x^7) ÷ x^3.",
+    "For x ≠ 0, simplify (x^9 × x^7) ÷ x^3."
   ],
   "689": [
     "y varies inversely as x. y = 6 when x = 4. Find y when x = 4.",
@@ -115,6 +175,62 @@
     "A card is drawn from a pack of 52. Find the probability of getting a heart.",
     "A card is drawn uniformly from a standard 52-card pack. Find the probability of getting a heart."
   ],
+  "1730": [
+    "A length of 40 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 40 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1735": [
+    "A length of 20 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 20 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
+  "1739": [
+    "A length of 50 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 50 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1743": [
+    "A length of 200 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 200 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1746": [
+    "A length of 80 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 80 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1749": [
+    "A length of 100 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 100 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
+  "1754": [
+    "A length of 200 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 200 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1758": [
+    "A length of 40 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 40 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
+  "1760": [
+    "A length of 100 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 100 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1764": [
+    "A length of 40 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 40 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1770": [
+    "A length of 20 cm is measured with an uncertainty of ±0.5 cm. Find the percentage error.",
+    "A length of 20 cm is measured with an uncertainty of ±0.5 cm. Find the percentage uncertainty."
+  ],
+  "1776": [
+    "A length of 20 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 20 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1779": [
+    "A length of 100 cm is measured with an uncertainty of ±1 cm. Find the percentage error.",
+    "A length of 100 cm is measured with an uncertainty of ±1 cm. Find the percentage uncertainty."
+  ],
+  "1781": [
+    "A length of 50 cm is measured with an uncertainty of ±2 cm. Find the percentage error.",
+    "A length of 50 cm is measured with an uncertainty of ±2 cm. Find the percentage uncertainty."
+  ],
   "1788": [
     "Two forces of 6 N and 17 N act in opposite directions along the same line. The resultant is ___.",
     "Two forces of 6 N and 17 N act in opposite directions along the same line. The magnitude of the resultant is ___."
@@ -174,6 +290,26 @@
   "1843": [
     "Two forces of 20 N and 3 N act in opposite directions along the same line. The resultant is ___.",
     "Two forces of 20 N and 3 N act in opposite directions along the same line. The magnitude of the resultant is ___."
+  ],
+  "1852": [
+    "A projectile is launched at 60 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 60 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1861": [
+    "A projectile is launched at 20 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 20 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1890": [
+    "A projectile is launched at 80 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 80 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1898": [
+    "A projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 40 m/s at 30° to the horizontal. Find the time of flight. (g = 10 m/s²)"
+  ],
+  "1982": [
+    "A uniform metre rule is pivoted at the 50 cm mark. A 40 N weight is at a distance of 60 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?",
+    "A uniform beam is pivoted at its centre with 75 cm on each side. A 40 N weight is at a distance of 60 cm from the pivot on one side. What weight placed 50 cm on the other side balances it?"
   ],
   "2087": [
     "A 2 kg block rests on a rough surface with coefficient of limiting friction 0.5. Find the limiting friction. (g = 10 m/s²)",
@@ -315,6 +451,34 @@
     "A force of 80 N just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)",
     "A force of 80 N acts horizontally and just moves a 16 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)"
   ],
+  "2156": [
+    "A lever has the effort 20 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 20 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2158": [
+    "A lever has the effort 50 cm and the load 25 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 50 cm and the load 25 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2164": [
+    "A lever has the effort 40 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 40 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2168": [
+    "A lever has the effort 30 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 30 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2180": [
+    "A lever has the effort 20 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 20 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2186": [
+    "A lever has the effort 50 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 50 cm and the load 10 cm from the fulcrum. Its velocity ratio is ___."
+  ],
+  "2190": [
+    "A lever has the effort 40 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___.",
+    "A lever with perpendicular forces has the effort 40 cm and the load 20 cm from the fulcrum. Its velocity ratio is ___."
+  ],
   "2512": [
     "A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C.",
     "Use T ≈ θ + 273 for Celsius temperature θ. A gas occupies 600 cm³ at 127 °C. At constant pressure, find its volume at 527 °C."
@@ -387,6 +551,654 @@
     "Which surface is the best absorber and emitter of radiation?",
     "For otherwise identical plates at the same temperature, which finish is normally the best absorber and emitter of thermal radiation?"
   ],
+  "2798": [
+    "Which of these is a transverse wave?",
+    "Which of these has oscillating electric and magnetic fields perpendicular to its direction of travel?"
+  ],
+  "2858": [
+    "The speed of sound in air ___ when the temperature rises.",
+    "For the same composition of air, the speed of sound ___ as absolute temperature increases."
+  ],
+  "2865": [
+    "The speed of sound in a gas is greater when the gas is ___.",
+    "At constant composition, which description of a gas corresponds to higher sound speed?"
+  ],
+  "2908": [
+    "The pitch of a sound note depends on its ___.",
+    "A string gives more cycles per second after tightening. Which physical quantity has increased to give the higher pitch?"
+  ],
+  "2909": [
+    "The loudness of a sound depends mainly on its ___.",
+    "At fixed frequency, medium and listener position, which wave property most directly increases perceived loudness when increased?"
+  ],
+  "2913": [
+    "A note has a frequency of 200 Hz. Find its period.",
+    "A note has a frequency of 200 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2914": [
+    "A siren produces a note of higher pitch when it ___.",
+    "For a rotating disc siren with a fixed number of holes, the pitch rises when it ___."
+  ],
+  "2919": [
+    "A note has a frequency of 440 Hz. Find its period.",
+    "A note has a frequency of 440 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2927": [
+    "A note has a frequency of 256 Hz. Find its period.",
+    "A note has a frequency of 256 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2948": [
+    "A note has a frequency of 512 Hz. Find its period.",
+    "A note has a frequency of 512 Hz. Find its period in milliseconds to three significant figures."
+  ],
+  "2955": [
+    "A solar eclipse occurs when ___.",
+    "At a site inside the lunar umbra in daytime, which alignment explains the darkness?"
+  ],
+  "2957": [
+    "Which of the following is a luminous object?",
+    "Which natural source supplies the visible radiation reflected by the Moon?"
+  ],
+  "2958": [
+    "The shadow of an object is sharper when the source of light is ___.",
+    "At fixed source and screen distances, the narrowest penumbra occurs when the source is ___."
+  ],
+  "3015": [
+    "A plane mirror is rotated through 30°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 30°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3016": [
+    "Two plane mirrors are inclined at 30°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 30°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3019": [
+    "The image formed by a convex mirror is always ___.",
+    "Which description fits the image of a real object in a diverging spherical mirror?"
+  ],
+  "3023": [
+    "A plane mirror is rotated through 10°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 10°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3024": [
+    "Two plane mirrors are inclined at 72°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 72°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3033": [
+    "Two plane mirrors are inclined at 60°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 60°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3036": [
+    "A plane mirror is rotated through 20°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 20°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3040": [
+    "A plane mirror is rotated through 25°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 25°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3048": [
+    "Two plane mirrors are inclined at 45°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 45°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3057": [
+    "A plane mirror is rotated through 15°. The reflected ray turns through ___.",
+    "A plane mirror is rotated through 15°. With the incident ray fixed in the plane of rotation, the reflected ray turns through ___."
+  ],
+  "3060": [
+    "Two plane mirrors are inclined at 90°. How many images of an object between them are formed?",
+    "Two plane mirrors are inclined at 90°. How many images of an object on the angle bisector between them are formed?"
+  ],
+  "3079": [
+    "A mirage is caused by ___.",
+    "On a hot day an inferior mirage gives the appearance of water on a dry road. Which mechanism explains the sky image?"
+  ],
+  "3111": [
+    "A lens has a focal length of 5 cm. Find its power.",
+    "A converging lens has a focal length of 5 cm. Find its power."
+  ],
+  "3115": [
+    "Long-sightedness (hypermetropia) is corrected using a ___ lens.",
+    "An eye would focus parallel rays behind the retina even with its lens relaxed. Which corrective lens adds positive power?"
+  ],
+  "3116": [
+    "Short-sightedness (myopia) is corrected using a ___ lens.",
+    "Which lens brings the image of a distant scene to the finite far point of a myopic eye?"
+  ],
+  "3117": [
+    "The image on the retina of the eye is ___.",
+    "For an ordinary distant scene viewed in focus, the image on the retina is ___."
+  ],
+  "3119": [
+    "A lens has a focal length of 50 cm. Find its power.",
+    "A converging lens has a focal length of 50 cm. Find its power."
+  ],
+  "3123": [
+    "A lens has a focal length of 40 cm. Find its power.",
+    "A converging lens has a focal length of 40 cm. Find its power."
+  ],
+  "3125": [
+    "A lens has a focal length of 10 cm. Find its power.",
+    "A converging lens has a focal length of 10 cm. Find its power."
+  ],
+  "3130": [
+    "A lens has a focal length of 25 cm. Find its power.",
+    "A converging lens has a focal length of 25 cm. Find its power."
+  ],
+  "3138": [
+    "A lens has a focal length of 20 cm. Find its power.",
+    "A converging lens has a focal length of 20 cm. Find its power."
+  ],
+  "3161": [
+    "Which of these electromagnetic radiations has the shortest wavelength?",
+    "Which band in the conventional spectrum order lies beyond X-rays towards higher photon energy?"
+  ],
+  "3163": [
+    "Which radiation is used in remote controls?",
+    "A thermal imager records radiation from a warm wall in complete darkness. Which band does it mainly detect?"
+  ],
+  "3164": [
+    "Which radiation is used to sterilise surgical equipment and detect fake notes?",
+    "Security markings on a banknote fluoresce under invisible radiation just beyond violet. Which band is used?"
+  ],
+  "3166": [
+    "When white light passes through a prism, the colour that is deviated most is ___.",
+    "With ordinary dispersion in a glass prism, which visible colour deviates most?"
+  ],
+  "3167": [
+    "A red object in white light looks red because it ___.",
+    "An ideal opaque red surface appears red under white light because it ___."
+  ],
+  "3175": [
+    "A rainbow is formed by ___ and ___ of sunlight in raindrops.",
+    "In addition to dispersion, which pair of processes directs sunlight back towards an observer in a primary rainbow?"
+  ],
+  "3200": [
+    "Charging by induction leaves the body with charge ___ the inducing charge.",
+    "A negative rod is brought near a neutral metal sphere. The sphere is grounded briefly, disconnected from ground and then the rod is removed. Its final charge is ___ the inducing charge in sign."
+  ],
+  "3201": [
+    "Lightning conductors work because charge concentrates and leaks away at ___.",
+    "On the exposed surface of an irregular charged metal conductor, the highest surface charge density is usually found at ___."
+  ],
+  "3213": [
+    "A force of 6 N acts on a charge of 2 C placed in an electric field. Find the field intensity.",
+    "A charge of magnitude 2 C experiences a force of 6 N opposite to the field. Find the field magnitude."
+  ],
+  "3262": [
+    "Inserting a dielectric between the plates of a capacitor ___ its capacitance.",
+    "Replacing air between fixed parallel plates with a dielectric of relative permittivity greater than unity ___ the capacitance."
+  ],
+  "3263": [
+    "Which of the following is a use of a capacitor?",
+    "Which function does a reservoir capacitor perform in a rectified power supply?"
+  ],
+  "3269": [
+    "Two capacitors of 6 μF and 3 μF are connected in series. Find the effective capacitance.",
+    "A series pair has total capacitance 1.5 μF. One capacitor is 6 μF. Find the other capacitance."
+  ],
+  "3294": [
+    "Two capacitors of 6 μF and 12 μF are connected in series. Find the effective capacitance.",
+    "A parallel bank must provide 16 μF. A 12 μF capacitor is already fitted. What additional capacitance is needed?"
+  ],
+  "3300": [
+    "Two capacitors of 4 μF and 12 μF are connected in series. Find the effective capacitance.",
+    "The charge on a capacitor increases by 12 μC when its voltage rises by 4 V. Find the slope of the charge against voltage graph."
+  ],
+  "3316": [
+    "5 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",
+    "5 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3318": [
+    "Local action in a simple voltaic cell is caused by ___.",
+    "An open-circuit simple cell still loses zinc around tiny dark inclusions. Which factor explains this loss?"
+  ],
+  "3319": [
+    "Polarisation in a simple voltaic cell can be reduced by ___.",
+    "Hydrogen collects on the positive plate and current falls. Which measure counters this effect?"
+  ],
+  "3320": [
+    "Which of the following is a secondary cell?",
+    "Which conventional cell stores energy again when its discharge reaction is reversed by charging?"
+  ],
+  "3323": [
+    "4 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",
+    "4 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3327": [
+    "4 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",
+    "4 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3331": [
+    "5 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",
+    "5 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3336": [
+    "5 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",
+    "5 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3338": [
+    "3 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",
+    "3 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3341": [
+    "3 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",
+    "3 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3344": [
+    "2 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",
+    "2 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3345": [
+    "4 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",
+    "4 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3352": [
+    "6 identical cells, each of e.m.f. 2 V, are connected in series. The total e.m.f. is ___.",
+    "6 identical cells, each of e.m.f. 2 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3360": [
+    "6 identical cells, each of e.m.f. 1.5 V, are connected in series. The total e.m.f. is ___.",
+    "6 identical cells, each of e.m.f. 1.5 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3369": [
+    "6 identical cells, each of e.m.f. 3 V, are connected in series. The total e.m.f. is ___.",
+    "6 identical cells, each of e.m.f. 3 V, are connected in series aiding. The total e.m.f. is ___."
+  ],
+  "3497": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3498": [
+    "Which of these materials is ferromagnetic?",
+    "Which material would be strongly attracted to a bar magnet at room temperature?"
+  ],
+  "3499": [
+    "Soft iron is used for the core of an electromagnet because it ___.",
+    "A relay armature must release promptly after power is cut. Soft iron suits its core because it ___."
+  ],
+  "3501": [
+    "The angle between the geographic meridian and the magnetic meridian at a place is the angle of ___.",
+    "A compass points east of true north away from nearby metal. Which angle measures this horizontal offset?"
+  ],
+  "3503": [
+    "A magnet can be demagnetised by ___.",
+    "In a negligible external field, which treatment can disrupt domain alignment in a steel magnet?"
+  ],
+  "3507": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3509": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3511": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3512": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3514": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3516": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3518": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.02 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.02 m². Find the uniform flux density normal to the area."
+  ],
+  "3521": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3522": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3526": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3533": [
+    "A magnetic flux of 0.02 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.02 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3535": [
+    "A magnetic flux of 0.1 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.1 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3536": [
+    "A magnetic flux of 0.04 Wb passes through an area of 0.01 m². Find the flux density.",
+    "A magnetic flux of 0.04 Wb passes through an area of 0.01 m². Find the uniform flux density normal to the area."
+  ],
+  "3538": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.1 m². Find the uniform flux density normal to the area."
+  ],
+  "3539": [
+    "A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the flux density.",
+    "A magnetic flux of 0.2 Wb passes through an area of 0.05 m². Find the uniform flux density normal to the area."
+  ],
+  "3602": [
+    "A coil of 100 turns experiences a flux change of 0.01 Wb in 0.5 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.01 Wb in 0.5 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3603": [
+    "A conductor 0.5 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 0.5 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3605": [
+    "Lenz’s law is a consequence of the conservation of ___.",
+    "A magnet falling down a copper tube slows as the tube warms. Which quantity is conserved as mechanical work becomes heat?"
+  ],
+  "3606": [
+    "A step-up transformer has ___.",
+    "An ideal transformer raises the voltage from the primary to the secondary. Which winding arrangement does this require?"
+  ],
+  "3607": [
+    "Eddy current losses in a transformer core are reduced by ___.",
+    "Which change reduces eddy-current heating while retaining an iron flux path in a transformer?"
+  ],
+  "3610": [
+    "A coil of 500 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 500 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3611": [
+    "A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3613": [
+    "A coil of 200 turns experiences a flux change of 0.01 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 200 turns experiences a flux change per turn of 0.01 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3616": [
+    "A coil of 50 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 50 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3617": [
+    "A conductor 0.5 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 0.5 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3619": [
+    "A coil of 50 turns experiences a flux change of 0.02 Wb in 0.5 s. Find the induced e.m.f.",
+    "A coil of 50 turns experiences a flux change per turn of 0.02 Wb in 0.5 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3623": [
+    "A coil of 200 turns experiences a flux change of 0.02 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 200 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3624": [
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3627": [
+    "A coil of 100 turns experiences a flux change of 0.01 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.01 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3628": [
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.1 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3631": [
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3634": [
+    "A coil of 500 turns experiences a flux change of 0.02 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3635": [
+    "A conductor 0.2 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 2 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3638": [
+    "A coil of 500 turns experiences a flux change of 0.02 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 500 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3642": [
+    "A coil of 50 turns experiences a flux change of 0.02 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 50 turns experiences a flux change per turn of 0.02 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3643": [
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3646": [
+    "A coil of 100 turns experiences a flux change of 0.05 Wb in 0.5 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.5 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3647": [
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 10 m/s at right angles to a field of 0.5 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3652": [
+    "A coil of 100 turns experiences a flux change of 0.05 Wb in 0.2 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.2 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3653": [
+    "A conductor 0.2 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f.",
+    "A conductor 0.2 m long moves at 5 m/s at right angles to a field of 0.2 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3656": [
+    "A coil of 100 turns experiences a flux change of 0.05 Wb in 0.1 s. Find the induced e.m.f.",
+    "A coil of 100 turns experiences a flux change per turn of 0.05 Wb in 0.1 s. Find the magnitude of the average induced e.m.f."
+  ],
+  "3659": [
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f.",
+    "A conductor 1 m long moves at 2 m/s at right angles to a field of 0.5 T. Find the induced e.m.f. The rod is perpendicular to both the field and the velocity."
+  ],
+  "3660": [
+    "The r.m.s. value of an alternating voltage is 12 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 12 V. Its peak value is ___."
+  ],
+  "3668": [
+    "The r.m.s. value of an alternating current is 5 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 5 A. Its peak value is ___."
+  ],
+  "3673": [
+    "The r.m.s. value of an alternating voltage is 240 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 240 V. Its peak value is ___."
+  ],
+  "3681": [
+    "The r.m.s. value of an alternating voltage is 220 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 220 V. Its peak value is ___."
+  ],
+  "3685": [
+    "The r.m.s. value of an alternating current is 10 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 10 A. Its peak value is ___."
+  ],
+  "3690": [
+    "The r.m.s. value of an alternating current is 20 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 20 A. Its peak value is ___."
+  ],
+  "3716": [
+    "The r.m.s. value of an alternating current is 2 A. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating current is 2 A. Its peak value is ___."
+  ],
+  "3718": [
+    "The r.m.s. value of an alternating voltage is 110 V. Its peak value is ___.",
+    "The r.m.s. value of a sinusoidal alternating voltage is 110 V. Its peak value is ___."
+  ],
+  "3782": [
+    "A sample of mass 80 g has a half-life of 5 h. What mass remains after 20 h?",
+    "A sample of mass 80 g has a half-life of 5 h. What mass of parent isotope remains after 20 h?"
+  ],
+  "3783": [
+    "Which of the following radiations is the most penetrating?",
+    "For typical emissions from radioactive sources, which of these generally has the greatest penetrating power?"
+  ],
+  "3785": [
+    "Emission of a beta particle from a nucleus changes the atomic number by ___.",
+    "Emission of a beta-minus particle changes the parent atomic number by ___."
+  ],
+  "3786": [
+    "Einstein’s photoelectric equation is ___.",
+    "In the photoelectric equation let v be the maximum electron speed. Which relation conserves energy?"
+  ],
+  "3787": [
+    "X-rays are produced when ___.",
+    "In a conventional X-ray tube, X-rays are produced when ___."
+  ],
+  "3788": [
+    "A sample of mass 64 g has a half-life of 10 h. What mass remains after 20 h?",
+    "A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?"
+  ],
+  "3791": [
+    "A sample of mass 80 g has a half-life of 10 h. What mass remains after 30 h?",
+    "A sample of mass 80 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?"
+  ],
+  "3794": [
+    "A sample of mass 80 g has a half-life of 2 h. What mass remains after 4 h?",
+    "A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?"
+  ],
+  "3796": [
+    "A sample of mass 32 g has a half-life of 4 h. What mass remains after 16 h?",
+    "A sample of mass 32 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?"
+  ],
+  "3798": [
+    "A sample of mass 32 g has a half-life of 2 h. What mass remains after 6 h?",
+    "A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?"
+  ],
+  "3799": [
+    "A sample of mass 160 g has a half-life of 5 h. What mass remains after 15 h?",
+    "A sample of mass 160 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?"
+  ],
+  "3801": [
+    "A sample of mass 32 g has a half-life of 10 h. What mass remains after 40 h?",
+    "A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 40 h?"
+  ],
+  "3803": [
+    "A sample of mass 80 g has a half-life of 5 h. What mass remains after 10 h?",
+    "A sample of mass 80 g has a half-life of 5 h. What mass of parent isotope remains after 10 h?"
+  ],
+  "3806": [
+    "A sample of mass 64 g has a half-life of 10 h. What mass remains after 40 h?",
+    "A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 40 h?"
+  ],
+  "3808": [
+    "A sample of mass 32 g has a half-life of 2 h. What mass remains after 4 h?",
+    "A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?"
+  ],
+  "3809": [
+    "A sample of mass 32 g has a half-life of 5 h. What mass remains after 15 h?",
+    "A sample of mass 32 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?"
+  ],
+  "3810": [
+    "A sample of mass 32 g has a half-life of 2 h. What mass remains after 8 h?",
+    "A sample of mass 32 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?"
+  ],
+  "3812": [
+    "A sample of mass 64 g has a half-life of 4 h. What mass remains after 16 h?",
+    "A sample of mass 64 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?"
+  ],
+  "3813": [
+    "A sample of mass 32 g has a half-life of 10 h. What mass remains after 20 h?",
+    "A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?"
+  ],
+  "3815": [
+    "A sample of mass 32 g has a half-life of 10 h. What mass remains after 30 h?",
+    "A sample of mass 32 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?"
+  ],
+  "3816": [
+    "A sample of mass 160 g has a half-life of 10 h. What mass remains after 20 h?",
+    "A sample of mass 160 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?"
+  ],
+  "3817": [
+    "A sample of mass 64 g has a half-life of 5 h. What mass remains after 15 h?",
+    "A sample of mass 64 g has a half-life of 5 h. What mass of parent isotope remains after 15 h?"
+  ],
+  "3818": [
+    "A sample of mass 160 g has a half-life of 4 h. What mass remains after 16 h?",
+    "A sample of mass 160 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?"
+  ],
+  "3819": [
+    "A sample of mass 64 g has a half-life of 2 h. What mass remains after 4 h?",
+    "A sample of mass 64 g has a half-life of 2 h. What mass of parent isotope remains after 4 h?"
+  ],
+  "3821": [
+    "A sample of mass 64 g has a half-life of 2 h. What mass remains after 8 h?",
+    "A sample of mass 64 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?"
+  ],
+  "3822": [
+    "A sample of mass 160 g has a half-life of 10 h. What mass remains after 30 h?",
+    "A sample of mass 160 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?"
+  ],
+  "3824": [
+    "A sample of mass 32 g has a half-life of 5 h. What mass remains after 20 h?",
+    "A sample of mass 32 g has a half-life of 5 h. What mass of parent isotope remains after 20 h?"
+  ],
+  "3826": [
+    "A sample of mass 160 g has a half-life of 2 h. What mass remains after 6 h?",
+    "A sample of mass 160 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?"
+  ],
+  "3827": [
+    "A sample of mass 64 g has a half-life of 2 h. What mass remains after 6 h?",
+    "A sample of mass 64 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?"
+  ],
+  "3828": [
+    "A sample of mass 80 g has a half-life of 4 h. What mass remains after 8 h?",
+    "A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 8 h?"
+  ],
+  "3829": [
+    "A sample of mass 160 g has a half-life of 4 h. What mass remains after 12 h?",
+    "A sample of mass 160 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?"
+  ],
+  "3831": [
+    "A sample of mass 80 g has a half-life of 2 h. What mass remains after 6 h?",
+    "A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 6 h?"
+  ],
+  "3832": [
+    "A sample of mass 160 g has a half-life of 2 h. What mass remains after 8 h?",
+    "A sample of mass 160 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?"
+  ],
+  "3833": [
+    "A sample of mass 32 g has a half-life of 4 h. What mass remains after 12 h?",
+    "A sample of mass 32 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?"
+  ],
+  "3834": [
+    "A sample of mass 80 g has a half-life of 4 h. What mass remains after 16 h?",
+    "A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 16 h?"
+  ],
+  "3835": [
+    "A sample of mass 80 g has a half-life of 10 h. What mass remains after 20 h?",
+    "A sample of mass 80 g has a half-life of 10 h. What mass of parent isotope remains after 20 h?"
+  ],
+  "3836": [
+    "A sample of mass 64 g has a half-life of 10 h. What mass remains after 30 h?",
+    "A sample of mass 64 g has a half-life of 10 h. What mass of parent isotope remains after 30 h?"
+  ],
+  "3837": [
+    "A sample of mass 160 g has a half-life of 5 h. What mass remains after 10 h?",
+    "A sample of mass 160 g has a half-life of 5 h. What mass of parent isotope remains after 10 h?"
+  ],
+  "3838": [
+    "A sample of mass 80 g has a half-life of 4 h. What mass remains after 12 h?",
+    "A sample of mass 80 g has a half-life of 4 h. What mass of parent isotope remains after 12 h?"
+  ],
+  "3839": [
+    "A sample of mass 80 g has a half-life of 2 h. What mass remains after 8 h?",
+    "A sample of mass 80 g has a half-life of 2 h. What mass of parent isotope remains after 8 h?"
+  ],
+  "3841": [
+    "In a p-type semiconductor the majority charge carriers are ___.",
+    "Silicon is doped with a small amount of boron. Which mobile carriers now predominate?"
+  ],
+  "3844": [
+    "The main use of a diode in a power supply is ___.",
+    "A power supply uses four diodes in a bridge just before a smoothing capacitor. What operation does the bridge perform?"
+  ],
+  "3848": [
+    "The band gap of an insulator is ___ that of a semiconductor.",
+    "In the elementary band model the forbidden energy gap of a typical electrical insulator is ___ that of silicon."
+  ],
+  "3854": [
+    "In a half-wave rectifier, current flows during ___.",
+    "In an ideal single-diode half-wave rectifier with a resistive load and sinusoidal input, current flows during ___."
+  ],
   "3901": [
     "The best method of separating common salt from salt solution is ___.",
     "Which method recovers salt crystals from brine without collecting the solvent?"
@@ -406,6 +1218,54 @@
   "3918": [
     "In fractional distillation, the component with the lowest boiling point ___.",
     "In ordinary fractional distillation of an ideal binary mixture, the more volatile component preferentially ___."
+  ],
+  "3922": [
+    "How many molecules are present in 3 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 3 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3929": [
+    "Calculate the relative molecular mass of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)",
+    "Calculate the relative formula mass of Al₂(SO₄)₃. (Al = 27, S = 32, O = 16)"
+  ],
+  "3930": [
+    "How many molecules are present in 0.5 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 0.5 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3936": [
+    "Calculate the relative molecular mass of CuSO₄. (Cu = 64, S = 32, O = 16)",
+    "Calculate the relative formula mass of CuSO₄. (Cu = 64, S = 32, O = 16)"
+  ],
+  "3941": [
+    "Calculate the mass of 0.25 mol of CaCO₃. (Ca = 40, C = 12, O = 16)",
+    "What mass of pure limestone supplies 0.25 mol of CaCO₃? (Ca = 40, C = 12, O = 16)"
+  ],
+  "3942": [
+    "Calculate the relative molecular mass of NaCl. (Na = 23, Cl = 35.5)",
+    "Calculate the relative formula mass of NaCl. (Na = 23, Cl = 35.5)"
+  ],
+  "3943": [
+    "How many molecules are present in 0.1 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 0.1 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3948": [
+    "Calculate the relative molecular mass of Mg(OH)₂. (Mg = 24, O = 16, H = 1)",
+    "Calculate the relative formula mass of Mg(OH)₂. (Mg = 24, O = 16, H = 1)"
+  ],
+  "3953": [
+    "Calculate the relative molecular mass of AgNO₃. (Ag = 108, N = 14, O = 16)",
+    "Calculate the relative formula mass of AgNO₃. (Ag = 108, N = 14, O = 16)"
+  ],
+  "3954": [
+    "How many molecules are present in 2 mol of a gas? (Avogadro’s number = 6.02 × 10²³)",
+    "How many molecules are present in 2 mol of a molecular gas? (Avogadro’s number = 6.02 × 10²³)"
+  ],
+  "3961": [
+    "Calculate the relative molecular mass of KOH. (K = 39, O = 16, H = 1)",
+    "Calculate the relative formula mass of KOH. (K = 39, O = 16, H = 1)"
+  ],
+  "3978": [
+    "Calculate the relative molecular mass of K₂CO₃. (K = 39, C = 12, O = 16)",
+    "Calculate the relative formula mass of K₂CO₃. (K = 39, C = 12, O = 16)"
   ],
   "3985": [
     "The vapour density of a gas is 1. Find its relative molecular mass.",
@@ -739,6 +1599,34 @@
     "The major effect of chlorofluorocarbons on the environment is ___.",
     "Which effect follows directly from chlorine radicals released by CFCs reacting with stratospheric ozone?"
   ],
+  "4341": [
+    "The colour of litmus in acid is ___.",
+    "The colour of litmus at pH 2 is ___."
+  ],
+  "4342": [
+    "The colour of litmus in alkali is ___.",
+    "The colour of litmus at pH 10 is ___."
+  ],
+  "4343": [
+    "The colour of methyl orange in acid is ___.",
+    "The colour of methyl orange at pH 2 is ___."
+  ],
+  "4344": [
+    "The colour of methyl orange in alkali is ___.",
+    "The colour of methyl orange at pH 10 is ___."
+  ],
+  "4345": [
+    "The colour of phenolphthalein in acid is ___.",
+    "The colour of phenolphthalein at pH 2 is ___."
+  ],
+  "4346": [
+    "The colour of phenolphthalein in alkali is ___.",
+    "The colour of phenolphthalein at pH 10 is ___."
+  ],
+  "4351": [
+    "Which method is used to prepare an insoluble salt such as lead(II) chloride?",
+    "Which method is used to prepare lead(II) chloride by combining cold solutions of two soluble salts?"
+  ],
   "4406": [
     "The oxidation number of S in Na₂S₂O₃ is ___.",
     "What is the mean oxidation number of the two S atoms in Na₂S₂O₃?"
@@ -802,6 +1690,94 @@
   "4429": [
     "Hydrogen peroxide acts as an oxidising agent when it ___.",
     "In which reaction does hydrogen peroxide act solely as an oxidising agent rather than disproportionating?"
+  ],
+  "4434": [
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Mg²⁺/Mg) = −2.37 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Mg²⁺/Mg) = −2.37 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4441": [
+    "The products of the electrolysis of acidified water are ___.",
+    "The products of the electrolysis of water acidified with dilute sulphuric acid using platinum electrodes are ___."
+  ],
+  "4451": [
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Pb²⁺/Pb) = −0.13 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Pb²⁺/Pb) = −0.13 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4454": [
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Mg²⁺/Mg) = −2.37 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Mg²⁺/Mg) = −2.37 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4458": [
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Al³⁺/Al) = −1.66 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Al³⁺/Al) = −1.66 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4459": [
+    "Calculate the mass of Al deposited when a current of 10 A flows for 965 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",
+    "Calculate the mass of Al deposited when a current of 10 A flows for 965 s through a molten electrolyte containing its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)"
+  ],
+  "4461": [
+    "Given E° (Pb²⁺/Pb) = −0.13 V and E° (Zn²⁺/Zn) = −0.76 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Pb²⁺/Pb) = −0.13 V and E° (Zn²⁺/Zn) = −0.76 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4462": [
+    "Calculate the mass of Al deposited when a current of 1 A flows for 3860 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",
+    "Calculate the mass of Al deposited when a current of 1 A flows for 3860 s through a molten electrolyte containing its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)"
+  ],
+  "4465": [
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Ag²⁺/Ag) = 0.8 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Ag⁺/Ag) = 0.8 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4466": [
+    "Calculate the mass of Mg deposited when a current of 2 A flows for 4825 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",
+    "Calculate the mass of Mg deposited when a current of 2 A flows for 4825 s through a molten electrolyte containing its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)"
+  ],
+  "4468": [
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Fe²⁺/Fe) = −0.44 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Ni²⁺/Ni) = −0.25 V and E° (Fe²⁺/Fe) = −0.44 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4472": [
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Zn²⁺/Zn) = −0.76 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Zn²⁺/Zn) = −0.76 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4476": [
+    "Given E° (Fe²⁺/Fe) = −0.44 V and E° (Mg²⁺/Mg) = −2.37 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Fe²⁺/Fe) = −0.44 V and E° (Mg²⁺/Mg) = −2.37 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4477": [
+    "Calculate the mass of Mg deposited when a current of 5 A flows for 1930 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",
+    "Calculate the mass of Mg deposited when a current of 5 A flows for 1930 s through a molten electrolyte containing its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)"
+  ],
+  "4479": [
+    "Given E° (Pb²⁺/Pb) = −0.13 V and E° (Cu²⁺/Cu) = 0.34 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Pb²⁺/Pb) = −0.13 V and E° (Cu²⁺/Cu) = 0.34 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4480": [
+    "Calculate the mass of Al deposited when a current of 5 A flows for 965 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",
+    "Calculate the mass of Al deposited when a current of 5 A flows for 965 s through a molten electrolyte containing its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)"
+  ],
+  "4482": [
+    "Given E° (Fe²⁺/Fe) = −0.44 V and E° (Ni²⁺/Ni) = −0.25 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Fe²⁺/Fe) = −0.44 V and E° (Ni²⁺/Ni) = −0.25 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4483": [
+    "Calculate the mass of Mg deposited when a current of 10 A flows for 3860 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",
+    "Calculate the mass of Mg deposited when a current of 10 A flows for 3860 s through a molten electrolyte containing its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)"
+  ],
+  "4485": [
+    "Calculate the mass of Mg deposited when a current of 10 A flows for 965 s through a solution of its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)",
+    "Calculate the mass of Mg deposited when a current of 10 A flows for 965 s through a molten electrolyte containing its ions. (Mg = 24; 1 F = 96,500 C; charge on the ion = 2+)"
+  ],
+  "4487": [
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Ag²⁺/Ag) = 0.8 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Ag⁺/Ag) = 0.8 V, the standard e.m.f. of the spontaneous cell is ___."
+  ],
+  "4488": [
+    "Calculate the mass of Al deposited when a current of 5 A flows for 1930 s through a solution of its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)",
+    "Calculate the mass of Al deposited when a current of 5 A flows for 1930 s through a molten electrolyte containing its ions. (Al = 27; 1 F = 96,500 C; charge on the ion = 3+)"
+  ],
+  "4489": [
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Pb²⁺/Pb) = −0.13 V (Al as Al³⁺), the e.m.f. of the cell made from the two half-cells is ___.",
+    "Given E° (Al³⁺/Al) = −1.66 V and E° (Pb²⁺/Pb) = −0.13 V, the standard e.m.f. of the spontaneous cell is ___."
   ],
   "4552": [
     "The concentration of a reactant falls by 0.5 mol/dm³ in 50 s. Find the average rate of reaction.",
@@ -1011,6 +1987,154 @@
     "The equilibrium constant expression for 2SO₂ + O₂ ⇌ 2SO₃ is ___.",
     "The concentration expression Kc for the gas equilibrium 2SO₂ + O₂ ⇌ 2SO₃ is ___."
   ],
+  "4671": [
+    "The test for nitrogen(IV) oxide is that it ___.",
+    "Which visible property distinguishes nitrogen(IV) oxide from colourless nitrogen(II) oxide before exposure to air? Nitrogen(IV) oxide ___."
+  ],
+  "4672": [
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what volume of ammonia is formed from 10 dm³ of nitrogen and excess hydrogen (same conditions)?",
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what maximum theoretical volume of ammonia can form from 10 dm³ of nitrogen and excess hydrogen (same conditions)?"
+  ],
+  "4674": [
+    "The catalyst used in the Haber process (ammonia) is ___.",
+    "A Haber converter needs a catalyst to speed both forward and reverse reactions. Which solid is normally used?"
+  ],
+  "4681": [
+    "Concentrated tetraoxosulphate(VI) acid turns sugar black because it acts as a ___.",
+    "In a written observation sugar gives a black carbon-rich mass with concentrated sulfuric acid. Which role explains the loss of water?"
+  ],
+  "4684": [
+    "Carbon(II) oxide is dangerous because it ___.",
+    "Why can exhaust fumes in an enclosed garage impair oxygen delivery? Carbon monoxide ___."
+  ],
+  "4687": [
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what volume of ammonia is formed from 40 dm³ of nitrogen and excess hydrogen (same conditions)?",
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what maximum theoretical volume of ammonia can form from 40 dm³ of nitrogen and excess hydrogen (same conditions)?"
+  ],
+  "4689": [
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what volume of ammonia is formed from 30 dm³ of nitrogen and excess hydrogen (same conditions)?",
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what maximum theoretical volume of ammonia can form from 30 dm³ of nitrogen and excess hydrogen (same conditions)?"
+  ],
+  "4692": [
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what volume of ammonia is formed from 50 dm³ of nitrogen and excess hydrogen (same conditions)?",
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what maximum theoretical volume of ammonia can form from 50 dm³ of nitrogen and excess hydrogen (same conditions)?"
+  ],
+  "4693": [
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what volume of ammonia is formed from 20 dm³ of nitrogen and excess hydrogen (same conditions)?",
+    "In the Haber process N₂ + 3H₂ → 2NH₃, what maximum theoretical volume of ammonia can form from 20 dm³ of nitrogen and excess hydrogen (same conditions)?"
+  ],
+  "4695": [
+    "Haematite (Fe₂O₃) is an ore of ___.",
+    "Which metal is recovered when carbon monoxide removes oxygen from haematite?"
+  ],
+  "4697": [
+    "Bauxite is an ore of ___.",
+    "A refinery separates red mud from dissolved aluminate in processing bauxite. Which metal is ultimately recovered?"
+  ],
+  "4699": [
+    "Cassiterite (SnO₂) is an ore of ___.",
+    "Which metal can be recovered by carbon reduction of concentrated cassiterite?"
+  ],
+  "4701": [
+    "Galena (PbS) is an ore of ___.",
+    "Which metal forms the principal sulfide in galena and is used in traditional type metal?"
+  ],
+  "4703": [
+    "Zinc blende (ZnS) is an ore of ___.",
+    "Which metal for galvanising is obtained from zinc blende?"
+  ],
+  "4705": [
+    "Chalcopyrite (CuFeS₂) is an ore of ___.",
+    "In conventional chalcopyrite smelting, iron enters the slag. Which metal is the principal product?"
+  ],
+  "4707": [
+    "Rock salt (NaCl) is an ore of ___.",
+    "Which metal forms at the cathode during electrolysis of molten rock salt?"
+  ],
+  "4708": [
+    "Brass is an alloy of ___.",
+    "Which metals form the common yellow brass used for taps?"
+  ],
+  "4709": [
+    "Bronze is an alloy of ___.",
+    "Traditional tin bronze for statues contains mainly ___."
+  ],
+  "4710": [
+    "Steel is an alloy of ___.",
+    "The basic constituents of plain carbon steel are ___."
+  ],
+  "4711": [
+    "Solder is an alloy of ___.",
+    "Traditional leaded soft solder for joining metals contains ___."
+  ],
+  "4712": [
+    "Duralumin is an alloy of ___.",
+    "Which group includes the base metal and two important additions in duralumin?"
+  ],
+  "4713": [
+    "Stainless steel is an alloy of ___.",
+    "Which metals are found together in typical 18/8 stainless steel?"
+  ],
+  "4714": [
+    "Type metal is an alloy of ___.",
+    "Traditional type metal for printing is based on ___."
+  ],
+  "4715": [
+    "When sodium hydroxide solution is added to a solution containing Cu²⁺, it gives ___.",
+    "Which observation fits Cu²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4716": [
+    "When sodium hydroxide solution is added to a solution containing Fe²⁺, it gives ___.",
+    "Which observation fits fresh Fe²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4717": [
+    "When sodium hydroxide solution is added to a solution containing Fe³⁺, it gives ___.",
+    "Which observation fits Fe³⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4718": [
+    "When sodium hydroxide solution is added to a solution containing Zn²⁺, it gives ___.",
+    "Which observation fits Zn²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4719": [
+    "When sodium hydroxide solution is added to a solution containing Al³⁺, it gives ___.",
+    "Which observation fits Al³⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4720": [
+    "When sodium hydroxide solution is added to a solution containing Pb²⁺, it gives ___.",
+    "Which observation fits Pb²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4721": [
+    "When sodium hydroxide solution is added to a solution containing Ca²⁺, it gives ___.",
+    "Which observation fits Ca²⁺ in a sufficiently concentrated solution with NaOH and, where indicated, ammonia tests on separate portions?"
+  ],
+  "4724": [
+    "Iron is extracted ___.",
+    "In the conventional blast furnace iron is obtained from haematite ___."
+  ],
+  "4725": [
+    "Copper is extracted ___.",
+    "Which route describes copper recovery from a sulfide concentrate?"
+  ],
+  "4726": [
+    "Zinc is extracted ___.",
+    "Which route can recover zinc from zinc blende?"
+  ],
+  "4731": [
+    "Cryolite is added in the extraction of aluminium in order to ___.",
+    "What is the main thermal advantage of dissolving alumina in molten cryolite? It helps to ___."
+  ],
+  "4734": [
+    "Steel is preferred to iron because it ___.",
+    "Compared with soft pure iron, hardened chromium stainless steel is preferred for a kitchen blade because it ___."
+  ],
+  "4804": [
+    "The functional group of the alkanamines is ___.",
+    "The functional group of primary alkanamines is ___."
+  ],
+  "4827": [
+    "Alkanals and alkanones are distinguished by ___.",
+    "In a comparison of ethanal with propanone, which observation distinguishes them?"
+  ],
   "4834": [
     "Soap is made by heating fats or oils with ___.",
     "Which reagent converts a triglyceride into a hard sodium soap on heating?"
@@ -1026,6 +2150,22 @@
   "4838": [
     "Margarine is made from vegetable oils by ___.",
     "Which traditional industrial process raises the melting range of unsaturated vegetable oil for margarine?"
+  ],
+  "4859": [
+    "A protein gives ___.",
+    "Which observation specifically tests for multiple peptide bonds in a protein?"
+  ],
+  "4860": [
+    "A protein with a benzene ring gives ___.",
+    "Which observation specifically indicates aromatic residues such as tyrosine in a protein?"
+  ],
+  "4861": [
+    "An amino acid gives ___.",
+    "Which characteristic colour test is positive for free glycine?"
+  ],
+  "4865": [
+    "Nylon is formed from ___.",
+    "Nylon-6,6 is formed from ___."
   ],
   "4879": [
     "The raw materials for the manufacture of glass are ___.",
@@ -1803,6 +2943,182 @@
     "If A is 2 × 3 and B is 3 × 4, the order of AB is ___.",
     "If A is 2 × 3 and B is 3 × 1, the order of AB is ___."
   ],
+  "5948": [
+    "A projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___.",
+    "Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 20 m/s at 30° above the horizontal. Taking g=10 m/s², its time of flight is ___."
+  ],
+  "5957": [
+    "A projectile is launched horizontally at 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?",
+    "A projectile is launched with a horizontal component of 12 m/s from a 15 m cliff with an upward vertical velocity of 10 m/s. Taking g=10 m/s², how far horizontally does it travel before landing?"
+  ],
+  "5971": [
+    "A 20 N force acts 0.5 m from a pivot. Its moment is ___.",
+    "The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___."
+  ],
+  "5992": [
+    "A pulley system has 4 supporting ropes. Its V.R. is ___.",
+    "A pulley system lifts its load by 0.50 m when 2.0 m of rope is pulled. Its velocity ratio is ___."
+  ],
+  "6068": [
+    "Which is a transverse wave?",
+    "Which wave can a polarising filter select by orientation in air?"
+  ],
+  "6076": [
+    "Two coherent waves meet with a path difference of 2λ. The interference is ___.",
+    "Two coherent sources start in phase. At a point the path difference is 2λ. The interference is ___."
+  ],
+  "6080": [
+    "Two coherent waves interfere destructively when their path difference is",
+    "Two coherent sources start in phase. For integer n, destructive interference occurs at a path difference of ___."
+  ],
+  "6089": [
+    "The pitch of a musical note depends mainly on its ___.",
+    "Two notes have equal intensity but different pitch. Which physical quantity necessarily differs in the simple pure-tone model?"
+  ],
+  "6091": [
+    "If the amplitude of a sound wave is doubled, its intensity becomes ___.",
+    "For a sinusoidal sound of fixed frequency in the same medium, doubling the displacement amplitude makes the intensity ___ its original value."
+  ],
+  "6095": [
+    "A solar eclipse happens when ___.",
+    "A satellite sees a small dark patch crossing Earth during an eclipse. Which arrangement casts that shadow?"
+  ],
+  "6096": [
+    "Which is a luminous object?",
+    "If incident visible light were blocked, which would still emit intense visible light of its own?"
+  ],
+  "6100": [
+    "Mirrors inclined at 60° form ___ images.",
+    "Two plane mirrors inclined at 60° face an object on the angle bisector. How many images are formed?"
+  ],
+  "6101": [
+    "A convex mirror always forms an image that is ___.",
+    "A vehicle mirror gives a wider field of view. For a real vehicle in front of this convex mirror, the image is ___."
+  ],
+  "6111": [
+    "Find the critical angle for n = 2.",
+    "Find the critical angle for a ray going from a medium of index 2 into air."
+  ],
+  "6112": [
+    "Real depth 6 m, n = 1.5. Apparent depth ___.",
+    "Viewed nearly normally from air, a mark lies at a real depth of 6 m in a liquid of index 1.5. Find the apparent depth."
+  ],
+  "6122": [
+    "A lens of focal length 25 cm has power ___.",
+    "A converging lens in a reading aid has a focal length of +25 cm. What is its power?"
+  ],
+  "6123": [
+    "Short sight is corrected with a ___ lens.",
+    "Which lens is prescribed for a distant image that would focus in front of the retina of a relaxed eye?"
+  ],
+  "6127": [
+    "A compound microscope has tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___.",
+    "A compound microscope has optical tube length 12 cm, objective focal length 0.6 cm and eyepiece focal length 3 cm. For a relaxed eye, D=25 cm. Its approximate angular magnification is ___."
+  ],
+  "6131": [
+    "A person has a near point farther than the normal 25 cm and has difficulty seeing nearby objects. The defect is ___.",
+    "A young eye has insufficient optical power and would focus distant light behind the retina. Which defect fits?"
+  ],
+  "6135": [
+    "Which radiation has the shortest wavelength?",
+    "Which listed radiation is emitted when an excited nucleus loses energy without changing proton or mass number?"
+  ],
+  "6136": [
+    "Which visible colour has the longest wavelength?",
+    "Which visible colour has the lowest frequency in the usual school spectrum?"
+  ],
+  "6141": [
+    "A cyan filter and a yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___.",
+    "An ideal cyan filter and an ideal yellow filter are placed in succession in a beam of white light. The colour transmitted by both is ___."
+  ],
+  "6146": [
+    "Distance between two charges tripled. The force becomes ___.",
+    "At three times the original distance from an isolated point charge, the electric field becomes what fraction of its initial strength?"
+  ],
+  "6147": [
+    "Work to move 5 C through 20 V ___.",
+    "A positive 5 C charge moves from potential 10 V to 30 V. Its increase in potential energy is ___."
+  ],
+  "6148": [
+    "If the distance between two point charges is doubled, the electrostatic force becomes ___.",
+    "Each point charge doubles while their separation quadruples. Relative to the original force, the new magnitude is ___."
+  ],
+  "6156": [
+    "2 μF and 3 μF in parallel give ___.",
+    "A 2 μF branch is in parallel with a series pair of 6 μF and 6 μF. Find the effective capacitance."
+  ],
+  "6157": [
+    "The energy stored in 100 μF at 10 V is ___.",
+    "A 20 μF capacitor discharges from 30 V to 20 V. How much stored energy is released?"
+  ],
+  "6160": [
+    "Two capacitors of 6 μF and 3 μF are connected in series. Their equivalent capacitance is ___.",
+    "A parallel-plate capacitor initially has capacitance 3 μF. With the same dielectric, overlap area increases by a factor of 2 and separation by a factor of 3. Find its capacitance."
+  ],
+  "6202": [
+    "Which material is used for an electromagnet core?",
+    "Which core is best for a lifting electromagnet that must release scrap immediately when switched off?"
+  ],
+  "6203": [
+    "The angle between the geographic and magnetic meridians is the angle of ___.",
+    "Which local magnetic element must a navigator obtain to convert a magnetic bearing to a true bearing after correcting instrument deviation?"
+  ],
+  "6223": [
+    "Lenz’s law is an example of conservation of ___.",
+    "A generator becomes harder to turn when a lamp is connected. Which conserved quantity explains why the lamp needs extra mechanical input?"
+  ],
+  "6225": [
+    "A coil of 100 turns experiences a flux change of 0.02 Wb in 0.1 s. The magnitude of induced emf is ___.",
+    "A coil of 100 turns experiences a flux change per turn of 0.02 Wb in 0.1 s. The magnitude of the average induced emf is ___."
+  ],
+  "6226": [
+    "A transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___.",
+    "An ideal transformer has 500 turns in its primary and 100 turns in its secondary. If the primary voltage is 240 V, the secondary voltage is ___."
+  ],
+  "6228": [
+    "A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___.",
+    "A 0.2 m conductor moves at 3 m/s perpendicular to a 0.5 T magnetic field. The induced emf is ___. The rod is perpendicular to both the field and the velocity."
+  ],
+  "6234": [
+    "The r.m.s. value of a voltage with peak 200 V is ___.",
+    "The r.m.s. value of a sinusoidal voltage with peak 200 V is ___."
+  ],
+  "6236": [
+    "An alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___.",
+    "A sinusoidal alternating voltage has peak value 100 V. Its r.m.s. value is approximately ___."
+  ],
+  "6237": [
+    "An alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___.",
+    "A sinusoidal alternating voltage has a peak value of 200 V. Its r.m.s. value is approximately ___."
+  ],
+  "6257": [
+    "After 3 half-lives the fraction remaining is ___.",
+    "A tracer starts with many undecayed nuclei. After 3 half-lives, what fraction is expected to remain undecayed?"
+  ],
+  "6259": [
+    "A radioactive sample has a half-life of 4 hours. What mass remains from 80 g after 8 hours?",
+    "A radioactive sample has a half-life of 4 hours. What mass of parent isotope remains from 80 g after 8 hours?"
+  ],
+  "6262": [
+    "The majority carriers in a p-type semiconductor are ___.",
+    "Which mobile carriers in silicon correspond to missing electrons in otherwise filled bonds?"
+  ],
+  "6263": [
+    "A transistor is used mainly for ___.",
+    "A microphone supplies a weak signal to a biased transistor which drives a stronger copy into a load. This function is ___."
+  ],
+  "6264": [
+    "A conventional semiconductor diode allows substantial current most readily when it is ___.",
+    "The p side of a silicon diode is held 0.8 V above its n side through a current-limiting circuit. How is the diode biased?"
+  ],
+  "6268": [
+    "A solar panel is connected to a battery through a charge controller. The main purpose of the controller is to ___.",
+    "A solar panel feeds a battery and a load through a controller with low-voltage disconnect. The purpose of this controller is to ___."
+  ],
+  "6282": [
+    "How many molecules are in 0.25 mol of a substance?",
+    "How many molecules are in 0.25 mol of a molecular substance?"
+  ],
   "6323": [
     "Which substance is commonly used to remove temporary hardness by boiling?",
     "Which treatment can remove temporary hardness from water without adding a chemical?"
@@ -1810,5 +3126,17 @@
   "6369": [
     "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing pressure at constant temperature shifts equilibrium:",
     "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), decreasing volume at constant temperature shifts equilibrium:"
+  ],
+  "6377": [
+    "Ammonia reacts with hydrogen chloride gas to form dense white fumes of:",
+    "A white aerosol forms where ammonia and hydrogen chloride gases meet. Which solid particles scatter the light?"
+  ],
+  "6382": [
+    "Which metal is commonly protected from corrosion by galvanising iron?",
+    "Which metal forms the sacrificial coating when iron is galvanised?"
+  ],
+  "6383": [
+    "Which metal is obtained from its oxide by reduction with carbon in a blast furnace?",
+    "Which metal is obtained from its oxide mainly by carbon monoxide reduction in a blast furnace?"
   ]
 }

@@ -1,5 +1,289 @@
 # JAMB Prep development progress
 
+
+### Phase 4 • instrument readings and applied calculations
+
+Hosted 53016012285 passed for 6c78ed2. Added 57 items (36 Physics, 11 Chemistry and 10 Maths) with candidate tests. Four inline diagrams support circuit, motion, melting and cell measurements offline in questions and answer review. The text also carries the measurements. No image downloads. Local trace, drawing markup checks, source and identity checks, 1,000 papers per pool, offline and 6c78ed2 upgrade passed. Total 7,259 unique IDs, 7,161 reviewed slots and zero pending. Remaining depth triage 182 single, 23 single-pattern, 769 other. All 107 new slots appeared in the reviewed regression sample. Next address the 11 remaining single-item Maths skills.
+
+### Phase 4 • reviewed examination exposure
+
+Hosted 53015769651 passed for d9b315c. The English usage quota had only three mapped families for six slots and forced one literal question into all 1,000 baseline exams. That category now samples shuffled eligible items. Newly generated exams prefer alternatives to the last successfully completed paper in this tab, preserving intact passages, quotas and topic order. Missing, corrupt or blocked session storage falls back to ordinary random selection. No saved exam, scoring or durable backup schema changed.
+
+Seed 404, 1,000 reviewed papers per mode. Reproduce via python scripts/cbt_depth.py with and without --fresh-tabs. With rotation there were zero shared IDs and zero reused passages across 999 adjacent pairs. All 974 linked skills appeared somewhere across the sample, not in each paper. Independent fresh tabs averaged 10.02 repeated English, 2.04 Maths, 1.87 Physics and 2.66 Chemistry IDs, with 428 repeated passage blocks across 999 pairs. Rotation only addresses immediate repetition. The most frequent item still appeared 377 times in the rotating run.
+
+Among 180,000 rotating draws, 38,003 were labelled application, 75,836 foundation, 44,407 procedure and 21,754 unknown. These are editorial categories, not calibrated difficulty or expected UTME marks. 350/400 requires a mean subject score of 87.5%. The mocks cannot certify this performance. English interpretation needs a larger pool, and multi-step Maths and Chemistry applications need continued expansion. Pattern counts ignore choices and may overstate repetition in cloze and vocabulary. Local browser regression, upgrades from d9b315c, source and storage tests passed. Next broaden experimental and circuit contexts among the 239 remaining single-item skills.
+
+## Phase 4 • quantitative transfer
+
+Baseline 4b2a7ad matched GitHub. Added 50 practice and mock applications across 49 skills previously represented once (23 Physics, 15 Chemistry, 12 Mathematics). All four options are checked by substitution or independent numerical constraints in depth_checks.py, with stored fingerprints and reversed-order checks. This is mathematical evidence, not outside moderation. The first 7,072 slot identities and choices are frozen in regression.py. No new network dependency.
+
+Local browser regression, 2,000 seeded papers, 18 cached assets, identities, integrity, trace and upgrade from 4b2a7ad passed. 7,202 distinct identities, 7,104 reviewed slots, 974 skills, 594 objective rows, zero provisional items. Depth triage now 239 single, 23 single-pattern and 712 multiple-pattern skills. The separately seeded reviewed sample in scripts/cbt_depth.py found the literal tree-branch question in every paper due to mandatory selection of the only eligible member of its family. Next fix that exposure and measure passage-level repetition separately. Difficulty tags describe expected task type, not observed candidate performance.
+
+### Motion and bonding depth follow-up
+
+Hosted 53013221099 passed for 180d4d4. Other centripetal magnitude drills and single-ion exercises do not assess frame choice or charge-to-formula reasoning, so no additional skills were credited. Added a turntable slip threshold example and an electron-transfer model with inline accessible diagrams for P04-O19.2 and C04-O14.1. No new assessment claims. Offline mobile regression checks both graphics and label fit. Local source, trace, integrity, identity, two sets of 1,000 papers, storage, offline and 180d4d4 upgrade checks passed.
+
+QUESTION-INTEGRITY.csv now distinguishes local ledger evidence from the limited arithmetic screen. Its 8,702 occurrences include lesson and practice copies. Use verification.csv for distinct counts. The 2,573 template, 966 short explanation and 102 similar stem/key flags remain visible across 3,088 identities. Next develop and independently moderate transfer questions for static friction at incipient slip and charge neutrality with unequal valencies. Confirm the 2027 source before freezing the release scope.
+
+### Quantitative checks and physical-device preparation
+
+Hosted 53012949660 passed for fe67178. An additional 65 second-pass records now also have executable numerical solutions. The local trace passed, accepting all reversed orders and rejecting 195 wrong-key substitutions and 65 duplicate distractors on these records. They remain counted once under desk review. No runtime changes since fe67178. ANDROID-TEST.md describes isolated USB testing, no publication. Physical results are outstanding.
+
+Recent checkpoints in order: d6dbcab (56), d24d871 (83), 09d6720 (70), 604411c (139), fe67178 (134). Next inspect single-item P04-O19.2 and C04-O14.1 against other force and valency exercises, retaining additional mappings only where a candidate must actually demonstrate the skill. The 2027 syllabus needs a dated official source.
+
+### Local review queue closed against supplied curriculum
+
+Hosted 53012640281 passed for 604411c. Completed separate solutions for 80 Mathematics and 54 English items. The last five grouped questions bring the reviewed reading pool to 14 complete blocks (85 items). Changed five position-dependent explanations and disambiguated the relative clause in the Efe question, retaining all answer IDs. This batch adds no new questions. Full local regression passed including 604411c recovery, interrupted updates, 2,000 seeded papers, 18 assets, storage, swipe, trace, integrity and identity checks.
+
+The current verification.csv supersedes authoring-stage ledgers for review status. Of 7,152 identities, 4,506 have calculation evidence and 2,646 have desk evidence. Zero provisional identities remain in this local process. All 482 second-pass selections were derived from stems and choices before comparing stored answers in this pass. Earlier work may have exposed some records. This is internal review, not independent human certification. The Selection letters in second-pass.csv refer to examSlots order and the joined fingerprints guard against edits. The reviewed pool has 7,054 slots across 974 skills and 594 objective rows.
+
+Assessment-depth.csv flags 288 single-item skills (156 Physics, 98 Chemistry, 33 Maths, one English) and 23 further skills with one number-masked stem pattern. The other 663 require conceptual inspection too. Identical stems can have distinct choices. Counts do not prove cognitive variety. Next prioritise existing alternate applications for single-item Physics and Chemistry skills before targeted additions. Retain external moderation, official UTME 2027 confirmation and physical itel A06 checks as release gates. The official JAMB and IBASS sites returned proxy HTTP 403 on both access attempts. No year endorsement inferred.
+
+### Remaining Physics and Chemistry records
+
+Hosted 53012308533 passed for 09d6720. Second-pass solutions matched the keys of all 139 remaining science records (68 Physics and 71 Chemistry). Reviewed slots 6,920. The 134 provisional identities are 80 Mathematics and 54 English. Local 2,000-paper regression, offline resume, 09d6720 upgrade and source checks passed. Next check quantitative methods and English usage independently. The absence of science items from this queue does not certify external academic accuracy.
+
+### Reviewed representation across the working syllabus
+
+Hosted audit 53012021888 passed for d24d871. Checked 70 more questions in a separate solution pass including the remaining priority records, all three extended English passages and the complete cloze. Fixed two position-dependent explanations. The new passage groups stay intact, bringing the reviewed selection to 13 blocks and 80 passage items. The reviewed pool has 6,781 slots. Across the three batches all 192 priority records received a second review. Every one of 974 skills has a reviewed link across 594 source rows including the two repeated gravitation rows. This measures presence only. It does not establish adequate question variety, external certification or 2027 applicability.
+Local identities, integrity, trace, 2,000 seeded selections, offline startup, saved progress and upgrades from d24d871 passed. Next review 273 remaining provisional items by subject and measure conceptual depth separately.
+
+### Science concepts and choice preservation
+
+Hosted 51745148146 passed for d6dbcab. Added 83 desk reviews, reaching 6,711 reviewed slots, 935/974 skills and 560/594 fully represented source rows (31 partial and three absent). 343 author-only records remain. Replaced equivalent coal terms and peat with distinct coal ranks preserving choice ranks and historical question ID. Corrected the covalent C–H description and removed a shuffled option position from a pulsating DC explanation. All 83 blind keys matched. Local trace, identity, integrity, offline, 2,000 exam selections and d6dbcab upgrade passed. Next review outstanding direct mappings and grouped passages.
+
+### Motion, bonding and foundational science
+
+Resumed from clean 0a06fcd. Answered from stems and options before checking the stored key and explanation. The 56 second-pass desk selections all matched, including every remaining P04 and C04 gap. No new items. Each rationale in second-pass.csv is joined to a fingerprinted topic review. These are separate reasoning checks, not external moderation or empirical difficulty calibration. Reviewed reach 855/974, objective rows all/some/none 484/51/59, author only 426. Local audit, identity, trace, 2,000 simulated papers, offline and upgrade checks passed. Next apply the same process to electrochemistry, organic chemistry and metals.
+
+### Compound responses and independent review handoff
+
+Hosted audit 51742830892 passed for 09fc65d. Sixteen further answers checked using component-wise predictions, including nuclear conservation, vector direction, coordination chemistry and meter error. Across four numerical batches 153 formerly provisional applications passed without key changes. Reversed options accepted, 459 incorrect keys and 153 repeated distractors rejected. Restored missing review links for five grouped English library questions without promoting them. Trace now enforces links for all provisional identities. Local source, stability, integrity, 2,000 exam draws, mobile offline, saved examination and interrupted upgrade tests passed from 09fc65d.
+
+Current evidence covers 7,152 distinct identities. Calculated 4,506, desk reviewed 2,164, author only 482. Eligible reviewed pool 6,572. Skill reach 800/974. The stricter count requires an eligible reviewed question on every linked skill. It does not assess sufficiency of question variety, externally validated difficulty or learning outcomes.
+
+| Subject | Every skill | Some | None | Author only |
+| --- | ---: | ---: | ---: | ---: |
+| Physics |225|21|54|147|
+| Chemistry |156|15|45|137|
+| Mathematics |44|22|0|112|
+| English |4|8|0|86|
+
+Next independently solve unrepresented skills first, beginning with Physics motion and Chemistry bonding. Record references, distractor and explanation assessments separately before admission. Keep earlier lesson milestones intact. Remaining gates include external academic moderation, official 2027 applicability and physical itel A06 testing. No release approval.
+
+### Physics measurements, circuits, waves and optics
+
+Hosted audit 51742654479 passed for 52cbd07. Checked 65 further Physics keys, their units, signs, rounding, reasoning and distractors. No key change required. The trace now reverses alternatives and rejects three wrong keys and a duplicated distractor on each of 137 science applications. Local regression passed including 2,000 seeded exams and the offline upgrade from 52cbd07.
+Reviewed pool 6,556, skill reach 790/974, source rows all/some/none 420/71/103. Of 7,152 identities, 4,490 calculated, 2,164 desk reviewed, 498 author only (157 Physics, 143 Chemistry, 112 Mathematics, 86 English). Numerical verification alone cannot establish difficulty or external academic approval. Next check compound response formats, including limiting cases and vector direction.
+
+### Chemistry quantitative applications
+
+Hosted audit 51742483050 passed for 8e1b76b. Independently recomputed 31 existing keys and compared all distractors including species-specific residues, redox coefficients, isotope populations, reaction profiles and solution concentrations. No key corrections needed. Reviewed rotation 6,491, skills 752/974, objective rows all/some/no skills represented 390/81/123. Calculated 4,425, desk 2,164, author only 563. Local trace, identities, 2,000 seeded papers, storage, mobile offline and upgrade tests passed. Next extend checks to thermal physics, circuits and optics.
+
+### Physics applications and base conversion checkpoint
+
+Hosted audit 51742067373 passed for 0e26d36. Recalculated 41 previously provisional Physics records with key and option checks (seven direct links in application-links.csv). Added eight previously calculated base exercises to reviewed rotation. No records removed or rewritten. Of 7,152 records, 4,394 have computational evidence, 2,164 desk review and 594 author checks only. Reviewed rotation now has 6,460 entries covering 740/974 skills. Across 594 source rows, 381 have reviewed items for every mapped skill, 86 for some and 127 for none. This measures representation, not certification.
+Local source, identity, integrity, trace, seeded exam, mobile offline and upgrade checks passed including be58705 and interrupted installation. Next review provisional Chemistry calculations against independent quantities and units.
+## Pool reconciliation after ebcd1a7
+
+GitHub head matched ebcd1a7 and hosted audit 51662406046 passed. Recovered the unfinished checked-pool reports. The stronger test caught quantitative Doppler extensions 6073 and 6077 in the reviewed practice rotation, despite their exclusion from CBT. Removed them from that rotation together with retired aliases 2738 and 3723. Historical exams and ordinary extension practice remain available. No current question or saved reference was deleted.
+
+The regenerated reviewed-skills and reviewed-objectives ledgers count explicit links to eligible slots, separately from the broad historical coverage rubric. Two earlier assessments P40-O12 and C15-O27 now have granular mappings. P29-O04 and O05 reuse P05 without duplicate skills. New release decisions should use these stricter reports. Next independently recompute provisional numerical applications and bring previously calculated base-conversion applications into the eligible rotation.
+
+Local audit, identity and cache checks, 2,000 seeded papers, navigation, storage, and offline recovery from be58705, 2793b18 and ebcd1a7 passed, including interrupted installation. 6411 eligible checked slots, 721/974 explicitly linked skills. Of 594 source rows, 367 have all skills represented, 92 some, 135 none. These counts describe question selection evidence only.
+
+## Instruments and spectrum after 24901ad
+
+Hosted 51661933943 passed for mirrors. Verified the remaining 80 historical records, rechecking 34 previously calculated ones too. Added 11 provisional questions, telescope paths and filter diagram. Distinguished the conventional spectrum order from overlapping X-ray and gamma energies and replaced the misleading surgical sterilisation context. The historical 6139 lens-power slot stays in its original topic for compatibility, linked to P28-O03. P29-O04 and O05 repeat P05-O01 and O02 on page 13. Traceability reuses their page 4 evidence without adding skills. The science sampler now shuffles skill representatives after picking variants to reduce weighting by template volume. All eligible reviewed science topics appeared over 1,000 seeded reviewed papers. A further 1,000 standard papers, legacy identity, scoring, storage, offline startup and upgrade from 24901ad passed locally.
+
+Local evidence meets the historical rubric for 594/594 rows, including two repeated gravity rows. 972 subskills under 590 parents plus two separate baseline assessments P40-O12 and C15-O27. 108 topic groups, 6355 standalone plus 60 grouped slots. Of 7152 identities, 4353 calculated, 2164 desk and 635 author-only. Zero untriaged does not imply external verification. Next reconcile the separate baseline assessments with granular reporting and measure actual skill representation in the reviewed pool.
+
+## Mirrors and refraction after 2793b18
+
+Hosted 51661456577 passed for waves. P26 and P27 rechecked 113 numerical and 12 conceptual items. Fixed 6109. The 15 cm object with f = 10 cm gives v = +30 cm, real and inverted. Changed correct ID from c3 to c1 without renaming choices. The historical test checks all four original selections restore by meaning and preserves old checksums after asserting the specific swap. Stored completed scores are untouched. Also fixed the odd mirror-count bisector assumption with old off-axis credit, index 1.5 water description, mirage model and device applications. Ten provisional questions and two ray diagrams. P27-O01 repeats reflection wording so the adjacent laws are taught together. P27-C10 mixes prism and lens terminology, which is separated in instruction.
+
+Local checks passed for 2,000 papers, storage and offline updates from 2793b18. 581/594 locally supported, 13 candidates, 959 skills, 106 groups. 6241 standalone plus 60 grouped slots. 4307 calculated, 2132 desk, 624 provisional and 80 pending. Next P28–29 and explicit links from repeated gravity rows to P05.
+
+## Waves and sound after fe0fac9
+
+Hosted 51660991241 passed for machines. Reviewed 196 records across P22–24 (194 in reviewed rotation). Corrected four period options and solutions at 2913, 2919, 2927 and 2948. Early rounding in seconds gave 0.01 or 0. Calculate 1000/f in milliseconds before rounding to three significant figures. Retained historical IDs and answer positions. Specified in-phase sources for path tests and controlled amplitude conditions. Restricted numerical Doppler extensions 6073 and 6077 to practice because P22-C19 is qualitative. Added 16 provisional items, stationary wave and echo diagrams. Local regression passed for 2,000 papers with extension exclusions, old answer identifiers and offline upgrades from fe0fac9.
+
+567/594 local objectives, 27 candidates. 943 skills and 104 groups. 6116 standalone plus 60 grouped slots. 4257 calculated, 2120 desk, 614 provisional, 142 pending. Next P26–27 mirrors and refraction.
+
+## Machines after aaa8bcc
+
+Hosted 51660748683 passed for measurement. P10-O01–02. Recomputed all 68 historical machine records, made lever geometry explicit, distinguished ideal efficiency and added five provisional applications plus a lever diagram. Local checks passed including 2,000 papers, saved data and offline upgrade from aaa8bcc.
+
+540/594 local objectives, 54 candidates. 916 skills, 101 groups. 5922 standalone and 60 grouped slots. 4161 calculated, 2093 desk, 598 provisional, 263 pending. Next P22–24 including defective reciprocal periods and qualitative Doppler scope.
+
+## Measurements and position after e8912c4
+
+Hosted 51660310464 passed for non-metals. Rechecked P01–02 with 69 calculations or dimensional derivations plus two desk decisions. Preserved existing position graph items. Fixed uncertainty terminology, instrument resolution and redundant numerical distractors. Integrity caught equivalent decimal representations in an unpublished significant-figure exercise. Replaced it with a rounding problem that distinguishes answers numerically. Added 11 provisional records and a labelled position plot. All local checks passed after correction including 2,000 papers, storage and offline upgrade from e8912c4.
+
+538/594 local objectives, 56 candidates. 910 mapped skills and 100 groups. 5854 standalone and 60 grouped slots. 4128 calculated, 2093 desk, 593 author-only and 296 pending. Next P10 machines followed by wave and optical topics.
+
+## Non-metals after c958814
+
+Hosted 51659848056 passed for metals. Closed C15-O01–26 with 40 desk decisions, nine volume-ratio checks and 17 provisional applications. Corrected graphite conduction along sheets, specified theoretical ammonia yield and distinguished observation from proof of identity. The source wording for nitric acid conflates laboratory preparation with the ammonia route. Instruction distinguishes nitrate displacement from industrial Ostwald oxidation. Retained existing coke and synthesis-gas work.
+
+Chemistry now has local evidence for 216/216 objectives and 297 mapped subskills. All 1,236 historical Chemistry identities are assessed (575 arithmetic, 661 desk), with 174 separate author-only records. This does not establish independent academic certification. Local checks passed including 2,000 papers, prior slots, storage, offline start and upgrades from c958814. Cumulative 517/594 locally supported, one partial and 76 candidates, 887 skills, 99 groups. 5783 standalone plus 60 grouped slots. Of 7099 identities, 4088 calculated, 2091 desk, 582 author-only and 338 Physics pending. Next P01 and P02 measurement, position and graph reading.
+
+## Metals after f21b0df
+
+Hosted 51659367967 passed for modern physics. Reviewed 54 C16 records, added 15 provisional applications and expanded instruction on purification, ore routes, lime and cement, qualitative analysis, complex names and alloys. Corrected the reversed galvanising premise and the overgeneralisation about steel corrosion. Distinguished traditional solders and stainless grades. Two overlapping sulfide routes have new distractors with prior credit through revision 19. Local checks passed including recovery, 2000 papers and offline upgrade from f21b0df.
+
+491/594 locally supported objectives, two partial and 101 candidates. 858 mapped skills and 98 groups. 5734 standalone plus 60 grouped slots. 4079 calculated, 2051 desk, 565 author-only and 387 pending. Next C15 gas properties, observations, industrial chemistry and carbon.
+
+## Modern physics after 8b1c51a
+
+Hosted 51658941744 passed for electronics. P40 pages 17–18 preserves the two provisional isotope items. Rechecked 60 calculations including 50 previously evaluated half-life records plus eight conceptual decisions. Specified beta-minus, retained beta-plus credit on older saves through revision 18, corrected gamma attenuation and distinguished parent isotope mass from the total sample. Added an energy ladder and 15 provisional questions covering model limitations, emission, X-rays, decay, mass defect, diffraction and uncertainty.
+
+The local baseline hash initially used the wrong slice length. Comparing all 6972 previous records found zero changed identity, key or choice codes. Corrected the slice to the measured length, retained the original expected hash and passed regression, 2,000 selections, storage and offline upgrades including 8b1c51a. 466/594 objectives locally supported, two partial and 126 candidates. 830 skills, 97 groups, 5680 standalone plus 60 grouped slots. 4079 calculated, 1997 desk, 550 provisional, 441 pending. Next C16 metals.
+
+## Introductory electronics after b8a0d97
+
+Hosted 51658664720 passed for induction. Checked 49 BJT and load calculations, 23 conceptual keys. Changed carrier recall into bond and doping scenarios. Distinguished controller low-voltage disconnect from charging alone. Added four provisional problems, rectifier waveforms and an amplifier saturation check. Local slot preservation, 2000 mock selections, storage and offline checks including upgrade from b8a0d97 passed.
+
+Now 450/594 locally supported objectives, two partial and 142 candidates. 810 mapped skills, 96 groups and 5612 standalone plus 60 grouped reviewed slots. 4069 calculated, 1989 desk, 535 provisional and 459 pending. Next P40, preserving the existing isotope assessment.
+
+## Electromagnetic induction after 8683081
+
+Hosted 51658308896 passed for electrostatics. P37-O01–15. Checked 66 calculations and eight conceptual records. Specified per-turn flux, average emf magnitudes and mutually perpendicular rod geometry. Separated generator torque and falling magnet energy applications. Revision 18 keeps prior credit for removing a transformer core where the old question did not require retaining an iron path. Added eight provisional applications and a slip-ring diagram.
+
+Local checks passed including saved credit, 2,000 papers and offline upgrades from 8683081. 445/594 objectives locally supported, two partial and 147 candidates. 802 skills, 95 groups, 5540 standalone and 60 passage slots. 4040 calculated, 1966 desk, 531 author-only and 511 pending. Next P41 electronics.
+
+## Electrostatics after d082f46
+
+Hosted 51658024574 passed for capacitors. P30-O01–06 pages 13–14. Checked 68 calculations, including existing Coulomb, work and plate families, and five conceptual keys. Clarified grounding order, negative test charges, force scaling and lightning protection. Replaced the implication that point leakage alone protects buildings. Added field patterns and five provisional applications.
+
+Local identity, 2,000 papers, storage, offline cache and upgrade checks passed including d082f46. Cumulative 430/594 locally supported, two partial and 162 candidates. 787 local skills, 94 groups. 5466 standalone reviewed slots and 60 grouped passage slots. Of 7040 unique identities, 4003 arithmetic, 1958 desk, 523 author-only and 556 pending (453 Physics and 103 Chemistry). From be58705 this is 68 more locally supported objectives, 304 fewer pending and 56 new provisional questions. No external moderation or device validation implied. Next P37 electromagnetic induction, starting with the 45 outstanding keys and transformer ratios. Inorganic chemistry C15 and C16 remain open.
+
+## Capacitors after b854755
+
+Hosted 51657721087 passed for cells. P31-O01–06 review includes 70 calculations and four conceptual decisions. Replaced repeated computations with inverse series, missing parallel capacitance, charge slope, mixed network, partial discharge and combined geometry changes. Preserved keys and choice identities. Added three provisional applications plus a field and charge diagram. Explicitly distinguish fixed charge from fixed voltage.
+
+Local checks including 2,000 papers, old slots and offline updates from b854755 passed. Now 424/594 objectives locally supported, two partial and 168 candidates. 779 skills, 93 groups. 3981 calculated, 1953 desk, 518 author-only and 583 pending. 5393 standalone plus 60 grouped slots. Next P30 electrostatics.
+
+## Electric cells after c38bd06
+
+Hosted 51657436924 passed for magnetism. Checked P32-O01–04 on page 14. Recomputed 60 source and load records including 46 previously calculated. Checked 12 conceptual keys. Specified series aiding and clarified local action, polarisation and electrolyte changes. Corrected the overly general water top-up recommendation. Added eight provisional applications, a terminal-voltage plot and comparison of load-dependent arrangements. Interpret the source’s ambiguous “Mercury cadmium” as separate mercury oxide and nickel–cadmium examples pending clarification.
+
+Local checks passed including 2,000 papers, offline launch, recovery and update failure from c38bd06. Now 418/594 objectives locally supported, two partial and 174 candidates. 771 skills, 92 reviewed groups. 3956 calculated, 1949 desk, 515 author-only and 612 pending. 5319 standalone plus 60 grouped slots. Next P31 capacitors.
+
+## Magnets and magnetic fields after 06a8a60
+
+Hosted run 51657175947 passed for Light Energy. P35-O01–10, page 15. Rechecked 38 calculations including prior flux variants plus 20 conceptual records. Specified normal field in 16 inverse flux problems. Reworked six recall stems to include relay release, bearings and domain disruption. Added ten provisional items, facing pole diagram, neutral point reasoning and field survey interpretation. The 36 earlier numerical variants represent two methods, not 36 different skills.
+
+Local source, identity, integrity, 2000 paper, recovery and offline upgrade checks passed from 06a8a60. 414/594 local objectives, two partial, 178 candidates. 761 skills, 91 groups, 5247 standalone plus 60 grouped reviewed slots. 3942 calculated, 1937 desk, 507 author-only, 638 pending. Next P32 electric cells.
+
+## Light energy after 18b4764
+
+P25-O01–05, pages 11–12. Reviewed 68 prior slots including 47 previously calculated camera variants. light_check.py tests 58 numerical predictions against every choice, including Snell’s law rounded to two decimal places. Ten conceptual decisions cover light sources, shadow zones and alignments. Revised five stems including the source-distance confound. Preserve the old distant-source answer through revision 16, verify new scoring at revision 17. Added five author-only applications and a mobile ray diagram. Local coverage counts can include authored evidence, particularly for aperture effects.
+
+Local checks passed for 2,000 papers, historical slots, saved credit, offline start and upgrades from a7c2f5e and 18b4764. Now 404/594 objectives locally supported, two partial and 188 candidates. 746 skills and 90 groups. 5189 standalone plus 60 grouped reviewed slots. 3940 calculated, 1917 desk, 497 author-only and 660 pending. Next P35 magnetism.
+
+## Science prerequisites after a7c2f5e
+
+Hosted audit 51656758364 passed. Pages still showed 51539433821 on Study-release. Checked 20 Physics and nine Chemistry lesson-only records against definitions, units and arithmetic (including speed, acceleration, wave speed, resistance, neutron count and amount of substance). Improved six explanations including signed graph areas and dew point. Fingerprints protect stems, keys, options and feedback. No objective or CBT credit for these drills. Now 1907 desk, 681 pending. Local regression, identity, integrity and offline upgrades from a7c2f5e passed. Next P25 light.
+
+## C17 completion after 8426dec
+
+Reviewed 78 existing records across C17-O20–25 and O30–41. Preserved earlier soap and amine work. Added 12 provisional applications, an oxidation map, test interpretation, polymer diagrams and worked acid and peptide calculations. Distinguished Lucas substitution from oxidation, clarified the primary amine and carbonyl tests, corrected the cellulose hydrolysis product to free glucose, disambiguated protein tests and specified nylon-6,6. Revision 16 protects prior credit on five revised questions. No deleted slots.
+
+Local identity, integrity, cache, both sets of 1,000 papers, saved answers, offline startup and interrupted updates passed including upgrades from be58705 and 8426dec. Now 89 groups, 739 mapped skills, 399/594 locally supported objectives, two partial and 193 candidates. 3929 calculated, 1878 desk, 492 author-only and 710 pending of 7009. Reviewed rotation has 5121 standalone plus 60 passage slots. Next review lesson-only science drills before the remaining inorganic and physics groups. External moderation, physical A06 checks and 2027 syllabus confirmation remain open.
+
+## C17 hydrocarbons after be58705
+
+Hosted run 51613909390 passed. Checked 69 bank records and three prerequisites. Identified LPG as primarily propane and butane. Separated spark ignition and compression ignition options, retaining old credit for the broad vehicle answer in the diesel record. Revision 15 and both mock samplers are tested. The seven-carbon isomer count is an extension outside C17-C04 and excluded from new exams and the reviewed rotation. Added 13 author-only items plus a chain and benzene diagram. Terminal alkyne tests are interpreted only as written observations.
+
+Local source and identity checks, 2000 papers, offline graphs and upgrade from be58705 passed. Cumulative 381/594 objectives locally supported, two partial and 211 candidate only. 716 skills, 87 groups, 5043 standalone and 60 grouped slots. Of 6997 records, 3929 calculated, 1800 desk, 480 author-only and 788 pending. Next C17-O20 to O25 and O30 to O41. Keep the accepted O26 to O29 work.
+
+## Alternating current after 8ff6b68
+
+Hosted run 51613089224 passed for abadefe. P38 now has 14 mapped skills with desk or calculation evidence plus six provisional applications. Qualified peak-to-rms conversions as sinusoidal, included phasor addition, phase sign, average versus instantaneous power and the resonance condition. The working PDF’s broken frequency layout is interpreted by solving 2πfL=1/(2πfC). The retired duplicate at 3665 remains excluded. Prior slots, 2000 papers, mobile offline diagrams, failure recovery and upgrades from abadefe and 8ff6b68 passed.
+
+### Checkpoint from the synchronized English baseline 29dea16
+
+19 further groups reviewed for a cumulative 86. Mapped 695 skills so far. This is an evolving inventory. Detailed objectives locally supported are 66/66 Mathematics, 156/300 Physics, 128/216 Chemistry and 12/12 English. Overall 362/594 (60.94%) supported by the local rubric, 2 partially reviewed and 230 candidates. Objective acceptance includes author-checked applications. Independent review of all associated material is a different standard.
+
+Of 6984 distinct records, 3884 have computational evidence and 1773 have desk checks. 467 are author-only and 860 await review (598 Physics and 262 Chemistry). The 6897 practice identities include 4975 standalone reviewed entries plus 60 in ten checked reading groups. Reviewed slot counts by subject are 1723 Mathematics, 1497 Physics, 967 Chemistry and 848 English including passages. This pool still favours reviewed topics. Remaining queue flags include procedural repetition. Physical device performance, 2027 applicability and external academic moderation are unconfirmed. No production publication authorised.
+
+Next review C17 nomenclature and hydrocarbons. Start with the 69 pending records, check each structural formula, locant, reaction condition and isomer against the applicable objectives, then address missing structural diagrams.
+
+## Current and electrical power after abadefe
+
+Hosted joint electrolysis run 51613089224 passed. Recomputed 117 generated cases and desk-checked 35 records. Added ten provisional applications and a series-parallel network diagram. The syllabus wording “electromagnetic force” for emf is interpreted as electromotive force, measured in volts. Addressed potentiometer methods, conductivity, mesh equations, transmission losses and circuit protection. Passed 6888 previous slots, 2000 mock selections, offline network diagram, failed update and upgrade from abadefe.
+
+353/594 locally supported objectives, 2 partial and 239 candidate only. 681 skills mapped. 85 groups and 4900 standalone plus 60 grouped slots. Of 6978 records, 3843 calculated, 1755 desk, 461 author-only and 919 pending. Next P38 alternating current.
+
+## Joint electrolysis milestone after e1dc295
+
+P39 and C11 have local evidence for all sixteen objectives. Recomputed 93 bank keys, desk-reviewed forty, retained the retired duplicate at slot 3723 outside sampling and added ten provisional cases. The silver half-cell is Ag⁺/Ag at +0.80 V. Corrected two charge labels and removed stray aluminium annotations. Specified molten media for Mg and Al deposition and removed misleading intermediate rounding. Gas excitation now distinguishes photon emission from ion production.
+
+Corrected the five-minute charge key at slot 6353. The lesson and practice key is now 600 C rather than 300 C. Identity qhokxs-1ygn6c4 and all four text-to-choice IDs persist. Active saves preserve the response, with the corrected answer used for marking. Already completed scores are not rewritten. The old checksums remain pinned after validating the specific changed option order and key. Tested each historical choice. Source, prior slots, 2000 sampled papers, offline launch, progress, interrupted update and upgrades from 0165e5e and e1dc295 passed.
+
+Cumulative 340/594 detailed objectives, two partial and 252 candidate only. 661 mapped skills, 83 groups with 4747 standalone and 60 grouped slots. Across 6968 identities, 3780 computed, 1720 desk, 451 provisional, 1017 pending (755 Physics, 262 Chemistry). Next current electricity including bridge circuits, meter resistance and potential gradients. Physical itel measurements, 2027 authority and external academic moderation remain open.
+
+## Acids, bases and salts after 0e17717
+
+69 existing bank and four lesson-only checks. Corrected four concentration choices to the exact 0.025 or 0.125 mol/dm³. Specified indicator pH and precipitation conditions, preserved question and choice mappings and added eleven applications. Added a weak-acid curve and explicit hydrolysis balances. Source, old identities, 2000 paper selections, offline diagrams, recovery and upgrades from 0165e5e and 0e17717 passed.
+
+81 groups with 4605 standalone and 60 grouped keys. 324/594 detailed objectives locally supported, 640 mapped skills. 3687 calculated, 1680 desk, 441 author-only and 1150 pending. Next P39 and C11 together. A 2 A, five-minute question at slot 6353 is keyed to 300 C despite the 600 C explanation. Fix the source and test old saves before accepting the topic.
+
+## Equilibrium after 0165e5e
+
+Hosted audit 51611669181 passed. Confirmed 54 numerical items and 20 desk keys. Slot 1982 placed a weight 60 cm from the central pivot of a metre rule. Replaced the impossible setup with a uniform 150 cm beam, retaining the 48 N answer. The recomputation now constrains both lever arms. Slot 5971 specifies perpendicular distance. Both retain aliases. Six new applications, a metre rule diagram and worked Lami and hinge examples address P06.
+
+310/594 detailed objectives locally supported, 2 partial, 282 candidates. 622 mapped skills and 80 reviewed groups. Across 6947 identities, 3639 computational checks, 1655 desk checks, 430 author-only and 1223 pending. 4536 standalone and 60 grouped keys. Source and prior-slot checks, 2000 papers, offline graphs, recovery and upgrade from 0165e5e passed. Next C09 acids, bases and salts with exact concentration calculations.
+
+## Mathematics objective milestone after beecdc9
+
+Hosted audit 51611112668 passed. M11 and M12 cover all remaining eight Mathematics objectives under the local rubric. Verified 120 generated keys and 24 desk cases including a separate lesson-only exterior-angle identity. Reviewed all 18 prerequisite items in a separate fingerprint file. These do not contribute new official coverage. Replaced twelve bare placeholders on eleven items with dimensionally consistent distractors, preserving old identities. Added nineteen author-only questions on construction, chords, tangents, composite boundaries, solids and Earth distances. New equal-circle, intersecting-chord and segment drawings use inline SVG. The repeated exterior angle lesson is retained for saved progress.
+
+Mathematics now has 66/66 locally supported objectives, 1542 computed and 210 desk checks plus 112 author-only. Cumulative 300/594 detailed objectives with 2 partial and 292 candidates. 608 mapped skills, 79 groups, 4462 standalone and 60 grouped slots. Across 6941 identities, 3639 computed, 1635 desk checks, 424 provisional and 1243 pending. Source checks, prior 6842 slots, 2000 selections, cold offline lessons and upgrade from beecdc9 passed. Next P06 equilibrium of forces.
+
+## Solubility and dispersed systems after a4f352e
+
+Hosted audit 51610369684 passed for ea2d2c0. C07 checked 69 bank keys, with a net reduction of 44 pending. Corrected five false intermediate equations at slots 4276, 4286, 4289, 4297 and 4303. Preserve 0.025 or 0.125 mol through multiplication and round only the final mass. Decimal recomputation now tests feedback too. C07-C05 distinguishes the working syllabus examples from variable real particle mixtures. Added six applications and a two-solute graph.
+
+77 groups with 4319 standalone and 60 grouped slots. 292/594 detailed objectives locally supported, two partial and 300 candidate. Of 6922 records, 3519 calculated, 1593 desk, 405 author-only, 1405 pending. Passed 6836 prior slots, 2000 selections, graph availability offline, failed update recovery and upgrades from ea2d2c0 and a4f352e. Next M11 and M12 plus Mathematics foundation records.
+
+## Mechanical energy and society after ea2d2c0
+
+Hosted audit 51610369684 passed. Reviewed 68 bank and three foundation-only identities. Recalculated work, power, kinetic and gravitational stores, efficiency and falling speed in SI units. Added 16 provisional cases covering signed work, energy transfers, dam siting, supply diversification, emissions and carbon monoxide. Distinct evidence for all 16 P07 and P08 objectives, although several society skills still have only author-checked applications. Two wind recall items remain as variants under one skill.
+
+76 groups and 4250 standalone slots plus 60 passage slots. 284/594 detailed objectives meet the local rubric with 577 mapped skills. Of 6916 identities, 3497 calculated, 1571 desk, 399 author-only and 1449 pending. Local source, slots, 2000 selections, offline emulation and upgrade from ea2d2c0 passed. Next C07 solubility including intermediate rounding errors.
+
+## Trigonometry after 14ad6c6
+
+Checked 60 numerical variants against all options and 18 desk keys. Added eight author-only applications, including a two-boat depression problem and 75° and 105° compound angles. The source rendering “1050” is interpreted as 105° in the sequence of degree measures. Added degree-labelled sine and cosine curves, differentiating traces with dashes as well as colour. Both M14 and M15 have cold offline graph checks.
+
+75 groups with 4182 standalone and 60 grouped keys. Current evidence is 268/594 detailed objectives, 2 partial and 324 candidate. Of 6900 records, 3437 computational, 1560 desk, 383 author-only and 1520 pending. Local identity tests and 2000 seeded mocks passed, along with offline upgrades from 25e3d81 and 14ad6c6. Next P07 and P08 including energy sources, environment, transformations and safe use.
+
+## Coordinate geometry after 25e3d81
+
+Hosted audit 51609611090 passed. Checked 60 generated items by reconstructing parameters and evaluating all four choices, plus 13 desk keys. Added five provisional applications. Section ratios and collinearity are extensions, not extra official objectives. Added four responsive inline graphs covering coordinate slopes, signed velocity area, limiting volumes and reaction pathways. Cold offline lesson loading and graph presence, all 6807 previous slots, 2000 mock selections, recovery from 25e3d81 and interrupted installation passed.
+
+74 groups, 4104 standalone keys plus 60 grouped. 262/594 detailed objectives locally supported, 545 mapped skills, 3388 calculated, 1542 desk, 375 author-only, 1587 pending. Next M15 including depression, negative angles, special compound angles and cosine graphs.
+
+## M05, P05 and C12 after 57b275d
+
+Hosted audit 51608870713 passed. C04 was already covered so the Chemistry work advanced to energy changes. The 83 polynomial, 70 gravitational and 69 energy records include previously calculated rows. Net pending reduction is 151. Added 15 provisional applications and revised 158 generated solutions. In particular force scales with the actual multiplier, previously described as doubling even for tripling and quadrupling. Bond energy sums distinguish gas-phase estimates from formation data. The standard free energy change need not vanish at actual equilibrium.
+
+Two ambiguous polynomial items corrected. At 5750 the old polynomial has roots 2, 3 and −1. At 5762 the old intermediate product expands to the target cubic. Revision 14 preserves IDs and accepts all three old alternative selections in earlier saves while new attempts use the unique keys. Regression exercises all three with reversed display order.
+
+Cumulative 73 groups and 4031 reviewed standalone slots plus 60 passage slots. 258/594 detailed objectives meet the local rubric, two partial, 334 candidate only. 534 mapped skills met. Of 6887 records, 3328 computed, 1529 desk, 370 author-only and 1660 pending. Next M14 coordinate geometry including vertical lines and graph evidence.
+
+Passed identity and source checks, prior 6792 slots, 2000 seeded papers, offline emulation, migration from 57b275d, interrupted updates and recovery.
+
+## M03, P04 and C02 after 29dea16
+
+Hosted English audit 51537661381 passed. A separate Pages workflow 51539433821 ran from Study-release at the English commit. Pages settings endpoint returned 403. Development stays on phase3-curriculum whose only repository workflow is the read-only audit. No release branch changes.
+
+Reviewed 92 powers/logarithm/surd, 82 motion and 69 chemical combination records. Recomputed generated families using exponent inversion, signed motion equations, explicit atomic masses, balanced ratios and empirical reduction. Fixed cases use separate desk keys and fingerprints. In particular the cliff item solves 5t²−10t−15=0 so horizontal speed 12 m/s gives 36 m. Replaced the contradictory horizontal launch wording. Specified equal-height returns, molecular entities, nonzero divisors and formula masses for ionic compounds. Preserved 30 changed prompts through aliases. Added 31 author-only applications and improved 76 generated explanations plus selected lesson feedback. A second carbonate exercise remains a near-equivalent practice variant. Skill-aware selection prioritises distinct skills.
+
+All 34 detailed objectives across these units have local evidence, including 51 mapped skills. Cumulative 239/594 detailed objectives, 2 partial, 353 candidate only. The 14 general aims remain separate. 506 mapped skills met so far, not a whole-curriculum denominator. 70 reviewed groups, 3809 standalone slots plus 60 grouped. Across 6872 identities, 3221 computational and 1485 desk checks, 355 author-only, 1811 pending. Passed source, all 6761 previous slot identities, 2000 seeded papers, offline mobile emulation, saves, failed install and upgrade from 29dea16. Still need physical device checks and external moderation. Next P05 gravitational field and C04 atomic structure, then M05 polynomials.
+
 ## English reading and foundation review after 4a17891
 
 Reviewed all 75 pending records against alternatives, explanations and passage clues. Water contrasts visibility with conservation, Ngozi’s sigh and continued search support mixed mood, and the homework conclusion qualifies the opening objection. Restored missing shop evidence and qualified the finite clause rule with stable aliases. Improved the argument prompt feedback. Added 13 author-checked applications including paired-source synthesis, reference, clause substitution and evaluative language. The ledger distinguishes 879 English desk reviews from 86 author-only records. No pending English rows. E01-C11 excluded by request. E01-C06 uses the separate long drill. Timed CBT still adapts passage length and count.

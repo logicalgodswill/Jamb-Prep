@@ -763,5 +763,1296 @@
     "08:recognise mood",
     "08:infer attitude",
     "08:separate opinion from evidence"
+  ],
+  "M03-O01": [
+    "02:combine integer and fractional indices",
+    "04:normalise scientific notation"
+  ],
+  "M03-O02": [
+    "08:convert between logarithms and powers"
+  ],
+  "M03-O03": [
+    "03:equate powers"
+  ],
+  "M03-O04": [
+    "05+06:apply logarithmic laws with domain restrictions",
+    "07:change base in applications"
+  ],
+  "M03-O05": [
+    "09:extract square factors",
+    "09:rationalise denominators"
+  ],
+  "M03-O06": [
+    "09:collect like radicals",
+    "09:multiply surds and conjugates"
+  ],
+  "P04-O01": [
+    "02:classify motion"
+  ],
+  "P04-O02": [
+    "03:relative velocity on a line"
+  ],
+  "P04-O03": [
+    "04:net force and acceleration"
+  ],
+  "P04-O04": [
+    "05+06:contact pushes and pulls"
+  ],
+  "P04-O05": [
+    "07:field interactions"
+  ],
+  "P04-O06": [
+    "08+09:speed velocity and acceleration"
+  ],
+  "P04-O07": [
+    "10:derive and use constant acceleration relations"
+  ],
+  "P04-O08": [
+    "11:vertical motion"
+  ],
+  "P04-O09": [
+    "12:distance gradient",
+    "12:velocity graph area"
+  ],
+  "P04-O10": [
+    "13+14:tangent rates"
+  ],
+  "P04-O11": [
+    "15+16:derive level trajectory relations"
+  ],
+  "P04-O12": [
+    "16+17:level flight",
+    "16+17:launch from height"
+  ],
+  "P04-O13": [
+    "21:impulse and momentum vectors"
+  ],
+  "P04-O14": [
+    "22:force graph area"
+  ],
+  "P04-O15": [
+    "18:Newton laws and interacting bodies"
+  ],
+  "P04-O16": [
+    "19:inertia versus applied force"
+  ],
+  "P04-O17": [
+    "20:fixed force mass dependence"
+  ],
+  "P04-O18": [
+    "23:isolated collisions"
+  ],
+  "P04-O19": [
+    "24+25:angular speed and acceleration",
+    "26:inward force and rotating frames"
+  ],
+  "P04-O20": [
+    "27:circular dynamics"
+  ],
+  "P04-O21": [
+    "28+29+30+31:period and frequency",
+    "32:SHM velocity and acceleration"
+  ],
+  "P04-O22": [
+    "33:SHM energy transfer"
+  ],
+  "P04-O23": [
+    "34:forced vibration mechanisms"
+  ],
+  "P04-O24": [
+    "34:resonance and applications"
+  ],
+  "C02-O01": [
+    "01:carbon scale and formula mass",
+    "01:convert mass and amount",
+    "01:count specified entities",
+    "01:composition and empirical formula"
+  ],
+  "C02-O02": [
+    "01:constant composition",
+    "01:multiple proportions",
+    "01:reciprocal proportions",
+    "01:closed mass balance",
+    "01:combining volumes and equal gas amounts"
+  ],
+  "C02-O03": [
+    "01:interpret mass and volume slopes"
+  ],
+  "C02-O04": [
+    "01+02:derive reacting amounts",
+    "01+02:gas stoichiometry",
+    "01+02:limiting reagent"
+  ],
+  "M05-O01": [
+    "02:isolate a variable and check divisors"
+  ],
+  "M05-O02": [
+    "06:evaluate a remainder",
+    "05+06:test roots and factors"
+  ],
+  "M05-O03": [
+    "03:combine and multiply polynomials",
+    "03:divide by a linear factor",
+    "03:evaluate and retain domain exclusions"
+  ],
+  "M05-O04": [
+    "04:factor quadratics and cubics by grouping",
+    "04:recognise a perfect square"
+  ],
+  "M05-O05": [
+    "07:linear and quadratic intersections",
+    "07:eliminate a variable in linear pairs"
+  ],
+  "M05-O06": [
+    "08:classify turning points",
+    "08:interpret a graph in context"
+  ],
+  "P05-O01": [
+    "02:identify universal attraction"
+  ],
+  "P05-O02": [
+    "02+05:scale forces and field strength",
+    "08:orbit and apparent weight"
+  ],
+  "P05-O03": [
+    "04:distinguish path dependence"
+  ],
+  "P05-O04": [
+    "03:potential from work per unit mass"
+  ],
+  "P05-O05": [
+    "06:latitude and effective gravity"
+  ],
+  "P05-O06": [
+    "07:mass versus weight"
+  ],
+  "P05-O07": [
+    "07:escape speed and energy"
+  ],
+  "C12-O01": [
+    "02:heat flow in physical and chemical changes",
+    "02:calorimetry Hess and bond sums"
+  ],
+  "C12-O02": [
+    "02:energy profiles and catalysts"
+  ],
+  "C12-O03": [
+    "03:state changes and entropy",
+    "03:mixing and hydration"
+  ],
+  "C12-O04": [
+    "04:spontaneity and equilibrium"
+  ],
+  "C12-O05": [
+    "04:balance enthalpy and entropy signs"
+  ],
+  "C12-O06": [
+    "04:compute free energy with consistent units"
+  ],
+  "M14-O01": [
+    "02:midpoint",
+    "02:gradient and vertical lines",
+    "02:extension to section ratios",
+    "02:extension to collinearity and area"
+  ],
+  "M14-O02": [
+    "03:straight-line distance"
+  ],
+  "M14-O03": [
+    "04:distinct parallel lines",
+    "04:perpendicular lines"
+  ],
+  "M14-O04": [
+    "05:two points",
+    "05:point and slope",
+    "05:intercepts",
+    "05:general equation"
+  ],
+  "M15-O01": [
+    "02:right triangles and identities",
+    "02:quadrants and negative angles"
+  ],
+  "M15-O02": [
+    "02:exact standard ratios",
+    "02:compound angles"
+  ],
+  "M15-O03": [
+    "03:elevation",
+    "03:depression"
+  ],
+  "M15-O04": [
+    "04:bearings and reverse directions"
+  ],
+  "M15-O05": [
+    "05:area from included angle",
+    "05+07:sine rule",
+    "05+07:cosine rule"
+  ],
+  "M15-O06": [
+    "06:sine period and amplitude",
+    "06:cosine graph readings"
+  ],
+  "P07-O01": [
+    "02:distinguish transfer store and rate"
+  ],
+  "P07-O02": [
+    "03:compare energy forms"
+  ],
+  "P07-O03": [
+    "04:conserve mechanical and total energy"
+  ],
+  "P07-O04": [
+    "05:analyse transfers"
+  ],
+  "P07-O05": [
+    "06:force component versus position area"
+  ],
+  "P07-O06": [
+    "02:work by a force",
+    "03:kinetic and potential energy",
+    "02:power and elapsed time",
+    "04:efficiency"
+  ],
+  "P08-O01": [
+    "02+14:energy sources"
+  ],
+  "P08-O02": [
+    "03:renewability"
+  ],
+  "P08-O03": [
+    "06+08:transition and diversification"
+  ],
+  "P08-O04": [
+    "05:development impacts"
+  ],
+  "P08-O05": [
+    "07:greenhouse mechanism"
+  ],
+  "P08-O06": [
+    "07:spillage impacts"
+  ],
+  "P08-O07": [
+    "07+11+12:compare sites and hazards"
+  ],
+  "P08-O08": [
+    "04:local uses"
+  ],
+  "P08-O09": [
+    "04+08:safe supply"
+  ],
+  "P08-O10": [
+    "09+10+11+13:hydropower conversion",
+    "15+16+17:solar devices"
+  ],
+  "C07-O01": [
+    "02:saturation and supersaturation"
+  ],
+  "C07-O02": [
+    "02:interpret cooling and curve intersections"
+  ],
+  "C07-O03": [
+    "02+03:scale by solvent mass",
+    "02+03:convert solution volume and amount"
+  ],
+  "C07-O04": [
+    "02:temperature trends and exceptions"
+  ],
+  "C07-O05": [
+    "04:select a compatible stain solvent"
+  ],
+  "C07-O06": [
+    "05:distinguish molecular and dispersed phases"
+  ],
+  "C07-O07": [
+    "05:light scattering settling and filtration"
+  ],
+  "C07-O08": [
+    "05:classify everyday dispersions"
+  ],
+  "M11-O01": [
+    "02:adjacent and opposite angles",
+    "02:parallel lines and transversal"
+  ],
+  "M11-O02": [
+    "03:triangle angle sums",
+    "03:quadrilateral properties",
+    "03:polygon sums exterior turns and diagonals"
+  ],
+  "M11-O03": [
+    "04:central and inscribed angles",
+    "04:cyclic quadrilaterals",
+    "04:intersecting chords",
+    "04:tangent angles"
+  ],
+  "M11-O04": [
+    "05:construct a perpendicular bisector",
+    "05:construct and bisect standard angles"
+  ],
+  "M12-O01": [
+    "02:plane figures",
+    "02:composite area and perimeter"
+  ],
+  "M12-O02": [
+    "03:arc length",
+    "04:sector area and boundary",
+    "03+04:chords and segments"
+  ],
+  "M12-O03": [
+    "05:cuboid faces and prism volume",
+    "05:round solids",
+    "05:pyramid volume and surface",
+    "05:composite solids"
+  ],
+  "M12-O04": [
+    "06+07:great circle and meridian",
+    "06+07:distance along a parallel"
+  ],
+  "P06-O01": [
+    "02+03:coplanar force balance"
+  ],
+  "P06-O02": [
+    "04:closed triangle and polygon"
+  ],
+  "P06-O03": [
+    "05:Lami theorem conditions",
+    "05:calculate tension ratios"
+  ],
+  "P06-O04": [
+    "06+07:moment balance"
+  ],
+  "P06-O05": [
+    "07:perpendicular arm",
+    "08:couple magnitude"
+  ],
+  "P06-O06": [
+    "09:turning applications"
+  ],
+  "P06-O07": [
+    "10:balance a rigid beam",
+    "10:nonparallel support forces"
+  ],
+  "P06-O08": [
+    "11:orthogonal resolution"
+  ],
+  "P06-O09": [
+    "12:resultant magnitude",
+    "12:equilibrant direction"
+  ],
+  "P06-O10": [
+    "13+14:stability and centre of gravity"
+  ],
+  "C09-O01": [
+    "02:proton transfer and properties"
+  ],
+  "C09-O02": [
+    "02:natural and mineral acids",
+    "02:soluble and insoluble bases"
+  ],
+  "C09-O03": [
+    "02:count ionisable hydrogens"
+  ],
+  "C09-O04": [
+    "02:indicator colours"
+  ],
+  "C09-O05": [
+    "02:precipitation and neutralisation",
+    "02:metal oxide carbonate and metal routes"
+  ],
+  "C09-O06": [
+    "02:normal acid basic and double salts"
+  ],
+  "C09-O07": [
+    "03:strength and dissociation"
+  ],
+  "C09-O08": [
+    "03:conductance at controlled concentration"
+  ],
+  "C09-O09": [
+    "04:acid pH",
+    "04:alkali pOH"
+  ],
+  "C09-O10": [
+    "05:choose endpoint indicator"
+  ],
+  "C09-O11": [
+    "05:read equivalence and steep interval"
+  ],
+  "C09-O12": [
+    "05:titration stoichiometry",
+    "04+05:dilution and mass concentration"
+  ],
+  "C09-O13": [
+    "06:balance ionic hydrolysis"
+  ],
+  "C09-O14": [
+    "06:predict salt solution pH"
+  ],
+  "P39-O01": [
+    "02+03:mobile ions and non-electrolytes"
+  ],
+  "P39-O02": [
+    "04+06:electrode processes and plating",
+    "06:ammeter calibration"
+  ],
+  "P39-O03": [
+    "05:mass and charge",
+    "05:equal charge and chemical equivalents"
+  ],
+  "P39-O04": [
+    "07+08:gas ionisation excitation and light"
+  ],
+  "P39-O05": [
+    "09:discharge applications"
+  ],
+  "C11-O01": [
+    "02:identify charge carriers"
+  ],
+  "C11-O02": [
+    "02:Faraday amount and charge"
+  ],
+  "C11-O03": [
+    "03:inert versus active electrodes"
+  ],
+  "C11-O04": [
+    "03:balance electrode equations"
+  ],
+  "C11-O05": [
+    "03:predict products"
+  ],
+  "C11-O06": [
+    "04:concentration and competing discharge"
+  ],
+  "C11-O07": [
+    "05:refining and plating"
+  ],
+  "C11-O08": [
+    "06:series and spontaneity",
+    "06:classify cells"
+  ],
+  "C11-O09": [
+    "06:standard cell voltage"
+  ],
+  "C11-O10": [
+    "05:industrial extraction",
+    "05:brine products"
+  ],
+  "C11-O11": [
+    "07:corrosion and sacrificial protection",
+    "07:barriers and plating"
+  ],
+  "P33-O01": [
+    "02:emf terminal voltage and lost volts"
+  ],
+  "P33-O02": [
+    "03+04:Ohm law and measurements"
+  ],
+  "P33-O03": [
+    "05:balance a metre bridge"
+  ],
+  "P33-O04": [
+    "06:series",
+    "06:parallel",
+    "06:combined networks"
+  ],
+  "P33-O05": [
+    "03:resistivity and dimensions",
+    "03:conductivity"
+  ],
+  "P33-O06": [
+    "07:compare emf",
+    "07:measure current",
+    "07:measure internal resistance"
+  ],
+  "P33-O07": [
+    "07:null method advantage"
+  ],
+  "P33-O08": [
+    "08:junction rule",
+    "08:loop rule"
+  ],
+  "P34-O01": [
+    "02:power current and resistance",
+    "03:energy and billing"
+  ],
+  "P34-O02": [
+    "04:transmission loss and voltage"
+  ],
+  "P34-O03": [
+    "05:Joule heating"
+  ],
+  "P34-O04": [
+    "06:parallel wiring"
+  ],
+  "P34-O05": [
+    "07:fuse placement and rating"
+  ],
+  "P38-O01": [
+    "02:period frequency and angular rate",
+    "02:direct and alternating waveforms"
+  ],
+  "P38-O02": [
+    "03:sinusoidal peak and rms"
+  ],
+  "P38-O03": [
+    "04+05+06:phase lead and lag"
+  ],
+  "P38-O04": [
+    "04+07:resistive current",
+    "07:net circuit character"
+  ],
+  "P38-O05": [
+    "08:phasor components"
+  ],
+  "P38-O06": [
+    "05+06:reactance",
+    "09:impedance",
+    "10:effective supply voltage"
+  ],
+  "P38-O07": [
+    "11:series resonance"
+  ],
+  "P38-O08": [
+    "11:resonant frequency"
+  ],
+  "P38-O09": [
+    "08:power factor and average power",
+    "08:instantaneous power"
+  ],
+  "C17-O01": [
+    "01+03:homologues and formulae"
+  ],
+  "C17-O02": [
+    "01:locate parent chain and number branches"
+  ],
+  "C17-O03": [
+    "01:carbon valence and catenation"
+  ],
+  "C17-O04": [
+    "01:identify functional groups"
+  ],
+  "C17-O05": [
+    "01:empirical ratios",
+    "01:derive molecular formula"
+  ],
+  "C17-O06": [
+    "03:physical trends"
+  ],
+  "C17-O07": [
+    "04:enumerate carbon skeletons"
+  ],
+  "C17-O08": [
+    "04+05:structural versus geometric isomerism"
+  ],
+  "C17-O09": [
+    "02+05+06:classify hydrocarbons"
+  ],
+  "C17-O10": [
+    "03+05+06:substitution versus addition",
+    "03:combustion ratios"
+  ],
+  "C17-O11": [
+    "03+06+07:uses and production"
+  ],
+  "C17-O12": [
+    "04:crude oil composition"
+  ],
+  "C17-O13": [
+    "04:fractions and uses"
+  ],
+  "C17-O14": [
+    "04:cracking reforming and octane"
+  ],
+  "C17-O15": [
+    "05:addition and condensation"
+  ],
+  "C17-O16": [
+    "05:sulphur cross-links"
+  ],
+  "C17-O17": [
+    "06:terminal alkyne observation"
+  ],
+  "C17-O18": [
+    "02+07:aromatic versus aliphatic"
+  ],
+  "C17-O19": [
+    "07:benzene bonding and reactivity"
+  ],
+  "C17-O20": [
+    "08+09:compare alcohol structures and oxidation"
+  ],
+  "C17-O21": [
+    "08+09:fermentation and distillation",
+    "08:ethene hydration"
+  ],
+  "C17-O22": [
+    "08:ethanol fuel tradeoffs"
+  ],
+  "C17-O23": [
+    "09:Lucas observations"
+  ],
+  "C17-O24": [
+    "10:identify carbonyl position",
+    "10:compare oxidation tests"
+  ],
+  "C17-O25": [
+    "11:compare carboxylic acids",
+    "11:neutralisation and esterification"
+  ],
+  "C17-O30": [
+    "14:plant sources"
+  ],
+  "C17-O31": [
+    "14:classify saccharides"
+  ],
+  "C17-O32": [
+    "14:hydrolysis products",
+    "14:dehydration"
+  ],
+  "C17-O33": [
+    "14:food pharmaceutical and textile uses"
+  ],
+  "C17-O34": [
+    "14:reducing sugars and starch"
+  ],
+  "C17-O35": [
+    "15:amino acids and peptide links"
+  ],
+  "C17-O36": [
+    "15:protein hydrolysis methods and products"
+  ],
+  "C17-O37": [
+    "15+16:protein and amino acid tests",
+    "16:enzymes and activity"
+  ],
+  "C17-O38": [
+    "17:natural and synthetic polymers"
+  ],
+  "C17-O39": [
+    "17:addition versus condensation"
+  ],
+  "C17-O40": [
+    "17:materials and uses"
+  ],
+  "C17-O41": [
+    "17:heat response and cross-links"
+  ],
+  "P25-O01": [
+    "02+03:distinguish natural and artificial emitters"
+  ],
+  "P25-O02": [
+    "04:distinguish reflection from emission"
+  ],
+  "P25-O03": [
+    "05+06:calculate wave properties in different media"
+  ],
+  "P25-O04": [
+    "07:explain eclipse alignments",
+    "07:predict shadow zones"
+  ],
+  "P25-O05": [
+    "08:calculate image dimensions",
+    "08:explain image formation and aperture effects"
+  ],
+  "P35-O01": [
+    "02:natural and manufactured magnets"
+  ],
+  "P35-O02": [
+    "03:magnetic materials and retention"
+  ],
+  "P35-O03": [
+    "04:magnetisation",
+    "04:randomising domains"
+  ],
+  "P35-O04": [
+    "04:keeper and storage"
+  ],
+  "P35-O05": [
+    "05+06:map poles and field lines",
+    "06:superpose facing pole fields"
+  ],
+  "P35-O06": [
+    "07:straight current and parallel wires",
+    "07:loop and solenoid polarity",
+    "09:compute flux and linkage"
+  ],
+  "P35-O07": [
+    "06+08:locate horizontal neutral points"
+  ],
+  "P35-O08": [
+    "08:declination dip and horizontal component"
+  ],
+  "P35-O09": [
+    "10:variation with latitude"
+  ],
+  "P35-O10": [
+    "11:navigation corrections",
+    "11:magnetic surveys"
+  ],
+  "P32-O01": [
+    "02:diagnose local action",
+    "02:identify polarisation"
+  ],
+  "P32-O02": [
+    "03+04:distinguish primary and secondary designs",
+    "03:compare photovoltaic and chemical sources",
+    "05:choose safe battery care"
+  ],
+  "P32-O03": [
+    "04:compare lead acid with nickel iron"
+  ],
+  "P32-O04": [
+    "06:series aiding and opposing",
+    "06:matched parallel sources",
+    "06:internal loss and load",
+    "07:useful power fraction"
+  ],
+  "P31-O01": [
+    "02:types and applications"
+  ],
+  "P31-O02": [
+    "03:isolated and connected plates"
+  ],
+  "P31-O03": [
+    "04:relate charge voltage and capacitance"
+  ],
+  "P31-O04": [
+    "05:plate geometry",
+    "05:permittivity"
+  ],
+  "P31-O05": [
+    "06:series combinations",
+    "06:parallel and mixed arrangements"
+  ],
+  "P31-O06": [
+    "07:energy and energy changes"
+  ],
+  "P30-O01": [
+    "02:charge signs and quantisation",
+    "03:friction contact and induction"
+  ],
+  "P30-O02": [
+    "04:detect and test charge"
+  ],
+  "P30-O03": [
+    "05:force direction and inverse square"
+  ],
+  "P30-O04": [
+    "05+06:force per charge and field gradient",
+    "06:potential and energy"
+  ],
+  "P30-O05": [
+    "05:superpose charge fields"
+  ],
+  "P30-O06": [
+    "07:surface distribution and lightning protection"
+  ],
+  "P37-O01": [
+    "02:changing linkage and induced emf"
+  ],
+  "P37-O02": [
+    "03:flux rate and motional geometry"
+  ],
+  "P37-O03": [
+    "04:mechanical work and opposition"
+  ],
+  "P37-O04": [
+    "05:generator rings and output"
+  ],
+  "P37-O05": [
+    "06:turns and type"
+  ],
+  "P37-O06": [
+    "06:transformer voltage current and power"
+  ],
+  "P37-O07": [
+    "07:induction coil function"
+  ],
+  "P37-O08": [
+    "07:interrupted current and voltage pulses"
+  ],
+  "P37-O09": [
+    "08+09:self and mutual induction"
+  ],
+  "P37-O10": [
+    "10:henry definition"
+  ],
+  "P37-O11": [
+    "09:uncoupled series and parallel inductors"
+  ],
+  "P37-O12": [
+    "11:stored magnetic energy"
+  ],
+  "P37-O13": [
+    "12:inductor applications"
+  ],
+  "P37-O14": [
+    "14:limit eddy current losses"
+  ],
+  "P37-O15": [
+    "15:use eddy currents"
+  ],
+  "P41-O01": [
+    "02:compare band occupancy and gaps"
+  ],
+  "P41-O02": [
+    "03:distinguish intrinsic and doped material"
+  ],
+  "P41-O03": [
+    "03:identify mobile charge carriers"
+  ],
+  "P41-O04": [
+    "05+06:junction bias and depletion",
+    "05+06:transistor junctions and current balance",
+    "04:solar junction applications"
+  ],
+  "P41-O05": [
+    "04:analyse rectification",
+    "04:transistor gain and load"
+  ],
+  "P40-O01": [
+    "02:models and observations"
+  ],
+  "P40-O02": [
+    "03:atomic charge and constituents"
+  ],
+  "P40-O03": [
+    "04:level transitions and spectra"
+  ],
+  "P40-O04": [
+    "05:thermal and light emission"
+  ],
+  "P40-O05": [
+    "06:photon energy accounting"
+  ],
+  "P40-O06": [
+    "06:stopping voltage"
+  ],
+  "P40-O07": [
+    "07:emission applications"
+  ],
+  "P40-O08": [
+    "08:X-ray tube"
+  ],
+  "P40-O09": [
+    "08:X-ray properties and uses"
+  ],
+  "P40-O10": [
+    "09:decay equations"
+  ],
+  "P40-O11": [
+    "11:stability and nuclear change"
+  ],
+  "P40-O13": [
+    "09:radiation properties",
+    "09:radiation applications"
+  ],
+  "P40-O14": [
+    "10:half-life and survival",
+    "10:decay constant"
+  ],
+  "P40-O15": [
+    "11+12:binding energy and mass defect",
+    "11:fusion and fission"
+  ],
+  "P40-O16": [
+    "13+14:photon and electron evidence"
+  ],
+  "P40-O17": [
+    "13+15:matter wavelength",
+    "15:uncertainty bound"
+  ],
+  "C16-O01": [
+    "02:metallic bonding and properties"
+  ],
+  "C16-O02": [
+    "03+10+11+18+19:ore to route"
+  ],
+  "C16-O03": [
+    "03+10:reactivity and electrolysis"
+  ],
+  "C16-O04": [
+    "02+03:displacement"
+  ],
+  "C16-O05": [
+    "10:property and application"
+  ],
+  "C16-O06": [
+    "04+05+09+10+18+19:hydroxides and complexes",
+    "03+09:flame tests"
+  ],
+  "C16-O07": [
+    "04+08:brine and salt recovery",
+    "06+07:Solvay cycle",
+    "09:lime cycle"
+  ],
+  "C16-O08": [
+    "04+09:amphoterism and thermal behaviour"
+  ],
+  "C16-O09": [
+    "04+06+07+08+09:industrial applications"
+  ],
+  "C16-O10": [
+    "09:cement and setting"
+  ],
+  "C16-O11": [
+    "10:alumina purification"
+  ],
+  "C16-O12": [
+    "11:tin minerals"
+  ],
+  "C16-O13": [
+    "11:tin reduction"
+  ],
+  "C16-O14": [
+    "11:tin applications"
+  ],
+  "C16-O15": [
+    "12+13+14+15+16+17:transition properties"
+  ],
+  "C16-O16": [
+    "13+14+16+17:electrons and catalysis"
+  ],
+  "C16-O17": [
+    "15:complex names and charges"
+  ],
+  "C16-O18": [
+    "18:iron extraction and flux"
+  ],
+  "C16-O19": [
+    "18:corrosion and protection"
+  ],
+  "C16-O20": [
+    "18:forms of iron and steel"
+  ],
+  "C16-O21": [
+    "19:copper ores and extraction"
+  ],
+  "C16-O22": [
+    "19:conductivity and copper salts"
+  ],
+  "C16-O23": [
+    "19:crystallising copper sulfate"
+  ],
+  "C16-O24": [
+    "20:alloy constituents and applications"
+  ],
+  "C16-O25": [
+    "20:advantage and tradeoff"
+  ],
+  "C15-O01": [
+    "02+03+06:source and reagents",
+    "09+10+11:nitrogen sources"
+  ],
+  "C15-O02": [
+    "02+03:physical properties"
+  ],
+  "C15-O03": [
+    "02+03+06:compare gas behaviour"
+  ],
+  "C15-O04": [
+    "02+03+06:industrial uses"
+  ],
+  "C15-O05": [
+    "02+03+06:gas observations"
+  ],
+  "C15-O06": [
+    "04+07+08:chloride sulfate sulfite and sulfide",
+    "12+13:ammonium and nitrate",
+    "17:carbonate and hydrogencarbonate"
+  ],
+  "C15-O07": [
+    "04:hydrogen chloride and acid"
+  ],
+  "C15-O08": [
+    "06:oxygen allotropes"
+  ],
+  "C15-O09": [
+    "06:ozone and ultraviolet"
+  ],
+  "C15-O10": [
+    "06:classify oxides"
+  ],
+  "C15-O11": [
+    "07:sulfur forms and uses"
+  ],
+  "C15-O12": [
+    "07+08:sulfur dioxide and hydrogen sulfide"
+  ],
+  "C15-O13": [
+    "07:contact process and acid behaviour"
+  ],
+  "C15-O14": [
+    "12:Haber and ammonium salts"
+  ],
+  "C15-O15": [
+    "12:ammonia reactions and uses"
+  ],
+  "C15-O16": [
+    "13:nitric acid and nitrates"
+  ],
+  "C15-O17": [
+    "14:nitrogen oxides"
+  ],
+  "C15-O18": [
+    "14:nitrogen cycle"
+  ],
+  "C15-O19": [
+    "16:carbon structures"
+  ],
+  "C15-O20": [
+    "17:carbonate reaction"
+  ],
+  "C15-O21": [
+    "17:carbon dioxide observations and uses"
+  ],
+  "C15-O22": [
+    "18:carbon monoxide sources"
+  ],
+  "C15-O23": [
+    "18+19:haemoglobin and incomplete combustion"
+  ],
+  "C15-O24": [
+    "20:coal rank"
+  ],
+  "C15-O25": [
+    "20:coal uses"
+  ],
+  "C15-O26": [
+    "20:wood and coal products"
+  ],
+  "P01-O01": [
+    "02:linear and powered units"
+  ],
+  "P01-O02": [
+    "02:select and read a scale"
+  ],
+  "P01-O03": [
+    "02:displacement volume",
+    "02:geometry and grid estimates"
+  ],
+  "P01-O04": [
+    "03+04:mass conversion"
+  ],
+  "P01-O05": [
+    "05+06:balance and tare"
+  ],
+  "P01-O06": [
+    "07+08:time units"
+  ],
+  "P01-O07": [
+    "09:period timing"
+  ],
+  "P01-O08": [
+    "10:base SI pairs"
+  ],
+  "P01-O09": [
+    "11+12:derived units"
+  ],
+  "P01-O10": [
+    "13+14+15:dimensional exponents"
+  ],
+  "P01-O11": [
+    "15:dimension to unit"
+  ],
+  "P01-O12": [
+    "15:homogeneity"
+  ],
+  "P01-O13": [
+    "16+17:zero error and resolution"
+  ],
+  "P01-O14": [
+    "18:percentage uncertainty",
+    "19:significant figures"
+  ],
+  "P01-O15": [
+    "20:scientific notation"
+  ],
+  "P02-O01": [
+    "01:curves and calipers"
+  ],
+  "P02-O02": [
+    "01:micrometer correction"
+  ],
+  "P02-O03": [
+    "02+03:distance versus displacement"
+  ],
+  "P02-O04": [
+    "04+05:bearing and direction"
+  ],
+  "P02-O05": [
+    "04+05:coordinates and frame"
+  ],
+  "P02-O06": [
+    "04:graph gradients"
+  ],
+  "P10-O01": [
+    "02+03:identify simple machines and lever classes"
+  ],
+  "P10-O02": [
+    "04:mechanical advantage",
+    "04:pulley travel",
+    "04:geometry and velocity ratio",
+    "04:efficiency and energy losses",
+    "03+04:rotating machines"
+  ],
+  "P22-O01": [
+    "03:frequency and period"
+  ],
+  "P22-O02": [
+    "04:vibrating sources"
+  ],
+  "P22-O03": [
+    "05:energy transport"
+  ],
+  "P22-O04": [
+    "06:particle versus wave motion"
+  ],
+  "P22-O05": [
+    "07:wave speed"
+  ],
+  "P22-O06": [
+    "08:phase and wave vector"
+  ],
+  "P22-O07": [
+    "09:progressive equation"
+  ],
+  "P22-O08": [
+    "11:medium requirement"
+  ],
+  "P22-O09": [
+    "12:orientation"
+  ],
+  "P22-O10": [
+    "13:nodes and antinodes"
+  ],
+  "P22-O11": [
+    "14:demonstrations"
+  ],
+  "P22-O12": [
+    "16:wave effects"
+  ],
+  "P22-O13": [
+    "17:superposition"
+  ],
+  "P22-O14": [
+    "18:beats"
+  ],
+  "P22-O15": [
+    "19:qualitative Doppler"
+  ],
+  "P23-O01": [
+    "02:medium"
+  ],
+  "P23-O02": [
+    "03:material speeds"
+  ],
+  "P23-O03": [
+    "03:temperature and pressure"
+  ],
+  "P23-O04": [
+    "04:reflection and persistence"
+  ],
+  "P23-O05": [
+    "05:benefits and limitations"
+  ],
+  "P23-O06": [
+    "04+05:travel times"
+  ],
+  "P24-O01": [
+    "02:periodicity and noise"
+  ],
+  "P24-O02": [
+    "03:frequency quality intensity and perception"
+  ],
+  "P24-O03": [
+    "03:instrument design"
+  ],
+  "P24-O04": [
+    "04:harmonics and overtones"
+  ],
+  "P24-O05": [
+    "05:resonance examples"
+  ],
+  "P24-O06": [
+    "06+07:pipe frequencies"
+  ],
+  "P26-O01": [
+    "02:angles and mirror rotation"
+  ],
+  "P26-O02": [
+    "04:plane and curved images"
+  ],
+  "P26-O03": [
+    "05:mirror formula"
+  ],
+  "P26-O04": [
+    "06:linear magnification",
+    "06:angular magnification"
+  ],
+  "P26-O05": [
+    "03:periscope kaleidoscope and sextant"
+  ],
+  "P27-O01": [
+    "02+03+04:speed and direction at boundaries"
+  ],
+  "P27-O02": [
+    "05:Snell index"
+  ],
+  "P27-O03": [
+    "06:apparent depth and lateral shift"
+  ],
+  "P27-O04": [
+    "07:critical angle and total reflection"
+  ],
+  "P27-O05": [
+    "07:applications of prisms and fibres"
+  ],
+  "P27-O06": [
+    "07:index gradients and mirages"
+  ],
+  "P27-O07": [
+    "10+11:thin lens formula and rays",
+    "11:Newton form"
+  ],
+  "P27-O08": [
+    "12:lens magnification"
+  ],
+  "P27-O09": [
+    "08+09:minimum deviation"
+  ],
+  "P28-O01": [
+    "02:instrument image formation"
+  ],
+  "P28-O02": [
+    "02:eye and camera"
+  ],
+  "P28-O03": [
+    "03:lens power"
+  ],
+  "P28-O04": [
+    "04:angular magnification"
+  ],
+  "P28-O05": [
+    "05:near and far point calculations"
+  ],
+  "P28-O06": [
+    "06:vision defects and correction"
+  ],
+  "P29-O01": [
+    "04:additive and subtractive mixing"
+  ],
+  "P29-O02": [
+    "02+06:dispersion and rainbow",
+    "03:pure spectrum"
+  ],
+  "P29-O03": [
+    "05:selective reflection"
+  ],
+  "P29-O06": [
+    "04+05:colour filters"
+  ],
+  "P29-O07": [
+    "07:spectrum order and calculations",
+    "07:sources detectors and uses"
   ]
 }

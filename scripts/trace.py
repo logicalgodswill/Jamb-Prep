@@ -48,7 +48,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
         browser=pw.chromium.launch(executable_path=os.getenv('CHROMIUM') or which('chromium'))
         page=browser.new_page()
         page.goto('http://127.0.0.1:%s/'%server.server_port)
-        d=page.evaluate('({reviewedGroups,courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
+        d=page.evaluate('({reviewedGroups,checkedIndices:[...reviewedSlots],courses,expandedCourses,practiceBank,OFFICIAL_SYLLABUS,examSlots})')
         browser.close()
     server.shutdown()
 bank={q['id']:q for q in d['practiceBank']}
@@ -72,6 +72,13 @@ def digest(q):
     fields=[q.get(k) for k in ('q','p','o','a','e')]
     return hashlib.sha256(json.dumps(fields,ensure_ascii=False).encode()).hexdigest()
 fingerprints={id:digest(pool[id]) for id in sorted(manual|{i for i in direct if not direct[i].startswith(('P36-','E02-','C05-')) and direct[i] not in ('M01-O01','M01-O03','M13-O01')})}
+# Prerequisite drills are lesson-only and do not confer objective coverage.
+foundation=json.loads((base/'math-foundations.json').read_text())
+science=json.loads((base/'science-foundations.json').read_text())
+assert len(science)==29 and not science.keys() & foundation.keys()
+foundation.update(science)
+assert not foundation.keys() & bank.keys()
+assert {i:digest(pool[i]) for i in foundation}==foundation
 snapshot=base/'desk-review.json'
 assert fingerprints==json.loads(snapshot.read_text()),'Re-review edited questions'
 from bases import assess
@@ -109,9 +116,11 @@ assert {i:digest(pool[i]) for i in loci}==json.loads((base/'M13-review.json').re
 assert set(loci.values())=={r['ID'] for r in read('subskills.csv') if r['Parent'].startswith('M13')}
 write('M13-evidence.csv','ID|Subskill|Expected choice|Key|Explanation|Options|Difficulty estimate',lrows)
 from force import force_review
+from depth_checks import FIRST as PHASE4_START
 force={}
 frows=[]
 for pos,q in enumerate(d['examSlots']):
+    if pos>=PHASE4_START:continue  # Phase 4 has independent candidate constraints.
     if q['topic']!='Force on a current-carrying conductor':continue
     skill,status=force_review(pos,q)
     force[q['id']]=skill,status
@@ -124,10 +133,10 @@ desk=review(pool,digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
 extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
-assert len(extended)==20 and not extended.keys() & reviewed
+assert len(extended)==20 and extended.keys()<=reviews.keys()
 assert all(q['skill'] in {r['ID'] for r in read('subskills.csv')} for q in extended.values())
 write('extended-reading.csv','ID|Skill|Source|Passage words|Key|Fingerprint|Review',
-      [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'author only'] for i,q in extended.items()])
+      [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'English desk review'] for i,q in extended.items()])
 ledger=[]
 for id,q in pool.items():
     a=q['a']
@@ -144,6 +153,9 @@ for id,q in pool.items():
         assert want==(polynomial(q['o'][a]) if isinstance(want,tuple) else q['o'][a])
         status='calculated'
         detail='integrity.py independent arithmetic'
+    if id in foundation:
+        status=q['subject'].lower()+' desk review'
+        detail='Foundation lesson only'
     if id in manual:status='English desk review'
     if id in direct:status='new, author checked'
     if id in loci and id not in direct:
@@ -161,7 +173,7 @@ for id,q in pool.items():
         rec=reviews[id]
         detail=rec['Skill']
         status={'desk':('English' if q['subject']=='English' else q['subject'].lower())+' desk review','calculated':'calculated','authored':'new, author checked'}[rec['Method']]
-    if id in extended:status,detail='new, author checked',extended[id]['skill']
+    if id in extended:status,detail='English desk review',extended[id]['skill']
     if id in reviewed:assert status not in ('pending','new, author checked') and id in bank,id
     ledger.append([id,q['subject'],q['topic'],id in bank,status,detail,q['q'],q['o'][a]])
 assert sum(r[4]=='calculated' for r in ledger)>=1644
@@ -193,7 +205,10 @@ for r in read('objectives.csv')+read('general.csv'):
         elif q['subject']==s and q['topic'] in scope and words(q['q'])&vocab:ids.append(id)
     status='partial candidate' if bodies or examples or ids else 'uncovered by scan'
     if key in direct.values():status='partial reviewed'
-    if key in ('M01-O02','P40-O12','C15-O27'):status='full reviewed'
+    if key in ('P40-O12','C15-O27'):
+        ids=[i for i,objective in direct.items() if objective==key]
+        assert ids
+        status='full reviewed'
     if key.startswith('M01-'):
         ids=[i for i,k in topic.items() if k.startswith(key+'.')]
         status='full reviewed'
@@ -214,8 +229,11 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
         assert ids
         status='full reviewed'
-    if key in accepted:
-        ids=[i for i,r in reviews.items() if r['Skill'].startswith(key+'.')]
+    # Page 13 repeats gravitation objectives from page 4 inside the colour section.
+    # Reuse the original reviewed evidence, without creating duplicate skills.
+    parent={'P29-O04':'P05-O01','P29-O05':'P05-O02'}.get(key,key)
+    if parent in accepted:
+        ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
@@ -227,3 +245,79 @@ assert len(set(r[0] for r in matrix))==len(matrix)==608
 write('coverage.csv','ID|Subject|From|To|Objective|Evidence status|Source group requirements|Lesson scope|Body candidates|Example candidates|SVG in scope|Question candidates',matrix)
 for s in d['courses']:
     print(s,collections.Counter(r[5] for r in matrix if r[1]==s and '-G' not in r[0]))
+
+# Evidence for selection is stricter than lesson coverage. Count explicit
+# links only. Grouped English passages may lack an individual skill label.
+skills={r['ID']:r for r in read('subskills.csv')}
+parents={r['Parent'] for r in skills.values()}
+duplicates={'P29-O04':'P05-O01','P29-O05':'P05-O02'}
+assert parents.isdisjoint(duplicates)
+assert parents|duplicates.keys()=={r['ID'] for r in read('objectives.csv')}
+checked={d['examSlots'][i]['id'] for i in d['checkedIndices']}
+statuses={row[0]:row[4] for row in ledger}
+assert all(statuses[i] not in ('pending','new, author checked') for i in checked)
+linked=collections.defaultdict(set)
+# Stable IDs for the original library report passage, whose five grouped
+# questions precede the explicit skill tags. Mapping does not confer review.
+for identity,skill in {
+    'q69tgns-1wdmumu':'E01-O01.7',   # synthesise timetable and trial evidence
+    'q1quwejb-1hl2517':'E01-O04.1',  # purpose of matching weekdays
+    'q8uhv8w-1hff4m':'E01-O03.3',    # time clause
+    'qqniz7u-bxivke':'E01-O04.3',    # cautious attitude
+    'qjvstk6-7gewfu':'E01-O02.2',    # infer examination confound
+}.items():
+    linked[skill].add(identity)
+for groups in d['reviewedGroups'].values():
+    for sk,positions in groups.items():
+        linked[sk].update(d['examSlots'][i]['id'] for i in positions)
+for mapping in (topic,loci,{i:k for i,(k,_) in force.items()},
+                {i:k for i,(k,_) in desk.items()},
+                {i:r['Skill'] for i,r in reviews.items()},
+                {i:r['skill'] for i,r in extended.items()},
+                {i:k+'.1' for i,k in direct.items() if k in ('P40-O12','C15-O27','P02-O06','C15-O25')}):
+    for i,sk in mapping.items():
+        linked[sk].add(i)
+assert set(linked)==set(skills),set(linked)^set(skills)
+assert set().union(*linked.values()) >= {i for i,status in statuses.items() if status=="new, author checked"}
+breakdown=[]
+for sk,skill in skills.items():
+    available=linked[sk]&checked
+    provisional={i for i in linked[sk] if statuses[i]=='new, author checked'}
+    breakdown.append([sk,skill['Parent'],skill['Skill'],len(available),len(provisional),
+                      ' '.join(sorted(available)),' '.join(sorted(provisional)),
+                      ' '.join(sorted(linked[sk]-available-provisional))])
+write('reviewed-skills.csv','Skill|Parent|Description|Reviewed pool|Author only|Reviewed pool IDs|Author only IDs|Other linked IDs',breakdown)
+by_parent=collections.defaultdict(list)
+for row in breakdown:
+    by_parent[row[1]].append(row)
+depth=[]
+for row in read('objectives.csv'):
+    key=row['ID']
+    parent=duplicates.get(key,key)
+    sub=by_parent[parent]
+    count=sum(bool(x[3]) for x in sub)
+    state='all' if count==len(sub) else 'some' if count else 'none'
+    depth.append([key,row['Subject'],row['First page'],parent,len(sub),count,state,
+                  ' '.join(x[0] for x in sub if not x[3])])
+write('reviewed-objectives.csv','Objective|Subject|Page|Evidence parent|Mapped skills|Skills in reviewed pool|Reviewed skill representation|Skills without reviewed pool links',depth)
+print('Reviewed pool',len(checked),'slots,',sum(bool(x[3]) for x in breakdown),'of',len(skills),'skills')
+print('Objective representation',collections.Counter(r[6] for r in depth))
+# A group may be eligible only as a whole. No credited skill may disappear
+# silently when the selection rules or mapped records change.
+assert extended.keys() <= checked
+assert len(breakdown)>=974 and all(row[3] for row in breakdown)
+assert len(depth)>=594 and all(row[4] and row[6]=='all' for row in depth)
+
+# Triage counts distinct wording after masking numbers. It cannot establish
+# conceptual independence, reading difficulty or real candidate performance.
+def stem_family(i):
+    return re.sub(r'\d+(?:[.,]\d+)*', '#', pool[i]['q'].casefold()).strip()
+
+variety=[]
+for row in breakdown:
+    ids=row[5].split()
+    families={stem_family(i) for i in ids}
+    priority='single item' if len(ids)==1 else 'one wording pattern' if len(families)==1 else 'inspect applications'
+    variety.append([row[0],row[2],len(ids),len(families),priority])
+write('assessment-depth.csv','Skill|Description|Reviewed IDs|Number-masked stems|Review priority',variety)
+print('Depth triage',collections.Counter(r[-1] for r in variety))

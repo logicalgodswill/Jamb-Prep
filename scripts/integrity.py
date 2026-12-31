@@ -80,10 +80,21 @@ def screen(rows):
 
 def report(rows):
     findings=screen(rows)
+    # The arithmetic screen covers only a subset. Join current local evidence
+    # by identity, stem and answer, preserving every independent warning.
+    with (ROOT/'curriculum'/'verification.csv').open(encoding='utf-8') as source:
+        ledger={r['ID']:r for r in csv.DictReader(source)}
     lines=[];totals=Counter()
     for i,q in enumerate(rows):
         flags=findings[i]
-        if not any(k=='verified' for k,_ in flags):flags.append(('unverified','independent review pending'))
+        if not any(k=='verified' for k,_ in flags):
+            evidence=ledger.get(q['id'])
+            if (evidence and evidence['Stem']==q['q'] and type(q.get('a')) is int
+                    and 0<=q['a']<len(q.get('o',[])) and evidence['Key']==q['o'][q['a']]
+                    and evidence['Review'] not in ('pending','new, author checked')):
+                flags.append(('local evidence',evidence['Review']))
+            else:
+                flags.append(('unverified','independent review pending'))
         for severity,category in set(flags):
             totals[severity,category.split(' x')[0]]+=1
             lines.append((q['subject'],q['topic'],severity,category,q['source'],q['id'],q['q']))
