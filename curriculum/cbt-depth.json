@@ -8,17 +8,17 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 12391,
-        "foundation": 20304,
-        "procedure": 5660,
-        "unknown": 1645
+        "application": 12516,
+        "foundation": 20282,
+        "procedure": 5558,
+        "unknown": 1644
       },
       "distinct_skills": 298,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.96,
-      "most_frequent_item_draws": 193,
+      "most_frequent_item_draws": 205,
       "pool_slots": 1424,
-      "sampled": 1421,
+      "sampled": 1419,
       "unsampled_skills": []
     },
     "English": {
@@ -26,16 +26,16 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 5255,
-        "foundation": 39560,
-        "unknown": 15185
+        "application": 5298,
+        "foundation": 39690,
+        "unknown": 15012
       },
       "distinct_skills": 51,
-      "mean_extra_same_masked_stem": 9.01,
-      "mean_linked_skills": 25.74,
-      "most_frequent_item_draws": 381,
-      "pool_slots": 939,
-      "sampled": 847,
+      "mean_extra_same_masked_stem": 9.0,
+      "mean_linked_skills": 25.77,
+      "most_frequent_item_draws": 380,
+      "pool_slots": 943,
+      "sampled": 851,
       "unsampled_skills": []
     },
     "Mathematics": {
@@ -43,15 +43,15 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 8407,
-        "foundation": 4615,
-        "procedure": 23978,
-        "unknown": 3000
+        "application": 8360,
+        "foundation": 4718,
+        "procedure": 23921,
+        "unknown": 3001
       },
       "distinct_skills": 209,
       "mean_extra_same_masked_stem": 0,
-      "mean_linked_skills": 39.94,
-      "most_frequent_item_draws": 181,
+      "mean_linked_skills": 39.95,
+      "most_frequent_item_draws": 188,
       "pool_slots": 1886,
       "sampled": 1885,
       "unsampled_skills": []
@@ -61,17 +61,17 @@
       "consecutive_max_repeat": 0,
       "consecutive_mean_repeat": 0,
       "difficulty_draws": {
-        "application": 13727,
-        "foundation": 10259,
-        "procedure": 14992,
-        "unknown": 1022
+        "application": 13872,
+        "foundation": 10282,
+        "procedure": 14860,
+        "unknown": 986
       },
       "distinct_skills": 416,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.98,
-      "most_frequent_item_draws": 164,
+      "most_frequent_item_draws": 153,
       "pool_slots": 2957,
-      "sampled": 2859,
+      "sampled": 2873,
       "unsampled_skills": []
     }
   }

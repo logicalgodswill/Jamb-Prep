@@ -92,3 +92,24 @@ E01-O04.1,"Writer’s intention, mood and attitude",Infer the writer’s intenti
 E01-O04.2,"Writer’s intention, mood and attitude",Recognise mood through details,9d63ac4a11833da09ea178b757a6aaee0f9eda9c1179ea88f32ed64dcb1f7d86
 E01-O04.3,"Writer’s intention, mood and attitude",Infer attitude from qualification,7fa43e8be45864f7a6723b34f22c31624bbe28f4d2c10daf3e9ec509874fb855
 E01-O04.4,"Writer’s intention, mood and attitude",Separate opinion from evidence,21f9f374da899efce2c29b2b2cce54aca6aac4fbbd809d00ca6ae7c6a141dca8
+E02-O01.1,"Ordinary, figurative and idiomatic usage",Ordinary or literal meaning,188fecb78896e2ad91663eda77f1dcfb190410cd66d98341b4be32f87cb96d25
+E02-O01.2,"Ordinary, figurative and idiomatic usage",Figurative usage and comparison,f66e6c3e251d3a055b786f3dd82bb27fa34d5fd6dceef54511cfc1c2c671e11d
+E02-O01.3,"Ordinary, figurative and idiomatic usage",Formal idioms in British English,facb6dcf5084a94c6690169b43c26b707272341ae2fd305a7c59827893b22e7a
+E02-O02.1,Synonyms,Contextual synonyms,6585c2d154c7bda0da4aef86b565539fd853af6b43142a8e263898324760a225
+E02-O02.2,Antonyms,Contextual antonyms,438f8cf512d74a8905201474f673e62fb7fdf0cf17a3b09bb482bde7a5c563ed
+E02-O03.1,Mechanics: spelling and punctuation,Recognise correct spelling at suffix boundaries,3c14d86f11cc6a1265af6f13e19b2f78295069ff3182335f1c06265af6dd0891
+E02-O04.1,Clause and sentence patterns,Clause structure and dependence,d34f6589b4598acd87cc3d595f6f320fc5f8f8bf723acf9e10ffc0eafe35ee0e
+E02-O04.2,Clause and sentence patterns,Sentence patterns and complements,f2eacf9d6177e2f05b665c4a8c60a839f4acabc54d84af8cc2b5e2b6f9b35331
+E02-O04.3,Word classes and their functions,Word classes and functions,02723c8b18337fa279a8d56681ea0acfb273ecb00ec1c1d443f582abf1b1317d
+E02-O04.5,"Mood, tense, aspect and number",Tense and time markers,18f7f3cc5c8543ec8dde5958468df0f4b7677a96546a259e359d7771d1e52ace
+E02-O04.7,"Mood, tense, aspect and number",Number and countability,e16667da50ddee56a64426d5d4c28ae2bb01c750d55df610c77ede1779d7e6ef
+E02-O04.8,Concord (agreement),Subject–verb agreement across intervening phrases,276a43894985f2963f4f6752d244cde71d29912cd7118973ea07e4bf5f5afb6f
+E02-O04.9,Degree and question tags,Degrees of comparison,a8e99d48e6ed5732fa012ff47f84af6bf89f167e0ff9c281704ed5268a5796f9
+E02-O04.10,Degree and question tags,Question tags and polarity,62f9ec5248a1bafec32bb9a5b0eb8490e288d31a428725a905808f0095cb4d5b
+E03-O01.2,"Vowels (monophthongs, diphthongs, triphthongs)",Identify diphthong glides,15adc4d47fb9b880f930665f2d9ea206a75f52631bf814f966af660d09f1856f
+E03-O02.1,Consonants and consonant clusters,Contrast consonants by voicing,fcd9c51314be997120ff00f308c9922ae16ab06e3483e49bf9a10953ef28afdd
+E03-O03.1,Rhymes and homophones,Match rhymes from the stressed vowel,32029b43b987e9dce3f48a21dbad9b86826d8cbe20c4cf73ba112d43560c0e4a
+E03-O03.2,Rhymes and homophones,Match homophones in context,92c16e3bd206dbda4de2119bd868e3374b5f23d5f59f3831900dc79e6ff8222e
+E03-O03.3,Word stress,Monosyllables in context,507a86f165ad17e4b0fc2438c946302cbb8d12a7e66857fe5806dfc9a08802e3
+E03-O03.4,Word stress,Locate primary stress,685570f2634d122a9d456dee6c4bb0155d2b56344410ecd23835888b57965f64
+E03-O03.6,Emphatic stress,Connected speech and weak forms,be43432a9e376f3b59d9251ad2efe93f79e4df264adf00d40650501410116d27

@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Phase 4 • English teaching and spelling
+
+Hosted 53057581624 passed 5c474a6. Added 21 worked language sections with knowledge checks. All 51 English teaching skills and 12 mapped objectives now have local section evidence. Oral models use reference pronunciations and still need listening trials. The four blind spelling selections were C B D A before shuffling. Revised the noun-form stem to avoid treating permit as exclusively a verb. Added paired suffix discrimination and in-sentence error counting. The original 62 one-prompt records remain available. No skill now has multiple questions under a single number-masked prompt, which does not by itself demonstrate conceptual diversity.
+
+Global teaching 140/974 and 48/594. Assessment 7,308 reviewed identities, 163 singles and 811 comparison candidates. Local trace, retrieval of 114 headings, offline, upgrade, recovery and 1,000 papers per pool passed. Next C15 non-metals.
 ### Phase 4 • E01 comprehension
 
 Started at synchronized 0547eef. A separate reviewer saw only the 198-word passage and options, independently returned B C A D B and identified premature wording in item 3. Applied the proposed stem specifying the committee as decision-maker. The published-in-bank choices are shuffled and frozen by identity and fingerprint in topic-review.csv and second-pass.csv. This is a blind model desk review, not external examiner moderation. Field-test the weaker distractors in questions 1, 3 and 5. Difficulty skews introductory to moderate.

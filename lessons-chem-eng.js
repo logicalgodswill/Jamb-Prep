@@ -244,3 +244,66 @@ LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attit
 
 // E01-O04.4
 LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Separate opinion from evidence", "“Forty of the fifty residents interviewed used the new well. It is plainly the finest project in the district.” The first claim can be checked against interview records. The ranking depends on criteria that have not been supplied. <details><summary>What can the figures support?</summary>Four fifths of those interviewed used it. They do not show that every resident benefited or that other projects performed worse.</details>"]);
+
+// E02-O01.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Ordinary, figurative and idiomatic usage").body.push(["Ordinary or literal meaning", "“The mason laid the foundation before building the walls.” The foundation physically supports the structure. In “Reading laid the foundation for her career”, no concrete was poured. <details><summary>Which use is ordinary?</summary>The mason’s. Try a literal substitution such as built the base of the house. A physical object and a physical action fit together.</details>"]);
+
+// E02-O01.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Ordinary, figurative and idiomatic usage").body.push(["Figurative usage and comparison", "“After the final whistle, a river of fans flowed towards the gate.” Ask which properties carry over from the literal image. A river suggests a large continuous stream moving in a direction. <details><summary>Does this prove the crowd was violent?</summary>No. Movement and numbers fit the comparison. Violence would need another clue.</details>"]);
+
+// E02-O01.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Ordinary, figurative and idiomatic usage").body.push(["Formal idioms in British English", "“The panel took the transport costs into account before awarding the contract.” Read the entire expression. It means considered, not opened a bank account. <details><summary>Can you replace just “account” with “record”?</summary>No. The expression is fixed. Replace the whole phrase with considered and check that the sentence still fits a formal report.</details>"]);
+
+// E02-O02.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Synonyms").body.push(["Contextual synonyms", "“The chair called for a brief account of the incident.” Substitute short for brief. Both describe the length of a report. In “The lawyer read the brief”, the same spelling names a document. <details><summary>Does a familiar definition always work?</summary>No. First match the word class, then check the precise sense and tone of the sentence.</details>"]);
+
+// E02-O02.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Antonyms").body.push(["Contextual antonyms", "“The bank rejected the application.” Reverse only the decision. Approved gives the opposite outcome. Delayed merely postpones it and reviewed says nothing about the outcome. <details><summary>What opposes a light suitcase?</summary>A heavy one. Dark opposes a different sense of light. Keep the same scale or relationship when selecting an opposite.</details>"]);
+
+// E02-O03.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mechanics: spelling and punctuation").body.push(["Recognise correct spelling at suffix boundaries", "Write the stem before attaching an ending. Hope loses e before -ing to give hoping. Hop doubles its final p before -ing to give hopping. <details><summary>Which fits “The rabbit was ___ across the path”?</summary>Hopping. Both forms are real words, so a spelling checker alone cannot tell which action was intended.</details>"]);
+
+// E02-O04.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Clause and sentence patterns").body.push(["Clause structure and dependence", "“Although it rained, we played.” Each part has a subject and finite verb. We played can stand alone. Although makes the first clause depend on a main clause. <details><summary>How does “It rained, but we played” differ?</summary>But coordinates two independent clauses. The first version is complex and the second is compound.</details>"]);
+
+// E02-O04.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Clause and sentence patterns").body.push(["Sentence patterns and complements", "Compare “Ada gave Tunde a badge” with “Ada made Tunde captain”. In the first, Tunde receives an object, so the pattern is subject → verb → indirect object → direct object. In the second, captain describes Tunde. <details><summary>What follows the object in the second pattern?</summary>An object complement. Tunde became captain. He did not receive a person called captain.</details>"]);
+
+// E02-O04.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word classes and their functions").body.push(["Word classes and functions", "“We met after lunch.” After introduces a noun phrase and is a preposition. In “We met after the bell rang”, after introduces a time clause and is traditionally called a subordinating conjunction. <details><summary>What does the whole time clause do?</summary>It modifies met by giving the time. Naming the linking word and describing the whole clause are different tasks.</details>"]);
+
+// E02-O04.5
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Tense and time markers", "“I lost my key yesterday” places the event in finished past time. “I have lost my key” links the past loss to the present problem. In standard examination English, use the simple past with yesterday. <details><summary>Which fits “I ___ here since 2022” if I still live here?</summary>Have lived. Since gives the starting point of a period continuing to the present.</details>"]);
+
+// E02-O04.7
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Number and countability", "One piece of equipment becomes two pieces of equipment. Equipment itself stays uncountable and normally takes a singular verb. Compare “The equipment is ready” and “The tools are ready”. <details><summary>How would you count advice?</summary>Say two pieces of advice. The plural ending belongs on the countable unit, not on advice.</details>"]);
+
+// E02-O04.8
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Concord (agreement)").body.push(["Subject–verb agreement across intervening phrases", "“The price of the books ___ risen.” Temporarily remove of the books. The head noun price is singular, so write has. <details><summary>What if the sentence begins “The prices of this book”?</summary>Use have. The plural head prices controls the verb. The nearest noun can distract you.</details>"]);
+
+// E02-O04.9
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Degree and question tags").body.push(["Degrees of comparison", "Use the positive form in “as careful as”, the comparative in “more careful than” and the superlative in “the most careful of the three”. Some forms change completely, as in good → better → best. <details><summary>Why reject “more better”?</summary>Better already marks comparison. Adding more marks it twice.</details>"]);
+
+// E02-O04.10
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Degree and question tags").body.push(["Question tags and polarity", "For a normal confirmation tag, reverse polarity and repeat the auxiliary with a pronoun. “Aisha has left, hasn’t she?” With no auxiliary use do, does or did. <details><summary>Complete “The boys rarely complain, ___?”</summary>Do they? Rarely has negative force. Use the positive tag with the present plural subject.</details>"]);
+
+// E03-O01.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Vowels (monophthongs, diphthongs, triphthongs)").body.push(["Identify diphthong glides", "Say day /deɪ/ slowly. The vowel moves towards /ɪ/ in one syllable. Compare bed /bed/, where the vowel target stays relatively steady. <details><summary>Which has the same glide as day, rain or said?</summary>Rain /reɪn/. Said /sed/ has a single steady vowel in the reference pronunciation. Shared spelling does not guarantee shared sound.</details>"]);
+
+// E03-O02.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Consonants and consonant clusters").body.push(["Contrast consonants by voicing", "Rest your fingertips lightly on your throat. Alternate a sustained /s/ and /z/. Both use a narrow air channel near the ridge behind the teeth. Only /z/ normally produces steady vocal-fold vibration. <details><summary>What changes between seal and zeal?</summary>The initial consonant changes from voiceless to voiced. Place and manner stay the same.</details>"]);
+
+// E03-O03.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Rhymes and homophones").body.push(["Match rhymes from the stressed vowel", "Start at the final stressed vowel and keep every following sound. In late /leɪt/ and weight /weɪt/, both endings are /eɪt/. <details><summary>Why does laid fail?</summary>Laid /leɪd/ shares the vowel but ends in /d/, not /t/. A matching vowel alone is insufficient.</details>"]);
+
+// E03-O03.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Rhymes and homophones").body.push(["Match homophones in context", "Homophones share the entire pronunciation, though meaning and spelling can differ. Flour and flower are both commonly pronounced /flaʊə/ in the reference accent. <details><summary>Which completes “The baker weighed the ___”?</summary>Flour. A sound match alone cannot decide spelling in a sentence. For rhyme, unlike homophony, initial sounds may differ.</details>"]);
+
+// E03-O03.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word stress").body.push(["Monosyllables in context", "Count spoken syllables, not letters. Strengths has one vowel nucleus despite its consonant clusters. A one-syllable word can receive emphasis in a sentence. <details><summary>What does “I said TWO bags” correct?</summary>The quantity. Two has no second syllable to stress, but it can still carry the strongest beat of the utterance.</details>"]);
+
+// E03-O03.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word stress").body.push(["Locate primary stress", "The mark /ˈ/ comes immediately before the stressed syllable. Compare noun record /ˈrekɔːd/ with verb record /rɪˈkɔːd/ in the reference British pronunciation. <details><summary>Say “Record the record”. Which beats stand out?</summary>re-CORD the RE-cord. Use the sentence to decide word class first. This shift occurs in some pairs, not every noun and verb.</details>"]);
+
+// E03-O03.6
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Emphatic stress").body.push(["Connected speech and weak forms", "In “I can swim”, an unstressed can often sounds /kən/. In “Yes, I CAN”, the emphatic form is /kæn/. Try tapping the beat on swim and then on can. <details><summary>Does the weak vowel make the first sentence negative?</summary>No. The reduction reflects stress. The modal still expresses ability. Compare the actual words before inferring a change of meaning.</details>"]);
