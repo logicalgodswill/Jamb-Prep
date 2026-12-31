@@ -202,3 +202,45 @@ LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==='Air').body.push(
  ['Why the cold section can block','Imagine a plant whose dust filter works but whose dryer fails. Removing solids at the inlet does not remove water vapour. As air cools, water condenses and then freezes. Carbon dioxide also forms a solid at the low temperatures used to liquefy air. The plant removes both before deep cooling. <details><summary>Would a nitrogen-rich fraction come from the top or bottom?</summary>The top. At the same pressure nitrogen boils at a lower temperature than oxygen and preferentially enters the vapour. A lower boiling point means greater volatility.</details>'],
  ['Choosing an industrial gas','Nitrogen provides relatively unreactive packaging and is a feedstock for ammonia. Oxygen supports combustion and helps remove carbon impurities from molten iron during steelmaking. Argon has a filled outer shell and shields a hot weld from air. Neon gives a characteristic red-orange glow in an electrical discharge. Do not assume all unreactive gases are noble gases. Nitrogen is molecular and its strong triple bond makes it relatively unreactive at room temperature.']
 );
+
+// E01-O01.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Locate the descriptive focus", "“A lamp lit the tailor’s hands. Silver scissors flashed. A line of stitches crept across the cloth.” Before naming the setting, ask where the details direct your attention. Hands, scissors and stitches bring close work into focus. <details><summary>Is this mainly about the lamp?</summary>No. The lamp makes the work visible. A description can contain action without telling a story about a change of fortune.</details>"]);
+
+// E01-O01.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Sequence narrative events", "“When the bell rang, Kemi had already hidden the note. Later she returned to fetch it.” Draw a time line. Hiding → bell → return. The past perfect pushes hiding back before the first event mentioned. <details><summary>Which action immediately preceded the bell among those named?</summary>Hiding the note. Do not confuse the order of sentences with the order of events.</details>"]);
+
+// E01-O01.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Extract an expository thesis", "“A wet towel cools the pot. Water at the surface evaporates, taking energy from the pot. A breeze carries away moist air and speeds the process.” Exposition explains how or why. Ask which statement connects the example and the mechanism. Evaporation removes heat and cools the pot. <details><summary>Why is “a breeze moves air” insufficient?</summary>That detail explains a change in rate but misses the cooling mechanism.</details>"]);
+
+// E01-O01.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Recognise the persuasive claim", "“Some residents want a wider road. Yet most collisions occur at the school crossing. Install a raised crossing first.” Separate the rival proposal from the evidence and the recommendation. <details><summary>Does the writer rule out widening the road?</summary>No. The word first gives priority to the crossing. A claim that the road must never be widened goes beyond the passage.</details>"]);
+
+// E01-O02.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Implied meaning and inference").body.push(["Infer word meaning from context", "“After the leak was repaired, the frantic calls dwindled to one a week.” Use the change in frequency to predict a meaning before reading the options. Calls became fewer. Substitute decreased and reread. <details><summary>Why reject stopped?</summary>One call still arrives each week. Frequency fell but did not reach zero.</details>"]);
+
+// E01-O02.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Implied meaning and inference").body.push(["Deduce an unstated conclusion", "“The guard found wet footprints leading from the gate to the office. The rest of the floor was dry.” A sound inference explains the clues without inventing a cause. Someone probably crossed that part of the floor with wet footwear or feet. <details><summary>Can we conclude it was raining?</summary>No. The person might have stepped in water outside. Distinguish a possible explanation from one required by the text.</details>"]);
+
+// E01-O03.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Identify a word’s function", "In “The runner finished surprisingly early”, ask what surprisingly changes. It tells us how unexpected the early finish was. It modifies the adverb early, which in turn modifies finished. <details><summary>What changes in “a surprisingly easy race”?</summary>Surprisingly is still an adverb, but it now modifies the adjective easy. Word class names the kind of word. Function describes its job here.</details>"]);
+
+// E01-O03.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Identify phrase function", "Compare “The boy near the gate waved” and “The boy waited near the gate”. In both, near the gate is a prepositional phrase. In the first it answers which boy and modifies the noun boy. In the second it tells where he waited and acts as an adverbial of place. <details><summary>What is the whole subject in the first sentence?</summary>The boy near the gate. The phrase alone is only part of that subject.</details>"]);
+
+// E01-O03.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Identify clause function", "Look for a subject and a finite verb inside a larger sentence. In “We know that the bus left”, the clause that the bus left answers what we know. It functions as the object of know. In “We walked because the bus left”, the subordinate clause explains why we walked. <details><summary>What does “when the bus left” do in “We waved when the bus left”?</summary>It tells when we waved, so it is an adverbial clause of time.</details>"]);
+
+// E01-O03.5
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Interpret an idiom in context", "“After weeks of silence, the treasurer broke the ice by telling a joke. Soon everyone was talking.” A literal reading would require frozen water. Instead compare the situation before and after the joke. <details><summary>Did the treasurer solve the dispute?</summary>The joke eased tension and started conversation. The text does not establish that the dispute ended. Choose the meaning that fits the change described.</details>"]);
+
+// E01-O04.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Infer the writer’s intention", "“Last year we discarded a tankful of rainwater every morning. Fit a second tank before the rains return.” Identify the response the writer wants. The measured waste supports a request for action. <details><summary>Why mention the quantity lost?</summary>It gives readers a reason to accept the proposal. Distinguish the purpose of one detail from the purpose of the whole passage.</details>"]);
+
+// E01-O04.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Recognise mood through details", "Mood is the atmosphere a passage creates. “The latch clicked. The room fell silent. Someone stopped halfway up the stairs.” Short sentences interrupt the action and leave the cause unknown. <details><summary>Which fits better, suspense or grief?</summary>Suspense. We are waiting for an explanation. No loss is mentioned to justify grief.</details>"]);
+
+// E01-O04.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Infer attitude from qualification", "“The pilot scheme is promising, although a single term hardly settles the matter.” Promising signals approval. Although introduces a limit, and hardly challenges certainty. <details><summary>Is the writer dismissive?</summary>No. Cautious optimism accounts for both halves. Unqualified enthusiasm ignores the reservation. Attitude is the writer’s stance towards a subject, while mood concerns the atmosphere.</details>"]);
+
+// E01-O04.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Separate opinion from evidence", "“Forty of the fifty residents interviewed used the new well. It is plainly the finest project in the district.” The first claim can be checked against interview records. The ranking depends on criteria that have not been supplied. <details><summary>What can the figures support?</summary>Four fifths of those interviewed used it. They do not show that every resident benefited or that other projects performed worse.</details>"]);

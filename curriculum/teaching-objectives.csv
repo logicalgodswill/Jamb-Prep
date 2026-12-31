@@ -581,10 +581,10 @@ Chemistry,C18-O02,C18-O02,12,identify raw materials for each industry;,0,2,pendi
 Chemistry,C18-O03,C18-O03,12,distinguish between fine and heavy chemicals;,0,1,pending
 Chemistry,C18-O04,C18-O04,12,enumerate the relevance of each of these industries; and,0,2,pending
 Chemistry,C18-O05,C18-O05,12,relate industrial processes to biotechnology.,0,2,pending
-English,E01-O01,E01-O01,1,identify main points/topic sentences in passages;,3,7,pending
-English,E01-O02,E01-O02,1,determine implied meanings;,2,4,pending
-English,E01-O03,E01-O03,1,"identify the grammatical functions of words, phrases, clauses and figurative /idiomatic expressions; and",1,5,pending
-English,E01-O04,E01-O04,1,"deduce or infer the writers’ intentions including mood, attitude to the subject matter and opinion.",0,4,pending
+English,E01-O01,E01-O01,1,identify main points/topic sentences in passages;,7,7,locally checked
+English,E01-O02,E01-O02,1,determine implied meanings;,4,4,locally checked
+English,E01-O03,E01-O03,1,"identify the grammatical functions of words, phrases, clauses and figurative /idiomatic expressions; and",5,5,locally checked
+English,E01-O04,E01-O04,1,"deduce or infer the writers’ intentions including mood, attitude to the subject matter and opinion.",4,4,locally checked
 English,E02-O01,E02-O01,2,"identify words and expressions in their ordinary, figurative and idiomatic contexts;",0,3,pending
 English,E02-O02,E02-O02,2,determine similar and opposite meanings of words;,0,2,pending
 English,E02-O03,E02-O03,2,differentiate between correct and incorrect spellings;,1,2,pending

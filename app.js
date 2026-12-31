@@ -1356,6 +1356,76 @@ for (const [subject,topic,skill,stem,choices,explanation] of [
   item.skill=skill;
   LESSON_BANK.push(item);
 }
+// E01 field trial. Keep the original three-text exercise and historical slots intact.
+{
+ const passage="When the traders at Oke Market complained that their tomatoes softened before evening, a local cooperative offered to buy a refrigerated van. Its chairman argued that the journey from the farms was unusually long. Amina, who kept the delivery records, was less certain. The lorries generally arrived before sunrise, yet most losses were reported after lunch.\n\nFor six market days she divided each morning’s delivery into two equal lots, matching the fruit as closely as possible for ripeness. The crates beside the eastern wall remained in shade until noon. Those across the yard stood in direct sunlight. To prevent customers from choosing the firmest tomatoes, neither lot went on sale until the first inspection at midday.\n\nFewer tomatoes had softened in the shaded crates on five of the six days. A trader immediately urged the committee to abandon the van proposal. Amina warned him against jumping the gun. She had recorded very little about the journey itself. Nor had she measured the temperature inside either set of crates.\n\nThe committee voted to rent an awning for a month. It also asked the drivers to record departure times. The money set aside for the van remained in the bank.";
+ const topic='Comprehension passages (description, narration, exposition, argumentation)';
+ for(const [skill,stem,options,key,explanation] of [
+  [
+    "E01-O03.1",
+    "In “the journey from the farms was unusually long”, what does “unusually” do?",
+    [
+      "It describes how the lorries travelled.",
+      "It indicates the degree of the quality expressed by “long”.",
+      "It connects the journey to its point of origin.",
+      "It tells us how frequently the journey took place."
+    ],
+    1,
+    "“Unusually” modifies the adjective “long”, indicating extent beyond the ordinary. It does not modify a verb of travel, mark origin or count trips."
+  ],
+  [
+    "E01-O03.2",
+    "In “The crates beside the eastern wall remained in shade until noon”, what is the grammatical function of “beside the eastern wall”?",
+    [
+      "It complements the verb “remained”.",
+      "It modifies the noun “shade”.",
+      "It qualifies the noun “crates”.",
+      "It serves as the subject of “remained”."
+    ],
+    2,
+    "The prepositional phrase postmodifies “crates”, identifying which group. The entire noun phrase is the subject. “In shade” follows the linking verb, while “shade” is outside the subject. Distinguish a phrase’s form from its function."
+  ],
+  [
+    "E01-O03.5",
+    "In urging the committee to abandon the van proposal, the trader was “jumping the gun” because he wanted the committee to ___.",
+    [
+      "reach a decision before enough evidence was available.",
+      "spend money the committee had reserved for another purpose.",
+      "disclose the trial results before the committee met.",
+      "begin selling produce before the agreed inspection time."
+    ],
+    0,
+    "The idiom refers to acting prematurely. The trader wants to reject the van before transit conditions have been assessed. Neither spending nor premature publication is proposed. Early sales relate to the trial procedure."
+  ],
+  [
+    "E01-O02.2",
+    "If customers had been allowed to buy from the sunny lot alone before midday, what would have made the comparison less reliable?",
+    [
+      "The shaded fruit would have been inspected later than the unsold sunny fruit.",
+      "A smaller sunny lot would automatically have a higher percentage of soft fruit.",
+      "The first sales would reveal how firm the tomatoes were when they left the farms.",
+      "The remaining sunny lot might have contained disproportionately softer fruit."
+    ],
+    3,
+    "Buyers may remove the firmest fruit. A difference at inspection could reflect selection as well as sunlight. Both inspections still occur at noon. A smaller sample alone does not determine a percentage, and sales cannot establish firmness at departure."
+  ],
+  [
+    "E01-O04.1",
+    "Why does the writer mention the money in the bank in the final sentence?",
+    [
+      "To establish that the cooperative could afford both purchases immediately.",
+      "To show that a temporary measure left a larger decision open.",
+      "To imply that the chairman had withdrawn his explanation of the losses.",
+      "To confirm that the traders had rejected refrigeration permanently."
+    ],
+    1,
+    "Temporary rental, additional data collection and unspent funds leave the van decision unresolved. Unspent money establishes neither capacity to buy both nor a change in the chairman’s beliefs. Permanent rejection goes beyond the evidence."
+  ]
+]){
+   const item=makeItem('English',topic,stem,options[key],options.filter((_,i)=>i!==key),explanation,++_ls);
+   LESSON_BANK.push(Object.assign(item,{skill,p:passage,fieldReading:true}));
+ }
+}
 // Persisted CBT ids address this append-only array, including retired slots.
 const examSlots=CURATED.concat(EXTRA_BANK,GENERATED,LESSON_BANK);
 const retiredSlots=new Set(), slotIndex=new Map();
@@ -2034,7 +2104,7 @@ $('extendedReading').onclick=()=>{
 const readingLabel='Reviewed English passages';
 const readingBlocks=[...englishGroups.values()].filter(block=>
   [5,10].includes(block.length) && block.every(i=>
-    (examSlots[i].extendedReading || (i>=6425 && i<=6429) || i<15 || (i>=184 && i<=188) || (i>=5486 && i<=5525)) &&
+    (examSlots[i].fieldReading || examSlots[i].extendedReading || (i>=6425 && i<=6429) || i<15 || (i>=184 && i<=188) || (i>=5486 && i<=5525)) &&
     (examSlots[i].topic==='Cloze test')===(block.length===10)));
 const reviewedSlots=new Set(readingBlocks.flat());
 for(const group of Object.values(reviewedGroups)){

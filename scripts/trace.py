@@ -135,8 +135,8 @@ phase4_ids={q["id"] for q in d["examSlots"][PHASE4_START:]}
 desk=review({i:q for i,q in pool.items() if i not in phase4_ids},digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
-extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
-assert len(extended)==20 and extended.keys()<=reviews.keys()
+extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading') or q.get('fieldReading')}
+assert len(extended)==25 and extended.keys()<=reviews.keys()
 assert all(q['skill'] in {r['ID'] for r in read('subskills.csv')} for q in extended.values())
 write('extended-reading.csv','ID|Skill|Source|Passage words|Key|Fingerprint|Review',
       [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'English desk review'] for i,q in extended.items()])

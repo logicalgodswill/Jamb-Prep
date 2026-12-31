@@ -143,7 +143,7 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,415,1886],
+        English:[28,244,947], Mathematics:[29,415,1886],
         Physics:[45,633,2959], Chemistry:[30,345,1425]
       };
       for(const s of SUBJECTS){
@@ -152,7 +152,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1693','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1698','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -165,7 +165,7 @@ def check_bank(page):
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
       check([...reviewedSlots].every(i=>!retiredSlots.has(i)&&![4762,6073,6077].includes(i)),'ineligible reviewed slot');
-      check(readingBlocks.length===14 && readingBlocks.flat().length===85,'complete reviewed blocks');
+      check(readingBlocks.length===15 && readingBlocks.flat().length===90,'complete reviewed blocks');
       document.getElementById('extendedReading').click();
       const longSet=extendedRound();
       check(longSet.length===20 && new Set(longSet.map(q=>q.p)).size===3,'three reading texts');

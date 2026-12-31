@@ -78,3 +78,17 @@ P39-O02.2,Conduction of electricity through liquids and gases,Ammeter calibratio
 P32-O02.1,Electric cells,Primary and secondary cell design,89bd43884d8594dd63fffc2683fb3c00cd2913f4d979f4b17db397e04bc1adf6
 P31-O05.1,Capacitors,Capacitors in series combinations,8493aacde8fe03dc372dbafc2246946ba7f00e90c27c1c6bc827655d8afaf2ae
 P10-O02.4,Simple machines,Machine efficiency and energy losses,8ab4205c0da73143d5c26a62ae984242740a96b492b12026157d66f9b5fe012a
+E01-O01.1,"Comprehension passages (description, narration, exposition, argumentation)",Locate the descriptive focus,8438f43f61cabe41d99a5b1fb9961f175782a5a8751fa494fd75351c34a0a9ee
+E01-O01.2,"Comprehension passages (description, narration, exposition, argumentation)",Sequence narrative events,7f2147eda644e9ae87607204153e2fc7a584e53ec0025f4a7cb003a0d08f09db
+E01-O01.3,"Comprehension passages (description, narration, exposition, argumentation)",Extract an expository thesis,0bcee8287b317f1863fd6c9e5b31b33a8449f397f003e2d1967c665952d25007
+E01-O01.4,"Comprehension passages (description, narration, exposition, argumentation)",Recognise the persuasive claim,b5509bc6e235745f6058e5ef33cd632f66299f6fb311d4662edfac94325b195b
+E01-O02.1,Implied meaning and inference,Infer word meaning from context,4e16d4e60b5195cd4d4c3ebdceb557f54971aa0ba9bdb4d84e11a756e331852f
+E01-O02.2,Implied meaning and inference,Deduce an unstated conclusion,8e5083814a40e726a7873107f4b1cae6fbaae671ede9eec2497ba53ad5338c9b
+E01-O03.1,"Words, phrases, clauses and idioms in context",Identify a word’s function,3e53b62480b408df53cc8a50a0363358e5dbae9f516bc83abd7c2b2792252ac3
+E01-O03.2,"Words, phrases, clauses and idioms in context",Identify phrase function,e748a10793a995dbc9d66ef13484998c0aeecd008a55fea7d87e6cc4e2501195
+E01-O03.3,"Words, phrases, clauses and idioms in context",Identify clause function,512e9f7de96afa462e159b2b16ea02089ba5e444ca5b88f91f3df58dcd77c24c
+E01-O03.5,"Words, phrases, clauses and idioms in context",Interpret an idiom in context,f2eb75829502ceaced74a81b21e6580cbbf23a9342a6c598e69e963be91baab6
+E01-O04.1,"Writer’s intention, mood and attitude",Infer the writer’s intention,b16c9b6f361d21a2b5465b322b51b75c1fbcd9446c23bc308cc1845adad2ebfe
+E01-O04.2,"Writer’s intention, mood and attitude",Recognise mood through details,9d63ac4a11833da09ea178b757a6aaee0f9eda9c1179ea88f32ed64dcb1f7d86
+E01-O04.3,"Writer’s intention, mood and attitude",Infer attitude from qualification,7fa43e8be45864f7a6723b34f22c31624bbe28f4d2c10daf3e9ec509874fb855
+E01-O04.4,"Writer’s intention, mood and attitude",Separate opinion from evidence,21f9f374da899efce2c29b2b2cce54aca6aac4fbbd809d00ca6ae7c6a141dca8

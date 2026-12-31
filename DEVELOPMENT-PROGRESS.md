@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Phase 4 • E01 comprehension
+
+Started at synchronized 0547eef. A separate reviewer saw only the 198-word passage and options, independently returned B C A D B and identified premature wording in item 3. Applied the proposed stem specifying the committee as decision-maker. The published-in-bank choices are shuffled and frozen by identity and fingerprint in topic-review.csv and second-pass.csv. This is a blind model desk review, not external examiner moderation. Field-test the weaker distractors in questions 1, 3 and 5. Difficulty skews introductory to moderate.
+
+All 20 E01 skills have teaching sections including 14 new worked mini-passages with reveal checks. Global teaching 119/974 skills. All 974 assessment skills appeared across each 1,000-paper series after admitting the intact five-item block. No changes to the original three-text practice set, novel exclusion or saved slots. Local trace, identity, cache, scoring, offline navigation, backup and recovery passed. Next complete E02 and E03 and diversify spelling.
 ### Phase 4 • passage evidence reconciliation
 
 Hosted 53051423021 passed 4653673. All 13 mapped questions for the six exposure gaps are standalone. Review of the existing passage pool found four applicable questions already in the grouped draw. In the market passage the busy early scene contrasts with noon heat (5500). The sleep text separates the controlling sentence (5501) from the thesis linking restoration to adequate sleep (5522). The uniforms writer rebuts opponents before defending retention (5502). Stable ID assertions protect each link. No edits to the papers or keys.
