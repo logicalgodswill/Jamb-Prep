@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Phase 4 • Chemistry foundations and remaining singletons
+
+Hosted 53058870600 passed 83c6e6d. Added 64 guided checks to 39 teaching sections for C01–C04. The first retrieval test exposed generic graph and particle headings. Renamed both and corrected an invalid assumption that two subjects with the same heading could both rank first. The regression now requires an exact path and heading in the first result page. Density retains its first-place test. All 279 fingerprinted checks passed offline.
+
+28 additional items had independent blind decisions. Corrected oxygen molecule notation, the molten electrolyte, phase-change conditions and cassava distractors. These examples mainly test foundation and application. Chemistry has no single-question skills left. Across the bank 7,378 reviewed identities, 93 singles and 881 multi-pattern candidates. Teaching 305 skills and 168 objectives checked. Next finish C06–C14 and C18 teaching.
 ### Phase 4 • C17 organic chemistry
 
 Hosted 53058444199 passed f0f69bb. Completed 48 outstanding local teaching checks across the four organic lessons. Added a labelled cis/trans comparison, questions with reveal steps and 15 independently solved transfer problems. The reviewer confirmed all keys. Numerical cross-checks include 49 links, 36 mol ethanol after recycle, 50% more fuel by volume and 14.4 g carbon. Fixed new answer positions derive from the stem, avoiding consecutive slot cycles. No existing positions changed.

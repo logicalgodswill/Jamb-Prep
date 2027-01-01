@@ -214,3 +214,67 @@ C17-O38.1,"Carbohydrates, proteins and polymers",Natural and synthetic polymers 
 C17-O39.1,"Carbohydrates, proteins and polymers",Reconstruct a polymer repeat unit,f17fde3e22e111f05db1b00bdc2a3476138f05a5050ef3c00c7bcba2f30c7c1b
 C17-O40.1,"Carbohydrates, proteins and polymers",Choose a polymer for a job,0469b9fc001c2334c495269c7c59c86e6f31027b628c735821953fa33fa34cdb
 C17-O41.1,"Carbohydrates, proteins and polymers",Predict the heat response from cross-links,104343990366eb82b21d0cef2f9e65237acb849421b6b84dc5e689f4794d9832
+C01-O01.1,Separation of mixtures and purification,Follow a chromatogram,f80f9310aceb157b707cd347cd3c27c9810aec13238f0668524f0e0051e81567
+C01-O06.5,Separation of mixtures and purification,Follow a chromatogram,f80f9310aceb157b707cd347cd3c27c9810aec13238f0668524f0e0051e81567
+C01-O02.1,Separation of mixtures and purification,Test purity under controlled conditions,43861c5a2a491a0fc241aee1c0e98a3ad89d49e00575d30afbbef9e2cf848aed
+C01-O02.2,Separation of mixtures and purification,Test purity under controlled conditions,43861c5a2a491a0fc241aee1c0e98a3ad89d49e00575d30afbbef9e2cf848aed
+C01-O03.1,Separation of mixtures and purification,Check for new substances,bbd890d5cc285ac0efd5b0b3defea7f753c5f7c242e9b60ed3bd3939eed39a63
+C01-O04.1,Separation of mixtures and purification,Check for new substances,bbd890d5cc285ac0efd5b0b3defea7f753c5f7c242e9b60ed3bd3939eed39a63
+C01-O05.1,Separation of mixtures and purification,"Filtration, decantation and sublimation",29de9e2166266168c7c2fe4f997aa884a761e0e0cddad199b41f08233c6c6e2a
+C01-O06.1,Separation of mixtures and purification,"Filtration, decantation and sublimation",29de9e2166266168c7c2fe4f997aa884a761e0e0cddad199b41f08233c6c6e2a
+C01-O06.4,Separation of mixtures and purification,"Filtration, decantation and sublimation",29de9e2166266168c7c2fe4f997aa884a761e0e0cddad199b41f08233c6c6e2a
+C01-O06.2,Separation of mixtures and purification,Recover crystals selectively,cf06c4e077fad0f4da30ae1e9c26443ccb39e308013b8334a54f1f3631098df6
+C01-O06.6,Separation of mixtures and purification,Recover crystals selectively,cf06c4e077fad0f4da30ae1e9c26443ccb39e308013b8334a54f1f3631098df6
+C01-O06.3,Separation of mixtures and purification,Distillation and crystallisation,b88d8c7cbb9c3e96c983ffebe4edd510032daaffe003fb4184a0b93b71ef870e
+C01-O07.1,Separation of mixtures and purification,Recover three components in order,b82012abdacb611f751fad891fcfd779c3c94b8ae5e11735fe281cbd208ecda5
+C02-O01.1,Chemical combination and the mole,Count the right units,56361f26339f636fe5608ee7ca758f440b18a883bc4dccbe0d93842b2f949ade
+C02-O01.2,Chemical combination and the mole,Count the right units,56361f26339f636fe5608ee7ca758f440b18a883bc4dccbe0d93842b2f949ade
+C02-O01.3,Chemical combination and the mole,Count the right units,56361f26339f636fe5608ee7ca758f440b18a883bc4dccbe0d93842b2f949ade
+C02-O01.4,Chemical combination and the mole,Formulae and stoichiometry,ab5556ef505b7173ae1c9ea46e6c6917d93c05d5b4ef8733a572ed3f1416d1be
+C02-O02.1,Chemical combination and the mole,Read a composition graph,0c9a70ffb256b5cb252bdf4776890d0b23e38ca205b6d76680b3072dfbd1939b
+C02-O02.2,Chemical combination and the mole,Read a composition graph,0c9a70ffb256b5cb252bdf4776890d0b23e38ca205b6d76680b3072dfbd1939b
+C02-O02.4,Chemical combination and the mole,Read a composition graph,0c9a70ffb256b5cb252bdf4776890d0b23e38ca205b6d76680b3072dfbd1939b
+C02-O02.3,Chemical combination and the mole,Laws of chemical combination,2b1d59dd402da9b143e166958e7bf13662f249687131517d674e863139d371fe
+C02-O02.5,Chemical combination and the mole,Gas-volume laws and Avogadro’s hypothesis,16cb6679b17f0da15bec824fca18723438e176761faef0848c82d990a9649370
+C02-O03.1,Chemical combination and the mole,Find the limiting volume,9224d7f5310789fa8d0364d8c3b2fb5b9fbcd62866c248692fa77f0f7bcd2d7f
+C02-O04.2,Chemical combination and the mole,Find the limiting volume,9224d7f5310789fa8d0364d8c3b2fb5b9fbcd62866c248692fa77f0f7bcd2d7f
+C02-O04.1,Chemical combination and the mole,Find the limiting reagent,bd0b56e3c3ca3c9f80122998b3a0d558a80a8cda9652769dc0c5fc367b1eec5a
+C02-O04.3,Chemical combination and the mole,Find the limiting reagent,bd0b56e3c3ca3c9f80122998b3a0d558a80a8cda9652769dc0c5fc367b1eec5a
+C03-O01.1,Kinetic theory of matter and gas laws,Interpret particle motion and state changes,9933d8d7023bc4f2e1fcedf1c42892dd258bb12290ffd6942ec235960e6050ac
+C03-O03.1,Kinetic theory of matter and gas laws,Interpret particle motion and state changes,9933d8d7023bc4f2e1fcedf1c42892dd258bb12290ffd6942ec235960e6050ac
+C03-O04.1,Kinetic theory of matter and gas laws,Read pressure and volume graphs,418194bd2922979850f4c3c8480b2ea4db1c59ef9fd78007b77f9a2d9bbe403e
+C03-O04.2,Kinetic theory of matter and gas laws,"Graham’s law, diffusion and vapour density",fc3fbeb4d97b955f1b36ed9d17b92c186dc98a1a23fe285a82504c09f5f93a0f
+C03-O04.3,Kinetic theory of matter and gas laws,Relate gas masses and rates,874ba75bd9917b66eafba68fc3896ed7f025c0134e31466595e548aecd75423b
+C03-O06.2,Kinetic theory of matter and gas laws,Relate gas masses and rates,874ba75bd9917b66eafba68fc3896ed7f025c0134e31466595e548aecd75423b
+C03-O06.3,Kinetic theory of matter and gas laws,Relate gas masses and rates,874ba75bd9917b66eafba68fc3896ed7f025c0134e31466595e548aecd75423b
+C03-O06.1,Kinetic theory of matter and gas laws,Choose a gas equation,5cb793396185398dc25387efd5d36ccc7108f3e0dfc026e778f0666421302a93
+C03-O06.4,Kinetic theory of matter and gas laws,Choose a gas equation,5cb793396185398dc25387efd5d36ccc7108f3e0dfc026e778f0666421302a93
+C03-O06.5,Kinetic theory of matter and gas laws,Choose a gas equation,5cb793396185398dc25387efd5d36ccc7108f3e0dfc026e778f0666421302a93
+C04-O01.1,Atomic structure and isotopes,Recognise the particle,685b022f3c032d8287b2c74841008a169a4c8d3c5a38aa23bef9e4485fe5093d
+C04-O02.2,Atomic structure and isotopes,Match evidence to scientists,40661affe99fed6ae3b3f4059e0b895b01a3146f70a14fe1f2277cb48f720fcf
+C04-O03.1,Atomic structure and isotopes,Atomic and mass numbers,f9597b51c4a24662628fe4dcdd977ca87db4798ea8c4b874ea5d7f62229edf4e
+C04-O06.1,Atomic structure and isotopes,Atomic and mass numbers,f9597b51c4a24662628fe4dcdd977ca87db4798ea8c4b874ea5d7f62229edf4e
+C04-O03.2,Atomic structure and isotopes,Electronic configuration and ions,41141cfea8c437e849dd3908722c1ae8e7f606c0408a7722cc079a34142a6b2a
+C04-O04.1,Atomic structure and isotopes,Build the first twenty,8a5875e3768d9036fc4b597ecfcfefa640b265783b2aff23664e13adaf72614a
+C04-O04.2,Atomic structure and isotopes,Build the first twenty,8a5875e3768d9036fc4b597ecfcfefa640b265783b2aff23664e13adaf72614a
+C04-O05.1,Atomic structure and isotopes,Isotopes,5d2493ad00cf3fcca331f2acf90f7bbf183a786a461abaac73905b3782530271
+C04-O07.1,Atomic structure and isotopes,Weight the masses,3e8b869126390e61c2fc8a3e11b026c37b2ade8197aaf3e5a0ebad34e5a58604
+C04-O07.2,Atomic structure and isotopes,Weight the masses,3e8b869126390e61c2fc8a3e11b026c37b2ade8197aaf3e5a0ebad34e5a58604
+C04-O09.1,Atomic structure and isotopes,Compare s and p,a10d575b69c5c973edc485f808cf074a17ed38d03aac7c217b943578334241d5
+C04-O10.1,Periodic table and periodicity,Locate families,5ba004b4bb60530cfa2825ce36ea1783867e418f27a376b1d972af30780e5731
+C04-O11.1,Periodic table and periodicity,Locate families,5ba004b4bb60530cfa2825ce36ea1783867e418f27a376b1d972af30780e5731
+C04-O12.3,Periodic table and periodicity,Keep two comparisons distinct,a57288d632951d61885d0f7f2e72b86f5361a4731a92c41fb12d06efd1eb8d39
+C04-O13.1,Chemical bonding and shapes of molecules,Predict from outer electrons,4300832ec7f0e4bd699281e478a0f15d2be9823863c4fa1db4a23d503bdb841c
+C04-O13.2,Chemical bonding and shapes of molecules,Follow the donor pair,4a8795886d45d86929c5c8e1ae16d394af6f94ba048bb129e239f9decccb1f77
+C04-O13.3,Chemical bonding and shapes of molecules,Compare attractions,66dada109e4160591f29500b6de99613efba4ba8b52b60f5d3a8786ec63ee3e5
+C04-O14.1,Chemical bonding and shapes of molecules,Build a neutral formula,de73368bef349b66e59f595358cb2bd84443b213f03accfab1902741f8b0640e
+C04-O14.2,Chemical bonding and shapes of molecules,Check the electron ledger,13cb01723323f85065fbf7a9d9a2b02eaba859bcead1080e0348913e9ee39b9e
+C04-O16.1,Chemical bonding and shapes of molecules,Sketch the nuclei,6b05bf7242f9376245bbc0c2519067b21b679269216991109abbb923b18aec76
+C04-O16.2,Chemical bonding and shapes of molecules,Sketch the nuclei,6b05bf7242f9376245bbc0c2519067b21b679269216991109abbb923b18aec76
+C04-O17.1,Nuclear chemistry,What changes?,aa003f6790832fe1061b6f35494195a454a956341f93f7e781be6768654caca7
+C04-O18.1,Nuclear chemistry,What changes?,aa003f6790832fe1061b6f35494195a454a956341f93f7e781be6768654caca7
+C04-O19.1,Nuclear chemistry,Interpret shielding data,b267a92ec966fa59e1f44c9efd474f392dce1b3704ccc616140be18af0ccfb7d
+C04-O20.1,Nuclear chemistry,Read the decay curve,5917caa4a1ee929bb401cdec4f29ec2f956664681f349cd04f148f11a3cddd7f
+C04-O20.2,Nuclear chemistry,Read the decay curve,5917caa4a1ee929bb401cdec4f29ec2f956664681f349cd04f148f11a3cddd7f
+C04-O21.1,Nuclear chemistry,Nuclear equations,f87f70edd056a312ace4153d53dce49ac1661607ae96c3ab837b8d8deeb152bb
+C04-O21.2,Nuclear chemistry,Nuclear equations,f87f70edd056a312ace4153d53dce49ac1661607ae96c3ab837b8d8deeb152bb

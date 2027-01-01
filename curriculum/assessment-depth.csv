@@ -142,16 +142,16 @@ P18-O04.1,fusion and partial melting,15,9,inspect applications
 P18-O04.2,vaporisation,5,2,inspect applications
 P18-O04.3,multistage changes,21,2,inspect applications
 C06-O01.1,combustion and gas volumes,2,2,inspect applications
-C06-O01.2,water as solvent and coolant,1,1,single item
+C06-O01.2,water as solvent and coolant,2,2,inspect applications
 C06-O02.1,dissolved gases and aquatic life,2,2,inspect applications
-C06-O03.1,"soap lather, scum and scale",1,1,single item
+C06-O03.1,"soap lather, scum and scale",2,2,inspect applications
 C06-O04.1,temporary and permanent salts,7,7,inspect applications
 C06-O05.1,"boiling, precipitation and ion exchange",7,7,inspect applications
 C06-O06.1,town treatment sequence and potability,5,5,inspect applications
 C06-O07.1,"hydration, moisture gain and loss",3,3,inspect applications
 C06-O08.1,identify compounds and their uses,7,7,inspect applications
 C08-O01.1,recognise air pollutants and particles,2,2,inspect applications
-C08-O01.2,distinguish water and soil pollution,1,1,single item
+C08-O01.2,distinguish water and soil pollution,2,2,inspect applications
 C08-O02.1,link emissions to sources,6,6,inspect applications
 C08-O03.1,biodegradability and environmental persistence,3,3,inspect applications
 C08-O04.1,air pollution effects,10,10,inspect applications
@@ -210,7 +210,7 @@ C18-O01.1,identify industries by products and process,2,2,inspect applications
 C18-O02.1,match feedstocks to products,9,9,inspect applications
 C18-O02.2,distinguish raw materials from catalysts,4,4,inspect applications
 C18-O03.1,distinguish bulk from fine production,4,4,inspect applications
-C18-O04.1,link products to social needs,1,1,single item
+C18-O04.1,link products to social needs,2,2,inspect applications
 C18-O04.2,assess location and environmental constraints,2,2,inspect applications
 C18-O05.1,distinguish biological from conventional processes,3,3,inspect applications
 C18-O05.2,apply fermentation principles,4,4,inspect applications
@@ -244,21 +244,21 @@ P11-O02.2,stress strain and Young modulus,3,3,inspect applications
 P11-O03.1,calibrate and read spring balances,2,2,inspect applications
 P11-O04.1,stored elastic energy,20,3,inspect applications
 P11-O04.2,work per original volume,2,2,inspect applications
-C04-O01.1,identify atoms molecules and ions,1,1,single item
+C04-O01.1,identify atoms molecules and ions,2,2,inspect applications
 C04-O02.1,identify experimental contributions,4,4,inspect applications
 C04-O02.2,atomic models and their limits,2,2,inspect applications
 C04-O03.1,count nucleons and neutrons,18,5,inspect applications
 C04-O03.2,count electrons in ions,10,5,inspect applications
 C04-O04.1,fill shells and subshells,9,2,inspect applications
 C04-O04.2,apply valence configurations,10,3,inspect applications
-C04-O05.1,identify common isotopes,1,1,single item
+C04-O05.1,identify common isotopes,2,2,inspect applications
 C04-O06.1,relate isotopy to mass number,3,3,inspect applications
 C04-O07.1,weight isotope masses,13,2,inspect applications
 C04-O07.2,derive isotope abundance,2,2,inspect applications
-C04-O08.1,distinguish s and p shapes,1,1,single item
+C04-O08.1,distinguish s and p shapes,2,2,inspect applications
 C04-O09.1,orbital and subshell capacities,2,2,inspect applications
 C04-O10.1,deduce group and period,20,3,inspect applications
-C04-O10.2,order by atomic number,1,1,single item
+C04-O10.2,order by atomic number,2,2,inspect applications
 C04-O11.1,identify periodic families,14,14,inspect applications
 C04-O11.2,compare chemical properties,6,6,inspect applications
 C04-O12.1,explain atomic and ionic radii,6,6,inspect applications
@@ -299,7 +299,7 @@ C04-O15.1,relate structure to bulk properties,3,3,inspect applications
 C04-O16.1,linear molecules,4,4,inspect applications
 C04-O16.2,distinguish lone pair effects,8,7,inspect applications
 C04-O17.1,distinguish nuclear and electronic changes,2,2,inspect applications
-C04-O18.1,distinguish natural and induced activity,1,1,single item
+C04-O18.1,distinguish natural and induced activity,2,2,inspect applications
 C04-O19.1,contrast alpha beta and gamma,6,6,inspect applications
 C04-O20.1,find remaining amount,23,4,inspect applications
 C04-O20.2,infer half-life,16,2,inspect applications
@@ -361,7 +361,7 @@ C14-O02.2,compression and expansion,16,16,inspect applications
 C14-O02.3,concentration changes,2,2,inspect applications
 C14-O03.1,distinguish K from position,2,2,inspect applications
 C14-O03.2,write K expressions,4,4,inspect applications
-C14-O03.3,predict temperature effect on K,1,1,single item
+C14-O03.3,predict temperature effect on K,2,2,inspect applications
 M16-O01.1,factor and cancel near a limit,5,2,inspect applications
 M16-O01.2,rationalise a radical,2,2,inspect applications
 M16-O01.3,compare one-sided limits,2,2,inspect applications
@@ -390,7 +390,7 @@ C13-O02.2,apply an empirical doubling rule,28,2,inspect applications
 C13-O03.1,concentration and gas compression,3,3,inspect applications
 C13-O04.1,surface area at equal mass,4,4,inspect applications
 C13-O05.1,select and explain catalysts,7,7,inspect applications
-C13-O06.1,moderate rate,1,1,single item
+C13-O06.1,moderate rate,2,2,inspect applications
 C13-O07.1,interpret slopes and plateaux,2,2,inspect applications
 C13-O08.1,mean disappearance rate,12,2,inspect applications
 C13-O08.2,time to a fixed endpoint,13,2,inspect applications
@@ -418,7 +418,7 @@ P15-O04.1,recover real expansivity,2,2,inspect applications
 P15-O04.2,measure apparent expansion,1,1,single item
 P15-O05.1,explain water density anomaly,3,3,inspect applications
 C10-O01.1,electron and number changes,4,4,inspect applications
-C10-O01.2,oxygen and hydrogen changes,1,1,single item
+C10-O01.2,oxygen and hydrogen changes,2,2,inspect applications
 C10-O02.1,classify oxidation and reduction,3,3,inspect applications
 C10-O03.1,balance a redox equation,2,2,inspect applications
 C10-O04.1,deduce oxidation numbers,18,18,inspect applications
@@ -444,7 +444,7 @@ P16-O02.3,pressure law,17,4,inspect applications
 P16-O02.4,combined gas equation,13,2,inspect applications
 P16-O02.5,molar volume and ideal gas equation,6,2,inspect applications
 P16-O03.1,interpret one-mole van der Waals corrections,2,2,inspect applications
-C03-O01.1,compare particle arrangements,1,1,single item
+C03-O01.1,compare particle arrangements,2,2,inspect applications
 C03-O02.1,explain physical changes,3,3,inspect applications
 C03-O03.1,infer molecular motion,2,2,inspect applications
 C03-O04.1,deduce gas relationships,2,2,inspect applications
@@ -500,7 +500,7 @@ C02-O01.3,count specified entities,6,3,inspect applications
 C02-O01.4,composition and empirical formula,11,9,inspect applications
 C02-O02.1,constant composition,2,2,inspect applications
 C02-O02.2,multiple proportions,2,2,inspect applications
-C02-O02.3,reciprocal proportions,1,1,single item
+C02-O02.3,reciprocal proportions,2,2,inspect applications
 C02-O02.4,closed mass balance,2,2,inspect applications
 C02-O02.5,combining volumes and equal gas amounts,2,2,inspect applications
 C02-O03.1,interpret mass and volume slopes,2,2,inspect applications
@@ -530,8 +530,8 @@ P05-O07.1,escape speed and energy,3,3,inspect applications
 C12-O01.1,heat flow in physical and chemical changes,7,7,inspect applications
 C12-O01.2,calorimetry Hess and bond sums,43,15,inspect applications
 C12-O02.1,energy profiles and catalysts,2,2,inspect applications
-C12-O03.1,state changes and entropy,1,1,single item
-C12-O03.2,mixing and hydration,1,1,single item
+C12-O03.1,state changes and entropy,2,2,inspect applications
+C12-O03.2,mixing and hydration,2,2,inspect applications
 C12-O04.1,spontaneity and equilibrium,2,2,inspect applications
 C12-O05.1,balance enthalpy and entropy signs,2,2,inspect applications
 C12-O06.1,compute free energy with consistent units,17,4,inspect applications
@@ -623,23 +623,23 @@ P06-O08.1,orthogonal resolution,1,1,single item
 P06-O09.1,resultant magnitude,1,1,single item
 P06-O09.2,equilibrant direction,2,2,inspect applications
 P06-O10.1,stability and centre of gravity,7,7,inspect applications
-C09-O01.1,proton transfer and properties,1,1,single item
-C09-O02.1,natural and mineral acids,1,1,single item
-C09-O02.2,soluble and insoluble bases,1,1,single item
+C09-O01.1,proton transfer and properties,2,2,inspect applications
+C09-O02.1,natural and mineral acids,2,2,inspect applications
+C09-O02.2,soluble and insoluble bases,2,2,inspect applications
 C09-O03.1,count ionisable hydrogens,2,2,inspect applications
 C09-O04.1,indicator colours,6,3,inspect applications
 C09-O05.1,precipitation and neutralisation,2,2,inspect applications
-C09-O05.2,metal oxide carbonate and metal routes,1,1,single item
+C09-O05.2,metal oxide carbonate and metal routes,2,2,inspect applications
 C09-O06.1,normal acid basic and double salts,3,3,inspect applications
-C09-O07.1,strength and dissociation,1,1,single item
+C09-O07.1,strength and dissociation,2,2,inspect applications
 C09-O08.1,conductance at controlled concentration,2,2,inspect applications
 C09-O09.1,acid pH,11,10,inspect applications
 C09-O09.2,alkali pOH,9,6,inspect applications
-C09-O10.1,choose endpoint indicator,1,1,single item
+C09-O10.1,choose endpoint indicator,2,2,inspect applications
 C09-O11.1,read equivalence and steep interval,2,2,inspect applications
 C09-O12.1,titration stoichiometry,18,5,inspect applications
 C09-O12.2,dilution and mass concentration,16,5,inspect applications
-C09-O13.1,balance ionic hydrolysis,1,1,single item
+C09-O13.1,balance ionic hydrolysis,2,2,inspect applications
 C09-O14.1,predict salt solution pH,3,3,inspect applications
 P39-O01.1,mobile ions and non-electrolytes,1,1,single item
 P39-O02.1,electrode processes and plating,6,6,inspect applications
@@ -648,20 +648,20 @@ P39-O03.1,mass and charge,58,10,inspect applications
 P39-O03.2,equal charge and chemical equivalents,3,3,inspect applications
 P39-O04.1,gas ionisation excitation and light,3,3,inspect applications
 P39-O05.1,discharge applications,4,4,inspect applications
-C11-O01.1,identify charge carriers,1,1,single item
+C11-O01.1,identify charge carriers,2,2,inspect applications
 C11-O02.1,Faraday amount and charge,38,13,inspect applications
 C11-O03.1,inert versus active electrodes,2,2,inspect applications
 C11-O04.1,balance electrode equations,2,2,inspect applications
 C11-O05.1,predict products,9,9,inspect applications
-C11-O06.1,concentration and competing discharge,1,1,single item
+C11-O06.1,concentration and competing discharge,2,2,inspect applications
 C11-O07.1,refining and plating,2,2,inspect applications
 C11-O08.1,series and spontaneity,2,2,inspect applications
-C11-O08.2,classify cells,1,1,single item
+C11-O08.2,classify cells,2,2,inspect applications
 C11-O09.1,standard cell voltage,14,14,inspect applications
-C11-O10.1,industrial extraction,1,1,single item
+C11-O10.1,industrial extraction,2,2,inspect applications
 C11-O10.2,brine products,2,2,inspect applications
 C11-O11.1,corrosion and sacrificial protection,2,2,inspect applications
-C11-O11.2,barriers and plating,1,1,single item
+C11-O11.2,barriers and plating,2,2,inspect applications
 P33-O01.1,emf terminal voltage and lost volts,3,3,inspect applications
 P33-O02.1,Ohm law and measurements,22,5,inspect applications
 P33-O03.1,balance a metre bridge,9,3,inspect applications

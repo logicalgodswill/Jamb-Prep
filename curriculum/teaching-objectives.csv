@@ -365,44 +365,44 @@ Physics,P41-O02,P41-O02,18,distinguish between intrinsic and extrinsic semicondu
 Physics,P41-O03,P41-O03,18,distinguish between electron and hole carriers;,0,1,pending
 Physics,P41-O04,P41-O04,18,analyse diodes and transistor,0,3,pending
 Physics,P41-O05,P41-O05,18,relate diodes to rectification and transistor to amplification.,0,2,pending
-Chemistry,C01-O01,C01-O01,1,distinguish between pure and impure substances;,0,1,pending
-Chemistry,C01-O02,C01-O02,1,use boiling and melting points as criteria for purity of chemical substances;,0,2,pending
-Chemistry,C01-O03,C01-O03,1,"distinguish between elements, compounds and mixture;",0,1,pending
-Chemistry,C01-O04,C01-O04,1,differentiate between chemical and physical changes;,0,1,pending
-Chemistry,C01-O05,C01-O05,1,identify the properties of the components of a mixture;,0,1,pending
-Chemistry,C01-O06,C01-O06,1,specify the principle involved in each separation method; and,0,6,pending
-Chemistry,C01-O07,C01-O07,1,apply the basic principle of separation processes in everyday life.,0,1,pending
-Chemistry,C02-O01,C02-O01,1,"perform simple calculations involving formulae, equations/chemical composition and the mole concept;",0,4,pending
-Chemistry,C02-O02,C02-O02,1,deduce the chemical laws from given expressions/statements/data;,0,5,pending
-Chemistry,C02-O03,C02-O03,1,interpret graphical representations related to these laws; and,0,1,pending
-Chemistry,C02-O04,C02-O04,1,deduce the stoichiometry of chemical reactions.,0,3,pending
-Chemistry,C03-O01,C03-O01,1,"apply the theory to distinguish between solids, liquids and gases;",0,1,pending
+Chemistry,C01-O01,C01-O01,1,distinguish between pure and impure substances;,1,1,locally checked
+Chemistry,C01-O02,C01-O02,1,use boiling and melting points as criteria for purity of chemical substances;,2,2,locally checked
+Chemistry,C01-O03,C01-O03,1,"distinguish between elements, compounds and mixture;",1,1,locally checked
+Chemistry,C01-O04,C01-O04,1,differentiate between chemical and physical changes;,1,1,locally checked
+Chemistry,C01-O05,C01-O05,1,identify the properties of the components of a mixture;,1,1,locally checked
+Chemistry,C01-O06,C01-O06,1,specify the principle involved in each separation method; and,6,6,locally checked
+Chemistry,C01-O07,C01-O07,1,apply the basic principle of separation processes in everyday life.,1,1,locally checked
+Chemistry,C02-O01,C02-O01,1,"perform simple calculations involving formulae, equations/chemical composition and the mole concept;",4,4,locally checked
+Chemistry,C02-O02,C02-O02,1,deduce the chemical laws from given expressions/statements/data;,5,5,locally checked
+Chemistry,C02-O03,C02-O03,1,interpret graphical representations related to these laws; and,1,1,locally checked
+Chemistry,C02-O04,C02-O04,1,deduce the stoichiometry of chemical reactions.,3,3,locally checked
+Chemistry,C03-O01,C03-O01,1,"apply the theory to distinguish between solids, liquids and gases;",1,1,locally checked
 Chemistry,C03-O02,C03-O02,1,deduce reasons for change of state;,1,1,locally checked
-Chemistry,C03-O03,C03-O03,2,draw inferences based on molecular motion;,0,1,pending
-Chemistry,C03-O04,C03-O04,2,deduce gas laws from given expressions/statements;,0,3,pending
+Chemistry,C03-O03,C03-O03,2,draw inferences based on molecular motion;,1,1,locally checked
+Chemistry,C03-O04,C03-O04,2,deduce gas laws from given expressions/statements;,3,3,locally checked
 Chemistry,C03-O05,C03-O05,2,interpret graphical representations related to these laws; and,1,1,locally checked
-Chemistry,C03-O06,C03-O06,2,"perform simple calculations based on these laws, equations and relationships.",0,5,pending
-Chemistry,C04-O01,C04-O01,2,"distinguish between atoms, molecules and ions;",0,1,pending
-Chemistry,C04-O02,C04-O02,2,identify the contributions of these scientists to the development of the atomic structure;,1,2,pending
-Chemistry,C04-O03,C04-O03,2,"deduce the number of protons, neutrons and electrons from atomic and mass numbers of an atom;",0,2,pending
-Chemistry,C04-O04,C04-O04,2,apply the rules guiding the arrangement of electrons in an atom;,0,2,pending
-Chemistry,C04-O05,C04-O05,2,identify common elements exhibiting isotopy;,0,1,pending
-Chemistry,C04-O06,C04-O06,2,relate isotopy to mass number;,0,1,pending
-Chemistry,C04-O07,C04-O07,2,perform simple calculations relating to isotopy;,0,2,pending
+Chemistry,C03-O06,C03-O06,2,"perform simple calculations based on these laws, equations and relationships.",5,5,locally checked
+Chemistry,C04-O01,C04-O01,2,"distinguish between atoms, molecules and ions;",1,1,locally checked
+Chemistry,C04-O02,C04-O02,2,identify the contributions of these scientists to the development of the atomic structure;,2,2,locally checked
+Chemistry,C04-O03,C04-O03,2,"deduce the number of protons, neutrons and electrons from atomic and mass numbers of an atom;",2,2,locally checked
+Chemistry,C04-O04,C04-O04,2,apply the rules guiding the arrangement of electrons in an atom;,2,2,locally checked
+Chemistry,C04-O05,C04-O05,2,identify common elements exhibiting isotopy;,1,1,locally checked
+Chemistry,C04-O06,C04-O06,2,relate isotopy to mass number;,1,1,locally checked
+Chemistry,C04-O07,C04-O07,2,perform simple calculations relating to isotopy;,2,2,locally checked
 Chemistry,C04-O08,C04-O08,2,differentiate between the shapes of the orbitals;,1,1,locally checked
-Chemistry,C04-O09,C04-O09,2,determine the number of electrons in s and p atomic orbitals;,0,1,pending
-Chemistry,C04-O10,C04-O10,2,relate atomic number to the position of an element on the periodic table;,1,2,pending
-Chemistry,C04-O11,C04-O11,2,relate properties of groups of elements on the periodic table;,1,2,pending
-Chemistry,C04-O12,C04-O12,2,identify reasons for variation in properties across the period and down the groups;,2,3,pending
-Chemistry,C04-O13,C04-O13,2,differentiate between the different types of bonding;,0,3,pending
-Chemistry,C04-O14,C04-O14,2,deduce bond types based on electron configurations;,0,2,pending
+Chemistry,C04-O09,C04-O09,2,determine the number of electrons in s and p atomic orbitals;,1,1,locally checked
+Chemistry,C04-O10,C04-O10,2,relate atomic number to the position of an element on the periodic table;,2,2,locally checked
+Chemistry,C04-O11,C04-O11,2,relate properties of groups of elements on the periodic table;,2,2,locally checked
+Chemistry,C04-O12,C04-O12,2,identify reasons for variation in properties across the period and down the groups;,3,3,locally checked
+Chemistry,C04-O13,C04-O13,2,differentiate between the different types of bonding;,3,3,locally checked
+Chemistry,C04-O14,C04-O14,2,deduce bond types based on electron configurations;,2,2,locally checked
 Chemistry,C04-O15,C04-O15,2,relate the nature of bonding to properties of compounds;,1,1,locally checked
-Chemistry,C04-O16,C04-O16,2,differentiate between the various shapes of molecules;,0,2,pending
-Chemistry,C04-O17,C04-O17,3,distinguish between ordinary chemical reaction and nuclear reaction;,0,1,pending
-Chemistry,C04-O18,C04-O18,3,differentiate between natural and artificial radioactivity;,0,1,pending
-Chemistry,C04-O19,C04-O19,3,compare the properties of the different types of nuclear radiations;,0,1,pending
-Chemistry,C04-O20,C04-O20,3,compute simple calculations on the half-life of a radioactive material;,0,2,pending
-Chemistry,C04-O21,C04-O21,3,balance simple nuclear equation; and,0,2,pending
+Chemistry,C04-O16,C04-O16,2,differentiate between the various shapes of molecules;,2,2,locally checked
+Chemistry,C04-O17,C04-O17,3,distinguish between ordinary chemical reaction and nuclear reaction;,1,1,locally checked
+Chemistry,C04-O18,C04-O18,3,differentiate between natural and artificial radioactivity;,1,1,locally checked
+Chemistry,C04-O19,C04-O19,3,compare the properties of the different types of nuclear radiations;,1,1,locally checked
+Chemistry,C04-O20,C04-O20,3,compute simple calculations on the half-life of a radioactive material;,2,2,locally checked
+Chemistry,C04-O21,C04-O21,3,balance simple nuclear equation; and,2,2,locally checked
 Chemistry,C04-O22,C04-O22,3,identify the various applications of radioactivity.,1,1,locally checked
 Chemistry,C05-O01,C05-O01,3,deduce reason (s) for the existence of air as a mixture;,2,2,locally checked
 Chemistry,C05-O02,C05-O02,3,identify the principle involved in the separation of air components;,2,2,locally checked
