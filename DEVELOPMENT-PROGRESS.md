@@ -1,5 +1,8 @@
 # JAMB Prep development progress
 
+### Phase 4 • Chemistry teaching milestone
+
+Hosted 53059442818 passed 60abb28. Extended 65 existing sections with 103 applied checks across C06–C14 and C18. Chemistry now has local instructional evidence for all 298 skills and 216 mapped objectives. This does not certify all material at examination difficulty. Across all subjects 408/974 teaching skills and 247/594 objectives are checked. No assessment or stored identity change. Local browser retrieval of 382 fingerprinted entries plus source, cache, offline, recovery, 1,000 draws per pool and upgrades passed. Next address Physics measurement, mechanics and energy.
 ### Phase 4 • Chemistry foundations and remaining singletons
 
 Hosted 53058870600 passed 83c6e6d. Added 64 guided checks to 39 teaching sections for C01–C04. The first retrieval test exposed generic graph and particle headings. Renamed both and corrected an invalid assumption that two subjects with the same heading could both rank first. The regression now requires an exact path and heading in the first result page. Density retains its first-place test. All 279 fingerprinted checks passed offline.

@@ -408,81 +408,81 @@ Chemistry,C05-O01,C05-O01,3,deduce reason (s) for the existence of air as a mixt
 Chemistry,C05-O02,C05-O02,3,identify the principle involved in the separation of air components;,2,2,locally checked
 Chemistry,C05-O03,C05-O03,3,deduce reasons for the variation in the composition of air in the environment; and,2,2,locally checked
 Chemistry,C05-O04,C05-O04,3,specify the uses of some of the constituents of air.,2,2,locally checked
-Chemistry,C06-O01,C06-O01,3,identify the various uses of water;,0,2,pending
-Chemistry,C06-O02,C06-O02,3,identify the effects of dissolved atmospheric gases in water;,0,1,pending
-Chemistry,C06-O03,C06-O03,3,distinguish between the properties of hard and soft water;,0,1,pending
-Chemistry,C06-O04,C06-O04,3,determine the causes of hardness;,0,1,pending
-Chemistry,C06-O05,C06-O05,3,identify methods of removal of hardness;,0,1,pending
-Chemistry,C06-O06,C06-O06,3,describe the processes involved in the treatment of water for town supply;,0,1,pending
-Chemistry,C06-O07,C06-O07,3,distinguish between these phenomena; and,0,1,pending
+Chemistry,C06-O01,C06-O01,3,identify the various uses of water;,2,2,locally checked
+Chemistry,C06-O02,C06-O02,3,identify the effects of dissolved atmospheric gases in water;,1,1,locally checked
+Chemistry,C06-O03,C06-O03,3,distinguish between the properties of hard and soft water;,1,1,locally checked
+Chemistry,C06-O04,C06-O04,3,determine the causes of hardness;,1,1,locally checked
+Chemistry,C06-O05,C06-O05,3,identify methods of removal of hardness;,1,1,locally checked
+Chemistry,C06-O06,C06-O06,3,describe the processes involved in the treatment of water for town supply;,1,1,locally checked
+Chemistry,C06-O07,C06-O07,3,distinguish between these phenomena; and,1,1,locally checked
 Chemistry,C06-O08,C06-O08,3,identify the various compounds that exhibit these phenomena.,1,1,locally checked
-Chemistry,C07-O01,C07-O01,3,distinguish between the different types of solutions;,0,1,pending
-Chemistry,C07-O02,C07-O02,3,interpret solubility curves;,0,1,pending
-Chemistry,C07-O03,C07-O03,3,calculate the amount of solute that can dissolve in a given amount of solvent at a given temperature;,0,2,pending
-Chemistry,C07-O04,C07-O04,3,deduce that solubility is temperature-dependent;,0,1,pending
-Chemistry,C07-O05,C07-O05,4,relate nature of solvents to their uses;,0,1,pending
-Chemistry,C07-O06,C07-O06,4,"differentiate among true solutions, suspensions and colloids;",0,1,pending
-Chemistry,C07-O07,C07-O07,4,compare the properties of a ‘true’ solution and a ‘false’ solution; and,0,1,pending
-Chemistry,C07-O08,C07-O08,4,provide typical examples of suspensions and colloids.,0,1,pending
-Chemistry,C08-O01,C08-O01,4,identify the different types of pollution and pollutants;,0,2,pending
-Chemistry,C08-O02,C08-O02,4,specify different sources of pollutants;,0,1,pending
-Chemistry,C08-O03,C08-O03,4,classify pollutants as biodegradable and non-biodegradable;,0,1,pending
-Chemistry,C08-O04,C08-O04,4,specify the effects of pollution on the environment; and,0,2,pending
-Chemistry,C08-O05,C08-O05,4,identify measures for control of environmental pollution.,0,2,pending
-Chemistry,C09-O01,C09-O01,4,distinguish between the properties of acids and bases;,0,1,pending
-Chemistry,C09-O02,C09-O02,4,identify the different types of acids and bases;,1,2,pending
-Chemistry,C09-O03,C09-O03,4,determine the basicity of acids;,0,1,pending
-Chemistry,C09-O04,C09-O04,4,differentiate between acidity and alkalinity using acid/base indicators;,0,1,pending
-Chemistry,C09-O05,C09-O05,4,identify the various methods of preparation of salts;,0,2,pending
-Chemistry,C09-O06,C09-O06,4,classify different types of salts;,0,1,pending
-Chemistry,C09-O07,C09-O07,4,relate degree of dissociation to strength of acids and bases;,0,1,pending
-Chemistry,C09-O08,C09-O08,4,relate degree of dissociation to conductance;,0,1,pending
-Chemistry,C09-O09,C09-O09,5,perform simple calculations on pH and pOH;,0,2,pending
-Chemistry,C09-O10,C09-O10,5,identify the appropriate acid-base indicator;,0,1,pending
-Chemistry,C09-O11,C09-O11,5,interpret graphical representation of titration curves;,0,1,pending
-Chemistry,C09-O12,C09-O12,5,perform simple calculations based on the mole concept;,0,2,pending
-Chemistry,C09-O13,C09-O13,5,balance equations for the hydrolysis of salts; and,0,1,pending
-Chemistry,C09-O14,C09-O14,5,"deduce the properties (acidic, basic, neutral) of the resultant solution.",0,1,pending
-Chemistry,C10-O01,C10-O01,5,identify the various forms of expressing oxidation and reduction;,0,2,pending
-Chemistry,C10-O02,C10-O02,5,classify chemical reactions in terms of oxidation or reduction;,0,1,pending
-Chemistry,C10-O03,C10-O03,5,balance redox reaction equations;,0,1,pending
-Chemistry,C10-O04,C10-O04,5,deduce the oxidation number of chemical species;,0,1,pending
-Chemistry,C10-O05,C10-O05,5,compute the number of electron transfer in redox reactions;,0,1,pending
-Chemistry,C10-O06,C10-O06,5,identify the name of redox species in a reaction,0,1,pending
-Chemistry,C10-O07,C10-O07,5,distinguish between oxidizing and reducing agents in redox reactions;,0,1,pending
-Chemistry,C10-O08,C10-O08,5,apply oxidation number in naming inorganic compounds; and,0,1,pending
-Chemistry,C10-O09,C10-O09,5,relate reagents to their oxidizing and reducing abilities.,0,1,pending
-Chemistry,C11-O01,C11-O01,5,distinguish between electrolytes and non- electrolytes;,0,1,pending
-Chemistry,C11-O02,C11-O02,5,perform calculations based on faraday as mole of electrons;,0,1,pending
-Chemistry,C11-O03,C11-O03,5,identify suitable electrodes for different electrolytes;,0,1,pending
-Chemistry,C11-O04,C11-O04,5,specify the chemical reactions at the electrodes;,0,1,pending
-Chemistry,C11-O05,C11-O05,5,determine the products at the electrodes;,0,1,pending
-Chemistry,C11-O06,C11-O06,5,identify the factors that affect the products of electrolysis;,0,1,pending
-Chemistry,C11-O07,C11-O07,6,specify the different areas of application of electrolysis;,0,1,pending
-Chemistry,C11-O08,C11-O08,6,identify the various electrochemical cells;,0,2,pending
-Chemistry,C11-O09,C11-O09,6,calculate electrode potentials using half- cell reaction equations;,0,1,pending
-Chemistry,C11-O10,C11-O10,6,determine the different areas of application of electrolytic processes; and,0,2,pending
-Chemistry,C11-O11,C11-O11,6,identify methods used in protecting metals.,0,2,pending
-Chemistry,C12-O01,C12-O01,6,determine the types of heat changes (∆H) in physical and chemical processes;,0,2,pending
-Chemistry,C12-O02,C12-O02,6,interpret graphical representations of heat changes;,0,1,pending
-Chemistry,C12-O03,C12-O03,6,relate the physical state of a substance to the degree of orderliness;,0,2,pending
-Chemistry,C12-O04,C12-O04,6,determine the conditions for spontaneity of a reaction;,0,1,pending
-Chemistry,C12-O05,C12-O05,6,"relate ∆H0, ∆S0 and ∆G0 as the driving forces for chemical reactions; and",0,1,pending
-Chemistry,C12-O06,C12-O06,6,solve simple problems based on the relationships ∆Gѳ = ∆H0 - T∆S0,0,1,pending
-Chemistry,C13-O01,C13-O01,6,identify the factors that affect the rates of a chemical reaction;,0,1,pending
-Chemistry,C13-O02,C13-O02,6,determine the effects of temperature on the rate of reactions;,1,2,pending
-Chemistry,C13-O03,C13-O03,7,examine the effect of concentration/pressure on the rate of a chemical reaction;,0,1,pending
-Chemistry,C13-O04,C13-O04,7,describe how the rate of a chemical reaction is affected by surface area;,0,1,pending
-Chemistry,C13-O05,C13-O05,7,determine the types of catalysts suitable for different reactions and their effects;,0,1,pending
-Chemistry,C13-O06,C13-O06,7,determine ways of moderating these effects in chemical reactions;,0,1,pending
-Chemistry,C13-O07,C13-O07,7,interpret reaction rate curves;,0,1,pending
-Chemistry,C13-O08,C13-O08,7,solve simple problems on the rate of reactions;,0,2,pending
-Chemistry,C13-O09,C13-O09,7,relate the rate of reaction to the kinetic theory of matter.,0,1,pending
-Chemistry,C13-O10,C13-O10,7,examine the significance of activation energy to chemical reactions; and,0,1,pending
-Chemistry,C13-O11,C13-O11,7,deduce the value of activation energy (Ea) from reaction rate curves.,0,2,pending
-Chemistry,C14-O01,C14-O01,7,identify the factors that affect the position of equilibrium of a chemical reaction;,0,2,pending
-Chemistry,C14-O02,C14-O02,7,predict the effects of each factor on the position of equilibrium; and,0,3,pending
-Chemistry,C14-O03,C14-O03,7,determine the effects of these factors on equilibrium constant.,0,3,pending
+Chemistry,C07-O01,C07-O01,3,distinguish between the different types of solutions;,1,1,locally checked
+Chemistry,C07-O02,C07-O02,3,interpret solubility curves;,1,1,locally checked
+Chemistry,C07-O03,C07-O03,3,calculate the amount of solute that can dissolve in a given amount of solvent at a given temperature;,2,2,locally checked
+Chemistry,C07-O04,C07-O04,3,deduce that solubility is temperature-dependent;,1,1,locally checked
+Chemistry,C07-O05,C07-O05,4,relate nature of solvents to their uses;,1,1,locally checked
+Chemistry,C07-O06,C07-O06,4,"differentiate among true solutions, suspensions and colloids;",1,1,locally checked
+Chemistry,C07-O07,C07-O07,4,compare the properties of a ‘true’ solution and a ‘false’ solution; and,1,1,locally checked
+Chemistry,C07-O08,C07-O08,4,provide typical examples of suspensions and colloids.,1,1,locally checked
+Chemistry,C08-O01,C08-O01,4,identify the different types of pollution and pollutants;,2,2,locally checked
+Chemistry,C08-O02,C08-O02,4,specify different sources of pollutants;,1,1,locally checked
+Chemistry,C08-O03,C08-O03,4,classify pollutants as biodegradable and non-biodegradable;,1,1,locally checked
+Chemistry,C08-O04,C08-O04,4,specify the effects of pollution on the environment; and,2,2,locally checked
+Chemistry,C08-O05,C08-O05,4,identify measures for control of environmental pollution.,2,2,locally checked
+Chemistry,C09-O01,C09-O01,4,distinguish between the properties of acids and bases;,1,1,locally checked
+Chemistry,C09-O02,C09-O02,4,identify the different types of acids and bases;,2,2,locally checked
+Chemistry,C09-O03,C09-O03,4,determine the basicity of acids;,1,1,locally checked
+Chemistry,C09-O04,C09-O04,4,differentiate between acidity and alkalinity using acid/base indicators;,1,1,locally checked
+Chemistry,C09-O05,C09-O05,4,identify the various methods of preparation of salts;,2,2,locally checked
+Chemistry,C09-O06,C09-O06,4,classify different types of salts;,1,1,locally checked
+Chemistry,C09-O07,C09-O07,4,relate degree of dissociation to strength of acids and bases;,1,1,locally checked
+Chemistry,C09-O08,C09-O08,4,relate degree of dissociation to conductance;,1,1,locally checked
+Chemistry,C09-O09,C09-O09,5,perform simple calculations on pH and pOH;,2,2,locally checked
+Chemistry,C09-O10,C09-O10,5,identify the appropriate acid-base indicator;,1,1,locally checked
+Chemistry,C09-O11,C09-O11,5,interpret graphical representation of titration curves;,1,1,locally checked
+Chemistry,C09-O12,C09-O12,5,perform simple calculations based on the mole concept;,2,2,locally checked
+Chemistry,C09-O13,C09-O13,5,balance equations for the hydrolysis of salts; and,1,1,locally checked
+Chemistry,C09-O14,C09-O14,5,"deduce the properties (acidic, basic, neutral) of the resultant solution.",1,1,locally checked
+Chemistry,C10-O01,C10-O01,5,identify the various forms of expressing oxidation and reduction;,2,2,locally checked
+Chemistry,C10-O02,C10-O02,5,classify chemical reactions in terms of oxidation or reduction;,1,1,locally checked
+Chemistry,C10-O03,C10-O03,5,balance redox reaction equations;,1,1,locally checked
+Chemistry,C10-O04,C10-O04,5,deduce the oxidation number of chemical species;,1,1,locally checked
+Chemistry,C10-O05,C10-O05,5,compute the number of electron transfer in redox reactions;,1,1,locally checked
+Chemistry,C10-O06,C10-O06,5,identify the name of redox species in a reaction,1,1,locally checked
+Chemistry,C10-O07,C10-O07,5,distinguish between oxidizing and reducing agents in redox reactions;,1,1,locally checked
+Chemistry,C10-O08,C10-O08,5,apply oxidation number in naming inorganic compounds; and,1,1,locally checked
+Chemistry,C10-O09,C10-O09,5,relate reagents to their oxidizing and reducing abilities.,1,1,locally checked
+Chemistry,C11-O01,C11-O01,5,distinguish between electrolytes and non- electrolytes;,1,1,locally checked
+Chemistry,C11-O02,C11-O02,5,perform calculations based on faraday as mole of electrons;,1,1,locally checked
+Chemistry,C11-O03,C11-O03,5,identify suitable electrodes for different electrolytes;,1,1,locally checked
+Chemistry,C11-O04,C11-O04,5,specify the chemical reactions at the electrodes;,1,1,locally checked
+Chemistry,C11-O05,C11-O05,5,determine the products at the electrodes;,1,1,locally checked
+Chemistry,C11-O06,C11-O06,5,identify the factors that affect the products of electrolysis;,1,1,locally checked
+Chemistry,C11-O07,C11-O07,6,specify the different areas of application of electrolysis;,1,1,locally checked
+Chemistry,C11-O08,C11-O08,6,identify the various electrochemical cells;,2,2,locally checked
+Chemistry,C11-O09,C11-O09,6,calculate electrode potentials using half- cell reaction equations;,1,1,locally checked
+Chemistry,C11-O10,C11-O10,6,determine the different areas of application of electrolytic processes; and,2,2,locally checked
+Chemistry,C11-O11,C11-O11,6,identify methods used in protecting metals.,2,2,locally checked
+Chemistry,C12-O01,C12-O01,6,determine the types of heat changes (∆H) in physical and chemical processes;,2,2,locally checked
+Chemistry,C12-O02,C12-O02,6,interpret graphical representations of heat changes;,1,1,locally checked
+Chemistry,C12-O03,C12-O03,6,relate the physical state of a substance to the degree of orderliness;,2,2,locally checked
+Chemistry,C12-O04,C12-O04,6,determine the conditions for spontaneity of a reaction;,1,1,locally checked
+Chemistry,C12-O05,C12-O05,6,"relate ∆H0, ∆S0 and ∆G0 as the driving forces for chemical reactions; and",1,1,locally checked
+Chemistry,C12-O06,C12-O06,6,solve simple problems based on the relationships ∆Gѳ = ∆H0 - T∆S0,1,1,locally checked
+Chemistry,C13-O01,C13-O01,6,identify the factors that affect the rates of a chemical reaction;,1,1,locally checked
+Chemistry,C13-O02,C13-O02,6,determine the effects of temperature on the rate of reactions;,2,2,locally checked
+Chemistry,C13-O03,C13-O03,7,examine the effect of concentration/pressure on the rate of a chemical reaction;,1,1,locally checked
+Chemistry,C13-O04,C13-O04,7,describe how the rate of a chemical reaction is affected by surface area;,1,1,locally checked
+Chemistry,C13-O05,C13-O05,7,determine the types of catalysts suitable for different reactions and their effects;,1,1,locally checked
+Chemistry,C13-O06,C13-O06,7,determine ways of moderating these effects in chemical reactions;,1,1,locally checked
+Chemistry,C13-O07,C13-O07,7,interpret reaction rate curves;,1,1,locally checked
+Chemistry,C13-O08,C13-O08,7,solve simple problems on the rate of reactions;,2,2,locally checked
+Chemistry,C13-O09,C13-O09,7,relate the rate of reaction to the kinetic theory of matter.,1,1,locally checked
+Chemistry,C13-O10,C13-O10,7,examine the significance of activation energy to chemical reactions; and,1,1,locally checked
+Chemistry,C13-O11,C13-O11,7,deduce the value of activation energy (Ea) from reaction rate curves.,2,2,locally checked
+Chemistry,C14-O01,C14-O01,7,identify the factors that affect the position of equilibrium of a chemical reaction;,2,2,locally checked
+Chemistry,C14-O02,C14-O02,7,predict the effects of each factor on the position of equilibrium; and,3,3,locally checked
+Chemistry,C14-O03,C14-O03,7,determine the effects of these factors on equilibrium constant.,3,3,locally checked
 Chemistry,C15-O01,C15-O01,7,predict reagents for the laboratory and industrial preparation of these gases and their compounds;,2,2,locally checked
 Chemistry,C15-O02,C15-O02,7,identify the properties of the gases and their compounds;,1,1,locally checked
 Chemistry,C15-O03,C15-O03,7,compare the properties of these gases and their compounds;,1,1,locally checked
@@ -576,11 +576,11 @@ Chemistry,C17-O38,C17-O38,12,distinguish between natural and synthetic polymers;
 Chemistry,C17-O39,C17-O39,12,differentiate between addition and condensation polymerization processes;,1,1,locally checked
 Chemistry,C17-O40,C17-O40,12,classify natural and commercial polymers and their uses; and,1,1,locally checked
 Chemistry,C17-O41,C17-O41,12,distinguish between thermoplastics and thermosetting plastics.,1,1,locally checked
-Chemistry,C18-O01,C18-O01,12,classify chemical industries interms of products;,0,1,pending
-Chemistry,C18-O02,C18-O02,12,identify raw materials for each industry;,0,2,pending
-Chemistry,C18-O03,C18-O03,12,distinguish between fine and heavy chemicals;,0,1,pending
-Chemistry,C18-O04,C18-O04,12,enumerate the relevance of each of these industries; and,0,2,pending
-Chemistry,C18-O05,C18-O05,12,relate industrial processes to biotechnology.,0,2,pending
+Chemistry,C18-O01,C18-O01,12,classify chemical industries interms of products;,1,1,locally checked
+Chemistry,C18-O02,C18-O02,12,identify raw materials for each industry;,2,2,locally checked
+Chemistry,C18-O03,C18-O03,12,distinguish between fine and heavy chemicals;,1,1,locally checked
+Chemistry,C18-O04,C18-O04,12,enumerate the relevance of each of these industries; and,2,2,locally checked
+Chemistry,C18-O05,C18-O05,12,relate industrial processes to biotechnology.,2,2,locally checked
 English,E01-O01,E01-O01,1,identify main points/topic sentences in passages;,7,7,locally checked
 English,E01-O02,E01-O02,1,determine implied meanings;,4,4,locally checked
 English,E01-O03,E01-O03,1,"identify the grammatical functions of words, phrases, clauses and figurative /idiomatic expressions; and",5,5,locally checked
