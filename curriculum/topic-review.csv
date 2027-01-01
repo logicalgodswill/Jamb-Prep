@@ -6895,3 +6895,39 @@ q12dxubi-17pwhrs,Chemistry,Energy changes,C12-O03.2,desk,The sign depends on the
 qygq5cj-1iz9dvv,Chemistry,Rates of chemical reaction,C13-O06.1,desk,Lower storage temperature and reduce available oxygen,3587ab40c6b289fdaacc6b191eaf23fa8d79f1c8a64a55e7caedc56b656c4d81,foundation
 q1dbdwfj-eiyzbn,Chemistry,Chemical equilibria,C14-O03.3,desk,The forward reaction is exothermic because heating favours the reverse direction.,c7d6e30c55ce4180eccb7226989235b56a4468ac48f72e3a863eb454329ffd26,application
 q18a4jr0-1k6ed1i,Chemistry,Chemistry and industry,C18-O04.1,desk,A plant extracting and drying cassava starch,7e66692935f4d972d71cb9bb6a9d76ba64fab1392da9c37f63cd7b6725ec2b32,foundation
+q13fbzxp-1afern7,Physics,Measurements and units,P01-O02.1,desk,14.4 cm by subtracting the starting reading with the eye normal to the scale,aa7aaef093ac45bdb04b7a9111fc354154b8621a66d1a3b48eaa5e1ed58e9bcf,foundation
+q14qm0rj-1c3lman,Physics,Measurements and units,P01-O03.2,desk,1125 mm²,e6776bd6722465b6931e970c87e3235af8725151c5ba9ebddeeb4635bff82e6b,foundation
+qcq00bv-h0xpol,Physics,Measurements and units,P01-O06.1,desk,0.30 s,afd1677878d1bb0313a862efea333988a0b08334ca87b3f1c0330a7f26987680,foundation
+q1k3ai8g-lps9pc,Physics,Measurements and units,P01-O08.1,desk,Thermodynamic temperature and kelvin,1a9c572bb46de2080bf28381433fb9e30e9e84d7be267708732028d25e5de335,foundation
+qj83ucj-19e01r1,Physics,Measurements and units,P01-O12.1,desk,m s⁻³,eae7b9f22838669b3145903fab09e66b935550db7cc15a52ec40eae7fde289f6,application
+qfss9ea-15z6tc2,Physics,Measurements and units,P01-O14.2,desk,6.8 cm²,a727abe3b59bd4e8e75fe904f695b40733e2d04a4b9c9484249c5154bbba300a,foundation
+qd7r8ap-120j9k3,Physics,Measurements and units,P02-O01.1,desk,"Trace the bends with fine non-stretch thread, straighten it and apply the scale.",737ca128e2df97d9ede211f8ad5270079427748a579f35c15ef0a4e6f90552bf,foundation
+q1favtsz-134wrxh,Physics,Measurements and units,P02-O02.1,desk,0.120 mm,00e56bb9cf9c18424e3e6433623f47b9471cccfe2479eec38103cae3444a8064,application
+qrq4yw2-auwpqo,Physics,Measurements and units,P02-O03.1,desk,2√2/(3π),67a08e9ea2866cd8913009550d20e798ea5349c07f2ee4c7cb4535b1c6a6be28,application
+q7xj4m7-3vf565,Physics,Measurements and units,P02-O04.1,desk,145°,c5a5cdd7afef82d54763522ecdd942fce115f6da077606d2dd945724556ae039,foundation
+q28mbhg-oy4l5q,Physics,Measurements and units,P02-O05.1,desk,"(5, −5) km",fcc22f35ce571891059ab9616a379a7f84f6908748b6997a916d454b234dddc9,foundation
+q3g1ahk-lqhaka,Physics,Scalars and vectors,P03-O01.1,desk,Whether they pull in opposite or identical directions,bd17da07c28685518546040fe024b381b4a792584862068166f919597d5aa83f,foundation
+q15f7pmm-1g6s0hy,Physics,Scalars and vectors,P03-O06.2,desk,−6 m/s and 10 m/s,43c1c75b8204dc0dcaebb6aa2374e5b483f1008f3f7f8759d3b62f604cf7ee5f,application
+qsyk9wu-1dznti6,Physics,Motion,P04-O01.1,desk,Rotation about the axle combined with translation of the axle,e04cc1da6eff4cb8a9b69c40b8a562dafa5613ee9cef3e355bcd65747cbce981,foundation
+qpu1t1p-p8ysj1,Physics,Motion,P04-O16.1,desk,No resultant force is needed to maintain constant velocity.,0aaa3d30cd0565252687b1acb8c3f15f5940a45f7ae459dbee370315dfe8bcfa,foundation
+qpfw1cm-4gh63g,Physics,Motion,P04-O23.1,desk,The panel vibrates at 90 Hz even though the drive is off resonance.,5c3f12560b9c6bcf223eb54cb793c8fc72fafcd7f98513a5206a23fbd166307f,foundation
+qdvcd5b-qhdk6l,Physics,Gravitational field,P05-O01.1,desk,The forces are equal in magnitude and the probe has 10⁶ times the acceleration.,9c41cd023010692cfd958a9f884d9153bb9ca8782c17888ec7001dac56bbb36b,application
+q1cf7378-1qgxwue,Physics,Gravitational field,P05-O02.2,desk,"The scale and mass share nearly the same gravitational acceleration, so the spring need not support the mass.",4f364748b0488e01b3d4414ef75a0f4b88992444b51cb75732af93dab14f911b,foundation
+q3zynqb-1yn2zaj,Physics,Gravitational field,P05-O05.1,desk,At the equator,ca79f231a9a5f1e009b4e3a2ed5ee3024a064ab62ea856a2b500a0e4088b1084,application
+q1yyocb2-rss6rm,Physics,Equilibrium of forces,P06-O03.2,desk,1/√3,544d2026a5ef8bffc388db75642417a3c4bde9d345fe53243e36273a2ad7caad,application
+qhq9ufa-10vr35u,Physics,Equilibrium of forces,P06-O07.2,desk,100√3 N,a55f7626d4dc1edda484e51803a8c53bb5770dda1c76f79b21c7f13ff29ac42c,application
+q10wert9-6durhh,Physics,Equilibrium of forces,P06-O08.1,desk,30 N,3694228a123fb7e562d922690197dbbfafcc051d17bd2f33333704c2a3203e0f,foundation
+qdwq26i-14eakwm,Physics,Equilibrium of forces,P06-O09.1,desk,13 N,797591b51b605b919be1611f22a41d44d9877a2dfddcdcc62e52cf61f37dee76,application
+qmtquox-1av9w2j,Physics,"Work, energy and power",P07-O01.1,desk,The gravitational energy store increases by 24 kJ at an average rate of 600 W.,3a4b2dfae5417663858524f10a48cb8d912d6d7816280056b523a03767689784,foundation
+qa7avab-3n5iwx,Physics,"Work, energy and power",P07-O02.1,desk,Their kinetic energies are equal but the higher ball has greater gravitational potential energy.,b0ba27923c014040d5969d7d87fe64fce750321ff42fdd7924161c9acbe6009c,foundation
+qna1vqg-74p1sw,Physics,"Work, energy and power",P08-O01.1,desk,"The biomass can be replenished on a human timescale, although its combustion still emits pollutants.",cda5849aeaeec426e9b641e724d86e5aff72fa63f61e8a599480b469025010bc,foundation
+q40jwyd-s8hv87,Physics,"Work, energy and power",P08-O03.1,desk,Generation is diversified and storage shifts some solar energy to hours without sunshine.,ac699422145eaf7148b8f975a383c91288139f814e5957d93b6edb278c8a6391,foundation
+q1bj907f-1as1oc1,Physics,"Work, energy and power",P08-O04.1,desk,Expected outage hours during mill operation,faec7e90dcb2700cb71b7a920c703ac698a354f33941456946d9af6e415a7538,foundation
+q1uwujsb-12drtr,Physics,"Work, energy and power",P08-O05.1,desk,The gases emit infrared radiation in multiple directions and initially reduce energy escaping to space.,df8b7fad8c9c9bfb9ee70398d1cdf92316c0f46858fa795fe565fd2291813e42,application
+qynjiuu-120pwle,Physics,"Work, energy and power",P08-O06.1,desk,Restricted gas exchange and toxicity to aquatic organisms,29c360df954aef582877611b8652c5f0aa12431e34d47f06750e9c5721e0fea4,foundation
+q1o2wvwt-ntsi1j,Physics,"Work, energy and power",P08-O07.1,desk,"Seasonal wind records matched to demand, with noise and wildlife surveys",ad6d959f22db9a200ca30d934e559f11098ab827414ec30393586a1d7076a2b6,foundation
+qzxwyiy-1lkheye,Physics,"Work, energy and power",P08-O08.1,desk,4/5,ed33e7efe16f8f9d9a03adae07eb61398fef5ce4bf73de8c737378c663d41cc1,application
+q14mwt52-1ll2nsa,Physics,"Work, energy and power",P08-O09.1,desk,An earth connection to the case and a correctly rated protective device in the live conductor,164589b9d27b90083833c3af6a2ad701d2cd8304eddaced9b8be7584f6ed8af4,foundation
+q1vjl93w-15k8f64,Physics,"Work, energy and power",P08-O10.2,desk,The first supplies heat and the second electrical energy.,15943cbf07ec6a6f39c236b5e2ce87b22a85cd65dd7b236ed52b11ae066bc75e,foundation
+q1pfzcil-1pb4hod,Physics,Friction,P09-O01.1,desk,It rises from 4 N to 9 N.,6edb25a2dde6eb243e21ad3de906ae6aec09876d69f7684a1cba110b0bac57dd,foundation
+q51795k-1tew4bq,Physics,Friction,P09-O05.1,desk,The sphere moves faster in warm oil because the same terminal drag is reached at higher speed.,f9e32d8c9e12cdb7d08b838bc4cb9e08d3df19ff8dead4d5f1489c6a1990087f,application

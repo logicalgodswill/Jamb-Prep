@@ -65,96 +65,96 @@ Mathematics,M20-O02,M20-O02,5,"use Ogive to find the median, quartiles and perce
 Mathematics,M21-O01,M21-O01,5,"calculate the range, mean deviation, variance and standard deviation of ungrouped and grouped data.",1,9,pending
 Mathematics,M22-O01,M22-O01,5,solve simple problems involving permutation and combination.,1,5,pending
 Mathematics,M23-O01,M23-O01,5,solve simple problems in probability (including addition and multiplication).,2,6,pending
-Physics,P01-O01,P01-O01,1,"identify the units of length, area and volume;",0,1,pending
-Physics,P01-O02,P01-O02,1,use different measuring instruments;,0,1,pending
-Physics,P01-O03,P01-O03,1,"determine the lengths, surface areas and volume of regular and irregular bodies;",0,2,pending
-Physics,P01-O04,P01-O04,1,identify the unit of mass;,0,1,pending
-Physics,P01-O05,P01-O05,1,"use simple beam balance, e.g Buchart’s balance and chemical balance;",0,1,pending
-Physics,P01-O06,P01-O06,1,identify the unit of time;,0,1,pending
+Physics,P01-O01,P01-O01,1,"identify the units of length, area and volume;",1,1,locally checked
+Physics,P01-O02,P01-O02,1,use different measuring instruments;,1,1,locally checked
+Physics,P01-O03,P01-O03,1,"determine the lengths, surface areas and volume of regular and irregular bodies;",2,2,locally checked
+Physics,P01-O04,P01-O04,1,identify the unit of mass;,1,1,locally checked
+Physics,P01-O05,P01-O05,1,"use simple beam balance, e.g Buchart’s balance and chemical balance;",1,1,locally checked
+Physics,P01-O06,P01-O06,1,identify the unit of time;,1,1,locally checked
 Physics,P01-O07,P01-O07,1,use different time-measuring devices;,1,1,locally checked
-Physics,P01-O08,P01-O08,1,relate the fundamental physical quantities to their units;,0,1,pending
-Physics,P01-O09,P01-O09,2,deduce the units of derived physical quantities;,0,1,pending
-Physics,P01-O10,P01-O10,2,determine the dimensions of physical quantities;,0,1,pending
-Physics,P01-O11,P01-O11,2,use the dimensions to determine the units of physical quantities;,0,1,pending
-Physics,P01-O12,P01-O12,2,test the homogeneity of an equation;,0,1,pending
-Physics,P01-O13,P01-O13,2,determine the accuracy of measuring instruments;,0,1,pending
-Physics,P01-O14,P01-O14,2,estimate simple errors;,0,2,pending
+Physics,P01-O08,P01-O08,1,relate the fundamental physical quantities to their units;,1,1,locally checked
+Physics,P01-O09,P01-O09,2,deduce the units of derived physical quantities;,1,1,locally checked
+Physics,P01-O10,P01-O10,2,determine the dimensions of physical quantities;,1,1,locally checked
+Physics,P01-O11,P01-O11,2,use the dimensions to determine the units of physical quantities;,1,1,locally checked
+Physics,P01-O12,P01-O12,2,test the homogeneity of an equation;,1,1,locally checked
+Physics,P01-O13,P01-O13,2,determine the accuracy of measuring instruments;,1,1,locally checked
+Physics,P01-O14,P01-O14,2,estimate simple errors;,2,2,locally checked
 Physics,P01-O15,P01-O15,2,express measurements in standard form.,1,1,locally checked
-Physics,P02-O01,P02-O01,2,"use strings, meter ruler and engineering calipers, vernier calipers and micrometer, screw guage;",0,1,pending
-Physics,P02-O02,P02-O02,2,note the degree of accuracy;,0,1,pending
-Physics,P02-O03,P02-O03,2,identify distance travel in a specified direction;,0,1,pending
-Physics,P02-O04,P02-O04,2,use compass and protractor to locate points/directions;,0,1,pending
-Physics,P02-O05,P02-O05,2,use Cartesians systems to locate positions in x-y plane;,0,1,pending
-Physics,P02-O06,P02-O06,2,plot graph and draw inference from the graph.,0,1,pending
-Physics,P03-O01,P03-O01,2,distinguish between scalar and vector quantities;,0,1,pending
+Physics,P02-O01,P02-O01,2,"use strings, meter ruler and engineering calipers, vernier calipers and micrometer, screw guage;",1,1,locally checked
+Physics,P02-O02,P02-O02,2,note the degree of accuracy;,1,1,locally checked
+Physics,P02-O03,P02-O03,2,identify distance travel in a specified direction;,1,1,locally checked
+Physics,P02-O04,P02-O04,2,use compass and protractor to locate points/directions;,1,1,locally checked
+Physics,P02-O05,P02-O05,2,use Cartesians systems to locate positions in x-y plane;,1,1,locally checked
+Physics,P02-O06,P02-O06,2,plot graph and draw inference from the graph.,1,1,locally checked
+Physics,P03-O01,P03-O01,2,distinguish between scalar and vector quantities;,1,1,locally checked
 Physics,P03-O02,P03-O02,2,give examples of scalar and vector quantities;,1,1,locally checked
-Physics,P03-O03,P03-O03,2,determine the resultant of two or more vectors;,0,4,pending
-Physics,P03-O04,P03-O04,3,determine relative velocity;,1,2,pending
-Physics,P03-O05,P03-O05,3,resolve vectors into two perpendicular components;,0,2,pending
-Physics,P03-O06,P03-O06,3,use graphical methods to solve vector problems.,0,2,pending
-Physics,P04-O01,P04-O01,3,identify different types of motion;,0,1,pending
-Physics,P04-O02,P04-O02,3,solve numerical problem on collinear motion;,0,1,pending
-Physics,P04-O03,P04-O03,3,identify force as cause of motion;,0,1,pending
-Physics,P04-O04,P04-O04,3,identify push and pull as forms of force;,0,1,pending
-Physics,P04-O05,P04-O05,3,"identify electric and magnetic attractions, gravitational pull as forms of field forces;",0,1,pending
-Physics,P04-O06,P04-O06,3,"differentiate between speed, velocity and acceleration;",0,1,pending
-Physics,P04-O07,P04-O07,3,deduce equations of uniformly accelerated motion;,0,1,pending
-Physics,P04-O08,P04-O08,3,solve problems of motion under gravity;,0,1,pending
-Physics,P04-O09,P04-O09,3,interpret distance-time graph and velocity-time graph;,0,2,pending
-Physics,P04-O10,P04-O10,3,compute instantaneous velocity and acceleration;,0,1,pending
-Physics,P04-O11,P04-O11,3,"establish expressions for the range, maximum height and time of flight of projectiles, rockets, missiles",0,1,pending
-Physics,P04-O12,P04-O12,3,solve problems involving projectile motion;,0,2,pending
-Physics,P04-O13,P04-O13,3,solve numerical problems involving impulse and momentum;,0,1,pending
-Physics,P04-O14,P04-O14,3,interpretation of area under force – time graph;,0,1,pending
-Physics,P04-O15,P04-O15,3,interpret Newton’s laws of motion;,0,1,pending
-Physics,P04-O16,P04-O16,3,"compare inertia, mass and force;",0,1,pending
-Physics,P04-O17,P04-O17,3,deduce the relationship between mass and acceleration;,0,1,pending
-Physics,P04-O18,P04-O18,4,interpret the law of conservation of linear momentum and application;,0,1,pending
-Physics,P04-O19,P04-O19,4,"establish expression for angular velocity, angular acceleration and centripetal force;",0,2,pending
-Physics,P04-O20,P04-O20,4,solve numerical problems involving motion in a circle;,0,1,pending
-Physics,P04-O21,P04-O21,4,establish the relationship between period and frequency;,0,2,pending
-Physics,P04-O22,P04-O22,4,analyse the energy changes occurring during S.H.M;,0,1,pending
-Physics,P04-O23,P04-O23,4,identify different types of forced vibration;,0,1,pending
-Physics,P04-O24,P04-O24,4,enumerate applications of resonance.,0,1,pending
+Physics,P03-O03,P03-O03,2,determine the resultant of two or more vectors;,4,4,locally checked
+Physics,P03-O04,P03-O04,3,determine relative velocity;,2,2,locally checked
+Physics,P03-O05,P03-O05,3,resolve vectors into two perpendicular components;,2,2,locally checked
+Physics,P03-O06,P03-O06,3,use graphical methods to solve vector problems.,2,2,locally checked
+Physics,P04-O01,P04-O01,3,identify different types of motion;,1,1,locally checked
+Physics,P04-O02,P04-O02,3,solve numerical problem on collinear motion;,1,1,locally checked
+Physics,P04-O03,P04-O03,3,identify force as cause of motion;,1,1,locally checked
+Physics,P04-O04,P04-O04,3,identify push and pull as forms of force;,1,1,locally checked
+Physics,P04-O05,P04-O05,3,"identify electric and magnetic attractions, gravitational pull as forms of field forces;",1,1,locally checked
+Physics,P04-O06,P04-O06,3,"differentiate between speed, velocity and acceleration;",1,1,locally checked
+Physics,P04-O07,P04-O07,3,deduce equations of uniformly accelerated motion;,1,1,locally checked
+Physics,P04-O08,P04-O08,3,solve problems of motion under gravity;,1,1,locally checked
+Physics,P04-O09,P04-O09,3,interpret distance-time graph and velocity-time graph;,2,2,locally checked
+Physics,P04-O10,P04-O10,3,compute instantaneous velocity and acceleration;,1,1,locally checked
+Physics,P04-O11,P04-O11,3,"establish expressions for the range, maximum height and time of flight of projectiles, rockets, missiles",1,1,locally checked
+Physics,P04-O12,P04-O12,3,solve problems involving projectile motion;,2,2,locally checked
+Physics,P04-O13,P04-O13,3,solve numerical problems involving impulse and momentum;,1,1,locally checked
+Physics,P04-O14,P04-O14,3,interpretation of area under force – time graph;,1,1,locally checked
+Physics,P04-O15,P04-O15,3,interpret Newton’s laws of motion;,1,1,locally checked
+Physics,P04-O16,P04-O16,3,"compare inertia, mass and force;",1,1,locally checked
+Physics,P04-O17,P04-O17,3,deduce the relationship between mass and acceleration;,1,1,locally checked
+Physics,P04-O18,P04-O18,4,interpret the law of conservation of linear momentum and application;,1,1,locally checked
+Physics,P04-O19,P04-O19,4,"establish expression for angular velocity, angular acceleration and centripetal force;",2,2,locally checked
+Physics,P04-O20,P04-O20,4,solve numerical problems involving motion in a circle;,1,1,locally checked
+Physics,P04-O21,P04-O21,4,establish the relationship between period and frequency;,2,2,locally checked
+Physics,P04-O22,P04-O22,4,analyse the energy changes occurring during S.H.M;,1,1,locally checked
+Physics,P04-O23,P04-O23,4,identify different types of forced vibration;,1,1,locally checked
+Physics,P04-O24,P04-O24,4,enumerate applications of resonance.,1,1,locally checked
 Physics,P05-O01,P05-O01,4,identify the expression for gravitational force between two bodies;,1,1,locally checked
-Physics,P05-O02,P05-O02,4,apply Newton’s law of universal gravitation;,0,2,pending
-Physics,P05-O03,P05-O03,4,give examples of conservative and non- conservative fields;,0,1,pending
-Physics,P05-O04,P05-O04,4,deduce the expression for gravitational field potentials;,0,1,pending
-Physics,P05-O05,P05-O05,4,identify the causes of variation of g on the earth’s surface;,0,1,pending
-Physics,P05-O06,P05-O06,4,differentiate between mass and weight;,0,1,pending
-Physics,P05-O07,P05-O07,4,determine escape velocity.,0,1,pending
-Physics,P06-O01,P06-O01,5,apply the conditions for the equilibrium of coplanar forces to solve problems;,0,1,pending
-Physics,P06-O02,P06-O02,5,use triangle and polygon laws of forces to solve equilibrium problems;,0,1,pending
-Physics,P06-O03,P06-O03,5,use Lami’s theorem to solve problems;,0,2,pending
-Physics,P06-O04,P06-O04,5,analyse the principle of moment of a force;,0,1,pending
-Physics,P06-O05,P06-O05,5,determine moment of a force and couple;,0,2,pending
-Physics,P06-O06,P06-O06,5,describe some applications of moment of a force and couple;,0,1,pending
-Physics,P06-O07,P06-O07,5,apply the conditions for the equilibrium of rigid bodies to solve problems;,0,2,pending
-Physics,P06-O08,P06-O08,5,resolve forces into two perpendicular directions;,0,1,pending
-Physics,P06-O09,P06-O09,5,determine the resultant and equilibrant of forces;,0,2,pending
-Physics,P06-O10,P06-O10,5,"differentiate between stable, unstable and neutral equilibra.",0,1,pending
-Physics,P07-O01,P07-O01,5,"differentiate between work, energy and power;",0,1,pending
-Physics,P07-O02,P07-O02,5,"compare different forms of energy, giving examples;",0,1,pending
-Physics,P07-O03,P07-O03,5,apply the principle of conservation of energy;,0,1,pending
-Physics,P07-O04,P07-O04,5,examine the transformation between different forms of energy;,0,1,pending
-Physics,P07-O05,P07-O05,5,interpret the area under the force –distance curve.,0,1,pending
-Physics,P07-O06,P07-O06,5,"solve numerical problems in work, energy and power.",0,4,pending
-Physics,P08-O01,P08-O01,5,itemize the sources of energy;,0,1,pending
-Physics,P08-O02,P08-O02,5,"distinguish between renewable and non- renewable energy, examples should be given;",0,1,pending
-Physics,P08-O03,P08-O03,5,identify methods of energy transition;,0,1,pending
-Physics,P08-O04,P08-O04,6,explain the importance of energy in the development of the society;,0,1,pending
-Physics,P08-O05,P08-O05,6,analyze the effect of energy use to the environment;,0,1,pending
-Physics,P08-O06,P08-O06,6,identify the impact of energy on the environment;,0,1,pending
+Physics,P05-O02,P05-O02,4,apply Newton’s law of universal gravitation;,2,2,locally checked
+Physics,P05-O03,P05-O03,4,give examples of conservative and non- conservative fields;,1,1,locally checked
+Physics,P05-O04,P05-O04,4,deduce the expression for gravitational field potentials;,1,1,locally checked
+Physics,P05-O05,P05-O05,4,identify the causes of variation of g on the earth’s surface;,1,1,locally checked
+Physics,P05-O06,P05-O06,4,differentiate between mass and weight;,1,1,locally checked
+Physics,P05-O07,P05-O07,4,determine escape velocity.,1,1,locally checked
+Physics,P06-O01,P06-O01,5,apply the conditions for the equilibrium of coplanar forces to solve problems;,1,1,locally checked
+Physics,P06-O02,P06-O02,5,use triangle and polygon laws of forces to solve equilibrium problems;,1,1,locally checked
+Physics,P06-O03,P06-O03,5,use Lami’s theorem to solve problems;,2,2,locally checked
+Physics,P06-O04,P06-O04,5,analyse the principle of moment of a force;,1,1,locally checked
+Physics,P06-O05,P06-O05,5,determine moment of a force and couple;,2,2,locally checked
+Physics,P06-O06,P06-O06,5,describe some applications of moment of a force and couple;,1,1,locally checked
+Physics,P06-O07,P06-O07,5,apply the conditions for the equilibrium of rigid bodies to solve problems;,2,2,locally checked
+Physics,P06-O08,P06-O08,5,resolve forces into two perpendicular directions;,1,1,locally checked
+Physics,P06-O09,P06-O09,5,determine the resultant and equilibrant of forces;,2,2,locally checked
+Physics,P06-O10,P06-O10,5,"differentiate between stable, unstable and neutral equilibra.",1,1,locally checked
+Physics,P07-O01,P07-O01,5,"differentiate between work, energy and power;",1,1,locally checked
+Physics,P07-O02,P07-O02,5,"compare different forms of energy, giving examples;",1,1,locally checked
+Physics,P07-O03,P07-O03,5,apply the principle of conservation of energy;,1,1,locally checked
+Physics,P07-O04,P07-O04,5,examine the transformation between different forms of energy;,1,1,locally checked
+Physics,P07-O05,P07-O05,5,interpret the area under the force –distance curve.,1,1,locally checked
+Physics,P07-O06,P07-O06,5,"solve numerical problems in work, energy and power.",4,4,locally checked
+Physics,P08-O01,P08-O01,5,itemize the sources of energy;,1,1,locally checked
+Physics,P08-O02,P08-O02,5,"distinguish between renewable and non- renewable energy, examples should be given;",1,1,locally checked
+Physics,P08-O03,P08-O03,5,identify methods of energy transition;,1,1,locally checked
+Physics,P08-O04,P08-O04,6,explain the importance of energy in the development of the society;,1,1,locally checked
+Physics,P08-O05,P08-O05,6,analyze the effect of energy use to the environment;,1,1,locally checked
+Physics,P08-O06,P08-O06,6,identify the impact of energy on the environment;,1,1,locally checked
 Physics,P08-O07,P08-O07,6,identify energy sources that are friendly or hazardous to the environment;,1,1,locally checked
 Physics,P08-O08,P08-O08,6,identify energy uses in their immediate environment;,1,1,locally checked
-Physics,P08-O09,P08-O09,6,suggests ways of safe energy use,0,1,pending
-Physics,P08-O10,P08-O10,6,state different forms of energy conversion.,0,2,pending
-Physics,P09-O01,P09-O01,6,differentiate between static and dynamic friction;,0,1,pending
-Physics,P09-O02,P09-O02,6,determine the coefficient of limiting friction;,1,2,pending
-Physics,P09-O03,P09-O03,6,compare the advantages and disadvantages of friction;,0,1,pending
-Physics,P09-O04,P09-O04,6,suggest ways by which friction can be reduced;,0,1,pending
-Physics,P09-O05,P09-O05,6,analyse factors that affect viscosity and terminal velocity;,0,2,pending
-Physics,P09-O06,P09-O06,6,apply Stoke’s law.,0,1,pending
+Physics,P08-O09,P08-O09,6,suggests ways of safe energy use,1,1,locally checked
+Physics,P08-O10,P08-O10,6,state different forms of energy conversion.,2,2,locally checked
+Physics,P09-O01,P09-O01,6,differentiate between static and dynamic friction;,1,1,locally checked
+Physics,P09-O02,P09-O02,6,determine the coefficient of limiting friction;,2,2,locally checked
+Physics,P09-O03,P09-O03,6,compare the advantages and disadvantages of friction;,1,1,locally checked
+Physics,P09-O04,P09-O04,6,suggest ways by which friction can be reduced;,1,1,locally checked
+Physics,P09-O05,P09-O05,6,analyse factors that affect viscosity and terminal velocity;,2,2,locally checked
+Physics,P09-O06,P09-O06,6,apply Stoke’s law.,1,1,locally checked
 Physics,P10-O01,P10-O01,6,identify different types of simple machines;,0,1,pending
 Physics,P10-O02,P10-O02,6,solve problems involving simple machines.,1,5,pending
 Physics,P11-O01,P11-O01,7,interpret force-extension curves;,0,2,pending
@@ -264,7 +264,7 @@ Physics,P29-O01,P29-O01,13,identify primary colours and obtain secondary colours
 Physics,P29-O02,P29-O02,13,understand the formation of rainbow;,0,2,pending
 Physics,P29-O03,P29-O03,13,deduce why objects have colours;,0,1,pending
 Physics,P29-O04,P05-O01,13,relate the expression for gravitational force between two bodies;,1,1,locally checked
-Physics,P29-O05,P05-O02,13,apply Newton’s law of universal gravitation;,0,2,pending
+Physics,P29-O05,P05-O02,13,apply Newton’s law of universal gravitation;,2,2,locally checked
 Physics,P29-O06,P29-O06,13,analyse colours using colour filters;,0,1,pending
 Physics,P29-O07,P29-O07,13,"analyse the electromagnetic spectrum in relation to their wavelengths, sources, detection and uses.",0,2,pending
 Physics,P30-O01,P30-O01,13,identify charges;,0,2,pending

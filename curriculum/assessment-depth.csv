@@ -229,12 +229,12 @@ M10-O02.1,two by two determinant,15,3,inspect applications
 M10-O02.2,three by three determinant,13,3,inspect applications
 M10-O02.3,use the singularity condition,13,3,inspect applications
 M10-O03.1,compute and verify a two by two inverse,6,3,inspect applications
-P09-O01.1,distinguish actual static friction and sliding friction,1,1,single item
+P09-O01.1,distinguish actual static friction and sliding friction,2,2,inspect applications
 P09-O02.1,normal reaction and limiting friction,61,9,inspect applications
 P09-O02.2,angle of repose,4,2,inspect applications
 P09-O03.1,beneficial grip and wear,2,2,inspect applications
 P09-O04.1,reduce unwanted friction,3,3,inspect applications
-P09-O05.1,temperature and viscosity,1,1,single item
+P09-O05.1,temperature and viscosity,2,2,inspect applications
 P09-O05.2,interpret terminal motion,2,2,inspect applications
 P09-O06.1,Stokes drag and scaling,2,2,inspect applications
 P11-O01.1,proportional and elastic limits,2,2,inspect applications
@@ -278,7 +278,7 @@ M04-O04.1,find exclusive regions,9,2,inspect applications
 M04-O04.2,recover overlaps and outside counts,14,6,inspect applications
 M04-O04.3,compute three-set totals,5,5,inspect applications
 M04-O04.4,remove overlapping regions,3,3,inspect applications
-P03-O01.1,explain why direction matters,1,1,single item
+P03-O01.1,explain why direction matters,2,2,inspect applications
 P03-O02.1,classify physical examples,8,8,inspect applications
 P03-O03.1,combine collinear vectors,11,2,inspect applications
 P03-O03.2,combine perpendicular vectors,8,2,inspect applications
@@ -289,7 +289,7 @@ P03-O04.2,compose river and boat velocities,7,3,inspect applications
 P03-O05.1,horizontal projection,15,2,inspect applications
 P03-O05.2,vertical projection,2,2,inspect applications
 P03-O06.1,measure a scaled resultant,2,2,inspect applications
-P03-O06.2,read projections graphically,1,1,single item
+P03-O06.2,read projections graphically,2,2,inspect applications
 C04-O13.1,distinguish ionic metallic and shared bonding,14,14,inspect applications
 C04-O13.2,identify donor and acceptor,5,5,inspect applications
 C04-O13.3,classify intermolecular attractions,2,2,inspect applications
@@ -466,7 +466,7 @@ M03-O05.1,extract square factors,7,2,inspect applications
 M03-O05.2,rationalise denominators,12,5,inspect applications
 M03-O06.1,collect like radicals,3,3,inspect applications
 M03-O06.2,multiply surds and conjugates,8,4,inspect applications
-P04-O01.1,classify motion,1,1,single item
+P04-O01.1,classify motion,2,2,inspect applications
 P04-O02.1,relative velocity on a line,2,2,inspect applications
 P04-O03.1,net force and acceleration,2,2,inspect applications
 P04-O04.1,contact pushes and pulls,2,2,inspect applications
@@ -483,7 +483,7 @@ P04-O12.2,launch from height,2,2,inspect applications
 P04-O13.1,impulse and momentum vectors,13,3,inspect applications
 P04-O14.1,force graph area,2,2,inspect applications
 P04-O15.1,Newton laws and interacting bodies,2,2,inspect applications
-P04-O16.1,inertia versus applied force,1,1,single item
+P04-O16.1,inertia versus applied force,2,2,inspect applications
 P04-O17.1,fixed force mass dependence,2,2,inspect applications
 P04-O18.1,isolated collisions,7,2,inspect applications
 P04-O19.1,angular speed and acceleration,2,2,inspect applications
@@ -492,7 +492,7 @@ P04-O20.1,circular dynamics,7,2,inspect applications
 P04-O21.1,period and frequency,7,3,inspect applications
 P04-O21.2,SHM velocity and acceleration,2,2,inspect applications
 P04-O22.1,SHM energy transfer,2,2,inspect applications
-P04-O23.1,forced vibration mechanisms,1,1,single item
+P04-O23.1,forced vibration mechanisms,2,2,inspect applications
 P04-O24.1,resonance and applications,2,2,inspect applications
 C02-O01.1,carbon scale and formula mass,12,12,inspect applications
 C02-O01.2,convert mass and amount,26,23,inspect applications
@@ -519,12 +519,12 @@ M05-O05.1,linear and quadratic intersections,8,3,inspect applications
 M05-O05.2,eliminate a variable in linear pairs,8,2,inspect applications
 M05-O06.1,classify turning points,4,4,inspect applications
 M05-O06.2,interpret a graph in context,2,2,inspect applications
-P05-O01.1,identify universal attraction,1,1,single item
+P05-O01.1,identify universal attraction,2,2,inspect applications
 P05-O02.1,scale forces and field strength,16,6,inspect applications
-P05-O02.2,orbit and apparent weight,1,1,single item
+P05-O02.2,orbit and apparent weight,2,2,inspect applications
 P05-O03.1,distinguish path dependence,2,2,inspect applications
 P05-O04.1,potential from work per unit mass,2,2,inspect applications
-P05-O05.1,latitude and effective gravity,1,1,single item
+P05-O05.1,latitude and effective gravity,2,2,inspect applications
 P05-O06.1,mass versus weight,50,4,inspect applications
 P05-O07.1,escape speed and energy,3,3,inspect applications
 C12-O01.1,heat flow in physical and chemical changes,7,7,inspect applications
@@ -558,8 +558,8 @@ M15-O05.2,sine rule,2,2,inspect applications
 M15-O05.3,cosine rule,13,3,inspect applications
 M15-O06.1,sine period and amplitude,2,2,inspect applications
 M15-O06.2,cosine graph readings,2,2,inspect applications
-P07-O01.1,distinguish transfer store and rate,1,1,single item
-P07-O02.1,compare energy forms,1,1,single item
+P07-O01.1,distinguish transfer store and rate,2,2,inspect applications
+P07-O02.1,compare energy forms,2,2,inspect applications
 P07-O03.1,conserve mechanical and total energy,6,3,inspect applications
 P07-O04.1,analyse transfers,2,2,inspect applications
 P07-O05.1,force component versus position area,2,2,inspect applications
@@ -567,17 +567,17 @@ P07-O06.1,work by a force,11,3,inspect applications
 P07-O06.2,kinetic and potential energy,19,3,inspect applications
 P07-O06.3,power and elapsed time,24,4,inspect applications
 P07-O06.4,efficiency,7,2,inspect applications
-P08-O01.1,energy sources,1,1,single item
+P08-O01.1,energy sources,2,2,inspect applications
 P08-O02.1,renewability,2,2,inspect applications
-P08-O03.1,transition and diversification,1,1,single item
-P08-O04.1,development impacts,1,1,single item
-P08-O05.1,greenhouse mechanism,1,1,single item
-P08-O06.1,spillage impacts,1,1,single item
-P08-O07.1,compare sites and hazards,1,1,single item
-P08-O08.1,local uses,1,1,single item
-P08-O09.1,safe supply,1,1,single item
+P08-O03.1,transition and diversification,2,2,inspect applications
+P08-O04.1,development impacts,2,2,inspect applications
+P08-O05.1,greenhouse mechanism,2,2,inspect applications
+P08-O06.1,spillage impacts,2,2,inspect applications
+P08-O07.1,compare sites and hazards,2,2,inspect applications
+P08-O08.1,local uses,2,2,inspect applications
+P08-O09.1,safe supply,2,2,inspect applications
 P08-O10.1,hydropower conversion,2,2,inspect applications
-P08-O10.2,solar devices,1,1,single item
+P08-O10.2,solar devices,2,2,inspect applications
 C07-O01.1,saturation and supersaturation,4,4,inspect applications
 C07-O02.1,interpret cooling and curve intersections,14,2,inspect applications
 C07-O03.1,scale by solvent mass,14,3,inspect applications
@@ -612,15 +612,15 @@ M12-O04.2,distance along a parallel,2,2,inspect applications
 P06-O01.1,coplanar force balance,3,3,inspect applications
 P06-O02.1,closed triangle and polygon,3,3,inspect applications
 P06-O03.1,Lami theorem conditions,2,2,inspect applications
-P06-O03.2,calculate tension ratios,1,1,single item
+P06-O03.2,calculate tension ratios,2,2,inspect applications
 P06-O04.1,moment balance,14,2,inspect applications
 P06-O05.1,perpendicular arm,16,2,inspect applications
 P06-O05.2,couple magnitude,13,3,inspect applications
 P06-O06.1,turning applications,2,2,inspect applications
 P06-O07.1,balance a rigid beam,17,4,inspect applications
-P06-O07.2,nonparallel support forces,1,1,single item
-P06-O08.1,orthogonal resolution,1,1,single item
-P06-O09.1,resultant magnitude,1,1,single item
+P06-O07.2,nonparallel support forces,2,2,inspect applications
+P06-O08.1,orthogonal resolution,2,2,inspect applications
+P06-O09.1,resultant magnitude,2,2,inspect applications
 P06-O09.2,equilibrant direction,2,2,inspect applications
 P06-O10.1,stability and centre of gravity,7,7,inspect applications
 C09-O01.1,proton transfer and properties,2,2,inspect applications
@@ -889,27 +889,27 @@ C15-O24.1,coal rank,2,2,inspect applications
 C15-O25.1,coal uses,2,2,inspect applications
 C15-O26.1,wood and coal products,2,2,inspect applications
 P01-O01.1,linear and powered units,12,4,inspect applications
-P01-O02.1,select and read a scale,1,1,single item
+P01-O02.1,select and read a scale,2,2,inspect applications
 P01-O03.1,displacement volume,2,2,inspect applications
-P01-O03.2,geometry and grid estimates,1,1,single item
+P01-O03.2,geometry and grid estimates,2,2,inspect applications
 P01-O04.1,mass conversion,7,2,inspect applications
 P01-O05.1,balance and tare,2,2,inspect applications
-P01-O06.1,time units,1,1,single item
+P01-O06.1,time units,2,2,inspect applications
 P01-O07.1,period timing,2,2,inspect applications
-P01-O08.1,base SI pairs,1,1,single item
+P01-O08.1,base SI pairs,2,2,inspect applications
 P01-O09.1,derived units,13,3,inspect applications
 P01-O10.1,dimensional exponents,11,11,inspect applications
 P01-O11.1,dimension to unit,6,6,inspect applications
-P01-O12.1,homogeneity,1,1,single item
+P01-O12.1,homogeneity,2,2,inspect applications
 P01-O13.1,zero error and resolution,2,2,inspect applications
 P01-O14.1,percentage uncertainty,15,2,inspect applications
-P01-O14.2,significant figures,1,1,single item
+P01-O14.2,significant figures,2,2,inspect applications
 P01-O15.1,scientific notation,2,2,inspect applications
-P02-O01.1,curves and calipers,1,1,single item
-P02-O02.1,micrometer correction,1,1,single item
-P02-O03.1,distance versus displacement,1,1,single item
-P02-O04.1,bearing and direction,1,1,single item
-P02-O05.1,coordinates and frame,1,1,single item
+P02-O01.1,curves and calipers,2,2,inspect applications
+P02-O02.1,micrometer correction,2,2,inspect applications
+P02-O03.1,distance versus displacement,2,2,inspect applications
+P02-O04.1,bearing and direction,2,2,inspect applications
+P02-O05.1,coordinates and frame,2,2,inspect applications
 P02-O06.1,graph gradients,3,3,inspect applications
 P10-O01.1,identify simple machines and lever classes,2,2,inspect applications
 P10-O02.1,mechanical advantage,12,2,inspect applications

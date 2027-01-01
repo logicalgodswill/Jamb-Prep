@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Phase 4 • Physics P01–P09
+
+Hosted 53059790957 passed 037ea5c. Added 105 worked retrieval checks across measurement, mechanics, gravitation, energy and friction. A duplicated moment heading was disambiguated. Of 36 blind-reviewed questions, the significant-figures example initially offered 6.80 and 6.8. Different precision but equal value broke the integrity rule. Replaced the first distractor with 6.72 from premature rounding and rechecked. All local tests passed including offline, saved exams, interrupted upgrades and both 1,000-paper series.
+
+Teaching 513/974 and 332/594. 7,414 reviewed identities, 7,316 reviewed slots. 57 singletons remain. Next thermal and wave physics.
 ### Phase 4 • Chemistry teaching milestone
 
 Hosted 53059442818 passed 60abb28. Extended 65 existing sections with 103 applied checks across C06–C14 and C18. Chemistry now has local instructional evidence for all 298 skills and 216 mapped objectives. This does not certify all material at examination difficulty. Across all subjects 408/974 teaching skills and 247/594 objectives are checked. No assessment or stored identity change. Local browser retrieval of 382 fingerprinted entries plus source, cache, offline, recovery, 1,000 draws per pool and upgrades passed. Next address Physics measurement, mechanics and energy.

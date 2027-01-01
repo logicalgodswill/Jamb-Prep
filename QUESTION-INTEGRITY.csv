@@ -8637,6 +8637,7 @@ Physics,Equilibrium of forces,local evidence,physics desk review,lesson,q24ehbs-
 Physics,Equilibrium of forces,local evidence,physics desk review,lesson,q2z574d-pujlux,"Three forces of 6 N, 8 N and 10 N keep a particle in equilibrium. The angle opposite the 10 N force in the force triangle is ___."
 Physics,Equilibrium of forces,local evidence,physics desk review,lesson,qrorg93-srmz7t,The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,lesson,qz3izp0-bjtzei,Two perpendicular forces of 3 N and 4 N act at a point. Their resultant is ___.
+Physics,Equilibrium of forces,local evidence,physics desk review,practice,q10wert9-6durhh,A 50 N force acts 37° east of north. Take sin 37° = 0.6 and cos 37° = 0.8. What westward force removes only its eastward component?
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q135u7f7-1qk9jth,Three coplanar forces keep a particle in equilibrium. Their vector sum is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q13lcbb-q6t7p,The equilibrium of a cone balanced on its apex is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q15qota7-1vhc4kh,"A uniform beam is in equilibrium under three vertical forces. If 40 N acts upward and 15 N downward, the other downward force is ___."
@@ -8650,11 +8651,14 @@ Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1hfwv
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1i49vvm-wt71cw,Lami’s theorem applies to ___ coplanar forces in equilibrium.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1mharow-1sg3aoq,A body is in equilibrium under four coplanar forces. The correct force-polygon representation is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1n2m60g-1r6x6po,Two equal and opposite parallel forces of 12 N act 0.25 m apart. The moment of the couple is ___.
+Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1yyocb2-rss6rm,"Two strings hold a point load in equilibrium. String A rises 30° above the horizontal to the left, B rises 60° to the right. What is Tₐ/Tᵦ?"
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1yzshuv-tqi7q9,"In Lami’s theorem, each force is divided by the sine of the angle ___."
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q24ehbs-1b8yoa0,A cone standing on its point is in ___ equilibrium.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q2z574d-pujlux,"Three forces of 6 N, 8 N and 10 N keep a particle in equilibrium. The angle opposite the 10 N force in the force triangle is ___."
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,qcj8a7a-1a41mdi,A uniform metre rule is pivoted at the 50 cm mark. A 30 N weight hangs at the 20 cm mark. At which mark must a 20 N weight hang to balance the rule?
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,qdcaz6e-404zg0,The equilibrium of a ball in a bowl is ___.
+Physics,Equilibrium of forces,local evidence,physics desk review,practice,qdwq26i-14eakwm,"Forces of 12 N east, 7 N west and 12 N south act at a point. What is the magnitude of the equilibrant?"
+Physics,Equilibrium of forces,local evidence,physics desk review,practice,qhq9ufa-10vr35u,A light sign is held at a junction by a horizontal tether and an inclined cable rising 30° above the horizontal. The sign pulls down with 100 N. What is the horizontal tether tension?
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,qrorg93-srmz7t,The perpendicular distance from a pivot to the line of action of a 20 N force is 0.5 m. Its moment magnitude is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,qvn8rbv-1m6ie8h,The equilibrium of a pencil standing on its point is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,qz3izp0-bjtzei,Two perpendicular forces of 3 N and 4 N act at a point. Their resultant is ___.
@@ -8990,8 +8994,10 @@ Physics,Friction,local evidence,physics desk review,practice,q104wsi5-1wbernd,Th
 Physics,Friction,local evidence,physics desk review,practice,q16drut4-1r9trg8,Friction between surfaces can be reduced by ___.
 Physics,Friction,local evidence,physics desk review,practice,q1d6natn-1i4hrnr,Why should a cyclist lubricate the chain but keep oil off the braking surfaces?
 Physics,Friction,local evidence,physics desk review,practice,q1hfa53k-9r2i9g,Which of the following increases friction?
+Physics,Friction,local evidence,physics desk review,practice,q1pfzcil-1pb4hod,A horizontal push rises gradually from 4 N to 9 N while a block remains at rest. The limiting friction is 12 N and there are no other horizontal forces. What happens to the friction magnitude?
 Physics,Friction,local evidence,physics desk review,practice,q1rao8ct-atzw5l,Friction is reduced by ___.
 Physics,Friction,local evidence,physics desk review,practice,q1xuq5zd-zj407b,Which of the following reduces friction?
+Physics,Friction,local evidence,physics desk review,practice,q51795k-1tew4bq,"Identical small spheres settle at terminal speed in the same oil at two temperatures. The oil is less viscous when warm. Assuming Stokes flow and negligible density changes, what should be observed?"
 Physics,Friction,review,repeated numerical template x17,practice,q1366zis-cthm5m,A force of 35 N acts horizontally and just moves a 14 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
 Physics,Friction,review,repeated numerical template x17,practice,q14hkics-1fqtkq,A force of 44 N acts horizontally and just moves a 11 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
 Physics,Friction,review,repeated numerical template x17,practice,q15rnfq0-vq7uy,A force of 16 N acts horizontally and just moves a 8 kg block on a horizontal surface. Find the coefficient of limiting friction. (g = 10 m/s²)
@@ -9285,13 +9291,16 @@ Physics,Gravitational field,local evidence,physics desk review,practice,q13fzz68
 Physics,Gravitational field,local evidence,physics desk review,practice,q14ie1h7-1ev35al,An object weighs 60 N where g=10 m/s². Its mass is ___.
 Physics,Gravitational field,local evidence,physics desk review,practice,q18s61l5-11n32e9,The gravitational potential at distance r from a mass M is ___.
 Physics,Gravitational field,local evidence,physics desk review,practice,q191olyj-4zi9l,A gravitational field is conservative because the work done by gravity between two points ___.
+Physics,Gravitational field,local evidence,physics desk review,practice,q1cf7378-1qgxwue,"A spring scale and a small mass attached to it travel together freely inside a coasting satellite in circular orbit. After transients die away, why does the scale show approximately zero when neither is constrained by the cabin?"
 Physics,Gravitational field,local evidence,physics desk review,practice,q1hj5vba-qzudma,Two spherical masses M and m have centres r apart and do not overlap. For spherically symmetric bodies the gravitational attraction is
 Physics,Gravitational field,local evidence,physics desk review,practice,q1joytbd-te4q5f,Which process dissipates more mechanical energy on a longer route between the same endpoints at fixed speed?
 Physics,Gravitational field,local evidence,physics desk review,practice,q1ugus9k-xc4aso,The escape velocity of a planet depends on ___.
 Physics,Gravitational field,local evidence,physics desk review,practice,q1vcd1p8-1lznn6a,Why does an astronaut feel weightless in a circular parking orbit?
+Physics,Gravitational field,local evidence,physics desk review,practice,q3zynqb-1yn2zaj,Suppose a spherical planet stops rotating without changing its mass or radius. Where would the increase in apparent weight of a stationary object be greatest?
 Physics,Gravitational field,local evidence,physics desk review,practice,q7y7w1j-gfuuub,"With potential zero at infinity, what work per kilogram must an external agent supply to move slowly from R to 2R outside a spherical planet?"
 Physics,Gravitational field,local evidence,physics desk review,practice,qajyz3r-13m3xbz,A planet has the same mass as Earth but twice Earth's radius. Its surface gravitational field strength is ___.
 Physics,Gravitational field,local evidence,physics desk review,practice,qcygggb-kvgwsj,Why is effective gravity generally smaller at the equator than at the poles?
+Physics,Gravitational field,local evidence,physics desk review,practice,qdvcd5b-qhdk6l,"A small probe attracts a massive planet. If the planet’s mass is 10⁶ times the probe’s mass, how do their mutual gravitational forces and accelerations compare in isolation?"
 Physics,Gravitational field,local evidence,physics desk review,practice,qe6uyfe-1rmelh2,The escape velocity from a planet depends on ___.
 Physics,Gravitational field,local evidence,physics desk review,practice,qe7bapw-152z47w,"At a height equal to Earth's radius above its surface, gravitational field strength is ___."
 Physics,Gravitational field,local evidence,physics desk review,practice,qjdfs4p-3xkpdn,"A planet has 4 times the mass and 2 times the radius of the Earth. The acceleration due to gravity on it, in terms of g on Earth, is ___."
@@ -10149,11 +10158,22 @@ Physics,Measurements and units,local evidence,physics desk review,lesson,q1nuth4
 Physics,Measurements and units,local evidence,physics desk review,lesson,q1p4df9s-1ljh2y4,A position-time graph is a straight line rising uniformly with time. Its gradient represents ___.
 Physics,Measurements and units,local evidence,physics desk review,lesson,q1w3xa7i-14gteas,"Which proposed relation is dimensionally possible for distance s, initial speed u, acceleration a and time t?"
 Physics,Measurements and units,local evidence,physics desk review,lesson,qzlkvw4-lcrjdc,The dimensions of force are ___.
+Physics,Measurements and units,local evidence,physics desk review,practice,q13fbzxp-1afern7,A ruler has a damaged zero. One end of a rod is aligned with 2.3 cm and the other with 16.7 cm. Which reported result and procedure are valid?
+Physics,Measurements and units,local evidence,physics desk review,practice,q14qm0rj-1c3lman,A leaf covers 36 complete squares on a grid of side 5 mm and 18 partial squares estimated half full on average. Which is the best area estimate?
+Physics,Measurements and units,local evidence,physics desk review,practice,q1favtsz-134wrxh,A micrometer reads 0.04 mm with its jaws closed. A stack of 20 identical sheets reads 2.44 mm under the same contact force. What is one sheet’s thickness?
 Physics,Measurements and units,local evidence,physics desk review,practice,q1gqnrku-1da5see,Which pair consists of a base physical quantity and its SI base unit?
+Physics,Measurements and units,local evidence,physics desk review,practice,q1k3ai8g-lps9pc,"Which pair gives the SI base quantity and its base unit, rather than a derived quantity or a non-base unit?"
 Physics,Measurements and units,local evidence,physics desk review,practice,q1nuth4b-a6pvfv,A map shows a winding footpath. Which measurement best estimates its length along the bends?
 Physics,Measurements and units,local evidence,physics desk review,practice,q1o1upv6-1gizofk,Which of these is a derived unit?
 Physics,Measurements and units,local evidence,physics desk review,practice,q1p4df9s-1ljh2y4,A position-time graph is a straight line rising uniformly with time. Its gradient represents ___.
 Physics,Measurements and units,local evidence,physics desk review,practice,q1w3xa7i-14gteas,"Which proposed relation is dimensionally possible for distance s, initial speed u, acceleration a and time t?"
+Physics,Measurements and units,local evidence,physics desk review,practice,q28mbhg-oy4l5q,"In a fixed east–north grid a station is at (−2, 4) km and a tower at (3, −1) km. If the origin is moved to the station without rotating the axes, what are the tower coordinates?"
+Physics,Measurements and units,local evidence,physics desk review,practice,q7xj4m7-3vf565,"A rescue team follows a bearing of 325° from base to a shelter. What is the bearing from the shelter back to base, using the same north reference?"
+Physics,Measurements and units,local evidence,physics desk review,practice,qcq00bv-h0xpol,"A recording lasts 2 min 30 s and contains 7500 equally spaced frames. At that rate, what time interval corresponds to 15 frame periods?"
+Physics,Measurements and units,local evidence,physics desk review,practice,qd7r8ap-120j9k3,A map route winds between two villages. A scale drawing also shows the straight span between them. Which procedure estimates route length rather than displacement magnitude?
+Physics,Measurements and units,local evidence,physics desk review,practice,qfss9ea-15z6tc2,"A rectangle measures 3.24 cm by 2.1 cm. Using the usual significant-figure convention for multiplication, how should its area be reported?"
+Physics,Measurements and units,local evidence,physics desk review,practice,qj83ucj-19e01r1,"A proposed displacement law is s = ut + kt³, where u is a velocity and t is time. Which unit must k have if the equation is homogeneous?"
+Physics,Measurements and units,local evidence,physics desk review,practice,qrq4yw2-auwpqo,An athlete runs three quarters of a circular track of radius r. Which expression gives the magnitude of displacement divided by distance travelled?
 Physics,Measurements and units,review,repeated numerical template x11,practice,q15p6phy-18ub5iq,Convert 72 km/h to m/s.
 Physics,Measurements and units,review,repeated numerical template x11,practice,q1a2zxk-4nh7i0,Convert 432 km/h to m/s.
 Physics,Measurements and units,review,repeated numerical template x11,practice,q1h8irpz-ncj5ix,Convert 288 km/h to m/s.
@@ -10362,8 +10382,11 @@ Physics,Motion,local evidence,physics desk review,practice,qk3rn7m-lf1w3a,Which 
 Physics,Motion,local evidence,physics desk review,practice,qn47dnh-uru9t1,A particle performs SHM with angular frequency 20 rad/s and amplitude 0.05 m. Its maximum speed is ___.
 Physics,Motion,local evidence,physics desk review,practice,qokqm3f-1hceosf,"Ignoring air resistance and assuming equal launch and landing heights, a projectile is launched at 30° to the horizontal with speed 40 m/s. Find its time of flight. (g = 10 m/s²)"
 Physics,Motion,local evidence,physics desk review,practice,qomgbmi-4pw3nu,"A velocity-time graph shows a body moving at 6 m/s for 4 s, then slowing uniformly to rest over the next 3 s. What total distance does it travel?"
+Physics,Motion,local evidence,physics desk review,practice,qpfw1cm-4gh63g,"A loudspeaker vibrates a nearby panel at 90 Hz. The panel’s natural frequency is 120 Hz. After transients die away, which response indicates forced vibration in a linear system?"
+Physics,Motion,local evidence,physics desk review,practice,qpu1t1p-p8ysj1,A puck leaves a player’s stick and slides on a level surface with negligible friction and air resistance. Why does it continue moving after contact ends?
 Physics,Motion,local evidence,physics desk review,practice,qr2wkhx-1sbijql,A mass of 0.25 kg is attached to a spring of force constant 100 N/m. Its period of oscillation is approximately ___.
 Physics,Motion,local evidence,physics desk review,practice,qrsyxgn-xeb63r,A bead follows a circular arc on a smooth horizontal table while a string holds it. What happens immediately after the string snaps?
+Physics,Motion,local evidence,physics desk review,practice,qsyk9wu-1dznti6,A marked point on the rim of a wheel rolling without slipping is observed from the ground. Which description explains its path?
 Physics,Motion,local evidence,physics desk review,practice,qu19uc1-4b5ngz,A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.
 Physics,Motion,local evidence,physics desk review,practice,qujf91i-10z6un0,"An ideal projectile leaves level ground with horizontal component p and upward component q. Which triple gives flight time, peak height and range on returning to ground?"
 Physics,Motion,local evidence,physics desk review,practice,qwqigpt-1epw2v1,"A simple pendulum has length 0.4 m. Taking g=10 m/s², its period is approximately ___."
@@ -11332,7 +11355,9 @@ Physics,Scalars and vectors,local evidence,calculated,practice,qyt9bg4-119a1s2,T
 Physics,Scalars and vectors,local evidence,calculated,practice,qzeqv2t-p5c4a9,Two forces of 23 N and 3 N act in opposite directions along the same line. The magnitude of the resultant is ___.
 Physics,Scalars and vectors,local evidence,physics desk review,lesson,qm116uv-1q1q5at,A cyclist turns a corner at constant speed. Why does the velocity change?
 Physics,Scalars and vectors,local evidence,physics desk review,lesson,qp23vqr-17b8dn7,Which is a vector?
+Physics,Scalars and vectors,local evidence,physics desk review,practice,q15f7pmm-1g6s0hy,"On a vector diagram the tip lies 3 squares west and 4 squares north of the tail. One square represents 2 m/s. With east positive, which pair gives the eastward component and the speed?"
 Physics,Scalars and vectors,local evidence,physics desk review,practice,q1kbqkw6-1i60n88,Displacement is a ___ quantity.
+Physics,Scalars and vectors,local evidence,physics desk review,practice,q3g1ahk-lqhaka,Two trucks each pull on the same load with 500 N along a straight road. Which further information is essential to tell whether their combined pull is zero or 1000 N?
 Physics,Scalars and vectors,local evidence,physics desk review,practice,qaucvya-1foyc8,Velocity is a ___ quantity.
 Physics,Scalars and vectors,local evidence,physics desk review,practice,qifn15r-1cqxiiv,Momentum is a ___ quantity.
 Physics,Scalars and vectors,local evidence,physics desk review,practice,qm116uv-1q1q5at,A cyclist turns a corner at constant speed. Why does the velocity change?
@@ -12493,9 +12518,11 @@ Physics,"Work, energy and power",local evidence,physics desk review,lesson,qqsrx
 Physics,"Work, energy and power",local evidence,physics desk review,lesson,qr5615v-183n2ob,Which observation most directly links a reliable electricity supply to public health development?
 Physics,"Work, energy and power",local evidence,physics desk review,lesson,qvd0wum-1p38fk6,"Two motors lift the same load through the same height at steady speeds. A takes half as long. Compared with B, A delivers"
 Physics,"Work, energy and power",local evidence,physics desk review,lesson,qyqldkf-icpa8n,Which evidence supports a hydroelectric site while addressing a major environmental risk?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,q14mwt52-1ll2nsa,An appliance’s metal casing becomes connected to a live wire after an insulation fault. Which arrangement is designed to help disconnect the supply automatically?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q14shrqg-d2njni,How does carbon dioxide from fuel combustion contribute to warming?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q16jqbtu-kodpy6,Which is a renewable source of energy?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1984anj-1j72ijj,Which pair supplies primary energy rather than carrying or storing energy obtained elsewhere?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,q1bj907f-1as1oc1,Two electrification proposals deliver equal annual energy. A mill needs steady power during working hours. Which additional measure most directly predicts lost production due to unreliable supply?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1durjmy-1knvkig,A 2 kg body falls from rest through 5 m. Find its kinetic energy just before it lands. (g = 10 m/s²)
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1f17stl-14rxbqb,"After crude oil enters a creek, why can photosynthesis by submerged plants fall?"
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1hc7qlk-15lwqg6,A pump raises 200 kg of water through 15 m in 20 s. Find its power. (g = 10 m/s²)
@@ -12504,16 +12531,25 @@ Physics,"Work, energy and power",local evidence,physics desk review,practice,q1m
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1mc6zf8-wlrllu,"During a power outage, which generator arrangement reduces carbon monoxide exposure?"
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1mfbhdl-1ahum03,A school wants hot water and direct electrical output from sunlight. Which devices respectively match these needs?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1nv7qfi-ceelig,A clinic depends on diesel deliveries that are often delayed. Which change both diversifies supply and reduces routine fuel use?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,q1o2wvwt-ntsi1j,A hospital considers wind generation on a ridge. Which evidence would best establish whether it can reliably meet demand without unacceptable local impact?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,q1uwujsb-12drtr,An atmospheric model retains the same incoming solar energy but increases absorption of outgoing infrared radiation. Which process most directly explains surface warming before a new balance is reached?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,q1vjl93w-15k8f64,A roof system uses a dark absorber plate and circulating water. Another uses semiconductor panels feeding an inverter. What distinguishes their primary useful outputs?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q1wxrvmz-1enqhjz,A machine converts 600 J of input energy into 450 J of useful output. Its efficiency is ___.
+Physics,"Work, energy and power",local evidence,physics desk review,practice,q40jwyd-s8hv87,A clinic relies on diesel deliveries that are sometimes delayed. It adds solar panels and batteries but retains the generator. Which description fits?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,q8ku01y-1ceeqla,What is the normal conversion chain in a hydroelectric station?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,qa7avab-3n5iwx,"Two identical balls move at the same speed, one 3 m higher than the other. Relative to the same ground level, which comparison holds in a uniform gravitational field?"
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qbbl2h8-1gp11lc,A battery runs a fan. Which sequence traces the useful transfer to the room air?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qc1cf8w-qo2mae,A moving trolley carries a compressed spring along level ground. Which two stores are directly associated with the motion and compression?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qd0daaw-k1o88o,A force increases uniformly from 0 to 10 N while a body moves 4 m. Work done is ___.
+Physics,"Work, energy and power",local evidence,physics desk review,practice,qmtquox-1av9w2j,A pump transfers 24 kJ to raised water in 40 s. Which statement correctly distinguishes the store from the transfer rate?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,qna1vqg-74p1sw,A village burns crop residues that are replaced by each season’s harvest. Which distinction from petroleum is scientifically sound?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qnngnst-1nav8dz,A force of 20 N moves an object 3 m in its direction. Work done is ___.
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qqsrxv-k54b0l,A borehole pump fills an elevated tank at midday so taps work after sunset. What store drives flow later?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qr5615v-183n2ob,Which observation most directly links a reliable electricity supply to public health development?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qvd0wum-1p38fk6,"Two motors lift the same load through the same height at steady speeds. A takes half as long. Compared with B, A delivers"
+Physics,"Work, energy and power",local evidence,physics desk review,practice,qynjiuu-120pwle,An oil spill coats the surface of a shallow creek and nearby mangrove roots. Which pair of effects can occur together?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qyqldkf-icpa8n,Which evidence supports a hydroelectric site while addressing a major environmental risk?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,qzxwyiy-1lkheye,A market cold room draws 2 kW for 6 hours daily. A separate lighting circuit draws 0.3 kW for 10 hours daily. What fraction of their combined daily electrical energy serves cooling?
 Physics,"Work, energy and power",review,repeated numerical template x8,practice,q14nj9nl-yqw4n5,A crane lifts 402 kg through 20 m in 50 s. Find the power developed. (g = 10 m/s²)
 Physics,"Work, energy and power",review,repeated numerical template x8,practice,q17kbh7y-1se5brs,A crane lifts 123 kg through 20 m in 10 s. Find the power developed. (g = 10 m/s²)
 Physics,"Work, energy and power",review,repeated numerical template x8,practice,q1fb4paw-16gvjvi,A crane lifts 104 kg through 10 m in 10 s. Find the power developed. (g = 10 m/s²)
