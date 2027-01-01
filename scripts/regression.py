@@ -144,7 +144,7 @@ def check_bank(page):
       }
       const expected = {
         English:[28,244,951], Mathematics:[29,415,1886],
-        Physics:[45,633,3052], Chemistry:[30,345,1495]
+        Physics:[45,633,3083], Chemistry:[30,345,1495]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -152,7 +152,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1865','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1896','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));

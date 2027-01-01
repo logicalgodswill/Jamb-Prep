@@ -563,7 +563,7 @@ P01-O03.1,displacement volume,2,2,1,2,0,,0,1,1,0,
 P01-O03.2,geometry and grid estimates,2,2,1,2,0,,1,0,1,0,
 P01-O04.1,mass conversion,7,2,5,7,7,q130u03z-xg5lrl q1guu97e-ngq58a,0,7,0,0,dominant prompt / similar vocabulary / no labelled application
 P01-O05.1,balance and tare,2,2,1,2,0,,0,1,1,0,
-P01-O06.1,time units,2,2,1,2,0,,1,1,0,0,no labelled application
+P01-O06.1,time units,3,3,1,3,0,,1,1,1,0,
 P01-O07.1,period timing,2,2,1,2,0,,0,1,1,0,
 P01-O08.1,base SI pairs,2,2,1,2,0,,1,0,1,0,
 P01-O09.1,derived units,13,3,11,13,11,q15p6phy-18ub5iq q1a2zxk-4nh7i0,1,12,0,0,dominant prompt / similar vocabulary / no labelled application
@@ -573,7 +573,7 @@ P01-O12.1,homogeneity,2,2,1,2,0,,0,0,2,0,
 P01-O13.1,zero error and resolution,2,2,1,2,0,,0,1,1,0,
 P01-O14.1,percentage uncertainty,15,2,14,9,14,q1cxmw0j-1hexk4x q1igq8eh-1d7i0hj,0,15,0,0,dominant prompt / similar vocabulary / no labelled application
 P01-O14.2,significant figures,2,2,1,2,0,,1,0,1,0,
-P01-O15.1,scientific notation,2,2,1,2,0,,0,2,0,0,no labelled application
+P01-O15.1,scientific notation,3,3,1,3,0,,0,2,1,0,
 P02-O01.1,curves and calipers,2,2,1,2,0,,1,0,1,0,
 P02-O02.1,micrometer correction,2,2,1,2,0,,0,1,1,0,
 P02-O03.1,distance versus displacement,2,2,1,2,0,,0,1,1,0,
@@ -584,12 +584,12 @@ P03-O01.1,explain why direction matters,2,2,1,2,0,,1,0,1,0,
 P03-O02.1,classify physical examples,8,8,1,3,0,,8,0,0,0,no labelled application
 P03-O03.1,combine collinear vectors,11,2,10,10,10,q11az04v-gwdrcz q18wp39y-1ckcu36,0,11,0,0,dominant prompt / similar vocabulary / no labelled application
 P03-O03.2,combine perpendicular vectors,8,2,7,7,7,q11f9hxf-11ta92f q19qsvyp-wvkn7z,0,8,0,0,dominant prompt / similar vocabulary / no labelled application
-P03-O03.3,infer direction or non-right resultant,2,2,1,2,0,,0,2,0,0,no labelled application
+P03-O03.3,infer direction or non-right resultant,3,3,1,3,0,,0,2,1,0,
 P03-O03.4,add three vectors by components,2,2,1,2,0,,0,0,2,0,
 P03-O04.1,subtract signed velocities,20,2,10,19,20,q10gj4ap-zosvkr q113miiu-15zbuzy,0,20,0,0,dominant prompt / similar vocabulary / no labelled application
 P03-O04.2,compose river and boat velocities,7,3,5,6,5,q1yzh7rj-1vuyjsb q7sh0uq-uqvup8,0,6,1,0,dominant prompt / similar vocabulary
 P03-O05.1,horizontal projection,15,2,14,14,14,q15el9y8-1vkpqpg q172fyjg-1kqepna,0,15,0,0,dominant prompt / similar vocabulary / no labelled application
-P03-O05.2,vertical projection,2,2,1,1,0,,0,2,0,0,same answer text / no labelled application
+P03-O05.2,vertical projection,3,3,1,2,0,,0,2,1,0,
 P03-O06.1,measure a scaled resultant,2,2,1,2,0,,0,0,2,0,
 P03-O06.2,read projections graphically,2,2,1,2,0,,0,0,2,0,
 P04-O01.1,classify motion,2,2,1,2,0,,1,0,1,0,
@@ -601,11 +601,11 @@ P04-O06.1,speed velocity and acceleration,3,2,2,3,2,q1htipyi-1qwt10i qs9zl9m-c2p
 P04-O07.1,derive and use constant acceleration relations,20,7,7,18,17,q14tvdyi-15qlljy q1hy7s34-u2z7kg,3,16,1,0,similar vocabulary
 P04-O08.1,vertical motion,8,4,3,4,7,q19sfbtv-1nbcd7b q4ezmba-nq4gtg,2,6,0,0,similar vocabulary / no labelled application
 P04-O09.1,distance gradient,2,2,1,2,0,,0,0,2,0,
-P04-O09.2,velocity graph area,2,2,1,2,0,,2,0,0,0,no labelled application
+P04-O09.2,velocity graph area,3,3,1,3,0,,2,0,1,0,
 P04-O10.1,tangent rates,2,2,1,2,0,,0,1,1,0,
 P04-O11.1,derive level trajectory relations,2,2,1,2,0,,0,0,2,0,
 P04-O12.1,level flight,9,4,4,7,9,q174ncom-m702ts q1vehfo6-ivcl60,2,7,0,0,similar vocabulary / no labelled application
-P04-O12.2,launch from height,2,2,1,2,0,,2,0,0,0,no labelled application
+P04-O12.2,launch from height,3,3,1,3,0,,2,0,1,0,
 P04-O13.1,impulse and momentum vectors,13,3,6,12,12,q1af5wcf-3n27dd q1dl7sfk-1x2cqec,1,12,0,0,similar vocabulary / no labelled application
 P04-O14.1,force graph area,2,2,1,2,0,,1,0,1,0,
 P04-O15.1,Newton laws and interacting bodies,2,2,1,2,0,,0,0,2,0,
@@ -616,7 +616,7 @@ P04-O19.1,angular speed and acceleration,2,2,1,2,0,,1,0,1,0,
 P04-O19.2,inward force and rotating frames,3,3,1,3,0,,0,0,3,0,
 P04-O20.1,circular dynamics,7,2,6,7,6,q1dgybts-1m1jtjq q1p598nh-obg6z5,1,6,0,0,dominant prompt / similar vocabulary / no labelled application
 P04-O21.1,period and frequency,7,3,5,7,5,q1rs069u-15mvfeq q1ykt78l-1xsthl3,2,5,0,0,dominant prompt / similar vocabulary / no labelled application
-P04-O21.2,SHM velocity and acceleration,2,2,1,2,0,,2,0,0,0,no labelled application
+P04-O21.2,SHM velocity and acceleration,3,3,1,3,0,,2,0,1,0,
 P04-O22.1,SHM energy transfer,2,2,1,2,0,,0,0,2,0,
 P04-O23.1,forced vibration mechanisms,2,2,1,2,0,,1,0,1,0,
 P04-O24.1,resonance and applications,2,2,1,2,0,,1,0,1,0,
@@ -630,7 +630,7 @@ P05-O06.1,mass versus weight,50,4,23,46,49,q105l845-1xdrut7 q11oj4jc-1sfax6c,2,4
 P05-O07.1,escape speed and energy,3,3,1,3,2,q1ugus9k-xc4aso qe6uyfe-1rmelh2,2,0,1,0,similar vocabulary
 P06-O01.1,coplanar force balance,3,3,1,2,0,,3,0,0,0,no labelled application
 P06-O02.1,closed triangle and polygon,3,3,1,2,0,,3,0,0,0,no labelled application
-P06-O03.1,Lami theorem conditions,2,2,1,2,0,,2,0,0,0,no labelled application
+P06-O03.1,Lami theorem conditions,3,3,1,3,0,,2,0,1,0,
 P06-O03.2,calculate tension ratios,2,2,1,2,0,,0,0,2,0,
 P06-O04.1,moment balance,14,2,13,8,13,q100u1ut-ykrlcz q15na9uf-1yyrvo1,0,13,1,0,dominant prompt / similar vocabulary
 P06-O05.1,perpendicular arm,16,2,15,15,15,q14rwsi7-s5rfhd q16lntn2-qf5d9i,1,15,0,0,dominant prompt / similar vocabulary / no labelled application
@@ -652,7 +652,7 @@ P07-O06.2,kinetic and potential energy,19,3,9,18,19,q12nxael-1vvkwm7 q1ar4lgn-13
 P07-O06.3,power and elapsed time,24,4,9,24,23,q14nj9nl-yqw4n5 q17kbh7y-1se5brs,1,23,0,0,similar vocabulary / no labelled application
 P07-O06.4,efficiency,7,2,6,3,6,q1f0hoqh-7s9p1d q1vfxrto-17pco5a,1,6,0,0,dominant prompt / similar vocabulary / no labelled application
 P08-O01.1,energy sources,2,2,1,2,0,,1,0,1,0,
-P08-O02.1,renewability,2,2,1,1,2,q16jqbtu-kodpy6 q1k3k9z8-ft8bw8,2,0,0,0,similar vocabulary / same answer text / no labelled application
+P08-O02.1,renewability,3,3,1,2,2,q16jqbtu-kodpy6 q1k3k9z8-ft8bw8,2,0,1,0,similar vocabulary
 P08-O03.1,transition and diversification,2,2,1,2,0,,1,0,1,0,
 P08-O04.1,development impacts,2,2,1,2,0,,1,0,1,0,
 P08-O05.1,greenhouse mechanism,2,2,1,2,0,,0,0,2,0,
@@ -687,7 +687,7 @@ P12-O01.1,atmospheric pressure and its SI unit,2,2,1,2,0,,0,1,1,0,
 P12-O01.2,"relate force, area and pressure",28,5,15,23,26,q16f6d1s-6e2pgm q18fwd2f-628env,0,28,0,0,dominant prompt / similar vocabulary / no labelled application
 P12-O02.1,mercury and aneroid barometers,7,3,5,7,5,q16fiq1-bxcp1n q17z5n4a-155d976,0,6,1,0,dominant prompt / similar vocabulary
 P12-O02.2,interpret a manometer,2,2,1,2,0,,0,1,1,0,
-P12-O03.1,air column and altitude,2,2,1,1,2,q1homzf4-k7up1i qeircnc-100yre2,2,0,0,0,similar vocabulary / same answer text / no labelled application
+P12-O03.1,air column and altitude,3,3,1,2,2,q1homzf4-k7up1i qeircnc-100yre2,2,0,1,0,similar vocabulary
 P12-O04.1,infer altitude from a calibration,2,2,1,2,0,,0,0,2,0,
 P12-O05.1,liquid head and density,14,3,12,14,12,q130u7ep-1lp230v q1apujw9-1cmmygv,0,13,1,0,dominant prompt / similar vocabulary
 P12-O06.1,equal pressure changes and hydraulic advantage,16,2,15,9,15,q10dcjym-so7ek0 q1454odt-vc39vp,0,16,0,0,dominant prompt / similar vocabulary / no labelled application
@@ -749,7 +749,7 @@ P19-O06.2,recover partial pressure,16,2,15,9,15,q134cad6-8w7d6q q185w1wb-zdetvd,
 P20-O01.1,distinguish atoms and molecules,2,2,1,2,0,,1,0,1,0,
 P20-O01.2,use fixed atomic proportions,2,2,1,2,0,,1,0,1,0,
 P20-O02.1,explain Brownian motion,5,4,2,4,2,qlgs1tk-q861za qv220j0-mbermo,4,0,1,0,
-P20-O02.2,interpret diffusion,2,2,1,2,0,,2,0,0,0,no labelled application
+P20-O02.2,interpret diffusion,3,3,1,3,0,,2,0,1,0,
 P20-O02.3,cohesion adhesion and capillary action,4,4,1,4,0,,4,0,0,0,no labelled application
 P20-O02.4,relate contact angle to wetting,2,2,1,2,0,,0,0,2,0,
 P20-O03.1,assess ideal gas assumptions,2,2,1,2,0,,1,0,1,0,
@@ -759,7 +759,7 @@ P20-O04.3,Charles law at constant pressure,2,2,1,2,0,,0,1,1,0,
 P20-O04.4,particle changes in solids liquids and gases,3,3,1,3,0,,3,0,0,0,no labelled application
 P20-O04.5,interpret a heating curve,2,2,1,2,0,,0,0,2,0,
 P21-O01.1,distinguish modes,4,4,1,2,2,q1vtu0ag-13u2hc0 qtkgykb-12smd09,4,0,0,0,similar vocabulary / no labelled application
-P21-O02.1,determine rate,55,3,53,21,53,q10khlb4-1czlt0i q12zkqek-1pvyurk,1,54,0,0,dominant prompt / similar vocabulary / no labelled application
+P21-O02.1,determine rate,56,4,53,22,53,q10khlb4-1czlt0i q12zkqek-1pvyurk,1,54,1,0,dominant prompt / similar vocabulary
 P21-O02.2,find temperature gradient,2,2,1,2,0,,0,1,1,0,
 P21-O02.3,calculate heat flux,2,2,1,2,0,,0,0,2,0,
 P21-O02.4,infer thermal conductivity,2,2,1,2,0,,0,0,2,0,
@@ -768,7 +768,7 @@ P21-O04.1,compare materials,4,4,1,3,0,,4,0,0,0,no labelled application
 P21-O05.1,relate flask design to heat paths,4,4,1,3,0,,4,0,0,0,no labelled application
 P21-O06.1,explain coastal circulation,2,2,1,2,0,,1,0,1,0,
 P21-O07.1,interpret engine cycle,2,2,1,2,0,,0,0,2,0,
-P21-O07.2,compare jet and rocket propulsion,2,2,1,2,0,,1,0,1,0,
+P21-O07.2,compare jet and rocket propulsion,3,3,1,3,0,,1,0,2,0,
 P22-O01.1,frequency and period,7,3,5,6,5,q3byvnd-1sni5u7 qg45saq-123bwas,0,7,0,0,dominant prompt / similar vocabulary / no labelled application
 P22-O02.1,vibrating sources,2,2,1,2,0,,1,0,1,0,
 P22-O03.1,energy transport,2,2,1,2,0,,1,0,1,0,
@@ -776,9 +776,9 @@ P22-O04.1,particle versus wave motion,2,2,1,2,0,,0,0,2,0,
 P22-O05.1,wave speed,41,5,18,36,41,q11rf6mu-1oqd73q q14tjmxh-xvzsqr,0,41,0,0,similar vocabulary / no labelled application
 P22-O06.1,phase and wave vector,2,2,1,2,0,,1,0,1,0,
 P22-O07.1,progressive equation,2,2,1,2,0,,1,0,1,0,
-P22-O08.1,medium requirement,2,2,1,2,0,,2,0,0,0,no labelled application
-P22-O09.1,orientation,2,2,1,1,0,,2,0,0,0,same answer text / no labelled application
-P22-O10.1,nodes and antinodes,2,2,1,2,0,,1,1,0,0,no labelled application
+P22-O08.1,medium requirement,3,3,1,3,0,,2,0,1,0,
+P22-O09.1,orientation,3,3,1,2,0,,2,0,1,0,
+P22-O10.1,nodes and antinodes,3,3,1,3,0,,1,1,1,0,
 P22-O11.1,demonstrations,2,2,1,2,0,,1,0,1,0,
 P22-O12.1,wave effects,3,3,1,3,0,,1,0,2,0,
 P22-O13.1,superposition,4,4,1,4,0,,3,0,1,0,
@@ -792,12 +792,12 @@ P23-O05.1,benefits and limitations,2,2,1,2,0,,1,0,1,0,
 P23-O06.1,travel times,31,6,16,25,29,q107j854-1mmrlu q14z65m-18ksl38,0,31,0,0,dominant prompt / similar vocabulary / no labelled application
 P24-O01.1,periodicity and noise,2,2,1,2,0,,1,0,1,0,
 P24-O02.1,frequency quality intensity and perception,12,9,4,10,4,q1n1zssq-1l10m72 q1ng8lq9-1vgerex,6,6,0,0,no labelled application
-P24-O03.1,instrument design,2,2,1,2,0,,2,0,0,0,no labelled application
+P24-O03.1,instrument design,3,3,1,3,0,,2,0,1,0,
 P24-O04.1,harmonics and overtones,25,5,12,19,24,q16yjojx-fxylkp q1ad9pxj-mhcwtd,1,24,0,0,similar vocabulary / no labelled application
 P24-O05.1,resonance examples,2,2,1,2,0,,0,0,2,0,
 P24-O06.1,pipe frequencies,20,6,5,13,18,q18v7ijv-141nhoz q1f1a6rh-1we50kn,0,20,0,0,similar vocabulary / no labelled application
 P25-O01.1,distinguish natural and artificial emitters,2,2,1,2,0,,1,0,1,0,
-P25-O02.1,distinguish reflection from emission,2,2,1,1,0,,2,0,0,0,same answer text / no labelled application
+P25-O02.1,distinguish reflection from emission,3,3,1,2,0,,2,0,1,0,
 P25-O03.1,calculate wave properties in different media,12,6,5,12,8,q15qmxa-t6miuu q183eaxg-dun22a,1,10,1,0,similar vocabulary
 P25-O04.1,explain eclipse alignments,3,3,1,3,0,,3,0,0,0,no labelled application
 P25-O04.2,predict shadow zones,4,4,1,4,0,,3,0,1,0,
@@ -828,11 +828,11 @@ P28-O06.1,vision defects and correction,6,6,1,6,0,,5,0,1,0,
 P29-O01.1,additive and subtractive mixing,2,2,1,2,0,,1,0,1,0,
 P29-O02.1,dispersion and rainbow,5,5,1,5,0,,4,0,1,0,
 P29-O02.2,pure spectrum,2,2,1,2,0,,1,0,1,0,
-P29-O03.1,selective reflection,2,2,1,2,0,,2,0,0,0,no labelled application
+P29-O03.1,selective reflection,3,3,1,3,0,,2,0,1,0,
 P29-O06.1,colour filters,2,2,1,2,0,,1,0,1,0,
 P29-O07.1,spectrum order and calculations,31,19,4,28,22,q12kvxs-11wdpmq q16clngc-1fmwvai,8,23,0,0,similar vocabulary / no labelled application
 P29-O07.2,sources detectors and uses,10,10,1,7,0,,9,0,1,0,
-P30-O01.1,charge signs and quantisation,2,2,1,2,0,,1,1,0,0,no labelled application
+P30-O01.1,charge signs and quantisation,3,3,1,3,0,,1,1,1,0,
 P30-O01.2,friction contact and induction,3,3,1,2,0,,2,0,1,0,
 P30-O02.1,detect and test charge,2,2,1,2,0,,1,0,1,0,
 P30-O03.1,force direction and inverse square,26,7,18,23,22,q10bwuaq-wd8t3k q11al7n6-fo0awm,0,26,0,0,dominant prompt / similar vocabulary / no labelled application
@@ -844,11 +844,11 @@ P31-O01.1,types and applications,2,2,1,2,0,,1,0,1,0,
 P31-O02.1,isolated and connected plates,2,2,1,2,0,,1,0,1,0,
 P31-O03.1,relate charge voltage and capacitance,18,5,14,17,14,q111o1ti-99tv6k q1595a61-9vehd1,0,18,0,0,dominant prompt / similar vocabulary / no labelled application
 P31-O04.1,plate geometry,7,3,3,7,6,q11rjcmc-zs2ucy q18qfg76-xmiue6,0,7,0,0,similar vocabulary / no labelled application
-P31-O04.2,permittivity,2,2,1,2,0,,2,0,0,0,no labelled application
+P31-O04.2,permittivity,3,3,1,3,0,,2,0,1,0,
 P31-O05.1,series combinations,7,3,5,4,5,q1aapu5l-sh6uh7 q1ad3xhy-13edgcu,0,7,0,0,dominant prompt / similar vocabulary / no labelled application
 P31-O05.2,parallel and mixed arrangements,22,5,18,13,18,q14swwsr-114njwx q15m4re7-47igln,0,22,0,0,dominant prompt / similar vocabulary / no labelled application
 P31-O06.1,energy and energy changes,17,5,13,15,13,q10bki3j-b79pyh q10c1xzt-s2p6o9,0,16,1,0,dominant prompt / similar vocabulary
-P32-O01.1,diagnose local action,2,2,1,1,0,,2,0,0,0,same answer text / no labelled application
+P32-O01.1,diagnose local action,3,3,1,2,0,,2,0,1,0,
 P32-O01.2,identify polarisation,3,3,1,2,0,,3,0,0,0,no labelled application
 P32-O02.1,distinguish primary and secondary designs,5,5,1,4,0,,3,0,2,0,
 P32-O02.2,compare photovoltaic and chemical sources,2,2,1,2,0,,1,0,1,0,
@@ -876,14 +876,14 @@ P34-O01.1,power current and resistance,23,7,10,20,18,q19ej6u7-uqdx4l q19jq65x-1l
 P34-O01.2,energy and billing,27,6,22,23,25,q17fz6rk-wyfp3g q1adj828-12bka0a,5,22,0,0,dominant prompt / similar vocabulary / no labelled application
 P34-O02.1,transmission loss and voltage,4,4,1,4,0,,3,0,1,0,
 P34-O03.1,Joule heating,19,2,18,17,18,q10bieeb-1wll8pn q10w4tf-xr37gz,0,18,1,0,dominant prompt / similar vocabulary
-P34-O04.1,parallel wiring,2,2,1,2,0,,1,1,0,0,no labelled application
+P34-O04.1,parallel wiring,3,3,1,3,0,,1,1,1,0,
 P34-O05.1,fuse placement and rating,4,4,1,3,0,,3,0,1,0,
 P35-O01.1,natural and manufactured magnets,2,2,1,2,0,,1,0,1,0,
 P35-O02.1,magnetic materials and retention,7,7,1,6,0,,7,0,0,0,no labelled application
 P35-O03.1,magnetisation,2,2,1,2,0,,1,0,1,0,
 P35-O03.2,randomising domains,2,2,1,2,0,,1,0,1,0,
 P35-O04.1,keeper and storage,2,2,1,2,0,,0,0,2,0,
-P35-O05.1,map poles and field lines,2,2,1,2,0,,2,0,0,0,no labelled application
+P35-O05.1,map poles and field lines,3,3,1,3,0,,2,0,1,0,
 P35-O05.2,superpose facing pole fields,2,2,1,2,0,,0,0,2,0,
 P35-O06.1,straight current and parallel wires,4,4,1,4,0,,4,0,0,0,no labelled application
 P35-O06.2,loop and solenoid polarity,3,3,1,3,0,,2,0,1,0,
@@ -895,10 +895,10 @@ P35-O10.1,navigation corrections,2,2,1,2,0,,0,0,2,0,
 P35-O10.2,magnetic surveys,2,2,1,2,0,,1,0,1,0,
 P36-O01.1,left hand direction and reversal,5,5,1,4,2,q12ttd8u-itnfti q1nzb5l7-1l76ckv,4,0,1,0,
 P36-O01.2,normal field force,38,5,34,17,35,q12dlna7-12b4onx q17wrmuw-1cpuu92,0,38,0,0,dominant prompt / similar vocabulary / no labelled application
-P36-O01.3,inclined wire force,2,2,1,2,0,,0,2,0,0,no labelled application
+P36-O01.3,inclined wire force,3,3,1,3,0,,0,2,1,0,
 P36-O01.4,infer flux density from slope,2,2,1,2,0,,0,0,2,0,
 P36-O02.1,parallel current diagrams and reversal,3,2,2,2,2,q1gf9ulv-1bd4hnz qf6l7b2-17f7i4y,2,0,1,0,dominant prompt / similar vocabulary
-P36-O02.2,force per length,2,2,1,2,0,,0,2,0,0,no labelled application
+P36-O02.2,force per length,3,3,1,3,0,,0,2,1,0,
 P36-O03.1,transverse velocity and charge force,2,2,1,2,0,,0,0,2,0,
 P36-O03.2,parallel entry,2,2,1,2,0,,1,0,1,0,
 P36-O04.1,torque and commutation,2,2,1,2,0,,1,0,1,0,
@@ -912,7 +912,7 @@ P37-O01.1,changing linkage and induced emf,15,3,13,11,13,q18ny7ri-1xj9eo q1cm4i7
 P37-O02.1,flux rate and motional geometry,13,3,11,8,11,q10q3r0f-8372tr q15ekf2f-x9hgxh,0,12,1,0,dominant prompt / similar vocabulary
 P37-O03.1,mechanical work and opposition,3,3,1,1,0,,3,0,0,0,same answer text / no labelled application
 P37-O04.1,generator rings and output,2,2,1,2,0,,0,0,2,0,
-P37-O05.1,turns and type,2,2,1,1,0,,2,0,0,0,same answer text / no labelled application
+P37-O05.1,turns and type,3,3,1,2,0,,2,0,1,0,
 P37-O06.1,transformer voltage current and power,28,5,16,20,25,q10m54j9-1lx6wup q1231h0k-1smstq8,0,28,0,0,dominant prompt / similar vocabulary / no labelled application
 P37-O07.1,induction coil function,2,2,1,2,0,,1,0,1,0,
 P37-O08.1,interrupted current and voltage pulses,2,2,1,2,0,,0,0,2,0,
@@ -921,7 +921,7 @@ P37-O10.1,henry definition,2,2,1,2,0,,0,0,2,0,
 P37-O11.1,uncoupled series and parallel inductors,2,2,1,2,0,,0,0,2,0,
 P37-O12.1,stored magnetic energy,10,2,9,8,9,q10fr2gh-163li3j q12rqvaq-1w04urk,0,10,0,0,dominant prompt / similar vocabulary / no labelled application
 P37-O13.1,inductor applications,2,2,1,2,0,,0,0,2,0,
-P37-O14.1,limit eddy current losses,2,2,1,2,0,,2,0,0,0,no labelled application
+P37-O14.1,limit eddy current losses,3,3,1,3,0,,2,0,1,0,
 P37-O15.1,use eddy currents,2,2,1,2,0,,1,0,1,0,
 P38-O01.1,period frequency and angular rate,7,3,3,7,6,q11s9omy-asuhum q1aifrbp-17rbzgj,1,6,0,0,similar vocabulary / no labelled application
 P38-O01.2,direct and alternating waveforms,2,2,1,2,0,,1,0,1,0,
@@ -937,7 +937,7 @@ P38-O07.1,series resonance,3,3,1,3,2,q13apigg-m414v8 qithyek-1w4yteo,3,0,0,0,sim
 P38-O08.1,resonant frequency,2,2,1,2,0,,1,0,1,0,
 P38-O09.1,power factor and average power,21,3,16,18,20,q13v8rcc-1a5nn24 q1ayculi-wdyb3y,1,20,0,0,dominant prompt / similar vocabulary / no labelled application
 P38-O09.2,instantaneous power,2,2,1,2,0,,0,0,2,0,
-P39-O01.1,mobile ions and non-electrolytes,2,2,1,2,0,,2,0,0,0,no labelled application
+P39-O01.1,mobile ions and non-electrolytes,3,3,1,3,0,,2,0,1,0,
 P39-O02.1,electrode processes and plating,6,6,1,4,2,qdry313-1q6wgob qpjr8cg-bfd622,6,0,0,0,no labelled application
 P39-O02.2,ammeter calibration,2,2,1,2,0,,0,1,1,0,
 P39-O03.1,mass and charge,58,10,10,38,55,q10ne3c1-10ec9rl q15bwgmx-tt669t,3,55,0,0,similar vocabulary / no labelled application
@@ -953,7 +953,7 @@ P40-O06.1,stopping voltage,2,2,1,2,0,,0,0,2,0,
 P40-O07.1,emission applications,2,2,1,2,0,,1,0,1,0,
 P40-O08.1,X-ray tube,2,2,1,2,0,,1,0,1,0,
 P40-O09.1,X-ray properties and uses,2,2,1,2,0,,1,0,1,0,
-P40-O10.1,decay equations,2,2,1,2,0,,1,1,0,0,no labelled application
+P40-O10.1,decay equations,3,3,1,3,0,,1,1,1,0,
 P40-O11.1,stability and nuclear change,2,2,1,2,0,,0,0,2,0,
 P40-O12.1,identify isotopes from proton and neutron counts,2,2,1,2,0,,0,1,1,0,
 P40-O13.1,radiation properties,4,4,1,3,0,,4,0,0,0,no labelled application
@@ -966,7 +966,7 @@ P40-O16.1,photon and electron evidence,2,2,1,2,0,,0,1,1,0,
 P40-O17.1,matter wavelength,2,2,1,2,0,,0,0,2,0,
 P40-O17.2,uncertainty bound,2,2,1,2,0,,0,1,1,0,
 P41-O01.1,compare band occupancy and gaps,2,2,1,2,0,,1,0,1,0,
-P41-O02.1,distinguish intrinsic and doped material,2,2,1,2,0,,2,0,0,0,no labelled application
+P41-O02.1,distinguish intrinsic and doped material,3,3,1,3,0,,2,0,1,0,
 P41-O03.1,identify mobile charge carriers,5,5,1,3,0,,4,0,1,0,
 P41-O04.1,junction bias and depletion,4,4,1,4,0,,4,0,0,0,no labelled application
 P41-O04.2,transistor junctions and current balance,11,3,9,11,9,q1ay0ipt-1baorzx q1ebepem-18vzwf2,2,9,0,0,dominant prompt / similar vocabulary / no labelled application

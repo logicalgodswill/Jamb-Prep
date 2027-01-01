@@ -653,3 +653,34 @@ qj78jit-49h5g9,P40-O09.1,B,Greater attenuation gives lower detector exposure and
 q1fk3eyh-1x7iorb,P40-O11.1,D,Neutron conversion preserves A and increases Z by one.
 q7lvcb0-8m2k2a,P40-O13.2,A,Only beta gives a change clearly distinguishable from uncertainty.
 qnpjjtf-13d6br,P40-O15.2,B,Solar hydrogen fusion contrasts with heavy-nucleus fission in uranium reactors.
+q1el5ifz-xn4j1f,P21-O02.1,C,"Corrected melt scales by 3/2, then add back the blank reading."
+q8th6ab-1ekiia5,P21-O07.2,C,Stored gas supplies reaction mass and the exhaust momentum change must be eastward.
+q1r3ydbu-1m8ftzi,P01-O06.1,C,Elapsed half-second spans 250 intervals.
+q1sl141h-1139d8b,P01-O15.1,C,Three hundred thousand times four nanograms gives 1.2 mg.
+q1trjeqt-xesy9j,P03-O03.3,D,The two pulls enclose 120° and sum along the eastern bisector. Reverse for equilibrium.
+q1hp1dxm-t2wgtw,P03-O05.2,D,Two ropes together relieve the plate of 30 N.
+q1eja68m-qz0ylu,P04-O09.2,A,Positive and negative triangle areas subtract for displacement but add for distance.
+qwop9pp-1d3yp43,P04-O12.2,B,Horizontal range scales with launch speed times the square root of height.
+q1otaksc-59tm48,P04-O21.2,A,"Equal displacements fix acceleration and kinetic energy, not velocity sign."
+q196vbrb-1ic5ekx,P06-O03.1,B,The weight creates an uncancelled torque about the cord intersection.
+qt5prn0-itlvty,P08-O02.1,A,The resource can regrow but its annual balance is negative.
+q14k9uwk-a5nckw,P12-O03.1,D,Fixed internal pressure exceeds the reduced ambient pressure.
+q1gcgf5e-ddeowg,P20-O02.2,C,Tags trace molecular exchange without requiring bulk concentration changes.
+q1ruzdd6-e1r70o,P22-O08.1,C,Vary the suspected transmission route while holding the gas and source constant.
+qgsy6c2-1uuyb2c,P22-O09.1,A,End-on viewing hides axial oscillation. A quarter turn carries the oscillation axis north–south.
+q83bzvs-1f9i93y,P22-O10.1,B,The centre of the second loop is an antinode.
+qqhf74b-6wr49j,P24-O03.1,D,Halving wave speed at double linear density requires half the tension.
+q1nwgwzx-10zqe99,P25-O02.1,B,X has a nonzero intercept of 30. The Y response passes through the origin.
+qqwim7j-ziqxnp,P29-O03.1,B,Only the green band has matching nonzero reflectance.
+q1ey88xu-6pseny,P30-O01.1,C,Two excess electrons become a deficit of one.
+q1bs1nst-1duaaur,P31-O04.2,D,"The isolated voltage ratio measures the capacitance multiplier, which also scales charge at fixed voltage."
+qyjkus7-2y6vv1,P32-O01.1,D,Control geometry and electrolyte and vary the impurity content under open circuit.
+q1quracv-121mvnx,P34-O04.1,C,Constant branch voltage preserves power while another equal branch adds half the old total current.
+q1h0ulzk-1curhr2,P35-O05.1,A,Reversing compass polarity reverses direction along the same curves. External lines leave the true north pole Y.
+q1nxjjz4-1qvxnai,P36-O01.3,C,Doubling current compensates for halving the perpendicular component.
+q172pqyk-5qp3va,P36-O02.2,D,Opposing currents repel with magnitude scaled by twice the current over triple separation.
+qay6ppm-1apmsdc,P37-O05.1,B,Halving input and effective turns each halves the original output.
+q167pv6l-s9jl8x,P37-O14.1,D,Electrical bridges undermine insulation and permit larger closed paths.
+qcq5p10-1tl4sjm,P39-O01.1,B,The same salt conducts after melting frees ions to move.
+qspxmls-1ol97y2,P40-O10.1,D,Balance mass number first and then restore two units of proton number.
+q11i3dk1-1r7dm2z,P41-O02.1,B,"Net acceptors equal the desired hole density, so total acceptors equal donor density plus hole density."

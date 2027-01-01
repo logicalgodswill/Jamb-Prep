@@ -11,10 +11,10 @@ C05-O04.1,industrial oxygen and nitrogen,3,3,inspect applications
 C05-O04.2,noble gases and their properties,6,6,inspect applications
 P36-O01.1,left hand direction and reversal,5,5,inspect applications
 P36-O01.2,normal field force,38,5,inspect applications
-P36-O01.3,inclined wire force,2,2,inspect applications
+P36-O01.3,inclined wire force,3,3,inspect applications
 P36-O01.4,infer flux density from slope,2,2,inspect applications
 P36-O02.1,parallel current diagrams and reversal,3,2,inspect applications
-P36-O02.2,force per length,2,2,inspect applications
+P36-O02.2,force per length,3,3,inspect applications
 P36-O03.1,transverse velocity and charge force,2,2,inspect applications
 P36-O03.2,parallel entry,2,2,inspect applications
 P36-O04.1,torque and commutation,2,2,inspect applications
@@ -179,7 +179,7 @@ P12-O01.1,atmospheric pressure and its SI unit,2,2,inspect applications
 P12-O01.2,"relate force, area and pressure",28,5,inspect applications
 P12-O02.1,mercury and aneroid barometers,7,3,inspect applications
 P12-O02.2,interpret a manometer,2,2,inspect applications
-P12-O03.1,air column and altitude,2,2,inspect applications
+P12-O03.1,air column and altitude,3,3,inspect applications
 P12-O04.1,infer altitude from a calibration,2,2,inspect applications
 P12-O05.1,liquid head and density,14,3,inspect applications
 P12-O06.1,equal pressure changes and hydraulic advantage,16,2,inspect applications
@@ -282,12 +282,12 @@ P03-O01.1,explain why direction matters,2,2,inspect applications
 P03-O02.1,classify physical examples,8,8,inspect applications
 P03-O03.1,combine collinear vectors,11,2,inspect applications
 P03-O03.2,combine perpendicular vectors,8,2,inspect applications
-P03-O03.3,infer direction or non-right resultant,2,2,inspect applications
+P03-O03.3,infer direction or non-right resultant,3,3,inspect applications
 P03-O03.4,add three vectors by components,2,2,inspect applications
 P03-O04.1,subtract signed velocities,20,2,inspect applications
 P03-O04.2,compose river and boat velocities,7,3,inspect applications
 P03-O05.1,horizontal projection,15,2,inspect applications
-P03-O05.2,vertical projection,2,2,inspect applications
+P03-O05.2,vertical projection,3,3,inspect applications
 P03-O06.1,measure a scaled resultant,2,2,inspect applications
 P03-O06.2,read projections graphically,2,2,inspect applications
 C04-O13.1,distinguish ionic metallic and shared bonding,14,14,inspect applications
@@ -315,7 +315,7 @@ M17-O01.6,check boundary extrema,2,2,inspect applications
 P20-O01.1,distinguish atoms and molecules,2,2,inspect applications
 P20-O01.2,use fixed atomic proportions,2,2,inspect applications
 P20-O02.1,explain Brownian motion,5,4,inspect applications
-P20-O02.2,interpret diffusion,2,2,inspect applications
+P20-O02.2,interpret diffusion,3,3,inspect applications
 P20-O02.3,cohesion adhesion and capillary action,4,4,inspect applications
 P20-O02.4,relate contact angle to wetting,2,2,inspect applications
 P20-O03.1,assess ideal gas assumptions,2,2,inspect applications
@@ -344,7 +344,7 @@ M23-O01.4,multiply independent probabilities,16,4,inspect applications
 M23-O01.5,update after sampling without replacement,15,4,inspect applications
 M23-O01.6,use complements,5,2,inspect applications
 P21-O01.1,distinguish modes,4,4,inspect applications
-P21-O02.1,determine rate,55,3,inspect applications
+P21-O02.1,determine rate,56,4,inspect applications
 P21-O02.2,find temperature gradient,2,2,inspect applications
 P21-O02.3,calculate heat flux,2,2,inspect applications
 P21-O02.4,infer thermal conductivity,2,2,inspect applications
@@ -353,7 +353,7 @@ P21-O04.1,compare materials,4,4,inspect applications
 P21-O05.1,relate flask design to heat paths,4,4,inspect applications
 P21-O06.1,explain coastal circulation,2,2,inspect applications
 P21-O07.1,interpret engine cycle,2,2,inspect applications
-P21-O07.2,compare jet and rocket propulsion,2,2,inspect applications
+P21-O07.2,compare jet and rocket propulsion,3,3,inspect applications
 C14-O01.1,distinguish dynamic balance,3,3,inspect applications
 C14-O01.2,separate catalyst and equilibrium effects,9,9,inspect applications
 C14-O02.1,temperature shifts,18,18,inspect applications
@@ -475,11 +475,11 @@ P04-O06.1,speed velocity and acceleration,3,2,inspect applications
 P04-O07.1,derive and use constant acceleration relations,20,7,inspect applications
 P04-O08.1,vertical motion,8,4,inspect applications
 P04-O09.1,distance gradient,2,2,inspect applications
-P04-O09.2,velocity graph area,2,2,inspect applications
+P04-O09.2,velocity graph area,3,3,inspect applications
 P04-O10.1,tangent rates,2,2,inspect applications
 P04-O11.1,derive level trajectory relations,2,2,inspect applications
 P04-O12.1,level flight,9,4,inspect applications
-P04-O12.2,launch from height,2,2,inspect applications
+P04-O12.2,launch from height,3,3,inspect applications
 P04-O13.1,impulse and momentum vectors,13,3,inspect applications
 P04-O14.1,force graph area,2,2,inspect applications
 P04-O15.1,Newton laws and interacting bodies,2,2,inspect applications
@@ -490,7 +490,7 @@ P04-O19.1,angular speed and acceleration,2,2,inspect applications
 P04-O19.2,inward force and rotating frames,3,3,inspect applications
 P04-O20.1,circular dynamics,7,2,inspect applications
 P04-O21.1,period and frequency,7,3,inspect applications
-P04-O21.2,SHM velocity and acceleration,2,2,inspect applications
+P04-O21.2,SHM velocity and acceleration,3,3,inspect applications
 P04-O22.1,SHM energy transfer,2,2,inspect applications
 P04-O23.1,forced vibration mechanisms,2,2,inspect applications
 P04-O24.1,resonance and applications,2,2,inspect applications
@@ -568,7 +568,7 @@ P07-O06.2,kinetic and potential energy,19,3,inspect applications
 P07-O06.3,power and elapsed time,24,4,inspect applications
 P07-O06.4,efficiency,7,2,inspect applications
 P08-O01.1,energy sources,2,2,inspect applications
-P08-O02.1,renewability,2,2,inspect applications
+P08-O02.1,renewability,3,3,inspect applications
 P08-O03.1,transition and diversification,2,2,inspect applications
 P08-O04.1,development impacts,2,2,inspect applications
 P08-O05.1,greenhouse mechanism,2,2,inspect applications
@@ -611,7 +611,7 @@ M12-O04.1,great circle and meridian,2,2,inspect applications
 M12-O04.2,distance along a parallel,2,2,inspect applications
 P06-O01.1,coplanar force balance,3,3,inspect applications
 P06-O02.1,closed triangle and polygon,3,3,inspect applications
-P06-O03.1,Lami theorem conditions,2,2,inspect applications
+P06-O03.1,Lami theorem conditions,3,3,inspect applications
 P06-O03.2,calculate tension ratios,2,2,inspect applications
 P06-O04.1,moment balance,14,2,inspect applications
 P06-O05.1,perpendicular arm,16,2,inspect applications
@@ -641,7 +641,7 @@ C09-O12.1,titration stoichiometry,18,5,inspect applications
 C09-O12.2,dilution and mass concentration,16,5,inspect applications
 C09-O13.1,balance ionic hydrolysis,2,2,inspect applications
 C09-O14.1,predict salt solution pH,3,3,inspect applications
-P39-O01.1,mobile ions and non-electrolytes,2,2,inspect applications
+P39-O01.1,mobile ions and non-electrolytes,3,3,inspect applications
 P39-O02.1,electrode processes and plating,6,6,inspect applications
 P39-O02.2,ammeter calibration,2,2,inspect applications
 P39-O03.1,mass and charge,58,10,inspect applications
@@ -680,7 +680,7 @@ P34-O01.1,power current and resistance,23,7,inspect applications
 P34-O01.2,energy and billing,27,6,inspect applications
 P34-O02.1,transmission loss and voltage,4,4,inspect applications
 P34-O03.1,Joule heating,19,2,inspect applications
-P34-O04.1,parallel wiring,2,2,inspect applications
+P34-O04.1,parallel wiring,3,3,inspect applications
 P34-O05.1,fuse placement and rating,4,4,inspect applications
 P38-O01.1,period frequency and angular rate,7,3,inspect applications
 P38-O01.2,direct and alternating waveforms,2,2,inspect applications
@@ -741,7 +741,7 @@ C17-O39.1,addition versus condensation,8,8,inspect applications
 C17-O40.1,materials and uses,2,2,inspect applications
 C17-O41.1,heat response and cross-links,2,2,inspect applications
 P25-O01.1,distinguish natural and artificial emitters,2,2,inspect applications
-P25-O02.1,distinguish reflection from emission,2,2,inspect applications
+P25-O02.1,distinguish reflection from emission,3,3,inspect applications
 P25-O03.1,calculate wave properties in different media,12,6,inspect applications
 P25-O04.1,explain eclipse alignments,3,3,inspect applications
 P25-O04.2,predict shadow zones,4,4,inspect applications
@@ -752,7 +752,7 @@ P35-O02.1,magnetic materials and retention,7,7,inspect applications
 P35-O03.1,magnetisation,2,2,inspect applications
 P35-O03.2,randomising domains,2,2,inspect applications
 P35-O04.1,keeper and storage,2,2,inspect applications
-P35-O05.1,map poles and field lines,2,2,inspect applications
+P35-O05.1,map poles and field lines,3,3,inspect applications
 P35-O05.2,superpose facing pole fields,2,2,inspect applications
 P35-O06.1,straight current and parallel wires,4,4,inspect applications
 P35-O06.2,loop and solenoid polarity,3,3,inspect applications
@@ -762,7 +762,7 @@ P35-O08.1,declination dip and horizontal component,4,4,inspect applications
 P35-O09.1,variation with latitude,2,2,inspect applications
 P35-O10.1,navigation corrections,2,2,inspect applications
 P35-O10.2,magnetic surveys,2,2,inspect applications
-P32-O01.1,diagnose local action,2,2,inspect applications
+P32-O01.1,diagnose local action,3,3,inspect applications
 P32-O01.2,identify polarisation,3,3,inspect applications
 P32-O02.1,distinguish primary and secondary designs,5,5,inspect applications
 P32-O02.2,compare photovoltaic and chemical sources,2,2,inspect applications
@@ -776,11 +776,11 @@ P31-O01.1,types and applications,2,2,inspect applications
 P31-O02.1,isolated and connected plates,2,2,inspect applications
 P31-O03.1,relate charge voltage and capacitance,18,5,inspect applications
 P31-O04.1,plate geometry,7,3,inspect applications
-P31-O04.2,permittivity,2,2,inspect applications
+P31-O04.2,permittivity,3,3,inspect applications
 P31-O05.1,series combinations,7,3,inspect applications
 P31-O05.2,parallel and mixed arrangements,22,5,inspect applications
 P31-O06.1,energy and energy changes,17,5,inspect applications
-P30-O01.1,charge signs and quantisation,2,2,inspect applications
+P30-O01.1,charge signs and quantisation,3,3,inspect applications
 P30-O01.2,friction contact and induction,3,3,inspect applications
 P30-O02.1,detect and test charge,2,2,inspect applications
 P30-O03.1,force direction and inverse square,26,7,inspect applications
@@ -792,7 +792,7 @@ P37-O01.1,changing linkage and induced emf,15,3,inspect applications
 P37-O02.1,flux rate and motional geometry,13,3,inspect applications
 P37-O03.1,mechanical work and opposition,3,3,inspect applications
 P37-O04.1,generator rings and output,2,2,inspect applications
-P37-O05.1,turns and type,2,2,inspect applications
+P37-O05.1,turns and type,3,3,inspect applications
 P37-O06.1,transformer voltage current and power,28,5,inspect applications
 P37-O07.1,induction coil function,2,2,inspect applications
 P37-O08.1,interrupted current and voltage pulses,2,2,inspect applications
@@ -801,10 +801,10 @@ P37-O10.1,henry definition,2,2,inspect applications
 P37-O11.1,uncoupled series and parallel inductors,2,2,inspect applications
 P37-O12.1,stored magnetic energy,10,2,inspect applications
 P37-O13.1,inductor applications,2,2,inspect applications
-P37-O14.1,limit eddy current losses,2,2,inspect applications
+P37-O14.1,limit eddy current losses,3,3,inspect applications
 P37-O15.1,use eddy currents,2,2,inspect applications
 P41-O01.1,compare band occupancy and gaps,2,2,inspect applications
-P41-O02.1,distinguish intrinsic and doped material,2,2,inspect applications
+P41-O02.1,distinguish intrinsic and doped material,3,3,inspect applications
 P41-O03.1,identify mobile charge carriers,5,5,inspect applications
 P41-O04.1,junction bias and depletion,4,4,inspect applications
 P41-O04.2,transistor junctions and current balance,11,3,inspect applications
@@ -820,7 +820,7 @@ P40-O06.1,stopping voltage,2,2,inspect applications
 P40-O07.1,emission applications,2,2,inspect applications
 P40-O08.1,X-ray tube,2,2,inspect applications
 P40-O09.1,X-ray properties and uses,2,2,inspect applications
-P40-O10.1,decay equations,2,2,inspect applications
+P40-O10.1,decay equations,3,3,inspect applications
 P40-O11.1,stability and nuclear change,2,2,inspect applications
 P40-O13.1,radiation properties,4,4,inspect applications
 P40-O13.2,radiation applications,2,2,inspect applications
@@ -894,7 +894,7 @@ P01-O03.1,displacement volume,2,2,inspect applications
 P01-O03.2,geometry and grid estimates,2,2,inspect applications
 P01-O04.1,mass conversion,7,2,inspect applications
 P01-O05.1,balance and tare,2,2,inspect applications
-P01-O06.1,time units,2,2,inspect applications
+P01-O06.1,time units,3,3,inspect applications
 P01-O07.1,period timing,2,2,inspect applications
 P01-O08.1,base SI pairs,2,2,inspect applications
 P01-O09.1,derived units,13,3,inspect applications
@@ -904,7 +904,7 @@ P01-O12.1,homogeneity,2,2,inspect applications
 P01-O13.1,zero error and resolution,2,2,inspect applications
 P01-O14.1,percentage uncertainty,15,2,inspect applications
 P01-O14.2,significant figures,2,2,inspect applications
-P01-O15.1,scientific notation,2,2,inspect applications
+P01-O15.1,scientific notation,3,3,inspect applications
 P02-O01.1,curves and calipers,2,2,inspect applications
 P02-O02.1,micrometer correction,2,2,inspect applications
 P02-O03.1,distance versus displacement,2,2,inspect applications
@@ -924,9 +924,9 @@ P22-O04.1,particle versus wave motion,2,2,inspect applications
 P22-O05.1,wave speed,41,5,inspect applications
 P22-O06.1,phase and wave vector,2,2,inspect applications
 P22-O07.1,progressive equation,2,2,inspect applications
-P22-O08.1,medium requirement,2,2,inspect applications
-P22-O09.1,orientation,2,2,inspect applications
-P22-O10.1,nodes and antinodes,2,2,inspect applications
+P22-O08.1,medium requirement,3,3,inspect applications
+P22-O09.1,orientation,3,3,inspect applications
+P22-O10.1,nodes and antinodes,3,3,inspect applications
 P22-O11.1,demonstrations,2,2,inspect applications
 P22-O12.1,wave effects,3,3,inspect applications
 P22-O13.1,superposition,4,4,inspect applications
@@ -940,7 +940,7 @@ P23-O05.1,benefits and limitations,2,2,inspect applications
 P23-O06.1,travel times,31,6,inspect applications
 P24-O01.1,periodicity and noise,2,2,inspect applications
 P24-O02.1,frequency quality intensity and perception,12,9,inspect applications
-P24-O03.1,instrument design,2,2,inspect applications
+P24-O03.1,instrument design,3,3,inspect applications
 P24-O04.1,harmonics and overtones,25,5,inspect applications
 P24-O05.1,resonance examples,2,2,inspect applications
 P24-O06.1,pipe frequencies,20,6,inspect applications
@@ -969,7 +969,7 @@ P28-O06.1,vision defects and correction,6,6,inspect applications
 P29-O01.1,additive and subtractive mixing,2,2,inspect applications
 P29-O02.1,dispersion and rainbow,5,5,inspect applications
 P29-O02.2,pure spectrum,2,2,inspect applications
-P29-O03.1,selective reflection,2,2,inspect applications
+P29-O03.1,selective reflection,3,3,inspect applications
 P29-O06.1,colour filters,2,2,inspect applications
 P29-O07.1,spectrum order and calculations,31,19,inspect applications
 P29-O07.2,sources detectors and uses,10,10,inspect applications

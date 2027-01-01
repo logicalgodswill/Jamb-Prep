@@ -1,5 +1,10 @@
 # JAMB Prep development progress
 
+### Physics transfer questions • after 2a84091
+
+31 append-only items (slots 7391–7421). Addressed all 29 Physics entries of the original 86 plus two conceptually repetitive families. Conduction now separates the ice-holder baseline from the effect of area and length. Rocket thrust requires choosing exhaust direction to slow a moving spacecraft. Old practice and exam references remain intact. Blind review solved all 31, prompting four replacements for recognition-only tasks (wave orientation, emission, compass mapping and doping). Separate re-solve confirmed the replacements. See topic-review.csv for fingerprints and second-pass.csv for reasoning. Correct choices are mixed by stem before storage.
+
+57/86 priority skills remain. 7,502 identities with zero pending and 7,404 reviewed slots. Teaching and assessment still 974 skills and 594 objectives each. Local identity, integrity, offline retrieval, backup, scoring, upgrade from 2a84091 and interrupted install tests passed. Both 1,000-paper sampling runs completed. Public past-paper access failed (HTTP 403). Application means transfer judged by task steps, not a calibrated UTME difficulty. Next Mathematics, existing English mood evidence, then Chemistry.
 ### Phase 4 • Complete local teaching ledger and measure examination diversity
 
 Hosted 53134066951 passed c2aec1b. Added 105 worked checks including the four outstanding three-set regions and M11–M23. Teaching now 974/974 and 594/594 locally evidenced. Reviewed assessment representation separately remains 974/974 and 594/594. Verification ledger 7,471 identities, 4,653 calculated, 2,818 desk-reviewed, zero pending. No additional bank records in this teaching batch.

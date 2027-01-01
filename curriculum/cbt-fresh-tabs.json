@@ -5,50 +5,50 @@
   "subjects": {
     "Chemistry": {
       "adjacent_passage_reuses": 0,
-      "consecutive_max_repeat": 7,
-      "consecutive_mean_repeat": 2.1,
+      "consecutive_max_repeat": 8,
+      "consecutive_mean_repeat": 2.03,
       "difficulty_draws": {
-        "application": 11615,
-        "foundation": 22696,
-        "procedure": 5689
+        "application": 11772,
+        "foundation": 22638,
+        "procedure": 5590
       },
       "distinct_skills": 298,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.96,
-      "most_frequent_item_draws": 134,
+      "most_frequent_item_draws": 139,
       "pool_slots": 1494,
-      "sampled": 1490,
+      "sampled": 1489,
       "unsampled_skills": []
     },
     "English": {
-      "adjacent_passage_reuses": 421,
-      "consecutive_max_repeat": 25,
-      "consecutive_mean_repeat": 9.93,
+      "adjacent_passage_reuses": 412,
+      "consecutive_max_repeat": 26,
+      "consecutive_mean_repeat": 9.94,
       "difficulty_draws": {
-        "application": 8071,
-        "foundation": 51929
+        "application": 8015,
+        "foundation": 51985
       },
       "distinct_skills": 51,
       "mean_extra_same_masked_stem": 9.0,
-      "mean_linked_skills": 25.66,
-      "most_frequent_item_draws": 407,
+      "mean_linked_skills": 25.59,
+      "most_frequent_item_draws": 412,
       "pool_slots": 943,
       "sampled": 851,
       "unsampled_skills": []
     },
     "Mathematics": {
       "adjacent_passage_reuses": 0,
-      "consecutive_max_repeat": 7,
-      "consecutive_mean_repeat": 1.82,
+      "consecutive_max_repeat": 8,
+      "consecutive_mean_repeat": 1.87,
       "difficulty_draws": {
-        "application": 9268,
-        "foundation": 5895,
-        "procedure": 24837
+        "application": 9180,
+        "foundation": 5935,
+        "procedure": 24885
       },
       "distinct_skills": 209,
       "mean_extra_same_masked_stem": 0,
-      "mean_linked_skills": 39.93,
-      "most_frequent_item_draws": 209,
+      "mean_linked_skills": 39.92,
+      "most_frequent_item_draws": 224,
       "pool_slots": 1886,
       "sampled": 1886,
       "unsampled_skills": []
@@ -56,18 +56,18 @@
     "Physics": {
       "adjacent_passage_reuses": 0,
       "consecutive_max_repeat": 6,
-      "consecutive_mean_repeat": 1.36,
+      "consecutive_mean_repeat": 1.3,
       "difficulty_draws": {
-        "application": 12903,
-        "foundation": 12165,
-        "procedure": 14932
+        "application": 13758,
+        "foundation": 11689,
+        "procedure": 14553
       },
       "distinct_skills": 416,
       "mean_extra_same_masked_stem": 0,
       "mean_linked_skills": 39.98,
-      "most_frequent_item_draws": 129,
-      "pool_slots": 3050,
-      "sampled": 2937,
+      "most_frequent_item_draws": 116,
+      "pool_slots": 3081,
+      "sampled": 2984,
       "unsampled_skills": []
     }
   }

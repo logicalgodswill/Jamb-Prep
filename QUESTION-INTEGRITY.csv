@@ -6813,6 +6813,7 @@ Physics,Capacitors,local evidence,physics desk review,lesson,q1lipk29-18k4z45,An
 Physics,Capacitors,local evidence,physics desk review,lesson,q1sijc6q-1sjawvs,An isolated charged capacitor has its plate spacing doubled at fixed area. Neglect fringing. What happens to its stored energy?
 Physics,Capacitors,local evidence,physics desk review,practice,q1014lvy-goa5uq,Which component lets a radio tuning circuit select different stations by changing plate overlap?
 Physics,Capacitors,local evidence,physics desk review,practice,q10yxs1o-n2lino,"A charged capacitor is disconnected from its battery and the plate separation is doubled. Assuming a uniform field and no dielectric, its stored charge ___."
+Physics,Capacitors,local evidence,physics desk review,practice,q1bs1nst-1duaaur,"A capacitor is charged and disconnected. Filling the gap with a dielectric reduces the voltage from 12 V to 4 V. If instead the battery stayed connected throughout insertion, how would the final charge compare with the initial charge?"
 Physics,Capacitors,local evidence,physics desk review,practice,q1fbciut-1241nav,"A dielectric completely fills the space between the plates of an isolated parallel-plate capacitor. If its relative permittivity is 4, its capacitance becomes ___."
 Physics,Capacitors,local evidence,physics desk review,practice,q1lipk29-18k4z45,An ideal battery remains connected as an air gap is halved. What happens to plate charge and voltage?
 Physics,Capacitors,local evidence,physics desk review,practice,q1owntq3-12qxn1d,Which function does a reservoir capacitor perform in a rectified power supply?
@@ -7067,6 +7068,7 @@ Physics,Characteristics of sound waves,local evidence,physics desk review,practi
 Physics,Characteristics of sound waves,local evidence,physics desk review,practice,qm3r0xb-112omix,Two notes have equal intensity but different pitch. Which physical quantity necessarily differs in the simple pure-tone model?
 Physics,Characteristics of sound waves,local evidence,physics desk review,practice,qniiwdb-3u3vtd,The quality (timbre) of a note depends on ___.
 Physics,Characteristics of sound waves,local evidence,physics desk review,practice,qoi0t03-y695vp,"For a rotating disc siren with a fixed number of holes, the pitch rises when it ___."
+Physics,Characteristics of sound waves,local evidence,physics desk review,practice,qqhf74b-6wr49j,A string maker doubles the mass per unit length and halves the vibrating length. What tension relative to the original restores the original fundamental frequency?
 Physics,Characteristics of sound waves,local evidence,physics desk review,practice,qtdrar9-4koabv,"At fixed frequency, medium and listener position, which wave property most directly increases perceived loudness when increased?"
 Physics,Characteristics of sound waves,review,repeated numerical template x12,practice,q16yjojx-fxylkp,"A stretched string of length 1 m, mass per unit length 0.01 kg/m, is under a tension of 9 N. Find its fundamental frequency."
 Physics,Characteristics of sound waves,review,repeated numerical template x12,practice,q1ad9pxj-mhcwtd,"A stretched string of length 2 m, mass per unit length 0.01 kg/m, is under a tension of 1 N. Find its fundamental frequency."
@@ -7170,6 +7172,7 @@ Physics,Conduction of electricity through liquids and gases,local evidence,physi
 Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,q1je7f5j-puepm7,A charge of 2400 C deposits 0.72 g of a metal. The electrochemical equivalent of the metal is ___.
 Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,q4kka2m-g34stc,A neon sign and a filament lamp glow for different reasons. Which observation is characteristic of the neon discharge?
 Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,q7zd750-4a1xoq,"According to Faraday’s first law, the mass deposited during electrolysis is proportional to ___."
+Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,qcq5p10-1tl4sjm,A conductivity meter gives a low reading in distilled water. Dissolving sugar changes little but dissolving salt in a fresh sample increases the reading sharply. Which further result supports mobile ions rather than dissolved mass as the cause?
 Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,qcr9dsw-wcqw14,Why can a sufficiently strong electric field make an initially weakly conducting gas conduct much more strongly?
 Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,qcv9v4a-tsff4e,Pure solid sodium chloride and a sugar solution conduct very poorly. Why do they differ from molten sodium chloride?
 Physics,Conduction of electricity through liquids and gases,local evidence,physics desk review,practice,qdry313-1q6wgob,"In electroplating, the object to be plated is made the ___."
@@ -7481,6 +7484,7 @@ Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics 
 Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qo02h6r-bwbr1v,Which device can detect ultraviolet radiation through the photoelectric effect?
 Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qodofx0-cw3n7s,Which of these electromagnetic radiations has the shortest wavelength?
 Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qoek8km-9ild8y,The colour of light with the longest wavelength is ___.
+Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qqwim7j-ziqxnp,A green symbol is printed on white paper. The ink reflects only green and reflects it as strongly as the paper. Under which illumination does the symbol disappear against the bright background?
 Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qx1zubj-146ys6h,"In addition to dispersion, which pair of processes directs sunlight back towards an observer in a primary rainbow?"
 Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qy5conr-iul07l,Which listed radiation is emitted when an excited nucleus loses energy without changing proton or mass number?
 Physics,Dispersion of light and electromagnetic spectrum,local evidence,physics desk review,practice,qzxy36o-zzyv28,Which band in the conventional spectrum order lies beyond X-rays towards higher photon energy?
@@ -7744,6 +7748,7 @@ Physics,Electric cells,local evidence,physics desk review,practice,qi0pc8-2r9wn6
 Physics,Electric cells,local evidence,physics desk review,practice,qjdcyz6-9p0pq8,Two identical cells connected in parallel with the same polarity have a combined e.m.f. that is ___.
 Physics,Electric cells,local evidence,physics desk review,practice,qoxa2bz-be7e4r,Polarisation is reduced by ___.
 Physics,Electric cells,local evidence,physics desk review,practice,qr427hk-19oph4,Which change most directly reduces the internal resistance of a simple cell?
+Physics,Electric cells,local evidence,physics desk review,practice,qyjkus7-2y6vv1,An unused simple cell loses zinc even with its external circuit open. Which comparison best tests whether local action is responsible?
 Physics,Electric cells,review,repeated numerical template x10,practice,q12ajfv6-1g9qycw,A cell of e.m.f. 12 V and internal resistance 1 Ω supplies a 5 Ω resistor. Find the terminal voltage.
 Physics,Electric cells,review,repeated numerical template x10,practice,q1cy2l0n-oi6t09,A cell of e.m.f. 24 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.
 Physics,Electric cells,review,repeated numerical template x10,practice,q1ikp3xp-19sshgr,A cell of e.m.f. 12 V and internal resistance 2 Ω supplies a 4 Ω resistor. Find the terminal voltage.
@@ -7918,6 +7923,7 @@ Physics,Electrical energy and power,local evidence,physics desk review,practice,
 Physics,Electrical energy and power,local evidence,physics desk review,practice,q1f5dbuk-p1yvwc,A fuse is rated at 13 A. Which appliance is most suitable for this fuse on a 230 V supply?
 Physics,Electrical energy and power,local evidence,physics desk review,practice,q1fpddp6-u7gqfo,A 2 kW heater is connected to a 200 V supply. The approximate current drawn is ___.
 Physics,Electrical energy and power,local evidence,physics desk review,practice,q1qpsnqd-1sgmefz,A 100 W lamp operates for 2 hours. Energy used is ___.
+Physics,Electrical energy and power,local evidence,physics desk review,practice,q1quracv-121mvnx,Two identical resistive lamps operate in parallel on an ideal supply. A third identical lamp is connected in parallel. What happens to the total supply current and the power of each original lamp?
 Physics,Electrical energy and power,local evidence,physics desk review,practice,q1tlsagv-1wr66hx,A 60 W lamp is connected to a 240 V supply. Its resistance when operating normally is ___.
 Physics,Electrical energy and power,local evidence,physics desk review,practice,q1vtcq5i-d12p66,The fuse is placed in the ___ wire.
 Physics,Electrical energy and power,local evidence,physics desk review,practice,q1wep7zb-6mxnlp,Why is electrical power transmitted over long distances at very high voltage?
@@ -8099,6 +8105,7 @@ Physics,Electromagnetic induction,local evidence,physics desk review,lesson,qjd7
 Physics,Electromagnetic induction,local evidence,physics desk review,lesson,qlii7me-1mcs69g,A rotating coil has each end connected to its own continuous metal ring. What reaches the stationary brushes in a uniform magnetic field when the coil rotates about a diameter perpendicular to the field?
 Physics,Electromagnetic induction,local evidence,physics desk review,lesson,qmmbnqq-ompjtm,"According to Lenz’s law, an induced current flows in a direction that ___."
 Physics,Electromagnetic induction,local evidence,physics desk review,lesson,qxm9tfo-ci5yim,A generator becomes harder to turn when a lamp is connected. Which conserved quantity explains why the lamp needs extra mechanical input?
+Physics,Electromagnetic induction,local evidence,physics desk review,practice,q167pv6l-s9jl8x,"Two transformer cores are built from the same thin sheets. One has conducting bridges linking the sheets at both edges. With the same alternating flux, why might this core run hotter?"
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,q1ba6uty-1v9jtp0,An aluminium disc swings between magnetic poles. Cutting radial slots makes it swing for longer. What has been reduced?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,q1faew96-84iroc,A magnet falling down a copper tube slows as the tube warms. Which quantity is conserved as mechanical work becomes heat?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,q1nz00l4-kovofw,The current in a primary coil changes and induces an e.m.f. in a nearby secondary coil. This is an example of ___.
@@ -8108,6 +8115,7 @@ Physics,Electromagnetic induction,local evidence,physics desk review,practice,q2
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,q5kn4ws-bs7kao,A conducting disc slows between magnetic poles without touching them. Slots cut through the disc weaken the braking. Why?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,q6sca07-5qvr8p,Why can a choke reduce alternating ripple in a DC supply with little steady power loss?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,q8qv148-10uaoy6,A circuit designer wants to oppose rapidly varying current while passing steady current with little resistive loss. Which component best meets that description?
+Physics,Electromagnetic induction,local evidence,physics desk review,practice,qay6ppm-1apmsdc,A transformer gives 24 V from a 240 V AC supply. A technician uses half the original secondary turns via a centre tap and applies 120 V AC to the original primary. What ideal output results?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,qh11d3m-x2whaq,What is the purpose of an induction coil in a traditional spark ignition circuit?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,qhmy764-439j4e,An ideal transformer raises the voltage from the primary to the secondary. Which winding arrangement does this require?
 Physics,Electromagnetic induction,local evidence,physics desk review,practice,qhybmsp-tx5mqd,A step-up transformer has ___.
@@ -8278,6 +8286,7 @@ Physics,Electrostatics,local evidence,physics desk review,lesson,qah9vau-selyf4,
 Physics,Electrostatics,local evidence,physics desk review,lesson,qc3o1hp-pkp0dh,A neutral plastic strip gains electrons from a neutral cloth. The pair is isolated. Which statement follows?
 Physics,Electrostatics,local evidence,physics desk review,lesson,qufvb61-bi7nhn,"At the midpoint between equal and opposite point charges, which statement holds with zero potential at infinity?"
 Physics,Electrostatics,local evidence,physics desk review,practice,q1a5iklr-1wjablb,An initially neutral conductor is earthed near a charged rod. Earth is removed before the rod. Its final charge has a sign ___ that of the rod.
+Physics,Electrostatics,local evidence,physics desk review,practice,q1ey88xu-6pseny,An oil drop initially carries −3.2 × 10⁻¹⁹ C. A detector reports a final positive charge after three electrons leave. Which final reading is consistent with e = 1.6 × 10⁻¹⁹ C?
 Physics,Electrostatics,local evidence,physics desk review,practice,q1hpgub0-lmee9a,"Two equal positive charges are separated by 0.20 m. At their midpoint, the resultant electric field is ___."
 Physics,Electrostatics,local evidence,physics desk review,practice,q1jg276t-okq7dz,"A small isolated sphere acquires a charge of −4.8 × 10⁻¹⁹ C. Taking e = 1.6 × 10⁻¹⁹ C, what change accounts for it if initially neutral?"
 Physics,Electrostatics,local evidence,physics desk review,practice,q1khu9f4-crx65c,"When a charged body is brought near an uncharged electroscope cap, the leaves diverge because of ___."
@@ -8473,6 +8482,7 @@ Physics,Elementary modern physics,local evidence,physics desk review,practice,qj
 Physics,Elementary modern physics,local evidence,physics desk review,practice,qm3ye2n-vk5tvl,Which emission is generally suitable for monitoring thin paper thickness by partial absorption?
 Physics,Elementary modern physics,local evidence,physics desk review,practice,qnpjjtf-13d6br,Which statement correctly compares the energy source of the Sun with that of a conventional uranium power reactor?
 Physics,Elementary modern physics,local evidence,physics desk review,practice,qrmci6j-zi18jx,"For typical emissions from radioactive sources, which of these generally has the greatest penetrating power?"
+Physics,Elementary modern physics,local evidence,physics desk review,practice,qspxmls-1ol97y2,A nucleus changes from mass number 222 and proton number 86 to mass number 214 and proton number 84. Only alpha and beta-minus decays occur. Which sequence of counts is possible?
 Physics,Elementary modern physics,local evidence,physics desk review,practice,qt0ggxc-4vhz1c,Gamma rays are ___.
 Physics,Elementary modern physics,review,repeated numerical template x14,practice,q19whcs4-1ncsg4k,A radioactive sample has a half-life of 3 days. What fraction remains after 9 days?
 Physics,Elementary modern physics,review,repeated numerical template x14,practice,q1bns438-fncxg4,A radioactive sample has a half-life of 3 days. What fraction remains after 15 days?
@@ -8665,6 +8675,7 @@ Physics,Equilibrium of forces,local evidence,physics desk review,practice,q135u7
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q13lcbb-q6t7p,The equilibrium of a cone balanced on its apex is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q15qota7-1vhc4kh,"A uniform beam is in equilibrium under three vertical forces. If 40 N acts upward and 15 N downward, the other downward force is ___."
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q16ou1lt-1nogcer,"Two hands apply equal, opposite tangential forces to opposite ends of a steering wheel diameter. Why can it turn without a resultant push?"
+Physics,Equilibrium of forces,local evidence,physics desk review,practice,q196vbrb-1ic5ekx,A board hangs at rest from two sloping cords attached at different points. Its only other force is weight. The extended cord lines intersect to the left of the vertical through its centre of gravity. What should a student conclude before using Lami’s theorem?
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1b6yljs-1cmohq0,"Three coplanar concurrent forces keep a particle in equilibrium. If their magnitudes are 5 N, 12 N and 13 N, the angle opposite the 13 N force is ___."
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1bpzbt6-1dkuxji,The equilibrium of a cone resting on its base is ___.
 Physics,Equilibrium of forces,local evidence,physics desk review,practice,q1bwnj92-17pshi4,Three coplanar forces keep a particle in equilibrium. Their resultant is ___.
@@ -8844,6 +8855,7 @@ Physics,Force on a current-carrying conductor,local evidence,physics desk review
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,lesson,qrgoof5-1mkmpwl,Which basic meter can respond directly to both steady current and alternating current without a rectifier?
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q12ttd8u-itnfti,"In Fleming’s left-hand rule, the thumb points in the direction of ___."
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q14m662v-m2unpd,"In Fleming’s left-hand rule, the thumb shows ___."
+Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q172pqyk-5qp3va,Two long parallel wires initially carry equal currents in the same direction. One current reverses and doubles in magnitude while the separation triples. How does force per unit length change?
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1caekbp-1g3amth,"In a simplified carbon microphone, compression reduces the resistance of carbon granules. What happens to the current from a fixed-voltage supply as a sound wave alternately compresses and relaxes the granules?"
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1cihshn-11lz3wn,A basic permanent-magnet moving-coil meter without a rectifier and a moving-iron meter are connected separately to a suitable 50 Hz sinusoidal supply. Which response is expected?
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1g9ce4r-vvmdj1,Conventional current flows to the right and the field points into the page. The current alone is reversed. Where does the force now point?
@@ -8852,6 +8864,7 @@ Physics,Force on a current-carrying conductor,local evidence,physics desk review
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1j9ncf2-106ekok,"In a simple d.c. motor, continuous slip rings replace the split ring. What fails after the coil passes its first zero-torque position?"
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1lhs17b-pnq80z,A positive ion enters a uniform magnetic field exactly along the field. The field strength doubles while the entry direction stays parallel in a second trial. What magnetic deflection occurs in the two trials?
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1lu0jy8-13qd3ls,A d.c. motor changes direction of the current in the coil every half-turn using ___.
+Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1nxjjz4-1qvxnai,A conductor initially perpendicular to a uniform field experiences a force F. Its current doubles and it is turned to 30° to the field. The active length is unchanged. Find the new force magnitude.
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1nzb5l7-1l76ckv,"In Fleming’s left-hand rule, the thumb points in the direction of the ___."
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q1oguq0w-a2qtbi,A shunt is connected in ___ with a galvanometer to make an ammeter.
 Physics,Force on a current-carrying conductor,local evidence,physics desk review,practice,q2wema7-1gnzn9p,The direction of force on a current-carrying wire in a magnetic field is determined by ___.
@@ -9463,6 +9476,7 @@ Physics,Heat transfer,local evidence,physics desk review,lesson,qtkgykb-12smd09,
 Physics,Heat transfer,local evidence,physics desk review,practice,q11c5ad3-1nmnsrp,Which mode of heat transfer can occur through a vacuum?
 Physics,Heat transfer,local evidence,physics desk review,practice,q13v7spp-1boo6bd,"On a sunny afternoon, air over the coast rises as land warms rapidly. Which way does the replacement air flow near the surface?"
 Physics,Heat transfer,local evidence,physics desk review,practice,q19lg45u-2nbl2u,"In a vacuum flask, the silvered walls reduce heat loss by ___."
+Physics,Heat transfer,local evidence,physics desk review,practice,q1el5ifz-xn4j1f,"In a steady conduction test rod X melts 12 g of ice in 4 minutes. An identical ice holder without a rod melts 2 g in that time. Rod Y has twice the length and three times the area of X. With the same material, end temperatures and background heating, what total mass melts in Y’s holder in 4 minutes?"
 Physics,Heat transfer,local evidence,physics desk review,practice,q1hd8qy0-8wm39g,The silvered walls of a vacuum flask reduce ___.
 Physics,Heat transfer,local evidence,physics desk review,practice,q1i0ar1j-1snohw3,The rate of conduction through a rod does NOT depend on ___.
 Physics,Heat transfer,local evidence,physics desk review,practice,q1mvbvz3-36w9ep,Why is a cooking-pot handle commonly made from wood or heat-resistant plastic?
@@ -9470,6 +9484,7 @@ Physics,Heat transfer,local evidence,physics desk review,practice,q1q3sz50-1uzuc
 Physics,Heat transfer,local evidence,physics desk review,practice,q1r2k807-1em7xj1,In a four-stroke petrol engine which stroke normally delivers useful work from the expanding hot gases?
 Physics,Heat transfer,local evidence,physics desk review,practice,q1vtu0ag-13u2hc0,Heat from the Sun reaches the Earth by ___.
 Physics,Heat transfer,local evidence,physics desk review,practice,q2fsm62-yknjl4,Why can a chemical rocket operate beyond the atmosphere while a conventional air-breathing turbojet cannot?
+Physics,Heat transfer,local evidence,physics desk review,practice,q8th6ab-1ekiia5,A spacecraft moving east needs a westward change of velocity without turning its nose. One proposed engine draws in air and expels it east. A second expels stored gas through a selectable nozzle. In vacuum which plan works?
 Physics,Heat transfer,local evidence,physics desk review,practice,qbpk5jx-pad5sd,Two identical metal cans contain equal masses of hot water at the same temperature. Only their outer finishes differ. Which comparison best tests emission?
 Physics,Heat transfer,local evidence,physics desk review,practice,qcbe064-1fg1iky,"In a vacuum flask, heat loss by radiation is reduced by ___."
 Physics,Heat transfer,local evidence,physics desk review,practice,qdeoq53-1d3drkj,A land breeze blows ___.
@@ -9611,6 +9626,7 @@ Physics,Introductory electronics,local evidence,physics desk review,lesson,qdnij
 Physics,Introductory electronics,local evidence,physics desk review,lesson,qiuh8if-6kylbv,A silicon solar cell is classified as a ___.
 Physics,Introductory electronics,local evidence,physics desk review,lesson,quvq89k-11nbc00,"In a transistor operating as an amplifier, the emitter-base junction is usually ___."
 Physics,Introductory electronics,local evidence,physics desk review,lesson,qy3lodk-prom0i,A solar panel feeds a battery and a load through a controller with low-voltage disconnect. The purpose of this controller is to ___.
+Physics,Introductory electronics,local evidence,physics desk review,practice,q11i3dk1-1r7dm2z,"A silicon wafer initially contains 8 × 10¹⁴ fully ionised phosphorus donors per cm³. Boron acceptors are then introduced. Neglect intrinsic carriers, assume full ionisation and one-for-one compensation. Which addition per cm³ gives holes as majority carriers at approximately 2 × 10¹⁴ per cm³?"
 Physics,Introductory electronics,local evidence,physics desk review,practice,q12krb92-1dkh0qm,A transistor is mainly used for ___.
 Physics,Introductory electronics,local evidence,physics desk review,practice,q16m6m0t-cgg8un,Which mobile carriers in silicon correspond to missing electrons in otherwise filled bonds?
 Physics,Introductory electronics,local evidence,physics desk review,practice,q196x6q1-xruih9,Why is a piece of n-type silicon normally neutral despite the excess of mobile electrons over holes?
@@ -9773,6 +9789,7 @@ Physics,Light energy,local evidence,physics desk review,practice,q12wexc6-18i114
 Physics,Light energy,local evidence,physics desk review,practice,q15nmijn-1q6jwtl,Which natural source supplies the visible radiation reflected by the Moon?
 Physics,Light energy,local evidence,physics desk review,practice,q16tscw7-1caay6p,A 600 nm wave in air enters glass of index 1.5. Which change occurs?
 Physics,Light energy,local evidence,physics desk review,practice,q19okwlf-c14zzh,"At a site inside the lunar umbra in daytime, which alignment explains the darkness?"
+Physics,Light energy,local evidence,physics desk review,practice,q1nwgwzx-10zqe99,"Two displays look equally bright in a lit room. A sensor measures light from each at three successive external illumination levels of 100, 50 and 0 units. After subtracting detector background, X gives 90, 60, 30 and Y gives 80, 40, 0. Assume steady emission and reflection proportional to illumination. Which account fits?"
 Physics,Light energy,local evidence,physics desk review,practice,q1q7dclf-4jjt7p,A satellite sees a small dark patch crossing Earth during an eclipse. Which arrangement casts that shadow?
 Physics,Light energy,local evidence,physics desk review,practice,q1x8ouv9-18dwlsx,Why does greatly widening a small pinhole make a projected image brighter but less sharp?
 Physics,Light energy,local evidence,physics desk review,practice,q3ulhhq-mbwibm,"A pinhole camera gives a dim, sharp image. Its hole is enlarged well beyond the optimum diameter while the screen stays fixed. What happens in geometrical optics?"
@@ -10041,6 +10058,7 @@ Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,
 Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1d731d6-17yj4fw,"A straight vertical wire carries current upwards. Viewed from above, the magnetic field around it is ___."
 Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1e3l0d7-svjcth,A steel needle is magnetised inside a solenoid. The experiment is repeated from the same initial state with current reversed and coil winding unchanged. What changes?
 Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1estp4y-1911bbk,Which core is best for a lifting electromagnet that must release scrap immediately when switched off?
+Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1h0ulzk-1curhr2,A student maps a bar magnet using a compass whose painted tip was mistakenly marked on its south-seeking end. The plotted arrows leave end X and curve towards end Y outside the magnet. What correction is needed if the arrowheads followed the painted tip?
 Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1jefpu0-3qtd7o,Two long parallel wires carry equal currents in opposite directions. What is the force between them?
 Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1of6qpt-1q9a6gj,The angle of dip at the magnetic equator is ___.
 Physics,Magnets and magnetic fields,local evidence,physics desk review,practice,q1osmste-1to00lm,Two long parallel wires carry currents in the same direction. The wires ___.
@@ -10203,6 +10221,8 @@ Physics,Measurements and units,local evidence,physics desk review,practice,q1k3a
 Physics,Measurements and units,local evidence,physics desk review,practice,q1nuth4b-a6pvfv,A map shows a winding footpath. Which measurement best estimates its length along the bends?
 Physics,Measurements and units,local evidence,physics desk review,practice,q1o1upv6-1gizofk,Which of these is a derived unit?
 Physics,Measurements and units,local evidence,physics desk review,practice,q1p4df9s-1ljh2y4,A position-time graph is a straight line rising uniformly with time. Its gradient represents ___.
+Physics,Measurements and units,local evidence,physics desk review,practice,q1r3ydbu-1m8ftzi,A logger records 251 flashes from the first at 09:59:59.750 to the last at 10:00:00.250. The flashes are equally spaced. What sampling period matches the flash repetition period?
+Physics,Measurements and units,local evidence,physics desk review,practice,q1sl141h-1139d8b,A filter retains 3.0 × 10⁵ particles each of mass 4.0 × 10⁻⁹ g. A balance displays milligrams. What increase does it show in standard form?
 Physics,Measurements and units,local evidence,physics desk review,practice,q1w3xa7i-14gteas,"Which proposed relation is dimensionally possible for distance s, initial speed u, acceleration a and time t?"
 Physics,Measurements and units,local evidence,physics desk review,practice,q28mbhg-oy4l5q,"In a fixed east–north grid a station is at (−2, 4) km and a tower at (3, −1) km. If the origin is moved to the station without rotating the axes, what are the tower coordinates?"
 Physics,Measurements and units,local evidence,physics desk review,practice,q7xj4m7-3vf565,"A rescue team follows a bearing of 325° from base to a shelter. What is the bearing from the shelter back to base, using the same north reference?"
@@ -10400,8 +10420,10 @@ Physics,Motion,local evidence,physics desk review,practice,q1a2vx5b-aup3ob,A vel
 Physics,Motion,local evidence,physics desk review,practice,q1b9sv19-v2dlvz,An object completes one revolution in 4 s. Its angular speed is ___.
 Physics,Motion,local evidence,physics desk review,practice,q1briujy-181sev8,An empty trolley and a loaded trolley move on a smooth level track. Which quantity explains the greater resistance of the loaded trolley to a change in velocity?
 Physics,Motion,local evidence,physics desk review,practice,q1c9z98t-q3l4td,A ball is projected horizontally at 15 m/s from a 20 m cliff. Take g=10 m/s². How far from the foot of the cliff does it land?
+Physics,Motion,local evidence,physics desk review,practice,q1eja68m-qz0ylu,"A velocity graph joins (0 s, 4 m/s), (2 s, 0) and (5 s, −4 m/s) by straight lines. A tracker reports displacement and total distance in that order. What should it show?"
 Physics,Motion,local evidence,physics desk review,practice,q1o3pm7m-oxvisk,Which set contains only interactions that can act across a vacuum?
 Physics,Motion,local evidence,physics desk review,practice,q1o9e1ru-1rsjhqu,A 2 kg object moves at 10 m/s in a circle of radius 5 m. What centripetal force is required?
+Physics,Motion,local evidence,physics desk review,practice,q1otaksc-59tm48,"Two identical simple harmonic oscillators have the same amplitude and period. At one instant X is halfway from equilibrium to its positive extreme, moving outwards. Y is at the same position moving inwards. Compare their velocities and accelerations."
 Physics,Motion,local evidence,physics desk review,practice,q1oya5y0-1rcfh0e,A swimmer pushes water backwards. Why does the reaction fail to cancel this push on a force diagram of the swimmer?
 Physics,Motion,local evidence,physics desk review,practice,q1qgcsa8-qnjtrw,At what position in SHM is the magnitude of acceleration maximum?
 Physics,Motion,local evidence,physics desk review,practice,q1sel55a-m984am,A bicycle wheel rolls straight without slipping. Which description combines the motion of its centre and its spin?
@@ -10426,6 +10448,7 @@ Physics,Motion,local evidence,physics desk review,practice,qrsyxgn-xeb63r,A bead
 Physics,Motion,local evidence,physics desk review,practice,qsyk9wu-1dznti6,A marked point on the rim of a wheel rolling without slipping is observed from the ground. Which description explains its path?
 Physics,Motion,local evidence,physics desk review,practice,qu19uc1-4b5ngz,A 0.2 kg ball changes velocity from 10 m/s east to 5 m/s west. Find the impulse.
 Physics,Motion,local evidence,physics desk review,practice,qujf91i-10z6un0,"An ideal projectile leaves level ground with horizontal component p and upward component q. Which triple gives flight time, peak height and range on returning to ground?"
+Physics,Motion,local evidence,physics desk review,practice,qwop9pp-1d3yp43,A ball leaves a level bench horizontally and lands 1.2 m from its edge. Another leaves at half the speed from a platform four times as high. Neglect drag. How far from its edge does it land?
 Physics,Motion,local evidence,physics desk review,practice,qwqigpt-1epw2v1,"A simple pendulum has length 0.4 m. Taking g=10 m/s², its period is approximately ___."
 Physics,Motion,local evidence,physics desk review,practice,qzw0bpn-1btbzhh,A car accelerates uniformly from 10 m/s to 30 m/s over a distance of 200 m. Find the acceleration.
 Physics,Motion,review,short explanation,lesson,q1a2vx5b-aup3ob,A velocity-time graph rises uniformly from 4 m/s to 12 m/s in 5 s. What displacement is represented?
@@ -10702,6 +10725,7 @@ Physics,Pressure,local evidence,physics desk review,lesson,q1jpg0f4-3m7d48,"Whic
 Physics,Pressure,local evidence,physics desk review,lesson,q9nda04-1gc4lcs,Which quantity is expressed in pascals?
 Physics,Pressure,local evidence,physics desk review,lesson,qeircnc-100yre2,Atmospheric pressure ___ as altitude increases.
 Physics,Pressure,local evidence,physics desk review,lesson,qnn71rg-kbrvxs,Two open vessels contain the same liquid. A wide vessel and a narrow one have identical liquid depths and horizontal bases. What is equal at the bases?
+Physics,Pressure,local evidence,physics desk review,practice,q14k9uwk-a5nckw,A sealed rigid container is closed at sea level and taken to a mountain at unchanged gas temperature. At sea level the inside and outside pressures matched. How does the net pressure force on its flat lid change?
 Physics,Pressure,local evidence,physics desk review,practice,q161o0bq-1ajj6k,"A narrow vertical tube and a broad tank are connected below the surface of the same stationary liquid. Both are open to the air. Neglect capillary effects. At the same depth, how do pressures on two equal small horizontal sensors compare?"
 Physics,Pressure,local evidence,physics desk review,practice,q1homzf4-k7up1i,The atmospheric pressure ___ as altitude increases.
 Physics,Pressure,local evidence,physics desk review,practice,q1jpg0f4-3m7d48,"Which device senses atmospheric pressure through deformation of a sealed, partly evacuated metal capsule?"
@@ -11399,7 +11423,9 @@ Physics,Scalars and vectors,local evidence,calculated,practice,qzeqv2t-p5c4a9,Tw
 Physics,Scalars and vectors,local evidence,physics desk review,lesson,qm116uv-1q1q5at,A cyclist turns a corner at constant speed. Why does the velocity change?
 Physics,Scalars and vectors,local evidence,physics desk review,lesson,qp23vqr-17b8dn7,Which is a vector?
 Physics,Scalars and vectors,local evidence,physics desk review,practice,q15f7pmm-1g6s0hy,"On a vector diagram the tip lies 3 squares west and 4 squares north of the tail. One square represents 2 m/s. With east positive, which pair gives the eastward component and the speed?"
+Physics,Scalars and vectors,local evidence,physics desk review,practice,q1hp1dxm-t2wgtw,A box weighing 90 N remains on a horizontal floor. Two ropes each pull with 30 N at 60° to the upward vertical on opposite sides. What normal force does the plate under the box measure?
 Physics,Scalars and vectors,local evidence,physics desk review,practice,q1kbqkw6-1i60n88,Displacement is a ___ quantity.
+Physics,Scalars and vectors,local evidence,physics desk review,practice,q1trjeqt-xesy9j,"Two tugs pull equally at bearings 030° and 150°, each with 8 kN. Which single pull would balance them?"
 Physics,Scalars and vectors,local evidence,physics desk review,practice,q3g1ahk-lqhaka,Two trucks each pull on the same load with 500 N along a straight road. Which further information is essential to tell whether their combined pull is zero or 1000 N?
 Physics,Scalars and vectors,local evidence,physics desk review,practice,qaucvya-1foyc8,Velocity is a ___ quantity.
 Physics,Scalars and vectors,local evidence,physics desk review,practice,qifn15r-1cqxiiv,Momentum is a ___ quantity.
@@ -11804,6 +11830,7 @@ Physics,Structure of matter and kinetic theory,local evidence,physics desk revie
 Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q12cm087-zop3k1,Brownian motion is evidence for ___.
 Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q17gddnx-wn1dqn,The molecular theory explains the rise of water in a capillary tube by ___.
 Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q17jqm6f-1bsmsyb,A pure solid is heated steadily at constant pressure. During melting the temperature is constant. What happens to the energy supplied?
+Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q1gcgf5e-ddeowg,A membrane allows dye molecules through. Both sides now have equal dye concentration. A few molecules on the left are individually tagged without changing their motion. What would best show dynamic equilibrium?
 Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q1hl0541-1yi2fqn,Perfume vapour spreads through still air from a region of high concentration to regions of low concentration. This process is called ___.
 Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q1id6v01-y2pvsl,"According to the kinetic theory, the pressure exerted by a gas is caused by ___."
 Physics,Structure of matter and kinetic theory,local evidence,physics desk review,practice,q1j2qiwp-13d50ln,Which sample consists of molecules of a single element?
@@ -12371,14 +12398,17 @@ Physics,Waves,local evidence,physics desk review,practice,q1j4t4q0-ggdmr8,"Two c
 Physics,Waves,local evidence,physics desk review,practice,q1kmyjq9-rdru0z,"In a stationary wave, the distance between a node and its nearest antinode is"
 Physics,Waves,local evidence,physics desk review,practice,q1l4va2u-9dulwu,"For a progressive wave y=A sin(ωt−kx), the wave travels in the ___."
 Physics,Waves,local evidence,physics desk review,practice,q1rpuxe6-ypgty8,Two coherent sources start in phase. At a point the path difference is 2λ. The interference is ___.
+Physics,Waves,local evidence,physics desk review,practice,q1ruzdd6-e1r70o,A bell in an evacuated jar is still heard faintly when bolted to its base. Its vibration amplitude is held fixed. Which change most directly tests whether the support carries the sound?
 Physics,Waves,local evidence,physics desk review,practice,q1um3y7g-1v4z14u,Which of these cannot travel through a vacuum?
 Physics,Waves,local evidence,physics desk review,practice,q1xt3dow-1rjc1go,Which barrier opening gives pronounced spreading of incident plane waves of wavelength 2 cm?
 Physics,Waves,local evidence,physics desk review,practice,q371gto-158c4qe,"A vibrating blade touches water 15 times per second, producing one crest per touch. The crests travel at 0.60 m/s. What distance separates successive crests?"
 Physics,Waves,local evidence,physics desk review,practice,q5qp26c-1l4ml50,Which of these is a transverse wave?
 Physics,Waves,local evidence,physics desk review,practice,q61me9w-b7l69s,A transverse pulse travels east along a taut horizontal string. A marked point rises and returns. Which displacement describes the marked point during the pulse?
 Physics,Waves,local evidence,physics desk review,practice,q66mg0x-hk6nwj,A siren emitting a steady frequency passes a stationary listener. Why does the pitch fall as it recedes?
+Physics,Waves,local evidence,physics desk review,practice,q83bzvs-1f9i93y,A string fixed at both ends forms three equal loops over 1.2 m. A paper rider is placed 0.6 m from the left end. Which prediction fits the standing wave?
 Physics,Waves,local evidence,physics desk review,practice,qc8562d-1evo6rj,A pulse reaches a light flag on a long rope and briefly lifts it. Which conclusion follows?
 Physics,Waves,local evidence,physics desk review,practice,qcp3086-lcx3hs,A wave has a path difference of one-quarter wavelength between two points. Their phase difference is ___.
+Physics,Waves,local evidence,physics desk review,practice,qgsy6c2-1uuyb2c,An eastward pulse on a spring is known to be purely longitudinal or purely transverse in the horizontal plane. A camera looking along the spring axis shows no sideways motion of a marked coil. A second camera above the spring confirms the mark oscillates. Which record would support the same conclusion if the spring and driver were rotated 90° to send the pulse north?
 Physics,Waves,local evidence,physics desk review,practice,qii31le-1agegbg,A single pulse on a stretched string lifts a small ring at the far end. A marked point midway returns to its original position. Which conclusion is supported?
 Physics,Waves,local evidence,physics desk review,practice,qiub45s-4dgaqa,A spring lies along a bench. Which action best demonstrates a longitudinal pulse and provides evidence of its direction of vibration?
 Physics,Waves,local evidence,physics desk review,practice,qlwc2ow-1htjdgy,A ripple tank dipper is driven twice as fast in the same depth. What changes first at the source?
@@ -12603,6 +12633,7 @@ Physics,"Work, energy and power",local evidence,physics desk review,practice,qna
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qnngnst-1nav8dz,A force of 20 N moves an object 3 m in its direction. Work done is ___.
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qqsrxv-k54b0l,A borehole pump fills an elevated tank at midday so taps work after sunset. What store drives flow later?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qr5615v-183n2ob,Which observation most directly links a reliable electricity supply to public health development?
+Physics,"Work, energy and power",local evidence,physics desk review,practice,qt5prn0-itlvty,"A community burns wood for electricity. Annual harvest is 900 tonnes and regrowth is 600 tonnes, with no other stock changes. Which conclusion follows?"
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qvd0wum-1p38fk6,"Two motors lift the same load through the same height at steady speeds. A takes half as long. Compared with B, A delivers"
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qynjiuu-120pwle,An oil spill coats the surface of a shallow creek and nearby mangrove roots. Which pair of effects can occur together?
 Physics,"Work, energy and power",local evidence,physics desk review,practice,qyqldkf-icpa8n,Which evidence supports a hydroelectric site while addressing a major environmental risk?
