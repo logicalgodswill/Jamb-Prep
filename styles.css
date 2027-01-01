@@ -59,3 +59,4 @@
 [data-theme=dark] .ck-eq{background:#94c4ff}
 [data-theme=dark] .passage mark{color:#14213d}
 [data-theme=dark] .lesson-meta{color:#a7ccff}
+#sectionJump{display:block;width:100%;max-width:100%;min-height:44px;margin:12px 0}

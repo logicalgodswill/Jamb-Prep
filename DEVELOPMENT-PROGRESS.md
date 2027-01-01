@@ -1,5 +1,71 @@
 # JAMB Prep development progress
 
+### Phase 4 • Complete local teaching ledger and measure examination diversity
+
+Hosted 53134066951 passed c2aec1b. Added 105 worked checks including the four outstanding three-set regions and M11–M23. Teaching now 974/974 and 594/594 locally evidenced. Reviewed assessment representation separately remains 974/974 and 594/594. Verification ledger 7,471 identities, 4,653 calculated, 2,818 desk-reviewed, zero pending. No additional bank records in this teaching batch.
+
+Local regression passed offline retrieval for 948 evidence headings and 132 unique lesson keys, theme, deep links, navigation, CBT selection and scoring, save formats, backup, cache and interrupted upgrade from c2aec1b. A runtime-only archive passed offline dark-mode diagram and direct practice checks at emulated 360 × 720. Both 1,000-paper series sampled all skills with no unlabelled draws. See PHASE4.md for interpretation. New diversity report flags 198 dominant prompts, 327 vocabulary clusters at skill level, 16 identical-answer skills and 350 without labelled application. These are overlapping review cues. Outstanding legacy integrity warnings include 2,573 numerical-template, 661 short-explanation and 102 similar stem/key flags.
+
+Next inspect P21-O02.1 in the existing bank for alternative experimental comparisons, then the 86 two-question skills lacking application labels. Retain blind review for new authored items. Pending physical itel A06 trials, independent lesson moderation, exam difficulty calibration and final 2027 syllabus confirmation. No release authorised. Observed prior Study-release merge ea151d7e and Pages run 53053845455. This batch targets phase3-curriculum only.
+
+### Phase 4 • Mathematics M02–M10
+
+Hosted 53133803069 passed 998a77e. Added 74 worked checks in 62 sections covering arithmetic, commercial applications, indices, logs, surds, sets, polynomials, variation, inequalities, sequences, operations and matrices. Teaching ledger now 869/974 skills and 562/594 objectives. Next M11–M23. Local identity, academic structure, offline, progress, CBT and upgrade suites passed. Assessment unchanged.
+
+### Phase 4 • Finish local Physics teaching checks
+
+Hosted 53133467575 passed 8efa5fd. P35–P41 add 92 checks in 49 sections with field directions, phasors, transitions, device applications and quantitative reasoning. Physics now has no open teaching rows. Total 795/974 skills and 531/594 objectives. Next 179 Mathematics skills across 63 objectives. Local source, identity, integrity, browser, offline, recovery and upgrade tests passed. No bank changes.
+
+### Phase 4 • P19–P34
+
+Hosted run 53133137801 passed 5a8621d. Added 132 checks in 97 sections, from psychrometry and particle motion through waves, optics, circuit measurements and domestic safety. Teaching ledger 703/974 and 463/594 locally checked. Remaining 271 skills include magnetism through electronics, then Mathematics. Reviewed assessment unchanged. Source, identity, integrity, browser, offline, backup and interrupted upgrade tests passed locally against 5a8621d.
+
+### Phase 4 • Thermal physics and assessment depth
+
+Hosted 53132457770 passed 3a35e2a. Added 58 retrieval checks in 41 sections (P10–P18). Teaching evidence now covers 571/974 skills and 365/594 objectives. Next work covers vapours through optics.
+
+Assessment still represents 974/974 and 594/594. A separate blind solve agreed on all 57 staged keys before option mixing. Clarified assumptions, strengthened distractors and replaced a leading paper-thickness prompt with count data (1600 versus 20 change, uncertainty 100). The final edits received local review. Retained old IDs and added four choices of question to the P36 selector. Now 7,471 identities, 7,373 reviewed slots, no open keys, zero single-question or single-number-masked-pattern skills. Different wording alone does not establish conceptual variety. Most additions are foundation or routine application. Difficulty needs assessment.
+
+Passed local source, identity, integrity, mobile browser, offline, scoring, backup, upgrade from 3a35e2a, interrupted installation and both 1,000-paper coverage runs. No publication.
+
+### Phase 4 • Physics P01–P09
+
+Hosted 53059790957 passed 037ea5c. Added 105 worked retrieval checks across measurement, mechanics, gravitation, energy and friction. A duplicated moment heading was disambiguated. Of 36 blind-reviewed questions, the significant-figures example initially offered 6.80 and 6.8. Different precision but equal value broke the integrity rule. Replaced the first distractor with 6.72 from premature rounding and rechecked. All local tests passed including offline, saved exams, interrupted upgrades and both 1,000-paper series.
+
+Teaching 513/974 and 332/594. 7,414 reviewed identities, 7,316 reviewed slots. 57 singletons remain. Next thermal and wave physics.
+### Phase 4 • Chemistry teaching milestone
+
+Hosted 53059442818 passed 60abb28. Extended 65 existing sections with 103 applied checks across C06–C14 and C18. Chemistry now has local instructional evidence for all 298 skills and 216 mapped objectives. This does not certify all material at examination difficulty. Across all subjects 408/974 teaching skills and 247/594 objectives are checked. No assessment or stored identity change. Local browser retrieval of 382 fingerprinted entries plus source, cache, offline, recovery, 1,000 draws per pool and upgrades passed. Next address Physics measurement, mechanics and energy.
+### Phase 4 • Chemistry foundations and remaining singletons
+
+Hosted 53058870600 passed 83c6e6d. Added 64 guided checks to 39 teaching sections for C01–C04. The first retrieval test exposed generic graph and particle headings. Renamed both and corrected an invalid assumption that two subjects with the same heading could both rank first. The regression now requires an exact path and heading in the first result page. Density retains its first-place test. All 279 fingerprinted checks passed offline.
+
+28 additional items had independent blind decisions. Corrected oxygen molecule notation, the molten electrolyte, phase-change conditions and cassava distractors. These examples mainly test foundation and application. Chemistry has no single-question skills left. Across the bank 7,378 reviewed identities, 93 singles and 881 multi-pattern candidates. Teaching 305 skills and 168 objectives checked. Next finish C06–C14 and C18 teaching.
+### Phase 4 • C17 organic chemistry
+
+Hosted 53058444199 passed f0f69bb. Completed 48 outstanding local teaching checks across the four organic lessons. Added a labelled cis/trans comparison, questions with reveal steps and 15 independently solved transfer problems. The reviewer confirmed all keys. Numerical cross-checks include 49 links, 36 mol ethanol after recycle, 50% more fuel by volume and 14.4 g carbon. Fixed new answer positions derive from the stem, avoiding consecutive slot cycles. No existing positions changed.
+
+Global 241/974 teaching checks and 134/594 objectives. 7,350 identities and 7,252 reviewed slots. 121 single items, zero one-pattern flags, 853 candidates for further diversity checks. All local regression and update checks passed. Next complete C01–C04 teaching and the remaining Chemistry singletons.
+### Phase 4 • Chemistry C16
+
+Hosted 53058180100 passed 4c7c0aa. Corrected the prior count to 74 objectives because C15-O03 already had credit. Added 24 worked sections and 13 blind-solved assessment items. The reviewer confirmed unique keys, including the 95.2 kg yield and the fixed-current wire comparison. Clarified separate reagent portions and removed a cue in the soap question. These are mostly easy to moderate. Fixed answer positions cycle in source order. Sessions randomise item selection but the stable option order remains a potential memorisation risk.
+
+Teaching 193/974 skills and 95/594 objectives. All 28 metals skills have local checks. Reviewed 7,335 identities, 136 single-item skills. Local trace, identity, retrieval, CBT, offline, upgrade and backup passed. Next C17 organic chemistry.
+### Phase 4 • Chemistry C15
+
+Hosted 53057820066 passed a382abb. Added 29 searchable sections and guided checks to the existing gas comparison, covering 30 C15 skills. A section picker with focus and history supports long lessons. A blind reviewer solved all 14 transfer items and checked revised options, including the movable-piston condition, spectral bands, sulphur lattice, plateau and feedstock misconceptions. Keys before shuffling were BDACBDACBADCBA. Low to moderate challenge, with field calibration outstanding.
+
+Local source, identity, trace, integrity, retrieval, picker Back, offline resume and update tests passed. Both draw series expose all 974 skills. 7,322 identities, 149 single items, 825 comparison candidates. Teaching 169 skills and 74 objectives checked. Next C16 metals.
+### Phase 4 • English teaching and spelling
+
+Hosted 53057581624 passed 5c474a6. Added 21 worked language sections with knowledge checks. All 51 English teaching skills and 12 mapped objectives now have local section evidence. Oral models use reference pronunciations and still need listening trials. The four blind spelling selections were C B D A before shuffling. Revised the noun-form stem to avoid treating permit as exclusively a verb. Added paired suffix discrimination and in-sentence error counting. The original 62 one-prompt records remain available. No skill now has multiple questions under a single number-masked prompt, which does not by itself demonstrate conceptual diversity.
+
+Global teaching 140/974 and 48/594. Assessment 7,308 reviewed identities, 163 singles and 811 comparison candidates. Local trace, retrieval of 114 headings, offline, upgrade, recovery and 1,000 papers per pool passed. Next C15 non-metals.
+### Phase 4 • E01 comprehension
+
+Started at synchronized 0547eef. A separate reviewer saw only the 198-word passage and options, independently returned B C A D B and identified premature wording in item 3. Applied the proposed stem specifying the committee as decision-maker. The published-in-bank choices are shuffled and frozen by identity and fingerprint in topic-review.csv and second-pass.csv. This is a blind model desk review, not external examiner moderation. Field-test the weaker distractors in questions 1, 3 and 5. Difficulty skews introductory to moderate.
+
+All 20 E01 skills have teaching sections including 14 new worked mini-passages with reveal checks. Global teaching 119/974 skills. All 974 assessment skills appeared across each 1,000-paper series after admitting the intact five-item block. No changes to the original three-text practice set, novel exclusion or saved slots. Local trace, identity, cache, scoring, offline navigation, backup and recovery passed. Next complete E02 and E03 and diversify spelling.
 ### Phase 4 • passage evidence reconciliation
 
 Hosted 53051423021 passed 4653673. All 13 mapped questions for the six exposure gaps are standalone. Review of the existing passage pool found four applicable questions already in the grouped draw. In the market passage the busy early scene contrasts with noon heat (5500). The sleep text separates the controlling sentence (5501) from the thesis linking restoration to adequate sleep (5522). The uniforms writer rebuts opponents before defending retention (5502). Stable ID assertions protect each link. No edits to the papers or keys.

@@ -135,8 +135,8 @@ phase4_ids={q["id"] for q in d["examSlots"][PHASE4_START:]}
 desk=review({i:q for i,q in pool.items() if i not in phase4_ids},digest,base)
 from topic_review import validate
 reviews,accepted,reviewed=validate(d,pool,read,digest)
-extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading')}
-assert len(extended)==20 and extended.keys()<=reviews.keys()
+extended={q['id']:q for q in d['examSlots'] if q.get('extendedReading') or q.get('fieldReading')}
+assert len(extended)==25 and extended.keys()<=reviews.keys()
 assert all(q['skill'] in {r['ID'] for r in read('subskills.csv')} for q in extended.values())
 write('extended-reading.csv','ID|Skill|Source|Passage words|Key|Fingerprint|Review',
       [[i,q['skill'],'E01-C06 p.1',len(q['p'].split()),q['o'][q['a']],digest(q),'English desk review'] for i,q in extended.items()])
@@ -223,7 +223,7 @@ for r in read('objectives.csv')+read('general.csv'):
         status='full reviewed'
     if key in ('E02-O03','E02-O04'):
         exact=[i for i,(skill,_) in desk.items() if skill.startswith(key+'.')]
-        ids=list(dict.fromkeys(exact+([i for i,r in reviews.items() if r['Skill'].startswith(key+'.')] if key=='E02-O04' else [])))
+        ids=list(dict.fromkeys(exact+([i for i,r in reviews.items() if r['Skill'].startswith(key+'.')])))
         if key=='E02-O04':
             covered={r['Skill'] for r in reviews.values()} | {skill for skill,_ in desk.values()}
             assert {s['ID'] for s in read('subskills.csv') if s['Parent']==key} <= covered
@@ -239,7 +239,7 @@ for r in read('objectives.csv')+read('general.csv'):
         ids=[i for i,r in reviews.items() if r['Skill'].startswith(parent+'.')]
         assert ids
         status='full reviewed'
-    if key.startswith(("M01-","M13-","P36-","C05-")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
+    if key.startswith(("M01-","M13-","P36-","C05-","C15-O27")):ids=list(dict.fromkeys(ids+[i for i,r in reviews.items() if r["Skill"].startswith(parent+".")]))
     refs=[x['ID'] for x in requirements if x['ID'][:3]==key[:3]]
     if key in ('P29-O04','P29-O05'):refs=[x['ID'] for x in requirements if x['ID'].startswith('P05-')]
     if indexes:assert refs,key

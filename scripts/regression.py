@@ -143,8 +143,8 @@ def check_bank(page):
         if(key.includes('::'))check(items.every(q=>q.subject+'::'+q.topic===key),'practice index');
       }
       const expected = {
-        English:[28,244,942], Mathematics:[29,415,1886],
-        Physics:[45,633,2959], Chemistry:[30,345,1425]
+        English:[28,244,951], Mathematics:[29,415,1886],
+        Physics:[45,633,3052], Chemistry:[30,345,1495]
       };
       for(const s of SUBJECTS){
         const lessons=[courses[s],...expandedCourses[s]];
@@ -152,7 +152,7 @@ def check_bank(page):
                       practiceBank.filter(q=>q.subject===s).length];
         check(String(counts)===String(expected[s]),s+' inventory '+counts);
       }
-      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1693','bank sizes');
+      check([CURATED,EXTRA_BANK,GENERATED,LESSON_BANK].map(b=>b.length).join()==='180,167,5179,1865','bank sizes');
       check(new Set(practiceBank.map(identity)).size===practiceBank.length,'duplicate practice');
       for(const i of retiredSlots){
         const old=examSlots[i], copy=practiceBank.find(q=>identity(q)===identity(old));
@@ -165,7 +165,7 @@ def check_bank(page):
       document.getElementById('baseReview').click();
       check(practiceItems.length===14 && practiceItems.every((q,i)=>baseSkills[i].includes(q.id)),'skill order');
       check([...reviewedSlots].every(i=>!retiredSlots.has(i)&&![4762,6073,6077].includes(i)),'ineligible reviewed slot');
-      check(readingBlocks.length===14 && readingBlocks.flat().length===85,'complete reviewed blocks');
+      check(readingBlocks.length===15 && readingBlocks.flat().length===90,'complete reviewed blocks');
       document.getElementById('extendedReading').click();
       const longSet=extendedRound();
       check(longSet.length===20 && new Set(longSet.map(q=>q.p)).size===3,'three reading texts');
@@ -370,8 +370,11 @@ def check_browser(browser, url):
       for(const {Topic,Heading} of rows){
         $('topicSearch').value=Heading;
         searchLessons();
-        const first=$('matches').firstElementChild;
-        if(!first?.textContent.includes(Topic)||!first.textContent.includes(Heading))
+        // Subjects can share a heading (e.g. Isotopes). Require the exact path
+        // and section on the first page, including when another subject ranks first.
+        const results=[...$('matches').querySelectorAll('.studyRow')];
+        if(!results.some(b=>b.querySelector('small').textContent.endsWith(' › '+Topic)
+            && b.textContent.endsWith(' · '+Heading)))
           throw Error('Unreachable lesson section '+Heading);
       }
       $('topicSearch').value='';
@@ -391,6 +394,10 @@ def check_browser(browser, url):
     p.locator('.studyRow').filter(has_text='Liquids at rest').first.click()
     p.locator('#learningPanel .studyRow').first.click()
     assert p.evaluate("route.view==='lesson' && !$('roadmap').offsetHeight")
+    p.select_option("#sectionJump","2")
+    assert p.evaluate("document.activeElement.matches('.lesson-body') && document.activeElement.textContent.includes('specific gravity')")
+    p.go_back()
+    p.wait_for_function("route.section==null")
     y=p.evaluate("learnPage.scrollTop=150")
     p.evaluate("document.querySelector('#learningPanel .studyRow:last-child').click()")
     p.go_back()

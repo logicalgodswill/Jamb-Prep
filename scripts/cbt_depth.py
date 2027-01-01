@@ -32,7 +32,8 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
     server.shutdown()
 
 print('Baseline identity digest',hashlib.sha256(json.dumps([[q['id'],q['choices'],q['a']] for q in slots[:7072]],separators=(',',':')).encode()).hexdigest())
-levels={r['ID']:r['Difficulty estimate'] or 'unknown' for r in rows('topic-review.csv')}
+from diversity import ratings
+levels=ratings()
 skills=defaultdict(set)
 for row in rows('reviewed-skills.csv'):
     for key in row['Reviewed pool IDs'].split():skills[key].add(row['Skill'])

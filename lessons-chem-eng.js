@@ -202,3 +202,431 @@ LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==='Air').body.push(
  ['Why the cold section can block','Imagine a plant whose dust filter works but whose dryer fails. Removing solids at the inlet does not remove water vapour. As air cools, water condenses and then freezes. Carbon dioxide also forms a solid at the low temperatures used to liquefy air. The plant removes both before deep cooling. <details><summary>Would a nitrogen-rich fraction come from the top or bottom?</summary>The top. At the same pressure nitrogen boils at a lower temperature than oxygen and preferentially enters the vapour. A lower boiling point means greater volatility.</details>'],
  ['Choosing an industrial gas','Nitrogen provides relatively unreactive packaging and is a feedstock for ammonia. Oxygen supports combustion and helps remove carbon impurities from molten iron during steelmaking. Argon has a filled outer shell and shields a hot weld from air. Neon gives a characteristic red-orange glow in an electrical discharge. Do not assume all unreactive gases are noble gases. Nitrogen is molecular and its strong triple bond makes it relatively unreactive at room temperature.']
 );
+
+// E01-O01.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Locate the descriptive focus", "“A lamp lit the tailor’s hands. Silver scissors flashed. A line of stitches crept across the cloth.” Before naming the setting, ask where the details direct your attention. Hands, scissors and stitches bring close work into focus. <details><summary>Is this mainly about the lamp?</summary>No. The lamp makes the work visible. A description can contain action without telling a story about a change of fortune.</details>"]);
+
+// E01-O01.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Sequence narrative events", "“When the bell rang, Kemi had already hidden the note. Later she returned to fetch it.” Draw a time line. Hiding → bell → return. The past perfect pushes hiding back before the first event mentioned. <details><summary>Which action immediately preceded the bell among those named?</summary>Hiding the note. Do not confuse the order of sentences with the order of events.</details>"]);
+
+// E01-O01.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Extract an expository thesis", "“A wet towel cools the pot. Water at the surface evaporates, taking energy from the pot. A breeze carries away moist air and speeds the process.” Exposition explains how or why. Ask which statement connects the example and the mechanism. Evaporation removes heat and cools the pot. <details><summary>Why is “a breeze moves air” insufficient?</summary>That detail explains a change in rate but misses the cooling mechanism.</details>"]);
+
+// E01-O01.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Comprehension passages (description, narration, exposition, argumentation)").body.push(["Recognise the persuasive claim", "“Some residents want a wider road. Yet most collisions occur at the school crossing. Install a raised crossing first.” Separate the rival proposal from the evidence and the recommendation. <details><summary>Does the writer rule out widening the road?</summary>No. The word first gives priority to the crossing. A claim that the road must never be widened goes beyond the passage.</details>"]);
+
+// E01-O02.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Implied meaning and inference").body.push(["Infer word meaning from context", "“After the leak was repaired, the frantic calls dwindled to one a week.” Use the change in frequency to predict a meaning before reading the options. Calls became fewer. Substitute decreased and reread. <details><summary>Why reject stopped?</summary>One call still arrives each week. Frequency fell but did not reach zero.</details>"]);
+
+// E01-O02.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Implied meaning and inference").body.push(["Deduce an unstated conclusion", "“The guard found wet footprints leading from the gate to the office. The rest of the floor was dry.” A sound inference explains the clues without inventing a cause. Someone probably crossed that part of the floor with wet footwear or feet. <details><summary>Can we conclude it was raining?</summary>No. The person might have stepped in water outside. Distinguish a possible explanation from one required by the text.</details>"]);
+
+// E01-O03.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Identify a word’s function", "In “The runner finished surprisingly early”, ask what surprisingly changes. It tells us how unexpected the early finish was. It modifies the adverb early, which in turn modifies finished. <details><summary>What changes in “a surprisingly easy race”?</summary>Surprisingly is still an adverb, but it now modifies the adjective easy. Word class names the kind of word. Function describes its job here.</details>"]);
+
+// E01-O03.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Identify phrase function", "Compare “The boy near the gate waved” and “The boy waited near the gate”. In both, near the gate is a prepositional phrase. In the first it answers which boy and modifies the noun boy. In the second it tells where he waited and acts as an adverbial of place. <details><summary>What is the whole subject in the first sentence?</summary>The boy near the gate. The phrase alone is only part of that subject.</details>"]);
+
+// E01-O03.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Identify clause function", "Look for a subject and a finite verb inside a larger sentence. In “We know that the bus left”, the clause that the bus left answers what we know. It functions as the object of know. In “We walked because the bus left”, the subordinate clause explains why we walked. <details><summary>What does “when the bus left” do in “We waved when the bus left”?</summary>It tells when we waved, so it is an adverbial clause of time.</details>"]);
+
+// E01-O03.5
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Words, phrases, clauses and idioms in context").body.push(["Interpret an idiom in context", "“After weeks of silence, the treasurer broke the ice by telling a joke. Soon everyone was talking.” A literal reading would require frozen water. Instead compare the situation before and after the joke. <details><summary>Did the treasurer solve the dispute?</summary>The joke eased tension and started conversation. The text does not establish that the dispute ended. Choose the meaning that fits the change described.</details>"]);
+
+// E01-O04.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Infer the writer’s intention", "“Last year we discarded a tankful of rainwater every morning. Fit a second tank before the rains return.” Identify the response the writer wants. The measured waste supports a request for action. <details><summary>Why mention the quantity lost?</summary>It gives readers a reason to accept the proposal. Distinguish the purpose of one detail from the purpose of the whole passage.</details>"]);
+
+// E01-O04.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Recognise mood through details", "Mood is the atmosphere a passage creates. “The latch clicked. The room fell silent. Someone stopped halfway up the stairs.” Short sentences interrupt the action and leave the cause unknown. <details><summary>Which fits better, suspense or grief?</summary>Suspense. We are waiting for an explanation. No loss is mentioned to justify grief.</details>"]);
+
+// E01-O04.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Infer attitude from qualification", "“The pilot scheme is promising, although a single term hardly settles the matter.” Promising signals approval. Although introduces a limit, and hardly challenges certainty. <details><summary>Is the writer dismissive?</summary>No. Cautious optimism accounts for both halves. Unqualified enthusiasm ignores the reservation. Attitude is the writer’s stance towards a subject, while mood concerns the atmosphere.</details>"]);
+
+// E01-O04.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Writer’s intention, mood and attitude").body.push(["Separate opinion from evidence", "“Forty of the fifty residents interviewed used the new well. It is plainly the finest project in the district.” The first claim can be checked against interview records. The ranking depends on criteria that have not been supplied. <details><summary>What can the figures support?</summary>Four fifths of those interviewed used it. They do not show that every resident benefited or that other projects performed worse.</details>"]);
+
+// E02-O01.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Ordinary, figurative and idiomatic usage").body.push(["Ordinary or literal meaning", "“The mason laid the foundation before building the walls.” The foundation physically supports the structure. In “Reading laid the foundation for her career”, no concrete was poured. <details><summary>Which use is ordinary?</summary>The mason’s. Try a literal substitution such as built the base of the house. A physical object and a physical action fit together.</details>"]);
+
+// E02-O01.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Ordinary, figurative and idiomatic usage").body.push(["Figurative usage and comparison", "“After the final whistle, a river of fans flowed towards the gate.” Ask which properties carry over from the literal image. A river suggests a large continuous stream moving in a direction. <details><summary>Does this prove the crowd was violent?</summary>No. Movement and numbers fit the comparison. Violence would need another clue.</details>"]);
+
+// E02-O01.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Ordinary, figurative and idiomatic usage").body.push(["Formal idioms in British English", "“The panel took the transport costs into account before awarding the contract.” Read the entire expression. It means considered, not opened a bank account. <details><summary>Can you replace just “account” with “record”?</summary>No. The expression is fixed. Replace the whole phrase with considered and check that the sentence still fits a formal report.</details>"]);
+
+// E02-O02.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Synonyms").body.push(["Contextual synonyms", "“The chair called for a brief account of the incident.” Substitute short for brief. Both describe the length of a report. In “The lawyer read the brief”, the same spelling names a document. <details><summary>Does a familiar definition always work?</summary>No. First match the word class, then check the precise sense and tone of the sentence.</details>"]);
+
+// E02-O02.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Antonyms").body.push(["Contextual antonyms", "“The bank rejected the application.” Reverse only the decision. Approved gives the opposite outcome. Delayed merely postpones it and reviewed says nothing about the outcome. <details><summary>What opposes a light suitcase?</summary>A heavy one. Dark opposes a different sense of light. Keep the same scale or relationship when selecting an opposite.</details>"]);
+
+// E02-O03.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mechanics: spelling and punctuation").body.push(["Recognise correct spelling at suffix boundaries", "Write the stem before attaching an ending. Hope loses e before -ing to give hoping. Hop doubles its final p before -ing to give hopping. <details><summary>Which fits “The rabbit was ___ across the path”?</summary>Hopping. Both forms are real words, so a spelling checker alone cannot tell which action was intended.</details>"]);
+
+// E02-O04.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Clause and sentence patterns").body.push(["Clause structure and dependence", "“Although it rained, we played.” Each part has a subject and finite verb. We played can stand alone. Although makes the first clause depend on a main clause. <details><summary>How does “It rained, but we played” differ?</summary>But coordinates two independent clauses. The first version is complex and the second is compound.</details>"]);
+
+// E02-O04.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Clause and sentence patterns").body.push(["Sentence patterns and complements", "Compare “Ada gave Tunde a badge” with “Ada made Tunde captain”. In the first, Tunde receives an object, so the pattern is subject → verb → indirect object → direct object. In the second, captain describes Tunde. <details><summary>What follows the object in the second pattern?</summary>An object complement. Tunde became captain. He did not receive a person called captain.</details>"]);
+
+// E02-O04.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word classes and their functions").body.push(["Word classes and functions", "“We met after lunch.” After introduces a noun phrase and is a preposition. In “We met after the bell rang”, after introduces a time clause and is traditionally called a subordinating conjunction. <details><summary>What does the whole time clause do?</summary>It modifies met by giving the time. Naming the linking word and describing the whole clause are different tasks.</details>"]);
+
+// E02-O04.5
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Tense and time markers", "“I lost my key yesterday” places the event in finished past time. “I have lost my key” links the past loss to the present problem. In standard examination English, use the simple past with yesterday. <details><summary>Which fits “I ___ here since 2022” if I still live here?</summary>Have lived. Since gives the starting point of a period continuing to the present.</details>"]);
+
+// E02-O04.7
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Mood, tense, aspect and number").body.push(["Number and countability", "One piece of equipment becomes two pieces of equipment. Equipment itself stays uncountable and normally takes a singular verb. Compare “The equipment is ready” and “The tools are ready”. <details><summary>How would you count advice?</summary>Say two pieces of advice. The plural ending belongs on the countable unit, not on advice.</details>"]);
+
+// E02-O04.8
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Concord (agreement)").body.push(["Subject–verb agreement across intervening phrases", "“The price of the books ___ risen.” Temporarily remove of the books. The head noun price is singular, so write has. <details><summary>What if the sentence begins “The prices of this book”?</summary>Use have. The plural head prices controls the verb. The nearest noun can distract you.</details>"]);
+
+// E02-O04.9
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Degree and question tags").body.push(["Degrees of comparison", "Use the positive form in “as careful as”, the comparative in “more careful than” and the superlative in “the most careful of the three”. Some forms change completely, as in good → better → best. <details><summary>Why reject “more better”?</summary>Better already marks comparison. Adding more marks it twice.</details>"]);
+
+// E02-O04.10
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Degree and question tags").body.push(["Question tags and polarity", "For a normal confirmation tag, reverse polarity and repeat the auxiliary with a pronoun. “Aisha has left, hasn’t she?” With no auxiliary use do, does or did. <details><summary>Complete “The boys rarely complain, ___?”</summary>Do they? Rarely has negative force. Use the positive tag with the present plural subject.</details>"]);
+
+// E03-O01.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Vowels (monophthongs, diphthongs, triphthongs)").body.push(["Identify diphthong glides", "Say day /deɪ/ slowly. The vowel moves towards /ɪ/ in one syllable. Compare bed /bed/, where the vowel target stays relatively steady. <details><summary>Which has the same glide as day, rain or said?</summary>Rain /reɪn/. Said /sed/ has a single steady vowel in the reference pronunciation. Shared spelling does not guarantee shared sound.</details>"]);
+
+// E03-O02.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Consonants and consonant clusters").body.push(["Contrast consonants by voicing", "Rest your fingertips lightly on your throat. Alternate a sustained /s/ and /z/. Both use a narrow air channel near the ridge behind the teeth. Only /z/ normally produces steady vocal-fold vibration. <details><summary>What changes between seal and zeal?</summary>The initial consonant changes from voiceless to voiced. Place and manner stay the same.</details>"]);
+
+// E03-O03.1
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Rhymes and homophones").body.push(["Match rhymes from the stressed vowel", "Start at the final stressed vowel and keep every following sound. In late /leɪt/ and weight /weɪt/, both endings are /eɪt/. <details><summary>Why does laid fail?</summary>Laid /leɪd/ shares the vowel but ends in /d/, not /t/. A matching vowel alone is insufficient.</details>"]);
+
+// E03-O03.2
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Rhymes and homophones").body.push(["Match homophones in context", "Homophones share the entire pronunciation, though meaning and spelling can differ. Flour and flower are both commonly pronounced /flaʊə/ in the reference accent. <details><summary>Which completes “The baker weighed the ___”?</summary>Flour. A sound match alone cannot decide spelling in a sentence. For rhyme, unlike homophony, initial sounds may differ.</details>"]);
+
+// E03-O03.3
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word stress").body.push(["Monosyllables in context", "Count spoken syllables, not letters. Strengths has one vowel nucleus despite its consonant clusters. A one-syllable word can receive emphasis in a sentence. <details><summary>What does “I said TWO bags” correct?</summary>The quantity. Two has no second syllable to stress, but it can still carry the strongest beat of the utterance.</details>"]);
+
+// E03-O03.4
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Word stress").body.push(["Locate primary stress", "The mark /ˈ/ comes immediately before the stressed syllable. Compare noun record /ˈrekɔːd/ with verb record /rɪˈkɔːd/ in the reference British pronunciation. <details><summary>Say “Record the record”. Which beats stand out?</summary>re-CORD the RE-cord. Use the sentence to decide word class first. This shift occurs in some pairs, not every noun and verb.</details>"]);
+
+// E03-O03.6
+LESSONS_CHEM_ENG.English.find(c=>c.topic==="Emphatic stress").body.push(["Connected speech and weak forms", "In “I can swim”, an unstressed can often sounds /kən/. In “Yes, I CAN”, the emphatic form is /kæn/. Try tapping the beat on swim and then on can. <details><summary>Does the weak vowel make the first sentence negative?</summary>No. The reduction reflects stress. The modal still expresses ability. Compare the actual words before inferring a change of meaning.</details>"]);
+
+// C15-O01.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Match gas sources and reagents", "Start by tracing atoms. Zinc displaces hydrogen from dilute hydrochloric acid. Zn + 2HCl → ZnCl₂ + H₂. Hydrogen can also come from hydrocarbons or water gas. Oxygen may come from decomposition of hydrogen peroxide, 2H₂O₂ → 2H₂O + O₂, or industrial air separation. Chlorine is produced industrially by electrolysis of brine. In textbook redox equations MnO₂ oxidises chloride in hydrochloric acid to chlorine. <details><summary>Is fractional distillation a reaction?</summary>No. It separates molecules already present.</details>"]);
+
+// C15-O01.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitrogen sources", "Air already contains N₂, so industrial separation exploits differences in volatility. In the laboratory equation NH₄NO₂ → N₂ + 2H₂O, two chemically different nitrogen atoms instead form one N₂ molecule. <details><summary>Where do all four hydrogen atoms go?</summary>Into two molecules of water. Nitrite and nitrate have different oxygen counts and cannot be interchanged in the equation.</details>"]);
+
+// C15-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Gas properties and relative density", "At equal temperature and pressure, equal volumes of ideal gases contain equal numbers of molecules. Density therefore follows molar mass. H₂ is much lighter than air, O₂ slightly denser and yellow-green Cl₂ much denser. Ammonia is highly soluble in water. <details><summary>Would collecting ammonia over water give a reliable volume?</summary>No. Much of it would dissolve. Never identify an unknown gas by smelling it.</details>"]);
+
+// C15-O04.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Link properties to industrial uses", "Hydrogen supplies hydrogen atoms for ammonia and hydrogenation. Oxygen supports rapid oxidation in steelmaking. Chlorine is used in disinfecting water and making PVC. Nitrogen provides a relatively unreactive atmosphere in packaging. <details><summary>Why not use oxygen in a packet of oily snacks?</summary>Oxygen can promote oxidation and rancidity. Nitrogen displaces much of it.</details>"]);
+
+// C15-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Interpret gas observations", "Use reported tests rather than trying them on an unknown gas. Hydrogen gives a squeaky pop in its standard test. Oxygen relights a glowing splint. Carbon dioxide clouds limewater. Ammonia turns damp red litmus blue. Chlorine can first redden then bleach damp blue litmus. <details><summary>Is an extinguished flame enough to identify CO₂?</summary>No. Nitrogen also fails to support ordinary combustion. Seek another observation.</details>"]);
+
+// C15-O06.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Distinguish chloride, sulphate, sulphite and sulphide", "Read results from separate samples. Chloride gives white AgCl with silver nitrate after nitric acid acidification. Sulphate gives white BaSO₄ with acidified barium chloride. Unlike sulphate, sulphite releases SO₂ on acidification. Sulphide can give black PbS with lead(II) ions. <details><summary>Why avoid hydrochloric acid before the silver test?</summary>It introduces chloride and can create a false positive. Interpret supplied laboratory records only.</details>"]);
+
+// C15-O06.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Separate ammonium and nitrate evidence", "NH₄⁺ + OH⁻ → NH₃ + H₂O explains the alkaline gas in an ammonium test. Nitrate needs a separate observation, such as the characteristic brown ring in the standard iron(II) test. <details><summary>Why can ammonia alone mislead in a nitrate reduction test?</summary>Existing ammonium can also supply ammonia. Evidence for a cation alone cannot identify its accompanying anion.</details>"]);
+
+// C15-O06.3
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbonate versus hydrogencarbonate", "Both ions release CO₂ with sufficient acid. For sodium salts, thermal behaviour distinguishes them. 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. Sodium carbonate remains stable under this gentle heating. <details><summary>Why does the cooled residue still fizz with acid?</summary>It contains carbonate. One mole of carbonate reacts with two moles of H⁺ to release one mole of CO₂.</details>"]);
+
+// C15-O07.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Hydrogen chloride and hydrochloric acid", "The textbook displacement equation NaCl + H₂SO₄ → NaHSO₄ + HCl shows a less volatile acid releasing hydrogen chloride. Molecular HCl gas dissolves readily in water. HCl + H₂O → H₃O⁺ + Cl⁻ explains the conducting acidic solution used for removing oxide scale from steel. <details><summary>Why specify damp litmus?</summary>Water allows ions to form. Dry hydrogen chloride does not give the ordinary aqueous indicator response on dry paper.</details>"]);
+
+// C15-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Allotropes of oxygen", "Allotropes are different structural forms of the same element in the same physical state. Ordinary oxygen is O₂ and ozone is O₃. For 2O₃ → 3O₂ six oxygen atoms remain six, but there are more molecules. <details><summary>What happens to 20 cm³ of ozone at matched temperature and pressure?</summary>Complete conversion gives 30 cm³ of ideal oxygen. Mass is unchanged.</details>"]);
+
+// C15-O09.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Ozone and ultraviolet radiation", "Stratospheric ozone absorbs much incoming ultraviolet radiation, particularly UV-B. Reduced ozone can increase exposure and skin damage. Near ground level ozone is a respiratory irritant. <details><summary>Does a thin ozone layer mean less visible light?</summary>The protective effect concerns ultraviolet radiation. Compare ultraviolet intensity while keeping incoming sunlight and cloud cover similar.</details>"]);
+
+// C15-O10.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Classify oxides by acid–base reactions", "Basic oxides such as CaO neutralise acids. Acidic oxides such as CO₂ react with alkalis. Amphoteric Al₂O₃ reacts with both acids and strong bases. Neutral CO shows neither ordinary behaviour. <details><summary>Must a basic oxide dissolve in water?</summary>No. Insoluble CuO neutralises acid. CuO + 2HCl → CuCl₂ + H₂O. Use reaction evidence rather than solubility alone.</details>"]);
+
+// C15-O11.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Sulphur allotropes and uses", "At atmospheric pressure rhombic sulphur is stable at room temperature. Above about 96 °C and below melting, monoclinic sulphur is stable. Both have S₈ rings arranged differently. Plastic sulphur contains long chains and slowly changes on standing. Sulphur is used in acid manufacture and vulcanisation. <details><summary>Is a different crystal shape proof of a new element?</summary>No. The atomic number remains 16.</details>"]);
+
+// C15-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Sulphur dioxide and hydrogen sulphide", "In reaction schemes an acid acting on a sulphite releases SO₂, whereas an acid acting on a metal sulphide such as FeS can release H₂S. SO₂ is an acidic oxide used in sulphuric acid manufacture and as a preservative. H₂S can precipitate metal sulphides in analytical chemistry. Both are toxic. <details><summary>Which gas contains sulphur at −2?</summary>H₂S. In SO₂ the two oxygen atoms give sulphur oxidation number +4.</details>"]);
+
+// C15-O13.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Contact process and acid behaviour", "Sulphur burns to SO₂. The reversible reaction 2SO₂ + O₂ ⇌ 2SO₃ uses a vanadium(V) oxide catalyst near 450 °C. Absorption in concentrated sulphuric acid produces oleum for controlled industrial dilution. Direct hydration creates acid mist. Dilute sulphuric acid neutralises bases. Concentrated acid is also dehydrating. Aqueous SO₂ is conventionally represented as weak sulphurous acid H₂SO₃. <details><summary>Does the catalyst raise equilibrium yield?</summary>No. It speeds approach to equilibrium in both directions.</details>"]);
+
+// C15-O14.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Ammonia and the Haber process", "Laboratory equations use an ammonium salt and a strong base. Industry combines nitrogen and hydrogen. N₂ + 3H₂ ⇌ 2NH₃ is exothermic. High pressure favours two gas molecules over four. An iron catalyst and a temperature around 450 °C provide practical rates. Ammonia is condensed and unreacted gases recycled. <details><summary>Why not work at the lowest temperature?</summary>Yield would be favoured but reaction could be too slow.</details>"]);
+
+// C15-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Ammonia reactions and uses", "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ explains a weakly alkaline solution. Ammonia accepts a proton from acids. 2NH₃ + H₂SO₄ → (NH₄)₂SO₄ produces a nitrogen fertiliser. It also supplies nitrogen for nitric acid manufacture. <details><summary>Why two ammonia molecules?</summary>Each accepts one proton and the resulting two ammonium ions balance one sulphate ion.</details>"]);
+
+// C15-O16.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitric acid and thermal decomposition of nitrates", "In the Ostwald process ammonia is oxidised over a platinum-based catalyst to NO, then NO becomes NO₂. Absorption in water with oxygen gives nitric acid. The acid is an oxidising agent and is used in fertiliser manufacture. Most Group 1 nitrates give nitrite and oxygen on heating. Many other metal nitrates give oxide, NO₂ and oxygen. <details><summary>Which Group 1 exception forms an oxide?</summary>Lithium nitrate. Do not extend the sodium nitrate rule to every nitrate.</details>"]);
+
+// C15-O17.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitrogen oxides", "Colourless nitrogen monoxide reacts with oxygen. 2NO + O₂ → 2NO₂ produces brown nitrogen dioxide. NO₂ contributes to acidic rainfall, whereas NO is classified as a neutral oxide. N₂O is a different neutral oxide. <details><summary>Why can a gas turn brown only after exposure to air?</summary>Oxygen in air converts NO to NO₂. A colour change can identify a reaction rather than the original gas.</details>"]);
+
+// C15-O18.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Nitrogen cycle in a waterlogged field", "Follow nitrogen through a field. Atmospheric N₂ → fixation → ammonia or ammonium → nitrification → nitrite then nitrate → plant proteins → animal proteins. Decomposition returns organic nitrogen to ammonium. Denitrifying microbes can convert nitrate back to nitrogen gas under oxygen-poor conditions. <details><summary>Why can waterlogging lower available nitrate?</summary>Water fills air spaces and encourages denitrification. Fixation takes nitrogen in the opposite direction.</details>"]);
+
+// C15-O19.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbon structures and electrical contacts", "Each carbon in diamond bonds to four neighbours in a rigid network. Graphite has three bonds per carbon in sheets, mobile delocalised electrons and weak attractions between sheets. Fullerenes include cage molecules such as C₆₀. <details><summary>Why choose graphite for a conducting sliding contact?</summary>It conducts along the layers and they slide against one another. Diamond is hard but ordinarily an electrical insulator.</details>"]);
+
+// C15-O20.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbonate reaction and gas yield", "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. In excess dilute acid, 5 g of pure limestone with molar mass 100 g/mol gives 0.05 mol of CO₂. At 24 dm³/mol that is 1.2 dm³. <details><summary>How does crushing change the graph?</summary>A steeper initial rise reflects greater surface area. The final volume stays the same for equal pure masses and complete reaction.</details>"]);
+
+// C15-O21.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbon dioxide observations and uses", "CO₂ + Ca(OH)₂ → CaCO₃ + H₂O gives the white precipitate in limewater. Excess CO₂ can clear it as soluble calcium hydrogencarbonate forms. Solid CO₂ sublimes and cools packaged goods. CO₂ extinguishers displace oxygen around some fires. <details><summary>Why might a clear final solution mislead?</summary>The precipitate can form and then dissolve. Check the sequence of observations.</details>"]);
+
+// C15-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Carbon monoxide sources", "Insufficient air during combustion can give 2C + O₂ → 2CO. Vehicle exhaust and smouldering charcoal are possible sources. In written laboratory equations dehydration of methanoic acid by a dehydrating agent such as concentrated sulphuric acid corresponds to HCOOH → CO + H₂O. <details><summary>Why is this dehydration rather than oxidation?</summary>The carbon remains at +2 and the atoms removed form water. Never attempt to prepare this poisonous gas.</details>"]);
+
+// C15-O23.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Haemoglobin and incomplete combustion", "Carbon monoxide binds strongly to haemoglobin, reducing oxygen transport and hindering release of oxygen to tissues. It is colourless and odourless. A charcoal stove or generator indoors can cause poisoning even without visible smoke. <details><summary>Does an open window make indoor generator use safe?</summary>No. Keep generators outdoors away from openings. Leave suspected exposure immediately for fresh air and seek emergency assistance.</details>"]);
+
+// C15-O24.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coal rank", "Coalification generally raises fixed carbon and reduces moisture and volatile matter. Lignite → bituminous coal → anthracite gives increasing rank. Peat is a precursor. <details><summary>Can two samples be ranked by total mass?</summary>No. Compare composition on the same basis. Water and ash can distort a comparison between fuels.</details>"]);
+
+// C15-O25.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coal uses", "Lignite is often burned near mines because transporting its water content is costly. Suitable bituminous grades give metallurgical coke. Anthracite is a high-carbon, relatively low-smoke fuel. <details><summary>Does little smoke imply no climate impact?</summary>No. Complete combustion still releases CO₂. Distinguish visible soot from invisible gaseous products.</details>"]);
+
+// C15-O26.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Wood and coal products", "Destructive distillation decomposes material with air excluded. Wood gives charcoal, gases, tar and an aqueous condensate containing organic compounds including methanol and ethanoic acid. Coal gives coke, coal gas, coal tar and ammoniacal liquor. <details><summary>How is this different from fractional distillation?</summary>New substances are formed. Fractional distillation separates existing components by volatility.</details>"]);
+
+// C15-O27.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Non-metals and their compounds").body.push(["Coke and synthesis gas in methanol production", "Coke provides heat and helps generate reducing CO in a blast furnace. Gasification with steam is represented by C + H₂O → CO + H₂. A synthesis gas mixture with adjusted proportions can supply methanol manufacture. CO + 2H₂ → CH₃OH. <details><summary>Is the first equation sufficient to give the exact methanol feed ratio?</summary>No. It produces one H₂ per CO while the methanol equation needs two. Count atoms before comparing feeds.</details>"]);
+
+// C16-O01.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Why metals bend and conduct", "Imagine layers of positive metal ions held by attraction to electrons shared throughout the solid. These mobile electrons carry charge. When layers shift, the attraction persists. This explains malleability, the ability to form sheets. Ductility allows wire drawing. <details><summary>What moves through a solid copper wire carrying current?</summary>Delocalised electrons. Ions vibrate about their positions instead of travelling along the wire.</details>"]);
+
+// C16-O03.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Reactivity and electrolysis decisions", "A very reactive metal holds oxygen strongly, so carbon reduction can fail. In molten sodium chloride the cathode reaction is Na⁺ + e⁻ → Na. In aqueous brine water is reduced instead, producing hydrogen and hydroxide. <details><summary>Why is aluminium oxide dissolved in molten cryolite?</summary>The mixture operates below the melting point of pure alumina and carries current. Extraction still needs electrical energy.</details>"]);
+
+// C16-O04.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Read a displacement experiment", "A clean zinc strip placed in copper(II) sulphate becomes coated with copper as the blue colour fades. Zn → Zn²⁺ + 2e⁻ supplies electrons for Cu²⁺ + 2e⁻ → Cu. Sulphate is a spectator. <details><summary>Can the reaction be reversed by dipping copper into zinc sulphate?</summary>No spontaneous displacement is expected. Copper is less reactive than zinc.</details>"]);
+
+// C16-O06.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Use precipitates and excess reagent", "A pale blue precipitate with hydroxide suggests Cu²⁺. Excess ammonia produces a deep blue complex. Fe²⁺ gives a green hydroxide that browns in air. Fe³⁺ gives a reddish-brown hydroxide. White precipitates require follow-up observations. <details><summary>What separates zinc from aluminium when both hydroxides dissolve in excess NaOH?</summary>In a fresh portion, zinc hydroxide dissolves in excess aqueous ammonia but aluminium hydroxide remains.</details>"]);
+
+// C16-O06.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Read flame test colours", "A flame excites electrons. As they return to lower energy levels they emit light at characteristic wavelengths. Sodium gives intense yellow, potassium lilac, calcium brick red and many copper salts blue-green. <details><summary>Why might a potassium sample look yellow?</summary>Traces of sodium can mask the lilac colour. A clean blank helps detect contamination.</details>"]);
+
+// C16-O07.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["From seawater to brine products", "Evaporation concentrates seawater until salts crystallise. Collecting sodium chloride is a physical separation. Electrolysing purified concentrated brine instead gives 2NaCl + 2H₂O → 2NaOH + Cl₂ + H₂ in a divided cell. <details><summary>Which gas corresponds to oxidation?</summary>Chlorine. At the anode two chloride ions lose two electrons to form Cl₂. Hydrogen forms at the cathode.</details>"]);
+
+// C16-O07.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Trace the Solvay cycle", "In ammoniated brine, carbon dioxide and water allow sparingly soluble NaHCO₃ to crystallise. On heating, 2NaHCO₃ → Na₂CO₃ + CO₂ + H₂O. Carbon dioxide can return to the process. Lime releases ammonia from ammonium chloride for reuse. <details><summary>What does the overall equation show?</summary>2NaCl + CaCO₃ → Na₂CO₃ + CaCl₂. Ammonia is recycled, so it cancels from the ideal net equation.</details>"]);
+
+// C16-O07.3
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Follow the lime cycle", "Limestone or shells rich in CaCO₃ give CaO + CO₂ on strong heating. Quicklime becomes slaked lime by CaO + H₂O → Ca(OH)₂. Carbonation returns calcium carbonate. <details><summary>Why does a lime coating harden in air?</summary>Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. The solid carbonate binds the surface. Water loss alone cannot explain the change in composition.</details>"]);
+
+// C16-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Compare amphoterism and thermal stability", "An amphoteric hydroxide reacts with acid and strong alkali. Al(OH)₃ + OH⁻ → [Al(OH)₄]⁻ explains why excess hydroxide clears the precipitate. Zinc and lead(II) hydroxides can behave similarly. Thermal stability is a separate property. <details><summary>Which changes more readily on strong school-laboratory heating, calcium carbonate or sodium carbonate?</summary>Calcium carbonate decomposes to CaO and CO₂. Sodium carbonate is much more thermally stable.</details>"]);
+
+// C16-O10.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["How cement sets underwater", "Heating limestone and clay forms clinker rich in calcium silicates. Grinding with a little gypsum helps control setting. Water reacts with cement minerals to form binding hydrates. Concrete contains cement paste and aggregate such as sand and gravel. <details><summary>Why keep fresh concrete damp?</summary>Hydration needs water. Drying too soon can weaken the material, so setting cannot be explained as simple evaporation.</details>"]);
+
+// C16-O11.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Purify bauxite before electrolysis", "Hot concentrated alkali dissolves the aluminium compounds in bauxite as aluminate. Much iron oxide stays insoluble and is separated. Aluminium hydroxide is recovered and heated. 2Al(OH)₃ → Al₂O₃ + 3H₂O. <details><summary>Has aluminium metal formed at this stage?</summary>No. Aluminium is still +3. Electrolysis supplies electrons for Al³⁺ + 3e⁻ → Al.</details>"]);
+
+// C16-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Recognise tin minerals", "Cassiterite, SnO₂, is the principal tin ore. Its density can help separate it from lighter gangue. Stannite, Cu₂FeSnS₄, is a sulphide mineral containing tin as well as copper and iron. <details><summary>Why does concentrating cassiterite not yield metallic tin?</summary>Concentration removes unwanted material. Tin remains chemically combined with oxygen until reduction.</details>"]);
+
+// C16-O13.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Calculate a tin furnace yield", "Carbon or carbon monoxide can reduce tin(IV) oxide. From SnO₂ + 2CO → Sn + 2CO₂, 151 g oxide yields at most 119 g tin using Sn = 119. A 302 g ore containing 50% SnO₂ therefore gives at most 119 g. <details><summary>What if recovery is 90%?</summary>119 × 0.90 = 107.1 g. Apply purity to the ore and yield to the theoretical product.</details>"]);
+
+// C16-O14.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose tin for coating or joining", "A continuous tin layer separates steel from water and oxygen in food cans. Tin is less reactive than iron, so exposed steel at a scratch can corrode. A tin-rich solder melts at a lower temperature than the copper parts it joins. <details><summary>Would tin protect a scratch like zinc?</summary>No. Zinc can oxidise preferentially, whereas tin mainly protects as a barrier.</details>"]);
+
+// C16-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Recognise transition properties", "Many first-row transition elements form coloured ions, complexes and compounds in several oxidation states. A transition element has an incomplete d subshell in its atom or at least one cation. <details><summary>Why is zinc usually excluded under this definition?</summary>Both Zn and Zn²⁺ have filled 3d subshells. Formation of a complex alone does not establish transition character.</details>"]);
+
+// C16-O16.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Relate electrons to colour and catalysis", "Iron has configuration [Ar]3d⁶4s². Remove the 4s electrons first to obtain Fe²⁺, then one 3d electron to obtain Fe³⁺. Accessible oxidation states permit electron transfer and regeneration during catalysis. Ligands can split d levels so that selected light is absorbed. <details><summary>Does every complex have to be coloured?</summary>No. Many d⁰ and d¹⁰ complexes lack d–d absorption. Other mechanisms can also produce colour.</details>"]);
+
+// C16-O17.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Name a complex from its charge", "In [Cu(NH₃)₄]²⁺, neutral ammonia ligands leave copper at +2. The name is tetraamminecopper(II) ion. In [Fe(CN)₆]⁴⁻, solve x − 6 = −4, giving +2. The anionic complex is hexacyanidoferrate(II). <details><summary>What does the Roman numeral describe?</summary>The oxidation state of the central atom, not the charge on the whole complex or the number of ligands.</details>"]);
+
+// C16-O18.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Trace iron and slag in a blast furnace", "Haematite supplies Fe₂O₃. A sulphide ore can first be roasted to an oxide. Hot carbon helps generate CO. Fe₂O₃ + 3CO → 2Fe + 3CO₂. Limestone supplies CaO, which removes silica as slag. <details><summary>Which reaction removes gangue?</summary>CaO + SiO₂ → CaSiO₃. The flux removes an acidic impurity. It does not reduce iron ions.</details>"]);
+
+// C16-O19.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Corrosion and protection of iron", "Iron alloys support large loads in beams and bridges, but rusting requires oxygen and moisture. Compare iron in dry air, in oxygen-depleted water protected from air and in ordinary damp air. The last favours rust. <details><summary>How does galvanising differ from painting?</summary>Both are barriers. Zinc also acts as a sacrificial metal when a small scratch exposes iron.</details>"]);
+
+// C16-O20.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Match iron forms to manufacturing methods", "Pig iron is carbon-rich furnace product. Cast iron flows into moulds and withstands compression but is brittle. Low-carbon mild steel can be pressed into panels. Higher-carbon steel can be hardened for cutting tools. Wrought iron is low in carbon and contains slag fibres. <details><summary>Why avoid grey cast iron for a bent sheet?</summary>Brittleness makes cracking likely during deformation.</details>"]);
+
+// C16-O21.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Copper from oxide and sulphide ores", "An oxide can be reduced directly, as in CuO + CO → Cu + CO₂. A sulphide route involves partial oxidation and smelting. In a simplified conversion, 2Cu₂O + Cu₂S → 6Cu + SO₂. Electrorefining improves purity. <details><summary>Which electrode gains pure copper?</summary>At the cathode Cu²⁺ accepts two electrons. Impure copper dissolves at the anode.</details>"]);
+
+// C16-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Conductivity and copper compounds", "High conductivity limits heating in wiring. For a 2 A current, reducing resistance from 0.5 Ω to 0.1 Ω lowers I²R from 2 W to 0.4 W. Copper(II) sulphate supplies Cu²⁺ for electroplating and is used in certain fungicidal formulations. <details><summary>Do electrons carry the current through copper sulphate solution?</summary>Mobile ions carry charge in solution. Electrons carry it through the wire.</details>"]);
+
+// C16-O23.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Crystallise hydrated copper sulphate", "CuO + H₂SO₄ → CuSO₄ + H₂O. Excess insoluble oxide consumes the acid and can be removed by filtration. Concentrating the blue filtrate and cooling allows hydrated crystals to form. Separate them and blot away surface liquid. <details><summary>Why avoid strong heating to dryness?</summary>Blue CuSO₄·5H₂O can lose water of crystallisation and become white anhydrous CuSO₄.</details>"]);
+
+// C16-O24.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Metals and their compounds").body.push(["Choose alloys by composition and use", "Brass is Cu–Zn for fittings and traditional bronze is Cu–Sn for bearings. Steel contains Fe and C. Stainless grades include chromium for corrosion resistance. Type metal traditionally contains Pb, Sb and Sn for printing. Duralumin uses Al with Cu, Mg and Mn for light structures. Traditional soft solder uses Sn and Pb. Modern lead-free grades differ. <details><summary>Which magnetic alloy fits a transformer core and which fits a permanent magnet?</summary>Nickel–iron permalloy is magnetically soft. Alnico contains Al, Ni and Co with iron and retains magnetisation.</details>"]);
+
+// C17-O01.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Build a homologous series", "Methane CH₄, ethane C₂H₆ and propane C₃H₈ are successive alkanes. Each step adds CH₂, so relative molecular mass increases by 14. Count carbons for the root and choose the ending from the bond or functional group. <details><summary>What comes after propane in the straight-chain series?</summary>Butane, C₄H₁₀. For an open saturated chain the rule is CₙH₂ₙ₊₂.</details>"]);
+
+// C17-O02.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Trace the parent chain", "Read CH₃–CH(CH₃)–CH₂–CH₃ as a four-carbon path with a one-carbon branch. Number from the end nearer the branch to get 2-methylbutane. <details><summary>Why not 3-methylbutane?</summary>The chain has no preferred left end. Reversing it gives the same bonds and a lower branch number. Include the principal functional group when choosing a parent.</details>"]);
+
+// C17-O03.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Tetravalency and catenation", "Carbon can bond to itself to build chains, rings and branches. A neutral carbon in the usual structures needs four bond units. In CH₃–C≡C–CH₃ each middle carbon has a triple bond and one single bond. <details><summary>Where are the hydrogens?</summary>Only on the two end carbons. Six in total. Adding a hydrogen to a middle carbon would exceed four bond units.</details>"]);
+
+// C17-O04.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Spot the functional group", "Look beyond the carbon count. CH₃CH₂OH has an alcohol group. CH₃CHO has a terminal carbonyl bonded to H. CH₃COOH combines a carbonyl and OH on the same carbon. <details><summary>Is ethanoic acid also an alcohol?</summary>No. Its OH belongs to a carboxyl group. The arrangement changes the reactions.</details>"]);
+
+// C17-O05.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Convert mass percentages to empirical ratios", "Assume 100 g of a compound containing 40% C, 6.67% H and 53.33% O. Divide by 12, 1 and 16 to obtain about 3.33, 6.67 and 3.33 mol. Divide each by 3.33 to obtain CH₂O. <details><summary>What if a ratio ends in 1.5?</summary>Multiply all ratios by two before rounding. Do not discard a genuine half.</details>"]);
+
+// C17-O05.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["From empirical to molecular formula", "The empirical unit CH₂O has relative mass 30. If the measured relative molecular mass is 180, each molecule contains 180/30 = 6 such units, giving C₆H₁₂O₆. <details><summary>Is the compound necessarily glucose?</summary>No. Fructose has the same molecular formula. Composition alone does not specify connectivity.</details>"]);
+
+// C17-O07.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Enumerate carbon skeletons without repeats", "For C₅H₁₂ begin with a five-carbon chain. Shorten it to four and place one methyl branch at carbon 2. Shorten again to three and place two methyl branches on the middle carbon. <details><summary>Is there a fourth structure with a branch at carbon 3 of butane?</summary>No. Reversing the chain reproduces 2-methylbutane. The third distinct structure is 2,2-dimethylpropane.</details>"]);
+
+// C17-O08.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Structural versus geometric isomers", "But-1-ene and but-2-ene differ in the position of the double bond. In but-2-ene the two methyl groups may lie on the same side or opposite sides of the rigid double bond. The latter pair has identical connections but different spatial arrangements. <details><summary>Why no cis and trans pair for but-1-ene?</summary>The end carbon has two identical hydrogen substituents.</details>"]);
+
+// C17-O09.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Classify hydrocarbons with evidence", "For simple open chains, CₙH₂ₙ₊₂ suggests an alkane, CₙH₂ₙ one double bond and CₙH₂ₙ₋₂ a triple bond or two double bonds. A ring also reduces the number of hydrogen atoms. <details><summary>Does C₃H₆ prove propene?</summary>No. Cyclopropane fits too. Ask for structural or reaction evidence.</details>"]);
+
+// C17-O10.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Addition versus substitution", "Across a double bond, addition attaches groups without displacing others. Ethene plus bromine gives 1,2-dibromoethane. In the ultraviolet substitution of methane by chlorine, a hydrogen is replaced and HCl also forms. <details><summary>Which reaction keeps all reactant atoms in one product molecule?</summary>The simple ethene addition. Count products and check the bonds.</details>"]);
+
+// C17-O10.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Balance hydrocarbon combustion by stages", "Balance carbon first, hydrogen second and oxygen last. C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Thus 2 L propane needs 10 L oxygen at the same temperature and pressure. <details><summary>How much air if oxygen is 20% by volume?</summary>10/0.20 = 50 L. Gas volume ratios do not include condensed liquid water.</details>"]);
+
+// C17-O11.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Connect production and use", "Natural gas supplies methane for heating and chemical feedstocks. Cracking produces ethene for polyethene and ethanol. Ethyne gives a high-temperature flame with oxygen for welding. <details><summary>Why is ethene useful for making long chains?</summary>Its double bond permits addition between monomers. Methane has only single bonds and cannot undergo the same process.</details>"]);
+
+// C17-O12.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Read a crude oil assay", "Crude oil is a mixture of hydrocarbons with smaller amounts of other compounds. A sample giving 28 kg of petrol-range material from 200 kg feed has a 14% mass yield for that fraction. <details><summary>Must another field give 14%?</summary>No. Composition varies. Fractions span boiling ranges and are mixtures rather than single compounds.</details>"]);
+
+// C17-O13.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Follow the fractionating column", "A column is hotter below and cooler above. Longer chains generally condense lower. From top towards bottom expect refinery gases, petrol, kerosene, gas oil and heavy residues. <details><summary>Choose a fuel for a jet turbine and a material for road surfacing.</summary>Kerosene-range jet fuel and bitumen respectively. Their volatility requirements differ.</details>"]);
+
+// C17-O14.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Cracking, reforming and octane rating", "Cracking splits long molecules. C₁₀H₂₂ → C₈H₁₈ + C₂H₄ is balanced. Reforming can rearrange carbon skeletons to improve resistance to knocking. <details><summary>Does a higher octane number mean more energy per litre?</summary>No. It describes resistance to knocking in a spark-ignition engine, not heat of combustion.</details>"]);
+
+// C17-O15.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Count links in polymerisation", "Joining alkene monomers by addition retains their atoms. Condensing hydroxy acid molecules into a linear polyester eliminates one water per ester link. Draw A–B–C. Three units need two links. <details><summary>How many waters for ten units in one open chain?</summary>Nine. A ring would require an extra link, so read the end conditions.</details>"]);
+
+// C17-O16.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Vulcanisation and sulphur bridges", "Rubber chains flex and can slide past one another. Sulphur cross-links tie neighbouring chains together and limit irreversible slip. A moderate network helps a tyre recover its shape. <details><summary>Would ever more cross-links always improve flexibility?</summary>No. A dense network restricts motion and can produce hard rubber.</details>"]);
+
+// C17-O17.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Recognise a terminal alkyne from observations", "In HC≡C–CH₃ a hydrogen is attached directly to a triple-bond carbon. CH₃–C≡C–CH₃ lacks that hydrogen. A recorded precipitate with ammoniacal silver nitrate supports a terminal alkyne among these candidates. <details><summary>Would loss of bromine colour distinguish them?</summary>Both can undergo addition. Interpret observations only. Metal acetylides can be explosive.</details>"]);
+
+// C17-O18.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Aromatic versus aliphatic structures", "A ring alone does not establish aromaticity. Cyclohexene has a localised double bond. Benzene has a planar ring of six carbons sharing six delocalised π electrons. <details><summary>Does an aromatic smell prove an aromatic structure?</summary>No. The classification refers to bonding. Many fruity esters are not aromatic compounds.</details>"]);
+
+// C17-O19.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Organic compounds: nomenclature and hydrocarbons").body.push(["Use benzene bonding to predict reaction", "All six carbon–carbon bonds in benzene are equivalent. A drawing with alternating bonds is one representation of a delocalised system. Substitution can restore the stable ring after one hydrogen is replaced. Simple addition disrupts it. <details><summary>Why is benzene unlike an ordinary triene?</summary>Three separate localised double bonds would predict alternating bond lengths, contrary to observation.</details>"]);
+
+// C17-O20.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Classify alcohols before predicting oxidation", "Count carbon neighbours of the carbon bearing OH. Primary alcohols can form aldehydes and then acids. Secondary alcohols give ketones. Tertiary alcohols resist mild oxidation. <details><summary>What forms from CH₃CH(OH)CH₃?</summary>Propanone. The OH-bearing carbon has two carbon neighbours and one hydrogen.</details>"]);
+
+// C17-O21.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Fermentation versus distillation", "Yeast enzymes convert glucose under oxygen-limited conditions. C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. At full conversion 180 g glucose gives 92 g ethanol. Distillation enriches the ethanol already formed by exploiting volatility. <details><summary>Why might the collected mass be lower?</summary>Incomplete fermentation, competing processes or recovery losses reduce yield. Distillation itself creates no additional ethanol.</details>"]);
+
+// C17-O21.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Ethene hydration and recycle", "C₂H₄ + H₂O ⇌ C₂H₅OH. Industry uses steam over a phosphoric acid catalyst at elevated temperature and pressure. When 10% reacts per pass, 90 mol remain from 100 mol. <details><summary>What does a second pass add?</summary>10% of 90 = 9 mol. Overall conversion reaches 19%, not 20%. Remove ethanol and recycle unreacted feed.</details>"]);
+
+// C17-O22.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Judge ethanol as a fuel", "Compare equal useful energy rather than equal volumes. A lower energy content per litre requires a larger tank volume for the same work at equal efficiency. Fermentation can use renewable crops, but cultivation, heating and land use also carry costs. <details><summary>Does renewable imply zero exhaust CO₂?</summary>No. Ethanol combustion produces CO₂. Net emissions require a full production and use comparison.</details>"]);
+
+// C17-O23.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Interpret Lucas test timing", "The Lucas test compares cloudiness as a relatively insoluble chloroalkane forms. At room temperature simple tertiary alcohols usually cloud rapidly, secondary ones more slowly and primary ones show little immediate reaction. <details><summary>Why compare clear solutions under the same conditions?</summary>An insoluble starting alcohol or different temperature can make timing misleading. Special structures can be exceptions.</details>"]);
+
+// C17-O24.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Locate the carbonyl carbon", "An alkanal has a terminal –CHO group. An alkanone has a carbonyl carbon between two carbon groups. CH₃CH₂CHO and CH₃COCH₃ both have formula C₃H₆O. <details><summary>Which is propanal?</summary>The first. The carbonyl carbon bears hydrogen. The second is propanone, a functional group isomer.</details>"]);
+
+// C17-O24.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Compare oxidation tests of carbonyl compounds", "In a reported silver mirror test, propanal reduces silver ions to metallic silver while being oxidised. Propanone ordinarily gives no mirror. A simple aliphatic aldehyde can also give brick-red Cu₂O with alkaline copper(II) reagent. <details><summary>Does a negative mirror test alone prove a ketone?</summary>No. Many substances are negative. Establish that a carbonyl group is present first.</details>"]);
+
+// C17-O25.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Compare carboxylic acids", "Ethanoic acid CH₃COOH has one carboxyl group. Ethanedioic acid HOOC–COOH has two. Compare the amount of alkali used in complete neutralisation. <details><summary>How many moles of NaOH neutralise 0.10 mol ethanedioic acid?</summary>0.20 mol. Each molecule supplies two acidic protons. The number of protons is different from acid strength.</details>"]);
+
+// C17-O25.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanols, alkanals, alkanones and alkanoic acids").body.push(["Neutralisation versus esterification", "Ethanoic acid with sodium hydroxide gives sodium ethanoate and water. With ethanol and an acid catalyst it can form ethyl ethanoate and water reversibly. <details><summary>How do you distinguish the organic products?</summary>The sodium salt is ionic. The ester contains the covalent –COO– bridge to an ethyl group.</details>"]);
+
+// C17-O26.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Name an ester from its two parts", "Split CH₃COOCH₂CH₃ at the bond after the single-bonded oxygen. The group on that oxygen is ethyl, from ethanol. The acid portion counts the carbonyl carbon and gives ethanoate. <details><summary>Name HCOOCH₃.</summary>Methyl methanoate. The acid part has just one carbon. Give the alcohol-derived name first.</details>"]);
+
+// C17-O27.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Hydrolyse a triglyceride", "A fat contains three ester links joining fatty acid residues to glycerol. Alkaline hydrolysis with NaOH breaks those links to give glycerol and three sodium carboxylates, the soaps. <details><summary>What is needed for 0.20 mol of triglyceride?</summary>0.60 mol of NaOH for complete saponification, one per ester link.</details>"]);
+
+// C17-O27.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Build a synthetic detergent", "Start with a long hydrocarbon tail attached to a benzene ring. Sulphonation introduces –SO₃H. Neutralisation with sodium hydroxide gives –SO₃⁻ Na⁺. The charged head interacts with water and the tail associates with grease. <details><summary>What differs from ordinary soap?</summary>The head here is sulphonate rather than carboxylate. This changes behaviour with calcium ions.</details>"]);
+
+// C17-O27.3
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Harden vegetable oils", "Hydrogenation adds H₂ across double bonds in unsaturated fatty chains, often using nickel as a catalyst. Straighter saturated chains can pack closely, increasing the melting range. <details><summary>How much hydrogen removes three C=C bonds per molecule?</summary>Three moles H₂ per mole of oil molecules. Partial hydrogenation can produce trans fats, so not all spreads are made this way.</details>"]);
+
+// C17-O28.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Cleaning action in hard water", "Picture a grease droplet surrounded by tails pointing into the grease and ionic heads facing water. Agitation disperses the droplets. Calcium ions can remove soap as insoluble calcium salts, seen as scum. <details><summary>How could two waters be compared fairly?</summary>Use equal volumes, the same soap concentration and equal shaking. Compare how much soap produces persistent lather. Synthetic sulphonates usually perform better in hard water.</details>"]);
+
+// C17-O29.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Alkanoates, soaps and amines").body.push(["Classify amines at nitrogen", "Count carbon groups attached directly to N. CH₃NH₂ is primary, (CH₃)₂NH secondary and (CH₃)₃N tertiary. Do not count every carbon in the molecule. <details><summary>What is CH₃CH₂CH₂NH₂?</summary>Primary. Only one propyl group bonds directly to N, despite the three carbons in that chain.</details>"]);
+
+// C17-O30.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Plant sources of carbohydrates", "Plants make sugars by photosynthesis. They can transport sucrose, store starch and build cell walls from cellulose. Sugar cane supplies sucrose, cassava stores starch and cotton fibres are rich in cellulose. <details><summary>Does a plant fibre have to taste sweet?</summary>No. A long carbohydrate chain has very different properties from its individual sugar units.</details>"]);
+
+// C17-O32.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Predict hydrolysis products", "Hydrolysis uses water to split links. Sucrose gives glucose and fructose, maltose gives two glucose molecules and lactose gives glucose and galactose. Complete hydrolysis of starch gives glucose. <details><summary>Why can the product mass exceed the dry starting mass?</summary>Water contributes atoms. For sucrose, 342 g plus 18 g water yields 360 g of monosaccharides.</details>"]);
+
+// C17-O32.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Distinguish dehydration from hydrolysis", "In an idealised complete dehydration model, glucose loses the elements of water. C₆H₁₂O₆ → 6C + 6H₂O. This represents carbonisation rather than splitting a carbohydrate into simple sugars. <details><summary>What carbon mass is predicted from 18 g glucose?</summary>18/180 = 0.10 mol glucose, giving 0.60 mol C or 7.2 g. Real char need not be pure carbon.</details>"]);
+
+// C17-O33.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Match carbohydrate uses to properties", "Glucose provides readily available energy. Starch thickens food when heated with water. Starch paste can bind a tablet or coat warp yarn to reduce abrasion. Cellulose forms strong fibres in paper and fabrics. <details><summary>Which use depends on forming a film rather than sweetness?</summary>Textile sizing. The temporary coating helps protect threads during weaving.</details>"]);
+
+// C17-O34.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Read sugar and starch tests", "A blue-black iodine result indicates starch. On warming with Benedict’s reagent a reducing sugar can give a coloured precipitate of copper(I) oxide. Sucrose normally tests negative until hydrolysed and the test solution appropriately neutralised. <details><summary>Does a positive Benedict’s result identify glucose uniquely?</summary>No. Other reducing sugars, including maltose, also give positive results.</details>"]);
+
+// C17-O35.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["From amino acids to a peptide", "A simple α-amino acid has an amino group and a carboxyl group on the same central carbon. A peptide bond –CO–NH– joins residues with the loss of water in the condensation model. Primary structure is the order of residues. <details><summary>How many peptide bonds in a linear chain of six residues?</summary>Five. Reversing the sequence can change the peptide even when composition stays the same.</details>"]);
+
+// C17-O36.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Protein hydrolysis and denaturation", "Acid hydrolysis or suitable digestive enzymes can cleave peptide bonds. Partial hydrolysis produces shorter peptides. Complete hydrolysis yields amino acids. Denaturation changes folding without necessarily cutting the backbone. <details><summary>Does coagulation of egg white establish complete hydrolysis?</summary>No. A change in appearance does not show that every peptide link broke.</details>"]);
+
+// C17-O37.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Interpret protein and amino acid tests", "A violet Biuret result indicates multiple peptide bonds. Ninhydrin gives a purple colour with many free α-amino acids. Proline is an exception. Millon’s test indicates a phenolic group such as that of tyrosine. The xanthoproteic test gives yellow with susceptible aromatic residues. <details><summary>Could a free amino acid give ninhydrin positive but Biuret negative?</summary>Yes. A free amino group is present without a chain of peptide bonds.</details>"]);
+
+// C17-O37.2
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Interpret enzyme activity", "An enzyme binds suitable substrates and lowers the activation energy. Faster particle motion initially increases rate as temperature rises, but excessive heat can alter the active site. <details><summary>How would a fair graph of rate against temperature be interpreted?</summary>Hold pH and concentrations constant. Compare initial rates. The peak estimates the optimum under those conditions, not a universal temperature for every enzyme.</details>"]);
+
+// C17-O38.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Natural and synthetic polymers by origin", "A polymer is a large molecule built from repeating units. Natural examples include starch, proteins and rubber from latex. Synthetic examples include nylon, polyethene and styrene–butadiene rubber. <details><summary>Does elasticity prove natural origin?</summary>No. Both natural and synthetic rubber can stretch. Classify by source as well as structure.</details>"]);
+
+// C17-O39.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Reconstruct a polymer repeat unit", "In polyethene the repeat is –CH₂–CH₂–. Restore the double bond to identify ethene. A polyester instead shows repeated –COO– links, often arising from a diol and a dicarboxylic acid with loss of water. <details><summary>How does nylon differ?</summary>A typical nylon chain contains amide links –CO–NH– rather than ester links.</details>"]);
+
+// C17-O40.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Choose a polymer for a job", "Low-density polyethylene is flexible for bags. Rigid PVC suits pipes, nylon resists abrasion in ropes and cured phenolic resin resists softening in insulated handles. <details><summary>Why not choose a material by cost alone?</summary>Temperature, flexibility and load matter. A flexible lid and a hot handle demand different responses to heat and repeated stress.</details>"]);
+
+// C17-O41.1
+LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==="Carbohydrates, proteins and polymers").body.push(["Predict the heat response from cross-links", "Thermoplastic chains can move past one another on sufficient heating, allowing remoulding. A cured thermoset has a network of covalent links. Strong heating eventually decomposes it rather than yielding a useful melt. <details><summary>Will cooling a softened thermoplastic normally restore a solid?</summary>Yes, if it has not degraded. Softening is different from breaking the polymer backbone.</details>"]);
+
+// Compare the same four groups around each rigid double bond.
+{
+ const lesson=LESSONS_CHEM_ENG.Chemistry.find(c=>c.topic==='Organic compounds: nomenclature and hydrocarbons');
+ const geometry=lesson.body.findIndex(([h])=>h==='Structural versus geometric isomers');
+ const pair=(trans,y)=>`<g transform="translate(0 ${y})">
+  <g stroke="#344765" stroke-width="2.5" fill="none">
+   <path d="M129 50H171M129 57H171M111 45L76 22M111 63L76 86M189 45L224 22M189 63L224 86"/>
+  </g>
+  <g text-anchor="middle" font-size="17" fill="#132641">
+   <text x="118" y="60">C</text><text x="182" y="60">C</text>
+   <text x="50" y="22" fill="#1152a5">CH₃</text><text x="50" y="94">H</text>
+   <text x="250" y="22" fill="${trans?'#132641':'#1152a5'}">${trans?'H':'CH₃'}</text>
+   <text x="250" y="94" fill="${trans?'#1152a5':'#132641'}">${trans?'CH₃':'H'}</text>
+   <text x="150" y="117" font-weight="bold">${trans?'trans':'cis'}-but-2-ene</text>
+  </g></g>`;
+ lesson.body.splice(geometry+1,0,['Read a cis–trans structural diagram',
+  `<svg viewBox="0 0 300 265" role="img" aria-label="In cis-but-2-ene both methyl groups lie above the double bond. In trans-but-2-ene one lies above and one below." style="background:white;width:100%;max-width:360px;display:block">${pair(false,0)}${pair(true,136)}</svg>
+  Trace the two parallel lines between the middle carbons. Compare the two CH₃ groups above and below this axis. In the upper drawing both are on one side. In the lower drawing they are on opposite sides. <details><summary>Can you turn the page to change one into the other?</summary>No. Rotate the whole drawing and the two groups keep the same relative positions. Interconversion requires overcoming the restriction on rotation at C=C.</details>`]);
+}
