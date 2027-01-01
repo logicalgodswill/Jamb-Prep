@@ -768,3 +768,77 @@ P41-O04.2,Introductory electronics,Transistors,cf6aa3006e9c0f2224f634eaed4ee2def
 P41-O04.3,Introductory electronics,Connect to solar cells,e77fa65ed367d8fa7bd3caaa8be4583bb7e922b7c4090893c4c6dd8fcf8e0ca8
 P41-O05.1,Introductory electronics,Diodes,2c7c3f355bdfc82f9c4922569fede2a75996fbcf81ac59a165c6c9006545765a
 P41-O05.2,Introductory electronics,Check the amplifier model,f7c8c357d9350d7d4be3f57ec5b58d0ccbfcd5c8ced50844c1a4c5ea9bd3d475
+M02-O01.1,"Fractions, decimals, approximations and percentages",Fractions and decimals,2cd86c2db8a7eeb4ffdf504c199d5a448ab4d953912b489b6966b45460cc9944
+M02-O01.2,"Fractions, decimals, approximations and percentages",Decimal operations and order,8c40af536b5578674d8a68019e01b5f1c95520d672260b21e2f9f49e1ebad789
+M02-O02.1,"Fractions, decimals, approximations and percentages",Significant figures and decimal places,38bc21fac3b2ac3e0031f51ea1984ebb3554993447459f1e5ac0099317fd0c6d
+M02-O02.2,"Fractions, decimals, approximations and percentages",Precision and error,cc2a121bfb7c760f9ddf6e53464e3a12efada16559af55dac1a8758a441c6dca
+M02-O03.1,"Fractions, decimals, approximations and percentages","Simple interest, ratio, VAT and shares",b04b8b5a7139a3930db15a9553a26172fd200cf9a240f61f68c285b85604741a
+M02-O03.2,"Fractions, decimals, approximations and percentages","Percentages, profit and loss",7cb455c6f027e7992c344f11ded90ad63205a2bf1ae60d85c2c385acf045a443
+M02-O03.3,"Fractions, decimals, approximations and percentages","Ratio, direct and inverse proportion",898781816dabfce637d536efe0640d12ee19997703e1dd6491b2da3e89db8be5
+M02-O03.4,"Fractions, decimals, approximations and percentages",Percentage error,cc60d2aceced0482fcb38c3bb7e77616d7fef6e85cb48953d534a695f9694eb0
+M02-O04.1,"Fractions, decimals, approximations and percentages",Choose the correct base,1a1518ac740a70e4d7d961b3b12721efd0216cecc7c1b719ea78d23b9c2bac9f
+M02-O04.2,"Fractions, decimals, approximations and percentages","Interest, shares and tax",3bf2e74cf5c889094f666cd9c5661edfd2fc8d63819dc664c4b8a3e5e5a72955
+M03-O01.1,"Indices, logarithms and surds",Laws of indices,01fa47e68872b0d13f13a44fa878d0fb4cc772bfa5d11df0fc52331fc44b2c5e
+M03-O02.1,"Indices, logarithms and surds",Logarithms,d836b8366a470443c178ea7aebeb679c34f6f3217a96875d21e442da3e3c1cb9
+M03-O03.1,"Indices, logarithms and surds",Solving index equations,383884474ae065b2c8953e1814ae76be79e6e4ba24664378a8d39021b96d4fb2
+M03-O04.1,"Indices, logarithms and surds",Restrictions first,fd7fe5c8d1b7b8af6d52aa03b5c86639b0482a9c7f7a30f3534f3145cb3dfd4a
+M03-O04.2,"Indices, logarithms and surds",Change of base and surd rationalisation,c5b81885304fb4aed6160d36d3eee0da110ef43293bd1a869171739611f6b3bd
+M03-O05.1,"Indices, logarithms and surds",Surds,a71510a368dcbafc5a16c4ac71ab4accb8947bbc7959879affb93d0005d87148
+M03-O05.2,"Indices, logarithms and surds",Operations on surds,fbce501af3d61bd30ed2698ff9089f763b597f6aeb73f28c782e854a33ce14d2
+M03-O06.2,"Indices, logarithms and surds",Operations on surds,fbce501af3d61bd30ed2698ff9089f763b597f6aeb73f28c782e854a33ce14d2
+M04-O01.1,Sets and Venn diagrams,Types of set and notation,e620d73da40a24bec0671886a27bb9617cdb7abb48f4ca374b8a6845034401af
+M04-O01.3,Sets and Venn diagrams,Types of set and notation,e620d73da40a24bec0671886a27bb9617cdb7abb48f4ca374b8a6845034401af
+M04-O01.2,Sets and Venn diagrams,Membership and inclusion,f2ca1430972816e752e99414ab24b7fd13337e94ca2b338aa8f98f1e16ad4d85
+M04-O01.4,Sets and Venn diagrams,Operations,b75e2792c42bf65d0749cbe297c053db5f4cb9c60abd23aa5621f599ae8a56dc
+M04-O03.3,Sets and Venn diagrams,Operations,b75e2792c42bf65d0749cbe297c053db5f4cb9c60abd23aa5621f599ae8a56dc
+M04-O02.1,Sets and Venn diagrams,Two-set region calculations,4ea4701fb4b3399c8eae313fdf5e30562a95e0fd5a3c08fa43348915a39449cd
+M04-O02.3,Sets and Venn diagrams,Two-set region calculations,4ea4701fb4b3399c8eae313fdf5e30562a95e0fd5a3c08fa43348915a39449cd
+M04-O02.2,Sets and Venn diagrams,Cardinality rule,c1bd38432aa59edbbd2324005c372036ef596a57d87e106f081743872b475cf8
+M04-O03.1,Sets and Venn diagrams,Reading a labelled three-set diagram,75ce8276ac9c5d73d866348f8a7da0270e4a291f294dcd633a30fb6ad19d2421
+M05-O01.1,"Polynomials, factor/remainder theorems and simultaneous equations",Change of subject,df1b95a9274796b6b5d4fcf9891178964cf4a16eaebf402f3e82fbd10889e135
+M05-O02.1,"Polynomials, factor/remainder theorems and simultaneous equations",Remainder and factor theorems,71a931035a9d41cb3d77afa90a58d31dbba97e416ee21b8c4ae01c93d924b7c3
+M05-O02.2,"Polynomials, factor/remainder theorems and simultaneous equations",Remainder and factor theorems,71a931035a9d41cb3d77afa90a58d31dbba97e416ee21b8c4ae01c93d924b7c3
+M05-O03.1,"Polynomials, factor/remainder theorems and simultaneous equations",Operations and factorising,5dd32cca5afc88e001f719ca4b0306dae0737e6756e1f17b9b1307756df155fd
+M05-O04.2,"Polynomials, factor/remainder theorems and simultaneous equations",Operations and factorising,5dd32cca5afc88e001f719ca4b0306dae0737e6756e1f17b9b1307756df155fd
+M05-O03.2,"Polynomials, factor/remainder theorems and simultaneous equations",Polynomial long division,1f8fb8840cf9e7c0668508d439587263fcd2456c8537bb0b95dda17fcbe71a60
+M05-O03.3,"Polynomials, factor/remainder theorems and simultaneous equations",Defined and undefined rational expressions,043d80f9bce0ba5eb75374dd0d5635033a5ef3191fa82b639f678cff73ca26a2
+M05-O04.1,"Polynomials, factor/remainder theorems and simultaneous equations",Cubic factorisation and roots,54110317a3ef4913a15d98d5796e5ce639527045b851d67d45e2255fa7a01586
+M05-O05.1,"Polynomials, factor/remainder theorems and simultaneous equations",Find both intersections,7718d38b115e87068da6088df77dfb129116fa529b138f3481a4d0e592cfbecd
+M05-O05.2,"Polynomials, factor/remainder theorems and simultaneous equations",Simultaneous equations,404355ec45c7b36888b9f7a82f8f1558f3369aa42bbe3dad351db996c350c184
+M05-O06.1,"Polynomials, factor/remainder theorems and simultaneous equations",Maximum and minimum turning points,5ad094c9a2bc6a0fb0dfbab3c334433a43150c6e0693de8aac154ff296a336b1
+M05-O06.2,"Polynomials, factor/remainder theorems and simultaneous equations",Reading a cubic graph,89b1a1def852c9fe3780e6d1ad07b1419a0c3d4cbad1cd1572a878da89100e44
+M06-O01.3,Variation,Direct and inverse,4d10cb7fdbc7b4819221c4b6b010a25e29c43c00acf229c2e0aa0c030b5432e6
+M06-O01.4,Variation,Joint and partial,72ccb6c9a6d715bb4f440120401b33a258c46ab0ad234f98e72d986b0f20bd1c
+M06-O01.5,Variation,Worked partial variation,64220d9ec9bc619549973a100b1bac41c95d75b172b2170d77a715b15e65f1a9
+M06-O02.1,Variation,Percentage increase and decrease,043ac7cebe64ef8a51e7e66311053fbf2307c8be5df2d3c1456c96f47dcce5db
+M06-O02.2,Variation,Percentage increase and decrease,043ac7cebe64ef8a51e7e66311053fbf2307c8be5df2d3c1456c96f47dcce5db
+M06-O02.3,Variation,Combine changes,5c206b6878a68426b14d47f6311d961573b83776ac783398979721264216a369
+M07-O01.1,Inequalities,Linear inequalities,b19fae1319eb931fb668e1769313bc88c56ba3092a1ab7d51e6e382aee549cb1
+M07-O01.3,Inequalities,Quadratic inequalities,12a075bb6e900f67d8f35fff38f7f7e28eec9e1a912c6ae0d9b8a5a14082f319
+M07-O02.1,Inequalities,Graphical solutions,faf8c17fb8c4677a318fd81c1fb68b82b7cfe6a375f2254e210e23e21d7ac434
+M07-O02.2,Inequalities,Read two boundaries,46bf8fbb89535faa0622aeb2e66b851b50609dc81a41895daa53d3afefd7de35
+M07-O02.3,Inequalities,Check the boundary,b87b7438743ee86992e10ebbfd77550cd45b47ba6e94cb7331abda01a33ae696
+M08-O01.1,Progression (A.P. and G.P.),Arithmetic progression,72bb77d6cbf57f07a87b0fad36fd654fc9e152b571f4ee4b329ef6163182a8bd
+M08-O02.1,Progression (A.P. and G.P.),Arithmetic progression,72bb77d6cbf57f07a87b0fad36fd654fc9e152b571f4ee4b329ef6163182a8bd
+M08-O01.2,Progression (A.P. and G.P.),"Finding a, d or r",267c8d60d50d58cb4ee7d41e72f0db60f9f04f3731ed0764fe6a69d94673d3bc
+M08-O01.4,Progression (A.P. and G.P.),"Finding a, d or r",267c8d60d50d58cb4ee7d41e72f0db60f9f04f3731ed0764fe6a69d94673d3bc
+M08-O01.3,Progression (A.P. and G.P.),Geometric progression,6667c9f3e1e72887ddbeda901668f4e73e7bf3658fd00ec5a4307537869bb9ee
+M08-O01.5,Progression (A.P. and G.P.),Recover a term from sums,d6a0325714ba78c53e8fcbaaaa9b6b54e6e4ba248bd4b3dd6988c06a7f9fcdb8
+M08-O02.2,Progression (A.P. and G.P.),Finite G.P. sum worked method,901b935816fd1085dd4f4664495e0736effd712b3af37c6b000f3e2150815c07
+M08-O03.1,Progression (A.P. and G.P.),Sum to infinity,e8032d00d59fe80ef6c5720238629ccd5d390219f0bc99a70fc786408ad578ee
+M08-O03.2,Progression (A.P. and G.P.),Reason about convergence,e7f83c93673589a5d484f6c02445649b63f8cdbaa0e2e57d277275f6c29c60f1
+M09-O01.1,Binary operations,What a binary operation is,b1a0ce6e555f7de1c275d462ce3930faf5e99cbc00398f7d9cec72b18b9f39b0
+M09-O01.2,Binary operations,What a binary operation is,b1a0ce6e555f7de1c275d462ce3930faf5e99cbc00398f7d9cec72b18b9f39b0
+M09-O01.3,Binary operations,Properties,13df83057944236edcd1dabd3cd6a3514868ed84bb0b616b623acf5776480a9a
+M09-O01.4,Binary operations,Test a universal claim,063040f711a8d9828e7441006afa6cc63c5fb82322795bfd67d3ebb708015510
+M09-O01.5,Binary operations,Distribute on each side,d0dc54ab685a7f799d117ecaff9e568f6f586c3a2f8839c2c42c8fa87e47b729
+M09-O02.1,Binary operations,Identity,235ef307459744f5579fb42b4e609e9ca77b2cae75165abfac5729114c465762
+M09-O02.2,Binary operations,Inverse,f48c1e4e757f9cb755d1a3db3ab8886989fc52779768a0cfba49078d249fe8b2
+M10-O01.1,Matrices and determinants,Matrix multiplication,1f03e202d96b68e91aa02cd5d9ddfc426e9e397a6ed2cbff2e4d57b5b61188b8
+M10-O01.2,Matrices and determinants,"Scale, subtract and solve",a08275e45cc0ec6975e3fd44b7a928b77b5094e415dc8cecbd62638496eeb8b2
+M10-O01.3,Matrices and determinants,Follow one entry,72c0a5b6b32ea0d0e1c583ed9f4b61b6355172a41aa14582c4f9ab8fe328ab03
+M10-O01.4,Matrices and determinants,Inverse of a 2 × 2,25413a6f68eabf9481fa250a7f37a206e7890913c620e7a5c702af87aed83540
+M10-O03.1,Matrices and determinants,Inverse of a 2 × 2,25413a6f68eabf9481fa250a7f37a206e7890913c620e7a5c702af87aed83540
+M10-O02.1,Matrices and determinants,Determinant,b5053487b0f4b8cffc8147fe4f303a958dc32d1a6a2d9d3e7fe551f586f02b94
+M10-O02.3,Matrices and determinants,Determinant,b5053487b0f4b8cffc8147fe4f303a958dc32d1a6a2d9d3e7fe551f586f02b94
+M10-O02.2,Matrices and determinants,Three-by-three operations,2811722ece7ae346dc02bfb9e258a35c374fe5f0f841c508aaaf5812d34a78c8

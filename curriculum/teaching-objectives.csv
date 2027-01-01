@@ -2,38 +2,38 @@ Subject,Objective,Evidence parent,Page,Description,Checked skills,Skills,Status
 Mathematics,M01-O01,M01-O01,2,"perform four basic operations (x,+,-,÷);",4,4,locally checked
 Mathematics,M01-O02,M01-O02,2,convert one base to another;,5,5,locally checked
 Mathematics,M01-O03,M01-O03,2,perform operations in modulo arithmetic.,5,5,locally checked
-Mathematics,M02-O01,M02-O01,2,"perform basic operations (x,+,-,÷)on fractions and decimals;",0,2,pending
-Mathematics,M02-O02,M02-O02,2,express to specified number of significant figures and decimal places;,0,2,pending
-Mathematics,M02-O03,M02-O03,2,"calculate simple interest, profit and loss per cent; ratio proportion, rate and percentage error;",0,4,pending
-Mathematics,M02-O04,M02-O04,2,solve problems involving share and VAT.,0,2,pending
-Mathematics,M03-O01,M03-O01,2,apply the laws of indices in calculation;,1,2,pending
-Mathematics,M03-O02,M03-O02,2,establish the relationship between indices and logarithms in solving problems;,0,1,pending
-Mathematics,M03-O03,M03-O03,2,solve equations involving indices;,0,1,pending
-Mathematics,M03-O04,M03-O04,2,solve problems in different bases in logarithms;,0,2,pending
-Mathematics,M03-O05,M03-O05,2,simplify and rationalize surds;,0,2,pending
-Mathematics,M03-O06,M03-O06,2,perform basic operations on surds.,1,2,pending
-Mathematics,M04-O01,M04-O01,2,"identify types of sets, i.e. empty, universal, complements, subsets, finite, infinite and disjoint sets;",0,4,pending
-Mathematics,M04-O02,M04-O02,2,solve problems involving cardinality of sets;,0,3,pending
-Mathematics,M04-O03,M04-O03,2,solve set problems using symbols;,1,3,pending
+Mathematics,M02-O01,M02-O01,2,"perform basic operations (x,+,-,÷)on fractions and decimals;",2,2,locally checked
+Mathematics,M02-O02,M02-O02,2,express to specified number of significant figures and decimal places;,2,2,locally checked
+Mathematics,M02-O03,M02-O03,2,"calculate simple interest, profit and loss per cent; ratio proportion, rate and percentage error;",4,4,locally checked
+Mathematics,M02-O04,M02-O04,2,solve problems involving share and VAT.,2,2,locally checked
+Mathematics,M03-O01,M03-O01,2,apply the laws of indices in calculation;,2,2,locally checked
+Mathematics,M03-O02,M03-O02,2,establish the relationship between indices and logarithms in solving problems;,1,1,locally checked
+Mathematics,M03-O03,M03-O03,2,solve equations involving indices;,1,1,locally checked
+Mathematics,M03-O04,M03-O04,2,solve problems in different bases in logarithms;,2,2,locally checked
+Mathematics,M03-O05,M03-O05,2,simplify and rationalize surds;,2,2,locally checked
+Mathematics,M03-O06,M03-O06,2,perform basic operations on surds.,2,2,locally checked
+Mathematics,M04-O01,M04-O01,2,"identify types of sets, i.e. empty, universal, complements, subsets, finite, infinite and disjoint sets;",4,4,locally checked
+Mathematics,M04-O02,M04-O02,2,solve problems involving cardinality of sets;,3,3,locally checked
+Mathematics,M04-O03,M04-O03,2,solve set problems using symbols;,3,3,locally checked
 Mathematics,M04-O04,M04-O04,2,use Venn diagrams to solve problems involving not more than 3 sets.,0,4,pending
-Mathematics,M05-O01,M05-O01,2,find the subject of the formula of a given equation;,0,1,pending
-Mathematics,M05-O02,M05-O02,2,apply factor and remainder theorem to factorize a given expression;,0,2,pending
-Mathematics,M05-O03,M05-O03,2,"multiply, divide polynomials of degree not more than 3 and determine values of defined and undefined expression;",0,3,pending
-Mathematics,M05-O04,M05-O04,3,"factorize by regrouping difference of two squares, perfect squares and cubic expressions; etc.",0,2,pending
-Mathematics,M05-O05,M05-O05,3,"solve simultaneous equations – one linear, one quadratic;",0,2,pending
-Mathematics,M05-O06,M05-O06,3,interpret graphs of polynomials including applications to maximum and minimum values.,0,2,pending
-Mathematics,M06-O01,M06-O01,3,"solve problems involving direct, inverse, joint and partial variations;",2,5,pending
-Mathematics,M06-O02,M06-O02,3,solve problems on percentage increase and decrease in variation.,0,3,pending
-Mathematics,M07-O01,M07-O01,3,solve problems on linear and quadratic inequalities;,1,3,pending
-Mathematics,M07-O02,M07-O02,3,interpret graphs of inequalities.,0,3,pending
-Mathematics,M08-O01,M08-O01,3,determine the nth term of a progression;,0,5,pending
-Mathematics,M08-O02,M08-O02,3,compute the sum of A. P. and G.P;,0,2,pending
-Mathematics,M08-O03,M08-O03,3,sum to infinity of a given G.P.,0,2,pending
-Mathematics,M09-O01,M09-O01,3,"solve problems involving closure, commutativity, associativity and distributivity;",0,5,pending
-Mathematics,M09-O02,M09-O02,3,solve problems involving identity and inverse elements.,0,2,pending
-Mathematics,M10-O01,M10-O01,3,"perform basic operations(x,+,-,÷) on matrices;",0,4,pending
-Mathematics,M10-O02,M10-O02,3,calculate determinants;,0,3,pending
-Mathematics,M10-O03,M10-O03,3,compute inverses of 2 x 2 matrices.,0,1,pending
+Mathematics,M05-O01,M05-O01,2,find the subject of the formula of a given equation;,1,1,locally checked
+Mathematics,M05-O02,M05-O02,2,apply factor and remainder theorem to factorize a given expression;,2,2,locally checked
+Mathematics,M05-O03,M05-O03,2,"multiply, divide polynomials of degree not more than 3 and determine values of defined and undefined expression;",3,3,locally checked
+Mathematics,M05-O04,M05-O04,3,"factorize by regrouping difference of two squares, perfect squares and cubic expressions; etc.",2,2,locally checked
+Mathematics,M05-O05,M05-O05,3,"solve simultaneous equations – one linear, one quadratic;",2,2,locally checked
+Mathematics,M05-O06,M05-O06,3,interpret graphs of polynomials including applications to maximum and minimum values.,2,2,locally checked
+Mathematics,M06-O01,M06-O01,3,"solve problems involving direct, inverse, joint and partial variations;",5,5,locally checked
+Mathematics,M06-O02,M06-O02,3,solve problems on percentage increase and decrease in variation.,3,3,locally checked
+Mathematics,M07-O01,M07-O01,3,solve problems on linear and quadratic inequalities;,3,3,locally checked
+Mathematics,M07-O02,M07-O02,3,interpret graphs of inequalities.,3,3,locally checked
+Mathematics,M08-O01,M08-O01,3,determine the nth term of a progression;,5,5,locally checked
+Mathematics,M08-O02,M08-O02,3,compute the sum of A. P. and G.P;,2,2,locally checked
+Mathematics,M08-O03,M08-O03,3,sum to infinity of a given G.P.,2,2,locally checked
+Mathematics,M09-O01,M09-O01,3,"solve problems involving closure, commutativity, associativity and distributivity;",5,5,locally checked
+Mathematics,M09-O02,M09-O02,3,solve problems involving identity and inverse elements.,2,2,locally checked
+Mathematics,M10-O01,M10-O01,3,"perform basic operations(x,+,-,÷) on matrices;",4,4,locally checked
+Mathematics,M10-O02,M10-O02,3,calculate determinants;,3,3,locally checked
+Mathematics,M10-O03,M10-O03,3,compute inverses of 2 x 2 matrices.,1,1,locally checked
 Mathematics,M11-O01,M11-O01,3,identify various types of lines and angles;,0,2,pending
 Mathematics,M11-O02,M11-O02,3,solve problems involving polygons;,0,3,pending
 Mathematics,M11-O03,M11-O03,3,calculate angles using circle theorems;,0,4,pending
