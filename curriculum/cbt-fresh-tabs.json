@@ -8,10 +8,9 @@
       "consecutive_max_repeat": 7,
       "consecutive_mean_repeat": 2.1,
       "difficulty_draws": {
-        "application": 11272,
-        "foundation": 21563,
-        "procedure": 5569,
-        "unknown": 1596
+        "application": 11615,
+        "foundation": 22696,
+        "procedure": 5689
       },
       "distinct_skills": 298,
       "mean_extra_same_masked_stem": 0,
@@ -26,9 +25,8 @@
       "consecutive_max_repeat": 25,
       "consecutive_mean_repeat": 9.93,
       "difficulty_draws": {
-        "application": 5354,
-        "foundation": 39555,
-        "unknown": 15091
+        "application": 8071,
+        "foundation": 51929
       },
       "distinct_skills": 51,
       "mean_extra_same_masked_stem": 9.0,
@@ -43,10 +41,9 @@
       "consecutive_max_repeat": 7,
       "consecutive_mean_repeat": 1.82,
       "difficulty_draws": {
-        "application": 8480,
-        "foundation": 4747,
-        "procedure": 23854,
-        "unknown": 2919
+        "application": 9268,
+        "foundation": 5895,
+        "procedure": 24837
       },
       "distinct_skills": 209,
       "mean_extra_same_masked_stem": 0,
@@ -61,10 +58,9 @@
       "consecutive_max_repeat": 6,
       "consecutive_mean_repeat": 1.36,
       "difficulty_draws": {
-        "application": 12511,
-        "foundation": 11960,
-        "procedure": 14616,
-        "unknown": 913
+        "application": 12903,
+        "foundation": 12165,
+        "procedure": 14932
       },
       "distinct_skills": 416,
       "mean_extra_same_masked_stem": 0,

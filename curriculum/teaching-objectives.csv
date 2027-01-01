@@ -15,7 +15,7 @@ Mathematics,M03-O06,M03-O06,2,perform basic operations on surds.,2,2,locally che
 Mathematics,M04-O01,M04-O01,2,"identify types of sets, i.e. empty, universal, complements, subsets, finite, infinite and disjoint sets;",4,4,locally checked
 Mathematics,M04-O02,M04-O02,2,solve problems involving cardinality of sets;,3,3,locally checked
 Mathematics,M04-O03,M04-O03,2,solve set problems using symbols;,3,3,locally checked
-Mathematics,M04-O04,M04-O04,2,use Venn diagrams to solve problems involving not more than 3 sets.,0,4,pending
+Mathematics,M04-O04,M04-O04,2,use Venn diagrams to solve problems involving not more than 3 sets.,4,4,locally checked
 Mathematics,M05-O01,M05-O01,2,find the subject of the formula of a given equation;,1,1,locally checked
 Mathematics,M05-O02,M05-O02,2,apply factor and remainder theorem to factorize a given expression;,2,2,locally checked
 Mathematics,M05-O03,M05-O03,2,"multiply, divide polynomials of degree not more than 3 and determine values of defined and undefined expression;",3,3,locally checked
@@ -34,37 +34,37 @@ Mathematics,M09-O02,M09-O02,3,solve problems involving identity and inverse elem
 Mathematics,M10-O01,M10-O01,3,"perform basic operations(x,+,-,÷) on matrices;",4,4,locally checked
 Mathematics,M10-O02,M10-O02,3,calculate determinants;,3,3,locally checked
 Mathematics,M10-O03,M10-O03,3,compute inverses of 2 x 2 matrices.,1,1,locally checked
-Mathematics,M11-O01,M11-O01,3,identify various types of lines and angles;,0,2,pending
-Mathematics,M11-O02,M11-O02,3,solve problems involving polygons;,0,3,pending
-Mathematics,M11-O03,M11-O03,3,calculate angles using circle theorems;,0,4,pending
-Mathematics,M11-O04,M11-O04,4,"identify construction procedures of special angles, e.g. 30º, 45º, 60º, 75º, 90º etc.",0,2,pending
-Mathematics,M12-O01,M12-O01,4,"calculate the perimeters and areas of triangles, quadrilaterals, circles and composite figures;",1,2,pending
-Mathematics,M12-O02,M12-O02,4,"find the length of an arc, a chord, perimeters and areas of sectors and segments of circles;",0,3,pending
-Mathematics,M12-O03,M12-O03,4,"calculate total surface areas and volumes of cuboids, cylinders. cones, pyramids, prisms, spheres and composite figures;",0,4,pending
-Mathematics,M12-O04,M12-O04,4,determine the distance between two points on the earth’s surface.,0,2,pending
-Mathematics,M13-O01,M13-O01,4,"identify and interpret loci relating to parallel lines, perpendicular bisectors, angle bisectors and circles.",2,10,pending
-Mathematics,M14-O01,M14-O01,4,determine the midpoint and gradient of a line segment;,0,4,pending
-Mathematics,M14-O02,M14-O02,4,find the distance between two points;,0,1,pending
-Mathematics,M14-O03,M14-O03,4,identify conditions for parallelism and perpendicularity;,0,2,pending
-Mathematics,M14-O04,M14-O04,4,"find the equation of a line in the two-point form, point-slope form, slope intercept form and the general form.",0,4,pending
-Mathematics,M15-O01,M15-O01,4,"calculate the sine, cosine and tangent of angles between - 360º ≤ Ɵ ≤ 360º;",0,2,pending
-Mathematics,M15-O02,M15-O02,4,"apply these special angles, e.g. 30º, 45º, 60º, 75º, 90º, 1050, 135º to solve simple problems in trigonometry;",0,2,pending
-Mathematics,M15-O03,M15-O03,4,solve problems involving angles of elevation and depression;,0,2,pending
-Mathematics,M15-O04,M15-O04,4,solve problems involving bearings;,0,1,pending
-Mathematics,M15-O05,M15-O05,4,apply trigonometric formulae to find areas of triangles;,0,3,pending
-Mathematics,M15-O06,M15-O06,4,solve problems involving sine and cosine graphs.,0,2,pending
-Mathematics,M16-O01,M16-O01,4,find the limit of a function;,0,3,pending
-Mathematics,M16-O02,M16-O02,4,differentiate explicit algebraic and simple trigonometrical functions.,0,4,pending
-Mathematics,M17-O01,M17-O01,5,"solve problems involving applications of rate of change, maxima and minima.",2,6,pending
-Mathematics,M18-O01,M18-O01,5,solve problems of integration involving algebraic and simple trigonometric functions;,0,4,pending
-Mathematics,M18-O02,M18-O02,5,calculate area under the curve (simple cases only).,0,2,pending
-Mathematics,M19-O01,M19-O01,5,identify and interpret frequency distribution tables;,0,3,pending
-Mathematics,M19-O02,M19-O02,5,"interpret information on histogram, bar chat and pie chart.",0,4,pending
-Mathematics,M20-O01,M20-O01,5,"calculate the mean, mode and median of ungrouped and grouped data (simple cases only);",1,7,pending
-Mathematics,M20-O02,M20-O02,5,"use Ogive to find the median, quartiles and percentiles.",0,3,pending
-Mathematics,M21-O01,M21-O01,5,"calculate the range, mean deviation, variance and standard deviation of ungrouped and grouped data.",1,9,pending
-Mathematics,M22-O01,M22-O01,5,solve simple problems involving permutation and combination.,1,5,pending
-Mathematics,M23-O01,M23-O01,5,solve simple problems in probability (including addition and multiplication).,2,6,pending
+Mathematics,M11-O01,M11-O01,3,identify various types of lines and angles;,2,2,locally checked
+Mathematics,M11-O02,M11-O02,3,solve problems involving polygons;,3,3,locally checked
+Mathematics,M11-O03,M11-O03,3,calculate angles using circle theorems;,4,4,locally checked
+Mathematics,M11-O04,M11-O04,4,"identify construction procedures of special angles, e.g. 30º, 45º, 60º, 75º, 90º etc.",2,2,locally checked
+Mathematics,M12-O01,M12-O01,4,"calculate the perimeters and areas of triangles, quadrilaterals, circles and composite figures;",2,2,locally checked
+Mathematics,M12-O02,M12-O02,4,"find the length of an arc, a chord, perimeters and areas of sectors and segments of circles;",3,3,locally checked
+Mathematics,M12-O03,M12-O03,4,"calculate total surface areas and volumes of cuboids, cylinders. cones, pyramids, prisms, spheres and composite figures;",4,4,locally checked
+Mathematics,M12-O04,M12-O04,4,determine the distance between two points on the earth’s surface.,2,2,locally checked
+Mathematics,M13-O01,M13-O01,4,"identify and interpret loci relating to parallel lines, perpendicular bisectors, angle bisectors and circles.",10,10,locally checked
+Mathematics,M14-O01,M14-O01,4,determine the midpoint and gradient of a line segment;,4,4,locally checked
+Mathematics,M14-O02,M14-O02,4,find the distance between two points;,1,1,locally checked
+Mathematics,M14-O03,M14-O03,4,identify conditions for parallelism and perpendicularity;,2,2,locally checked
+Mathematics,M14-O04,M14-O04,4,"find the equation of a line in the two-point form, point-slope form, slope intercept form and the general form.",4,4,locally checked
+Mathematics,M15-O01,M15-O01,4,"calculate the sine, cosine and tangent of angles between - 360º ≤ Ɵ ≤ 360º;",2,2,locally checked
+Mathematics,M15-O02,M15-O02,4,"apply these special angles, e.g. 30º, 45º, 60º, 75º, 90º, 1050, 135º to solve simple problems in trigonometry;",2,2,locally checked
+Mathematics,M15-O03,M15-O03,4,solve problems involving angles of elevation and depression;,2,2,locally checked
+Mathematics,M15-O04,M15-O04,4,solve problems involving bearings;,1,1,locally checked
+Mathematics,M15-O05,M15-O05,4,apply trigonometric formulae to find areas of triangles;,3,3,locally checked
+Mathematics,M15-O06,M15-O06,4,solve problems involving sine and cosine graphs.,2,2,locally checked
+Mathematics,M16-O01,M16-O01,4,find the limit of a function;,3,3,locally checked
+Mathematics,M16-O02,M16-O02,4,differentiate explicit algebraic and simple trigonometrical functions.,4,4,locally checked
+Mathematics,M17-O01,M17-O01,5,"solve problems involving applications of rate of change, maxima and minima.",6,6,locally checked
+Mathematics,M18-O01,M18-O01,5,solve problems of integration involving algebraic and simple trigonometric functions;,4,4,locally checked
+Mathematics,M18-O02,M18-O02,5,calculate area under the curve (simple cases only).,2,2,locally checked
+Mathematics,M19-O01,M19-O01,5,identify and interpret frequency distribution tables;,3,3,locally checked
+Mathematics,M19-O02,M19-O02,5,"interpret information on histogram, bar chat and pie chart.",4,4,locally checked
+Mathematics,M20-O01,M20-O01,5,"calculate the mean, mode and median of ungrouped and grouped data (simple cases only);",7,7,locally checked
+Mathematics,M20-O02,M20-O02,5,"use Ogive to find the median, quartiles and percentiles.",3,3,locally checked
+Mathematics,M21-O01,M21-O01,5,"calculate the range, mean deviation, variance and standard deviation of ungrouped and grouped data.",9,9,locally checked
+Mathematics,M22-O01,M22-O01,5,solve simple problems involving permutation and combination.,5,5,locally checked
+Mathematics,M23-O01,M23-O01,5,solve simple problems in probability (including addition and multiplication).,6,6,locally checked
 Physics,P01-O01,P01-O01,1,"identify the units of length, area and volume;",1,1,locally checked
 Physics,P01-O02,P01-O02,1,use different measuring instruments;,1,1,locally checked
 Physics,P01-O03,P01-O03,1,"determine the lengths, surface areas and volume of regular and irregular bodies;",2,2,locally checked

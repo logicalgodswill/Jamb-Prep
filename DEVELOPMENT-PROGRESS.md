@@ -1,5 +1,13 @@
 # JAMB Prep development progress
 
+### Phase 4 • Complete local teaching ledger and measure examination diversity
+
+Hosted 53134066951 passed c2aec1b. Added 105 worked checks including the four outstanding three-set regions and M11–M23. Teaching now 974/974 and 594/594 locally evidenced. Reviewed assessment representation separately remains 974/974 and 594/594. Verification ledger 7,471 identities, 4,653 calculated, 2,818 desk-reviewed, zero pending. No additional bank records in this teaching batch.
+
+Local regression passed offline retrieval for 948 evidence headings and 132 unique lesson keys, theme, deep links, navigation, CBT selection and scoring, save formats, backup, cache and interrupted upgrade from c2aec1b. A runtime-only archive passed offline dark-mode diagram and direct practice checks at emulated 360 × 720. Both 1,000-paper series sampled all skills with no unlabelled draws. See PHASE4.md for interpretation. New diversity report flags 198 dominant prompts, 327 vocabulary clusters at skill level, 16 identical-answer skills and 350 without labelled application. These are overlapping review cues. Outstanding legacy integrity warnings include 2,573 numerical-template, 661 short-explanation and 102 similar stem/key flags.
+
+Next inspect P21-O02.1 in the existing bank for alternative experimental comparisons, then the 86 two-question skills lacking application labels. Retain blind review for new authored items. Pending physical itel A06 trials, independent lesson moderation, exam difficulty calibration and final 2027 syllabus confirmation. No release authorised. Observed prior Study-release merge ea151d7e and Pages run 53053845455. This batch targets phase3-curriculum only.
+
 ### Phase 4 • Mathematics M02–M10
 
 Hosted 53133803069 passed 998a77e. Added 74 worked checks in 62 sections covering arithmetic, commercial applications, indices, logs, surds, sets, polynomials, variation, inequalities, sequences, operations and matrices. Teaching ledger now 869/974 skills and 562/594 objectives. Next M11–M23. Local identity, academic structure, offline, progress, CBT and upgrade suites passed. Assessment unchanged.
