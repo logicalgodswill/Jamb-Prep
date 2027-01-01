@@ -676,3 +676,95 @@ P34-O02.1,Electrical energy and power,Follow the grid,916114cf13e5c17642c5e7dc8d
 P34-O03.1,Electrical energy and power,Heating effect,491917730e4d751d286aa4cc9a78a26a000e307dc541443f39b4e5697efc9538
 P34-O04.1,Electrical energy and power,House wiring and fuses,f349ac6b0a681aa24a852506f7d435cf0bf24f2c9bc451d2a20e1866bd0a8437
 P34-O05.1,Electrical energy and power,House wiring and fuses,f349ac6b0a681aa24a852506f7d435cf0bf24f2c9bc451d2a20e1866bd0a8437
+P35-O01.1,Magnets and magnetic fields,Magnets,10bf3a66ca2aa71da0bdb4689be72c09a9255f734d517b1359a94aa27fa8448a
+P35-O02.1,Magnets and magnetic fields,Magnets,10bf3a66ca2aa71da0bdb4689be72c09a9255f734d517b1359a94aa27fa8448a
+P35-O03.1,Magnets and magnetic fields,From wire to coil,add2f99839d766b09132d5df09b431c2b179b4bb33fff6042f5827cd0ceb7590
+P35-O06.1,Magnets and magnetic fields,From wire to coil,add2f99839d766b09132d5df09b431c2b179b4bb33fff6042f5827cd0ceb7590
+P35-O06.2,Magnets and magnetic fields,From wire to coil,add2f99839d766b09132d5df09b431c2b179b4bb33fff6042f5827cd0ceb7590
+P35-O03.2,Magnets and magnetic fields,Control the domains,bdf30236e9411e2c83625fbeda87613d1c6d449d33da098912d6ca3ac3f0731f
+P35-O04.1,Magnets and magnetic fields,Control the domains,bdf30236e9411e2c83625fbeda87613d1c6d449d33da098912d6ca3ac3f0731f
+P35-O05.1,Magnets and magnetic fields,Fields,f325fd1288c213b1d713799d9ba900e602c07d23782d7126b5fbd113685ec6f2
+P35-O05.2,Magnets and magnetic fields,Fields,f325fd1288c213b1d713799d9ba900e602c07d23782d7126b5fbd113685ec6f2
+P35-O06.3,Magnets and magnetic fields,Flux through a tilted loop,f8520be1e948d7d262b75415e9bb2e11c39625d47daa9c1197125870a5ca81d8
+P35-O07.1,Magnets and magnetic fields,Plot a horizontal field,2147fa95c5d39518738e9d61f46bd40e985919c44a96a3b3514d01e6c74cfddb
+P35-O08.1,Magnets and magnetic fields,Earth’s field,5be7fc7a13e17e6ca87fc2971391c64c1a6d5574f8536c295c51d75792b732f5
+P35-O10.1,Magnets and magnetic fields,Navigate and investigate,7bd9a1d575ca3fc4693d9ddc83c9756fb5e6b74cae1741419ae45398e4852c4b
+P35-O10.2,Magnets and magnetic fields,Navigate and investigate,7bd9a1d575ca3fc4693d9ddc83c9756fb5e6b74cae1741419ae45398e4852c4b
+P36-O01.1,Force on a current-carrying conductor,"Predict direction, then calculate",b9bff220a22cc6e07d46d75515286cd2770f9831724cb3589aed17ae5544b4b2
+P36-O02.1,Force on a current-carrying conductor,"Predict direction, then calculate",b9bff220a22cc6e07d46d75515286cd2770f9831724cb3589aed17ae5544b4b2
+P36-O03.1,Force on a current-carrying conductor,"Predict direction, then calculate",b9bff220a22cc6e07d46d75515286cd2770f9831724cb3589aed17ae5544b4b2
+P36-O03.2,Force on a current-carrying conductor,"Predict direction, then calculate",b9bff220a22cc6e07d46d75515286cd2770f9831724cb3589aed17ae5544b4b2
+P36-O01.2,Force on a current-carrying conductor,The force,4fbc90d5581262ea1cb6523d4e85d71c60d843e746eda5b7ffca5906de171597
+P36-O01.3,Force on a current-carrying conductor,The force,4fbc90d5581262ea1cb6523d4e85d71c60d843e746eda5b7ffca5906de171597
+P36-O02.2,Force on a current-carrying conductor,The force,4fbc90d5581262ea1cb6523d4e85d71c60d843e746eda5b7ffca5906de171597
+P36-O04.1,Force on a current-carrying conductor,Applications,de58bcf47702d05bd390ed62b4a04abd94f1f2d50ad29db5478416ff27141ac6
+P36-O05.1,Force on a current-carrying conductor,From a bench test to a motor,b1384ecc430c0ca2e7f6bc57b39c1e1479d773a047b562675d9a912fa7d1fcaf
+P36-O05.2,Force on a current-carrying conductor,From a bench test to a motor,b1384ecc430c0ca2e7f6bc57b39c1e1479d773a047b562675d9a912fa7d1fcaf
+P36-O06.1,Force on a current-carrying conductor,Choose a meter and extend its range,2de12a071c51c7afba5241559c49663369eeabbbb80b6717fa4a9ba209430f60
+P36-O08.1,Force on a current-carrying conductor,Choose a meter and extend its range,2de12a071c51c7afba5241559c49663369eeabbbb80b6717fa4a9ba209430f60
+P36-O07.1,Force on a current-carrying conductor,Meters,9afde825969cbe4f5c8eef2da4e1504b43ebc3459555febc68896a0e98559f83
+P36-O07.2,Force on a current-carrying conductor,Meters,9afde825969cbe4f5c8eef2da4e1504b43ebc3459555febc68896a0e98559f83
+P37-O01.1,Electromagnetic induction,Faraday and Lenz,82095a18b4024e18c684b653be74f9048fdbbbfd3d58581475fc776f4a9d125f
+P37-O02.1,Electromagnetic induction,"Faraday’s laws, flux linkage and Lenz’s law",da4d7c146df49cd75f78bd66e7ff691301d2c5dc79cf22a213b892091556bdf9
+P37-O03.1,Electromagnetic induction,Predict the meter reading,be146f80f6b548a5ac5b3f2a6ead38ff45bf5f0c91dadaf472b25d62414a0c95
+P37-O04.1,Electromagnetic induction,Trace a generator,5ebc9a811d3ad0141ce2dc15ad3dbb8ccb759437de26d936af68f73d87160ad1
+P37-O05.1,Electromagnetic induction,Derive the stored energy,d694ed2179f9674d6dba04157dc0de4969e9a44bcfe99fdbfa72d5531135173e
+P37-O06.1,Electromagnetic induction,Derive the stored energy,d694ed2179f9674d6dba04157dc0de4969e9a44bcfe99fdbfa72d5531135173e
+P37-O07.1,Electromagnetic induction,Follow a pulse,ad4cc12ec2a049fbac1b5e00ad9356735714f30479dc5e666ed63913330a764a
+P37-O08.1,Electromagnetic induction,Follow a pulse,ad4cc12ec2a049fbac1b5e00ad9356735714f30479dc5e666ed63913330a764a
+P37-O09.1,Electromagnetic induction,Self and mutual inductance,9ce036dc174c3827526bf5a992401c8c1da62cc201d024d9c2649201fb08557e
+P37-O10.1,Electromagnetic induction,Self and mutual inductance,9ce036dc174c3827526bf5a992401c8c1da62cc201d024d9c2649201fb08557e
+P37-O11.1,Electromagnetic induction,Self and mutual inductance,9ce036dc174c3827526bf5a992401c8c1da62cc201d024d9c2649201fb08557e
+P37-O12.1,Electromagnetic induction,Self and mutual inductance,9ce036dc174c3827526bf5a992401c8c1da62cc201d024d9c2649201fb08557e
+P37-O13.1,Electromagnetic induction,Useful and unwanted effects,6b6e4dbd0d6505994ed0db8a7e1ba9bbafe0eb6ea51e44c6ff4d04351dcf94ef
+P37-O14.1,Electromagnetic induction,Useful and unwanted effects,6b6e4dbd0d6505994ed0db8a7e1ba9bbafe0eb6ea51e44c6ff4d04351dcf94ef
+P37-O15.1,Electromagnetic induction,Useful and unwanted effects,6b6e4dbd0d6505994ed0db8a7e1ba9bbafe0eb6ea51e44c6ff4d04351dcf94ef
+P38-O01.1,Simple a.c. circuits,Follow one cycle,149fc160665ab20ade91921657330a48a9f6366b25601109b3b9199e5c984cac
+P38-O01.2,Simple a.c. circuits,Follow one cycle,149fc160665ab20ade91921657330a48a9f6366b25601109b3b9199e5c984cac
+P38-O09.2,Simple a.c. circuits,Follow one cycle,149fc160665ab20ade91921657330a48a9f6366b25601109b3b9199e5c984cac
+P38-O02.1,Simple a.c. circuits,"Peak, r.m.s. and phase",56ec00a083d7f6926e1a49af65699675a13c6fd48d44704986d4563252ed8000
+P38-O03.1,Simple a.c. circuits,Phasor interpretation and resonance,f76ddf4dda8d9129e89edd08f891f946e3b89199831854ebd6d1c6b64f94c7bc
+P38-O09.1,Simple a.c. circuits,Phasor interpretation and resonance,f76ddf4dda8d9129e89edd08f891f946e3b89199831854ebd6d1c6b64f94c7bc
+P38-O04.1,Simple a.c. circuits,Reactance and impedance,1246774b792a9017adb649d7fda56d69de87d45ad4e4771fff6ed963bd84c275
+P38-O04.2,Simple a.c. circuits,Reactance and impedance,1246774b792a9017adb649d7fda56d69de87d45ad4e4771fff6ed963bd84c275
+P38-O06.1,Simple a.c. circuits,Reactance and impedance,1246774b792a9017adb649d7fda56d69de87d45ad4e4771fff6ed963bd84c275
+P38-O05.1,Simple a.c. circuits,Add rotating vectors,677033546100906b9f3512479f26f3f3cb02b7224b79d270ceb42ca3594e4be3
+P38-O06.2,Simple a.c. circuits,Add rotating vectors,677033546100906b9f3512479f26f3f3cb02b7224b79d270ceb42ca3594e4be3
+P38-O06.3,Simple a.c. circuits,Add rotating vectors,677033546100906b9f3512479f26f3f3cb02b7224b79d270ceb42ca3594e4be3
+P38-O07.1,Simple a.c. circuits,Tune the frequency,2fc663a64f514833bd398a6c3570d6eb1fb4683cadbab3030e860fe4d8ab593b
+P38-O08.1,Simple a.c. circuits,Tune the frequency,2fc663a64f514833bd398a6c3570d6eb1fb4683cadbab3030e860fe4d8ab593b
+P39-O01.1,Conduction of electricity through liquids and gases,Follow the carriers,a9357c26381f04f953823ae4e177c69791284af4d58e1fe690c489d9e1c8755c
+P39-O02.1,Conduction of electricity through liquids and gases,Electrolysis,c970c5bb71a48ecb092d3f7e19f59c6428c466f6745de9e9413ade5d99229eab
+P39-O03.1,Conduction of electricity through liquids and gases,Electrolysis,c970c5bb71a48ecb092d3f7e19f59c6428c466f6745de9e9413ade5d99229eab
+P39-O03.2,Conduction of electricity through liquids and gases,Applications,6f8a7a597bd7fcca0c1f9a51288804e5cccf13ee105e5bbc2d9252ac37745f28
+P39-O04.1,Conduction of electricity through liquids and gases,Read a discharge tube,0c3cb3743b43ef578f915d6647d60cdd811baeea14cc565315d2d36d66c9b300
+P39-O05.1,Conduction of electricity through liquids and gases,Gases,4d6a3448b906f9647086e78992687081d6d9b08899c93b5b4d8d40c944ccef9b
+P40-O01.1,Elementary modern physics,What did each model explain?,2d6f0ef140a16a945c03561e0321e78fbbfa8dd7b40b25a6bfa620cb65d74af2
+P40-O02.1,Elementary modern physics,Read the nucleus before the charge,75ae4164de50356ff4f1055d411f22a5d1629fcb37e584ee44131048fff06d7e
+P40-O12.1,Elementary modern physics,Read the nucleus before the charge,75ae4164de50356ff4f1055d411f22a5d1629fcb37e584ee44131048fff06d7e
+P40-O03.1,Elementary modern physics,Read an energy ladder,a2b9c683f9c6ef3b2d5059dbaaf2c44cc2abce96c690c9b8f00a7cabf2496ec8
+P40-O04.1,Elementary modern physics,Separate heating from illumination,eb6dad7726c36fd3be7e381898eae4383558e2639984320d46c5b60912c0344f
+P40-O05.1,Elementary modern physics,Separate heating from illumination,eb6dad7726c36fd3be7e381898eae4383558e2639984320d46c5b60912c0344f
+P40-O06.1,Elementary modern physics,Separate heating from illumination,eb6dad7726c36fd3be7e381898eae4383558e2639984320d46c5b60912c0344f
+P40-O07.1,Elementary modern physics,Separate heating from illumination,eb6dad7726c36fd3be7e381898eae4383558e2639984320d46c5b60912c0344f
+P40-O08.1,Elementary modern physics,Interpret a photocell graph,3ff76046219d125d7bfc8be219765ae7b1581246f9fcdd3bdbd1eca185902918
+P40-O09.1,Elementary modern physics,Interpret a photocell graph,3ff76046219d125d7bfc8be219765ae7b1581246f9fcdd3bdbd1eca185902918
+P40-O10.1,Elementary modern physics,"Track nuclei, not total sample mass",eebc3dae73dee2660fcb9bba13b91672346107e3ac26d4c6528e56fa2dd3f406
+P40-O11.1,Elementary modern physics,"Track nuclei, not total sample mass",eebc3dae73dee2660fcb9bba13b91672346107e3ac26d4c6528e56fa2dd3f406
+P40-O13.1,Elementary modern physics,"Track nuclei, not total sample mass",eebc3dae73dee2660fcb9bba13b91672346107e3ac26d4c6528e56fa2dd3f406
+P40-O13.2,Elementary modern physics,Use corrected count rates,406f3ffad169ccf9d6644f3c5e8837d76b70620fc6f0cdf9807287dcf393e543
+P40-O14.1,Elementary modern physics,Use corrected count rates,406f3ffad169ccf9d6644f3c5e8837d76b70620fc6f0cdf9807287dcf393e543
+P40-O14.2,Elementary modern physics,Use corrected count rates,406f3ffad169ccf9d6644f3c5e8837d76b70620fc6f0cdf9807287dcf393e543
+P40-O15.1,Elementary modern physics,Account for nuclear energy,d7bedefe9012b45bcd75180908fdaf07788ab00639ac61dc4e4f1c0f7bc6bf6c
+P40-O15.2,Elementary modern physics,Account for nuclear energy,d7bedefe9012b45bcd75180908fdaf07788ab00639ac61dc4e4f1c0f7bc6bf6c
+P40-O16.1,Elementary modern physics,Wave and particle evidence,6c959f7956ab850b58ca5060ca90786eff252a567ae3fffc1e52c0072574cd03
+P40-O17.1,Elementary modern physics,Wave and particle evidence,6c959f7956ab850b58ca5060ca90786eff252a567ae3fffc1e52c0072574cd03
+P40-O17.2,Elementary modern physics,Wave and particle evidence,6c959f7956ab850b58ca5060ca90786eff252a567ae3fffc1e52c0072574cd03
+P41-O01.1,Introductory electronics,Semiconductors,8a1ab6ffac11bcda90ee44d50fb0c74e78b0e6e4a6b07f8e0cca02a672a3eecb
+P41-O02.1,Introductory electronics,Follow a missing electron,08574e940d10fdd971fecf33d82161d2994927f921b80344854fc00055d5f871
+P41-O03.1,Introductory electronics,Follow a missing electron,08574e940d10fdd971fecf33d82161d2994927f921b80344854fc00055d5f871
+P41-O04.1,Introductory electronics,From junction to rectifier,b077c8d52ac7bfd96ac88cb08bd342d894bb89c6e3e452e6e311e13253b55757
+P41-O04.2,Introductory electronics,Transistors,cf6aa3006e9c0f2224f634eaed4ee2def24feecf3e5ceb4300bd3dcf4018b0e0
+P41-O04.3,Introductory electronics,Connect to solar cells,e77fa65ed367d8fa7bd3caaa8be4583bb7e922b7c4090893c4c6dd8fcf8e0ca8
+P41-O05.1,Introductory electronics,Diodes,2c7c3f355bdfc82f9c4922569fede2a75996fbcf81ac59a165c6c9006545765a
+P41-O05.2,Introductory electronics,Check the amplifier model,f7c8c357d9350d7d4be3f57ec5b58d0ccbfcd5c8ced50844c1a4c5ea9bd3d475

@@ -1,5 +1,9 @@
 # JAMB Prep development progress
 
+### Phase 4 • Finish local Physics teaching checks
+
+Hosted 53133467575 passed 8efa5fd. P35–P41 add 92 checks in 49 sections with field directions, phasors, transitions, device applications and quantitative reasoning. Physics now has no open teaching rows. Total 795/974 skills and 531/594 objectives. Next 179 Mathematics skills across 63 objectives. Local source, identity, integrity, browser, offline, recovery and upgrade tests passed. No bank changes.
+
 ### Phase 4 • P19–P34
 
 Hosted run 53133137801 passed 5a8621d. Added 132 checks in 97 sections, from psychrometry and particle motion through waves, optics, circuit measurements and domestic safety. Teaching ledger 703/974 and 463/594 locally checked. Remaining 271 skills include magnetism through electronics, then Mathematics. Reviewed assessment unchanged. Source, identity, integrity, browser, offline, backup and interrupted upgrade tests passed locally against 5a8621d.

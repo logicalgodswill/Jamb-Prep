@@ -296,75 +296,75 @@ Physics,P34-O02,P34-O02,15,analyse how power is transmitted from the power stati
 Physics,P34-O03,P34-O03,15,identify the heating effects of current and its uses;,1,1,locally checked
 Physics,P34-O04,P34-O04,15,identify the advantages of parallel arrangement over series;,1,1,locally checked
 Physics,P34-O05,P34-O05,15,determine the fuse rating.,1,1,locally checked
-Physics,P35-O01,P35-O01,15,give examples of natural and artificial magnets;,0,1,pending
-Physics,P35-O02,P35-O02,15,differentiate between the magnetic properties of soft iron and steel;,0,1,pending
-Physics,P35-O03,P35-O03,15,identify the various methods of making magnets and demagnetizing magnets;,0,2,pending
-Physics,P35-O04,P35-O04,15,describe how to keep a magnet from losing its magnetism;,0,1,pending
-Physics,P35-O05,P35-O05,15,determine the flux pattern exhibited when two magnets are placed together pole to pole;,0,2,pending
-Physics,P35-O06,P35-O06,15,"determine the flux of a current carrying conductor, circular wire and solenoid including the polarity of the solenoid;",0,3,pending
-Physics,P35-O07,P35-O07,15,determine the flux pattern of a magnet placed in the earth’s magnetic fields;,0,1,pending
-Physics,P35-O08,P35-O08,15,identify the magnetic elements of the earth’s flux;,0,1,pending
+Physics,P35-O01,P35-O01,15,give examples of natural and artificial magnets;,1,1,locally checked
+Physics,P35-O02,P35-O02,15,differentiate between the magnetic properties of soft iron and steel;,1,1,locally checked
+Physics,P35-O03,P35-O03,15,identify the various methods of making magnets and demagnetizing magnets;,2,2,locally checked
+Physics,P35-O04,P35-O04,15,describe how to keep a magnet from losing its magnetism;,1,1,locally checked
+Physics,P35-O05,P35-O05,15,determine the flux pattern exhibited when two magnets are placed together pole to pole;,2,2,locally checked
+Physics,P35-O06,P35-O06,15,"determine the flux of a current carrying conductor, circular wire and solenoid including the polarity of the solenoid;",3,3,locally checked
+Physics,P35-O07,P35-O07,15,determine the flux pattern of a magnet placed in the earth’s magnetic fields;,1,1,locally checked
+Physics,P35-O08,P35-O08,15,identify the magnetic elements of the earth’s flux;,1,1,locally checked
 Physics,P35-O09,P35-O09,15,determine the variation of earth’s magnetic field on the earth’s surface;,1,1,locally checked
-Physics,P35-O10,P35-O10,15,examine the applications of the earth’s magnetic field.,0,2,pending
-Physics,P36-O01,P36-O01,16,determine the direction of force on a current carrying conductor using Fleming’s left-hand rule;,1,4,pending
-Physics,P36-O02,P36-O02,16,interpret the attractive and repulsive forces between two parallel current-carrying conductors using diagrams;,0,2,pending
-Physics,P36-O03,P36-O03,16,"determine the relationship between the force, magnetic field strength, velocity and the angle through which the charge enters the field;",0,2,pending
-Physics,P36-O04,P36-O04,16,interpret the working of the d. c. motor;,0,1,pending
-Physics,P36-O05,P36-O05,16,analyse the principle of electromagnets and give examples of its application;,0,2,pending
-Physics,P36-O06,P36-O06,16,compare moving iron and moving coil instruments;,0,1,pending
-Physics,P36-O07,P36-O07,16,convert a galvanometer into an ammeter or a voltmeter;,0,2,pending
-Physics,P36-O08,P36-O08,16,identify the factors affecting the sensitivity of a galvanometer.,0,1,pending
-Physics,P37-O01,P37-O01,16,interpret the laws of electromagnetic induction;,0,1,pending
-Physics,P37-O02,P37-O02,16,identify factors affecting induced emf;,0,1,pending
-Physics,P37-O03,P37-O03,16,recognize how Lenz’s law illustrates the principle of conservation of energy;,0,1,pending
-Physics,P37-O04,P37-O04,16,interpret the diagrammatic set up of A. C. generators;,0,1,pending
-Physics,P37-O05,P37-O05,16,identify the types of transformer;,0,1,pending
-Physics,P37-O06,P37-O06,16,examine principles of operation of transformers;,0,1,pending
-Physics,P37-O07,P37-O07,16,assess the functions of an induction coil;,0,1,pending
-Physics,P37-O08,P37-O08,16,draw some conclusions from the principles of operation of an induction coil;,0,1,pending
-Physics,P37-O09,P37-O09,16,interpret the inductance of an inductor;,0,1,pending
-Physics,P37-O10,P37-O10,16,recognize units of inductance;,0,1,pending
-Physics,P37-O11,P37-O11,16,calculate the effective total inductance in series and parallel arrangement;,0,1,pending
-Physics,P37-O12,P37-O12,16,deduce the expression for the energy stored in an inductor;,0,1,pending
-Physics,P37-O13,P37-O13,16,examine the applications of inductors;,0,1,pending
-Physics,P37-O14,P37-O14,17,describe the method by which eddy current losses can be reduced;,0,1,pending
-Physics,P37-O15,P37-O15,17,determine ways by which eddy currents can be used.,0,1,pending
-Physics,P38-O01,P38-O01,17,identify a.c. current and d.c. voltage;,0,2,pending
-Physics,P38-O02,P38-O02,17,differentiate between the peak and r.m.s. values of a.c.;,0,1,pending
-Physics,P38-O03,P38-O03,17,determine the phase difference between current and voltage;,0,1,pending
-Physics,P38-O04,P38-O04,17,interpret R-L-C circuits;,0,2,pending
-Physics,P38-O05,P38-O05,17,analyse vector diagrams;,0,1,pending
-Physics,P38-O06,P38-O06,17,"calculate the effective voltage, reactance and impedance;",0,3,pending
-Physics,P38-O07,P38-O07,17,recognize the condition by which the circuit is at resonance;,0,1,pending
-Physics,P38-O08,P38-O08,17,determine the resonant frequency of R-L-C arrangement;,0,1,pending
-Physics,P38-O09,P38-O09,17,"determine the instantaneous power, average power and the power factor in a. c. circuits.",0,2,pending
-Physics,P39-O01,P39-O01,17,distinguish between electrolytes and non- electrolytes;,0,1,pending
-Physics,P39-O02,P39-O02,17,analyse the processes of electrolysis;,1,2,pending
-Physics,P39-O03,P39-O03,17,apply Faraday’s laws of electrolysis to solve problems;,0,2,pending
-Physics,P39-O04,P39-O04,17,analyse discharge through gases;,0,1,pending
-Physics,P39-O05,P39-O05,17,determine some applications/uses of conduction of electricity through gases.,0,1,pending
-Physics,P40-O01,P40-O01,17,identify the models of the atom and write their limitations;,0,1,pending
-Physics,P40-O02,P40-O02,17,describe elementary structure of the atom;,0,1,pending
-Physics,P40-O03,P40-O03,17,differentiate between the energy levels and spectra of atoms;,0,1,pending
-Physics,P40-O04,P40-O04,18,compare thermionic emission and photoelectric emission;,0,1,pending
-Physics,P40-O05,P40-O05,18,apply Einstein’s equation to solve problems of photoelectric effect;,0,1,pending
-Physics,P40-O06,P40-O06,18,calculate the stopping potential;,0,1,pending
-Physics,P40-O07,P40-O07,18,relate some application of thermionic emission and photoelectric effects;,0,1,pending
-Physics,P40-O08,P40-O08,18,interpret the process involved in the production of x-rays;,0,1,pending
-Physics,P40-O09,P40-O09,18,dentify some properties and applications of x-rays;,0,1,pending
-Physics,P40-O10,P40-O10,18,analyse elementary radioactivity;,0,1,pending
-Physics,P40-O11,P40-O11,18,distinguish between stable and unstable nuclei;,0,1,pending
-Physics,P40-O12,P40-O12,18,identify isotopes of an element;,0,1,pending
-Physics,P40-O13,P40-O13,18,"compare the properties of alpha, beta and gamma rays;",0,2,pending
-Physics,P40-O14,P40-O14,18,relate half-life and decay constant of a radioactive element;,0,2,pending
-Physics,P40-O15,P40-O15,18,"determine the binding energy, mass defect and Einstein’s energy equation;",0,2,pending
-Physics,P40-O16,P40-O16,18,analyse wave particle duality;,0,1,pending
-Physics,P40-O17,P40-O17,18,solve some numerical problems based on the uncertainty principle and wave – particle duality.,0,2,pending
-Physics,P41-O01,P41-O01,18,"differentiate between conductors, semi- conductors and insulators;",0,1,pending
-Physics,P41-O02,P41-O02,18,distinguish between intrinsic and extrinsic semiconductors (n-type and p-type semiconductors);,0,1,pending
-Physics,P41-O03,P41-O03,18,distinguish between electron and hole carriers;,0,1,pending
-Physics,P41-O04,P41-O04,18,analyse diodes and transistor,0,3,pending
-Physics,P41-O05,P41-O05,18,relate diodes to rectification and transistor to amplification.,0,2,pending
+Physics,P35-O10,P35-O10,15,examine the applications of the earth’s magnetic field.,2,2,locally checked
+Physics,P36-O01,P36-O01,16,determine the direction of force on a current carrying conductor using Fleming’s left-hand rule;,4,4,locally checked
+Physics,P36-O02,P36-O02,16,interpret the attractive and repulsive forces between two parallel current-carrying conductors using diagrams;,2,2,locally checked
+Physics,P36-O03,P36-O03,16,"determine the relationship between the force, magnetic field strength, velocity and the angle through which the charge enters the field;",2,2,locally checked
+Physics,P36-O04,P36-O04,16,interpret the working of the d. c. motor;,1,1,locally checked
+Physics,P36-O05,P36-O05,16,analyse the principle of electromagnets and give examples of its application;,2,2,locally checked
+Physics,P36-O06,P36-O06,16,compare moving iron and moving coil instruments;,1,1,locally checked
+Physics,P36-O07,P36-O07,16,convert a galvanometer into an ammeter or a voltmeter;,2,2,locally checked
+Physics,P36-O08,P36-O08,16,identify the factors affecting the sensitivity of a galvanometer.,1,1,locally checked
+Physics,P37-O01,P37-O01,16,interpret the laws of electromagnetic induction;,1,1,locally checked
+Physics,P37-O02,P37-O02,16,identify factors affecting induced emf;,1,1,locally checked
+Physics,P37-O03,P37-O03,16,recognize how Lenz’s law illustrates the principle of conservation of energy;,1,1,locally checked
+Physics,P37-O04,P37-O04,16,interpret the diagrammatic set up of A. C. generators;,1,1,locally checked
+Physics,P37-O05,P37-O05,16,identify the types of transformer;,1,1,locally checked
+Physics,P37-O06,P37-O06,16,examine principles of operation of transformers;,1,1,locally checked
+Physics,P37-O07,P37-O07,16,assess the functions of an induction coil;,1,1,locally checked
+Physics,P37-O08,P37-O08,16,draw some conclusions from the principles of operation of an induction coil;,1,1,locally checked
+Physics,P37-O09,P37-O09,16,interpret the inductance of an inductor;,1,1,locally checked
+Physics,P37-O10,P37-O10,16,recognize units of inductance;,1,1,locally checked
+Physics,P37-O11,P37-O11,16,calculate the effective total inductance in series and parallel arrangement;,1,1,locally checked
+Physics,P37-O12,P37-O12,16,deduce the expression for the energy stored in an inductor;,1,1,locally checked
+Physics,P37-O13,P37-O13,16,examine the applications of inductors;,1,1,locally checked
+Physics,P37-O14,P37-O14,17,describe the method by which eddy current losses can be reduced;,1,1,locally checked
+Physics,P37-O15,P37-O15,17,determine ways by which eddy currents can be used.,1,1,locally checked
+Physics,P38-O01,P38-O01,17,identify a.c. current and d.c. voltage;,2,2,locally checked
+Physics,P38-O02,P38-O02,17,differentiate between the peak and r.m.s. values of a.c.;,1,1,locally checked
+Physics,P38-O03,P38-O03,17,determine the phase difference between current and voltage;,1,1,locally checked
+Physics,P38-O04,P38-O04,17,interpret R-L-C circuits;,2,2,locally checked
+Physics,P38-O05,P38-O05,17,analyse vector diagrams;,1,1,locally checked
+Physics,P38-O06,P38-O06,17,"calculate the effective voltage, reactance and impedance;",3,3,locally checked
+Physics,P38-O07,P38-O07,17,recognize the condition by which the circuit is at resonance;,1,1,locally checked
+Physics,P38-O08,P38-O08,17,determine the resonant frequency of R-L-C arrangement;,1,1,locally checked
+Physics,P38-O09,P38-O09,17,"determine the instantaneous power, average power and the power factor in a. c. circuits.",2,2,locally checked
+Physics,P39-O01,P39-O01,17,distinguish between electrolytes and non- electrolytes;,1,1,locally checked
+Physics,P39-O02,P39-O02,17,analyse the processes of electrolysis;,2,2,locally checked
+Physics,P39-O03,P39-O03,17,apply Faraday’s laws of electrolysis to solve problems;,2,2,locally checked
+Physics,P39-O04,P39-O04,17,analyse discharge through gases;,1,1,locally checked
+Physics,P39-O05,P39-O05,17,determine some applications/uses of conduction of electricity through gases.,1,1,locally checked
+Physics,P40-O01,P40-O01,17,identify the models of the atom and write their limitations;,1,1,locally checked
+Physics,P40-O02,P40-O02,17,describe elementary structure of the atom;,1,1,locally checked
+Physics,P40-O03,P40-O03,17,differentiate between the energy levels and spectra of atoms;,1,1,locally checked
+Physics,P40-O04,P40-O04,18,compare thermionic emission and photoelectric emission;,1,1,locally checked
+Physics,P40-O05,P40-O05,18,apply Einstein’s equation to solve problems of photoelectric effect;,1,1,locally checked
+Physics,P40-O06,P40-O06,18,calculate the stopping potential;,1,1,locally checked
+Physics,P40-O07,P40-O07,18,relate some application of thermionic emission and photoelectric effects;,1,1,locally checked
+Physics,P40-O08,P40-O08,18,interpret the process involved in the production of x-rays;,1,1,locally checked
+Physics,P40-O09,P40-O09,18,dentify some properties and applications of x-rays;,1,1,locally checked
+Physics,P40-O10,P40-O10,18,analyse elementary radioactivity;,1,1,locally checked
+Physics,P40-O11,P40-O11,18,distinguish between stable and unstable nuclei;,1,1,locally checked
+Physics,P40-O12,P40-O12,18,identify isotopes of an element;,1,1,locally checked
+Physics,P40-O13,P40-O13,18,"compare the properties of alpha, beta and gamma rays;",2,2,locally checked
+Physics,P40-O14,P40-O14,18,relate half-life and decay constant of a radioactive element;,2,2,locally checked
+Physics,P40-O15,P40-O15,18,"determine the binding energy, mass defect and Einstein’s energy equation;",2,2,locally checked
+Physics,P40-O16,P40-O16,18,analyse wave particle duality;,1,1,locally checked
+Physics,P40-O17,P40-O17,18,solve some numerical problems based on the uncertainty principle and wave – particle duality.,2,2,locally checked
+Physics,P41-O01,P41-O01,18,"differentiate between conductors, semi- conductors and insulators;",1,1,locally checked
+Physics,P41-O02,P41-O02,18,distinguish between intrinsic and extrinsic semiconductors (n-type and p-type semiconductors);,1,1,locally checked
+Physics,P41-O03,P41-O03,18,distinguish between electron and hole carriers;,1,1,locally checked
+Physics,P41-O04,P41-O04,18,analyse diodes and transistor,3,3,locally checked
+Physics,P41-O05,P41-O05,18,relate diodes to rectification and transistor to amplification.,2,2,locally checked
 Chemistry,C01-O01,C01-O01,1,distinguish between pure and impure substances;,1,1,locally checked
 Chemistry,C01-O02,C01-O02,1,use boiling and melting points as criteria for purity of chemical substances;,2,2,locally checked
 Chemistry,C01-O03,C01-O03,1,"distinguish between elements, compounds and mixture;",1,1,locally checked
