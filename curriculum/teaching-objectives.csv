@@ -155,42 +155,42 @@ Physics,P09-O03,P09-O03,6,compare the advantages and disadvantages of friction;,
 Physics,P09-O04,P09-O04,6,suggest ways by which friction can be reduced;,1,1,locally checked
 Physics,P09-O05,P09-O05,6,analyse factors that affect viscosity and terminal velocity;,2,2,locally checked
 Physics,P09-O06,P09-O06,6,apply Stoke’s law.,1,1,locally checked
-Physics,P10-O01,P10-O01,6,identify different types of simple machines;,0,1,pending
-Physics,P10-O02,P10-O02,6,solve problems involving simple machines.,1,5,pending
-Physics,P11-O01,P11-O01,7,interpret force-extension curves;,0,2,pending
-Physics,P11-O02,P11-O02,7,interpret Hooke’s law and Young’s modulus of a material;,0,2,pending
-Physics,P11-O03,P11-O03,7,use spring balance to measure force;,0,1,pending
-Physics,P11-O04,P11-O04,7,determine the work done in spring and elastic strings.,0,2,pending
-Physics,P12-O01,P12-O01,7,recognize the S.I units of pressure (Pa);,0,2,pending
-Physics,P12-O02,P12-O02,7,identify pressure measuring instruments;,0,2,pending
-Physics,P12-O03,P12-O03,7,relate the variation of pressure to height;,0,1,pending
-Physics,P12-O04,P12-O04,7,use a barometer as an altimeter;,0,1,pending
-Physics,P12-O05,P12-O05,7,determine the relationship between pressure depth and density;,0,1,pending
-Physics,P12-O06,P12-O06,7,apply the principle of transmission of pressure in liquids to solve problems;,0,1,pending
-Physics,P12-O07,P12-O07,7,determine and apply the principle of pressure in liquid.,0,2,pending
+Physics,P10-O01,P10-O01,6,identify different types of simple machines;,1,1,locally checked
+Physics,P10-O02,P10-O02,6,solve problems involving simple machines.,5,5,locally checked
+Physics,P11-O01,P11-O01,7,interpret force-extension curves;,2,2,locally checked
+Physics,P11-O02,P11-O02,7,interpret Hooke’s law and Young’s modulus of a material;,2,2,locally checked
+Physics,P11-O03,P11-O03,7,use spring balance to measure force;,1,1,locally checked
+Physics,P11-O04,P11-O04,7,determine the work done in spring and elastic strings.,2,2,locally checked
+Physics,P12-O01,P12-O01,7,recognize the S.I units of pressure (Pa);,2,2,locally checked
+Physics,P12-O02,P12-O02,7,identify pressure measuring instruments;,2,2,locally checked
+Physics,P12-O03,P12-O03,7,relate the variation of pressure to height;,1,1,locally checked
+Physics,P12-O04,P12-O04,7,use a barometer as an altimeter;,1,1,locally checked
+Physics,P12-O05,P12-O05,7,determine the relationship between pressure depth and density;,1,1,locally checked
+Physics,P12-O06,P12-O06,7,apply the principle of transmission of pressure in liquids to solve problems;,1,1,locally checked
+Physics,P12-O07,P12-O07,7,determine and apply the principle of pressure in liquid.,2,2,locally checked
 Physics,P13-O01,P13-O01,7,distinguish between density and relative density of substances;,3,3,locally checked
 Physics,P13-O02,P13-O02,7,determine the upthrust on a body immersed in a liquid;,2,2,locally checked
 Physics,P13-O03,P13-O03,7,apply Archimedes’ principle and law of floatation to solve problems.,3,3,locally checked
-Physics,P14-O01,P14-O01,7,identify thermometric properties of materials that are used for different thermometers;,0,1,pending
-Physics,P14-O02,P14-O02,7,calibrate thermometers;,0,1,pending
-Physics,P14-O03,P14-O03,7,"differentiate between temperature scales e.g. Celsius, Faranheight and Kelvin;",0,1,pending
-Physics,P14-O04,P14-O04,7,compare the types of thermometers;,0,1,pending
-Physics,P14-O05,P14-O05,7,convert from one scale of temperature to another.,0,2,pending
-Physics,P15-O01,P15-O01,8,determine linear and volume expansivities;,0,2,pending
-Physics,P15-O02,P15-O02,8,assess the effects and applications of thermal expansivities;,0,1,pending
-Physics,P15-O03,P15-O03,8,determine the relationship between different expansivities;,0,1,pending
-Physics,P15-O04,P15-O04,8,"determine volume, apparent, and real expansivities of liquids;",0,2,pending
-Physics,P15-O05,P15-O05,8,analyse the anomalous expansion of water.,0,1,pending
-Physics,P16-O01,P16-O01,8,interpret the gas laws;,0,1,pending
-Physics,P16-O02,P16-O02,8,use expression of these laws to solve numerical problems;,0,5,pending
-Physics,P16-O03,P16-O03,8,interpret Van der waal equation for one mole of a real gas.,0,1,pending
-Physics,P17-O01,P17-O01,8,differentiate between heat capacity and specific heat capacity;,0,2,pending
-Physics,P17-O02,P17-O02,8,determine heat capacity and specific heat capacity using simple methods;,0,3,pending
-Physics,P17-O03,P17-O03,8,solve numerical problems.,0,2,pending
-Physics,P18-O01,P18-O01,9,differentiate between latent heat and specific latent heats of fusion and vaporization;,0,2,pending
-Physics,P18-O02,P18-O02,9,"differentiate between melting, evaporation and boiling;",0,2,pending
-Physics,P18-O03,P18-O03,9,examine the effects of pressure and of dissolved substance on boiling and melting points.,0,2,pending
-Physics,P18-O04,P18-O04,9,solve numerical problems.,0,3,pending
+Physics,P14-O01,P14-O01,7,identify thermometric properties of materials that are used for different thermometers;,1,1,locally checked
+Physics,P14-O02,P14-O02,7,calibrate thermometers;,1,1,locally checked
+Physics,P14-O03,P14-O03,7,"differentiate between temperature scales e.g. Celsius, Faranheight and Kelvin;",1,1,locally checked
+Physics,P14-O04,P14-O04,7,compare the types of thermometers;,1,1,locally checked
+Physics,P14-O05,P14-O05,7,convert from one scale of temperature to another.,2,2,locally checked
+Physics,P15-O01,P15-O01,8,determine linear and volume expansivities;,2,2,locally checked
+Physics,P15-O02,P15-O02,8,assess the effects and applications of thermal expansivities;,1,1,locally checked
+Physics,P15-O03,P15-O03,8,determine the relationship between different expansivities;,1,1,locally checked
+Physics,P15-O04,P15-O04,8,"determine volume, apparent, and real expansivities of liquids;",2,2,locally checked
+Physics,P15-O05,P15-O05,8,analyse the anomalous expansion of water.,1,1,locally checked
+Physics,P16-O01,P16-O01,8,interpret the gas laws;,1,1,locally checked
+Physics,P16-O02,P16-O02,8,use expression of these laws to solve numerical problems;,5,5,locally checked
+Physics,P16-O03,P16-O03,8,interpret Van der waal equation for one mole of a real gas.,1,1,locally checked
+Physics,P17-O01,P17-O01,8,differentiate between heat capacity and specific heat capacity;,2,2,locally checked
+Physics,P17-O02,P17-O02,8,determine heat capacity and specific heat capacity using simple methods;,3,3,locally checked
+Physics,P17-O03,P17-O03,8,solve numerical problems.,2,2,locally checked
+Physics,P18-O01,P18-O01,9,differentiate between latent heat and specific latent heats of fusion and vaporization;,2,2,locally checked
+Physics,P18-O02,P18-O02,9,"differentiate between melting, evaporation and boiling;",2,2,locally checked
+Physics,P18-O03,P18-O03,9,examine the effects of pressure and of dissolved substance on boiling and melting points.,2,2,locally checked
+Physics,P18-O04,P18-O04,9,solve numerical problems.,3,3,locally checked
 Physics,P19-O01,P19-O01,9,distinguish between saturated and unsaturated vapours;,0,1,pending
 Physics,P19-O02,P19-O02,9,relate saturated vapour pressure to boiling point;,0,1,pending
 Physics,P19-O03,P19-O03,9,determine S.V.P by barometer tube method;,0,1,pending

@@ -596,3 +596,60 @@ q14mwt52-1ll2nsa,P08-O09.1,B,A continuous protective earth supports automatic di
 q1vjl93w-15k8f64,P08-O10.2,B,Absorption for heating differs from photovoltaic conversion.
 q1pfzcil-1pb4hod,P09-O01.1,C,Actual static friction adjusts below its limit.
 q51795k-1tew4bq,P09-O05.1,B,At unchanged density difference the terminal speed is inversely proportional to viscosity.
+quz2kcf-13zpdd9,P11-O01.2,C,Residual strain at zero load rules out complete elastic recovery. The wire is intact.
+q161o0bq-1ajj6k,P12-O07.2,D,Equal depths in the connected fluid give equal hydrostatic heads.
+qj4rpis-18vn4ag,P15-O04.2,A,"Real expansion includes the extra capacity as well as overflow, 2 + 6 = 8 cm³."
+q17sigmv-1e27v5x,P19-O05.2,C,A depression of three degrees selects 78%.
+q1obkhjh-w226d7,P20-O01.1,D,One atom type excludes a compound. Each particle has atomicity two.
+qu02s9m-zcdigq,P20-O01.2,C,Five complete H₂O units exhaust O and leave four H atoms.
+q1vvxtcj-15xubtv,P20-O02.2,D,Dynamic balance cancels the net flux without stopping molecular motion.
+qsssbuu-1yr5c,P20-O02.4,C,"The cosines have opposite signs, positive then negative."
+q2fsm62-yknjl4,P21-O07.2,B,Onboard oxidiser and exhaust momentum remove the need for ambient air.
+q371gto-158c4qe,P22-O02.1,A,Divide speed by frequency to obtain 4 cm.
+qii31le-1agegbg,P22-O03.1,A,Work on the ring proves energy transfer without permanent translation of the mark.
+q1cuqdxd-1sw0659,P22-O04.1,D,Positive slope with rightward propagation gives negative vertical velocity.
+qqdnanx-glcmb3,P22-O08.1,A,Electromagnetic radiation crosses vacuum whereas ordinary sound cannot.
+qiub45s-4dgaqa,P22-O11.1,D,Follow a single coil to compare particle displacement with pulse propagation.
+q1c0g5d7-1lw2r5l,P22-O15.1,C,Approach compresses wavefront spacing and recession increases it.
+qaovp6v-1hm9acz,P23-O02.1,A,The arrival gap is 1.5 − 0.1 seconds.
+q1isby78-puihxg,P24-O01.1,D,The periodic trace has fundamental frequency 250 Hz. Y has no specified period.
+qi4xucf-1x6vc2t,P24-O05.1,D,"Successive resonances differ by half a wavelength, here 36 cm."
+q3ulhhq-mbwibm,P25-O05.2,C,Increasing aperture increases both throughput and geometric blur.
+qdnqy9f-175fftx,P26-O04.2,D,"Normal adjustment gives an inverse dependence on eyepiece focal length, 16 to 20."
+qc29yug-v4yjgc,P27-O06.1,D,The index increases with height so suitable rays curve upwards.
+qs6na5n-1le39ql,P27-O07.2,D,"The product of conjugate focal offsets equals f², giving f = 12 cm."
+q1x9nhm0-1qy9qwk,P27-O09.1,A,Each face turns the ray by 48° − 30° = 18°.
+q1abk7yx-g0md25,P29-O03.1,A,The paper returns blue and the pigment returns none of the incident light.
+q1jg276t-okq7dz,P30-O01.1,C,"The signed change is −3 elementary charges, hence three extra electrons."
+q159j1aw-ocf11s,P32-O02.2,C,Darkness removes photon input but leaves chemical reactions available.
+qg6xe3f-f7yi53,P32-O02.3,B,Withdrawal from service avoids electrical and mechanical stress on a damaged cell.
+q18c7c9z-s7exk7,P32-O03.1,D,Ten series cells at 1.2 V match six at 2 V.
+q1fbu51k-18qjjz8,P33-O07.1,A,"Zero test current removes the internal drop, not the internal resistance."
+q61lv7r-1ks1zkf,P35-O01.1,D,Permanent poles are possible in natural and artificial magnets.
+q1e3l0d7-svjcth,P35-O03.1,C,Reversing the magnetising field reverses the resulting polarity.
+q17uspv6-14ncr5k,P35-O03.2,C,Diminishing alternating fields progressively reduce net alignment.
+q9bumgx-16dyis5,P35-O04.1,D,Two soft iron bridges between unlike poles provide the return path.
+ql2s2dx-4olgbr,P35-O05.2,D,Symmetry gives cancellation first and reinforcement after reversal.
+q12homtv-pqndjh,P35-O07.1,D,The equatorial field opposes the magnetic moment while the axial field reinforces it.
+qs5z6ds-szeatk,P35-O10.1,B,West declination subtracts seven degrees from the magnetic reading.
+qy04hyd-jc3a0v,P35-O10.2,C,Remove the possible source and control for background changes.
+q1lhs17b-pnq80z,P36-O03.2,C,The perpendicular velocity component is zero in both trials.
+qg357ud-jihyab,P36-O05.1,B,Little residual magnetisation permits rapid release.
+q1caekbp-1g3amth,P36-O05.2,A,The current varies inversely with the granule resistance.
+q1cihshn-11lz3wn,P36-O06.1,D,Moving iron responds to both polarities while signed coil torque cancels.
+q1vsdtf1-1sxah83,P37-O04.1,D,Mechanical rectification changes polarity at the terminals without smoothing the pulses.
+qjud26r-ceparr,P37-O07.1,D,Interruptions supply flux change and more turns multiply the induced voltage.
+qxu7ib2-1qasopw,P37-O08.1,A,Equal current changes over a tenfold shorter time produce tenfold emf.
+q8qv148-10uaoy6,P37-O13.1,D,Inductive opposition increases with frequency and vanishes for steady current.
+qm0aw3d-kpr6s5,P37-O14.1,D,Laminations restrict eddy-current circulation.
+q1ba6uty-1v9jtp0,P37-O15.1,A,Restricted current paths weaken magnetic damping.
+qzb1924-e0oopq,P38-O01.2,D,"Both extrema are positive and unequal, indicating pulsating DC."
+q1jicvf2-1wx7ume,P38-O05.1,B,The net reactive component and resistive component form a 5–12–13 triangle.
+qcv9v4a-tsff4e,P39-O01.1,C,Fixed lattice ions and neutral molecules cannot carry current like mobile melt ions.
+q1xp5zd0-8q3im4,P40-O01.1,C,Rare large deflections require concentrated charge.
+q1uiq62x-1trk1sj,P40-O04.1,C,Heat drives the first emission and photons drive the second.
+qfeywis-1fcp7um,P40-O07.1,C,Complete interruption eliminates the light-generated current.
+qj78jit-49h5g9,P40-O09.1,B,Greater attenuation gives lower detector exposure and a bright conventional image.
+q1fk3eyh-1x7iorb,P40-O11.1,D,Neutron conversion preserves A and increases Z by one.
+q7lvcb0-8m2k2a,P40-O13.2,A,Only beta gives a change clearly distinguishable from uncertainty.
+qnpjjtf-13d6br,P40-O15.2,B,Solar hydrogen fusion contrasts with heavy-nucleus fission in uranium reactors.

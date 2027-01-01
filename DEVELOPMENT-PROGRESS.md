@@ -1,5 +1,13 @@
 # JAMB Prep development progress
 
+### Phase 4 • Thermal physics and assessment depth
+
+Hosted 53132457770 passed 3a35e2a. Added 58 retrieval checks in 41 sections (P10–P18). Teaching evidence now covers 571/974 skills and 365/594 objectives. Next work covers vapours through optics.
+
+Assessment still represents 974/974 and 594/594. A separate blind solve agreed on all 57 staged keys before option mixing. Clarified assumptions, strengthened distractors and replaced a leading paper-thickness prompt with count data (1600 versus 20 change, uncertainty 100). The final edits received local review. Retained old IDs and added four choices of question to the P36 selector. Now 7,471 identities, 7,373 reviewed slots, no open keys, zero single-question or single-number-masked-pattern skills. Different wording alone does not establish conceptual variety. Most additions are foundation or routine application. Difficulty needs assessment.
+
+Passed local source, identity, integrity, mobile browser, offline, scoring, backup, upgrade from 3a35e2a, interrupted installation and both 1,000-paper coverage runs. No publication.
+
 ### Phase 4 • Physics P01–P09
 
 Hosted 53059790957 passed 037ea5c. Added 105 worked retrieval checks across measurement, mechanics, gravitation, energy and friction. A duplicated moment heading was disambiguated. Of 36 blind-reviewed questions, the significant-figures example initially offered 6.80 and 6.8. Different precision but equal value broke the integrity rule. Replaced the first distractor with 6.72 from premature rounding and rechecked. All local tests passed including offline, saved exams, interrupted upgrades and both 1,000-paper series.
