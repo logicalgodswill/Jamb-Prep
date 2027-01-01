@@ -191,111 +191,111 @@ Physics,P18-O01,P18-O01,9,differentiate between latent heat and specific latent 
 Physics,P18-O02,P18-O02,9,"differentiate between melting, evaporation and boiling;",2,2,locally checked
 Physics,P18-O03,P18-O03,9,examine the effects of pressure and of dissolved substance on boiling and melting points.,2,2,locally checked
 Physics,P18-O04,P18-O04,9,solve numerical problems.,3,3,locally checked
-Physics,P19-O01,P19-O01,9,distinguish between saturated and unsaturated vapours;,0,1,pending
-Physics,P19-O02,P19-O02,9,relate saturated vapour pressure to boiling point;,0,1,pending
-Physics,P19-O03,P19-O03,9,determine S.V.P by barometer tube method;,0,1,pending
-Physics,P19-O04,P19-O04,9,"differentiate between dew point, humidity and relative humidity;",0,2,pending
-Physics,P19-O05,P19-O05,9,estimate the humidity of the atmosphere using wet and dry bulb hygrometers;,0,2,pending
-Physics,P19-O06,P19-O06,9,solve numerical problems.,0,2,pending
-Physics,P20-O01,P20-O01,9,differentiate between atoms and molecules;,0,2,pending
-Physics,P20-O02,P20-O02,9,"use molecular theory to explain Brownian motion, diffusion, surface, tension, capillarity, adhesion, cohesion and angle of contact;",0,4,pending
-Physics,P20-O03,P20-O03,9,examine the assumptions of kinetic theory;,0,1,pending
-Physics,P20-O04,P20-O04,9,"interpret kinetic theory, the pressure exerted by gases, Boyle’s law, Charles’s law, melting, boiling, vaporization, change in temperature, evaporation, etc.",0,5,pending
+Physics,P19-O01,P19-O01,9,distinguish between saturated and unsaturated vapours;,1,1,locally checked
+Physics,P19-O02,P19-O02,9,relate saturated vapour pressure to boiling point;,1,1,locally checked
+Physics,P19-O03,P19-O03,9,determine S.V.P by barometer tube method;,1,1,locally checked
+Physics,P19-O04,P19-O04,9,"differentiate between dew point, humidity and relative humidity;",2,2,locally checked
+Physics,P19-O05,P19-O05,9,estimate the humidity of the atmosphere using wet and dry bulb hygrometers;,2,2,locally checked
+Physics,P19-O06,P19-O06,9,solve numerical problems.,2,2,locally checked
+Physics,P20-O01,P20-O01,9,differentiate between atoms and molecules;,2,2,locally checked
+Physics,P20-O02,P20-O02,9,"use molecular theory to explain Brownian motion, diffusion, surface, tension, capillarity, adhesion, cohesion and angle of contact;",4,4,locally checked
+Physics,P20-O03,P20-O03,9,examine the assumptions of kinetic theory;,1,1,locally checked
+Physics,P20-O04,P20-O04,9,"interpret kinetic theory, the pressure exerted by gases, Boyle’s law, Charles’s law, melting, boiling, vaporization, change in temperature, evaporation, etc.",5,5,locally checked
 Physics,P21-O01,P21-O01,10,"differentiate between conduction, convection and radiation as modes of heat transfer;",1,1,locally checked
-Physics,P21-O02,P21-O02,10,"solve problems on temperature gradient, thermal conductivity and heat flux;",0,4,pending
-Physics,P21-O03,P21-O03,10,assess the effect of the nature of the surface on the energy radiated and absorbed by it;,0,1,pending
-Physics,P21-O04,P21-O04,10,compare the conductivities of common materials;,0,1,pending
-Physics,P21-O05,P21-O05,10,relate the component part of the working of the thermos flask;,0,1,pending
-Physics,P21-O06,P21-O06,10,differentiate between land and sea breeze;,0,1,pending
-Physics,P21-O07,P21-O07,10,"analyse the principles of operating internal combustion jet engines, rockets.",0,2,pending
-Physics,P22-O01,P22-O01,10,interpret wave motion;,0,1,pending
-Physics,P22-O02,P22-O02,10,identify vibrating systems as sources of waves;,0,1,pending
-Physics,P22-O03,P22-O03,10,use waves as a mode of energy transfer;,0,1,pending
-Physics,P22-O04,P22-O04,10,distinguish between particle motion and wave motion;,0,1,pending
-Physics,P22-O05,P22-O05,10,relate frequency and wave length to wave velocity;,0,1,pending
-Physics,P22-O06,P22-O06,10,"determine phase difference, wave number and wave vector;",0,1,pending
-Physics,P22-O07,P22-O07,10,use the progressive wave equation to compute basic wave parameters;,0,1,pending
-Physics,P22-O08,P22-O08,10,differentiate between mechanical and electromagnetic waves;,0,1,pending
+Physics,P21-O02,P21-O02,10,"solve problems on temperature gradient, thermal conductivity and heat flux;",4,4,locally checked
+Physics,P21-O03,P21-O03,10,assess the effect of the nature of the surface on the energy radiated and absorbed by it;,1,1,locally checked
+Physics,P21-O04,P21-O04,10,compare the conductivities of common materials;,1,1,locally checked
+Physics,P21-O05,P21-O05,10,relate the component part of the working of the thermos flask;,1,1,locally checked
+Physics,P21-O06,P21-O06,10,differentiate between land and sea breeze;,1,1,locally checked
+Physics,P21-O07,P21-O07,10,"analyse the principles of operating internal combustion jet engines, rockets.",2,2,locally checked
+Physics,P22-O01,P22-O01,10,interpret wave motion;,1,1,locally checked
+Physics,P22-O02,P22-O02,10,identify vibrating systems as sources of waves;,1,1,locally checked
+Physics,P22-O03,P22-O03,10,use waves as a mode of energy transfer;,1,1,locally checked
+Physics,P22-O04,P22-O04,10,distinguish between particle motion and wave motion;,1,1,locally checked
+Physics,P22-O05,P22-O05,10,relate frequency and wave length to wave velocity;,1,1,locally checked
+Physics,P22-O06,P22-O06,10,"determine phase difference, wave number and wave vector;",1,1,locally checked
+Physics,P22-O07,P22-O07,10,use the progressive wave equation to compute basic wave parameters;,1,1,locally checked
+Physics,P22-O08,P22-O08,10,differentiate between mechanical and electromagnetic waves;,1,1,locally checked
 Physics,P22-O09,P22-O09,10,differentiate between longitudinal and transverse waves;,1,1,locally checked
-Physics,P22-O10,P22-O10,10,distinguish between stationary and progressive waves;,0,1,pending
+Physics,P22-O10,P22-O10,10,distinguish between stationary and progressive waves;,1,1,locally checked
 Physics,P22-O11,P22-O11,10,"indicate the example of waves generated from springs, ropes, stretched strings and the ripple tank;",1,1,locally checked
-Physics,P22-O12,P22-O12,10,"differentiate between reflection, refraction, diffraction and plane polarization of waves;",0,1,pending
-Physics,P22-O13,P22-O13,11,analyse the principle of superposition of waves;,0,1,pending
-Physics,P22-O14,P22-O14,11,"solve numerical problems on waves explain the phenomenon of beat, beat frequency and uses;",0,1,pending
-Physics,P22-O15,P22-O15,11,explain Doppler effect of sound and application,0,1,pending
-Physics,P23-O01,P23-O01,11,determine the need for a material medium in the propagation of sound waves;,0,1,pending
-Physics,P23-O02,P23-O02,11,"compare the speed of sound in solids, liquids and air;",0,1,pending
-Physics,P23-O03,P23-O03,11,relate the effects of temperature and pressure to the speed of sound in air;,0,1,pending
-Physics,P23-O04,P23-O04,11,"solve problem on echoes, reverberation and speed;",0,1,pending
+Physics,P22-O12,P22-O12,10,"differentiate between reflection, refraction, diffraction and plane polarization of waves;",1,1,locally checked
+Physics,P22-O13,P22-O13,11,analyse the principle of superposition of waves;,1,1,locally checked
+Physics,P22-O14,P22-O14,11,"solve numerical problems on waves explain the phenomenon of beat, beat frequency and uses;",1,1,locally checked
+Physics,P22-O15,P22-O15,11,explain Doppler effect of sound and application,1,1,locally checked
+Physics,P23-O01,P23-O01,11,determine the need for a material medium in the propagation of sound waves;,1,1,locally checked
+Physics,P23-O02,P23-O02,11,"compare the speed of sound in solids, liquids and air;",1,1,locally checked
+Physics,P23-O03,P23-O03,11,relate the effects of temperature and pressure to the speed of sound in air;,1,1,locally checked
+Physics,P23-O04,P23-O04,11,"solve problem on echoes, reverberation and speed;",1,1,locally checked
 Physics,P23-O05,P23-O05,11,compare the disadvantages and advantages of echoes.,1,1,locally checked
-Physics,P23-O06,P23-O06,11,"solve problems on echo, reverberation and speed of sound.",0,1,pending
-Physics,P24-O01,P24-O01,11,differentiate between noise and musical notes;,0,1,pending
-Physics,P24-O02,P24-O02,11,"analyse quality, pitch, intensity and loudness of sound notes;",0,1,pending
-Physics,P24-O03,P24-O03,11,evaluate the application of (ii) above in the construction of musical instruments;,0,1,pending
-Physics,P24-O04,P24-O04,11,identify overtones by vibrating stings and air columns;,0,1,pending
-Physics,P24-O05,P24-O05,11,itemize acoustical examples of resonance;,0,1,pending
-Physics,P24-O06,P24-O06,11,determine the frequencies of notes emitted by air columns in open and closed pipes in relation to their lengths.,0,1,pending
-Physics,P25-O01,P25-O01,11,compare the natural and artificial sources of light;,0,1,pending
-Physics,P25-O02,P25-O02,12,differentiate between luminous and non luminous objects;,0,1,pending
-Physics,P25-O03,P25-O03,12,"relate the speed, frequency and wavelength of light;",0,1,pending
-Physics,P25-O04,P25-O04,12,interpret the formation of shadows and eclipses;,0,2,pending
-Physics,P25-O05,P25-O05,12,solve problems using the principle of operation of a pin-hole camera.,0,2,pending
-Physics,P26-O01,P26-O01,12,interpret the laws of reflection;,0,1,pending
-Physics,P26-O02,P26-O02,12,"illustrate the formation of images by plane, concave and convex mirrors;",0,1,pending
-Physics,P26-O03,P26-O03,12,apply the mirror formula to solve optical problems;,0,1,pending
-Physics,P26-O04,P26-O04,12,determine the linear magnification;,0,2,pending
-Physics,P26-O05,P26-O05,12,"apply the laws of reflection of light to the working of periscope, kaleidoscope and the sextant.",0,1,pending
-Physics,P27-O01,P27-O01,12,interpret the laws of reflection;,0,1,pending
-Physics,P27-O02,P27-O02,12,determine the refractive index of glass and liquid using Snell’s law;,0,1,pending
-Physics,P27-O03,P27-O03,12,determine the refractive index using the principle of real and apparent depth;,0,1,pending
-Physics,P27-O04,P27-O04,12,determine the conditions necessary for total internal reflection;,0,1,pending
-Physics,P27-O05,P27-O05,12,"examine the use of periscope, prism, binoculars, optical fibre;",0,1,pending
-Physics,P27-O06,P27-O06,12,apply the principles of total internal reflection to the formation of mirage;,0,1,pending
-Physics,P27-O07,P27-O07,12,use of lens formula and ray diagrams to solve optical numerical problems;,0,2,pending
-Physics,P27-O08,P27-O08,12,determine the magnification of an image;,0,1,pending
-Physics,P27-O09,P27-O09,12,calculate the refractive index of a glass prism using minimum deviation formula.,0,1,pending
-Physics,P28-O01,P28-O01,13,apply the principles of operation of optical instruments to solve problems;,0,1,pending
-Physics,P28-O02,P28-O02,13,distinguish between the human eye and the cameras;,0,1,pending
-Physics,P28-O03,P28-O03,13,calculate the power of a lens;,0,1,pending
-Physics,P28-O04,P28-O04,13,evaluate the angular magnification of optical instruments;,0,1,pending
-Physics,P28-O05,P28-O05,13,determine the near and far points;,0,1,pending
-Physics,P28-O06,P28-O06,13,detect sight defects and their corrections.,0,1,pending
-Physics,P29-O01,P29-O01,13,identify primary colours and obtain secondary colours by mixing;,0,1,pending
-Physics,P29-O02,P29-O02,13,understand the formation of rainbow;,0,2,pending
-Physics,P29-O03,P29-O03,13,deduce why objects have colours;,0,1,pending
+Physics,P23-O06,P23-O06,11,"solve problems on echo, reverberation and speed of sound.",1,1,locally checked
+Physics,P24-O01,P24-O01,11,differentiate between noise and musical notes;,1,1,locally checked
+Physics,P24-O02,P24-O02,11,"analyse quality, pitch, intensity and loudness of sound notes;",1,1,locally checked
+Physics,P24-O03,P24-O03,11,evaluate the application of (ii) above in the construction of musical instruments;,1,1,locally checked
+Physics,P24-O04,P24-O04,11,identify overtones by vibrating stings and air columns;,1,1,locally checked
+Physics,P24-O05,P24-O05,11,itemize acoustical examples of resonance;,1,1,locally checked
+Physics,P24-O06,P24-O06,11,determine the frequencies of notes emitted by air columns in open and closed pipes in relation to their lengths.,1,1,locally checked
+Physics,P25-O01,P25-O01,11,compare the natural and artificial sources of light;,1,1,locally checked
+Physics,P25-O02,P25-O02,12,differentiate between luminous and non luminous objects;,1,1,locally checked
+Physics,P25-O03,P25-O03,12,"relate the speed, frequency and wavelength of light;",1,1,locally checked
+Physics,P25-O04,P25-O04,12,interpret the formation of shadows and eclipses;,2,2,locally checked
+Physics,P25-O05,P25-O05,12,solve problems using the principle of operation of a pin-hole camera.,2,2,locally checked
+Physics,P26-O01,P26-O01,12,interpret the laws of reflection;,1,1,locally checked
+Physics,P26-O02,P26-O02,12,"illustrate the formation of images by plane, concave and convex mirrors;",1,1,locally checked
+Physics,P26-O03,P26-O03,12,apply the mirror formula to solve optical problems;,1,1,locally checked
+Physics,P26-O04,P26-O04,12,determine the linear magnification;,2,2,locally checked
+Physics,P26-O05,P26-O05,12,"apply the laws of reflection of light to the working of periscope, kaleidoscope and the sextant.",1,1,locally checked
+Physics,P27-O01,P27-O01,12,interpret the laws of reflection;,1,1,locally checked
+Physics,P27-O02,P27-O02,12,determine the refractive index of glass and liquid using Snell’s law;,1,1,locally checked
+Physics,P27-O03,P27-O03,12,determine the refractive index using the principle of real and apparent depth;,1,1,locally checked
+Physics,P27-O04,P27-O04,12,determine the conditions necessary for total internal reflection;,1,1,locally checked
+Physics,P27-O05,P27-O05,12,"examine the use of periscope, prism, binoculars, optical fibre;",1,1,locally checked
+Physics,P27-O06,P27-O06,12,apply the principles of total internal reflection to the formation of mirage;,1,1,locally checked
+Physics,P27-O07,P27-O07,12,use of lens formula and ray diagrams to solve optical numerical problems;,2,2,locally checked
+Physics,P27-O08,P27-O08,12,determine the magnification of an image;,1,1,locally checked
+Physics,P27-O09,P27-O09,12,calculate the refractive index of a glass prism using minimum deviation formula.,1,1,locally checked
+Physics,P28-O01,P28-O01,13,apply the principles of operation of optical instruments to solve problems;,1,1,locally checked
+Physics,P28-O02,P28-O02,13,distinguish between the human eye and the cameras;,1,1,locally checked
+Physics,P28-O03,P28-O03,13,calculate the power of a lens;,1,1,locally checked
+Physics,P28-O04,P28-O04,13,evaluate the angular magnification of optical instruments;,1,1,locally checked
+Physics,P28-O05,P28-O05,13,determine the near and far points;,1,1,locally checked
+Physics,P28-O06,P28-O06,13,detect sight defects and their corrections.,1,1,locally checked
+Physics,P29-O01,P29-O01,13,identify primary colours and obtain secondary colours by mixing;,1,1,locally checked
+Physics,P29-O02,P29-O02,13,understand the formation of rainbow;,2,2,locally checked
+Physics,P29-O03,P29-O03,13,deduce why objects have colours;,1,1,locally checked
 Physics,P29-O04,P05-O01,13,relate the expression for gravitational force between two bodies;,1,1,locally checked
 Physics,P29-O05,P05-O02,13,apply Newton’s law of universal gravitation;,2,2,locally checked
-Physics,P29-O06,P29-O06,13,analyse colours using colour filters;,0,1,pending
-Physics,P29-O07,P29-O07,13,"analyse the electromagnetic spectrum in relation to their wavelengths, sources, detection and uses.",0,2,pending
-Physics,P30-O01,P30-O01,13,identify charges;,0,2,pending
-Physics,P30-O02,P30-O02,13,examine uses of an electroscope;,0,1,pending
-Physics,P30-O03,P30-O03,13,apply Coulomb’s square law of electrostatics to solve problems;,0,1,pending
-Physics,P30-O04,P30-O04,13,deduce expressions for electric field intensity and potential difference;,0,2,pending
-Physics,P30-O05,P30-O05,13,identify electric field flux patterns of isolated and interacting charges;,0,1,pending
-Physics,P30-O06,P30-O06,14,analyse the distribution of charges on a conductor and how it is used in lightening conductors.,0,1,pending
+Physics,P29-O06,P29-O06,13,analyse colours using colour filters;,1,1,locally checked
+Physics,P29-O07,P29-O07,13,"analyse the electromagnetic spectrum in relation to their wavelengths, sources, detection and uses.",2,2,locally checked
+Physics,P30-O01,P30-O01,13,identify charges;,2,2,locally checked
+Physics,P30-O02,P30-O02,13,examine uses of an electroscope;,1,1,locally checked
+Physics,P30-O03,P30-O03,13,apply Coulomb’s square law of electrostatics to solve problems;,1,1,locally checked
+Physics,P30-O04,P30-O04,13,deduce expressions for electric field intensity and potential difference;,2,2,locally checked
+Physics,P30-O05,P30-O05,13,identify electric field flux patterns of isolated and interacting charges;,1,1,locally checked
+Physics,P30-O06,P30-O06,14,analyse the distribution of charges on a conductor and how it is used in lightening conductors.,1,1,locally checked
 Physics,P31-O01,P31-O01,14,determine uses of capacitors;,1,1,locally checked
-Physics,P31-O02,P31-O02,14,analyse parallel plate capacitors;,0,1,pending
-Physics,P31-O03,P31-O03,14,determine the capacitance of a capacitor;,0,1,pending
-Physics,P31-O04,P31-O04,14,analyse the factors that affect the capacitance of a capacitor;,0,2,pending
-Physics,P31-O05,P31-O05,14,solve problems involving the arrangement of a capacitor;,1,2,pending
-Physics,P31-O06,P31-O06,14,determine the energy stored in capacitors.,0,1,pending
-Physics,P32-O01,P32-O01,14,identify the defects of the simple voltaic cell and their correction;,0,2,pending
-Physics,P32-O02,P32-O02,14,compare different types of cells including solar cell;,1,3,pending
-Physics,P32-O03,P32-O03,14,compare the advantages of lead-acid and Nikel iron accumulator;,0,1,pending
-Physics,P32-O04,P32-O04,14,solve problems involving series and parallel combination of cells.,1,4,pending
-Physics,P33-O01,P33-O01,14,"differentiate between emf, p.d., current and internal resistant of a cell;",0,1,pending
-Physics,P33-O02,P33-O02,14,apply Ohm’s law to solve problems;,0,1,pending
-Physics,P33-O03,P33-O03,14,use metre bridge to calculate resistance;,0,1,pending
-Physics,P33-O04,P33-O04,14,compute effective total resistance of both parallel and series arrangement of resistors;,0,3,pending
-Physics,P33-O05,P33-O05,14,determine the resistivity and the conductivity of a conductor;,0,2,pending
-Physics,P33-O06,P33-O06,14,measure emf. current and internal resistance of a cell using the potentiometer;,1,3,pending
-Physics,P33-O07,P33-O07,15,identify the advantages of the potentiometer;,0,1,pending
-Physics,P33-O08,P33-O08,15,apply Kirchoff’s law in electrical networks.,0,2,pending
-Physics,P34-O01,P34-O01,15,apply the expressions of electrical energy and power to solve problems;,0,2,pending
-Physics,P34-O02,P34-O02,15,analyse how power is transmitted from the power station to the consumer;,0,1,pending
-Physics,P34-O03,P34-O03,15,identify the heating effects of current and its uses;,0,1,pending
-Physics,P34-O04,P34-O04,15,identify the advantages of parallel arrangement over series;,0,1,pending
-Physics,P34-O05,P34-O05,15,determine the fuse rating.,0,1,pending
+Physics,P31-O02,P31-O02,14,analyse parallel plate capacitors;,1,1,locally checked
+Physics,P31-O03,P31-O03,14,determine the capacitance of a capacitor;,1,1,locally checked
+Physics,P31-O04,P31-O04,14,analyse the factors that affect the capacitance of a capacitor;,2,2,locally checked
+Physics,P31-O05,P31-O05,14,solve problems involving the arrangement of a capacitor;,2,2,locally checked
+Physics,P31-O06,P31-O06,14,determine the energy stored in capacitors.,1,1,locally checked
+Physics,P32-O01,P32-O01,14,identify the defects of the simple voltaic cell and their correction;,2,2,locally checked
+Physics,P32-O02,P32-O02,14,compare different types of cells including solar cell;,3,3,locally checked
+Physics,P32-O03,P32-O03,14,compare the advantages of lead-acid and Nikel iron accumulator;,1,1,locally checked
+Physics,P32-O04,P32-O04,14,solve problems involving series and parallel combination of cells.,4,4,locally checked
+Physics,P33-O01,P33-O01,14,"differentiate between emf, p.d., current and internal resistant of a cell;",1,1,locally checked
+Physics,P33-O02,P33-O02,14,apply Ohm’s law to solve problems;,1,1,locally checked
+Physics,P33-O03,P33-O03,14,use metre bridge to calculate resistance;,1,1,locally checked
+Physics,P33-O04,P33-O04,14,compute effective total resistance of both parallel and series arrangement of resistors;,3,3,locally checked
+Physics,P33-O05,P33-O05,14,determine the resistivity and the conductivity of a conductor;,2,2,locally checked
+Physics,P33-O06,P33-O06,14,measure emf. current and internal resistance of a cell using the potentiometer;,3,3,locally checked
+Physics,P33-O07,P33-O07,15,identify the advantages of the potentiometer;,1,1,locally checked
+Physics,P33-O08,P33-O08,15,apply Kirchoff’s law in electrical networks.,2,2,locally checked
+Physics,P34-O01,P34-O01,15,apply the expressions of electrical energy and power to solve problems;,2,2,locally checked
+Physics,P34-O02,P34-O02,15,analyse how power is transmitted from the power station to the consumer;,1,1,locally checked
+Physics,P34-O03,P34-O03,15,identify the heating effects of current and its uses;,1,1,locally checked
+Physics,P34-O04,P34-O04,15,identify the advantages of parallel arrangement over series;,1,1,locally checked
+Physics,P34-O05,P34-O05,15,determine the fuse rating.,1,1,locally checked
 Physics,P35-O01,P35-O01,15,give examples of natural and artificial magnets;,0,1,pending
 Physics,P35-O02,P35-O02,15,differentiate between the magnetic properties of soft iron and steel;,0,1,pending
 Physics,P35-O03,P35-O03,15,identify the various methods of making magnets and demagnetizing magnets;,0,2,pending

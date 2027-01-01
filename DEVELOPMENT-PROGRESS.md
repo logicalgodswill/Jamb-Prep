@@ -1,5 +1,9 @@
 # JAMB Prep development progress
 
+### Phase 4 • P19–P34
+
+Hosted run 53133137801 passed 5a8621d. Added 132 checks in 97 sections, from psychrometry and particle motion through waves, optics, circuit measurements and domestic safety. Teaching ledger 703/974 and 463/594 locally checked. Remaining 271 skills include magnetism through electronics, then Mathematics. Reviewed assessment unchanged. Source, identity, integrity, browser, offline, backup and interrupted upgrade tests passed locally against 5a8621d.
+
 ### Phase 4 • Thermal physics and assessment depth
 
 Hosted 53132457770 passed 3a35e2a. Added 58 retrieval checks in 41 sections (P10–P18). Teaching evidence now covers 571/974 skills and 365/594 objectives. Next work covers vapours through optics.
